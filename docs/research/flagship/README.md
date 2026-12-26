@@ -15,7 +15,7 @@ Energy Research Warehouse (ERW), December 2026. One piece in full and two of a p
 
 ## Data, scripts and charts
 
-`python scripts/run_all.py` reads the ERW's public tables (the folder named by `ERW_OUTPUT`), writes every file in `data/`, draws every chart and ends with `scripts/sums.py`, which works out each figure of `draft.md` from `data/` alone and fails if the text says anything else. It takes about four minutes. Nothing is written to the warehouse.
+`python scripts/run_all.py` reads the ERW's public tables (the folder named by `ERW_OUTPUT`), writes every file in `data/`, draws every chart and ends with `scripts/sums.py` and `scripts/sums_pages.py`, which work out each figure of the piece and of the two pages from `data/` alone and fail if the text says anything else. It takes about four minutes. Nothing is written to the warehouse.
 
 | Data file | Script | Used by |
 |---|---|---|
@@ -33,7 +33,8 @@ Energy Research Warehouse (ERW), December 2026. One piece in full and two of a p
 | `ercot_large_loads` | `texas_zones.py` | piece |
 | `two_counts` | `night_floor.py` | piece (Berkeley Lab's count) |
 | `texas_free_power`, `_by_hour`, `_other_rules` | `texas_free_power.py` | piece, page on Texas, charts 5 and 6 |
-| `forecasts_graded` | `forecasts_graded.py` | page on forecasts, chart 7 |
+| `texas_why` | `texas_why.py` | page on Texas |
+| `forecasts_graded`, `forecasts_in_short` | `forecasts_graded.py` | page on forecasts, chart 7 |
 
 Kept from earlier drafts and used by neither: `night_floor_by_region`, `_by_place`, `_by_pjm_zone`, `_by_texas_zone`, `_other_rules`, `bills_by_state`, `texas_nights`, and the pictures in `charts/earlier/`. They count each region on its own quietest nights, which gives nearly the same rise (41 GW) and a level that no one night ever had.
 

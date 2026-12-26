@@ -28,13 +28,37 @@ def num(v):
         return v
 
 
+def lab_gw(twh):
+    """A year's terawatt-hours as average gigawatts."""
+    return twh / 8.76
+
+
 def flat(t):
     """The draft without line breaks, bold marks and doubled blanks."""
     return re.sub("[ ]+", " ", t.replace("*", "").replace(chr(10), " "))
 
 
+def page(name):
+    return flat(open(os.path.join(HERE, "..", name), encoding="utf-8").read())
+
+
+def check(text, lines, claims):
+    """Prints every line and claim and returns how many are wrong."""
+    bad = 0
+    for q, *v in lines:
+        s = q % tuple(v)
+        ok = s in text
+        bad += not ok
+        print("ok      " if ok else "MISSING ", s)
+    for s, ok in claims:
+        bad += not ok
+        print("holds   " if ok else "FALSE   ", s)
+    print("%d figures' lines and %d claims, %d wrong" % (len(lines), len(claims), bad))
+    return bad
+
+
 if __name__ == "__main__":
-    text = flat(open(os.path.join(HERE, "..", "draft.md"), encoding="utf-8").read())
+    text = page("draft.md")
     H, D = table("quietest_hour_of_the_year", "year"), table("quietest_day", "year")
     G, O = table("quietest_hour_by_grid", "place"), table("quietest_hour_since_2016", "year")
     S, R = table("shape_of_growth", "hour"), table("quietest_hours_by_region", "region")
@@ -62,7 +86,7 @@ if __name__ == "__main__":
     before = [str(y) for y in range(2015, 2021)]
     mean = lambda k: sum(X[y][k] for y in before) / len(before)
     grids = [("Eastern grid", "The Eastern grid"), ("Western grid", "The Western grid"), ("Texas", "Texas (ERCOT)"), ("Dominion's zone", "Dominion's zone")]
-    lab = lambda twh: twh / 8.76
+    lab = lab_gw
     opened = sum(P[str(y)]["opened_in_the_year_gw"] for y in range(2022, 2027))
     early = [O[str(y)]["quietest_hour_gw"] for y in range(2016, 2022)]
     bills = lambda k: B["2026"][k] - B["2019"][k]
@@ -125,12 +149,6 @@ if __name__ == "__main__":
         g = G[k]
         unit = " GW" if show == "Eastern grid" else ""
         lines.append(("| %s | %.1f%s | %.1f%s | %.0f%% | %.0f%% |", show, g["quietest_2019_gw"], unit, g["quietest_2026_gw"], unit, g["rise_pct"], 100 * g["hours_of_2019_under_2026s_quietest"] / g["hours_of_2019_counted"]))
-    bad = 0
-    for q, *v in lines:
-        s = q % tuple(v)
-        ok = s in text
-        bad += not ok
-        print("ok      " if ok else "MISSING ", s)
 
     # what the text says in words
     small = 100 * (E["2026"]["twh"] / E["2019"]["twh"])
@@ -153,8 +171,4 @@ if __name__ == "__main__":
         ("at USD 0, 10 and 15 the last two years have the fewest night hours of the twelve, at 20 not", all(sorted(range(2015, 2027), key=lambda y: W["under %d" % p]["night_%d" % y])[:2] in ([2025, 2026], [2026, 2025]) for p in (0, 10, 15)) and sorted(range(2015, 2027), key=lambda y: W["under 20"]["night_%d" % y])[0] == 2022),
         ("EIA's line within 0.2 GW of ours on the median day, but for 2026", all(abs(r["eia_less_ours_as_published_median_gw"]) < 0.2 for y, r in D.items() if y != "2026")),
     ]
-    for s, ok in claims:
-        bad += not ok
-        print("holds   " if ok else "FALSE   ", s)
-    print("%d figures' lines and %d claims, %d wrong" % (len(lines), len(claims), bad))
-    sys.exit(1 if bad else 0)
+    sys.exit(1 if check(text, lines, claims) else 0)
