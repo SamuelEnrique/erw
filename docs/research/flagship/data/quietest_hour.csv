@@ -3,7 +3,7 @@
 # Source: Form EIA-930 hourly demand, ERW tables eia930_region_hourly (retrieved 20261225T193748Z) and eia930_subba_demand_hourly with its yearly parts (retrieved 20261225T201655Z)
 # An hour is used when above zero and within 25 percent of the median of the four hours around it. lowest_hour_at is the place's own clock
 # California is read from June to November in every year, because EIA's file understates its demand in early 2019, and its hours of November 2023 to December 2025 are set one hour back (ERW table known_data_faults)
-# Written 2026-12-25T23:33Z
+# Written 2026-12-26T00:02Z
 place,average_2019_mw,lowest_2019_mw,lowest_2026_mw,lowest_hour_at,tenth_lowest_2026_mw,average_2026_mw,hours_2019,hours_2026,lowest_2026_over_average_2019
 Dominion,11669,7167,11885,2026-04-06 02:00,12070,16582,7991,7967,1.019
 Region: Texas,44217,27661,39711,2026-04-20 03:00,40594,58922,8016,8016,0.898

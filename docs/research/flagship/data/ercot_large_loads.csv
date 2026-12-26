@@ -2,7 +2,7 @@
 # ERCOT's large loads: approved to switch on, and the most it has seen them draw, MW
 # Source: ERCOT, Large Load Interconnection Status Update, ERW table ercot_large_load_status (retrieved 20261225T192109Z); the last report with these figures is June 2026
 # simultaneous is the highest hour of the month of all of them together; each_at_its_own_peak adds each load's own highest hour of the month
-# Written 2026-12-25T22:56Z
+# Written 2026-12-26T00:02Z
 report,approved_to_switch_on_mw,drawn_each_at_its_own_peak_mw,drawn_simultaneous_peak_mw,document
 2025-05-28,6874,3489,3441,LLI Queue Status Update - 2025-5.pdf
 2025-07-30,7150,3820,3632,LLI Queue Status Update - 2025-07-21.pdf

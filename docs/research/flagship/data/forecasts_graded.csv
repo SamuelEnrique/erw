@@ -2,7 +2,7 @@
 # Growth in yearly electricity over four years: promised by the grid's planners, and what came, percent, by the year the forecast was filed
 # Source: FERC Form 714, Part III, Schedule 2, ERW table ferc714_planning_area_forecasts (retrieved 20261112T112709Z); EIA, retail sales of electricity, ERW table eia_retail_sales_monthly (retrieved 20261223T151141Z)
 # promised: all filers' fourth year on over their first year, inside one filing. came: US retail sales over the same span; 2026 is the twelve months to October 2026
-# Written 2026-12-25T23:43Z
+# Written 2026-12-26T00:02Z
 filed,filers,first_year_twh,fourth_year_on_twh,promised_pct,came_pct,promised_by_the_seven_grid_operators_pct,promised_without_ercot_pct,median_filer_pct
 2007,156,4635,5005,8.0,-0.4,6.9,7.9,7.6
 2008,153,4602,4924,7.0,-1.1,6.6,6.9,7.7

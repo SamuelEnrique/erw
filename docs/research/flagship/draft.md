@@ -1,104 +1,108 @@
 # What the grid does at three in the morning
 
-**On their quietest nights the lower 48 states now draw 41 gigawatts more than they did in 2019. The new demand keeps a machine's hours, half of it sits in three places, and gas plants have gone on the night shift to serve it.**
+**The quietest hour of 2026 was busier than the quietest day of 2019. In seven years the floor under US power demand has risen 14 percent. Datacenters would account for a little over half of that. Two places, Texas and Dominion's Virginia, took 44 percent of it. Gas plants have gone on the night shift to serve it.**
 
 Energy Research Warehouse (ERW). Draft of 25 December 2026. Hourly records to 30 November 2026.
 
-At three in the morning, on a mild night in April, the country wants very little. The air conditioning is off and so is the heating. The shops are shut and the sun is no help. What still runs is whatever never stops: refrigerators, street lights, water pumps, hospitals, furnaces, and computers.
+On Easter Sunday 2019, the quietest day of that year, the lower 48 states drew 357 gigawatts (GW), averaged from midnight to midnight. In 2026 there has not been one hour in which they drew so little. The nearest was the hour from three in the morning, Denver time, on Sunday 19 April, when they drew 359.8. Nobody noticed, which is the point of that hour.
 
-That makes it the best hour of the year to look for artificial intelligence on the power grid. Nearly everything else has gone to bed.
+The quietest hour of 2019 had been 316.6 GW. The rise is 43 GW, or 14 percent, and nine tenths of it has come since 2021. It is about what the whole of Texas now draws at such hours. Put another way, the country spent 434 hours of 2019 below 359 GW, and none of 2026.
 
-We took the quietest tenth of nights in each region of the lower 48 and added up what they drew between 2 and 5 a.m. In 2019 it came to 320.5 gigawatts (GW). In 2026 it came to 361.7. The difference is 41.2 GW, a rise of 13 percent, and more than a quarter of it came in the last year alone. In 2019 the whole of Texas drew 28.8 GW at that hour. The country has since added nearly one and a half of those.
+![Hours a year when the lower 48 states drew less than 359 gigawatts](charts/1_hours_under_359.png)
 
-![Night demand added since 2019, by place](charts/1_night_demand_by_place.png)
+The quietest hour is worth watching because so little is on. The heating is off and so is the cooling. The shops are shut and the sun is no help. What still runs is whatever never stops: refrigerators, street lights, water pumps, hospitals, furnaces, and computers. It is the best hour of the year to look for artificial intelligence on the power grid. Nearly everything else has gone to bed.
 
-Most numbers about AI and power are forecasts, requests or contracts. This one is a meter reading. It cannot say what was plugged in: from the substation a datacenter, an oil field and a street of charging cars look alike. It can say how much, where, and at what hour. A claim about datacenters has to fit inside it, or else say what was switched off to make room.
+Most numbers about AI and power are forecasts, requests or contracts. This one is a meter reading. It cannot say what was plugged in. It can say how much, where and at what hour, and any claim about datacenters has to fit inside it, or else say what was switched off to make room.
+
+## One grid at a time
+
+The lower 48 run on three grids that trade little with one another, so a national figure is a sum and not a system. Here is each at its own quietest hour, and one zone of the Eastern grid: Dominion's, which is most of Virginia.
+
+| | Quietest hour of 2019 | Of 2026 | Rise | Share of 2019's hours that were quieter than 2026's quietest |
+|---|---|---|---|---|
+| Eastern grid | 224.0 GW | 249.1 GW | 11% | 4% |
+| Western grid | 58.2 | 66.0 | 13% | 7% |
+| Texas | 27.7 | 39.7 | 44% | 41% |
+| Dominion's zone | 7.2 | 11.9 | 66% | 60% |
+
+At its emptiest Texas now draws more than it did in four hours out of ten of 2019. In Dominion's zone the quietest hour of 2026, 11,885 megawatts (MW) at two in the morning on 6 April, beats the average hour of 2019, which was 11,669. Virginia's dead of night is now busier than its average hour used to be.
+
+Nor was 2019 a lucky year to start from. The utilities and grid operators whose records run back to 2016 carry nine tenths of the country's load. Their quietest hour stood between 276 and 289 GW in every year to 2021. In 2026 it was 321.
 
 ## The new demand does not go to bed
 
-Demand has a shape, and the shape is people. On the quietest weekdays of 2019 it stood at 423.5 GW at 8 p.m. By 3 a.m. it had sunk to 328.5, a fall of 22 percent, as the country turned things off and went to sleep.
-
-What has been added since does nothing of the kind. It is 36.9 GW at 8 p.m. and 42.6 GW at 3 a.m. Had the country only bought more of what it already had, more houses, more shops, more television, that much growth at night would have come with 54 GW in the evening. It came with 37.
+Demand has a shape, and the shape is people. On the quietest weekdays of 2019 it stood at 424 GW at 8 p.m. and had sunk to 329 by 3 a.m., as the country turned things off and went to sleep. What has been added since is no smaller at 3 a.m. than at 8 p.m.: 42 GW against 36.
 
 ![Demand added between 2019 and 2026, by hour of the day](charts/2_added_by_hour.png)
 
-In daylight the addition looks smaller still, and some of that is the sun. Small solar panels, most of them on roofs, made three times as much power in 2026 as in 2019, and the grid's meters see it only as demand that has gone missing. New England's quietest hour of 2026 was noon, on a Sunday in April. So the claim here is about the hours after dark, when no panel can hide anything.
+In daylight the addition looks smaller still, and some of that is the sun. Small solar panels, most of them on roofs, made three times as much power in 2026 as in 2019, and the grid's meters see it only as demand that has gone missing. The claim here is about the hours after dark, when no panel can hide anything.
 
-## Three records that never met
+These quiet days are also when the grid is repaired. All hundred of the quietest hours of 2026 fell in spring or autumn. In them 18 GW of the country's 99 GW of reactors were out of service, against 2 GW in July and August. The season set aside for repairs now carries 36 GW more in the evening and 42 more at night.
 
-Two other records can be laid beside the meters.
+## One number, and hardly anybody it fits
 
-One is the bills. Between the years to October 2019 and to October 2026, what utilities sold in the lower 48 rose by 39.4 GW, averaged around the clock: 22.1 to commerce, the class in which EIA counts datacenters, 11.8 to homes and 5.5 to factories.
+Read every region at the country's hundred quietest hours and the 43 GW comes apart. Texas took 13.9 of it and Dominion's zone 4.9. Together they drew 11 percent of the total in 2019 and have taken 44 percent of the growth.
 
-The other is a count of servers. Lawrence Berkeley National Laboratory works out what US datacenters use from the machines shipped, what each one draws, and the cooling it needs. It reads no meters. It puts them at 9.8 GW on average in 2019 and 34.5 GW in 2026, which is 24.7 more. That is datacenters of every kind; the laboratory lays the increase mainly to the servers that run AI.
+![What each region added to the country's quietest hours since 2019](charts/3_quietest_hours_by_region.png)
 
-![Growth since 2019: night demand on the grid, and power used by datacenters](charts/3_meters_and_servers.png)
+New York, New England and most of PJM (the grid that runs from New Jersey to Chicago, less the zones of Dominion and American Electric Power) drew a fifth of the total and have taken a twentieth of the growth. The national rise over those hours is 13 percent. That is about right for the Northwest and for nobody else.
 
-Set side by side, they say two things. The servers account for all of commerce's growth and a little over, so either the rest of commerce, the shops and offices and schools, has added nothing in seven years, or some of the servers are billed as factories. And the servers, the homes and the factories come to 42.0 GW. The meters say 41.2. The match is better than the method deserves: bills average every hour and every kind of weather, and the laboratory's 2026 is a projection. Still, three sets of people who were not comparing notes have come out at the same place.
+## What was plugged in
 
-On that count datacenters are six tenths of what was added at night: most of it, and not all of it. The other 16.5 GW has to cover homes, cars, oil wells, factories, and the cryptocurrency mines that the laboratory leaves out.
+From the substation a datacenter, an oil field and a street of charging cars look alike. Other records have to say.
 
-It also gives a ruler. The whole of the rise on top of the 2019 count makes 51 GW. For US datacenters to be drawing more than that from the grid at that hour, everybody else would have to be drawing less than in 2019. A larger number may still be true of something else, such as what has been reserved. That is not the same as what is drawn, and Texas shows the difference.
+Lawrence Berkeley National Laboratory counts datacenters from the other end: the servers shipped, what each one draws, the cooling it needs. It reads no meters. It has them averaging 9.8 GW in 2019 and 34.5 GW in 2026. The difference, 24.7 GW, would fill a little over half of the 43. Half of that growth falls in 2025 and 2026, which the laboratory projects in part or in whole, and lays mainly to the servers that run AI.
 
-## Half of it is in three places
+The bills point the same way. Between the years to October 2019 and to October 2026 the electricity sold in the lower 48 rose by 39.4 GW on average: 22.1 to commerce, the class that holds most datacenters, 11.8 to homes and 5.5 to factories.
 
-The places are Texas; the territory of Dominion, which is most of Virginia; and that of American Electric Power (AEP), which runs from Virginia to Michigan. In 2019 the three held 15 percent of the country's night demand. They have taken 49 percent of the growth since, 20.1 GW of 41.2.
+So AI is in this number, and it is not the whole of it. The largest slice of the growth in Texas, 4.3 of 13.9 GW, went to Far West Texas, which is oil country.
 
-In Dominion's territory the quietest hour of 2026 fell at 2 a.m. on 6 April, at 11,885 megawatts (MW). The average hour of 2019 was 11,669. Virginia's dead of night is now busier than its average hour used to be.
-
-The other end of the list is as plain. New York, New England and the other eighteen zones of PJM, the grid that runs from New Jersey to Chicago, held a fifth of the night demand of 2019 and have taken under 5 percent of the growth. The bills agree: the states that make up most of that map buy 1.2 percent less power than they did in 2019. The national grid is not filling up. A few parts of it are.
-
-Texas is also the place to be careful with the word AI. The largest slice of its growth, 3.9 of 12.7 GW, is in the Permian Basin, which is oil country. And in Texas paper and meters can be read side by side. ERCOT, which runs the grid there, reported in June 2026 that its new large loads had approval to draw 8,927 MW, and that the most it had seen them draw together that month was 3,675. Over the thirteen months of such reports the approvals rose by 2,053 MW. The draw rose by 234.
+Texas is also where paper and meters can be read side by side. ERCOT, which runs the grid there, reported in June 2026 that its new large loads had approval to draw 8,927 MW, and that the most they had drawn together that month was 3,675. Since the report of May 2025 the approvals had risen by 2,053 MW and the draw by 234. Permission is not consumption.
 
 ## Gas works nights
 
-Somebody has to be generating at 3 a.m., and it is not the sun. Between the years to November 2021 and to November 2026 the lower 48 came to make 48.6 GW more between 2 and 5 a.m., averaged over every night of the year. Gas plants made 50.2 GW more, wind farms 14.4 more, coal plants 15.2 less. Gas and coal together covered 72 percent of the night's growth. Over all 24 hours they covered 23 percent, because by day the sun does the work.
-
-So the gas fleet has lost its night. In 2021 its quietest hour was 3 a.m. In 2026 it was 9 in the morning, by half a gigawatt. In the year to November 2019 there was one day on which US gas plants ran harder in the small hours than in the middle of the day. In the year to November 2026 there were 151.
+Somebody has to be generating at three in the morning, and it is not the sun. Between the years to November 2021 and to November 2026 the lower 48 came to make 49 GW more between 2 and 5 a.m., averaged over every night of the year. Gas plants made 50 GW more, wind farms 14 more, coal plants 15 less. Gas and coal together met about 70 percent of the night's growth. Over all 24 hours they met under a quarter, because by day the sun does the work.
 
 ![US gas-fired power by hour of the day, in 2021 and in 2026](charts/4_gas_by_hour.png)
 
-Much of this was done with plants that were already there. New ones less old ones shut, the gas fleet is 2.5 percent bigger than it was in November 2021. At 3 a.m. it makes 40 percent more. Had every gas plant opened since then run flat out all night, that would be 28 GW of the 51. The rest of the night shift was staffed from the existing payroll.
+In the year to November 2021 there were 22 days on which US gas plants made more power from 2 to 5 a.m. than from 11 a.m. to 2 p.m. In the year to November 2026 there were 149, of the 360 that can be read.
 
-Batteries do not change this yet. Every grid battery in the lower 48, charged full, holds 156 gigawatt-hours, which would carry the added 41.2 GW for 3.8 hours. They are built to see a grid through an evening. A night is longer.
+Much of this was done by plants that were already there. New ones less old ones shut, the gas fleet is 2.5 percent bigger than in November 2021. At 3 a.m. it makes 40 percent more. Had every plant opened since then run flat out all night, that would be 28 GW of the 50. The rest of the night shift was staffed from the existing payroll.
 
-## Texas has run out of nearly free nights
+Batteries do not change this yet. Every grid battery in the lower 48, charged full, would carry the added 43 GW for 3.6 hours. A night is longer.
 
-For years the wind blew all night in Texas and there was hardly anybody awake to sell it to. From 2016 to 2024 the hub price fell under USD 5 a megawatt-hour in 146 night hours a year. In the year to November 2026 it did so in four. The cheap hours have moved to midday, when 13 percent of them are now under USD 5; in the five years from 2016 to 2020 there were six such hours in all.
+## In Texas the free power changed shifts
 
-![How often wholesale power in Texas was nearly free, at night and at midday](charts/5_texas_nights.png)
+For years the wind blew all night in Texas and there was hardly anybody awake to sell it to. From January to November the hub price used to fall under USD 5 a megawatt-hour in 129 hours of the night (midnight to 5 a.m.) and 3 of the day (9 a.m. to 4 p.m.), on the average of 2015 to 2020. In 2026 it did so in 4 and 290.
 
-That power is cheap at night because nobody wants it was a sound belief. Somebody wants it now.
+![Nearly free hours in Texas, by the hour of the day](charts/5_texas_by_hour_of_day.png)
 
-## What it changes
+Nearly free power has not left Texas. There are twice as many hours of it as there were, and they keep the sun's time now and not the wind's. That power is cheap at night because nobody wants it was a sound belief as late as 2024, which had 130 such hours of the night. Somebody wants it now.
 
-*For an investor*, demand that runs all night is paid for by the hour, not by the heat wave. So far a large part of the extra hours has gone to plants that were already built. In Texas, anything still valued on cheap nights is being valued on the grid of 2019.
-
-*For an AI lab*, the industry now has a meter. What US datacenters draw can be checked against the night, by anyone, from a public file. The same file says that the squeeze is local: a fifth of the country has added next to nothing.
-
-*For a utility planner*, the quiet season is less quiet. Nine in ten of the quietest nights fall in spring and autumn, the months when plants are taken down for repair, and the floor under them has risen 13 percent. The average hour and the busiest hour have each risen 10. Round-the-clock demand has not flattened anything yet: in gigawatts the peak has still risen more, 76 against 41.
+So the demand that has come is steady, and it is bunched, and it has been met in good part by gas plants working hours they used to have off. None of that is a forecast. It has been metered.
 
 ## What would prove this wrong
 
-- **Weather.** If the floor had risen because nights were hotter or colder, the rise would shrink in the mild months. The quietest nights of March to May, October and November rose by 42.0 GW.
-- **The next reading.** By the same rule the quietest nights of January to November 2027 should draw more than 361.7 GW. If they draw less, what was added was not the kind that never stops.
-- **The count.** Berkeley Lab's central case has datacenters averaging 74 GW in 2030, 40 more than in 2026. If so, the quietest nights of 2030 will draw about 400 GW even if nobody else adds anything, and four years will have asked of datacenters alone what the last seven asked of everybody. If not, the meters will say so first.
+- **An hour under 359 GW.** The year has six days left. By the 25th no hour of December had gone below 397.
+- **Weather.** If kinder nights had done this, it would vanish when nights are matched by temperature. Matched within each region, nights of 45 to 65 F rose by 43 GW as well.
+- **Next year.** Demand that never stops should still be there. If the hundred quietest hours of January to November 2027 average less than the 373 GW of 2026, this was something else.
+- **2030.** Berkeley Lab's reference case has datacenters averaging 74 GW by then, 40 more than in 2026. If that comes, and nobody else adds or sheds anything, the quietest hour of 2030 will stand near 400 GW (385 to 422 over the laboratory's whole range). Four years will have asked of datacenters alone what the last seven asked of everybody. If not, the meters will say so first.
+
+Three things it does not show. It names no cause: the meters hold demand and nothing else. It is not the peak, which is what a grid is built for, and which has risen more in gigawatts: each region's ten busiest days are up 74 GW, added together, or 10 percent. And power made behind a customer's own fence is in none of these records, so a datacenter that brought its own turbines is not in the 43 GW.
 
 ## How it was done
 
-The records come from EIA, ERCOT and a national laboratory. They keep different clocks, different maps and different names for the same place. The ERW's tables put them on one.
+**Demand** is Form EIA-930: what each of the country's balancing authorities generated, less what it sent its neighbors on balance, so losses on the wires are in it. All are added in the same hour, 1 January to 30 November of each year. A reading is used if it is above zero, within 25 percent of the median of the four hours around it, and has not stood still for six hours. A gap is filled with that authority's own average for the hour and month. For the bounds it is filled with its highest or lowest reading of the year, whichever hurts the claim: 2019 then has at least 398 hours under 359 GW, and 2026 a quietest hour of at least 359.5. 2020 is left out because Puget Sound Energy is blank nearly all year.
 
-**Night demand** is Form EIA-930, hourly demand for the thirteen regions of the lower 48: what each region's plants made, less what it sent away, so losses on the wires are in it. A night is the hours that begin at 2, 3 and 4 a.m. on the region's own clock. For each region and year the nights of 1 January to 30 November are ranked, the lowest tenth are averaged, and the regions are added. The sum is not one instant. An hour counts only if it is above zero and within 25 percent of the median of the four hours around it. 2020 has no total: the Northwest's file is broken that year.
+**EIA adds up a national line of its own**, by the day. Before the repair described next, the two differ on the median day by under 0.2 GW in every year but 2026, when some small authorities filed nothing for weeks and EIA's line sits 0.8 lower. It has Easter Sunday 2019 at 356.2 GW.
 
-**Two faults are mended.** EIA's file understates California's demand in early 2019, by 13 percent in March, so California is read from June to November in every year. Its California hours also sit one hour late from November 2023 to December 2025 and are set back. Taken as published, the rise would be 42.4 GW. Without California it is 40.6.
+**One fault is put right.** EIA's file understates California from January to May 2019, by 13 percent in March. Those months are raised to the level its grid operator reports, which makes the rise smaller.
 
-**Other rules agree.** The quietest 5 percent of nights rose by 41.3 GW and the quietest 20 percent by 41.1. All nights together rose by 49.0, which has weather in it.
+**Places.** Dominion's figures hold no reading for 8 March 2026, so its quietest hour is the quietest of those held. The Southeast and Florida are drawn together because about a gigawatt of customers moved from one meter to the other in July 2022. Lubbock's move into the Texas grid is at most 0.6 GW of the rise in Texas and none of the country's.
 
-**Zones** inside PJM come from the same form. The Southeast's floor looks flat as well, but Georgia's bills rose 14 percent, so it is not named above as standing still. Lubbock's move into the Texas grid, in 2021 and 2023, can account for at most 0.5 GW of Texas's rise and for none of the country's.
+**Hours of the day** are each region's own clock. The quietest weekdays are each region's lowest tenth. **Gas** is EIA-930 by fuel, with California from its grid operator, in years from December to November; Florida and New York moved some plants from "other" to gas in 2024, and the two together rose by 49 GW. **Prices** are ERCOT's hub average in real time. At USD 0, 10 or 15 the last two years also have the fewest cheap night hours of the twelve; at 20 they do not. At the West hub, behind its wires, 198 of them remain.
 
-**Bills** are EIA's retail sales by class of customer, averaged over the hours of the year, with weather and line losses left as they are. **Servers** are Berkeley Lab's [*United States Data Center Energy Usage Report: 2025 Update*](https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update) (June 2026): 2024 and the growth to 2026 are in its text, and 2019 is read off its first figure. **Gas** is EIA-930 by fuel, with California from its own grid operator. Florida and New York moved some plants from "other" to gas in 2024; read together, gas and "other" rose by 49.1 GW. The size of the fleet is Form EIA-860M. **Prices** are ERCOT's hub average in real time.
-
-**What the meters miss.** Power made and used behind a customer's own fence is in none of the hourly records. A datacenter that brought its own turbines is not in the 41.2 GW.
+**Servers** are Berkeley Lab's [*United States Data Center Energy Usage Report: 2025 Update*](https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update) (June 2026), which leaves out cryptocurrency mines; its 2019 is read off a figure. Fleets are Form EIA-860M, bills EIA's retail sales, reactors its daily outage list.
 
 ## The sums
 
@@ -106,19 +110,13 @@ Each file in `data/` names its source, its table in the ERW and the hour it was 
 
 | What | Sum | File |
 |---|---|---|
-| Rise at night | 361.7 - 320.5 = 41.2 GW; / 320.5 = 13% | `two_counts` |
-| In the last year | 361.7 - 350.2 = 11.5 GW; / 41.2 = 28% | `two_counts` |
-| In Texases | 41.2 / 28.8 = 1.4 | `night_floor_by_place` |
-| Evening in 2019's shape | 423.5 x 42.4 / 331.0 = 54 GW | `shape_of_growth` |
-| Bills | 473.6 - 434.2 = 39.4 GW | `bills` |
-| Servers | 34.5 - 9.8 = 24.7 GW; / 41.2 = 60%; 41.2 - 24.7 = 16.5 | `two_counts` |
-| The match | 24.7 + 11.8 + 5.5 = 42.0 GW | `two_counts`, `bills` |
-| The ruler | 9.8 + 41.2 = 51.0 GW | `two_counts` |
-| Three places | 12.7 + 4.8 + 2.6 = 20.1 GW; / 41.2 = 49% | `night_floor_by_place` |
-| What they held | (28.8 + 7.6 + 10.4) / 320.5 = 15% | `night_floor_by_place` |
-| The still fifth | (42.4 + 12.3 + 9.5) / 320.5 = 20%; 1.8 / 41.2 = 4% | `night_floor_by_region` |
-| Gas and coal at night | (50.2 - 15.2) / 48.6 = 72% | `night_growth_by_fuel` |
-| The fleet | 516.6 / 503.8 = +2.5%; at 3 a.m. 175.5 / 125.0 = +40%, 50.5 GW, of which new plants at most 28.4 | `gas_fleet` |
-| Batteries | 156.4 / 41.2 = 3.8 hours | `batteries` |
-| Floor, average, peak | 361.7 / 320.5; 509.3 / 463.2; 839.0 / 762.6 | `floor_average_peak` |
-| Berkeley Lab's 2030 | 649 TWh / 8.76 = 74 GW; - 34.5 = 40; + 361.7 = 401 | its text |
+| The rise | 359.8 - 316.6 = 43.2 GW; / 316.6 = 14%; since 2021, 359.8 - 321.0 = 38.8; / 43.2 = 90% | `quietest_hour_of_the_year` |
+| Hours under it | Texas 3,292 / 8,016 = 41%; Dominion 4,822 / 7,991 = 60% | `quietest_hour_by_grid` |
+| Two places | 13.9 + 4.9 = 18.8 GW; / 43.0 = 44%; (29.9 + 7.8) / 330.3 = 11% | `quietest_hours_by_region` |
+| The quiet fifth | (12.5 + 10.0 + 46.5) / 330.3 = 21%; (0.5 + 0.3 + 1.4) / 43.0 = 5% | `quietest_hours_by_region` |
+| Servers | 34.5 - 9.8 = 24.7 GW; / 43.0 = 57%; in 2025 and 2026, 34.5 - 21.9 = 12.6 GW | `two_counts` |
+| Gas and coal | night (50.2 - 15.2) / 48.6 = 72%; all hours (33.2 - 21.9) / 47.8 = 24% | `night_growth_by_fuel` |
+| The fleet | 516.6 / 503.8 = +2.5%; opened 28.4 GW; at 3 a.m. 175.4 / 124.9 = +40% | `gas_fleet`, `gas_by_hour` |
+| Batteries | 156.4 GWh / 43.0 GW = 3.6 hours | `batteries` |
+| Nearly free hours | 351 in 2026 against 170, the mean of 2015 to 2020 | `texas_free_power` |
+| 2030 | 649 TWh / 8.76 = 74.1 GW; - 34.5 = 39.6; + 359.8 = 399 | its text |

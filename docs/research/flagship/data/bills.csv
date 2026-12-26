@@ -2,7 +2,7 @@
 # Electricity sold in the lower 48 as the average of each year's hours, GW, by class of customer
 # Source: EIA, Electric Power Monthly, retail sales by state and sector (Form EIA-861M), ERW table eia_retail_sales_monthly (retrieved 20261223T151141Z)
 # Years run from 1 November to 31 October and are named by the year they end in; the United States less Alaska and Hawaii. Weather is not taken out; the wires' losses are not in it
-# Written 2026-12-25T22:40Z
+# Written 2026-12-26T00:02Z
 year_to_october,homes_gw,commercial_gw,industrial_gw,transport_gw,all_gw
 2012,155.7,150.3,112.1,0.8,419.0
 2013,156.9,151.2,111.9,0.9,420.8

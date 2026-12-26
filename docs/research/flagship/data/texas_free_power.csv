@@ -2,7 +2,7 @@
 # Hours with an ERCOT hub average price under USD 5 a MWh, real time, 1 January to 30 November of each year
 # Source: ERCOT, historical real-time load zone and hub prices (NP6-785-ER), ERW table ercot_all_hub_prices_history (retrieved 20260926T000958Z)
 # Night: the hours that start at midnight to 4 a.m., Central time. Day: the hours that start at 9 a.m. to 3 p.m.
-# Written 2026-12-25T23:33Z
+# Written 2026-12-26T00:02Z
 year,night_hours_under_5,night_hours_held,day_hours_under_5,day_hours_held,all_hours_under_5,all_hours_held
 2015,103,1670,0,2338,117,8016
 2016,186,1675,5,2345,254,8040

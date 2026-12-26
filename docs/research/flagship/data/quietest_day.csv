@@ -1,0 +1,15 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# The quietest whole day of each year, 1 January to 30 November, as EIA adds up the lower 48 and as this folder does, average GW from midnight to midnight, Eastern time
+# Source: Form EIA-930, daily demand, EIA's own sum of the lower 48 (US48), ERW table eia930_daily_demand (retrieved 20261225T161251Z); hourly demand of every balancing authority, ERW table eia930_ba_demand_hourly (retrieved 20261225T193748Z)
+# Our 2019 has California put right from January to May, so it stands above EIA's. EIA's 2026 is low on 8 March, a day on which Dominion's demand is blank
+# eia_less_ours_as_published_median_gw leaves California as EIA has it on both sides. In 2026 EIA's line lacks the hours that SPP's western area and Black Hills, both new, did not file, and ours fills them
+# quietest_hour_gw is copied from quietest_hour_of_the_year.csv
+# Written 2026-12-25T23:59Z
+year,eia_quietest_day_gw,eia_day,our_quietest_day_gw,our_day,easter_sunday,quietest_hour_gw,eia_ten_quietest_days_gw,our_ten_quietest_days_gw,eia_average_gw,our_average_gw,eia_less_ours_as_published_median_gw,days
+2019,356.2,2019-04-21,357.1,2019-04-21,2019-04-21,316.6,373.4,374.8,460.0,460.9,-0.15,334
+2021,362.9,2021-04-04,363.1,2021-04-04,2021-04-04,321.0,371.9,373.1,459.6,459.8,0.0,334
+2022,381.5,2022-10-30,381.5,2022-10-30,2022-04-17,331.0,388.1,388.1,472.4,472.4,0.0,334
+2023,376.4,2023-04-09,376.4,2023-04-09,2023-04-09,335.6,386.7,386.8,466.8,466.9,0.0,334
+2024,382.9,2024-03-31,382.9,2024-03-31,2024-03-31,339.3,390.3,391.2,478.1,478.3,-0.01,335
+2025,402.8,2025-04-20,402.8,2025-04-20,2025-04-20,350.9,406.4,407.0,490.3,490.4,0.0,334
+2026,401.9,2026-03-08,405.7,2026-04-19,2026-04-05,359.8,410.6,414.1,505.3,506.4,-0.78,331

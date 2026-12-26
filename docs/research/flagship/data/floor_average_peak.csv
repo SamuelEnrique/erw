@@ -3,7 +3,7 @@
 # Source: Form EIA-930 hourly demand by region, ERW table eia930_region_hourly (retrieved 20261225T193748Z)
 # California is read from June to November in every year, because EIA's file understates its demand in early 2019, and its hours of November 2023 to December 2025 are set one hour back (ERW table known_data_faults)
 # 2020 is left out: the Northwest's file is broken that year
-# Written 2026-12-25T23:32Z
+# Written 2026-12-26T00:00Z
 year,night_floor_gw,average_hour_gw,ten_highest_days_gw,highest_hour_gw
 2019,320.5,463.2,733.5,762.8
 2021,323.3,462.7,744.8,763.6

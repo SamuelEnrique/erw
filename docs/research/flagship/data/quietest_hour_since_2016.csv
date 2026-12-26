@@ -2,7 +2,8 @@
 # The quietest hour, and the mean of the hundred quietest, of the 43 balancing authorities that hold every year since 2016, 1 January to 30 November, GW
 # Source: Form EIA-930 hourly demand, ERW tables eia930_ba_demand_hourly (retrieved 20261225T193748Z) and eia930_all_history (retrieved 20261127T103143Z)
 # Authorities: aeci ava azps banc bpat chpd ciso cple cplw dopd duk epe erco fmpp fpc fpl gcpd hst iid ipco isne jea ldwp lgee miso nevp nwmt nyis pace pacw pge pjm pnm psco sceg scl soco tal tec tidc tpwr tva walc
-# Written 2026-12-25T23:39Z
+# Their part of the lower 48's demand in 2026: 90 percent
+# Written 2026-12-25T23:59Z
 year,quietest_hour_gw,hundred_quietest_gw
 2016,278.5,289.4
 2017,282.2,295.1

@@ -3,7 +3,7 @@
 # Source: Form EIA-930 hourly net generation by region and fuel, ERW table eia930_region_fuel_hourly (retrieved 20261225T194044Z)
 # California: California ISO, supply by fuel source, ERW tables caiso_fuel_supply_history and caiso_fuel_supply (retrieved 20261225T152627Z)
 # Years run from 1 December to 30 November; hours are each region's own clock hours, named by their start
-# Written 2026-12-25T23:34Z
+# Written 2026-12-26T00:02Z
 hour,gas_2021_gw,gas_2026_gw,gas_and_other_2021_gw,gas_and_other_2026_gw
 0,134.4,187.5,143.6,195.8
 1,128.6,181.0,137.7,189.1

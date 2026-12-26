@@ -29,7 +29,7 @@ Tables are the ERW's, newest date in brackets. All are public.
 
 - Number: of every 100 promised over four years, 14 came for 2007 to 2016 and 184 for 2020 to 2022. Ranges 13 to 24, and 111 to 394.
 - Tables: `ferc714_planning_area_forecasts` (filings of report years 2006 to 2025), `eia_retail_sales_monthly` (October 2026), `eia930_ba_demand_hourly` (25 December 2026), `noaa_grid_weather_hourly`, `frb_utility_output_monthly` (September 2026).
-- Why nobody has shown it: that forecasts ran high before 2016 is known. Not found: one rule for all twenty years, the turn after 2019, and the newest promise set against the record.
+- Why nobody has shown it: that forecasts ran high before 2016 is known. Not found: one rule for all twenty years, the turn after 2019, and the newest promise set against the record. (Put right after the hostile helper's search: the turn is partly in print. Grid Strategies graded the filings of 2022 in November 2025. See `verdicts.md`.)
 
 ## 4. Who carried the night (helper 4)
 

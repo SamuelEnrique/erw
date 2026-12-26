@@ -2,7 +2,7 @@
 # Small-scale solar generation of the lower 48, years to October
 # Source: EIA's estimate by state and month, ERW table eia_state_generation_monthly (retrieved 20261223T151141Z)
 # The United States less Alaska and Hawaii. The grid's hourly demand does not include it
-# Written 2026-12-25T23:08Z
+# Written 2026-12-26T00:02Z
 year_to_october,twh,average_gw
 2019,33.3,3.8
 2020,39.4,4.5

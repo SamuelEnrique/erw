@@ -1,7 +1,7 @@
 # Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
 # The hundred quietest hours of the lower 48, 1 January to 30 November of each year
 # Source and rules: as quietest_hour_of_the_year.csv
-# Written 2026-12-25T23:35Z
+# Written 2026-12-25T23:59Z
 year,hour_starting_utc,gw
 2019,2019-04-22T07:00Z,316.6
 2019,2019-04-22T08:00Z,318.5

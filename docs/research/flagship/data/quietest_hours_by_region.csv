@@ -3,7 +3,7 @@
 # Source: Form EIA-930 hourly demand, ERW tables eia930_ba_demand_hourly (retrieved 20261225T193748Z) and eia930_subba_demand_hourly with its yearly parts (retrieved 20261225T201655Z)
 # Mean of the hundred hours of 1 January to 30 November in which the lower 48 as a whole drew least; every place is read in the same hours
 # EIA's regions, its Mid-Atlantic region (PJM) in three parts. The Southeast and Florida are given together: about a gigawatt of customers moved from the one's meter to the other's in July 2022
-# Written 2026-12-25T23:44Z
+# Written 2026-12-26T00:00Z
 region,2019,2021,2022,2023,2024,2025,2026,change_2019_to_2026,change_pct
 Texas,29924,32708,35888,36990,39827,42074,43840,13915,46.5
 Dominion's zone of PJM,7804,8709,9628,10034,10705,11583,12688,4885,62.6

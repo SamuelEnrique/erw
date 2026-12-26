@@ -38,6 +38,9 @@ if __name__ == "__main__":
     g = put_right(raw)
     x, published = c.country(g), c.country(raw)
     print("authorities", g["ba"].n_unique(), "last hour", x["ts_utc"].max())
+    d = x.filter((pl.col("y") == 2026) & (pl.col("m") == 12) & (pl.col("share") >= 0.9))
+    december = "December 2026, %d hours to %sZ in which nine tenths of the load is read: the lowest, with every gap at its least, is %.1f GW" % (d.height, d["ts_utc"].max().strftime("%Y-%m-%d %H:%M"), d["low"].min() / 1000)
+    print(december)
     n = lambda q, k, line=LINE: q.filter(pl.col(k) < line * 1000).height
     rows, hundred = [], {}
     for y in YEARS:
@@ -51,7 +54,7 @@ if __name__ == "__main__":
                                           "Source: Form EIA-930, hourly demand of every balancing authority, ERW table %s (retrieved %s)" % (c.A, c.retrieved(c.A)),
                                           "All authorities added in the same hour; when_utc is the hour's start. An authority with no reading is put in at its own mean for the hour of the day and month",
                                           "quietest_at_least puts it in at its lowest reading of the year; at_least at its highest, at_most at its lowest. California, January to May 2019, raised to its operator's own level",
-                                          "2020 is left out: Puget Sound Energy is blank nearly all year"],
+                                          "2020 is left out: Puget Sound Energy is blank nearly all year", december],
             ["year", "quietest_hour_gw", "when_utc", "quietest_at_least_gw", "hundred_quietest_gw", "hours_under_359", "hours_under_359_at_least", "hours_under_359_at_most", "average_hour_gw", "highest_hour_gw", "hours_with_every_authority_read",
              "average_share_of_load_read_pct"], rows)
     a, b = rows[0], rows[-1]
@@ -61,8 +64,6 @@ if __name__ == "__main__":
     print("2019 as EIA publishes it: quietest %.1f GW, hundred quietest %.1f, hours under %d: %d (%d to %d)" % (p["mw"].min() / 1000, p.sort("mw").head(100)["mw"].mean() / 1000, LINE, n(p, "mw"), n(p, "high"), n(p, "low")))
     for line in (355, 357, 358, 360, 361, 365):
         print("under %d GW: 2019 %d hours (at least %d), 2026 %d (at most %d)" % (line, n(year(x, 2019), "mw", line), n(year(x, 2019), "high", line), n(year(x, 2026), "mw", line), n(year(x, 2026), "low", line)))
-    d = x.filter((pl.col("y") == 2026) & (pl.col("m") == 12) & (pl.col("share") >= 0.9))
-    print("December 2026, hours with nine tenths of the load read: %d, the last %s; lowest, gaps at their least, %.1f GW" % (d.height, d["ts_utc"].max(), d["low"].min() / 1000))
     central = pl.col("ts_utc").dt.replace_time_zone("UTC").dt.convert_time_zone("America/Chicago").dt.hour()
     for y in (2019, 2026):
         q = hundred[y]

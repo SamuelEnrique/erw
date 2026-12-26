@@ -1,7 +1,7 @@
 # Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
 # The same count under other prices and at ERCOT's four hubs: night and day hours of 1 January to 30 November
 # Source: ERCOT, historical real-time load zone and hub prices (NP6-785-ER), ERW table ercot_all_hub_prices_history (retrieved 20260926T000958Z)
-# Written 2026-12-25T23:33Z
+# Written 2026-12-26T00:02Z
 rule,night_2015,night_2016,night_2017,night_2018,night_2019,night_2020,night_2021,night_2022,night_2023,night_2024,night_2025,night_2026,day_2015,day_2016,day_2017,day_2018,day_2019,day_2020,day_2021,day_2022,day_2023,day_2024,day_2025,day_2026
 under 0,40,91,42,31,42,64,104,60,70,51,7,0,0,0,0,2,0,0,23,7,45,96,151,140
 under 5,103,186,102,90,123,172,164,91,126,130,17,4,0,5,0,4,2,5,51,39,113,301,247,290

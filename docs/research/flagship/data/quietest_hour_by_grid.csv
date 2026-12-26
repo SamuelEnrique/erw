@@ -2,7 +2,7 @@
 # The quietest hour of the year, one grid at a time, 1 January to 30 November, GW, and the hours of 2019 that were under 2026's quietest
 # Source: Form EIA-930 hourly demand, ERW tables eia930_ba_demand_hourly (retrieved 20261225T193748Z) and eia930_subba_demand_hourly with its yearly parts (retrieved 20261225T201655Z)
 # Each place at its own one moment, by the rules of quietest_hour_of_the_year.csv; for the two zones, hours with no reading are not counted (all of 8 March 2026 is blank)
-# Written 2026-12-25T23:38Z
+# Written 2026-12-25T23:59Z
 place,quietest_2019_gw,when_2019_utc,quietest_2026_gw,when_2026_utc,rise_gw,rise_pct,hours_of_2019_under_2026s_quietest,at_least,hours_of_2019_counted,hours_of_2026_counted,average_hour_2019_gw,quietest_2019,quietest_2021,quietest_2022,quietest_2023,quietest_2024,quietest_2025,quietest_2026
 "The lower 48, all three",316.6,2019-04-22 07:00,359.8,2026-04-19 09:00,43.2,13.6,454,404,8016,8016,460.9,316.6,321.0,331.0,335.6,339.3,350.9,359.8
 The Eastern grid,224.0,2019-04-22 07:00,249.1,2026-04-12 08:00,25.1,11.2,289,251,8016,8016,334.1,224.0,223.1,229.7,231.5,236.4,240.4,249.1

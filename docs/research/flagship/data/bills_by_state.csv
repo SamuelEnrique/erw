@@ -2,7 +2,7 @@
 # Electricity sold to all customers, average GW, years to October 2019 and October 2026
 # Source: EIA, retail sales by state (Form EIA-861M), ERW table eia_retail_sales_monthly (retrieved 20261223T151141Z)
 # still: the states of the grids whose night floor barely rose; beside it: Georgia, Virginia, Ohio and Texas, for comparison
-# Written 2026-12-25T23:03Z
+# Written 2026-12-26T00:02Z
 state,group,sold_2019_gw,sold_2026_gw,change_pct
 NY,still,16.7,16.3,-2.4
 CT,still,3.18,3.18,0.1

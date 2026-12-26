@@ -2,8 +2,9 @@
 # Demand of the lower 48 by hour of the day on the quietest weekdays, 2019 and 2026, GW
 # Source: Form EIA-930 hourly demand by region, ERW table eia930_region_hourly (retrieved 20261225T193748Z)
 # The quietest tenth of each region's weekdays of 1 January to 30 November by the day's mean, thirteen regions added by their own clock hour; an hour is named by its start
+# Of those weekdays, 91 percent in 2019 and 86 percent in 2026 fell in March to May or September to November
 # California is read from June to November in every year, because EIA's file understates its demand in early 2019, and its hours of November 2023 to December 2025 are set one hour back (ERW table known_data_faults)
-# Written 2026-12-25T23:28Z
+# Written 2026-12-26T00:00Z
 hour,demand_2019_gw,demand_2026_gw,added_gw
 0,342.6,385.5,43.0
 1,333.1,376.2,43.1

@@ -44,10 +44,13 @@ if __name__ == "__main__":
         held = d.filter(pl.col("y") == y).select("ba", "held").unique().sort("held")
         print(y, "weekdays held, least:", held.row(0), "most:", held.row(-1))
     p = profile(d, 0.10).with_columns(added=pl.col("2026") - pl.col("2019"))
+    quiet = d.filter(pl.col("rank") <= pl.col("held") * 0.10).select("ba", "y", "date", "m").unique()
+    season = {y: round(100 * quiet.filter((pl.col("y") == y) & pl.col("m").is_in([3, 4, 5, 9, 10, 11])).height / quiet.filter(pl.col("y") == y).height) for y in YEARS}
     rows = [[r["h"], round(r["2019"], 1), round(r["2026"], 1), round(r["added"], 1)] for r in p.iter_rows(named=True)]
     c.write("shape_of_growth", ["Demand of the lower 48 by hour of the day on the quietest weekdays, 2019 and 2026, GW",
                                 "Source: Form EIA-930 hourly demand by region, ERW table %s (retrieved %s)" % (T, c.retrieved(T)),
-                                "The quietest tenth of each region's weekdays of 1 January to 30 November by the day's mean, thirteen regions added by their own clock hour; an hour is named by its start", c.CALIFORNIA],
+                                "The quietest tenth of each region's weekdays of 1 January to 30 November by the day's mean, thirteen regions added by their own clock hour; an hour is named by its start",
+                                "Of those weekdays, %d percent in 2019 and %d percent in 2026 fell in March to May or September to November" % (season[2019], season[2026]), c.CALIFORNIA],
             ["hour", "demand_2019_gw", "demand_2026_gw", "added_gw"], rows)
     for r in rows:
         print("%02d  %6.1f %6.1f %+6.1f" % tuple(r))

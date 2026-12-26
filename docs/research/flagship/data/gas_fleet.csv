@@ -2,13 +2,13 @@
 # Gas-fired power plants of the lower 48 each November, and what they made at 3 a.m. on average over the year to November
 # Source: EIA, Form EIA-860M, ERW tables eia860m_operating_generators (retrieved 20261225T154212Z) and eia860m_retired_generators_all and eia860m_retired_generators; the hour from gas_by_hour.csv
 # Net summer capacity. The years run from December to November. 54 units on the operating list and 28 on the retired list state none and count as zero
-# Written 2026-12-25T23:12Z
+# Written 2026-12-26T00:02Z
 november,units,fleet_gw,opened_in_the_year_gw,shut_in_the_year_gw,made_at_3am_gw
 2019,6259,496.3,10.1,4.7,
 2020,6351,500.5,7.9,3.7,
-2021,6537,503.8,5.0,1.7,125.0
+2021,6537,503.8,5.0,1.7,124.9
 2022,6607,509.4,7.9,2.2,
 2023,6641,512.3,8.0,5.1,
 2024,6664,509.8,2.5,5.0,
 2025,6692,512.1,3.7,1.4,
-2026,6774,516.6,6.3,1.8,175.5
+2026,6774,516.6,6.3,1.8,175.4

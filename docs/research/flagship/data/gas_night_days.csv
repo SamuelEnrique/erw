@@ -4,7 +4,7 @@
 # California: California ISO, supply by fuel source, ERW tables caiso_fuel_supply_history and caiso_fuel_supply (retrieved 20261225T152627Z)
 # Years run from 1 December to 30 November; hours are each region's own clock hours, named by their start
 # A day counts when at least 11 of 13 regions hold every hour of both windows; the same regions stand on both sides
-# Written 2026-12-25T23:34Z
+# Written 2026-12-26T00:02Z
 year_to_november,days_night_above_midday,days_night_5_percent_above,days_held,night_average_gw,midday_average_gw
 2019,4,0,347,111.4,158.4
 2020,12,3,361,119.9,168.5

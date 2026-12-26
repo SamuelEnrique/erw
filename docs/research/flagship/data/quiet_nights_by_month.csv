@@ -2,7 +2,7 @@
 # In which months the quietest tenth of nights fall: region-nights, twelve regions (California is read from June and left out here)
 # Source: Form EIA-930 hourly demand by region, ERW table eia930_region_hourly (retrieved 20261225T193748Z)
 # California is read from June to November in every year, because EIA's file understates its demand in early 2019, and its hours of November 2023 to December 2025 are set one hour back (ERW table known_data_faults)
-# Written 2026-12-25T23:32Z
+# Written 2026-12-26T00:00Z
 year,1,2,3,4,5,6,7,8,9,10,11
 2019,8,16,49,112,90,13,0,0,6,90,11
 2020,8,10,44,121,125,9,0,0,20,37,22

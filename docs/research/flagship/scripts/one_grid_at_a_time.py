@@ -74,9 +74,10 @@ if __name__ == "__main__":
     n, y = since_2016()
     s = y.group_by("y").agg(mw=pl.col("mw").min(), hundred=pl.col("mw").sort().head(100).mean(), read=pl.col("read").mean()).sort("y")
     share = c.country(om.put_right(c.members())).filter((pl.col("y") == 2026) & (pl.col("m") <= 11))["mw"].mean()
-    print("authorities whole since 2016: %d (%s); their part of the lower 48 in 2026: %.0f percent" % (len(n), " ".join(sorted(n)), 100 * y.filter(pl.col("y") == 2026)["mw"].mean() / share))
+    part = "Their part of the lower 48's demand in 2026: %.0f percent" % (100 * y.filter(pl.col("y") == 2026)["mw"].mean() / share)
+    print("authorities whole since 2016: %d (%s)" % (len(n), " ".join(sorted(n))), part)
     rows = [[r["y"], round(r["mw"] / 1000, 1), round(r["hundred"] / 1000, 1)] for r in s.iter_rows(named=True)]
     for r in rows:
         print(r)
     c.write("quietest_hour_since_2016", ["The quietest hour, and the mean of the hundred quietest, of the %d balancing authorities that hold every year since 2016, 1 January to 30 November, GW" % len(n),
-                                         "Source: Form EIA-930 hourly demand, ERW tables %s (retrieved %s) and %s (retrieved %s)" % (c.A, c.retrieved(c.A), OLD, c.retrieved(OLD)), "Authorities: " + " ".join(sorted(n))], ["year", "quietest_hour_gw", "hundred_quietest_gw"], rows)
+                                         "Source: Form EIA-930 hourly demand, ERW tables %s (retrieved %s) and %s (retrieved %s)" % (c.A, c.retrieved(c.A), OLD, c.retrieved(OLD)), "Authorities: " + " ".join(sorted(n)), part], ["year", "quietest_hour_gw", "hundred_quietest_gw"], rows)

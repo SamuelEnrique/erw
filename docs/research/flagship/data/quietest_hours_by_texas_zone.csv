@@ -3,7 +3,7 @@
 # Source: ERCOT, Hourly Load Data Archives, ERW table ercot_zone_load_hourly (retrieved 20261212T160552Z)
 # Mean of the hundred hours of 1 January to 30 November in which the lower 48 as a whole drew least; every place is read in the same hours
 # Lubbock joined the North zone from the neighboring grid in 2021 and 2023
-# Written 2026-12-25T23:44Z
+# Written 2026-12-26T00:00Z
 zone,name,2019,2021,2022,2023,2024,2025,2026,change_2019_to_2026
 system,All of ERCOT,29877,32646,35728,36678,39519,42015,43772,13894
 FWEST,Far West (Permian Basin),3056,3744,4634,5412,6215,7036,7329,4273

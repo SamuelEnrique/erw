@@ -2,7 +2,7 @@
 # What each of PJM's twenty zones drew in the country's hundred quietest hours, MW
 # Source: Form EIA-930 hourly demand, ERW tables eia930_ba_demand_hourly (retrieved 20261225T193748Z) and eia930_subba_demand_hourly with its yearly parts (retrieved 20261225T201655Z)
 # Mean of the hundred hours of 1 January to 30 November in which the lower 48 as a whole drew least; every place is read in the same hours
-# Written 2026-12-25T23:44Z
+# Written 2026-12-26T00:00Z
 zone,name,2019,2021,2022,2023,2024,2025,2026,change_2019_to_2026
 DOM,Dominion,7804,8709,9628,10034,10705,11583,12688,4885
 AEP,AEP,10721,10659,10898,10847,11430,11854,13564,2843
