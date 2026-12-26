@@ -463,6 +463,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 02:50 Gate 84 started on `68e55892cc` (the take's records, the three mends, the review); its suite passed at 03:01 (15,627 tests, 683 skipped).
 - **Landing 84's first gate (03:13 UTC) found one fault:** `site/data/siting/headroom.json`, which no schedule built, still held August's capacity of each grid while the live set held November's. `siting_page.py --peak-capacity` levels that one key and the night now runs it. The second gate (`d4f4538e28`, 03:21 to 03:48 UTC) passed every step.
 - **Landing 84** merged 04:08 and live 04:11 UTC (`b718b4ed10`). The deployment before it, of the night's page files (`f9ea0b2c8d`), had run 46 minutes on Vercel and failed at 02:51; its log cannot be read from this machine. The same files are live with landing 84.
+- The data machine's folder is level with main since 04:12 UTC, with the mended refresh step in it for the night of 26 December. The freshness gate there names six tables: the five of Energy-Charts and Texas's December file.
 
 ### Session 30103: the 21 written findings whose figures move with the refreshed tables
 
