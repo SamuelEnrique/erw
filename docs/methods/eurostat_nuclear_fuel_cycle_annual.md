@@ -1,4 +1,4 @@
-# Europe's nuclear fuel cycle facilities and nuclear heat, 2009 to 2024 (Eurostat's nrg_inf_nuc)
+# Europe's nuclear fuel cycle facilities and nuclear heat, from 2009 (Eurostat's nrg_inf_nuc)
 
 Energy Research Warehouse (ERW), method note written in session 2815 (chain 143) for a table first written on 26 October 2026 (session 2812).
 

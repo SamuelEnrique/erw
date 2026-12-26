@@ -1,4 +1,4 @@
-# Suriname's electricity a year: EBS's demand, generation and capacity, Staatsolie's generation (ABS's Environment Statistics 2024)
+# Suriname's electricity a year: EBS's demand, generation and capacity, Staatsolie's generation (ABS's Environment Statistics)
 
 Energy Research Warehouse (ERW), method note written in session 2569 (chain 126) for a table first written on 25 October 2026 (session 2563).
 

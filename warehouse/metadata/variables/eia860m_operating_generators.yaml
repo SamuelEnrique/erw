@@ -505,6 +505,18 @@ columns:
   missing_meaning: No planned retirement reported
   source_name: Planned Retirement Year and Month
   documented_by: connector eia860.py; method eia860m_operating_generators.md
+- name: planned_retirement_year
+  label: The year EIA reports the generator is planned to retire, also where it prints no month
+  unit: none
+  type: integer
+  values:
+    distinct: 36
+    lowest: 2026
+    highest: 2072
+  missing_cells: 28406
+  missing_meaning: No planned retirement reported
+  source_name: Planned Retirement Year
+  documented_by: connector eia860.py; method eia860m_operating_generators.md
 - name: energy_capacity_mwh
   label: 'EIA''s nameplate energy capacity: the energy a storage unit holds'
   unit: MWh

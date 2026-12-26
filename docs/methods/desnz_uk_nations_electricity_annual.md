@@ -1,4 +1,4 @@
-# Electricity generation by fuel and the supply balance for each UK nation, 2004 to 2025 (DESNZ)
+# Electricity generation by fuel and the supply balance for each UK nation, from 2004 (DESNZ)
 
 Energy Research Warehouse (ERW), method note written in session 2681 (chain 134) for a table first written on 25 October 2026 (session 2678).
 

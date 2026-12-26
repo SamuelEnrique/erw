@@ -10,7 +10,7 @@ Lawrence Berkeley National Laboratory (Berkeley Lab), Tracking the Sun, public d
 
 ## Vintage and revision
 
-Since session 30103 (25 December 2026) a run asks the data lake for its folders and reads the newest edition there; it was still the 2024 one. LBNL's 2026 update (August 2026, systems to the end of 2025) is not in the lake: its user guide gives one CSV behind a short link, not read.
+Since session 30103 (25 December 2026) a run asks the data lake for its folders and reads the newest edition there; it was still the 2024 one. LBNL's 2026 update (August 2026, systems to the end of 2025) is not in the lake: its user guide gives one CSV behind a short link, which leads to a file on Google Drive. Google's robots files let a machine open the file's page and bar it from both download addresses (read on 26 December 2026), so the ERW does not fetch it: a person may.
 
 The 2024 edition, its files last modified 28 February 2025 (17:44:25 to 17:44:41 UTC). Session 2015 fetched eight states' files and session 2020 the other nineteen (`--fetch-only --states`), retrieved 23 October 2026 18:22:00 to 18:50:50 UTC; run `20261023T185321Z` wrote the table from the saved files (`--offline`).
 

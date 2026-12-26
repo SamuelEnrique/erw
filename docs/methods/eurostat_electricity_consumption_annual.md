@@ -1,4 +1,4 @@
-# European electricity consumption by sector, the energy sector's use and losses, 1990 to 2025 (Eurostat's nrg_cb_e)
+# European electricity consumption by sector, the energy sector's use and losses, from 1990 (Eurostat's nrg_cb_e)
 
 Energy Research Warehouse (ERW), method note written in session 2759 (chain 139) for a table first written on 25 October 2026 (session 2757).
 

@@ -1,4 +1,4 @@
-# The UK's electricity storage a year, 1996 to 2025 (DESNZ's DUKES 5.16)
+# The UK's electricity storage a year, from 1996 (DESNZ's DUKES 5.16)
 
 Energy Research Warehouse (ERW), method note written in session 2717 (chain 136) for a table first written on 25 October 2026 (session 2720).
 

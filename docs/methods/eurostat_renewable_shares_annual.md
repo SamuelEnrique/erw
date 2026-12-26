@@ -1,4 +1,4 @@
-# European renewable energy shares, overall and in electricity, heating and cooling and transport, 2004 to 2025 (Eurostat's nrg_ind_ren)
+# European renewable energy shares, overall and in electricity, heating and cooling and transport, from 2004 (Eurostat's nrg_ind_ren)
 
 Energy Research Warehouse (ERW), method note written in session 2759 (chain 139) for a table first written on 25 October 2026 (session 2762).
 

@@ -1,4 +1,4 @@
-# Fuel and electricity used by public transit, an agency, mode and type of service, a report year, 2022 to 2025 (the FTA's National Transit Database, Fuel and Energy)
+# Fuel and electricity used by public transit, an agency, mode and type of service, a report year, from 2022 (the FTA's National Transit Database, Fuel and Energy)
 
 Energy Research Warehouse (ERW), method note written in session 2185 (chain 097) for a table first written on 24 October 2026 (session 2182).
 
