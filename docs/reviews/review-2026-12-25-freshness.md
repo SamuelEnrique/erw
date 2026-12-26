@@ -1,6 +1,6 @@
 # Is every public table level with its publisher?: review for Samuel, 25 December 2026
 
-**193 of our 566 public tables were behind their publishers, and for 188 of them the reason is the same: a session built the table once, mostly in October, and nothing asked its publisher again.** Only five had a broken feed. @@AFTER@@
+**193 of our 566 public tables were behind their publishers, and for 188 of them the reason is the same: a session built the table once, mostly in October, and nothing asked its publisher again.** Only five had a broken feed. **On 26 December 182 of them are level.** Nine are stopped by a rule, one series has ended, and Texas's December file is still to come.
 
 The tables behind the labs test's five questions are among them: state gas production, state crude production and power plants' fuel stocks stopped at July 2026, and Lakes Mead and Powell at 22 October.
 
@@ -41,15 +41,15 @@ Another 50 tables are held for a license and were not judged. Six helpers read t
 - **EIA stopped four of its data interfaces** while its reports went on. Three tables now read the reports. The fourth, dry gas reserves, stays at 2021: the report gives 2024 alone, so there is no year in both to prove the two agree.
 - **EIA renamed a heading** in its fuel receipts, and one field was landing in a second column.
 
-40 connectors and derived scripts are mended, with 146 new tests.
+41 connectors and derived scripts are mended, with 149 new tests. The refresh brought 181 newer tables, about a million rows more than before.
 
 ## What keeps it from happening again
 
 - **A list of every publisher's rhythm:** `warehouse/metadata/rhythms.csv`, one line a table, with who asks and when the publisher was last read.
-- **A nightly step** on the data machine asks for whatever is due, for an hour at most, the furthest behind first. A new copy replaces the held one only if it is no thinner, no shorter and passes the validator.
+- **A nightly step** on the data machine asks for whatever is due, for an hour at most, the furthest behind first. A new copy replaces the held one only if it is no thinner, no shorter and passes the validator. The first take showed one fault in the step itself: it called a night without a table of the live set a failure. That is mended.
 - **The health gate fails when a table is behind by more than its rhythm allows:** 4 days for a daily table, 7 for a weekly one, 31 for a monthly one, 45 for the rest. A closed gate stops no page and no run. It tells the next session to mend before it builds.
 
-On 25 December, before anything was taken, the gate named 105 tables. Left alone, it would have named 209 on 4 January. @@GATE@@
+On 25 December, before anything was taken, the gate named 105 tables. Left alone, it would have named 209 on 4 January. After the refresh of 26 December it names six.
 
 **One allowance is a judgment.** California's queue file is rewritten daily and we ask on Mondays, so I let it stand a week.
 

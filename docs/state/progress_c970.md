@@ -452,6 +452,15 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 00:08 Session 30104, while the gate ran: rows C1003-131 to 133, the first days of 2027 (`d54dd52e57`, 16 tests; the old code fails them). 00:10 row C1003-12, the sync (`e65e48ba42`, 5 tests): read
   against Redivis without writing, the new rule moves seven tables that had stood still here and leaves the 21 that only this machine writes.
 
+- 01:09 Landing 83 is live, 0 differences on the 29 pages. 02:05 The nightly run pushed at its first try (15,624 tests on its clean copy); no step of it failed.
+- 02:07 to 02:43 **The take**, each part under the data lock: eight held tables whose last rows were never archived went to the archive first; then the 171 staged tables, Belgium's by hand (its reader left the
+  refresh list after it was staged) and nine derived ones. 181 tables, 1,006,589 rows more than held, none refused; each has the same row count in its file, the coverage and the archive. `spp_dam_cleared` stays
+  as it is until SPP's license question is answered. The live set took the few tables that are its own; no open page reads them.
+- Three faults the take showed, mended in landing 84: the refresh called a night with no table of the live set a failure (`26a06ad7f7`); `grid_peak_vs_capacity` was dated by the older of its two reads, so the
+  live set refused it; the codebook lacked `planned_retirement_year`, a column of session 30072.
+- `ercot_node_planned_generation` counts 39 percent more projects a node. The queue did not grow (1,758 rows in October, 1,747 now): since session 7022 its reader calls a signed agreement active, not completed.
+- The freshness gate named 110 tables before the take and names 6 after it: five of Energy-Charts and the Texas production dump. On 25 December 193 were behind; 182 of those are level now.
+
 ### Session 30103: the 21 written findings whose figures move with the refreshed tables
 
 Each finding's own reproduce script was run on the held table and on the staged one (`runs/c1005/findcheck.py`, 183 findings, 162 hold). The last column is the move as a share of the change the finding
