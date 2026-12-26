@@ -5,7 +5,7 @@ What every public table of the Energy Research Warehouse holds: what a row is, a
 ## The counts
 
 - Public tables with a metadata file: 616; documented in full (what a row is, and every column's label and unit): 616.
-- Columns: 10957; documented: 10957 (a shared column is documented once, below).
+- Columns: 10958; documented: 10958 (a shared column is documented once, below).
 - Variables of the series tables (values of `variable`): 7115; labelled: 7082.
 - Entries that read "not documented by the source": 1.
 - Column names that two or more tables label differently (names that may mean two things): 314.
