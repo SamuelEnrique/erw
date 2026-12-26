@@ -21,21 +21,21 @@ function near(d: number, q: [number, number][]) {
 }
 
 /** pct: each line as its change from one day, `zero` (its own first day where none is given), so that prices in different units stand on one scale. */
-export function Plot({ lines, f = "D", pct = false, band, label, zero, rest, ends = false, marks, pins, range }: { range?: [number, number]; pins?: [line: number, day: number, words: string][]; lines: Line[]; f?: string; pct?: boolean; band?: [number, number]; label: string; zero?: number; rest?: number; ends?: boolean; marks?: number[] }) {
+export function Plot({ lines, f = "D", pct = false, band, label, zero, rest, ends = false, marks, pins }: { pins?: [line: number, day: number, words: string][]; lines: Line[]; f?: string; pct?: boolean; band?: [number, number]; label: string; zero?: number; rest?: number; ends?: boolean; marks?: number[] }) {
   const [on, setOn] = useState<number | null>(null);
   const p = useMemo(() => {
     const val = lines.map((l) => l.pts.map(([d, v]) => [d, pct ? 100 * (v / l.pts[zero === undefined ? 0 : near(zero, l.pts)][1] - 1) : v] as [number, number])), all = val.flat();
     let lo = Infinity, hi = -Infinity, x0 = Infinity, x1 = -Infinity;
     for (const [d, v] of all) { lo = Math.min(lo, v); hi = Math.max(hi, v); x0 = Math.min(x0, d); x1 = Math.max(x1, d); }
     if (hi === lo) { hi += 1; lo -= 1; }
-    const pad = (hi - lo) * 0.06; if (lo > 0 && lo < (hi - lo) * 0.6) lo = 0; else lo -= pad; hi += pad; if (range) [lo, hi] = range;
+    const pad = (hi - lo) * 0.06; if (lo > 0 && lo < (hi - lo) * 0.6) lo = 0; else lo -= pad; hi += pad;
     const X = (d: number) => (W * (d - x0)) / (x1 - x0 || 1), Y = (v: number) => (H * (hi - v)) / (hi - lo), span = x1 - x0, hole = ({ D: 12, W: 24, M: 62, Q: 130 } as Record<string, number>)[f];
     const path = val.map((q) => q.map(([d, v], i) => `${i && d - q[i - 1][0] <= hole ? "L" : "M"}${X(d).toFixed(1)},${Y(v).toFixed(1)}`).join(""));
     const y0 = at(x0).getUTCFullYear(), y1 = at(x1).getUTCFullYear(), ticks: [number, string][] = [];
     if (span > 1100) { const k = [1, 2, 5, 10].find((s) => (y1 - y0) / s <= 9)!; for (let y = Math.ceil((y0 + 0.01) / k) * k; y <= y1; y += k) ticks.push([Date.UTC(y, 0, 1) / DAY, String(y)]); }
     else { const k = span > 700 ? 4 : span > 250 ? 2 : 1; for (let m = at(x0).getUTCMonth() + 1; Date.UTC(y0, m, 1) / DAY <= x1; m += 1) { const d = Date.UTC(y0, m, 1) / DAY, mo = at(d).getUTCMonth(); if (mo % k === 0) ticks.push([d, mo === 0 ? String(at(d).getUTCFullYear()) : MON[mo]]); } }
     return { val, X, Y, x0, x1, path, ticks: ticks.filter(([d]) => X(d) > 18 && X(d) < W - 18), grid: steps(lo, hi).filter((v) => Y(v) > 6), zero: lo < 0 && hi > 0 };
-  }, [lines, pct, f, zero, range]);
+  }, [lines, pct, f, zero]);
   const base = lines[0].pts;
   const go = (e: PointerEvent<HTMLElement>) => { const b = e.currentTarget.getBoundingClientRect(); setOn(near(p.x0 + ((e.clientX - b.left) / b.width) * (p.x1 - p.x0), base)); };
   const keys = (e: KeyboardEvent) => { const s = ({ ArrowRight: 1, ArrowLeft: -1, PageUp: 20, PageDown: -20 } as Record<string, number>)[e.key]; if (s) { e.preventDefault(); setOn(Math.max(0, Math.min(base.length - 1, (on ?? base.length) + s))); } };
@@ -57,7 +57,7 @@ export function Plot({ lines, f = "D", pct = false, band, label, zero, rest, end
         {p.grid.map((v, k) => <i key={v} style={{ top: `${p.Y(v) / 3}%` }}>{pct ? (v === 0 ? "0" : `${v > 0 ? "+" : "\u2212"}${Math.abs(v)}${k === p.grid.length - 1 ? "%" : ""}`) : say(v, lines[0].u).replace(/\.00$/, "")}</i>)}
         {(marks ? marks.map((x) => [x, words(x, "D").replace(/ \d{4}$/, "")] as [number, string]) : p.ticks).map(([x, w]) => <span key={x} style={{ left: `${p.X(x) / 10}%` }}>{w}</span>)}
         {on !== null && (pct || ends) && <em style={{ left: `${Math.max(8, Math.min(92, p.X(d) / 10))}%` }}>{words(d, f)}</em>}
-        {pins?.map(([k, x, w]) => { const j = near(x, lines[k].pts), q = p.val[k][j]; return <s key={w} style={{ left: `${p.X(q[0]) / 10}%`, top: `${p.Y(q[1]) / 3}%`, color: lines[k].fill }} />; })}
+        {pins?.map(([k, x, w]) => { const j = near(x, lines[k].pts), q = p.val[k][j]; return <s key={w} style={{ left: `${p.X(q[0]) / 10}%`, top: `${p.Y(q[1]) / 3}%`, color: lines[k].fill }}><q>{w}</q></s>; })}
         {tag.map((q) => <u key={q.l.name} style={{ left: `${p.X(d) / 10}%`, top: `${q.y / 3}%`, background: q.l.fill }} />)}
       </div>
       {(pct || ends) && <ul className="q-ends" aria-hidden="true">{room.map(({ q, y }) => <li key={q.l.name} style={{ top: `${y / 3}%`, color: q.l.fill }}><b>{q.l.name}</b><span>{say(q.v, q.l.u)}</span>{pct && <small>{pc(q.c)}</small>}</li>)}</ul>}

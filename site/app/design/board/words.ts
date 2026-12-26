@@ -14,7 +14,7 @@ export function when(t: string, f: string, built: string, short = false) {
 export const old = (r: { t: string; f: string }, built: string) => dayOf(built) - dayOf(r.t) > ({ D: 10, W: 24, M: 215, Q: 215 } as Record<string, number>)[r.f];
 const UNIT: Record<string, string> = { "USD/MWh": "a megawatt-hour", "USD/bbl": "a barrel", "USD/gal": "a gallon", "USD/MMBtu": "a million Btu", "USD/Mcf": "a thousand cubic feet", "USD/lb": "a pound", "USD/t": "a metric ton", "USD/short ton": "a short ton", "USD/t CO2e": "a metric ton of CO2", "USD/MW-hour": "a megawatt for an hour", percent: "a year", "MMBtu/MWh": "million Btu a megawatt-hour", Bcf: "billion cubic feet", MMcf: "billion cubic feet", MW: "megawatts", cents: "a kilowatt-hour" };
 export const unitOf = (r: { g: string; u: string }) => (r.g === "retailpower" ? "cents" : r.u);
-export const unitWords = (u: string) => UNIT[u] ?? u;
+export const unitWords = (u: string) => (UNIT[u] ?? u).replace(/^a /, "a\u00a0");
 /** A retail power price is written in cents a kilowatt-hour, as a bill is, and a flow of gas in billions of cubic feet: the same figure, its point moved. */
 export const scale = (u: string) => (u === "cents" ? 0.1 : u === "MMcf" ? 0.001 : 1);
 export function say(x: number, u: string) {

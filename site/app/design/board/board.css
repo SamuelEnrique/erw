@@ -107,3 +107,10 @@
 @media (max-width: 640px) { .b-pair { grid-template-columns: minmax(0, 1fr); --tall: 180px; } .b-pair .q-plot[data-pct] .q-pic { margin-right: 66px; margin-left: 42px; } .b-pair .q-ends { width: 58px; } .b-hubs .h-grid span { display: none; } }
 .b-flow > div { break-inside: avoid; margin-bottom: 32px; } .b-flow > div .f-src { margin-top: 8px; } .b-short { margin-top: 34px; } .b-pair .q-pic > span:first-of-type { transform: none; } .b-hubs + .f-src button[data-price] { color: var(--ink); }
 .front .b-hubs .h-phone { display: none; } @media (max-width: 900px) { .front .b-hubs .h-desk { display: none; } .front .b-hubs .h-phone { display: table-row; } } @media (max-width: 640px) { .b-hubs thead th { font-size: 12px; } .b-hubs thead th:first-child { font-size: 12px !important; } .b-week li small { hyphens: none; } }
+
+/* pass 6 */
+.b-trace { position: relative; } .b-trace svg { display: block; width: 100%; height: 100%; overflow: visible; } .b-trace i { position: absolute; left: 100%; width: 5px; height: 5px; margin: -2.500px 0 0 -2.500px; border-radius: 50%; background: var(--ink); } .q-pic q { position: absolute; left: 9px; top: 7px; font: 500 12px/1 var(--sans); white-space: nowrap; quotes: none; color: var(--ink); } .b-head .q-pic q { left: 50%; top: -17px; transform: translateX(-50%); } .b-head .q-pic s { background: currentColor; width: 5px; height: 5px; margin: -2.500px 0 0 -2.500px; }
+.b-hubs .h-two .c-real { padding-left: 34px; } .b-hubs .h-two th { max-width: none; } .b-hubs thead tr:not(.h-two) th:nth-child(8) { padding-left: 10px; } .b-hubs .c-year { white-space: nowrap; } .b-earn .h-in td { font-weight: 400; }
+@media (max-width: 900px) { .b-hubs .h-two { display: none; } .b-hubs .c-year, .b-hubs .c-then, .b-hubs .c-gap { display: none; } .b-hubs .c-mean { display: table-cell !important; } .b-hubs .h-grid td { display: table-cell; } }
+@media (max-width: 640px) { .b-pair .q-ends { width: 60px; } }
+.b-pair figure:last-child .q-pic q { left: auto; right: 10px; top: -8px; }

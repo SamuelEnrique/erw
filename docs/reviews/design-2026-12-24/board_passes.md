@@ -109,3 +109,22 @@ Mended:
 4. "8.6 times" is written so, not as "nearly nine"; metals carry their unit and month in columns; the short tables run in columns.
 
 Not changed: peak and off-peak at every hub. The warehouse works them out for three hubs only, and the page says so. The IMF's lithium row does not name its grade in our files, so none is claimed.
+
+## Pass 6
+
+Before: `stills/board_p5_1440.jpg`, `stills/board_p5_390.jpg`. After: `stills/board_p6_1440.jpg`, `stills/board_p6_390.jpg`.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | Texas's row shows $27.88 and $17.41 beside a difference of -$2.89 | No |
+| Trader | The 25 December column says "not yet" of grids that have cleared: the site is late, not the market | No |
+| Designer | Every section one mold; the page's own housekeeping written as prose | (not asked) |
+
+Mended:
+
+1. **Every hub's row subtracts.** The right half is one day, the last each grid has run: that day's own day-ahead, its real time and the difference. The trial now reads all nineteen rows, not only those whose days happened to match. The 25 December column is gone; the note gives the three prices held and says the page has only those.
+2. **One color for the subject and grey for what it is set against**, on every chart. The lead's two charts fill their frames, with the price each week began from marked. The oil section tells the fall from October's peak, which came within a tenth of April's, and marks both.
+3. **Small lines end in a dot**, and the page says each has a scale of its own. Battery and gas plant figures print the day of each column, and the note says Henry Hub is not the gas those plants burn. California's coal figure is out of the table. A gap is headed "Gap". Henry Hub and gas abroad share a table. The state map's headline carries its month and its classes are even.
+4. On the phone the week's mean is back in the hub table.
+
+Not changed: peak and off-peak at all hubs (the warehouse has three); reserves of October and last year's summer peaks stay, dated, and are for the review.
