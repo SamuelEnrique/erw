@@ -41,3 +41,5 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 **Three of Research's first six cards should not open as they stand.** Gas and the price: the headline's 52 percent is of the hours when gas did not pay (C1003-224). Batteries by grid: it compares 2026 with itself (C1003-226). Batteries and curtailment: the sign turns with the right solar held fixed (C1003-228).
 
 **Two more of Research's cards should not open as they stand.** Who rescues whom: no authority turned as the card says (C1003-232). The dearest hour by grid: California's moved later, not earlier (C1003-233).
+
+**Of the proposed findings 9 to 16, two should not go up as written.** 9: EIA's revision of 22 December puts America's energy of 2025 above 2000's (C1003-240). 12: Texas and California are not even, 33 percent against 44 (C1003-242).

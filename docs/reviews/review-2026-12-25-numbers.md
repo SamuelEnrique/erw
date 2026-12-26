@@ -46,7 +46,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **Two more of Research's cards should not open as they stand.** Who rescues whom: no authority turned as the card says (C1003-232). The dearest hour by grid: California's moved later, not earlier (C1003-233).
 
-**So far: 87 read. Right: 4. Right with a named mend: 62. Do not open: 21.**
+**Of the proposed findings 9 to 16, two should not go up as written.** 9: EIA's revision of 22 December puts America's energy of 2025 above 2000's (C1003-240). 12: Texas and California are not even, 33 percent against 44 (C1003-242).
+
+**So far: 95 read. Right: 5. Right with a named mend: 67. Do not open: 23.**
 
 ## One line a page
 
@@ -73,6 +75,8 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `Research card: batteries and curtailment` | **Do not open** | Its finding turns round with the right solar held fixed (C1003-228) |
 | `Research card: who rescues whom` | **Do not open** | Its count of authorities that turned is untrue (C1003-232) |
 | `Research card: the dearest hour, by grid` | **Do not open** | It gives the wrong direction for California (C1003-233) |
+| `Proposed finding 9: America uses no more energy than in 2000` | **Do not open** | Its headline is no longer true (C1003-240) |
+| `Proposed finding 12: Texas makes almost twice as much wind and solar power as California` | **Do not open** | The title stands and its second sentence does not (C1003-242) |
 | `/curtailment` | **Right with a named mend** | The California share is said to cover January to November and covers January to October (C1003-1); SPP's western area: a reason that is not true (C1003-2); Texas, "the last 88 days" are 88 of 97 (C1003-3) |
 | `/storage` | **Right with a named mend** | The owners tab is two inventories old, under the words "Operating MW today" (C1003-7); Early batteries: energy called unreported that EIA reports (C1003-8); "The last 24 hours": California's line holds 8 of them (C1003-9) |
 | `/board` | **Right with a named mend** | Texas power on the price board is a day behind, against the board's own week table (C1003-11); The data machine still holds the closed-day gas prices, and could bring them back (C1003-12); World Bank prices stop at September and are not marked old (C1003-13) |
@@ -135,10 +139,16 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `Research card: hours below zero in the west` | **Right with a named mend** | "Worst" and "most" pass over this year and SPP (C1003-235); An hour of exactly zero counts as below it (C1003-236) |
 | `Research card: siting, the battery's swing` | **Right with a named mend** | Cards that Research hides open by their address (C1003-237); One day is almost half of the widest node (C1003-238) |
 | `Research card: siting, flexible load (shut)` | **Right with a named mend** | Six hubs are of other months than the card says (C1003-239) |
+| `Proposed finding 11: nine tenths of new capacity` | **Right with a named mend** | A newer month is out, and "this year" turns in January (C1003-241) |
+| `Proposed finding 13: power bills after inflation` | **Right with a named mend** | The index is not EIA's own (C1003-243) |
+| `Proposed finding 14: more oil with fewer rigs` | **Right with a named mend** | And your answer to question 16 on the rig count comes first |
+| `Proposed finding 15: more oil sold than bought` | **Right with a named mend** | Propane and ethane make the whole of it (C1003-245) |
+| `Proposed finding 16: Britain and coal` | **Right with a named mend** | Britain makes none of its power from coal; it does buy some (C1003-246) |
 | `Research: U.S. private datacenter construction` | **Right** | Every figure worked again agrees |
 | `Research: sources of U.S. electricity` | **Right** | Every figure worked again agrees |
 | `Research: commercial electricity sales by state` | **Right** | Every figure worked again agrees |
 | `Research card: siting a gigawatt (shut)` | **Right** | Every figure worked again agrees |
+| `Proposed finding 10: more oil from Venezuela than from Saudi Arabia` | **Right** | Run it again after EIA's release of 31 December |
 
 ## For Samuel to rule
 
@@ -157,10 +167,12 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 12. **Hours that EIA filled later.** Its six-month files now hold four hours that the events leave blank. With them California's effect of 2020 goes from 11.47 to 9.92 percent and New England's of 2025 from 6.75 to 9.69. The pages say that nothing is filled: keep that, or take them?
 13. **Rates of utilities whose terms are strict** (`/learn/bill`). As written: PG&E bars programs that copy for use on a website; Edison's host refuses all robots; San Diego allows personal use and no republication without leave; Oncor and CenterPoint are in the license record as "needs written permission". Your ruling of session 140 calls tariff lines public filings and is on CenterPoint's record only. Does it cover all five? Without a yes, the page should wait.
 14. **San Diego's season** (C1003-189): by the letter of your ruling of 14 October the page would open on summer.
+15. **Battery cards at launch** (C1003-237): `/research` hides them by your ruling of 4 December, and their addresses would open with it on 4 January. Shut for the public too?
+16. **The rig count** (C1003-244): the count is Baker Hughes's, which EIA prints "with permission". Our record calls the table public, and it is in the live set, the Redivis lists and the package. Hold it as ICE's prices are held until its terms are read, or let it stand?
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (68)
+### A main figure or sentence is wrong (70)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -236,8 +248,8 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 - It says: Not shown on `/research`
 - Right: This card and the four on batteries have no line of their own in `release.ts`, so each address opens to every visitor on the day `/research` does. The other two siting cards have one and stay shut.
-- Cause: `site/lib/release.ts:124`. Read in the code, not tried.
-- Mend: A "review" line for each card that `cardShown` hides, if they are meant to stay shut.
+- Cause: `site/lib/release.ts:124`; `/research/card/[id]` tests only that the card exists, while `/research` asks `cardShown` (`researchhide.ts`), written for the ruling of 4 December that no battery page is named to a reviewer. Read in the code, not tried.
+- Mend: A "review" line for each card that `cardShown` hides, or the same test on the card's own page. **For Samuel:** question 15.
 
 **C1003-100. Gas in storage against "Normal" is not EIA's comparison** (`/supply`)
 
@@ -456,6 +468,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `peak_hour_grids.py:208` and `peak_hour_moved.py:122` take a middle hour across midnight; `analysisflow.ts:34` still says five grids.
 - Mend: "Past 22:00 in California", and a day from noon to noon.
 
+**C1003-240. America did use more energy in 2025 than in 2000** (`Proposed finding 9: America uses no more energy than in 2000`)
+
+- It says: No more energy than in 2000: 96.5 against 96.7 quadrillion Btu
+- Right: 96.87 against 96.69; 4.1 percent more with wind, sun and water at the fuel they save.
+- Cause: EIA's revision of 22 December; `docs/state/c980/findings/words.py:12`.
+- Mend: "About as much energy as in 2000", 96.9 and 96.7, and the way of counting named.
+
+**C1003-242. The two states are not even** (`Proposed finding 12: Texas makes almost twice as much wind and solar power as California`)
+
+- It says: As a share of its own power, the two are even
+- Right: California 43.6 percent and Texas 33.2 with rooftops, as in the first sentence and the chart. Even (34.1 and 32.6) only without them.
+- Cause: `share_pct` in `figures.py` leaves out small solar; `words.py:21`.
+- Mend: "Rooftops included, California makes more of its power so: 44 percent against 33".
+
 **C1003-87. California's growth in demand is batteries charging** (`/demand, as metered and with the weather taken out`)
 
 - It says: 2025 against 2019: +4.45 percent as metered, and +4.6 more than the temperature explains, a finding; 2024 and 2026 too
@@ -638,7 +664,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (87)
+### A statement is untrue (89)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -1011,6 +1037,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `site/app/queues/page.tsx` lines 32, 246, 271, 286, `site/lib/decisions.ts`, the method note; `tests/test_audit_queues_1.py` holds the wrong words.
 - Mend: Words only.
 
+**C1003-244. The rig count is Baker Hughes's, and the title names neither kind nor year** (`Proposed finding 14: more oil with fewer rigs`)
+
+- It says: 71 percent fewer rigs; public
+- Right: Oil rigs, in 2025. EIA's page says "used with permission", and its page on reuse says that such items may need the owner's leave. Our record calls the table public on EIA's sentence alone; ICE's prices, in the same case, are held.
+- Cause: `docs/licenses.md:2794`. The table is also in the live set, the Redivis lists and the package.
+- Mend: **For Samuel:** question 16. "Oil rigs" and 2025 in the title.
+
 **C1003-14. Off-peak moves compare a holiday's 24 hours with a night's 8** (`/board`)
 
 - It says: SP15 off-peak: day -25.63, week -24.06; SPP North 7-day average 10.11
@@ -1024,6 +1057,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: None. ERCOT has 19,855 (272 units) and 23,407 planned with Pine Forest and Hoke; the others are in Arizona.
 - Cause: EIA's own code for those plants. Also `/storage`, home, `/play/battery`, Texas's grid page, `/map` and two cards of Research.
 - Mend: Corrected codes by plant at `eia860.py:268`. **For Samuel:** to correct a publisher's code, or to print a note.
+
+**C1003-246. Britain makes none of its power from coal; it does buy some** (`Proposed finding 16: Britain and coal`)
+
+- It says: Got 39 percent; now it gets none
+- Right: 39.2 and 0 are of what it makes. It bought 29.7 TWh net in 2025, 9.6 percent, some from countries that burn coal.
+- Cause: `words.py:29`, `stills.py:73`.
+- Mend: "Made" and "makes none".
 
 **C1003-148. 14 marks stand in another state or in the sea** (`/map`)
 
@@ -1249,7 +1289,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (55)
+### A date, a label or a small sum is wrong (58)
 
 **C1003-150. The page sends the browser how many rows the held lists have** (`/map`)
 
@@ -1635,6 +1675,27 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: The hubs are of November 2025 to October 2026; 43.01 and 32.32 on the months printed.
 - Cause: `siting-card.mjs:115`, as C1003-64.
 - Mend: As there.
+
+**C1003-241. A newer month is out, and "this year" turns in January** (`Proposed finding 11: nine tenths of new capacity`)
+
+- It says: Nine tenths, this year
+- Right: Holds: 89.0 percent of 50.67 GW in January to November 2026; gas 10.8.
+- Cause: The still is of the month before.
+- Mend: The new month in the still, the source line and the note; name 2026.
+
+**C1003-243. The index is not EIA's own** (`Proposed finding 13: power bills after inflation`)
+
+- It says: Source: EIA
+- Right: The Bureau of Labor Statistics', through EIA. With October, 5 percent below 2010 becomes 4; 2010 is the highest year drawn.
+- Cause: `words.py:11`.
+- Mend: Name the Bureau; run again with October and after 12 January.
+
+**C1003-245. Propane and ethane make the whole of it** (`Proposed finding 15: more oil sold than bought`)
+
+- It says: Counting fuels, 2.85 million barrels a day sold net in 2025
+- Right: Holds; 2.88 of it are propane, ethane and butane, and without them trade was even (0.91 sold in 2026 so far).
+- Cause: `words.py:14`.
+- Mend: Name them in the small line; run again each week until its day.
 
 ### True, and unclear (29)
 

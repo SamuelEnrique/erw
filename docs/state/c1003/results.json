@@ -655,6 +655,66 @@
    "why": "",
    "counts": "On the last seven cards 656 of 660 figures agree; the other four are C1003-236",
    "publisher": "none asked"
+  },
+  {
+   "slug": "p09",
+   "page": "Proposed finding 9: America uses no more energy than in 2000",
+   "verdict": "do not open",
+   "why": "Its headline is no longer true (C1003-240)",
+   "counts": "Not on the site. On proposed findings 9 to 16, 337 of 347 stored figures agree; energy in 2025 is C1003-240 and the rest changes no printed number",
+   "publisher": "EIA (2025 apart)"
+  },
+  {
+   "slug": "p10",
+   "page": "Proposed finding 10: more oil from Venezuela than from Saudi Arabia",
+   "verdict": "right",
+   "why": "Run it again after EIA's release of 31 December",
+   "counts": "Not on the site. On proposed findings 9 to 16, 337 of 347 stored figures agree; energy in 2025 is C1003-240 and the rest changes no printed number",
+   "publisher": "EIA, both countries (equal); its pages carry the clause on the crisis"
+  },
+  {
+   "slug": "p11",
+   "page": "Proposed finding 11: nine tenths of new capacity",
+   "verdict": "right with a named mend",
+   "counts": "Not on the site. On proposed findings 9 to 16, 337 of 347 stored figures agree; energy in 2025 is C1003-240 and the rest changes no printed number",
+   "publisher": "EIA's November inventory (equal)"
+  },
+  {
+   "slug": "p12",
+   "page": "Proposed finding 12: Texas makes almost twice as much wind and solar power as California",
+   "verdict": "do not open",
+   "why": "The title stands and its second sentence does not (C1003-242)",
+   "counts": "Not on the site. On proposed findings 9 to 16, 337 of 347 stored figures agree; energy in 2025 is C1003-240 and the rest changes no printed number",
+   "publisher": "EIA, both states in 2025 (equal)"
+  },
+  {
+   "slug": "p13",
+   "page": "Proposed finding 13: power bills after inflation",
+   "verdict": "right with a named mend",
+   "counts": "Not on the site. On proposed findings 9 to 16, 337 of 347 stored figures agree; energy in 2025 is C1003-240 and the rest changes no printed number",
+   "publisher": "EIA: sales to homes and the price index (equal)"
+  },
+  {
+   "slug": "p14",
+   "page": "Proposed finding 14: more oil with fewer rigs",
+   "verdict": "right with a named mend",
+   "why": "And your answer to question 16 on the rig count comes first",
+   "counts": "Not on the site. On proposed findings 9 to 16, 337 of 347 stored figures agree; energy in 2025 is C1003-240 and the rest changes no printed number",
+   "publisher": "EIA: crude output (equal), rigs 442 against 443"
+  },
+  {
+   "slug": "p15",
+   "page": "Proposed finding 15: more oil sold than bought",
+   "verdict": "right with a named mend",
+   "counts": "Not on the site. On proposed findings 9 to 16, 337 of 347 stored figures agree; energy in 2025 is C1003-240 and the rest changes no printed number",
+   "publisher": "EIA, weekly and monthly (equal or within 0.1)"
+  },
+  {
+   "slug": "p16",
+   "page": "Proposed finding 16: Britain and coal",
+   "verdict": "right with a named mend",
+   "counts": "Not on the site. On proposed findings 9 to 16, 337 of 347 stored figures agree; energy in 2025 is C1003-240 and the rest changes no printed number",
+   "publisher": "Britain's energy department, workbook of 17 December (equal)"
   }
  ],
  "faults": [
@@ -3460,8 +3520,8 @@
    "title": "Cards that Research hides open by their address",
    "says": "Not shown on `/research`",
    "right": "This card and the four on batteries have no line of their own in `release.ts`, so each address opens to every visitor on the day `/research` does. The other two siting cards have one and stay shut",
-   "cause": "`site/lib/release.ts:124`. Read in the code, not tried",
-   "mend": "A \"review\" line for each card that `cardShown` hides, if they are meant to stay shut",
+   "cause": "`site/lib/release.ts:124`; `/research/card/[id]` tests only that the card exists, while `/research` asks `cardShown` (`researchhide.ts`), written for the ruling of 4 December that no battery page is named to a reviewer. Read in the code, not tried",
+   "mend": "A \"review\" line for each card that `cardShown` hides, or the same test on the card's own page. **For Samuel:** question 15",
    "test": "Every hidden card has one"
   },
   {
@@ -3487,6 +3547,90 @@
    "cause": "`siting-card.mjs:115`, as C1003-64",
    "mend": "As there",
    "test": "Every row's months equal the printed ones"
+  },
+  {
+   "id": 240,
+   "slug": "p09",
+   "rank": 1,
+   "order": 7.86,
+   "title": "America did use more energy in 2025 than in 2000",
+   "says": "No more energy than in 2000: 96.5 against 96.7 quadrillion Btu",
+   "right": "96.87 against 96.69; 4.1 percent more with wind, sun and water at the fuel they save",
+   "cause": "EIA's revision of 22 December; `docs/state/c980/findings/words.py:12`",
+   "mend": "\"About as much energy as in 2000\", 96.9 and 96.7, and the way of counting named",
+   "test": "The words \"no more\" need 2025 at or below 2000"
+  },
+  {
+   "id": 241,
+   "slug": "p11",
+   "rank": 3,
+   "order": 64,
+   "title": "A newer month is out, and \"this year\" turns in January",
+   "says": "Nine tenths, this year",
+   "right": "Holds: 89.0 percent of 50.67 GW in January to November 2026; gas 10.8",
+   "cause": "The still is of the month before",
+   "mend": "The new month in the still, the source line and the note; name 2026",
+   "test": "The month is the table's newest"
+  },
+  {
+   "id": 242,
+   "slug": "p12",
+   "rank": 1,
+   "order": 7.87,
+   "title": "The two states are not even",
+   "says": "As a share of its own power, the two are even",
+   "right": "California 43.6 percent and Texas 33.2 with rooftops, as in the first sentence and the chart. Even (34.1 and 32.6) only without them",
+   "cause": "`share_pct` in `figures.py` leaves out small solar; `words.py:21`",
+   "mend": "\"Rooftops included, California makes more of its power so: 44 percent against 33\"",
+   "test": "Share and chart hold the same fuels"
+  },
+  {
+   "id": 243,
+   "slug": "p13",
+   "rank": 3,
+   "order": 65,
+   "title": "The index is not EIA's own",
+   "says": "Source: EIA",
+   "right": "The Bureau of Labor Statistics', through EIA. With October, 5 percent below 2010 becomes 4; 2010 is the highest year drawn",
+   "cause": "`words.py:11`",
+   "mend": "Name the Bureau; run again with October and after 12 January",
+   "test": "The line names it"
+  },
+  {
+   "id": 244,
+   "slug": "p14",
+   "rank": 2,
+   "order": 29,
+   "title": "The rig count is Baker Hughes's, and the title names neither kind nor year",
+   "says": "71 percent fewer rigs; public",
+   "right": "Oil rigs, in 2025. EIA's page says \"used with permission\", and its page on reuse says that such items may need the owner's leave. Our record calls the table public on EIA's sentence alone; ICE's prices, in the same case, are held",
+   "cause": "`docs/licenses.md:2794`. The table is also in the live set, the Redivis lists and the package",
+   "mend": "**For Samuel:** question 16. \"Oil rigs\" and 2025 in the title",
+   "test": "The license record has a line for Baker Hughes"
+  },
+  {
+   "id": 245,
+   "slug": "p15",
+   "rank": 3,
+   "order": 66,
+   "title": "Propane and ethane make the whole of it",
+   "says": "Counting fuels, 2.85 million barrels a day sold net in 2025",
+   "right": "Holds; 2.88 of it are propane, ethane and butane, and without them trade was even (0.91 sold in 2026 so far)",
+   "cause": "`words.py:14`",
+   "mend": "Name them in the small line; run again each week until its day",
+   "test": "The line names them"
+  },
+  {
+   "id": 246,
+   "slug": "p16",
+   "rank": 2,
+   "order": 30.5,
+   "title": "Britain makes none of its power from coal; it does buy some",
+   "says": "Got 39 percent; now it gets none",
+   "right": "39.2 and 0 are of what it makes. It bought 29.7 TWh net in 2025, 9.6 percent, some from countries that burn coal",
+   "cause": "`words.py:29`, `stills.py:73`",
+   "mend": "\"Made\" and \"makes none\"",
+   "test": "No \"got\" or \"gets\""
   }
  ]
 }
