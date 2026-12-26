@@ -1,4 +1,4 @@
-# Canada's supply and demand of primary and secondary energy by province and fuel, a year, 1995 to 2024: production, trade, transfers, stocks, transformation and final use by sector (Statistics Canada, table 25-10-0029-01, the Report on Energy Supply and Demand)
+# Canada's supply and demand of primary and secondary energy by province and fuel, a year, from 1995: production, trade, transfers, stocks, transformation and final use by sector (Statistics Canada, table 25-10-0029-01, the Report on Energy Supply and Demand)
 
 Energy Research Warehouse (ERW), method note written in session 2380 (chain 112) for a table first written on 24 October 2026 (session 2383 of chain 112, its report `archive/sessions/SESSION_2383_REPORT.md`).
 

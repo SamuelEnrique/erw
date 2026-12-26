@@ -1,4 +1,4 @@
-# European households' electricity by end use, 2010 to 2024 (Eurostat's nrg_d_hhq)
+# European households' electricity by end use, from 2010 (Eurostat's nrg_d_hhq)
 
 Energy Research Warehouse (ERW), method note written in session 2801 (chain 142) for a table first written on 26 October 2026 (session 2798).
 

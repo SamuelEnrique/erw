@@ -1,4 +1,4 @@
-# The fuel used in UK electricity generation, 1996 to 2025 (DESNZ's DUKES 5.3)
+# The fuel used in UK electricity generation, from 1996 (DESNZ's DUKES 5.3)
 
 Energy Research Warehouse (ERW), method note written in session 2745 (chain 138) for a table first written on 25 October 2026 (session 2748).
 

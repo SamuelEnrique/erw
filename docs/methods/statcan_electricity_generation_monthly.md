@@ -1,4 +1,4 @@
-# Canada's electricity generation by province, class of producer and type, a month, January 2008 to July 2026 (Statistics Canada, table 25-10-0015-01)
+# Canada's electricity generation by province, class of producer and type, a month, from January 2008 (Statistics Canada, table 25-10-0015-01)
 
 Energy Research Warehouse (ERW), method note written in session 2185 (chain 097) for a table first written on 24 October 2026 (session 2176).
 

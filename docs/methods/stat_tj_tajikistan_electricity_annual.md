@@ -1,4 +1,4 @@
-# Tajikistan's electricity output, trade and consumption a year, 1991 to 2025 (the Agency on Statistics' analytical table)
+# Tajikistan's electricity output, trade and consumption a year, from 1991 (the Agency on Statistics' analytical table)
 
 Energy Research Warehouse (ERW), method note written in session 2667 (chain 133) for a table first written on 25 October 2026 (session 2659).
 

@@ -1,4 +1,4 @@
-# Spain's electrical energy balance a month: generation by technology, storage, cross-border exchanges and demand at busbars, January 2020 to September 2026 (Red Electrica's REData)
+# Spain's electrical energy balance a month: generation by technology, storage, cross-border exchanges and demand at busbars, from January 2020 (Red Electrica's REData)
 
 Energy Research Warehouse (ERW), method note written in session 2247 (chain 101) for a table first written on 24 October 2026 (session 2239 of chain 101, its report `archive/sessions/SESSION_2239_REPORT.md`).
 

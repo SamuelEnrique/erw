@@ -1,4 +1,4 @@
-# The nation's greenhouse gas emissions a year from 1990, by economic sector, by the power industry's gas and fuel, and with electricity distributed (EPA's Inventory of U.S. Greenhouse Gas Emissions and Sinks, 1990 to 2022)
+# The nation's greenhouse gas emissions a year from 1990, by economic sector, by the power industry's gas and fuel, and with electricity distributed (EPA's Inventory of U.S. Greenhouse Gas Emissions and Sinks, from 1990)
 
 Energy Research Warehouse (ERW), method note written in session 2143 (chain 090) for a table first written on 23 October 2026 (session 2136).
 
