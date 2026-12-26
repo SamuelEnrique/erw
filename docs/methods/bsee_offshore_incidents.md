@@ -1,4 +1,4 @@
-# Incidents on the Outer Continental Shelf, an incident, calendar years 2018 and 2020 to 2024 (BSEE, Offshore Incident Statistics)
+# Incidents on the Outer Continental Shelf, an incident, calendar years 2018 and from 2020 (BSEE, Offshore Incident Statistics)
 
 Energy Research Warehouse (ERW), method note written in session 2185 (chain 097) for a table first written on 24 October 2026 (session 2177).
 

@@ -1,4 +1,4 @@
-# New Zealand's grid generation and demand a month, for the country and each island, January 2015 to September 2026 (Electricity Authority, EMI reports Generation trends W_GG_C and Demand trends W_GD_C)
+# New Zealand's grid generation and demand a month, for the country and each island, from January 2015 (Electricity Authority, EMI reports Generation trends W_GG_C and Demand trends W_GD_C)
 
 Energy Research Warehouse (ERW), method note written in session 2261 (chain 102) for a table first written on 24 October 2026 (session 2254).
 

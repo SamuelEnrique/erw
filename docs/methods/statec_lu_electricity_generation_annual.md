@@ -1,4 +1,4 @@
-# Luxembourg's electricity generation and trade, 1928 to 2024 (STATEC's LUSTAT)
+# Luxembourg's electricity generation and trade, from 1928 (STATEC's LUSTAT)
 
 Energy Research Warehouse (ERW), method note written in session 2773 (chain 140) for two tables first written on 26 October 2026 (sessions 2771 and 2776).
 

@@ -1,4 +1,4 @@
-# European energy import dependency by product, 1990 to 2024 (Eurostat's nrg_ind_id)
+# European energy import dependency by product, from 1990 (Eurostat's nrg_ind_id)
 
 Energy Research Warehouse (ERW), method note written in session 2787 (chain 141) for a table first written on 26 October 2026 (session 2790).
 

@@ -1,4 +1,4 @@
-# The UK's interconnector flows a year, 1998 to 2025 (DESNZ's DUKES 5.13)
+# The UK's interconnector flows a year, from 1998 (DESNZ's DUKES 5.13)
 
 Energy Research Warehouse (ERW), method note written in session 2717 (chain 136) for a table first written on 25 October 2026 (session 2715).
 

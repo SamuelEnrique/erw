@@ -1,4 +1,4 @@
-# Aland's electricity supply by origin a year, 1994 to 2025 (ASUB's PxWeb table MI009)
+# Aland's electricity supply by origin a year, from 1994 (ASUB's PxWeb table MI009)
 
 Energy Research Warehouse (ERW), method note written in session 2653 (chain 132) for a table first written on 25 October 2026 (session 2651).
 
