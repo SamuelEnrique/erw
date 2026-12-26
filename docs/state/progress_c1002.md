@@ -55,3 +55,5 @@ Sessions 44000 to 44999: no session report, prompt or branch carries one of thes
 - 22:15 UTC. s44103 and s44104: step 2, geothermal version 7 in place of the draft, 22 pages, tests on version 7; step 3, the theses and the fifteen tools in the front's masthead, colophon and type at its pass 48 (`ee17ce0ae6`); chain 1001's later passes have not changed those files.
 - 22:45 UTC. s44105 to s44107: step 4, AI power pass 1 read by three (7; 7.5 and 6.5; 6) and mended; the review page rewritten, a still of every page.
 - 23:05 UTC. s44108: AI power pass 2 read by three (7; 7.5 and 6.5; 7) and mended; browser check passes at both widths; pass 3's three readers sent out at 23:09.
+- 23:32 UTC. s44109: pass 3 (7.5; 8 and 7; 7.5) mended and written up; the hidden hit area of a source mark made geothermal's Return slide sideways on a phone: mended, all three theses pass the browser check at both widths.
+- 00:13 UTC, 26 December. s44110: pass 4, the last (7.5; 8 and 7; 7.5), mended and written up: thesis_passes.md. Step 5: stills of every page and the review page brought up to date. Left: one full site build. Battery 21 percent at 00:12 UTC and not plugged in.
