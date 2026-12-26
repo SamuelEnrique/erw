@@ -26,8 +26,8 @@ put(os.path.join(ROOT, "docs", "state", "landing_request_window1.md"), "chain 10
 # 3. the review
 n = {k: sum(p["verdict"].startswith(k) for p in R["pages"]) for k in ("right with", "do not")}; right = len(R["pages"]) - sum(n.values())
 S = [l.strip() for l in open(os.path.join(HERE, "summary.md"), encoding="utf8")] if os.path.exists(os.path.join(HERE, "summary.md")) else []
-t = ["# The numbers a visitor will read on 4 January", "", "For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; each mend is a row for window 1.", ""] + S + ["",
-     f"**So far: {len(R['pages'])} read. Right: {right}. Right with a named mend: {n['right with']}. Do not open: {n['do not']}.**", "",
+t = ["# The numbers a visitor will read on 4 January", "", "For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; each mend is a row for window 1.", "",
+     f"**{len(R['pages'])} pages, findings and cards read. Right: {right}. Right with a named mend: {n['right with']}. Do not open: {n['do not']}.**", ""] + S + ["",
      "## One line a page", "", "| Page | Verdict | Why |", "|---|---|---|"]
 order = {"do not": 0, "right with": 1}
 for p in sorted(R["pages"], key=lambda p: next((v for k, v in order.items() if p["verdict"].startswith(k)), 2)):

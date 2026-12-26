@@ -715,6 +715,64 @@
    "verdict": "right with a named mend",
    "counts": "Not on the site. On proposed findings 9 to 16, 337 of 347 stored figures agree; energy in 2025 is C1003-240 and the rest changes no printed number",
    "publisher": "Britain's energy department, workbook of 17 December (equal)"
+  },
+  {
+   "slug": "p01",
+   "page": "Proposed finding 1: Russia enriched more of America's reactor fuel",
+   "verdict": "right with a named mend",
+   "counts": "Not on the site. On proposed findings 1 to 8, 147 of 149 figures and chart points agree; the other two moved with the November inventory",
+   "publisher": "EIA's uranium report (26 and 23 percent, equal)"
+  },
+  {
+   "slug": "p02",
+   "page": "Proposed finding 2: data centers and offices",
+   "verdict": "right with a named mend",
+   "counts": "Not on the site. On proposed findings 1 to 8, 147 of 149 figures and chart points agree; the other two moved with the November inventory",
+   "publisher": "The Census Bureau: ten months of 2026 now"
+  },
+  {
+   "slug": "p03",
+   "page": "Proposed finding 3: Texas now pumps six times as much oil as Venezuela",
+   "verdict": "do not open",
+   "why": "Six is 2025; now it is about five (C1003-249)",
+   "counts": "Not on the site. On proposed findings 1 to 8, 147 of 149 figures and chart points agree; the other two moved with the November inventory",
+   "publisher": "EIA, both in 2025 (equal)"
+  },
+  {
+   "slug": "p04",
+   "page": "Proposed finding 4: a home's day in Gemini prompts",
+   "verdict": "right with a named mend",
+   "counts": "Not on the site. On proposed findings 1 to 8, 147 of 149 figures and chart points agree; the other two moved with the November inventory",
+   "publisher": "Google's paper, from the copy saved on 19 November; EIA's home use (equal)"
+  },
+  {
+   "slug": "p05",
+   "page": "Proposed finding 5: China's solar in one year",
+   "verdict": "right with a named mend",
+   "counts": "Not on the site. On proposed findings 1 to 8, 147 of 149 figures and chart points agree; the other two moved with the November inventory",
+   "publisher": "China's energy agency and EIA (equal)"
+  },
+  {
+   "slug": "p06",
+   "page": "Proposed finding 6: Germany and coal",
+   "verdict": "right",
+   "why": "",
+   "counts": "Not on the site. On proposed findings 1 to 8, 147 of 149 figures and chart points agree; the other two moved with the November inventory",
+   "publisher": "Germany's grid agency, 24 figures, and EIA (equal)"
+  },
+  {
+   "slug": "p07",
+   "page": "Proposed finding 7: gas power in 2002",
+   "verdict": "right with a named mend",
+   "counts": "Not on the site. On proposed findings 1 to 8, 147 of 149 figures and chart points agree; the other two moved with the November inventory",
+   "publisher": "EIA's November inventory (equal)"
+  },
+  {
+   "slug": "p08",
+   "page": "Proposed finding 8: Microsoft and Denmark",
+   "verdict": "right with a named mend",
+   "counts": "Not on the site. On proposed findings 1 to 8, 147 of 149 figures and chart points agree; the other two moved with the November inventory",
+   "publisher": "EIA (countries revised); Microsoft's report, from the copy saved on 19 November"
   }
  ],
  "faults": [
@@ -3631,6 +3689,90 @@
    "cause": "`words.py:29`, `stills.py:73`",
    "mend": "\"Made\" and \"makes none\"",
    "test": "No \"got\" or \"gets\""
+  },
+  {
+   "id": 247,
+   "slug": "p01",
+   "rank": 2,
+   "order": 48,
+   "title": "Shares of the work, not of the uranium",
+   "says": "Russia enriched more uranium for America than America did: 26 and 23 percent",
+   "right": "Shares of the enriching work. By uranium sent to be enriched the same report has America 37 percent and Russia 8. The careful line leaves out 2021 (27.8 against 19.2)",
+   "cause": "`words.py:5`, `details.py:5` in `docs/state/c980/findings/`",
+   "mend": "\"Did more of the enriching\", and 2021 added",
+   "test": "The sentence says \"work\" or \"enriching\""
+  },
+  {
+   "id": 248,
+   "slug": "p02",
+   "rank": 2,
+   "order": 49,
+   "title": "\"This year\" will be read as 2027",
+   "says": "This year; bars of 45 and 32 billion dollars",
+   "right": "63.4 against 41.0 billion in the first ten months of 2026; bars 45.7 and 32.5. No figure of 2027 before 1 March",
+   "cause": "`words.py:6`, `figures.py:48`; findings 11 and 22 too",
+   "mend": "Read the table again after 4 January, then name the months of 2026",
+   "test": "No \"this year\""
+  },
+  {
+   "id": 249,
+   "slug": "p03",
+   "rank": 1,
+   "order": 7.88,
+   "title": "\"Now six times\" is last year's",
+   "says": "Texas now pumps six times as much",
+   "right": "5.92 in 2025. By month in 2026: 6.70, 5.93, 5.46, 5.32, 5.00, 5.04, 5.01, and 4.85 in August",
+   "cause": "`words.py:34`",
+   "mend": "\"In 2025\", or \"now five times\" with the months to August drawn, after EIA's release of 31 December",
+   "test": "A title with \"now\" holds for the newest month of both tables"
+  },
+  {
+   "id": 250,
+   "slug": "p04",
+   "rank": 3,
+   "order": 67,
+   "title": "120,000 median prompts are not 120,000 prompts",
+   "says": "120,000 Gemini text prompts",
+   "right": "At the median of 0.24 Wh. Google says that a few heavy prompts can raise the mean and prints none",
+   "cause": "`words.py:9`",
+   "mend": "\"120,000 typical text prompts\"",
+   "test": "\"Typical\" or \"median\" in the sentence"
+  },
+  {
+   "id": 251,
+   "slug": "p05",
+   "rank": 3,
+   "order": 68,
+   "title": "A year old, with a number that has no source",
+   "says": "2024; about 235 GW",
+   "right": "True of 2024 on any count. 2025 is out: 315 GW added against 211 in all. No file has a source for 235",
+   "cause": "`words.py:8`",
+   "mend": "Use 2025; source 235 or drop it",
+   "test": "Each number of the small line has a source"
+  },
+  {
+   "id": 252,
+   "slug": "p07",
+   "rank": 3,
+   "order": 69,
+   "title": "A label one too low, a clause missing, and years that move",
+   "says": "68 GW in 2002; the last seven years",
+   "right": "68.53, so 69. In January the seven years are 2020 to 2026, 44.7 GW, still less. The clause its marker asked for is missing: gas made 41 percent of the country's power in 2025",
+   "cause": "`stills.py:32`, `rank.py:5`",
+   "mend": "The label, the years by name, the clause",
+   "test": "The label equals the rounded figure"
+  },
+  {
+   "id": 253,
+   "slug": "p08",
+   "rank": 3,
+   "order": 70,
+   "title": "The bars are from before EIA's revision",
+   "says": "Bars of 2024 in the old order",
+   "right": "The sentence holds: Denmark 36.2 TWh in 2024 and 38.5 in 2025, Microsoft 37.0. Morocco (37.1) now passes Microsoft",
+   "cause": "The table was read on 23 October",
+   "mend": "Read again and draw 2025",
+   "test": "The bars equal EIA's newest year"
   }
  ]
 }

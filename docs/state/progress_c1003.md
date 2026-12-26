@@ -91,3 +91,4 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 00:15 Research's last seven cards: two **do not open** as they stand, one right, four right with a named mend. Eight rows (C1003-232 to 239).
 - 00:19 Proposed findings 9 to 16: two **not as written**, one right, five right with a named mend. Seven rows (C1003-240 to 246).
 - 00:19 Research's charts, the thesis, the digest, the Roundup and `/data`: first read done, with their second helper. No first read is left.
+- 00:22 Proposed findings 1 to 8: one **not as written** (3), one right (6), six right with a named mend. Seven rows (C1003-247 to 253). Findings 3, 5, 7 and 8 belong on that review's list of those to run again.

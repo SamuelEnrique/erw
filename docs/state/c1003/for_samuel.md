@@ -1,5 +1,7 @@
 ## For Samuel to rule
 
+**Before anything opens: 11, 13, 15 and 16.** The rest can wait; each has a safe state now.
+
 1. **ERCOT's report paths.** Your ruling 2 of 6 November says no new request goes to `/misapp` and `/misdownload`, but for the daily price pull. The daily run still asks them each day for battery offers
    (`run_daily.sh:462`, `ercot_dam_esr.py --daily`) and a weekly job does too (`dm_ercot_sced_pull`), while three method notes say that nothing does. The daily one was approved in the prompt of session 116, before the ruling, and the ruling does not name it. Its runs since 22 November timed out. Stop both, or allow them? This chain stopped nothing.
 2. **SPP's wind and solar shares** (C1003-66): SPP's own file, or months left blank where EIA repeats hours? SPP's file is the better record.
