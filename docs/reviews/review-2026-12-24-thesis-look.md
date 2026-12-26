@@ -85,7 +85,7 @@ Copy `site/.env.local` from your main copy first, or the live figures of the too
 ## What was run
 
 - The three test files of these pages, the scoped type check, and `paper_check.mjs` in a browser on all three theses at 1440 and 390: all pass.
-- The full site build last passed on 24 December. It is to be run once more before this window ends.
+- **The full site build has not passed on the last version.** It was run once at 00:15 UTC on 26 December: the code compiled, and the build's own type check then ran out of the 2.6 GB of memory it was given on this laptop. No fault in a page was reported. The full build last passed on 24 December, before AI power was drawn. Run `npm run build` on another machine before anything lands.
 - The whole test suite was not run.
 
-Last true: 26 December 2026, 00:13 UTC (25 December, afternoon, in California).
+Last true: 26 December 2026, 00:23 UTC (25 December, afternoon, in California).
