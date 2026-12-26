@@ -236,7 +236,7 @@
    "kind": "menu",
    "today": "none",
    "at": "site/app/cost-of-power/AllGridsForm.tsx:136",
-   "new": "First place: pick a place; Compare with: no other place",
+   "new": "Place: pick a place; Compare with: no other place",
    "why": ""
   },
   {
@@ -580,7 +580,7 @@
    "kind": "menu",
    "today": "A, side by side; B, side by side; none",
    "at": "site/app/cost-of-power/RegionsChoices.tsx:48",
-   "new": "First place: pick a place; Compare with: no other place",
+   "new": "Place: pick a place; Compare with: no other place",
    "why": ""
   },
   {
@@ -1007,7 +1007,7 @@
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "EIA",
@@ -1067,7 +1067,7 @@
   },
   {
    "term": "large user",
-   "means": "a customer so big that utilities have rules of their own for it"
+   "means": "a customer so big that special rules apply; in Texas, seventy-five megawatts or more"
   },
   {
    "term": "large utilities",
@@ -1131,7 +1131,7 @@
   },
   {
    "term": "FERC",
-   "means": "Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power"
+   "means": "Federal Energy Regulatory Commission: oversees interstate gas pipelines and wholesale power, except ERCOT's"
   },
   {
    "term": "not published",
@@ -1351,7 +1351,7 @@
    "when": "a region's panel, its first lines",
    "today": "the authorities its demand sums; left out of the sum; the hub its prices are read at; its clock",
    "at": "site/app/cost-of-power/RegionsSection.tsx:456",
-   "new": "{place} is one of EIA's thirteen regions. Its demand adds up {n} local grids; {m} are left out because hours are missing. Its prices are those of {hub}. Hours are in {clock}.",
+   "new": "{place} is one of EIA's thirteen regions. Its demand adds up {n} grid areas; {m} are left out because hours are missing. Its prices are those of {hub}. Hours are in {clock}.",
    "why": ""
   },
   {

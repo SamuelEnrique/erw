@@ -59,7 +59,7 @@
    "kind": "link",
    "today": "Method, sources and gaps",
    "at": "site/components/board/BoardView.tsx:583",
-   "new": "Sources, method and what is missing",
+   "new": "How these figures are worked out, and what is missing",
    "why": "'Gaps' is a builder's word."
   },
   {
@@ -195,7 +195,7 @@
    "kind": "button",
    "today": "Day-ahead",
    "at": "site/components/board/BoardView.tsx:477",
-   "new": "Day-ahead",
+   "new": "Day-ahead price",
    "why": "Kept, with the settled definition as its hover."
   },
   {
@@ -203,7 +203,7 @@
    "kind": "button",
    "today": "Real time",
    "at": "site/components/board/BoardView.tsx:477",
-   "new": "Real-time",
+   "new": "Real-time price",
    "why": "Spelled as the settled term is, with its definition as the hover."
   },
   {
@@ -1394,7 +1394,7 @@
   },
   {
    "term": "heat rate",
-   "means": "the fuel a plant burns to make one megawatt-hour"
+   "means": "the fuel, in million British thermal units, that one megawatt-hour takes to make"
   },
   {
    "term": "break-even heat rate",
@@ -1402,7 +1402,7 @@
   },
   {
    "term": "daily price spread",
-   "means": "the gap between a day's lowest and highest hourly prices"
+   "means": "the gap between a day's dearest and cheapest hours; the page says how many"
   },
   {
    "term": "reserves",
@@ -1434,11 +1434,11 @@
   },
   {
    "term": "spot price",
-   "means": "the price for delivery within days, not at a later date"
+   "means": "the price for a sale delivered soon: next-day gas, crude within weeks"
   },
   {
    "term": "futures",
-   "means": "contracts to buy or sell in a later month at a price agreed today"
+   "means": "contracts to buy or sell in a later month, at a price agreed beforehand"
   },
   {
    "term": "crack spread",
@@ -1462,7 +1462,7 @@
   },
   {
    "term": "PADD",
-   "means": "one of five federal oil regions, such as the Gulf Coast or East Coast"
+   "means": "one of five federal oil districts, such as the Gulf Coast or East Coast"
   },
   {
    "term": "carbon permit",
@@ -1536,11 +1536,11 @@
   },
   {
    "term": "capacity payment",
-   "means": "what a plant is paid for being there, whether or not it runs"
+   "means": "what some grids pay a plant or battery just for being ready to run"
   },
   {
    "term": "grid",
-   "means": "here, the area one grid operator runs, such as Texas or California"
+   "means": "here, the area one grid operator runs, such as most of Texas"
   }
  ],
  "messages": [

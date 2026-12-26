@@ -60,7 +60,7 @@
    "kind": "link",
    "today": "Method, sources and gaps",
    "at": "site/app/supply/page.tsx:220",
-   "new": "Sources, method and what is missing",
+   "new": "How these figures are worked out, and what is missing",
    "why": "The words settled on the price board: 'gaps' is a builder's word."
   },
   {
@@ -852,7 +852,7 @@
    "kind": "option",
    "today": "Choose",
    "at": "site/app/supply/page.tsx:159",
-   "new": "Choose a grid",
+   "new": "Pick a grid",
    "why": "Choose what."
   },
   {
@@ -940,7 +940,7 @@
    "kind": "menu",
    "today": "Region A",
    "at": "site/components/supply/Country.tsx:443",
-   "new": "First region",
+   "new": "Place",
    "why": "In step with First grid and First place."
   },
   {
@@ -956,7 +956,7 @@
    "kind": "option",
    "today": "None",
    "at": "site/components/supply/Country.tsx:444",
-   "new": "No second region",
+   "new": "No other place",
    "why": "None of what."
   },
   {
@@ -1360,7 +1360,7 @@
   },
   {
    "term": "futures",
-   "means": "contracts to buy or sell in a later month at a price agreed today"
+   "means": "contracts to buy or sell in a later month, at a price agreed beforehand"
   },
   {
    "term": "contract",
@@ -1388,15 +1388,15 @@
   },
   {
    "term": "sold a day ahead",
-   "means": "bought and sold at auction the day before, hour by hour"
+   "means": "sold at auction the day before, at a price set for each hour"
   },
   {
    "term": "grid",
-   "means": "here, the area one grid operator runs, such as Texas or California"
+   "means": "here, the area one grid operator runs, such as most of Texas"
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "region",
@@ -1412,7 +1412,7 @@
   },
   {
    "term": "gigawatt-hour (GWh)",
-   "means": "a thousand megawatt-hours, a year's electricity for about ninety-four US homes",
+   "means": "one thousand megawatt-hours, a year's electricity for about ninety-four US homes",
    "how": "docs/state/c1007/homes.py over site/data/states/us.json: 10,596 kWh a home a year (EIA, twelve months to October 2026), so 1,000,000 kWh is a year of 94.4 homes"
   },
   {
@@ -1453,7 +1453,7 @@
   },
   {
    "term": "geothermal",
-   "means": "heat from deep underground, used to make electricity"
+   "means": "power made with heat from deep underground"
   }
  ],
  "messages": [

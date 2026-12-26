@@ -22,8 +22,8 @@
  "line": {
   "today": "This tool is in review and will open when it is approved.",
   "at": "site/app/in-review/page.tsx:36",
-  "new": "We are still checking this page, and it will open when that is done. The pages below are open now.",
-  "template": "We are still checking this page, and it will open when that is done. The pages below are open now.",
+  "new": "We are still checking this page; the ones below are open to everyone.",
+  "template": "We are still checking this page; the ones below are open to everyone.",
   "figures": [],
   "no_file": "The page stands for any address that is shut; no figure belongs to it."
  },

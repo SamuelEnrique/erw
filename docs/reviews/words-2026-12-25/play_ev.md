@@ -80,6 +80,6 @@ A visitor asks: Would an electric car cost my family less than one that runs on 
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It is a calculator for a household choosing its next car: it weighs the higher sticker price of an electric one against cheaper running costs in your state, and says whether you come out ahead over the years you own it.
-- The graduate student, who would click: It is a calculator for a household choosing between an electric car and the same kind of car on gasoline: it sets the higher sticker price against the cheaper driving, state by state, and says which one leaves you with more money after some years.
-- The grid engineer, who would click: A calculator that sets the extra purchase price of a battery car against its smaller yearly energy bill, at my state's electricity and gasoline prices, and tells me which of the two cars ends up cheaper.
+- The venture partner, who would click: It works out whether paying more up front for a battery car pays off for a household like mine, given what power and gas cost where I live and how much we drive.
+- The graduate student, who would click: It works out, for one household, whether an electric car's cheaper fuel makes up for its higher sticker price before you are done with the car, and how far that depends on where you live and how much you drive.
+- The grid engineer, who would click: It works out whether an American household would come out ahead buying an electric SUV instead of the gasoline version of the same car, at its own state's power and gasoline prices, and lets you put in your own numbers.

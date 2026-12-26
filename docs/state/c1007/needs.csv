@@ -57,3 +57,5 @@ play_ev,The first sentence needs a second form for when the electric car costs n
 learn_bill,Show the bill's own charge for the electricity (USD 69.45) beside its wholesale price (USD 26.91).
 learn_problems,"Three sets have answers the numbers review doubts: Know your grid, question 3 and the worked example (C1003-51); Networks and money, question 3 (C1003-41); The forecast's report card, the last question (C1003-105). The 65 questions inside the sets still use our own words and were not rewritten."
 learn_set,"Take the teacher's link and the answers off the students' copy: the file named as data holds the answers too. Build a new dated copy, because 14 November 2026 is a part day."
+research,The figure in its first sentence should open its own chart.
+event_uri,A link to the market monitor's report is wanted; no file here counts the deaths or the homes without power.

@@ -127,7 +127,7 @@
  "terms": [
   {
    "term": "heat rate",
-   "means": "the fuel a plant burns to make one megawatt-hour"
+   "means": "the fuel, in million British thermal units, that one megawatt-hour takes to make"
   },
   {
    "term": "megawatt-hour (MWh)",
@@ -143,15 +143,15 @@
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "hub",
-   "means": "a group of points whose average price stands for an area"
+   "means": "a set of points on the wires whose average price stands for an area"
   },
   {
    "term": "ERCOT",
@@ -187,11 +187,11 @@
   },
   {
    "term": "Python",
-   "means": "a programming language; the file repeats our calculation"
+   "means": "a free programming language, much used for data"
   },
   {
    "term": "Stata",
-   "means": "a statistics program many economists use; the file repeats our calculation"
+   "means": "a statistics program that many economists use"
   }
  ],
  "messages": [

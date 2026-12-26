@@ -21,8 +21,8 @@
  "line": {
   "today": "Every company the warehouse names in a public row: EIA's operators, owners and utilities, ERCOT's interconnection queue and the NRC's licensees. The policy actions' agencies are not listed while policy_actions is held for a license.",
   "at": "site/app/companies/page.tsx:96",
-  "new": "Florida Power & Light is the largest of over twelve thousand companies: its plants could make 40,818 MW at full power in October 2026, more than all of Ohio's. One owner's companies are not added up.",
-  "template": "{Company} is the largest of over {count_in_words} companies: its plants could make {operating_mw} MW at full power in {month_of_the_list_in_service}, more than all of {state}'s. One owner's companies are not added up.",
+  "new": "Florida Power & Light is the largest of over twelve thousand companies: its plants could make 40,818 MW at full power in October 2026, more than all of Ohio's.",
+  "template": "{Company} is the largest of over {count_in_words} companies: its plants could make {operating_mw} MW at full power in {month_of_the_list_in_service}, more than all of {state}'s.",
   "figures": [
    {
     "text": "40,818",
@@ -325,11 +325,11 @@
  "terms": [
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "utility",
-   "means": "the company or agency that delivers power to an area's homes and businesses"
+   "means": "a company or agency that sells power or runs the wires in one area"
   },
   {
    "term": "independent power producer",
@@ -373,19 +373,19 @@
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "ERCOT",
    "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "full power (nameplate)",
-   "means": "the most its maker says a plant can deliver at any one moment"
+   "means": "the most its maker says it can deliver at any one moment"
   },
   {
    "term": "in service",
@@ -395,10 +395,16 @@
  ],
  "messages": [
   {
+   "when": "a small line under the sentence",
+   "today": "",
+   "new": "One owner's companies are not added up.",
+   "why": "Readers looked for a whole group under one name."
+  },
+  {
    "when": "the list could not be read",
    "today": "The company database's file could not be read; the tables are on Data and methods.",
    "at": "site/app/companies/page.tsx:56",
-   "new": "The list of companies did not arrive. Reload the page in a few minutes."
+   "new": "The list of companies did not load. Reload the page in a minute."
   },
   {
    "when": "no company fits what was typed or picked",

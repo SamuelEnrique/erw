@@ -134,11 +134,11 @@
  "terms": [
   {
    "term": "battery hours",
-   "means": "how many hours a full battery lasts at full power"
+   "means": "how many hours a full battery can run at full power"
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "region",
@@ -291,7 +291,7 @@
    "look": {
     "today": "Read \"The mix in that hour\" and \"Today so far: demand\", then pick another grid at the top.",
     "at": "site/lib/tour.ts:44",
-    "new": "Press \"How clean\", beside the title, to see which hours of the day bring Texas its cleanest power."
+    "new": "Press \"How clean (CO2)\", above the title, to see which hours of the day bring Texas its cleanest power."
    }
   },
   {

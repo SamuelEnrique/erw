@@ -71,7 +71,7 @@ A visitor asks: How fast is the US adding large batteries to the grid, and how l
 - ISO-NE: ISO New England, the grid operator for the six New England states
 - the rest of the country: everywhere outside the seven grids that run a market, such as Florida or Arizona
 - EIA's list (Form EIA-860M): EIA's monthly inventory of power plants, batteries included
-- full power (nameplate): the most its maker says a battery can deliver at any one moment
+- full power (nameplate): the most its maker says it can deliver at any one moment
 
 **Where the figure comes from:**
 

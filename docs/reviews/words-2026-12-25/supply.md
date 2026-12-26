@@ -225,13 +225,13 @@ A visitor asks: Does the US have more natural gas and oil stored than usual, and
 - WTI: West Texas Intermediate, the main US crude oil price
 - Brent: the North Sea crude oil that most world prices follow
 - Henry Hub: the Louisiana pipeline junction whose gas price the country quotes
-- sold a day ahead: bought and sold at auction the day before, hour by hour
+- sold a day ahead: sold at auction the day before, at a price set for each hour
 - grid: here, the area one grid operator runs, such as most of Texas
 - grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - region: one of the thirteen areas EIA splits the Lower 48 into
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
-- gigawatt-hour (GWh): a thousand megawatt-hours, a year's electricity for about ninety-four US homes
+- gigawatt-hour (GWh): one thousand megawatt-hours, a year's electricity for about ninety-four US homes
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
@@ -241,7 +241,7 @@ A visitor asks: Does the US have more natural gas and oil stored than usual, and
 - ISO-NE: ISO New England, the grid operator for the six New England states
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
-- geothermal: heat from deep underground, used to make electricity
+- geothermal: power made with heat from deep underground
 
 **Where the figure comes from:**
 

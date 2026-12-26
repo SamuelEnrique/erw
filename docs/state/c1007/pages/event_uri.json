@@ -28,8 +28,8 @@
  "line": {
   "today": "In February 2021 extreme winter weather disrupted energy supply and demand, particularly in Texas, and ERCOT began implementing rotating outages at midnight on February 15 (EIA, Today in Energy). This page sets ERCOT's prices, the demand it served, its net generation and the carbon intensity of that generation over the operating days 2021-02-07 to 2021-02-24 against the same calendar days of 2019 and 2020.",
   "at": "site/app/events/uri-2021/page.tsx:91",
-  "new": "From 15 February 2021 blackouts were ordered in Texas, and for about 86 hours wholesale power stood near its ceiling of nine dollars a kilowatt-hour, against about two cents in earlier years.",
-  "template": "From {day} blackouts were ordered in Texas, and for about {hours} hours wholesale power stood near its ceiling of {ceiling} a kilowatt-hour, against {usual_price} in earlier years.",
+  "new": "From 15 February 2021 blackouts were ordered in Texas, and for about 86 hours wholesale power stood near its ceiling of nine dollars a kilowatt-hour.",
+  "template": "From {day} blackouts were ordered in Texas, and for about {hours} hours wholesale power stood near its ceiling of {ceiling} a kilowatt-hour.",
   "figures": [
    {
     "text": "86",
@@ -39,15 +39,6 @@
     "date": "15 February 2021",
     "date_expr": "re.search('byDay: .{0,4}([0-9-]{10})', d).group(1)",
     "how": "The quarter hours of 15 to 19 February 2021 in which the Texas average price stood at USD 8,900 per megawatt-hour or more: 345 of them, 86.25 hours, counted in the grid operator's own prices. The ceiling was USD 9,000. EIA says about 77 hours at or near it."
-   },
-   {
-    "text": "about two cents",
-    "file": "docs/reviews/events-model-audit-2026-11-26.md",
-    "expr": "round(10 * float(re.search('([0-9,.]+) USD/MWh \\\\(686', d).group(1).replace(',', '')) / float(re.search('to 3,901.61\\\\), ([0-9,.]+) percent', d).group(1).replace(',', '')))",
-    "raw": 2,
-    "date": "15 February 2021",
-    "date_expr": "'2021-02-15'",
-    "how": "What the same days of 2019 and 2020 lead one to expect: near USD 23 a megawatt-hour, 2.3 cents a kilowatt-hour. The storm added USD 2,293.84, which is 9,850 percent of it."
    }
   ]
  },
@@ -302,7 +293,7 @@
    "kind": "hint",
    "today": "How a figure here is formed",
    "at": "site/app/events/WholeCountry.tsx:242",
-   "new": "How these figures are added up",
+   "new": "How these figures are worked out",
    "why": "Plainer."
   },
   {
@@ -509,7 +500,7 @@
   },
   {
    "term": "gigawatt-hour (GWh)",
-   "means": "one thousand megawatt-hours"
+   "means": "one thousand megawatt-hours, a year's electricity for about ninety-four US homes"
   },
   {
    "term": "carbon intensity",
@@ -525,7 +516,7 @@
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "ERCOT",

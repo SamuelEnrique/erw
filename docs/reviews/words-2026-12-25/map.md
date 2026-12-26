@@ -108,7 +108,7 @@ A visitor asks: What power plants stand near me, and what is planned or being bu
 - generator or battery (unit): one entry on EIA's list: a turbine, or a block of panels or batteries
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - capacity: the most power a plant or battery can deliver at any one moment
-- planned: reported to the federal government by its developer; some are never built
+- planned: on EIA's list and not yet in service; some are never built
 - interconnection queue: projects that asked to connect and still wait, neither running nor dropped out
 - grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
@@ -121,7 +121,7 @@ A visitor asks: What power plants stand near me, and what is planned or being bu
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - developer: a company that finds sites, builds on them, and often sells them on
 - pumped water storage: water pumped uphill when power is cheap, then let down to make power
-- geothermal: power made with the heat of the earth
+- geothermal: power made with heat from deep underground
 - kilovolt (kV): a thousand volts; a line of higher voltage can carry more power
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - the rest of the country: everywhere outside the seven grids that run a market, such as Florida or Arizona

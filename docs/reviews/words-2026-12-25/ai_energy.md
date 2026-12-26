@@ -44,7 +44,7 @@ A visitor asks: How much energy does one question to an AI use, and who says so?
 - AI model: a program that learned from large amounts of data, for example to write text
 - training: the work of making a model, before anyone can ask it anything
 - chips: the processors that do a model's work; the trade says GPU or accelerator
-- PUE: power usage effectiveness: a datacenter's whole use divided by its computers'; lower is better
+- PUE: power usage effectiveness: all a datacenter draws, divided by what its computers draw
 - peer-reviewed: checked by other researchers before a journal or conference printed it
 
 **Where the figure comes from:**
@@ -62,6 +62,6 @@ A visitor asks: How much energy does one question to an AI use, and who says so?
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It collects the electricity numbers that AI companies and academics have put out, from one chatbot question up to a tech giant's whole year, so I can quote one with its source and know what it leaves out.
-- The graduate student, who would click: It collects the electricity numbers that AI companies and researchers have put out, from one chatbot question up to a company's whole year, with the quotation behind each, so I can see who said what and why the numbers disagree.
-- The grid engineer, who would click: It collects the electricity figures that AI companies and researchers have published, from one chatbot question up to a company's whole year, each with its source, and refuses to rank them.
+- The venture partner, who would click: It collects the electricity numbers that AI companies and academics have published (per question, per model trained, per company per year), each with its source, so you can check who said it and what they counted.
+- The graduate student, who would click: It collects the numbers that AI companies and outside researchers have published on how much electricity AI takes, from one question up to a company's whole year, and shows each with the quotation and source it came from instead of offering an estimate of its own.
+- The grid engineer, who would click: A sourced list of the numbers AI companies and researchers have published on AI's electricity use, per question, per model trained or per company-year, each quoted and traced to the page it came from.

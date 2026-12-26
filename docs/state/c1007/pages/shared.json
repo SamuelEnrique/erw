@@ -635,7 +635,7 @@
    "kind": "label",
    "today": "public",
    "at": "site/lib/license.ts:180",
-   "new": "public",
+   "new": "open to everyone",
    "why": "Kept: the legal word, and the short one."
   },
   {
@@ -643,7 +643,7 @@
    "kind": "label",
    "today": "held for {grids}: license needed",
    "at": "site/lib/license.ts:181",
-   "new": "{New York (NYISO)}: needs the publisher's permission",
+   "new": "{New York (NYISO)}: not shown without its publisher's permission",
    "why": "'Held' reads as 'we have it', which is the one thing the visitor cannot use."
   },
   {
@@ -651,7 +651,7 @@
    "kind": "label",
    "today": "held: license needed",
    "at": "site/lib/license.ts:182",
-   "new": "needs the publisher's permission",
+   "new": "not shown without its publisher's permission",
    "why": "The settled words alone."
   },
   {
@@ -715,7 +715,7 @@
    "kind": "label",
    "today": "Incomplete year",
    "at": "site/components/tool/GroupedBars.tsx:60",
-   "new": "Part of the year only",
+   "new": "Part of a year",
    "why": "As above."
   },
   {
@@ -994,7 +994,7 @@
  "terms": [
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "ERCOT",
@@ -1038,11 +1038,11 @@
   },
   {
    "term": "local price",
-   "means": "the price of power at one place on the grid"
+   "means": "the wholesale price of power at one point on the grid"
   },
   {
    "term": "PADD",
-   "means": "one of five federal oil regions, such as the Gulf Coast or East Coast"
+   "means": "one of five federal oil districts, such as the Gulf Coast or East Coast"
   },
   {
    "term": "curtailment",
@@ -1054,7 +1054,7 @@
   },
   {
    "term": "severance tax",
-   "means": "a state tax on oil and gas as it leaves the ground"
+   "means": "a state tax on oil, gas, coal and other minerals taken from the ground"
   },
   {
    "term": "carbon intensity",
@@ -1078,18 +1078,18 @@
   },
   {
    "term": "Python",
-   "means": "a programming language; our package loads the tables into it"
+   "means": "a free programming language, much used for data"
   },
   {
    "term": "Stata",
-   "means": "a statistics program many economists use; our package loads the tables into it"
+   "means": "a statistics program that many economists use"
   },
   {
    "term": "R",
    "means": "a free statistics program; our package loads the tables into it"
   },
   {
-   "term": "needs the publisher's permission",
+   "term": "not shown without its publisher's permission",
    "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
@@ -1114,7 +1114,7 @@
    "when": "a figure waits for its publisher's permission",
    "today": "license needed",
    "at": "site/lib/license.ts:15",
-   "new": "needs the publisher's permission",
+   "new": "not shown without its publisher's permission",
    "why": "Six readers asked whose license; one took 'we need a license' for a legal fault of ours."
   },
   {
@@ -1205,7 +1205,7 @@
    "when": "a file waits for its publisher's permission",
    "today": "held: license needed",
    "at": "site/components/tool/TableDownloads.tsx:42",
-   "new": "needs the publisher's permission",
+   "new": "not shown without its publisher's permission",
    "why": "The settled words alone."
   },
   {

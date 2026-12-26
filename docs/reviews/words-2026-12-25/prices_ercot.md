@@ -83,6 +83,6 @@ A visitor asks: How much more does wholesale power cost in Texas in the evening 
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It tells me how much more electricity sells for in the evening than in the early afternoon on the Texas grid, by area and by year, which I take to be the gap a battery business lives on, though the page never says so.
-- The graduate student, who would click: It shows how much more electricity sells for in Texas late in the day than in the early afternoon, before it reaches anyone's home bill, and lets you compare parts of the state and different years.
-- The grid engineer, who would click: It measures how much dearer wholesale power on the ERCOT grid gets late in the day than in the early afternoon, area by area and year by year, and counts how often the price spiked or went negative.
+- The venture partner, who would click: It shows how much pricier electricity gets on the Texas wholesale market between 4 and 9 pm than just after lunch, for the whole state or one region, in whichever year you pick.
+- The graduate student, who would click: It shows how much more electricity sells for on the Texas grid once the afternoon is over, before it reaches anyone's bill, and lets you compare that gap between parts of the state and between years.
+- The grid engineer, who would click: To show how much dearer real-time power gets at ERCOT's hubs late in the day than just after noon, for each hub and each year.

@@ -55,7 +55,7 @@
    "kind": "hint",
    "today": "What is counted",
    "at": "site/app/storage/places/page.tsx:73",
-   "new": "What is counted",
+   "new": "What these figures count",
    "why": "Kept."
   },
   {
@@ -283,7 +283,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "megawatt-hour (MWh)",
@@ -291,15 +291,15 @@
   },
   {
    "term": "battery hours",
-   "means": "how many hours a full battery lasts at full power"
+   "means": "how many hours a full battery can run at full power"
   },
   {
    "term": "battery unit",
-   "means": "one battery on EIA's list; a site may have several"
+   "means": "one entry on EIA's list, from a single container to a whole site"
   },
   {
    "term": "being built or planned",
-   "means": "reported to the federal government by its developer; some are never built"
+   "means": "on EIA's list and not yet in service; some are never built"
   },
   {
    "term": "balancing authority",
@@ -307,7 +307,7 @@
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "EIA",

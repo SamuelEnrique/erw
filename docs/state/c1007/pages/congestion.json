@@ -329,7 +329,7 @@
    "kind": "hint",
    "today": "What it does not say",
    "at": "site/app/congestion/page.tsx:202",
-   "new": "What it cannot tell you",
+   "new": "What this cannot tell you",
    "why": "Same words as on Grid conditions."
   }
  ],
@@ -393,6 +393,10 @@
   {
    "term": "we have no figure",
    "means": "nobody has published one that we have found, or we have not collected it"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
   }
  ],
  "messages": [

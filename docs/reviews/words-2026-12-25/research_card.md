@@ -44,8 +44,8 @@ A visitor asks: How often does wholesale power in Texas cost less than the gas t
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - CSV: a plain table file that any spreadsheet can open
-- Python: a programming language; the file repeats our calculation
-- Stata: a statistics program many economists use; the file repeats our calculation
+- Python: a free programming language, much used for data
+- Stata: a statistics program that many economists use
 
 **Where the figure comes from:**
 

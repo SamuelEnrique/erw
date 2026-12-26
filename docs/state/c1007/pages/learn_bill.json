@@ -200,14 +200,14 @@
  "terms": [
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "kilowatt-hour (kWh)",
    "means": "the unit on a home power bill; a thousand make one megawatt-hour"
   },
   {
-   "term": "generation",
+   "term": "Generation, on a bill",
    "means": "what your supplier pays to make or buy the electricity"
   },
   {
@@ -236,7 +236,7 @@
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "fixed daily charge",

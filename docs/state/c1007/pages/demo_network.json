@@ -89,11 +89,11 @@
  "terms": [
   {
    "term": "grid",
-   "means": "here, the area one grid operator runs, such as Texas or California"
+   "means": "here, the area one grid operator runs, such as most of Texas"
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "wholesale price",
@@ -105,7 +105,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts; used around the clock, about what eight hundred US homes use"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "demand",

@@ -139,7 +139,7 @@
    "kind": "hint",
    "today": "How a figure here is formed",
    "at": "site/components/demand/Country.tsx:348",
-   "new": "How these figures are made",
+   "new": "How these figures are worked out",
    "why": "Plainer."
   },
   {
@@ -298,7 +298,7 @@
   },
   {
    "term": "gigawatt-hour (GWh)",
-   "means": "one thousand megawatt-hours, a day's electricity for about thirty-four thousand US homes",
+   "means": "one thousand megawatt-hours, a year's electricity for about ninety-four US homes",
    "how": "docs/state/c1007/homes.py: 10,596 kWh a home a year, so 1 GWh is one day of 34,447 homes"
   },
   {
@@ -332,11 +332,11 @@
   },
   {
    "term": "busiest hour",
-   "means": "the year's hour of highest demand; the trade calls it peak demand"
+   "means": "the hour of highest demand in a year or season; the trade says peak"
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   }
  ],
  "messages": [

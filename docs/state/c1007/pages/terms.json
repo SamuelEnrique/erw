@@ -21,8 +21,8 @@
  "line": {
   "today": "The ERW is a Stanford student research project. Nothing on this site is investment advice. All of it may contain errors or gaps, and comes with no warranty.",
   "at": "site/app/terms/page.tsx:66",
-  "new": "The Energy Research Warehouse is a Stanford student research project. Nothing here is investment advice, figures may contain errors, and each source keeps its own license; how to quote a finding is printed under each one.",
-  "template": "The Energy Research Warehouse is a Stanford student research project. Nothing here is investment advice, figures may contain errors, and each source keeps its own license; how to quote a finding is printed under each one.",
+  "new": "The Energy Research Warehouse is a Stanford student research project: nothing here is investment advice, figures may contain errors, and each source keeps its own license.",
+  "template": "The Energy Research Warehouse is a Stanford student research project: nothing here is investment advice, figures may contain errors, and each source keeps its own license.",
   "figures": [],
   "no_file": "Legal words: a restatement of the paragraph under the title. The last clause points at the line Samuel settled on 22 December 2026 for under each finding (site/lib/reuse.ts) and promises nothing new."
  },
@@ -119,8 +119,8 @@
    "means": "what a publisher allows others to do with its figures"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "IP address",

@@ -48,7 +48,7 @@ A visitor asks: What am I paying for on my electricity bill, and how much of it 
 
 - wholesale price: what power costs before a utility delivers it, not what most homes pay
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour
-- generation: what your supplier pays to make or buy the electricity
+- Generation, on a bill: what your supplier pays to make or buy the electricity
 - distribution: the local wires, poles and transformers that reach each home
 - transmission: the high-voltage lines that carry power from plants to cities
 - baseline: a daily amount of use, set by where you live, that costs less

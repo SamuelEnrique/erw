@@ -260,7 +260,7 @@
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "demand",
@@ -312,7 +312,7 @@
   },
   {
    "term": "FERC",
-   "means": "Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power"
+   "means": "Federal Energy Regulatory Commission: oversees interstate gas pipelines and wholesale power, except ERCOT's"
   }
  ],
  "messages": [

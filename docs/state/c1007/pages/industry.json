@@ -179,7 +179,7 @@
   },
   {
    "term": "industrial sector",
-   "means": "factories, farms, mines, oil and gas fields and building sites, counted together"
+   "means": "factories, farms, mines, oil and gas fields and building sites; not datacenters"
   },
   {
    "term": "manufacturing",
@@ -187,7 +187,7 @@
   },
   {
    "term": "net electricity",
-   "means": "electricity bought, plus any made from sun, wind or water, less what is sold"
+   "means": "electricity a factory buys or makes without fuel, minus what it sells"
   },
   {
    "term": "electrical system losses",

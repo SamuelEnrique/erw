@@ -7,7 +7,7 @@ A visitor asks: What could a grid battery earn, and is it worth building?
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 9.1 | **Title** | What a battery earns | A ten-second film of what a battery could earn | |
-| 9.2 | **Under the title** | Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled. | With every price known in advance, a hundred-megawatt four-hour battery could have made USD 8.04 million in Texas in the year to October 2026, too little to repay what it cost. | |
+| 9.2 | **Under the title** | Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled. | With every price known in advance, a hundred-megawatt four-hour battery could have made USD 8.04 million in Texas in the year to October 2026; twenty such years would not repay it. | |
 | 9.3 | **Try first** | (nothing) | Watch the bars: when the battery lasts two hours instead of four, it earns less in every year shown. | |
 | 9.4 | the browser's tab | What a battery earns | A ten-second film of what a battery could earn | |
 | 9.5 | above the film | (nothing) | A battery buys power cheap, sells it high and is paid to stand by | |
@@ -38,6 +38,5 @@ A visitor asks: What could a grid battery earn, and is it worth building?
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It plays a short silent clip of a battery calculator, to show an outsider that a battery that runs longer brings in more in Texas, and that neither size pays for itself.
-- The graduate student, who would click: It is a ten-second silent film of some calculator on this site, made to show that a big Texas battery that can run for four hours brings in more money than one that can run for two, and that neither earns back what it cost.
-- The grid engineer, who would click: It is a silent ten-second clip, meant to lead people to a battery calculator, showing that a two-hour battery in Texas would have taken in less than a four-hour one at past prices, and that neither pays for itself.
+- The venture partner, who would click: It is a short silent clip that makes one investment point: a big battery on the Texas grid would not get its money back on last year's prices, even if it had traded them perfectly.
+- The graduate student, who would click: To show me, with a short silent clip of a moving bar chart, that a giant battery on the Texas power grid would not have earned back its price, even for an owner who guessed every price right.

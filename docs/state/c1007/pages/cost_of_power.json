@@ -66,7 +66,7 @@
    "kind": "link",
    "today": "Method note",
    "at": "site/app/cost-of-power/page.tsx:143",
-   "new": "Method",
+   "new": "How these figures are worked out",
    "why": "As on every page. It stands on this page four times; once here and once at the foot is enough."
   },
   {
@@ -1209,11 +1209,11 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "kilowatt (kW)",
-   "means": "a unit of power, one thousandth of a megawatt"
+   "means": "one thousand watts of power; a US home uses 1.2 on average"
   },
   {
    "term": "megawatt-hour (MWh)",
@@ -1221,19 +1221,19 @@
   },
   {
    "term": "USD per megawatt-hour",
-   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+   "means": "the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour"
   },
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "day-ahead price",
-   "means": "the price set the day before for each hour's power"
+   "means": "the price an auction sets the day before for each hour's power"
   },
   {
    "term": "perfect foresight",
@@ -1253,7 +1253,7 @@
   },
   {
    "term": "PUE",
-   "means": "all the power a datacenter draws, divided by what its computers draw"
+   "means": "power usage effectiveness: all a datacenter draws, divided by what its computers draw"
   },
   {
    "term": "four summer peaks (4CP)",
@@ -1301,11 +1301,11 @@
   },
   {
    "term": "zone",
-   "means": "an area whose buyers pay one average price for power"
+   "means": "an area where everyone buying power for customers pays one average price"
   },
   {
    "term": "hub",
-   "means": "a group of points whose average price stands for an area"
+   "means": "a set of points on the wires whose average price stands for an area"
   },
   {
    "term": "node",
@@ -1324,8 +1324,8 @@
    "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "we have no figure",

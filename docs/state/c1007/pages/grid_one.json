@@ -498,7 +498,7 @@
    "kind": "column head",
    "today": "Hours held",
    "at": "site/components/grid/YourGrid.tsx:172",
-   "new": "Hours published",
+   "new": "Hours counted",
    "why": "It is EIA that leaves hours out."
   },
   {
@@ -591,7 +591,7 @@
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "wholesale price",
@@ -631,7 +631,7 @@
   },
   {
    "term": "net generation",
-   "means": "the electricity made, less what the power stations use themselves"
+   "means": "the electricity made, minus what the power stations use themselves"
   },
   {
    "term": "degree day",
@@ -667,7 +667,7 @@
    "when": "the fold on what is below",
    "today": "Who runs this grid, where its power comes from, what it costs, how clean it is, what is being built and what makes it different. Numbers come from the warehouse's tables, each with its source; the text is written for this page and cites its sources.",
    "at": "site/components/grid/YourGrid.tsx:485",
-   "new": "Every figure names its source. Hours are Texas time (Central) unless they say UTC, named by their start. How power enters and leaves this grid is on two other tabs: Map of power flows, and Imports and exports by grid.",
+   "new": "Every figure names its source. Hours are Central time unless they say UTC, named by their start. How power enters and leaves this grid is on two other tabs: Map of power flows, and Imports and exports by grid.",
    "why": "The list of headings said what the eye sees. The grid does not end at the state line, so 'crosses the state line' was untrue. Until the hourly charts carry their own label, add: The charts' own scale is in UTC (numbers review, C1003-35)."
   },
   {
@@ -730,7 +730,7 @@
    "when": "the waiting list could not be loaded",
    "today": "No position of ERCOT's interconnection queue could be read for this page. ERCOT publishes the queue:",
    "at": "site/components/grid/YourGrid.tsx:364",
-   "new": "The list of projects could not be loaded. Reload the page in a minute, or see the operator's own list: {link}.",
+   "new": "The list of projects did not load. Reload the page in a minute, or see the operator's own list: {link}.",
    "why": "What to do, twice."
   },
   {
@@ -821,7 +821,7 @@
    "when": "California's page, the warnings did not load",
    "today": "The notices could not be read",
    "at": "site/components/grid/Reliability.tsx:107",
-   "new": "The list of warnings could not be loaded. Reload the page in a minute.",
+   "new": "The list of warnings did not load. Reload the page in a minute.",
    "why": "Without our error text."
   },
   {

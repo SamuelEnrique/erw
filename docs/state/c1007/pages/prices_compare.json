@@ -72,7 +72,7 @@
    "kind": "heading",
    "today": "Choose",
    "at": "site/app/prices/compare/page.tsx:205",
-   "new": "Choose what to compare",
+   "new": "Pick what to compare",
    "why": "Finishes the sentence."
   },
   {
@@ -112,7 +112,7 @@
    "kind": "link",
    "today": "Day-ahead",
    "at": "site/lib/pricecompare.ts:27",
-   "new": "Day-ahead",
+   "new": "Day-ahead price",
    "why": "Kept, with Real-time. Each has its settled definition as the hover."
   },
   {
@@ -216,7 +216,7 @@
    "kind": "menu option",
    "today": "none",
    "at": "site/app/prices/compare/page.tsx:128",
-   "new": "Choose a place",
+   "new": "Pick a place",
    "why": "Two boxes that said 'none' read as broken."
   },
   {
@@ -351,7 +351,7 @@
   },
   {
    "term": "grid",
-   "means": "here, the area one grid operator runs, such as Texas or California"
+   "means": "here, the area one grid operator runs, such as most of Texas"
   },
   {
    "term": "not shown without its publisher's permission",
@@ -368,6 +368,10 @@
   {
    "term": "MISO",
    "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
   }
  ],
  "messages": [

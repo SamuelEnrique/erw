@@ -126,7 +126,7 @@ A visitor asks: What could a solar farm, a wind farm or a gas plant earn selling
 **Defined on this page, on pointing at the word:**
 
 - average price: the plain average of every hour's price, day and night
-- income: what its electricity sells for, minus a gas plant's fuel; before yearly costs
+- income: sales, minus what it pays for fuel or charging; before yearly costs
 - wholesale price: what power costs before a utility delivers it, not what most homes pay
 - price it was paid (capture price): the average price of its electricity, hours of high output counting for more
 - gas peaker: a gas plant; here it runs whenever the price covers its gas
@@ -148,7 +148,7 @@ A visitor asks: What could a solar farm, a wind farm or a gas plant earn selling
 - reserves: standby power, and fine adjustments, that a grid operator pays for
 - net present value: what the owners' future cash is worth today, minus what they put in
 - return the owners ask for (hurdle rate): the yearly return below which the owners would rather not build
-- yearly return to the owners (IRR): what the owners' own money would earn a year over the plant's life
+- yearly return to the owners (IRR): what the owners' own money would earn a year over the project's life
 - debt payments covered: a year's income minus fixed yearly costs, divided by the year's debt payments
 - fixed yearly costs (fixed O&M): what operating, maintaining and insuring it costs each year, used or not
 - federal tax credit for producing: money off the owners' taxes for each megawatt-hour made in the first ten years

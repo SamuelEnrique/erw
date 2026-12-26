@@ -99,6 +99,5 @@ A visitor asks: How has the wholesale price of evening power in Texas changed si
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It lets me check whether wholesale power in Texas now costs more after about 4 pm than it does earlier in the afternoon, by putting one year next to another.
-- The graduate student, who would click: You choose a place in Texas and two years, and it shows whether wholesale electricity cost more in the evening than in the early afternoon in each of them, and by how much.
-- The grid engineer, who would click: To set two years of ERCOT spot prices next to each other and see how much more the 4 to 9 pm block costs than the early afternoon, for one location and for a month or a whole year.
+- The venture partner, who would click: It shows how much extra Texas power fetches on the trading market late in the day compared with just after lunch, and lets me put any two years side by side to see whether that gap is growing.
+- The graduate student, who would click: To let me check how much more expensive electricity was on the Texas wholesale market from 4 to 9 pm than just after midday, and whether that gap has changed between any two years I pick.

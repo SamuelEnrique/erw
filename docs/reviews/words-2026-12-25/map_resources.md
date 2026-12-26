@@ -80,7 +80,7 @@ A visitor asks: Where are the best wind, sun and fuels in the US, and where do d
 
 **Defined on this page, on pointing at the word:**
 
-- geothermal: power made with the heat of the earth
+- geothermal: power made with heat from deep underground
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour
 - interconnection queue: projects that asked to connect and still wait, neither running nor dropped out
@@ -92,7 +92,7 @@ A visitor asks: Where are the best wind, sun and fuels in the US, and where do d
 - shale: a tight rock that gives up its oil or gas only when cracked
 - rock basin: a wide dip in the earth's crust, filled with layers of rock
 - watershed: all the land that drains into one river
-- lease: the government's grant of an area for a term of years
+- lease (offshore wind): the government's grant of an area for a term of years
 - generator: one entry on EIA's list: a turbine, or a block of panels or batteries
 - critical minerals: minerals the federal government calls essential, whose supply could be cut off
 - square of the map: the map is made of squares, each with one average value
@@ -117,6 +117,6 @@ A visitor asks: Where are the best wind, sun and fuels in the US, and where do d
 
 **What its last readers took it for:**
 
-- The venture partner, who would not click: A map of the United States where you switch layers on and off to compare the energy nature offers in a place with the plants and projects that are there or on the way.
-- The graduate student, who would click: It is a map of the country where I can switch on one natural source of power after another and compare those places with the power plants that are running, planned or waiting for a hookup.
-- The grid engineer, who would click: It is a US map you build up in layers, to see how good a place is for wind, solar, geothermal, hydro, shale or biomass, and which plants are running, planned or asking to connect there.
+- The venture partner, who would click: To see on one US map where developers are lining up to plug new power plants into the grid, and whether those spots have good wind, sun, gas or underground heat.
+- The graduate student, who would click: A map of the United States for checking whether the places with good wind, sun, rivers, coal or gas are also the places where plants stand, or where companies are asking to build them.
+- The grid engineer, who would click: A map of the United States where you lay wind, sun, underground heat, rivers, coal and shale over the plants already built and, county by county, the projects asking for a grid connection.

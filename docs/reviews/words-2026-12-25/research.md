@@ -78,8 +78,8 @@ A visitor asks: What has ERW already worked out from the energy data, and can I 
 - nominal dollars: dollars as they were spent that year, not adjusted for inflation
 - median: the middle value, with half of the others above it and half below
 - CSV: a plain table file that any spreadsheet can open
-- Python: a programming language; the file repeats our calculation
-- Stata: a statistics program many economists use; the file repeats our calculation
+- Python: a free programming language, much used for data
+- Stata: a statistics program that many economists use
 - standard error (SE): how far off an estimate typically is, by chance alone
 - p-value (p): how often chance alone would give a result at least this large
 

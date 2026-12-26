@@ -85,6 +85,6 @@ A visitor asks: Where is wholesale power cheapest in Texas, California and the c
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It lets you rank a few American regions by what electricity costs in bulk, and see where it is cheap, where it jumps around, and where it sometimes goes for less than nothing.
-- The graduate student, who would click: It compares what electricity sells for in bulk, before it reaches anybody's bill, across areas of Texas, California and the plains over the past year or a single month, so you can see who pays least and where the price swings or drops under nothing.
-- The grid engineer, who would click: It ranks pricing points in the Texas, California and central plains markets by average wholesale price, negative-price hours, price spikes and daily spread, and lets me set any two side by side.
+- The venture partner, who would click: A league table of what electricity sells for in bulk in three parts of the US, which you can re-rank by price, by how often it goes negative or by how much it swings in a day, I suppose to see where a big power user or a battery would do well.
+- The graduate student, who would click: It ranks parts of Texas, California and the Plains by what electricity traded for before it reached anyone's bill, so you can see where it was low, where it was high and where the price even went negative.
+- The grid engineer, who would click: It ranks trading hubs and load zones in the Texas, California and SPP markets by average market price over a year or a single month, and lets you re-rank them by negative hours, price spikes, daily spread or carbon.

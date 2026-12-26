@@ -413,7 +413,7 @@
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "EIA",
@@ -437,7 +437,7 @@
   },
   {
    "term": "grid",
-   "means": "here, the area one grid operator runs, such as Texas or California"
+   "means": "here, the area one grid operator runs, such as most of Texas"
   },
   {
    "term": "day-ahead price",
@@ -488,7 +488,7 @@
    "when": "no months",
    "today": "returned no rows",
    "at": "site/components/grid/Emissions.tsx:224",
-   "new": "The months could not be loaded. Reload the page in a minute.",
+   "new": "The months did not load. Reload the page in a minute.",
    "why": "As above."
   },
   {

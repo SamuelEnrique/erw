@@ -25,8 +25,8 @@
  "line": {
   "today": "Every generating unit in EIA's monthly inventory, operating and planned, the interconnection queue positions that are not withdrawn, and the datacenters the ERW holds, on one map. Choose any grids, technologies, statuses, states, kinds and sizes; click a unit for its card.",
   "at": "site/app/map/page.tsx:69",
-  "new": "About 295,000 MW of US power plants and batteries were planned or being built in November 2026, one new megawatt for every five already built. Nearly a third of the new ones are in Texas.",
-  "template": "About {planned_mw} MW of US power plants and batteries were planned or being built in {inventory_month}, one new megawatt for every {number_in_words} already built. {state_share_in_words} of the new ones are in {first_state}.",
+  "new": "About 295,000 MW of US power plants and batteries were planned or being built in November 2026, one new megawatt for every five already built.",
+  "template": "About {mw} MW of US power plants and batteries were planned or being built in {month}, one new megawatt for every {ratio_in_words} already built.",
   "figures": [
    {
     "text": "295,000",
@@ -106,7 +106,7 @@
    "kind": "option",
    "today": "Planned units",
    "at": "warehouse/derived/project_map.py:107",
-   "new": "Planned or being built",
+   "new": "Being built or planned",
    "why": "It holds both."
   },
   {
@@ -718,23 +718,23 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "capacity",
-   "means": "the most power a plant or battery can deliver at once"
+   "means": "the most power a plant or battery can deliver at any one moment"
   },
   {
    "term": "planned",
-   "means": "reported to the federal government by its developer; some are never built"
+   "means": "on EIA's list and not yet in service; some are never built"
   },
   {
    "term": "interconnection queue",
-   "means": "projects waiting for permission to connect to the grid"
+   "means": "projects that asked to connect and still wait, neither running nor dropped out"
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "ERCOT",
@@ -778,15 +778,15 @@
   },
   {
    "term": "geothermal",
-   "means": "power made with the heat of the earth"
+   "means": "power made with heat from deep underground"
   },
   {
    "term": "kilovolt (kV)",
    "means": "a thousand volts; a line of higher voltage can carry more power"
   },
   {
-   "term": "license needed",
-   "means": "the publisher's permission is needed before this figure can be shown here"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "the rest of the country",

@@ -153,7 +153,7 @@
    "kind": "hint",
    "today": "How fast it can discharge.",
    "at": "site/lib/customerbattery.ts:32",
-   "new": "How much power it can give at once",
+   "new": "How much power it can give at any one moment",
    "why": ""
   },
   {
@@ -312,7 +312,7 @@
   },
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   },
   {
    "term": "kilowatt (kW)",
@@ -325,7 +325,7 @@
   },
   {
    "term": "battery hours",
-   "means": "how many hours a full battery lasts at full power"
+   "means": "how many hours a full battery can run at full power"
   },
   {
    "term": "round-trip efficiency",
@@ -338,7 +338,7 @@
   },
   {
    "term": "utility",
-   "means": "the company or city office that delivers electricity and sends the bill"
+   "means": "a company or agency that sells power or runs the wires in one area"
   }
  ],
  "messages": [

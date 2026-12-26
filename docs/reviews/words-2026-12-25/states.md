@@ -92,7 +92,7 @@ A visitor asks: What does each state make its electricity from, and what do its 
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - terawatt-hour (TWh): one million megawatt-hours
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
-- full power (nameplate): the most its maker says a plant can deliver at any one moment
+- full power (nameplate): the most its maker says it can deliver at any one moment
 - full power in summer heat: the most it can deliver on a hot day, when plants lose some power
 - full-service and energy-only: a full-service utility sells and delivers power; an energy-only seller only sells it
 - source not named by EIA: power EIA counts in the total without saying what made it
@@ -104,7 +104,7 @@ A visitor asks: What does each state make its electricity from, and what do its 
 - severance tax: a state tax on oil, gas, coal and other minerals taken from the ground
 - trillion Btu (TBtu): a trillion British thermal units, about the energy in 28,000 homes' yearly electricity
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- gigawatt-hour (GWh): one thousand megawatt-hours
+- gigawatt-hour (GWh): one thousand megawatt-hours, a year's electricity for about ninety-four US homes
 - gigawatt (GW): one thousand megawatts
 - generator: one entry on EIA's list: a turbine, or a block of panels or batteries
 - pumped storage: water pumped uphill with spare power, then let down to make power

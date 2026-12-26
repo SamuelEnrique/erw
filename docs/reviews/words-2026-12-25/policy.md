@@ -87,7 +87,7 @@ A visitor asks: Which energy rules and laws are coming, and can I still have a s
 - large users: datacenters, factories and others whose demand is as big as a town's
 - grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - importance: how much a document may change the energy business, as an AI model judges
-- AI model: a computer program trained to read and write text
+- AI model: a program that learned from large amounts of data, for example to write text
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - Dth/d: dekatherms a day: how much gas a pipeline can carry, measured by heat
 - MISO: Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana
@@ -110,6 +110,6 @@ A visitor asks: Which energy rules and laws are coming, and can I still have a s
 
 **What its last readers took it for:**
 
-- The venture partner, who would not click: It keeps track of what Washington and the states are deciding on energy, how far each decision has got, and how long you have left to have your say.
-- The graduate student, who would click: It keeps a running list of what Washington's energy and environment agencies, and some states, are deciding, so that anyone can see where each decision stands and write in before the deadline.
-- The grid engineer, who would click: It is a docket tracker: what federal agencies, states and grid operators have pending on energy, and by what day you must file if you want a say.
+- The venture partner, who would click: It is a watch list for people with money in energy or datacenters: what Washington's energy regulators are about to decide, how long you have to object, and which states have put conditions on plugging in a datacenter.
+- The graduate student, who would click: It keeps watch on what federal agencies and state legislatures are deciding about pipelines, power plants and datacenters, tells you until when the public can still speak up, and sends you to the original documents.
+- The grid engineer, who would click: It keeps track of what the federal energy agencies have proposed and decided, with the dates to comment or intervene, and it lists the state laws and bills on datacenters and other large loads.

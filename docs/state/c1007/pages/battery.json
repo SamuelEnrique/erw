@@ -973,11 +973,11 @@
   },
   {
    "term": "battery hours",
-   "means": "how many hours a full battery lasts at full power"
+   "means": "how many hours a full battery can run at full power"
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "kilowatt (kW)",
@@ -997,7 +997,7 @@
   },
   {
    "term": "income",
-   "means": "what the battery is paid, less what it pays to charge; before yearly costs"
+   "means": "sales, minus what it pays for fuel or charging; before yearly costs"
   },
   {
    "term": "monthly hiring fee (toll)",
@@ -1005,7 +1005,7 @@
   },
   {
    "term": "capacity payment",
-   "means": "what some grids pay for a promise to be there when power is short"
+   "means": "what some grids pay a plant or battery just for being ready to run"
   },
   {
    "term": "Regulation Up and Regulation Down",
@@ -1033,11 +1033,11 @@
   },
   {
    "term": "day-ahead price",
-   "means": "the price set the day before for each hour's power"
+   "means": "the price an auction sets the day before for each hour's power"
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "round-trip efficiency",
@@ -1045,7 +1045,7 @@
   },
   {
    "term": "net present value",
-   "means": "what the owners' future cash is worth today, less what they put in"
+   "means": "what the owners' future cash is worth today, minus what they put in"
   },
   {
    "term": "worth today (present value)",
@@ -1057,11 +1057,11 @@
   },
   {
    "term": "yearly return to the owners (IRR)",
-   "means": "what the owners' own money would earn a year over the battery's life"
+   "means": "what the owners' own money would earn a year over the project's life"
   },
   {
    "term": "debt payments covered",
-   "means": "a year's income less fixed yearly costs, divided by the year's debt payments"
+   "means": "a year's income minus fixed yearly costs, divided by the year's debt payments"
   },
   {
    "term": "fixed yearly costs (fixed O&M)",
@@ -1104,8 +1104,8 @@
    "means": "ISO New England, the grid operator for the six New England states"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "we have no figure",
@@ -1117,7 +1117,7 @@
    "when": "the answer in one sentence, above the tiles",
    "today": "Over the last twelve months a 100 MW, 4-hour battery in ERCOT would have earned USD 80.40 per kW with perfect foresight of prices, 33 percent of it from ancillary services, and would have covered its debt 2.58 times.",
    "at": "site/app/cost-of-power/battery/Scenarios.tsx:216",
-   "new": "It would cost USD {cost} to build, by {Lazard's} figures. What it made that year, less yearly costs, covers its debt payments {times} times. But only {share} percent is borrowed, and after wear and tax {life} years like it leave the owners short.",
+   "new": "It would cost USD {cost} to build, by {Lazard's} figures. What it made that year, after yearly costs, covers its debt payments {times} times. But only {share} percent is borrowed, and after wear and tax {life} years like it leave the owners short.",
    "why": "All six readers of two rounds looked for the cost to build beside the income. The cost follows the battery hours by itself, so this sentence answers the first thing to try. The first line has the income."
   },
   {
@@ -1222,7 +1222,7 @@
    "when": "a grid whose prices need a license (PJM, New York, New England)",
    "today": "held, not shown: license needed",
    "at": "site/lib/batterystack.ts:40",
-   "new": "we need a license",
+   "new": "not shown without its publisher's permission",
    "why": "The site's one phrase for it."
   },
   {

@@ -60,7 +60,7 @@ A visitor asks: Is my part of the country using more electricity than it did?
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators
 - Lower 48: the United States without Alaska and Hawaii
 - demand: the power the grid has to supply, averaged over each hour
-- gigawatt-hour (GWh): one thousand megawatt-hours, a day's electricity for about thirty-four thousand US homes
+- gigawatt-hour (GWh): one thousand megawatt-hours, a year's electricity for about ninety-four US homes
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - we have no figure: nobody has published one that we have found, or we have not collected it
@@ -68,7 +68,7 @@ A visitor asks: Is my part of the country using more electricity than it did?
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - margin of error: the method's largest miss on years kept from it in a test
 - what the weather explains: the change to expect from a year's weather alone, judged by the earlier years
-- busiest hour: the year's hour of highest demand; the trade calls it peak demand
+- busiest hour: the hour of highest demand in a year or season; the trade says peak
 - grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 
 **Where the figure comes from:**

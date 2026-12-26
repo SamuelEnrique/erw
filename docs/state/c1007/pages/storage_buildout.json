@@ -136,7 +136,7 @@
    "kind": "headline",
    "today": "Added over the last twelve months, net of retirements",
    "at": "site/app/storage/buildout/view.tsx:68",
-   "new": "Added in the year to {month}, less any shut down",
+   "new": "Added in the year to {month}, minus any shut down",
    "why": "Net of retirements is an accountant's phrase; 'the twelve months before' left readers asking before what."
   },
   {
@@ -256,7 +256,7 @@
    "kind": "column head",
    "today": "Added in 12 months, MW",
    "at": "site/app/storage/buildout/parts.tsx:218",
-   "new": "Added in 12 months, less any shut down, MW",
+   "new": "Added in 12 months, minus any shut down, MW",
    "why": "As the large number: both are net."
   },
   {
@@ -300,7 +300,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "megawatt-hour (MWh)",
@@ -308,7 +308,7 @@
   },
   {
    "term": "battery hours",
-   "means": "how many hours a full battery lasts at full power"
+   "means": "how many hours a full battery can run at full power"
   },
   {
    "term": "full solar output",
@@ -320,7 +320,7 @@
   },
   {
    "term": "battery unit",
-   "means": "one battery on EIA's list; a site may have several"
+   "means": "one entry on EIA's list, from a single container to a whole site"
   },
   {
    "term": "EIA",
@@ -332,7 +332,7 @@
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "ERCOT",
@@ -373,7 +373,7 @@
   },
   {
    "term": "full power (nameplate)",
-   "means": "the most its maker says a battery can deliver at any one moment"
+   "means": "the most its maker says it can deliver at any one moment"
   }
  ],
  "messages": [
@@ -381,7 +381,7 @@
    "when": "the yearly figures could not be read",
    "today": "no data for the storage build-out: {reason}",
    "at": "site/app/storage/buildout/view.tsx:47",
-   "new": "The yearly figures could not be read. Reload the page in a few minutes, or open Batteries by place in the menu."
+   "new": "The yearly figures did not load. Reload the page in a minute, or open Batteries by place in the menu."
   },
   {
    "when": "the place chosen has no battery",

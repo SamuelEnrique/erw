@@ -23,8 +23,8 @@
  "line": {
   "today": "Before a power plant or a battery can connect to the grid it waits in a queue for a study and an agreement. Choose a grid and a technology: how much capacity is waiting and since when, what became of the requests of earlier years, and how long the ones that were built took. From Berkeley Lab and GridTracker's record of every request, through the end of 2025.",
   "at": "site/app/queues/page.tsx:196",
-  "new": "Of the requests to connect a power plant or battery to the US grid from 2000 to 2020, fewer than one in five were built. Seven in ten had dropped out by the end of 2025.",
-  "template": "Of the requests to connect a power plant or battery to {the grid of the place chosen} from {first_year} to {last_year_counted}, {operating_share_in_words} were built. {withdrawn_share_in_words} had dropped out by the end of {last_year}.",
+  "new": "Seven in ten of the power plants and batteries that asked to join the US grid from 2000 to 2020 had dropped out by the end of 2025, and fewer than one in five were built.",
+  "template": "{dropped_share_in_words} of the power plants and batteries that asked to join the US grid from {first_year} to {last_year} had dropped out by the end of {year_of_the_record}, and {built_share_in_words} were built.",
   "figures": [
    {
     "text": "Seven in ten",
@@ -425,14 +425,14 @@
    "kind": "a part that opens",
    "today": "How it is computed",
    "at": "site/app/queues/page.tsx:318",
-   "new": "How it is worked out",
+   "new": "How these figures are worked out",
    "why": "Plainer."
   }
  ],
  "terms": [
   {
    "term": "interconnection queue",
-   "means": "projects waiting for permission to connect to the grid"
+   "means": "projects that asked to connect and still wait, neither running nor dropped out"
   },
   {
    "term": "request",
@@ -449,7 +449,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "median",
@@ -457,7 +457,7 @@
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "ERCOT",

@@ -191,7 +191,7 @@
   },
   {
    "term": "PUE",
-   "means": "power usage effectiveness: a datacenter's whole use divided by its computers'; lower is better"
+   "means": "power usage effectiveness: all a datacenter draws, divided by what its computers draw"
   },
   {
    "term": "peer-reviewed",

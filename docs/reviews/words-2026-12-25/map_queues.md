@@ -45,7 +45,7 @@ A visitor asks: What became of the requests to join one grid, year by year?
 
 - interconnection queue: projects that asked to connect and still wait, neither running nor dropped out
 - request: an application to connect a plant or battery; one plant may have several
-- dropped out (withdrawn): given up by its developer, or canceled by the grid operator
+- dropped out (withdrawn): given up by its developer, or canceled by whoever keeps the list
 - running (operating): built and at work, by the grid operator's own list; not used for Texas
 - still waiting: on the list, neither running nor dropped out; some are on hold
 - developer: a company that finds sites, builds on them, and often sells them on
@@ -60,7 +60,7 @@ A visitor asks: What became of the requests to join one grid, year by year?
 - ISO-NE: ISO New England, the grid operator for the six New England states
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - cleared to connect (approved to synchronize): ERCOT has let it start feeding the grid; full operation comes later
-- not known: the grid operator's list does not say what became of the request
+- not known: the list does not say what became of the request
 - MW asked for: the size the list gives each request, those that dropped out included
 - Berkeley Lab: Lawrence Berkeley National Laboratory, a federal research laboratory in California
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois

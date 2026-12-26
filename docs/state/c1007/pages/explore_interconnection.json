@@ -23,8 +23,8 @@
  "line": {
   "today": "An interconnection queue is a grid operator's list of the plants and batteries asking to connect: for each of six ISOs, the positions that entered in each year and what became of them, reached operation, withdrawn or still waiting, in the ISO's own status words.",
   "at": "site/app/explore/interconnection/page.tsx:100",
-  "new": "In 2021 developers asked to connect about 106,000 MW of new power plants and batteries to California's grid. By November 2026 two thirds had dropped out, a third still waited, and almost none was running.",
-  "template": "In {year} developers asked to connect about {mw_asked_for} MW of new power plants and batteries to {the grid chosen}. By {month} {dropped_out_in_words} had dropped out, {still_waiting_in_words} still waited, and {running_in_words} was running.",
+  "new": "Of the 106,000 MW of power plants and batteries that developers asked to connect to California's grid in 2021, almost none was running by November 2026.",
+  "template": "Of the {mw_asked_for} MW of power plants and batteries that developers asked to connect to {the grid chosen} in {year_of_the_most_mw}, {running_share_in_words} was running by {month}.",
   "figures": [
    {
     "text": "106,000",
@@ -418,7 +418,7 @@
  "terms": [
   {
    "term": "interconnection queue",
-   "means": "projects waiting for permission to connect to the grid"
+   "means": "projects that asked to connect and still wait, neither running nor dropped out"
   },
   {
    "term": "request",
@@ -427,7 +427,7 @@
   },
   {
    "term": "dropped out (withdrawn)",
-   "means": "given up by its developer, or canceled by the grid operator"
+   "means": "given up by its developer, or canceled by whoever keeps the list"
   },
   {
    "term": "running (operating)",
@@ -443,7 +443,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "median",
@@ -451,7 +451,7 @@
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "CAISO",
@@ -482,8 +482,8 @@
    "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "cleared to connect (approved to synchronize)",
@@ -491,7 +491,7 @@
   },
   {
    "term": "not known",
-   "means": "the grid operator's list does not say what became of the request"
+   "means": "the list does not say what became of the request"
   },
   {
    "term": "MW asked for",
@@ -540,13 +540,13 @@
    "when": "the other grid operators' figures could not be read",
    "today": "The other queues could not be read.",
    "at": "site/app/explore/interconnection/page.tsx:246",
-   "new": "The other grid operators' figures did not arrive. Reload the page in a few minutes."
+   "new": "The other grid operators' figures did not load. Reload the page in a minute."
   },
   {
    "when": "the page cannot tell how old the counts are",
    "today": "The table's header could not be read, so whether these counts are still its first build's is not known.",
    "at": "site/app/explore/interconnection/page.tsx:85",
-   "new": "We cannot tell how old these counts are. Reload the page in a few minutes."
+   "new": "We cannot tell how old these counts are. Reload the page in a minute."
   },
   {
    "when": "the counts are from the first, faulty version",

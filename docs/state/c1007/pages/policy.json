@@ -411,7 +411,7 @@
   },
   {
    "term": "FERC",
-   "means": "Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power"
+   "means": "Federal Energy Regulatory Commission: oversees interstate gas pipelines and wholesale power, except ERCOT's"
   },
   {
    "term": "NRC",
@@ -439,7 +439,7 @@
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "importance",
@@ -447,7 +447,7 @@
   },
   {
    "term": "AI model",
-   "means": "a computer program trained to read and write text"
+   "means": "a program that learned from large amounts of data, for example to write text"
   },
   {
    "term": "megawatt (MW)",
@@ -600,7 +600,7 @@
    "when": "always, at the foot of New this week",
    "today": "{n} actions and {n} dockets held for thirty days; dockets held {day}; tag rule version {n}; {n} held, not shown",
    "at": "site/app/policy/WeekView.tsx:234",
-   "new": "{n} federal documents and {n} state cases in the last thirty days. The state cases were collected on {day}. {n} more are not shown without their publisher's permission.",
+   "new": "{n} federal documents and {n} state cases in the last thirty days. The state cases were collected on {day}. {n} more are not shown without their publishers' permission.",
    "why": "The version of our rule is of no use to a visitor."
   }
  ],

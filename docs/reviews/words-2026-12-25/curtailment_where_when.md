@@ -85,7 +85,7 @@ A visitor asks: When and where is there more electricity than buyers want?
 - real-time price: the price set every few minutes as the power is used
 - day-ahead price: the price an auction sets the day before for each hour's power
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
-- gigawatt-hour (GWh): one thousand megawatt-hours, a year's use of about ninety-four US homes
+- gigawatt-hour (GWh): one thousand megawatt-hours, a year's electricity for about ninety-four US homes
 - standard time: the winter clock, kept all year, with no daylight saving time
 - Texas average over single points: the plain average of every single point in Texas's four hubs
 

@@ -56,6 +56,6 @@ A visitor asks: What happened to the power in the Christmas storm of 2022, Winte
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It shows, region by region, how much more electricity people used in the big freeze just before Christmas 2022, and that the region with the biggest jump was not the one where the lights went out.
-- The graduate student, who would click: It shows, region by region, how much more electricity people used in the freeze just before Christmas 2022 than they normally would, and that the places where power companies cut people off were not the place where use jumped most.
-- The grid engineer, who would click: It shows how far electricity demand rose, region by region, in the December 2022 freeze, and makes the point that the utilities that had to cut customers off were in the Southeast.
+- The venture partner, who would click: It replays the Christmas 2022 deep freeze on the American grid, area by area: how far power use jumped, how much generation dropped out, and where people were switched off.
+- The graduate student, who would click: It shows, region by region and hour by hour, how the electricity supply held up in the big freeze just before Christmas 2022, and where companies had to switch customers off.
+- The grid engineer, who would click: To show, place by place and hour by hour, how the December 2022 cold pushed demand up while plants failed across the eastern US, and where customers had to be cut off because of it.

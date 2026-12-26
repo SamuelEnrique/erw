@@ -76,7 +76,7 @@ A visitor asks: What does this company run, what does it plan, and how big is it
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - deal: a sale, a financing or a power contract that a news story reported
-- full power (nameplate): the most its maker says a plant can deliver at any one moment
+- full power (nameplate): the most its maker says it can deliver at any one moment
 - in service: already built, on EIA's list; some may be on standby or out of order
 
 **Where the figure comes from:**

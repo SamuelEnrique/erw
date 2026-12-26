@@ -113,7 +113,7 @@ A visitor asks: What happened to the power in Texas in the winter storm of Febru
 - demand: the power the grid has to supply, averaged over each hour
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
-- gigawatt-hour (GWh): one thousand megawatt-hours
+- gigawatt-hour (GWh): one thousand megawatt-hours, a year's electricity for about ninety-four US homes
 - carbon intensity: the CO2 released for each megawatt-hour made
 - likely range: a range that should contain the true figure nineteen times in twenty
 - region: one of the thirteen areas EIA splits the Lower 48 into
@@ -137,6 +137,6 @@ A visitor asks: What happened to the power in Texas in the winter storm of Febru
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: To show in charts what the price and supply of electricity in Texas did during the February 2021 freeze, set beside the two years before and the rest of the country.
-- The graduate student, who would click: It shows, in day-by-day charts set against the two Februaries before, what the February 2021 freeze did to the price and supply of electricity in Texas, and then what the rest of the country's grid was doing on the same days.
-- The grid engineer, who would click: It sets ERCOT's prices, energy delivered, energy generated and CO2 rate for the weeks around Uri beside the same February days of 2019 and 2020, then tries to say how far out of line the usage was, in Texas and in the rest of the Lower 48.
+- The venture partner, who would click: It sets out in charts, day by day, how the Texas power market came apart in the February 2021 freeze: what power cost, how much reached people, how much was made, and how the rest of the country did on the same days.
+- The graduate student, who would click: It uses charts to show what the February 2021 freeze did to electricity in Texas: what it cost in bulk, how much was made and how much reached people, set against the two winters before and the rest of the country.
+- The grid engineer, who would click: It puts numbers on the February 2021 load shed in ERCOT: price, load served, generation and CO2 rate, day by day against 2019 and 2020, with the other EIA regions below for comparison.

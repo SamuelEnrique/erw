@@ -61,7 +61,7 @@ A visitor asks: How much of my oil or gas does the state take, and could it be l
 - severance tax: a state tax on oil, gas, coal and other minerals taken from the ground
 - lease: the right to drill on someone's land, and the wells drilled under it
 - royalty: the share paid to whoever owns the oil and gas under the land
-- barrel: the unit oil is sold in, forty-two gallons
+- barrel: forty-two US gallons, the unit oil is counted in
 - thousand cubic feet: the unit gas is measured in at the well; the trade writes Mcf
 - condensate: a very light oil that comes up with natural gas
 - exemption: a rule that frees a well from the tax, often for some years

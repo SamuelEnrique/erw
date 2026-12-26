@@ -353,7 +353,7 @@
  "terms": [
   {
    "term": "severance tax",
-   "means": "a state tax on oil and gas as it leaves the ground"
+   "means": "a state tax on oil, gas, coal and other minerals taken from the ground"
   },
   {
    "term": "lease",
@@ -361,7 +361,7 @@
   },
   {
    "term": "CSV",
-   "means": "a plain table file that every spreadsheet can save and open"
+   "means": "a plain table file that any spreadsheet can open"
   },
   {
    "term": "exemption",

@@ -20,8 +20,8 @@
  "line": {
   "today": "The address may be mistyped, or the page may have moved.",
   "at": "site/app/not-found.tsx:16",
-  "new": "The address may be mistyped, or the page may have moved. This site holds figures on US energy, each with its source; its pages are in the menu above.",
-  "template": "The address may be mistyped, or the page may have moved. This site holds figures on US energy, each with its source; its pages are in the menu above.",
+  "new": "The address may be mistyped, or the page may have moved; every page of the site is in the menu above.",
+  "template": "The address may be mistyped, or the page may have moved; every page of the site is in the menu above.",
   "figures": [],
   "no_file": "The page stands for any wrong address; no figure belongs to it."
  },

@@ -309,7 +309,7 @@
    "kind": "link",
    "today": "Method, sources and gaps",
    "at": "site/app/demand/page.tsx:229",
-   "new": "Sources, method and what is missing",
+   "new": "How these figures are worked out, and what is missing",
    "why": "Same words as on The grid."
   }
  ],
@@ -324,11 +324,11 @@
   },
   {
    "term": "busiest hour",
-   "means": "the year's hour of highest demand; the trade calls it peak demand"
+   "means": "the hour of highest demand in a year or season; the trade says peak"
   },
   {
    "term": "grid",
-   "means": "here, the area one grid operator runs, such as Texas or California"
+   "means": "here, the area one grid operator runs, such as most of Texas"
   },
   {
    "term": "Lower 48",
@@ -349,7 +349,7 @@
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "NYISO",

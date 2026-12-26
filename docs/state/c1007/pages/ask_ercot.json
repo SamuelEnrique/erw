@@ -26,8 +26,8 @@
  "line": {
   "today": "A question about the Texas grid, answered from the ERCOT tables of the warehouse and the ERCOT page's own text. For the other grids it answers only what four pages show: curtailment, what a datacenter pays, the capture price and the resource layers; the general chat covers the whole warehouse.",
   "at": "site/app/ask/ercot/page.tsx:30",
-  "new": "The real-time wholesale price of power in Texas averaged 3.7 cents a kilowatt-hour in October 2026. Ask for such a figure, or how something works: an AI model answers from our data and shows its source.",
-  "template": "The real-time wholesale price of power in Texas averaged {cents_per_kwh} cents a kilowatt-hour in {month}. Ask for such a figure, or how something works: an AI model answers from our data and shows its source.",
+  "new": "Ask for a figure such as this one: the real-time wholesale price of power in Texas averaged 3.7 cents a kilowatt-hour in October 2026.",
+  "template": "Ask for a figure such as this one: the real-time wholesale price of power in Texas averaged {cents_per_kwh} cents a kilowatt-hour in {month}.",
   "figures": [
    {
     "text": "3.7",
@@ -231,7 +231,7 @@
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "wholesale price",

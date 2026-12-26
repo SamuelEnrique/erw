@@ -784,11 +784,11 @@
   },
   {
    "term": "grid",
-   "means": "here, the area one grid operator runs, such as Texas or California"
+   "means": "here, the area one grid operator runs, such as most of Texas"
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "CAISO",
@@ -852,11 +852,11 @@
   },
   {
    "term": "charging",
-   "means": "taking in energy to store it, from the grid or a plant beside it"
+   "means": "taking in electricity to store it, from the grid or a plant beside it"
   },
   {
    "term": "battery hours",
-   "means": "how many hours a full battery lasts at full power"
+   "means": "how many hours a full battery can run at full power"
   },
   {
    "term": "what plants said they could make",

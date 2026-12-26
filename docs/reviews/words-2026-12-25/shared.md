@@ -134,8 +134,8 @@ A visitor asks: What is this site, and where do I find what I came for?
 - available wind and solar output: what a wind or solar farm could make in the weather it has
 - UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 - CSV: a plain table file that any spreadsheet can open
-- Python: a programming language; our package loads the tables into it
-- Stata: a statistics program many economists use; our package loads the tables into it
+- Python: a free programming language, much used for data
+- Stata: a statistics program that many economists use
 - R: a free statistics program; our package loads the tables into it
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it

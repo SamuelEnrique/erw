@@ -50,7 +50,7 @@ A visitor asks: How much battery power does my state have, and what is being bui
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - battery hours: how many hours a full battery can run at full power
 - battery unit: one entry on EIA's list, from a single container to a whole site
-- being built or planned: reported to the federal government by its developer; some are never built
+- being built or planned: on EIA's list and not yet in service; some are never built
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators
 - grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
@@ -73,6 +73,6 @@ A visitor asks: How much battery power does my state have, and what is being bui
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It lets me put any two US states, or two grid regions, next to each other and see how much grid-scale battery capacity each has running, how many hours it can deliver, and what is in the pipeline.
-- The graduate student, who would click: You look up how much very big battery capacity (the kind at power sites, not in houses) each American state has, and set two states next to each other to see who has more now, how that grew, and what is supposed to be built next.
-- The grid engineer, who would click: It puts any two US states or balancing authority areas next to each other and shows how much grid-scale storage each has running, how much energy it can hold, and what is in the pipeline.
+- The venture partner, who would click: It lets you look up how much big-battery capacity each US state has today and has coming, and set two states against each other, using federal data.
+- The graduate student, who would click: It lets anyone look up how much big battery equipment each US state has on its electric grid, how long it can keep going and how much more is coming, and set one state against another.
+- The grid engineer, who would click: To look up how much grid battery capacity a state or balancing authority has, how long it lasts at full output and how much more is on the way, and to hold two of them against each other.

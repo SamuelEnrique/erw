@@ -104,6 +104,6 @@ A visitor asks: How clean is my grid's electricity, and at what hour is it clean
 
 **What its last readers took it for:**
 
-- The venture partner, who would not click: It lets you compare how much carbon comes with the electricity in different parts of the US, and find the times of day when each part's power carries the least.
-- The graduate student, who would click: It compares parts of the US by how much CO2 comes with their electricity, and shows at what hours and in which months each one's power is least polluting and how that has changed since 2018.
-- The grid engineer, who would click: It ranks the seven US power market areas by CO2 rate, hour by hour and back to 2018, and for a few of them shows when the carbon-free share peaks and how far a yearly clean-power purchase matches real hourly load.
+- The venture partner, who would click: It shows how much CO2 comes with the electricity on the seven big US grids that run their own power markets, now and over the years, and lets you check whether a company gets cleaner or cheaper power by buying carbon-free power or by changing the hours it uses it.
+- The graduate student, who would click: It compares how much carbon dioxide comes with the electricity in seven parts of the United States, now and back to 2018, and then shows what would change if someone used their power at other times of the day.
+- The grid engineer, who would click: To compare the seven US market operators by the CO2 behind each megawatt-hour, now and over the years, and to show how well a buyer's purchases or shifted load line up with the low-carbon hours.

@@ -72,7 +72,7 @@ A visitor asks: Can I just ask my own question about US energy and get a sourced
 - curtailment: wind or solar power that was available and not taken
 - interconnection queue: projects that asked to connect and still wait, neither running nor dropped out
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- AI model: a computer program trained to read and write text
+- AI model: a program that learned from large amounts of data, for example to write text
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
 - UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
@@ -99,6 +99,5 @@ A visitor asks: Can I just ask my own question about US energy and get a sourced
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: A question box where an AI digs out a number about American power for me, so I can quote it and say where it came from.
-- The graduate student, who would click: It is a question box: I type what I want to know about American electricity, and a computer program finds one number for me and says whose number it is, so I could footnote it.
-- The grid engineer, who would click: You put a question about the US grid in plain words, an AI model looks the number up in published data, and you get it back with the name of whoever published it.
+- The venture partner, who would click: It is a chatbot that only knows US power and fuel numbers: you ask in plain English and get a figure back with the name of whoever published it, so you can quote it without digging through grid operators' files.
+- The graduate student, who would click: It lets someone like me ask about American electricity in ordinary English and get back a number, with the name of whoever published it, instead of hunting through government tables.

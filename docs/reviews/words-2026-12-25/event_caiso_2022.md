@@ -49,6 +49,6 @@ A visitor asks: What happened to the power in California in the heat wave of Sep
 
 **What its last readers took it for:**
 
-- The venture partner, who would not click: It is a look back at ten very hot days in 2022 for California's grid: how much electricity people used, and what the people running the grid told everyone to do about it.
-- The graduate student, who would click: It is a short record of one crisis: how much electricity California used during ten very hot days in 2022, and when the people who run its grid asked the public to cut back or declared an emergency.
-- The grid engineer, who would click: A look back at the ten-day heat wave of 2022: how high the load went on the California ISO's system compared with the two years before, and which alerts and emergency notices the operator sent out each day.
+- The venture partner, who would click: It replays the ten days in 2022 when California came one step from cutting people's power, and shows why early evening was the dangerous part.
+- The graduate student, who would click: It lets someone who wasn't there go back over ten very hot days in California in 2022 and see how close the state came to cutting people's electricity, through the warnings sent out each day and charts of how much power was being used.
+- The grid engineer, who would click: It goes back over the ten days of the 2022 California heat wave with hourly grid data and CAISO's notices: how far demand rose, which alerts went out, and how close the evening of 6 September came to load shedding.

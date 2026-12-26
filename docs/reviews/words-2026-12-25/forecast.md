@@ -190,6 +190,6 @@ A visitor asks: How much power will your region need the next day, and how far o
 
 **What its last readers took it for:**
 
-- The venture partner, who would not click: It puts the site's own forecast of the next day's electricity demand in each part of the US beside the grid operator's, adds prices for three markets, and keeps score of how wrong each one was.
-- The graduate student, who would not click: It guesses how much electricity each part of the country will use tomorrow (and, in three places, what it will cost), sets that guess beside the one from the people who run the grid, and keeps a record of how wrong each turned out to be.
-- The grid engineer, who would click: An outside group's public score sheet: they predict tomorrow's hourly load for each US region, set it beside the operator's own day-ahead number, and show how far off both have been.
+- The venture partner, who would not click: It keeps score of how close next-day electricity forecasts come to what really gets used, place by place, with the official forecast set against a deliberately simple home-made one.
+- The graduate student, who would click: It keeps score of how close day-ahead guesses about electricity use came to what was really used, in Texas and other parts of the US, setting the official forecast beside a simple one the site makes itself.
+- The grid engineer, who would click: It keeps score of the next-day load forecast each US grid operator reports to EIA, hour by hour against the load that was served, and sets a simple model that uses no weather beside it as a yardstick.

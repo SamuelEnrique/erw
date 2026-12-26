@@ -98,7 +98,7 @@ A visitor asks: How much do real batteries in Texas take in, beside what they co
 **Defined on this page, on pointing at the word:**
 
 - perfect timing: one battery that knew every day-ahead price and sold in each hour that paid
-- sold a day ahead: promised to the grid operator the day before, at that day's set price
+- sold a day ahead: sold at auction the day before, at a price set for each hour
 - real-time price: the price set every few minutes as the power is used
 - day-ahead price: the price an auction sets the day before for each hour's power
 - reserves: standby power, and fine adjustments, that a grid operator pays for

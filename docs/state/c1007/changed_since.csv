@@ -1,86 +1,81 @@
 page,round,top,other_lines
-about,5,first step,25
-ai_energy,8,line under it,12
-ask,7,line under it,6
-ask_ercot,4,"line under it, first step",18
-battery,7,"line under it, first step",34
-battery_awards,8,,20
-battery_customer,8,line under it,7
-board,7,"title, line under it, first step",48
-caiso_alerts,5,"line under it, first step",30
-companies,8,,4
-company,8,,4
-conditions,5,"title, line under it, first step",39
-congestion,5,"title, line under it, first step",29
-cost_of_power,6,"title, line under it, first step",40
-cost_of_power_grids,8,,3
-curtailment,5,"line under it, first step",47
-curtailment_where_when,9,"line under it, first step",10
-data,5,"title, line under it, first step",37
+about,11,,4
+ai_energy,14,,1
+ask,13,,1
+ask_ercot,4,"line under it, first step",19
+battery,10,,5
+battery_awards,8,,28
+battery_customer,8,line under it,8
+board,10,"line under it, first step",9
+caiso_alerts,11,line under it,0
+companies,8,"title, line under it, first step",32
+company,8,"line under it, first step",34
+conditions,11,line under it,2
+cost_of_power,11,,3
+cost_of_power_grids,8,,8
+curtailment,11,,4
+curtailment_where_when,9,"title, line under it, first step",26
+data,11,line under it,4
 data_faults,5,line under it,50
-datacenters,9,,4
-demand,9,line under it,5
-demand_consumption,9,line under it,8
-demand_country,9,line under it,3
-demand_weather,9,line under it,4
-demo_battery,5,"title, line under it, first step",8
+datacenters,9,"title, line under it, first step",44
+demand,9,"title, line under it, first step",34
+demand_consumption,9,"line under it, first step",14
+demand_country,9,"title, line under it, first step",35
+demand_weather,9,"line under it, first step",32
+demo_battery,12,line under it,1
 demo_datacenter,5,"title, line under it, first step",9
 demo_network,5,"title, line under it, first step",10
-demos,5,"title, line under it, first step",12
-event_caiso_2020,6,"line under it, first step",15
-event_caiso_2022,6,"line under it, first step",11
-event_cold_2025,6,line under it,6
-event_cold_2026,8,"title, line under it, first step",13
+demos,10,first step,2
+event_caiso_2020,13,,1
+event_caiso_2022,13,,1
+event_cold_2025,6,"title, line under it, first step",16
+event_cold_2026,8,"title, line under it, first step",14
 event_covid,6,"line under it, first step",11
-event_elliott,4,"line under it, first step",21
-event_ercot_2023,6,"line under it, first step",15
-event_heat_2025,6,line under it,5
-event_uri,4,"line under it, first step",30
-events,4,"title, line under it, first step",18
-explore_demand_growth,9,line under it,4
-explore_interconnection,6,"title, line under it, first step",44
-explore_peak_premium,4,"title, line under it, first step",30
-forecast,9,"title, line under it, first step",32
-grid_clean,3,"title, line under it, first step",38
-grid_exchange,5,"title, line under it, first step",36
-grid_mix,3,"line under it, first step",41
-grid_network,3,line under it,45
-grid_one,3,"line under it, first step",49
-grid_us48,3,"title, line under it, first step",31
-home,7,line under it,16
-impact,9,,3
-in_review,5,"title, line under it, first step",23
+event_elliott,13,,2
+event_ercot_2023,6,"line under it, first step",16
+event_heat_2025,6,"title, line under it, first step",13
+event_uri,13,,2
+events,10,,3
+explore_demand_growth,9,"title, line under it, first step",21
+explore_interconnection,11,,3
+forecast,12,,3
+grid_clean,12,,2
+grid_exchange,11,,3
+grid_mix,12,,2
+grid_network,10,,2
+grid_one,11,,2
+grid_us48,11,,3
+home,10,,4
+impact,9,"title, line under it, first step",42
+in_review,11,first step,5
 industry,7,,1
-learn_bill,8,line under it,0
-learn_problems,8,line under it,1
-learn_set,8,line under it,1
-map,3,"line under it, first step",46
-map_queues,6,"title, line under it, first step",36
-map_resources,3,"title, line under it, first step",38
+learn_bill,8,"line under it, first step",22
+learn_problems,8,"line under it, first step",25
+learn_set,8,line under it,36
+map,10,,3
+map_queues,6,"title, line under it, first step",37
+map_resources,12,,2
 not_found,6,"line under it, first step",1
-play_battery,8,line under it,2
-play_ev,8,"title, line under it, first step",35
-policy,6,"title, line under it, first step",47
-prices,4,"title, line under it, first step",22
-prices_compare,4,"title, line under it, first step",27
-prices_ercot,4,"title, line under it, first step",26
-prices_hub,4,"title, line under it, first step",26
+play_battery,8,line under it,40
+policy,13,,4
+prices,10,,2
+prices_compare,12,,2
+prices_hub,12,,1
 privacy,6,"line under it, first step",6
-queues,4,"title, line under it, first step",38
-queues_places,6,"title, line under it, first step",37
-research,7,,3
+queues,10,,1
+queues_places,11,,4
+research,7,"title, line under it, first step",17
 research_card,4,"title, line under it, first step",17
 research_week,4,"title, line under it, first step",7
-seller,3,"line under it, first step",47
-severance,9,,3
-severance_lease,9,,2
-shared,7,"line under it, first step",19
-states,8,first step,10
-storage,7,"line under it, first step",29
-storage_buildout,7,,21
-storage_owners,7,"title, line under it",13
-storage_places,3,"line under it, first step",22
-supply,5,"title, line under it, first step",59
+seller,11,,7
+severance,9,"title, line under it, first step",20
+severance_lease,9,"title, line under it, first step",28
+shared,10,first step,9
+states,10,"title, line under it, first step",31
+storage,10,,4
+storage_buildout,7,,23
+storage_owners,7,"title, line under it",15
+storage_places,12,,3
+supply,10,line under it,9
 terms,6,"title, line under it, first step",6
-tour,7,"line under it, first step",2
-tour_stop,7,line under it,10
+tour_stop,7,line under it,12

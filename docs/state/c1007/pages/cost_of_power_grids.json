@@ -353,15 +353,15 @@
  "terms": [
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "day-ahead price",
-   "means": "the price set the day before for each hour's power"
+   "means": "the price an auction sets the day before for each hour's power"
   },
   {
    "term": "steady user",
@@ -369,11 +369,11 @@
   },
   {
    "term": "grid",
-   "means": "here, the area one grid operator runs, such as Texas or California"
+   "means": "here, the area one grid operator runs, such as most of Texas"
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "ERCOT",
@@ -389,7 +389,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes",
+   "means": "one million watts; while it flows, enough for about eight hundred US homes",
    "how": "docs/state/c1007/terms.csv"
   },
   {
@@ -399,7 +399,7 @@
   },
   {
    "term": "USD per megawatt-hour",
-   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+   "means": "the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour"
   },
   {
    "term": "carbon intensity",
@@ -410,8 +410,8 @@
    "means": "nobody has published one that we have found, or we have not collected it"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "MISO",

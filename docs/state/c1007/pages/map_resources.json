@@ -498,7 +498,7 @@
    "kind": "a part that opens",
    "today": "Method note",
    "at": "site/app/resources/view.tsx:91",
-   "new": "Method",
+   "new": "How these figures are worked out",
    "why": "The name it has on every other page."
   },
   {
@@ -521,11 +521,11 @@
  "terms": [
   {
    "term": "geothermal",
-   "means": "power made with the heat of the earth"
+   "means": "power made with heat from deep underground"
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "kilowatt-hour (kWh)",
@@ -533,7 +533,7 @@
   },
   {
    "term": "interconnection queue",
-   "means": "projects waiting for permission to connect to the grid"
+   "means": "projects that asked to connect and still wait, neither running nor dropped out"
   },
   {
    "term": "Lower 48",
@@ -568,7 +568,7 @@
    "means": "all the land that drains into one river"
   },
   {
-   "term": "lease",
+   "term": "lease (offshore wind)",
    "means": "the government's grant of an area for a term of years"
   },
   {
@@ -590,8 +590,8 @@
    "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
   },
   {
-   "term": "license needed",
-   "means": "the publisher's permission is needed before this figure can be shown here"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   }
  ],
  "messages": [
@@ -624,7 +624,7 @@
    "when": "the list of layers itself could not be read",
    "today": "layers not read",
    "at": "site/app/resources/ResourceMap.tsx:817",
-   "new": "The list of layers could not be read. Reload the page in a few minutes."
+   "new": "The list of layers did not load. Reload the page in a minute."
   },
   {
    "when": "a layer ERW does not have",

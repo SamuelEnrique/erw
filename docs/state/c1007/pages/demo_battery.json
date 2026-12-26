@@ -25,8 +25,8 @@
  "line": {
   "today": "Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled.",
   "at": "site/lib/demos.ts:10",
-  "new": "With every price known in advance, a hundred-megawatt four-hour battery could have earned USD 8.04 million in Texas in the year to October 2026, and a two-hour one USD 5.79 million. Neither repays its cost.",
-  "template": "With every price known in advance, a hundred-megawatt four-hour battery could have earned USD {four_hours} million in Texas in the year to {month}, and a two-hour one USD {two_hours} million. Neither repays its cost.",
+  "new": "With every price known in advance, a hundred-megawatt four-hour battery could have made USD 8.04 million in Texas in the year to October 2026; twenty such years would not repay it.",
+  "template": "With every price known in advance, a hundred-megawatt four-hour battery could have made USD {income} million in Texas in the year to {month}, {repays_or_not_in_words}.",
   "figures": [
    {
     "text": "8.04",
@@ -36,15 +36,6 @@
     "date": "October 2026",
     "date_expr": "re.search(r'November 2025 to (October 2026)', d).group(1)",
     "how": "The first result the film shows, from its own record: 100 MW for four hours, buying and selling power and standing by for the grid (a third of the income), the twelve months to October 2026."
-   },
-   {
-    "text": "5.79",
-    "file": "docs/reviews/demos-2026-11-29.md",
-    "expr": "float(re.search(r'2 hours, perfect foresight: USD [\\d.]+ per kW \\(USD ([\\d.]+) million\\)', d).group(1))",
-    "raw": 5.79,
-    "date": "October 2026",
-    "date_expr": "re.search(r'November 2025 to (October 2026)', d).group(1)",
-    "how": "The second result the film shows. That neither repays its cost in twenty years like this one, at the page's own costs, is row C1003-73 of the numbers review of 25 December 2026: a loss of USD 58.4 and 24.6 million after tax."
    }
   ]
  },
@@ -106,7 +97,7 @@
  "terms": [
   {
    "term": "battery hours",
-   "means": "how many hours a full battery lasts at full power"
+   "means": "how many hours a full battery can run at full power"
   },
   {
    "term": "perfect foresight",
@@ -118,7 +109,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts; used around the clock, about what eight hundred US homes use"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   }
  ],
  "messages": [

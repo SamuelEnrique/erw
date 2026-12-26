@@ -74,7 +74,7 @@ A visitor asks: What tax do my wells owe the state, and which of them may owe le
 
 - severance tax: a state tax on oil, gas, coal and other minerals taken from the ground
 - lease: the right to drill on someone's land, and the wells drilled under it
-- CSV: a plain table file that every spreadsheet can save and open
+- CSV: a plain table file that any spreadsheet can open
 - exemption: a rule that frees a well from the tax, often for some years
 - reduction: any rule that lowers the tax: an exemption, a lower rate or a credit
 - low-producing well: a well whose daily output is under the limit a state's rule sets

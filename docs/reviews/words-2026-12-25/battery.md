@@ -152,9 +152,9 @@ A visitor asks: How much could a grid battery earn, and does that pay for buildi
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour
 - reserves: standby power, and fine adjustments, that a grid operator pays for
-- income: what the battery is paid, minus what it pays to charge; before yearly costs
+- income: sales, minus what it pays for fuel or charging; before yearly costs
 - monthly hiring fee (toll): a fixed monthly payment for the right to decide when it charges and sells
-- capacity payment: what some grids pay for a promise to be there when power is short
+- capacity payment: what some grids pay a plant or battery just for being ready to run
 - Regulation Up and Regulation Down: reserves that add or take power every few seconds to hold the grid steady
 - Responsive Reserve: Texas reserves that answer within seconds when a large power plant fails
 - Contingency Reserve (ECRS): Texas reserves that must be at work within ten minutes
@@ -167,7 +167,7 @@ A visitor asks: How much could a grid battery earn, and does that pay for buildi
 - net present value: what the owners' future cash is worth today, minus what they put in
 - worth today (present value): later money, marked down each year by the return the owners ask for
 - return the owners ask for (hurdle rate): the yearly return below which the owners would rather not build
-- yearly return to the owners (IRR): what the owners' own money would earn a year over the battery's life
+- yearly return to the owners (IRR): what the owners' own money would earn a year over the project's life
 - debt payments covered: a year's income minus fixed yearly costs, divided by the year's debt payments
 - fixed yearly costs (fixed O&M): what operating, maintaining and insuring it costs each year, used or not
 - Lazard: an investment bank whose yearly report on energy costs is widely quoted

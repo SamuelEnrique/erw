@@ -140,6 +140,6 @@ A visitor asks: What is US electricity made from, and how has that changed?
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: A free place to look up which fuels and sources produce the power in the country, a regional grid or a single state, and how that mix shifts by hour, by season and over the past 25 years.
-- The graduate student, who would click: To let anyone look up which fuels and sources the country's power comes from, for the nation, a region or a single state, and how that mix has shifted from 2001 down to last week.
-- The grid engineer, who would click: It shows which sources generate US electricity, hour by hour in each grid operator's area and year by year in each state, and how far wind and solar cover demand and match their forecasts.
+- The venture partner, who would click: To look up which fuels a state or a regional grid gets its power from, this week and over the last 25 years, and how well wind and solar hold up when demand is high.
+- The graduate student, who would click: It shows what American electricity is produced from (gas, coal, nuclear, wind, sun and so on), how that has shifted in each state since 2001, and what it looks like hour by hour lately in different parts of the country.
+- The grid engineer, who would click: It shows which fuels and other sources generate US power, by the hour for each operator's area and by the year for each state, using EIA's data and saying where that data has holes.

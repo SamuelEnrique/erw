@@ -320,7 +320,7 @@
  "terms": [
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "the perfect battery",
@@ -336,7 +336,7 @@
   },
   {
    "term": "USD per megawatt-hour",
-   "means": "the wholesale price of power; ten of these is one cent a kilowatt-hour"
+   "means": "the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour"
   },
   {
    "term": "it gives back",
@@ -348,7 +348,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "home battery",
@@ -365,6 +365,10 @@
   {
    "term": "hub",
    "means": "a set of points on the wires whose average price stands for an area"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
   }
  ],
  "messages": [

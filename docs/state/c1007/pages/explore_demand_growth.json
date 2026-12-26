@@ -236,11 +236,11 @@
   },
   {
    "term": "busiest hour",
-   "means": "the year's hour of highest demand; the trade calls it peak demand"
+   "means": "the hour of highest demand in a year or season; the trade says peak"
   },
   {
    "term": "grid",
-   "means": "here, the area one grid operator runs, such as Texas or California"
+   "means": "here, the area one grid operator runs, such as most of Texas"
   },
   {
    "term": "Lower 48",
@@ -253,7 +253,7 @@
   },
   {
    "term": "charging",
-   "means": "taking in energy to store it, from the grid or a plant beside it"
+   "means": "taking in electricity to store it, from the grid or a plant beside it"
   },
   {
    "term": "EIA",
@@ -269,7 +269,7 @@
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   }
  ],
  "messages": [
@@ -368,7 +368,7 @@
    "when": "the figures did not load",
    "today": "the table returned no rows",
    "at": "site/app/explore/demand-growth/page.tsx:98",
-   "new": "The figures could not be loaded. Reload the page in a minute, or open Demand growth, which has the same ones.",
+   "new": "The figures did not load. Reload the page in a minute, or open Demand growth, which has the same ones.",
    "why": "What to do, twice."
   },
   {
@@ -382,7 +382,7 @@
    "when": "California's batteries, no figures",
    "today": "data could not be read, so no growth without the charging is shown",
    "at": "site/app/explore/demand-growth/Charging.tsx:21",
-   "new": "The grid operator's battery figures could not be loaded. Reload the page in a minute.",
+   "new": "The grid operator's battery figures did not load. Reload the page in a minute.",
    "why": "What to do."
   },
   {

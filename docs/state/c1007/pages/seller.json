@@ -65,7 +65,7 @@
    "kind": "link",
    "today": "Method note",
    "at": "site/app/cost-of-power/seller/page.tsx:214",
-   "new": "Method",
+   "new": "How these figures are worked out",
    "why": "The link 'Every number, step by step' beside it is kept. One of the two is enough."
   },
   {
@@ -97,7 +97,7 @@
    "kind": "options",
    "today": "PJM; NYISO; ISO-NE; MISO",
    "at": "site/data/seller/capture.json:1",
-   "new": "Mid-Atlantic (PJM); New York (NYISO); New England (ISO-NE); Midwest (MISO)",
+   "new": "Mid-Atlantic to Illinois (PJM); New York (NYISO); New England (ISO-NE); Midwest to Louisiana (MISO)",
    "why": "As above."
   },
   {
@@ -820,11 +820,11 @@
   },
   {
    "term": "income",
-   "means": "what its electricity sells for, less a gas plant's fuel; before yearly costs"
+   "means": "sales, minus what it pays for fuel or charging; before yearly costs"
   },
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "price it was paid (capture price)",
@@ -844,11 +844,11 @@
   },
   {
    "term": "hub",
-   "means": "a group of points whose average price stands for an area"
+   "means": "a set of points on the wires whose average price stands for an area"
   },
   {
    "term": "zone",
-   "means": "an area whose buyers pay one average price for power"
+   "means": "an area where everyone buying power for customers pays one average price"
   },
   {
    "term": "node",
@@ -856,11 +856,11 @@
   },
   {
    "term": "basis",
-   "means": "the price at one spot less the average price of its area"
+   "means": "the price at one spot minus the average price of its area"
   },
   {
    "term": "heat rate",
-   "means": "the fuel a plant burns to make one megawatt-hour"
+   "means": "the fuel, in million British thermal units, that one megawatt-hour takes to make"
   },
   {
    "term": "MMBtu",
@@ -868,7 +868,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "megawatt-hour (MWh)",
@@ -884,15 +884,15 @@
   },
   {
    "term": "battery hours",
-   "means": "how many hours a full battery lasts at full power"
+   "means": "how many hours a full battery can run at full power"
   },
   {
    "term": "day-ahead price",
-   "means": "the price set the day before for each hour's power"
+   "means": "the price an auction sets the day before for each hour's power"
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "reserves",
@@ -900,7 +900,7 @@
   },
   {
    "term": "net present value",
-   "means": "what the owners' future cash is worth today, less what they put in"
+   "means": "what the owners' future cash is worth today, minus what they put in"
   },
   {
    "term": "return the owners ask for (hurdle rate)",
@@ -908,11 +908,11 @@
   },
   {
    "term": "yearly return to the owners (IRR)",
-   "means": "what the owners' own money would earn a year over the plant's life"
+   "means": "what the owners' own money would earn a year over the project's life"
   },
   {
    "term": "debt payments covered",
-   "means": "a year's income less fixed yearly costs, divided by the year's debt payments"
+   "means": "a year's income minus fixed yearly costs, divided by the year's debt payments"
   },
   {
    "term": "fixed yearly costs (fixed O&M)",
@@ -943,8 +943,8 @@
    "means": "Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "we have no figure",
@@ -1126,7 +1126,7 @@
    "when": "PJM in the list of grids",
    "today": "licensed source needed",
    "at": "site/data/seller/capture.json:1",
-   "new": "we need a license",
+   "new": "not shown without its publisher's permission",
    "why": "The settled words, as beside New York and New England."
   },
   {

@@ -87,7 +87,7 @@ A visitor asks: How many large batteries are on the US grid, where are they, and
 - hybrid plant: a solar or wind farm with a battery at the same site
 - UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 - the rest of the country: everywhere outside the seven grids that run a market, such as Florida or Arizona
-- full power (nameplate): the most its maker says a battery can deliver at any one moment
+- full power (nameplate): the most its maker says it can deliver at any one moment
 
 **Where the figure comes from:**
 

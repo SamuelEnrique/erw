@@ -25,8 +25,8 @@
  "line": {
   "today": "This page sets the demand served by six grids, their peak hour each day and the carbon intensity of their generation over 2022-12-19 to 2022-12-29 against the same weekdays 364 and 728 days earlier, with ERCOT's hub prices. PJM's prices are not public in the warehouse.",
   "at": "site/app/events/elliott-2022/page.tsx:47",
-  "new": "At the storm's worst moment, in December 2022, 90,500 megawatts of power plants had failed or gave less than planned, about as much as Texas uses at its peak. Blackouts were ordered in the Southeast.",
-  "template": "At the storm's worst moment, in {month}, {mw} megawatts of power plants had failed or gave less than planned, about as much as {a_place} uses at its peak. Blackouts were ordered in {region}.",
+  "new": "At the storm's worst moment, in December 2022, 90,500 megawatts of power plants had failed or gave less than planned, about as much as Texas uses at its peak.",
+  "template": "At the storm's worst moment, in {month}, {mw} megawatts of power plants had failed or gave less than planned, about as much as {a_place} uses at its peak.",
   "figures": [
    {
     "text": "90,500",
@@ -97,7 +97,7 @@
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "PJM",
@@ -129,7 +129,7 @@
   },
   {
    "term": "FERC",
-   "means": "Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power"
+   "means": "Federal Energy Regulatory Commission: oversees interstate gas pipelines and wholesale power, except ERCOT's"
   },
   {
    "term": "NERC",

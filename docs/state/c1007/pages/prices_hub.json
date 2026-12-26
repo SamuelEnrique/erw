@@ -309,6 +309,10 @@
   {
    "term": "MISO",
    "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
   }
  ],
  "messages": [
@@ -316,7 +320,7 @@
    "when": "always, under the title",
    "today": "",
    "at": "",
-   "new": "This is the plain average of four of ERCOT's hubs: North, South, Houston and West. The last 30 days, in Texas time.",
+   "new": "This is the plain average of four of ERCOT's hubs: North, South, Houston and West. The last 30 days, in Central time.",
    "why": "The first question of all three readers: average of what? The other places: Houston hub, a set of points around the city; Southern California, SP15."
   },
   {

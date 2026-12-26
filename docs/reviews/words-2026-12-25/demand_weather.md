@@ -53,7 +53,7 @@ A visitor asks: Is electricity use really growing, or was it just a hot year?
 **Defined on this page, on pointing at the word:**
 
 - demand: the power the grid has to supply, averaged over each hour
-- busiest hour: the hour of highest demand in that season; the trade calls it peak demand
+- busiest hour: the hour of highest demand in a year or season; the trade says peak
 - what the weather explains: the change to expect from a year's weather alone, judged by the earlier years
 - dew point: a measure of how humid the air is
 - grid: here, the area one grid operator runs, such as most of Texas

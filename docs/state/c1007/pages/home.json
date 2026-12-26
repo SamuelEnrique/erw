@@ -28,8 +28,8 @@
  "line": {
   "today": "",
   "at": "",
-  "new": "The price of electricity for US homes rose 32.6 percent in the five years to October 2026, not adjusted for inflation. This site is a Stanford student research project, built on public data.",
-  "template": "The price of electricity for US homes {rose_or_fell} {change} percent in the five years to {month}, not adjusted for inflation. This site is a Stanford student research project, built on public data.",
+  "new": "The price of electricity for US homes rose 32.6 percent in the five years to October 2026, not adjusted for inflation.",
+  "template": "The price of electricity for US homes {rose_or_fell} {change} percent in the five years to {month}, not adjusted for inflation.",
   "figures": [
    {
     "text": "32.6",
@@ -148,7 +148,7 @@
    "kind": "text",
    "today": "real time, the interval from {time}",
    "at": "site/app/page.tsx:65",
-   "new": "Real-time price, {time} Texas time, {date}",
+   "new": "Real-time price, {time} Central time, {date}",
    "why": "'Interval' is a market's word, and three readers took UTC for their own time. California's price says California time, the central plains' says Central time. The date is written out: 22 December 2026."
   },
   {
@@ -340,7 +340,7 @@
    "kind": "text",
    "today": "ERCOT's demand at {time} UTC on {date}, the newest hour held.",
    "at": "site/app/page.tsx:128",
-   "new": "Power use on Texas's main grid, {time} Texas time, {date} (EIA)",
+   "new": "Power use on Texas's main grid, {time} Central time, {date} (EIA)",
    "why": "'Most of Texas' sounded like most Texans, and the word power was missing."
   },
   {
@@ -531,7 +531,7 @@
   },
   {
    "term": "spot price",
-   "means": "the price for delivery within days, not at a later date"
+   "means": "the price for a sale delivered soon: next-day gas, crude within weeks"
   },
   {
    "term": "Henry Hub",
@@ -571,7 +571,7 @@
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "EIA",
@@ -587,7 +587,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts; used around the clock, about what eight hundred US homes use"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "kilowatt (kW)",
@@ -598,8 +598,8 @@
    "means": "the power the grid has to supply, averaged over each hour"
   },
   {
-   "term": "needs the publisher's permission",
-   "means": "we may show this figure only once its publisher agrees in writing"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   }
  ],
  "messages": [

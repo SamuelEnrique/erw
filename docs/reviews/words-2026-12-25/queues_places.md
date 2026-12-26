@@ -54,7 +54,7 @@ A visitor asks: Where no regional grid operator runs the system, what became of 
 - Bonneville Power Administration: a federal agency that sells dam power and runs high-voltage lines in the Northwest
 - West and Southeast: here, the parts of both outside the seven regional grid operators' areas
 - power project: a power plant or battery that a company wants to build
-- dropped out (withdrawn): given up by its developer, or canceled by the utility
+- dropped out (withdrawn): given up by its developer, or canceled by whoever keeps the list
 - on hold (suspended): paused by its developer; counted apart from those waiting
 - running (operational): built after asking, and at work; plants older than the list are not counted
 - developer: a company that finds sites, builds on them, and often sells them on
@@ -63,7 +63,7 @@ A visitor asks: Where no regional grid operator runs the system, what became of 
 - grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - request: an application to connect a plant or battery; one plant may have several
 - still waiting (active): on the list, neither running, dropped out nor on hold
-- not known: Berkeley Lab's record does not say what became of the request
+- not known: the list does not say what became of the request
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 
 **Where the figure comes from:**

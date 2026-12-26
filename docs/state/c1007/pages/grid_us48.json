@@ -373,7 +373,7 @@
    "kind": "headline",
    "today": "Peak demand",
    "at": "site/components/grid/Conditions.tsx:166",
-   "new": "Highest demand of the day",
+   "new": "The busiest hour",
    "why": "The date is in the heading already."
   },
   {
@@ -452,7 +452,7 @@
  "terms": [
   {
    "term": "grid",
-   "means": "here, the area one grid operator runs, such as Texas or California"
+   "means": "here, the area one grid operator runs, such as most of Texas"
   },
   {
    "term": "demand",
@@ -472,7 +472,7 @@
   },
   {
    "term": "net generation",
-   "means": "the electricity made, less what the power stations use themselves"
+   "means": "the electricity made, minus what the power stations use themselves"
   },
   {
    "term": "carbon intensity",
@@ -484,7 +484,7 @@
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "region",
@@ -592,7 +592,7 @@
    "when": "the newest hour of demand cannot be read (the sentence)",
    "today": "The latest hour of demand could not be read just now.",
    "at": "site/components/grid/NowView.tsx:137",
-   "new": "The newest hour of demand could not be loaded. Reload the page in a minute; the rest of the page is not affected.",
+   "new": "The newest hour of demand did not load. Reload the page in a minute; the rest of the page is not affected.",
    "why": "What happened, what to do, and what it does not touch."
   },
   {

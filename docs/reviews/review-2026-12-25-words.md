@@ -4,8 +4,8 @@ For Samuel. Chain 1007, 25 December 2026. Internal. Only words are offered here:
 
 **In short.** 86 pages have a new title, one sentence with one real figure (all but 7, which have none to give), one thing to try first, plain labels and plain error messages. Today's words stand beside the new ones: put yes or no in the last column.
 
-**Who read them.** 384 readings by an AI model, each told to be one person: a venture partner, a graduate student of history or a grid engineer. Each worked alone and saw only the new words. They were asked what the page is for and whether they would click.
-On the last reading of each page, 234 of 255 would. None of them is a person: show the first five pages to three strangers before 4 January.
+**Who read them.** 435 readings by an AI model, each told to be one person: a venture partner, a graduate student of history or a grid engineer. Each worked alone and saw only the new words. They were asked what the page is for and whether they would click.
+On the last reading of each page, 236 of 252 would. None of them is a person: show the first five pages to three strangers before 4 January.
 
 **How to mark it.** "Yes to all but Q8, 3.2, 7 and W4" is enough. Q is a question, 3.2 is row 2 of page 3, 7 is the whole of page 7, W is a word and D a definition. Each page has at most five rows here; its labels, buttons and messages (4,578 in all) are behind the link
 in its last row, numbered the same way. Unmarked means no: nothing goes up without your word.
@@ -58,14 +58,16 @@ Most new labels are true today. Where code must change first, the page says "Cod
 
 ## What the readers taught
 
-- **Half of what they asked for was one sentence.** Of 384 changes, 194 were to the line under the title. So each page has one figure there, with its day.
-- **The investor is the hardest to win:** 24 of the 33 times a reader would not click. Two reasons come back: a figure that does not say what it is worth to anyone, and a first step that is a chore (look up a word, download a file, do a problem set).
+- **Half of what they asked for was one sentence.** Of 435 changes, 216 were to the line under the title. So each page has one figure there, with its day.
+- **The investor is the hardest to win:** 25 of the 34 times a reader would not click. Two reasons come back: a figure that does not say what it is worth to anyone, and a first step that is a chore (look up a word, download a file, do a problem set).
 - **"Why?" follows nearly every figure.** Where our data cannot say, the new words say so in one line.
 
 ## What was not done
 
+- **The last readings were stopped part way, on your word, to save the allowance.** Rounds 12 to 14 were to give 126 answers and gave 51; 50 of them would click. What they call wrong is kept (`docs/state/c1007/readers/round12.json` to `round14.json`) and not worked in, but for one sentence of the battery film. It touches 18 pages: `demo_battery`, `explore_peak_premium`, `forecast`, `grid_clean`, `grid_mix`, `map_resources`, `prices_compare`, `prices_ercot`, `prices_hub`, `storage_places`, `ask`, `event_caiso_2020`, `event_caiso_2022`, `event_elliott`, `event_uri`, `policy`, `ai_energy`, `play_ev`. For these the table at the end may count fewer than three readers.
+- **The numbers review was last read at 23:42 UTC on 25 December.** Rows after C1003-181 are not looked at here.
 - **No page was seen.** The labels were read from the code; nothing was built and no browser was opened. Where a label sits on the page is as the code says.
-- **74 pages changed at the top after their last readers.** The last table of this page names them.
+- **45 pages changed at the top after their last readers.** The last table of this page names them. One page has had no reader at all: "What a datacenter pays: every grid on one page" (`cost_of_power_allgrids`).
 - **Eleven sorts of page have no words here,** because they stay shut on 4 January: Thesis Builder, Deals, Equities, Contracts, Shoulder, Digest, Roundup, Email, the method notes, Licenses and the Data standard. Research, Datacenters, Ask and About wait for your word and are written.
 
 ## The five pages that gain most
@@ -572,7 +574,7 @@ A visitor asks: What could a grid battery earn, and is it worth building?
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 9.1 | **Title** | What a battery earns | A ten-second film of what a battery could earn | |
-| 9.2 | **Under the title** | Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled. | With every price known in advance, a hundred-megawatt four-hour battery could have made USD 8.04 million in Texas in the year to October 2026, too little to repay what it cost. | |
+| 9.2 | **Under the title** | Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled. | With every price known in advance, a hundred-megawatt four-hour battery could have made USD 8.04 million in Texas in the year to October 2026; twenty such years would not repay it. | |
 | 9.3 | **Try first** | (nothing) | Watch the bars: when the battery lasts two hours instead of four, it earns less in every year shown. | |
 | 9.4 on | The rest | [9 labels and messages](words-2026-12-25/demo_battery.md) | side by side | |
 
@@ -1309,6 +1311,8 @@ A visitor asks: What has ERW already worked out from the energy data, and can I 
 
 Figure, date and file: 5.4, 2025, `site/data/findings/daily/findings.json`.
 
+**Code first:** The figure in its first sentence should open its own chart.
+
 #### 59. One research card (`/research/card/gas_sets_price`)
 
 A visitor asks: How often does wholesale power in Texas cost less than the gas to make it?
@@ -1392,6 +1396,8 @@ A visitor asks: What happened to the power in Texas in the winter storm of Febru
 | 64.4 on | The rest | [89 labels and messages](words-2026-12-25/event_uri.md) | side by side | |
 
 Figure, date and file: 86, 15 February 2021, `site/lib/eventstudy.ts`.
+
+**Code first:** A link to the market monitor's report is wanted; no file here counts the deaths or the homes without power.
 
 #### 65. Event: Winter Storm Elliott, 2022 (`/events/elliott-2022`)
 
@@ -1774,91 +1780,112 @@ A visitor sees one by pointing at the word.
 
 | No. | Word | What it means | Yes or no |
 |---|---|---|---|
-| D1 | award | the amount a grid operator agreed to buy from a battery or plant | |
-| D2 | backtest | a forecast method tried on past days it had not seen | |
-| D3 | balancing authority | whoever keeps supply equal to demand in one area; the largest are grid operators | |
-| D4 | battery hours | how many hours a full battery can run at full power | |
-| D5 | battery unit | one entry on EIA's list, from a single container to a whole site | |
-| D6 | break-even heat rate | the most gas a plant could burn per megawatt-hour and still cover its fuel | |
-| D7 | Brent | the North Sea crude oil that most world prices follow | |
-| D8 | British thermal unit | the heat that warms a pound of water by one degree Fahrenheit | |
-| D9 | CAISO | California Independent System Operator, the grid operator for most of California | |
-| D10 | capacity | the most power a plant or battery can deliver at any one moment | |
-| D11 | capacity market | auctions that pay power plants, batteries and others to be ready when needed | |
-| D12 | carbon intensity | the CO2 released for each megawatt-hour made | |
-| D13 | charging | taking in electricity to store it, from the grid or a plant beside it | |
-| D14 | congestion | full lines that keep cheap power from reaching some places | |
-| D15 | CPUC | California Public Utilities Commission, which sets what the state's private utilities may charge | |
-| D16 | curtailment | wind or solar power that was available and not taken | |
-| D17 | daily price spread | the gap between a day's dearest and cheapest hours; the page says how many | |
-| D18 | day-ahead price | the price an auction sets the day before for each hour's power | |
-| D19 | demand | the power the grid has to supply, averaged over each hour | |
-| D20 | discharging | giving stored electricity back to the grid | |
-| D21 | EIA | U.S. Energy Information Administration, the federal government's energy statistics office | |
-| D22 | ERCOT | Electric Reliability Council of Texas, the grid operator for most of Texas | |
-| D23 | FERC | Federal Energy Regulatory Commission: oversees interstate gas pipelines and wholesale power, except ERCOT's | |
-| D24 | fixed yearly costs (fixed O&M) | what operating, maintaining and insuring it costs each year, used or not | |
-| D25 | Flex Alert | a call from California's grid operator to use less power for some hours | |
-| D26 | futures | contracts to buy or sell in a later month, at a price agreed beforehand | |
-| D27 | gigawatt (GW) | one thousand megawatts | |
-| D28 | grid | here, the area one grid operator runs, such as most of Texas | |
-| D29 | grid operator | whoever runs the high-voltage lines of an area; seven also run its market | |
-| D30 | heat rate | the fuel, in million British thermal units, that one megawatt-hour takes to make | |
-| D31 | Henry Hub | the Louisiana pipeline junction whose gas price the country quotes | |
-| D32 | hub | a set of points on the wires whose average price stands for an area | |
-| D33 | imports and exports | power crossing between one grid and its neighbors; grid operators say interchange | |
-| D34 | industrial sector | factories, farms, mines, oil and gas fields and building sites; not datacenters | |
-| D35 | interconnection queue | projects that asked to connect and still wait, neither running nor dropped out | |
-| D36 | ISO-NE | ISO New England, the grid operator for the six New England states | |
-| D37 | kilowatt (kW) | one thousand watts of power; a US home uses 1.2 on average | |
-| D38 | kilowatt-hour (kWh) | the unit on a home power bill; a thousand make one megawatt-hour | |
-| D39 | line at its limit | a line or transformer carrying all the power it safely can | |
-| D40 | LNG | liquefied natural gas, chilled so that a ship can carry it | |
-| D41 | local price | the wholesale price of power at one point on the grid | |
-| D42 | Lower 48 | the United States without Alaska and Hawaii | |
-| D43 | median | the middle value, with half of the others above it and half below | |
-| D44 | megawatt (MW) | one million watts; while it flows, enough for about eight hundred US homes | |
-| D45 | megawatt-hour (MWh) | one megawatt for one hour, about what a US home uses in five weeks | |
-| D46 | MISO | Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana | |
-| D47 | MMBtu | one million British thermal units, the unit gas is priced in | |
-| D48 | natural gas | a gas, mostly methane, from underground wells; burned for heat and electricity | |
-| D49 | net demand | the demand left after wind and solar | |
-| D50 | net electricity | electricity a factory buys or makes without fuel, minus what it sells | |
-| D51 | net present value | what the owners' future cash is worth today, minus what they put in | |
-| D52 | node | one point on the grid with its own price | |
-| D53 | nominal dollars | dollars as they were spent that year, not adjusted for inflation | |
-| D54 | not published | the publisher left this figure out of its own table | |
-| D55 | not shown without its publisher's permission | its publisher must agree in writing before we show it, and has not yet | |
-| D56 | NYISO | New York Independent System Operator, the grid operator for New York State | |
-| D57 | off-peak hours | nights, Sundays, holidays and, outside California, Saturdays | |
-| D58 | overdue | a newer figure should have come by now and has not | |
-| D59 | p-value (p) | how often chance alone would give a result at least this large | |
-| D60 | PADD | one of five federal oil districts, such as the Gulf Coast or East Coast | |
-| D61 | peak demand | the highest demand of a day, a season or a year | |
-| D62 | peak hours | 6 a.m. to 10 p.m. on working days; California's market adds Saturdays | |
-| D63 | peaker | a power plant, usually gas, run only when demand and prices are highest | |
-| D64 | perfect foresight | as if every price had been known in advance | |
-| D65 | PJM | PJM Interconnection, the grid operator from New Jersey to Illinois | |
-| D66 | real-time price | the price set every few minutes as the power is used | |
-| D67 | region | one of the thirteen areas EIA splits the Lower 48 into | |
-| D68 | reserves | standby power, and fine adjustments, that a grid operator pays for | |
-| D69 | rest of the country | everywhere outside the seven grids that run a market, such as Florida or Arizona | |
-| D70 | round-trip efficiency | the share of the electricity used to charge a battery that it gives back | |
-| D71 | severance tax | a state tax on oil, gas, coal and other minerals taken from the ground | |
-| D72 | spark spread | the price of power minus the cost of the gas to make it | |
-| D73 | spot price | the price for a sale delivered soon: next-day gas, crude within weeks | |
-| D74 | SPP | Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle | |
-| D75 | standard error (SE) | how far off an estimate typically is, by chance alone | |
-| D76 | terawatt-hour (TWh) | one million megawatt-hours | |
-| D77 | Texas average (ERCOT) | the plain average of prices at Texas's four main trading hubs | |
-| D78 | trillion Btu (TBtu) | a trillion British thermal units, about the energy in 28,000 homes' yearly electricity | |
-| D79 | USD per megawatt-hour | the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour | |
-| D80 | UTC | the world's standard clock, in winter six hours ahead of Texas, eight of California | |
-| D81 | utility | a company or agency that sells power or runs the wires in one area | |
-| D82 | we have no figure | nobody has published one that we have found, or we have not collected it | |
-| D83 | wholesale price | what power costs before a utility delivers it, not what most homes pay | |
-| D84 | WTI | West Texas Intermediate, the main US crude oil price | |
-| D85 | zone | an area where everyone buying power for customers pays one average price | |
+| D1 | AI model | a program that learned from large amounts of data, for example to write text | |
+| D2 | award | the amount a grid operator agreed to buy from a battery or plant | |
+| D3 | backtest | a forecast method tried on past days it had not seen | |
+| D4 | balancing authority | whoever keeps supply equal to demand in one area; the largest are grid operators | |
+| D5 | barrel | forty-two US gallons, the unit oil is counted in | |
+| D6 | battery hours | how many hours a full battery can run at full power | |
+| D7 | battery unit | one entry on EIA's list, from a single container to a whole site | |
+| D8 | being built or planned | on EIA's list and not yet in service; some are never built | |
+| D9 | break-even heat rate | the most gas a plant could burn per megawatt-hour and still cover its fuel | |
+| D10 | Brent | the North Sea crude oil that most world prices follow | |
+| D11 | British thermal unit | the heat that warms a pound of water by one degree Fahrenheit | |
+| D12 | busiest hour | the hour of highest demand in a year or season; the trade says peak | |
+| D13 | CAISO | California Independent System Operator, the grid operator for most of California | |
+| D14 | capacity | the most power a plant or battery can deliver at any one moment | |
+| D15 | capacity market | auctions that pay power plants, batteries and others to be ready when needed | |
+| D16 | capacity payment | what some grids pay a plant or battery just for being ready to run | |
+| D17 | carbon intensity | the CO2 released for each megawatt-hour made | |
+| D18 | charging | taking in electricity to store it, from the grid or a plant beside it | |
+| D19 | congestion | full lines that keep cheap power from reaching some places | |
+| D20 | CPUC | California Public Utilities Commission, which sets what the state's private utilities may charge | |
+| D21 | CSV | a plain table file that any spreadsheet can open | |
+| D22 | curtailment | wind or solar power that was available and not taken | |
+| D23 | daily price spread | the gap between a day's dearest and cheapest hours; the page says how many | |
+| D24 | day-ahead price | the price an auction sets the day before for each hour's power | |
+| D25 | demand | the power the grid has to supply, averaged over each hour | |
+| D26 | discharging | giving stored electricity back to the grid | |
+| D27 | dropped out (withdrawn) | given up by its developer, or canceled by whoever keeps the list | |
+| D28 | EIA | U.S. Energy Information Administration, the federal government's energy statistics office | |
+| D29 | ERCOT | Electric Reliability Council of Texas, the grid operator for most of Texas | |
+| D30 | FERC | Federal Energy Regulatory Commission: oversees interstate gas pipelines and wholesale power, except ERCOT's | |
+| D31 | filing | a document that a company or a utility must hand to its regulator | |
+| D32 | fixed yearly costs (fixed O&M) | what operating, maintaining and insuring it costs each year, used or not | |
+| D33 | Flex Alert | a call from California's grid operator to use less power for some hours | |
+| D34 | full power (nameplate) | the most its maker says it can deliver at any one moment | |
+| D35 | futures | contracts to buy or sell in a later month, at a price agreed beforehand | |
+| D36 | generation | the electricity that power plants, wind farms and solar farms make | |
+| D37 | geothermal | power made with heat from deep underground | |
+| D38 | gigawatt (GW) | one thousand megawatts | |
+| D39 | gigawatt-hour (GWh) | one thousand megawatt-hours, a year's electricity for about ninety-four US homes | |
+| D40 | grid | here, the area one grid operator runs, such as most of Texas | |
+| D41 | grid operator | whoever runs the high-voltage lines of an area; seven also run its market | |
+| D42 | heat rate | the fuel, in million British thermal units, that one megawatt-hour takes to make | |
+| D43 | Henry Hub | the Louisiana pipeline junction whose gas price the country quotes | |
+| D44 | hub | a set of points on the wires whose average price stands for an area | |
+| D45 | imports and exports | power crossing between one grid and its neighbors; grid operators say interchange | |
+| D46 | income | sales, minus what it pays for fuel or charging; before yearly costs | |
+| D47 | industrial sector | factories, farms, mines, oil and gas fields and building sites; not datacenters | |
+| D48 | interconnection queue | projects that asked to connect and still wait, neither running nor dropped out | |
+| D49 | ISO-NE | ISO New England, the grid operator for the six New England states | |
+| D50 | kilowatt (kW) | one thousand watts of power; a US home uses 1.2 on average | |
+| D51 | kilowatt-hour (kWh) | the unit on a home power bill; a thousand make one megawatt-hour | |
+| D52 | large user | a customer so big that special rules apply; in Texas, seventy-five megawatts or more | |
+| D53 | line at its limit | a line or transformer carrying all the power it safely can | |
+| D54 | LNG | liquefied natural gas, chilled so that a ship can carry it | |
+| D55 | local price | the wholesale price of power at one point on the grid | |
+| D56 | Lower 48 | the United States without Alaska and Hawaii | |
+| D57 | median | the middle value, with half of the others above it and half below | |
+| D58 | megawatt (MW) | one million watts; while it flows, enough for about eight hundred US homes | |
+| D59 | megawatt-hour (MWh) | one megawatt for one hour, about what a US home uses in five weeks | |
+| D60 | MISO | Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana | |
+| D61 | MMBtu | one million British thermal units, the unit gas is priced in | |
+| D62 | natural gas | a gas, mostly methane, from underground wells; burned for heat and electricity | |
+| D63 | net demand | the demand left after wind and solar | |
+| D64 | net electricity | electricity a factory buys or makes without fuel, minus what it sells | |
+| D65 | net present value | what the owners' future cash is worth today, minus what they put in | |
+| D66 | node | one point on the grid with its own price | |
+| D67 | nominal dollars | dollars as they were spent that year, not adjusted for inflation | |
+| D68 | not known | the list does not say what became of the request | |
+| D69 | not published | the publisher left this figure out of its own table | |
+| D70 | not shown without its publisher's permission | its publisher must agree in writing before we show it, and has not yet | |
+| D71 | NYISO | New York Independent System Operator, the grid operator for New York State | |
+| D72 | off-peak hours | nights, Sundays, holidays and, outside California, Saturdays | |
+| D73 | overdue | a newer figure should have come by now and has not | |
+| D74 | p-value (p) | how often chance alone would give a result at least this large | |
+| D75 | PADD | one of five federal oil districts, such as the Gulf Coast or East Coast | |
+| D76 | peak demand | the highest demand of a day, a season or a year | |
+| D77 | peak hours | 6 a.m. to 10 p.m. on working days; California's market adds Saturdays | |
+| D78 | peaker | a power plant, usually gas, run only when demand and prices are highest | |
+| D79 | perfect foresight | as if every price had been known in advance | |
+| D80 | PJM | PJM Interconnection, the grid operator from New Jersey to Illinois | |
+| D81 | planned | on EIA's list and not yet in service; some are never built | |
+| D82 | PUE | power usage effectiveness: all a datacenter draws, divided by what its computers draw | |
+| D83 | Python | a free programming language, much used for data | |
+| D84 | real-time price | the price set every few minutes as the power is used | |
+| D85 | region | one of the thirteen areas EIA splits the Lower 48 into | |
+| D86 | reserves | standby power, and fine adjustments, that a grid operator pays for | |
+| D87 | rest of the country | everywhere outside the seven grids that run a market, such as Florida or Arizona | |
+| D88 | round-trip efficiency | the share of the electricity used to charge a battery that it gives back | |
+| D89 | severance tax | a state tax on oil, gas, coal and other minerals taken from the ground | |
+| D90 | sold a day ahead | sold at auction the day before, at a price set for each hour | |
+| D91 | spark spread | the price of power minus the cost of the gas to make it | |
+| D92 | spot price | the price for a sale delivered soon: next-day gas, crude within weeks | |
+| D93 | SPP | Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle | |
+| D94 | standard error (SE) | how far off an estimate typically is, by chance alone | |
+| D95 | Stata | a statistics program that many economists use | |
+| D96 | terawatt-hour (TWh) | one million megawatt-hours | |
+| D97 | Texas average (ERCOT) | the plain average of prices at Texas's four main trading hubs | |
+| D98 | trillion Btu (TBtu) | a trillion British thermal units, about the energy in 28,000 homes' yearly electricity | |
+| D99 | USD per megawatt-hour | the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour | |
+| D100 | UTC | the world's standard clock, in winter six hours ahead of Texas, eight of California | |
+| D101 | utility | a company or agency that sells power or runs the wires in one area | |
+| D102 | we have no figure | nobody has published one that we have found, or we have not collected it | |
+| D103 | wholesale price | what power costs before a utility delivers it, not what most homes pay | |
+| D104 | WTI | West Texas Intermediate, the main US crude oil price | |
+| D105 | yearly return to the owners (IRR) | what the owners' own money would earn a year over the project's life | |
+| D106 | zone | an area where everyone buying power for customers pays one average price | |
 
 ## Who read each page
 
@@ -1866,91 +1893,91 @@ A visitor sees one by pointing at the word.
 
 | Page | Readings | Would click, last reading | Who would not, and why | Changed since at the top |
 |---|---|---|---|---|
-| 1. Home | 9, in 3 readings | 3 of 3 |  | line under it |
-| 2. Demos | 6, in 2 readings | 2 of 3 | The engineer: The units are right and the headline sum works out at about USD 34 a megawatt-hour, which I believe. But the first film shows something any of us already knows, the sentence gives the ending away, and further down the page admits its ... (51 words in all) | title, line under it, first step |
-| 3. What a battery earns | 9, in 3 readings | 3 of 3 |  | line under it, first step |
-| 4. The grid: the network | 6, in 2 readings | 3 of 3 |  | line under it |
-| 5. Prices | 6, in 2 readings | 3 of 3 |  | title, line under it, first step |
-| 6. The header, the menu, the footer and the pieces every page shares | 9, in 3 readings | 2 of 3 | The partner: The sentence under the title is clear, but the one thing I am told to try is a homeowner's question, several taps down a menu on a phone. What would keep me (Deals, Money raised, Datacenter tracker) sits in that same menu, and nothing at ... (52 words in all) | line under it, first step |
-| 7. The tour | 9, in 3 readings | 2 of 3 | The engineer: The gas share looks about right and carries its dates, which is more than most energy sites manage. But this is a beginner's introduction to the trade I work in, and it makes me leave and return for every stop, so I would not give it ten ... (48 words in all) | line under it, first step |
+| 1. Home | 9, in 3 readings | 3 of 3 |  |  |
+| 2. Demos | 6, in 2 readings | 2 of 3 | The engineer: The units are right and the headline sum works out at about USD 34 a megawatt-hour, which I believe. But the first film shows something any of us already knows, the sentence gives the ending away, and further down the page admits its ... (51 words in all) | first step |
+| 3. What a battery earns | 9, in 3 readings | 3 of 3 |  |  |
+| 4. The grid: the network | 6, in 2 readings | 3 of 3 |  |  |
+| 5. Prices | 6, in 2 readings | 3 of 3 |  |  |
+| 6. The header, the menu, the footer and the pieces every page shares | 9, in 3 readings | 2 of 3 | The partner: The sentence under the title is clear, but the one thing I am told to try is a homeowner's question, several taps down a menu on a phone. What would keep me (Deals, Money raised, Datacenter tracker) sits in that same menu, and nothing at ... (52 words in all) | first step |
+| 7. The tour | 9, in 3 readings | 2 of 3 | The engineer: The gas share looks about right and carries its dates, which is more than most energy sites manage. But this is a beginner's introduction to the trade I work in, and it makes me leave and return for every stop, so I would not give it ten ... (48 words in all) |  |
 | 8. One stop of the tour | 6, in 2 readings | 3 of 3 |  | line under it |
-| 9. Film: a battery | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
+| 9. Film: a battery | 5, in 2 readings | 2 of 2 |  | line under it |
 | 10. Film: the grid network | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
 | 11. Film: a datacenter | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
-| 12. Price board | 9, in 3 readings | 2 of 3 | The partner: I knew at once what it is, but I read about one Christmas Day in one region, then a paragraph on the regions you do not have, including the Mid-Atlantic, where the data centers I get asked about are. Nothing there was something I could use ... (64 words in all) | title, line under it, first step |
-| 13. Prices: ERCOT | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
-| 14. One hub's prices | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
-| 15. Where power is cheap | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
-| 16. Explorer: ERCOT peak premium | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
-| 17. Supply and trade | 6, in 2 readings | 2 of 3 | The partner: A third of the reserve gone in a year did stop me, but the page does not say why or how many barrels are left, and the step it offers is far down my phone, in the last row of a second table. The title mentions electricity, which is the ... (64 words in all) | title, line under it, first step |
-| 18. Severance tax | 3, in 1 reading | 3 of 3 |  |  |
-| 19. Severance tax for a lease | 3, in 1 reading | 2 of 3 | The engineer: I run a grid and have no wells, so "your wells" tells me at once that this is for somebody else. The title, the sentence under it and the first thing to try also never say the word tax, so I have to guess what is owed; it could just as ... (54 words in all) |  |
-| 20. Local impact | 3, in 1 reading | 3 of 3 |  |  |
+| 12. Price board | 9, in 3 readings | 2 of 3 | The partner: I knew at once what it is, but I read about one Christmas Day in one region, then a paragraph on the regions you do not have, including the Mid-Atlantic, where the data centers I get asked about are. Nothing there was something I could use ... (64 words in all) | line under it, first step |
+| 13. Prices: ERCOT | 6, in 2 readings | 3 of 3 |  |  |
+| 14. One hub's prices | 6, in 2 readings | 3 of 3 |  |  |
+| 15. Where power is cheap | 6, in 2 readings | 3 of 3 |  |  |
+| 16. Explorer: ERCOT peak premium | 5, in 2 readings | 2 of 2 |  |  |
+| 17. Supply and trade | 6, in 2 readings | 2 of 3 | The partner: A third of the reserve gone in a year did stop me, but the page does not say why or how many barrels are left, and the step it offers is far down my phone, in the last row of a second table. The title mentions electricity, which is the ... (64 words in all) | line under it |
+| 18. Severance tax | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
+| 19. Severance tax for a lease | 3, in 1 reading | 2 of 3 | The engineer: I run a grid and have no wells, so "your wells" tells me at once that this is for somebody else. The title, the sentence under it and the first thing to try also never say the word tax, so I have to guess what is owed; it could just as ... (54 words in all) | title, line under it, first step |
+| 20. Local impact | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
 | 21. What Texas's batteries were awarded | 3, in 1 reading | 3 of 3 |  |  |
 | 22. What a battery saves a customer | 3, in 1 reading | 3 of 3 |  | line under it |
-| 23. What a generator earns | 6, in 2 readings | 3 of 3 |  | line under it, first step |
-| 24. What a datacenter pays | 6, in 2 readings | 3 of 3 |  | title, line under it, first step |
+| 23. What a generator earns | 6, in 2 readings | 3 of 3 |  |  |
+| 24. What a datacenter pays | 6, in 2 readings | 3 of 3 |  |  |
 | 25. What a datacenter pays: every grid on one page | none | | | |
 | 26. What a datacenter pays: grid by grid | 3, in 1 reading | 3 of 3 |  |  |
-| 27. The grid: the Lower 48 | 6, in 2 readings | 3 of 3 |  | title, line under it, first step |
-| 28. The grid: one grid (Texas) | 6, in 2 readings | 3 of 3 |  | line under it, first step |
-| 29. The grid: the mix | 3, in 1 reading | 3 of 3 |  | line under it, first step |
-| 30. The grid: how clean | 3, in 1 reading | 2 of 3 | The partner: The title is clear, but the top three lines are about three different things: grids compared, then Texas a year ago, then hours of the day. I would glance at the ranking and go into my meeting, because nothing up there tells me why the ... (56 words in all) | title, line under it, first step |
-| 31. The grid: exchange | 6, in 2 readings | 3 of 3 |  | title, line under it, first step |
-| 32. Grid conditions | 6, in 2 readings | 2 of 3 | The partner: The title is my subject and I got it at once, but the sentence under it gives me a demand figure from one afternoon four years ago, not what strained the grid, what it cost or whether the lights stayed on. Between two meetings I won't work ... (66 words in all) | title, line under it, first step |
-| 33. Congestion | 6, in 2 readings | 3 of 3 |  | title, line under it, first step |
-| 34. California's Flex Alerts | 6, in 2 readings | 2 of 3 | The partner: The sentence under the title walks me through two counts and a date from 2024 and ends in "we cannot show", with no size on anything, so I have nothing to take into my next meeting. Then it wants me to find one evening from 2020 in a table ... (60 words in all) | line under it, first step |
-| 35. Demand growth | 3, in 1 reading | 3 of 3 |  | line under it |
-| 36. Demand growth: weather taken out | 3, in 1 reading | 3 of 3 |  | line under it |
-| 37. Demand growth: consumption | 3, in 1 reading | 3 of 3 |  | line under it |
-| 38. Demand growth: the whole country | 3, in 1 reading | 3 of 3 |  | line under it |
-| 39. Explorer: demand growth | 3, in 1 reading | 3 of 3 |  | line under it |
-| 40. ERW forecast | 3, in 1 reading | 1 of 3 | The partner: The first thing I learn is that their forecast is about four times further off than the grid operator's, and nothing tells me why I should look at theirs anyway. I like the candor, but the next thing I would press is the price, and for New ... (59 words in all) The student: The first line tells me your forecast missed by about four times as much as the official one, and nothing says why I would want yours anyway. What I am asked to try pays off in how far off you were in New York, which tells me about you and ... (57 words in all) | title, line under it, first step |
+| 27. The grid: the Lower 48 | 6, in 2 readings | 3 of 3 |  |  |
+| 28. The grid: one grid (Texas) | 6, in 2 readings | 3 of 3 |  |  |
+| 29. The grid: the mix | 6, in 2 readings | 3 of 3 |  |  |
+| 30. The grid: how clean | 6, in 2 readings | 3 of 3 |  |  |
+| 31. The grid: exchange | 6, in 2 readings | 3 of 3 |  |  |
+| 32. Grid conditions | 6, in 2 readings | 2 of 3 | The partner: The title is my subject and I got it at once, but the sentence under it gives me a demand figure from one afternoon four years ago, not what strained the grid, what it cost or whether the lights stayed on. Between two meetings I won't work ... (66 words in all) | line under it |
+| 33. Congestion | 6, in 2 readings | 3 of 3 |  |  |
+| 34. California's Flex Alerts | 6, in 2 readings | 2 of 3 | The partner: The sentence under the title walks me through two counts and a date from 2024 and ends in "we cannot show", with no size on anything, so I have nothing to take into my next meeting. Then it wants me to find one evening from 2020 in a table ... (60 words in all) | line under it |
+| 35. Demand growth | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
+| 36. Demand growth: weather taken out | 3, in 1 reading | 3 of 3 |  | line under it, first step |
+| 37. Demand growth: consumption | 3, in 1 reading | 3 of 3 |  | line under it, first step |
+| 38. Demand growth: the whole country | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
+| 39. Explorer: demand growth | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
+| 40. ERW forecast | 6, in 2 readings | 2 of 3 | The partner: I got what I came for in one sentence: the official Texas forecast is off by about 2 percent, which I can use on the next founder who claims to beat it. Then you tell me your own forecast is more than twice as far off and send me to find ... (69 words in all) |  |
 | 41. Energy use by industry | 15, in 5 readings | 3 of 3 |  |  |
-| 42. Curtailment | 6, in 2 readings | 3 of 3 |  | line under it, first step |
-| 43. Where and when power is spare | 3, in 1 reading | 3 of 3 |  | line under it, first step |
-| 44. The project map | 6, in 2 readings | 3 of 3 |  | line under it, first step |
-| 45. The project map: resources | 3, in 1 reading | 2 of 3 | The partner: I got the title at once and the Salton Sea number is a good one, but then it asks me to check how windy my own town is, and I have no use for that between two meetings. What I would stay for, the projects waiting to connect in each county, ... (67 words in all) | title, line under it, first step |
+| 42. Curtailment | 6, in 2 readings | 3 of 3 |  |  |
+| 43. Where and when power is spare | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
+| 44. The project map | 6, in 2 readings | 3 of 3 |  |  |
+| 45. The project map: resources | 6, in 2 readings | 3 of 3 |  |  |
 | 46. The project map: queues | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
-| 47. Datacenter tracker: by grid | 3, in 1 reading | 3 of 3 |  |  |
-| 48. Storage: the fleet | 9, in 3 readings | 3 of 3 |  | line under it, first step |
+| 47. Datacenter tracker: by grid | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
+| 48. Storage: the fleet | 9, in 3 readings | 3 of 3 |  |  |
 | 49. Storage: the build-out | 6, in 2 readings | 3 of 3 |  |  |
 | 50. Storage: the owners | 6, in 2 readings | 3 of 3 |  | title, line under it |
-| 51. Batteries in every authority and state | 3, in 1 reading | 3 of 3 |  | line under it, first step |
-| 52. Companies | 3, in 1 reading | 3 of 3 |  |  |
-| 53. One company | 3, in 1 reading | 3 of 3 |  |  |
-| 54. Every state | 6, in 2 readings | 3 of 3 |  | first step |
-| 55. The interconnection queue | 6, in 2 readings | 3 of 3 |  | title, line under it, first step |
-| 56. Queues outside the seven grids | 6, in 2 readings | 3 of 3 |  | title, line under it, first step |
-| 57. Explorer: the interconnection queue | 6, in 2 readings | 3 of 3 |  | title, line under it, first step |
-| 58. Research | 6, in 2 readings | 3 of 3 |  |  |
+| 51. Batteries in every authority and state | 6, in 2 readings | 3 of 3 |  |  |
+| 52. Companies | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
+| 53. One company | 3, in 1 reading | 3 of 3 |  | line under it, first step |
+| 54. Every state | 6, in 2 readings | 3 of 3 |  | title, line under it, first step |
+| 55. The interconnection queue | 6, in 2 readings | 3 of 3 |  |  |
+| 56. Queues outside the seven grids | 6, in 2 readings | 3 of 3 |  |  |
+| 57. Explorer: the interconnection queue | 6, in 2 readings | 3 of 3 |  |  |
+| 58. Research | 6, in 2 readings | 3 of 3 |  | title, line under it, first step |
 | 59. One research card | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
 | 60. One week's chart | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
-| 61. Ask | 6, in 2 readings | 3 of 3 |  | line under it |
+| 61. Ask | 8, in 3 readings | 2 of 2 |  |  |
 | 62. Ask ERCOT | 3, in 1 reading | 3 of 3 |  | line under it, first step |
-| 63. Events | 6, in 2 readings | 3 of 3 |  | title, line under it, first step |
-| 64. Event: Winter Storm Uri, 2021 | 3, in 1 reading | 3 of 3 |  | line under it, first step |
-| 65. Event: Winter Storm Elliott, 2022 | 3, in 1 reading | 3 of 3 |  | line under it, first step |
-| 66. Event: California heat, 2020 | 3, in 1 reading | 3 of 3 |  | line under it, first step |
-| 67. Event: California heat, 2022 | 3, in 1 reading | 2 of 3 | The partner: In ten seconds I already have the story (record demand, top emergency, ten days of calls to save), and the thing to try only repeats it. I would stay to learn whether the lights went out and what it cost, but the page never says the first ... (57 words in all) | line under it, first step |
+| 63. Events | 6, in 2 readings | 3 of 3 |  |  |
+| 64. Event: Winter Storm Uri, 2021 | 6, in 2 readings | 3 of 3 |  |  |
+| 65. Event: Winter Storm Elliott, 2022 | 6, in 2 readings | 3 of 3 |  |  |
+| 66. Event: California heat, 2020 | 6, in 2 readings | 3 of 3 |  |  |
+| 67. Event: California heat, 2022 | 6, in 2 readings | 3 of 3 |  |  |
 | 68. Event: Texas heat, 2023 | 3, in 1 reading | 3 of 3 |  | line under it, first step |
 | 69. Event: COVID-19, 2020 | 3, in 1 reading | 3 of 3 |  | line under it, first step |
-| 70. Event: cold, 2025 | 3, in 1 reading | 3 of 3 |  | line under it |
-| 71. Event: heat, 2025 | 3, in 1 reading | 3 of 3 |  | line under it |
+| 70. Event: cold, 2025 | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
+| 71. Event: heat, 2025 | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
 | 72. Event: cold, 2026 | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
-| 73. Policy | 3, in 1 reading | 2 of 3 | The partner: The top of the page talks to someone who files comment letters, and I do not: I want to know which of these can cost or make my companies money. The part that does that, the state laws on datacenters, sits under two lists, two tables and ... (59 words in all) | title, line under it, first step |
-| 74. Energy per AI query | 3, in 1 reading | 3 of 3 |  | line under it |
-| 75. What is on a bill | 3, in 1 reading | 3 of 3 |  | line under it |
-| 76. Problem sets | 3, in 1 reading | 2 of 3 | The partner: It is coursework at about 45 minutes a set, and I have five minutes and no class to teach. The Texas evening gap is the one line that caught me, since battery companies pitch me on exactly that, but the page hands it to students instead of ... (52 words in all) | line under it |
+| 73. Policy | 6, in 2 readings | 3 of 3 |  |  |
+| 74. Energy per AI query | 6, in 2 readings | 3 of 3 |  |  |
+| 75. What is on a bill | 3, in 1 reading | 3 of 3 |  | line under it, first step |
+| 76. Problem sets | 3, in 1 reading | 2 of 3 | The partner: It is coursework at about 45 minutes a set, and I have five minutes and no class to teach. The Texas evening gap is the one line that caught me, since battery companies pitch me on exactly that, but the page hands it to students instead of ... (52 words in all) | line under it, first step |
 | 77. One problem set | 3, in 1 reading | 2 of 3 | The partner: It is schoolwork of about 45 minutes, and I have a phone and ten seconds; the second sentence tells me it is for students, so I would at best forward it to a new associate. The line that would have kept me, whether a solar plant or a ... (61 words in all) | line under it |
 | 78. The home battery game | 3, in 1 reading | 3 of 3 |  | line under it |
-| 79. The EV game | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
-| 80. Data and methods | 6, in 2 readings | 2 of 3 | The partner: I got the point in ten seconds, but the payoff is a spreadsheet file and I'm on a phone, and five weeks of hourly power prices is too short to check a founder's numbers against. I'd forward it to an associate and go to the page about what ... (62 words in all) | title, line under it, first step |
+| 79. The EV game | 6, in 2 readings | 3 of 3 |  |  |
+| 80. Data and methods | 6, in 2 readings | 2 of 3 | The partner: I got the point in ten seconds, but the payoff is a spreadsheet file and I'm on a phone, and five weeks of hourly power prices is too short to check a founder's numbers against. I'd forward it to an associate and go to the page about what ... (62 words in all) | line under it |
 | 81. Known data faults | 3, in 1 reading | 2 of 3 | The partner: It reads like the known-issues page of a product nobody has introduced to me: the top line counts your faults and fixes, and never says what a wrong figure would cost me. I would forward it to whoever builds our power models and go to my ... (47 words in all) | line under it |
-| 82. About | 6, in 2 readings | 3 of 3 |  | first step |
+| 82. About | 6, in 2 readings | 3 of 3 |  |  |
 | 83. Terms | 3, in 1 reading | 3 of 3 |  | title, line under it, first step |
 | 84. Privacy | 3, in 1 reading | 2 of 3 | The student: I was sent here for a seminar on infrastructure and this is the privacy page, so nothing on it helps me. The first sentence tells me all I wanted to know about privacy, and I would leave to look for the charts. | line under it, first step |
-| 85. The in-review page | 6, in 2 readings | 1 of 3 | The partner: I was sent one particular thing, it is not here, and the page never says what it was or gives a firm date, so I would go back and tell the sender the link is dead. What electricity costs in my state is a question for my house, not my work; ... (78 words in all) The engineer: I followed a link to one page and got a closed door: no name, no subject, no firm date, and a first suggestion (my own state's price and fuel mix) that I know by heart. Congestion, Grid conditions and Curtailment would interest me, but ... (60 words in all) | title, line under it, first step |
+| 85. The in-review page | 6, in 2 readings | 1 of 3 | The partner: I was sent one particular thing, it is not here, and the page never says what it was or gives a firm date, so I would go back and tell the sender the link is dead. What electricity costs in my state is a question for my house, not my work; ... (78 words in all) The engineer: I followed a link to one page and got a closed door: no name, no subject, no firm date, and a first suggestion (my own state's price and fuel mix) that I know by heart. Congestion, Grid conditions and Curtailment would interest me, but ... (60 words in all) | first step |
 | 86. The not-found page | 3, in 1 reading | 3 of 3 |  | line under it, first step |
 
 </details>

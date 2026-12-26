@@ -23,7 +23,7 @@
  "line": {
   "today": "A utility that operates 40,818 MW of power plants, most of it gas, and plans 969 MW more (EIA, October 2026). Its rows name Florida, Texas, California, Georgia. 475 public rows of 7 tables name it.",
   "at": "site/app/companies/[id]/page.tsx:148",
-  "new": "Florida Power & Light, which NextEra Energy owns, can make up to 40,818 MW at any one moment, more than any other single company on EIA's list of October 2026. Two thirds of that is gas.",
+  "new": "Florida Power & Light, which NextEra Energy owns, can make up to 40,818 MW at any one moment, more than any other single company on EIA's list of October 2026.",
   "template": "{Company}{, which {parent} owns,} can make up to {operating_mw} MW at any one moment, {rank_in_words} on EIA's list of {month_of_the_list_in_service}. {Share_in_words} of that is {main_fuel}.",
   "figures": [
    {
@@ -351,11 +351,11 @@
  "terms": [
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "utility",
-   "means": "the company or agency that delivers power to an area's homes and businesses"
+   "means": "a company or agency that sells power or runs the wires in one area"
   },
   {
    "term": "independent power producer",
@@ -403,15 +403,15 @@
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "ERCOT",
    "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "deal",
@@ -420,7 +420,7 @@
   },
   {
    "term": "full power (nameplate)",
-   "means": "the most its maker says a plant can deliver at any one moment"
+   "means": "the most its maker says it can deliver at any one moment"
   },
   {
    "term": "in service",
@@ -433,7 +433,7 @@
    "when": "the company's file could not be read",
    "today": "The company database's file could not be read; the tables are on Data and methods.",
    "at": "site/app/companies/[id]/page.tsx:106",
-   "new": "This company's page did not arrive. Reload it in a few minutes, or go back to all companies."
+   "new": "This company's page did not load. Reload it in a minute, or go back to all companies."
   },
   {
    "when": "the first sentence, for a company that runs no plant and plans one",

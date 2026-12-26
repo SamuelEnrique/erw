@@ -22,8 +22,8 @@
  "line": {
   "today": "The public interconnection queues of the utilities and federal power marketers of the West and the Southeast, outside the seven grid operators, each under the name Lawrence Berkeley National Laboratory gives its owner; and every state with people outside the seven grids, with what its queues hold. Two owners side by side.",
   "at": "site/app/queues/places/page.tsx:58",
-  "new": "Of 998 requests to connect a power plant or battery to Bonneville Power's lines in the Northwest, 97 had been built by the end of 2025. Six in ten had dropped out; the rest still waited.",
-  "template": "Of {entries} requests to connect a power plant or battery to {owner}'s lines in {region}, {operational} had been built by the end of {last_year}. {withdrawn_share_in_words} had dropped out; the rest still waited.",
+  "new": "Of 998 requests to connect a power plant or battery to Bonneville Power's lines in the Northwest, 97 had been built by the end of 2025 and six in ten had dropped out.",
+  "template": "Of {requests} requests to connect a power plant or battery to {utility}'s lines in {region}, {built} had been built by the end of {year_of_the_record} and {dropped_share_in_words} had dropped out.",
   "figures": [
    {
     "text": "998",
@@ -64,7 +64,7 @@
    "kind": "word with a hover",
    "today": "What is counted",
    "at": "site/app/queues/places/page.tsx:58",
-   "new": "What is counted",
+   "new": "What these figures count",
    "why": "Kept."
   },
   {
@@ -295,11 +295,11 @@
  "terms": [
   {
    "term": "interconnection queue",
-   "means": "projects waiting for permission to connect to the grid"
+   "means": "projects that asked to connect and still wait, neither running nor dropped out"
   },
   {
    "term": "utility",
-   "means": "the company or agency that delivers power to an area's homes and businesses"
+   "means": "a company or agency that sells power or runs the wires in one area"
   },
   {
    "term": "the seven regional grid operators",
@@ -319,7 +319,7 @@
   },
   {
    "term": "dropped out (withdrawn)",
-   "means": "given up by its developer, or canceled by the utility"
+   "means": "given up by its developer, or canceled by whoever keeps the list"
   },
   {
    "term": "on hold (suspended)",
@@ -339,11 +339,11 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "request",
@@ -356,7 +356,7 @@
   },
   {
    "term": "not known",
-   "means": "Berkeley Lab's record does not say what became of the request"
+   "means": "the list does not say what became of the request"
   },
   {
    "term": "EIA",

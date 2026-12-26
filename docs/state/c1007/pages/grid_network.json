@@ -247,7 +247,7 @@
    "kind": "menu option",
    "today": "That day's four dearest less four cheapest hours",
    "at": "site/components/grid/MapPrice.tsx:15",
-   "new": "Average of the day's four most expensive hours less its four cheapest",
+   "new": "Average of the day's four most expensive hours minus its four cheapest",
    "why": "The sum itself: the settled 'daily price spread' is the gap between one highest and one lowest hour, which is another figure."
   },
   {
@@ -638,7 +638,7 @@
   },
   {
    "term": "imports and exports",
-   "means": "power crossing between one grid and its neighbors; the trade says interchange"
+   "means": "power crossing between one grid and its neighbors; grid operators say interchange"
   },
   {
    "term": "tie",
@@ -700,7 +700,7 @@
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "ERCOT",
@@ -852,7 +852,7 @@
    "when": "the panel, three counts differ",
    "today": "The three measures disagree",
    "at": "site/app/network/Network.tsx:734",
-   "new": "EIA's figures can be added up in three ways: neighbor by neighbor, by the area's own total, or as what it used less what it made. They give {low} to {high} percent.",
+   "new": "EIA's figures can be added up in three ways: neighbor by neighbor, by the area's own total, or as what it used minus what it made. They give {low} to {high} percent.",
    "why": "Which three, two readers asked. By site/lib/basupply.ts:8."
   },
   {
@@ -901,7 +901,7 @@
    "when": "the map, prices did not load",
    "today": "The price file is not on the site yet.",
    "at": "site/components/grid/MapPrice.tsx:93",
-   "new": "The prices could not be loaded. Reload the page in a minute, or color the map by CO2.",
+   "new": "The prices did not load. Reload the page in a minute, or color the map by CO2.",
    "why": "What to do."
   },
   {

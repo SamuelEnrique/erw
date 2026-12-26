@@ -185,7 +185,7 @@
    "kind": "link",
    "today": "Method, sources and gaps",
    "at": "site/app/demand/page.tsx:194",
-   "new": "Sources, method and what is missing",
+   "new": "How these figures are worked out, and what is missing",
    "why": "Same words as on the other views."
   }
  ],
@@ -311,7 +311,7 @@
    "when": "the sales did not load",
    "today": "the table returned no rows",
    "at": "site/app/consumption/view.tsx:71",
-   "new": "The sales figures could not be loaded. Reload the page in a minute.",
+   "new": "The sales figures did not load. Reload the page in a minute.",
    "why": "No table names."
   }
  ],

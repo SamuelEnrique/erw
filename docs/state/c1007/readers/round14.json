@@ -1,0 +1,328 @@
+[
+ {
+  "page": "ai_energy",
+  "who": "partner",
+  "purpose": "It collects the electricity numbers that AI companies and academics have published (per question, per model trained, per company per year), each with its source, so you can check who said it and what they counted.",
+  "click": true,
+  "why": "Every other deck I see leans on an AI power number, and this gives me one with a name and a date on it, then admits Google has three for the same question. That is worth one tap; after that I would go straight to the yearly company totals, and leave if they were hard to find.",
+  "after_first": "The table cut down to three Google rows for one Gemini question, 0.24 and two others I would guess are lower, each saying what it counts: the chips alone, or the whole datacenter.",
+  "not_understood": [
+   {
+    "quote": "as makers and researchers report it",
+    "why": "Makers of what: chips, models, datacenters? It is in the title and no definition covers it. I settled on 'AI companies', which is what anyone in my business would say."
+   },
+   {
+    "quote": "One answer, in a laboratory study",
+    "why": "To me 'the labs' are OpenAI and Anthropic, so I can't tell if this is their study or academics testing a model on their own machines. I also can't tell if 'one answer' is the same unit as 'a question' to Gemini."
+   },
+   {
+    "quote": "Running one model online while a study measured it",
+    "why": "For how long, a day or a month, and was anyone using it? Without that I don't know what the number would tell me."
+   },
+   {
+    "quote": "terawatt-hour (TWh): one million megawatt-hours",
+    "why": "That is a conversion, not a size. The watt-hour and the megawatt-hour get a US home to picture; this one, which I assume the company totals use, gets nothing. By the page's own five weeks per megawatt-hour it is close to 100,000 US homes for a year, so say that."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "A company's yearly figure covers AI and everything else it used electricity for, all over the world: its datacenters, and for some its offices too.",
+    "why": "It contradicts itself: if only some include the offices, then for the rest it is not everything. Better: 'A company's yearly figure is all the electricity its datacenters used worldwide, for AI or anything else; some companies include their offices too.'"
+   },
+   {
+    "quote": "less than an average US home uses in one second",
+    "why": "The sum holds by the page's own definition of a watt-hour. But as the only number up top, under a title about the energy AI uses, it leaves a skimmer thinking AI's power use is next to nothing. It is one text question, measured by the company that sells the product, with no word on how many get asked. A company's yearly total belongs beside it."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "why there is no order by size",
+    "why": "A lecture about something I had not asked for yet. And its reason, that the figures measure different things, mostly stops working once I have picked 'A whole company in one year': biggest first is exactly the list I want there."
+   },
+   {
+    "quote": "Under What was measured choose A question to Gemini",
+    "why": "Reads like a software manual. Unless the menu names are set apart on the page, I have to read it twice to see where they start and stop. 'Pick \"A question to Gemini\" from the list' would do."
+   }
+  ],
+  "one_change": "Put one company's yearly total next to the Gemini number in the opening sentence, so I see the tiny figure and the huge one together and know at once this is about real power demand, not trivia."
+ },
+ {
+  "page": "ai_energy",
+  "who": "student",
+  "purpose": "It collects the numbers that AI companies and outside researchers have published on how much electricity AI takes, from one question up to a company's whole year, and shows each with the quotation and source it came from instead of offering an estimate of its own.",
+  "click": true,
+  "why": "Google giving three different figures for the same question is exactly the kind of source problem I am trained to poke at, and seeing it takes one pick from a list. Each figure also comes with the publisher's own sentence, a page number and the date it was read, so I could footnote it for the seminar.",
+  "after_first": "The table cut down to three rows, all from Google and all for the same kind of question, with 0.24 watt-hours as one of them, and each row telling me what was counted (only the chips, or the datacenter around them too) beside Google's own sentence.",
+  "not_understood": [
+   {
+    "quote": "Running one model online while a study measured it",
+    "why": "I cannot tell what amount this is. For an hour, a week, a month? For how many people using it? The label tells me somebody was watching, not what was added up."
+   },
+   {
+    "quote": "Every experiment behind one model, its final training among them",
+    "why": "The definition calls training \"the work of making a model\", so I took it for one job. Now there is a \"final\" one, plus experiments. I guess it means all the trial runs as well as the one that counted, but I am not sure how it differs from \"Training one model\"."
+   },
+   {
+    "quote": "One answer, in a laboratory study",
+    "why": "Is one answer the same thing as \"a question\" to Gemini or ChatGPT, or something else? Two words make me think there are two things. I also do not know what a laboratory means for a computer program; perhaps that researchers ran it on their own machines."
+   },
+   {
+    "quote": "one megawatt for one hour",
+    "why": "It explains megawatt-hour with megawatt, which is not explained anywhere. The second half, five weeks of a US home, is the only part I can use."
+   },
+   {
+    "quote": "a datacenter's whole use divided by its computers'; lower is better",
+    "why": "I can follow the division, but I have no idea what a normal or a good number looks like, so if I met one in the table I could not say whether it was high or low."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Energy AI uses",
+    "why": "In a menu I read this as the uses of \"Energy AI\", meaning what AI does for the energy business, which is a different subject. \"How much electricity AI uses\" could not be misread, and electricity is what the figures I read about here are."
+   },
+   {
+    "quote": "took 0.24 watt-hours of electricity in May 2025, by Google's own measurement",
+    "why": "It is stated as the one figure, and the very next line says Google gives three. I cannot tell whether 0.24 is the highest or the lowest of them, or what it counts. The sentence should say what was counted, the chips alone or the datacenter too."
+   },
+   {
+    "quote": "A company's yearly figure covers AI and everything else it used electricity for, all over the world: its datacenters, and for some its offices too.",
+    "why": "The first half says everything, the second half says offices are in only for some companies, so for the others it is not everything. Better: \"A company's yearly figure covers all its datacenters in the world, whatever they were doing, and for some companies the offices too.\""
+   },
+   {
+    "quote": "Its own words",
+    "why": "This column comes right after \"Which model or company\", so on a page about AI I first took it for the model's own words. The heading over the table puts it right, but \"The publisher's words\" would need no second look."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "less than an average US home uses in one second",
+    "why": "Coming straight after a number the company measured on itself, it sounds like the company's own talking point: look, it is next to nothing. Nothing beside it says how many questions are asked in a day, or that the same page holds figures for whole companies."
+   }
+  ],
+  "one_change": "Right after the tiny Gemini figure, give me one large figure from the same table, such as the training of one model, also told in US homes, so I see within ten seconds why this belongs in a seminar on infrastructure."
+ },
+ {
+  "page": "ai_energy",
+  "who": "engineer",
+  "purpose": "A sourced list of the numbers AI companies and researchers have published on AI's electricity use, per question, per model trained or per company-year, each quoted and traced to the page it came from.",
+  "click": true,
+  "why": "The first line has a number, the right unit, a month and whose measurement it is, and the arithmetic holds: an average US home draws about 1.2 kW, so about 0.33 Wh a second. Google giving three figures for the same question is a metering-boundary problem, which is my trade, so I would look, though one question in watt-hours tells a planner nothing about load in megawatts.",
+  "after_first": "Three rows from Google for one Gemini question, 0.24 Wh with the datacenter's share included and lower numbers for the chips alone, though going by the column heads I would have to point at each figure to learn which is which.",
+  "not_understood": [
+   {
+    "quote": "as makers and researchers report it",
+    "why": "Makers of what: chips, servers, models? The page talks about chips too, so the title does not settle it. If it means the companies that build the models, say 'AI companies'."
+   },
+   {
+    "quote": "Running one model online while a study measured it",
+    "why": "For how long, and answering how many questions? Energy for a running service means nothing without the period. Put the number of days in the label or the row."
+   },
+   {
+    "quote": "One answer, in a laboratory study",
+    "why": "The choices above it count 'a question'. Is an answer the same unit, one question in and one reply out, or something else? Use one word, or say what differs."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "What was measured",
+    "why": "Much of this kind of data was never measured. Training figures are commonly calculated as chip-hours times rated power, sometimes times PUE, and the ChatGPT figure I know of is an average stated in a blog post by OpenAI's chief, with no method. In my trade the phrase also means the metering point, which this page calls 'What was counted'. Call the column 'What the energy was for' and mark each figure as metered, calculated or only stated."
+   },
+   {
+    "quote": "Energy AI uses",
+    "why": "As a menu name I read it as 'uses of energy AI', meaning forecasting and dispatch software, and I would expect a list of applications. Right words: 'Electricity used by AI'."
+   },
+   {
+    "quote": "A whole company in one year",
+    "why": "The title promises the energy AI uses, but by the page's own note these totals are all of a company's electricity, with no AI share given. Anyone skimming the table will quote them as AI's use. Put them in a separate table headed as company totals, AI and everything else."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "less than an average US home uses in one second",
+    "why": "True, but it is the comparison a press office would pick, because it makes the load look like nothing. One question was never the load; the number of questions a day is."
+   },
+   {
+    "quote": "Every experiment behind one model, its final training among them",
+    "why": "Stilted, like a translation; I read it twice. I would say 'Developing one model: all test runs and the final training'."
+   }
+  ],
+  "one_change": "Give 'What was counted' its own column in the table (chips only, whole server, whole datacenter), because now it shows only when I point at a figure, and it is the one fact that tells me whether two numbers can be set side by side."
+ },
+ {
+  "page": "play_ev",
+  "who": "partner",
+  "purpose": "It works out whether paying more up front for a battery car pays off for a household like mine, given what power and gas cost where I live and how much we drive.",
+  "click": true,
+  "why": "I have had this argument at home, the first line gives me a dollar figure, and the test is one choice in a list, so I would give it the ten seconds. I would play it once and not forward it, because the \"Yes\" leaves out insurance, the home charger and resale.",
+  "after_first": "For my own state, a sentence that starts with Yes or No and says how many dollars better or worse off I am after 8 years; then for Hawaii a No, about USD 2,720 worse off, because home power there costs 47 cents instead of 18.",
+  "not_understood": [
+   {
+    "quote": "even after 3.6 years",
+    "why": "Read cold on a chart, it says 'still, after 3.6 years'. I think you mean the two cars have cost the same by then. The phrase I know is 'break even after 3.6 years'."
+   },
+   {
+    "quote": "Extra each year",
+    "why": "Extra what: extra saved or extra paid? It is listed next to 'Saved each year', and 'extra price' already means something else on this page."
+   },
+   {
+    "quote": "kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour",
+    "why": "It tells me where the word is printed, then gives me a bigger unit I know even less. I still do not know how much one is. The line that helped is hidden further down: one kilowatt-hour takes the car about 3 miles."
+   },
+   {
+    "quote": "counted at the plug",
+    "why": "As opposed to where? I guess it means everything I pay for, including what is lost while charging, but nothing says so."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Yes. The electric car costs USD 5,000 more to buy. Over 8 years its cheaper driving makes that up and leaves you USD 3,887 better off",
+    "why": "Too sure. Just below, it says insurance, registration fees, a home charger and resale are not counted, and those mostly go against the electric car. Together they could eat USD 3,887 over 8 years. Better: 'Yes, counting only the price of the car and its fuel.'"
+   },
+   {
+    "quote": "there the answer turns to no",
+    "why": "The showcase does not use Hawaii's gasoline price. A note I only get by pointing at the gasoline price says it is the average of the West Coast without California. Gas in Hawaii is among the most expensive in the country, so USD 2,720 worse off is probably overstated. By my own sum on your default numbers, the answer is yes again at about USD 5.34 a gallon. Say this openly under the Hawaii answer, or use a state whose gasoline price you do have."
+   },
+   {
+    "quote": "Charging a small electric SUV at home for a year costs USD 1,375 less than filling a gasoline one",
+    "why": "True, but it is only the good half. The title asks whether I would save money, and the USD 5,000 more I pay for the car is missing, so in ten seconds I leave with a yes that is too easy."
+   },
+   {
+    "quote": "The two cars are the 2025 Chevrolet Equinox EV and the gasoline Equinox, each at its starting price.",
+    "why": "It is the end of 2026. A dealer would show me a 2026 or 2027 model, so I cannot tell whether I can still buy this car new at this price. Use the models on sale now, or say why you use the 2025 ones."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "USD 1,375 less",
+    "why": "The page is for American families picking their state, and 'USD' in front of every amount sounds like a wire transfer form. Write $1,375."
+   },
+   {
+    "quote": "Type the price a charger near you shows, and the answer returns.",
+    "why": "Sounds like a machine. A person would say 'and you will see the answer again'."
+   },
+   {
+    "quote": "what the electric car costs more to buy than the gasoline one",
+    "why": "Nobody talks like this; it reads like a translation. 'How much more the electric car costs to buy' is the normal way to say it."
+   },
+   {
+    "quote": "is what the government's fueleconomy.gov counts with",
+    "why": "Also reads like a translation. Say 'is what the government's fueleconomy.gov assumes'."
+   }
+  ],
+  "one_change": "Put the whole bet in the sentence under the title: USD 5,000 more to buy, USD 1,375 saved each year, earned back in 3.6 years."
+ },
+ {
+  "page": "play_ev",
+  "who": "student",
+  "purpose": "It works out, for one household, whether an electric car's cheaper fuel makes up for its higher sticker price before you are done with the car, and how far that depends on where you live and how much you drive.",
+  "click": true,
+  "why": "Picking a state from a list takes two seconds, and being told that Hawaii comes out as a no makes me want to know what mine says. I am not shopping for a car and nothing here says what this has to do with infrastructure, so without the Hawaii line I would have closed it.",
+  "after_first": "I expect the answer to go from \"Yes\" and so many dollars better off for my state to \"No\" and so many dollars worse off for Hawaii, with the electricity price jumping to about 47 cents and the two lines of the chart no longer meeting within the eight years.",
+  "not_understood": [
+   {
+    "quote": "the unit on a home power bill; a thousand make one megawatt-hour",
+    "why": "It tells me where I would see the word and what a thousand of them are called, not how much electricity one is. 'One kilowatt-hour takes it about 3 miles' helped me far more, but that is tucked away under a different number."
+   },
+   {
+    "quote": "counted at the plug",
+    "why": "As opposed to counted where? I cannot tell what difference it makes or why I am being told."
+   },
+   {
+    "quote": "Years until the extra price is earned back, without interest",
+    "why": "The very next result says 'with interest'. I can follow each one alone, but nothing tells me why the first leaves interest out and the second puts it in, so I do not know which to repeat in class."
+   },
+   {
+    "quote": "The two cars are the 2025 Chevrolet Equinox EV and the gasoline Equinox",
+    "why": "All the prices are from late 2026, so why 2025 cars? I cannot tell whether a family could still buy these new, or why this one maker was picked."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Charging a small electric SUV at home for a year costs USD 1,375 less than filling a gasoline one",
+    "why": "Right under a title asking whether I would save money, this reads as the answer: yes, USD 1,375 a year. It leaves out that the car costs USD 5,000 more to buy, which is what decides the matter. Better: 'It costs USD 5,000 more to buy and USD 1,375 a year less to drive, so at average US prices it pays for itself in under four years.'"
+   },
+   {
+    "quote": "there the answer turns to no",
+    "why": "The no for Hawaii rests on a gasoline price that is not Hawaii's. I only learn that by pointing at the gasoline price: it is the West Coast without California. As far as I know gasoline is dearer on the islands too, so the no may be weaker than it looks; say so next to the answer. 'Turns' also takes for granted that my own state said yes."
+   },
+   {
+    "quote": "at average US prices from August and November 2026",
+    "why": "Sounds like prices averaged over those months. Further down it turns out to be electricity in August and gasoline in one week of November. Say which is which."
+   },
+   {
+    "quote": "Over {8} years its cheaper driving makes that up and leaves you USD {3,887} better off",
+    "why": "A flat 'Yes' and a figure to the dollar are what I will remember, even though the page admits just below that insurance, repairs, a home charger and resale are left out. 'Yes, counting only the price of the car and the driving' would be truer."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "USD 1,375",
+    "why": "Every amount is in 'USD' on a page about American families and American prices. It sounds like a bank form or a machine; people write $1,375."
+   },
+   {
+    "quote": "We have no prices for public chargers and do not guess one. Type the price a charger near you shows, and the answer returns.",
+    "why": "Stiff, like a machine or a translation, with an answer that 'returns' as if it had gone somewhere. A person would say: 'We have no price for public chargers. Type the one your charger shows and we can work out the answer.'"
+   }
+  ],
+  "one_change": "Say right under the title that the electric car costs USD 5,000 more to buy and that whether USD 1,375 a year makes that up depends on the state you live in, because that is the interesting question and I only find it further down."
+ },
+ {
+  "page": "play_ev",
+  "who": "engineer",
+  "purpose": "It works out whether an American household would come out ahead buying an electric SUV instead of the gasoline version of the same car, at its own state's power and gasoline prices, and lets you put in your own numbers.",
+  "click": true,
+  "why": "I multiplied it out and it holds: 15,000 miles at 0.31 kWh and 18.16 cents is USD 844 of electricity against USD 2,219 of gasoline, so USD 1,375. It dates its prices, lists what it leaves out and points me to a place where the answer is no, which a site selling something would not do.",
+  "after_first": "First a yes or no for my own state with the dollars over 8 years, then a no for Hawaii, something like USD 2,720 worse off, because power there is 47.18 cents a kilowatt-hour against 18.16 for the country.",
+  "not_understood": [
+   {
+    "quote": "even after {3.6} years",
+    "why": "In a chart legend this reads like the start of 'even after 3.6 years it still costs more'. I take it to mean the two costs are equal by then. Write 'break even after 3.6 years'."
+   },
+   {
+    "quote": "at average US prices from August and November 2026",
+    "why": "Is that an average over two months, or one price from each? Only far down the page do I learn that electricity is from August and gasoline from the week of 9 November."
+   },
+   {
+    "quote": "Share of charging done at home, percent",
+    "why": "Percent of what: kilowatt-hours, or times plugged in? One fast charge on a trip can equal several nights at home, so the two differ. If it is energy, say 'share of the electricity charged at home'."
+   },
+   {
+    "quote": "Extra each year",
+    "why": "Extra what? 'Extra price' is defined as the higher purchase price, so I first took this for that price spread over the years. I guess it replaces 'Saved each year' when electricity costs more than gasoline, but the words do not say so."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Better or worse off after {8} years, with interest",
+    "why": "The USD 3,887 is a present value: what the deal is worth on the day you buy, not what you have after 8 years. Carried to the end of year 8 at 5 percent it would be about USD 5,740. Your own note calls it net present value, which is right. The label should say 'Better or worse off over 8 years, in today's money', and the answer sentence has the same fault."
+   },
+   {
+    "quote": "Charging a small electric SUV at home for a year costs USD 1,375 less than filling a gasoline one",
+    "why": "True only at 15,000 miles a year, which the sentence does not say; at 10,000 miles it is USD 917. And under a title that asks about saving money, it leaves out that the electric one costs USD 5,000 more to buy."
+   },
+   {
+    "quote": "Homes in {place} paid {18.16} cents a kilowatt-hour on average in {August 2026}, from EIA. Your own bill may say more or less.",
+    "why": "True, but not quite the price the car pays. EIA's average is all the money homes paid divided by the kilowatt-hours sold, so fixed monthly charges are in it, and those do not grow when you plug in a car. Add: 'Put in what one more kilowatt-hour costs you, or your night rate if you charge at night.' I see no mention of night rates, and that is the first thing I would ask about."
+   },
+   {
+    "quote": "then Hawaii, where home electricity is the most expensive: there the answer turns to no.",
+    "why": "That no uses a gasoline price that is not Hawaii's but the West Coast's without California. Working back from USD 2,720 worse off, which I take to be Hawaii, it is about USD 4.58 a gallon. Gasoline on the islands usually costs more than that average, so the loss is probably overstated, and at about USD 5.34 the answer would be yes. Say this beside the answer, not only when I point at the gasoline price."
+   },
+   {
+    "quote": "Type the price a charger near you shows, and the answer returns.",
+    "why": "Public chargers usually show dollars, such as USD 0.48 a kilowatt-hour, and the box wants cents. Whoever types what the charger shows is out by a factor of 100. Say 'in cents: 48, not 0.48'."
+   },
+   {
+    "quote": "The two cars are the 2025 Chevrolet Equinox EV and the gasoline Equinox, each at its starting price.",
+    "why": "By the page's own dates it is the end of 2026, so dealers are selling newer model years. The USD 5,000 gap decides the answer, so take it from cars I can buy new today, or say plainly that these are older models."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Your family",
+    "why": "As a heading over a gasoline price, a mileage and an interest rate, it sounds like a car dealer's leaflet. None of that is my family. 'Your numbers' says what is there."
+   }
+  ],
+  "one_change": "Put the numbers that decide it in the sentence under the title: USD 5,000 more to buy, USD 1,375 a year less to drive 15,000 miles, so it breaks even after 3.6 years."
+ }
+]

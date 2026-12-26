@@ -1,0 +1,1029 @@
+[
+ {
+  "page": "ask",
+  "who": "partner",
+  "purpose": "It is a chatbot that only knows US power and fuel numbers: you ask in plain English and get a figure back with the name of whoever published it, so you can quote it without digging through grid operators' files.",
+  "click": true,
+  "why": "The ready-made questions got me, not the top of the page: how much power Texas has approved for big users and how long new plants take to connect are what founders pitch me on, and I want a number I can quote with a name behind it. I would give it one go, but if it really takes two minutes I will be in my next meeting before it answers.",
+  "after_first": "The question I tapped lands in the box, I press Ask, it says it is looking it up for anything up to two minutes, and then I get a short answer with one number and a small table saying who published the data and when it was collected.",
+  "not_understood": [
+   {
+    "quote": "By June 2026, how many megawatts had ERCOT approved large users to draw?",
+    "why": "I read it twice. I still cannot tell whether this is power those users are taking today or permission they have not used yet, and for an investor that is the whole question. I also wonder why it stops in June when it is late December."
+   },
+   {
+    "quote": "Each figure was checked against the data it came from.",
+    "why": "Checked by what: a person, ordinary code, or the same AI model marking its own homework? I back software companies, and that decides whether the promise is worth anything."
+   },
+   {
+    "quote": "3.2 million megawatt-hours",
+    "why": "I can read the unit but not whether it is a lot. By the page's own definition it is roughly what 300,000 homes use in a year, and that I would have understood at a glance."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "with its source: 3.2 million megawatt-hours.",
+    "why": "The colon makes the number look like the source, and the real source is never named, which is the one thing the sentence promises. Better: \"How much solar did California's grid turn away in 2024? 3.2 million megawatt-hours, according to\" and then the publisher's name."
+   },
+   {
+    "quote": "wind and solar turned away, projects asking to connect, large users approved in Texas",
+    "why": "This line is always in view and starts with \"US\", so I take turned-away wind and solar to cover the whole country. The fold lower down says only California and the central plains. I would ask about Texas wind and get \"We have no figure for this\". Say \"wind and solar turned away in California and the central plains\"."
+   },
+   {
+    "quote": "What was Texas's average real-time wholesale price over every hour of October 2026?",
+    "why": "The note under the box says hourly figures go back about a month, and October is two months ago, so I would expect your own suggested question to fail. If it works because it is a monthly average, just ask \"What was Texas's average real-time wholesale price in October 2026?\""
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Texas power plants opened in 2025: how long from asking to connect to running?",
+    "why": "Reads like a telegram or a database label, not something a person would ask. It is one of the two I would actually tap, so say it properly: \"How long did Texas power plants that opened in 2025 take, from asking to connect to running?\""
+   }
+  ],
+  "one_change": "Under the title, swap the California solar example for the question I would actually ask, how much power Texas has approved for datacenters and other large users, with the number and the name of who published it right after it."
+ },
+ {
+  "page": "ask",
+  "who": "student",
+  "purpose": "It lets someone like me ask about American electricity in ordinary English and get back a number, with the name of whoever published it, instead of hunting through government tables.",
+  "click": true,
+  "why": "It costs me two clicks, nothing asks me to sign up, and a named publisher with a collection date is something I can put in a footnote. I would try the one about how long Texas power plants waited to connect, but most of the others are about last week or last month, so I doubt I would come back for a history paper.",
+  "after_first": "The question I picked goes into the box, and after a wait of up to two minutes I get a sentence or two with one number in it, and under that who published the number and when it was collected.",
+  "not_understood": [
+   {
+    "quote": "how much solar energy California's grid turned away",
+    "why": "The definition says 'available and not taken', which only repeats it. I still do not know why a grid would refuse solar power: too much at once, or no line to carry it? This is the first example on the page, so it is the first thing I wonder."
+   },
+   {
+    "quote": "By June 2026, how many megawatts had ERCOT approved large users to draw?",
+    "why": "The definition tells me who large users are, not what the approval means. I cannot tell whether these datacenters and factories are already plugged in and using the power, or only have permission to."
+   },
+   {
+    "quote": "How many megawatts of solar projects have asked to connect to the Texas grid?",
+    "why": "I cannot tell whether this counts everyone who ever asked, including those now running or dropped out, or only those 'still waiting', as your definition of the queue says. If it is the second, write 'are waiting to connect'."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "with its source: 3.2 million megawatt-hours",
+    "why": "The colon makes the number look like the source, and no source is named in the sentence. A history student notices that at once. Better: 'an AI model answers 3.2 million megawatt-hours and tells you who published the figure', with the publisher's name in it."
+   },
+   {
+    "quote": "What was Texas's average real-time wholesale price over every hour of October 2026?",
+    "why": "The note under the box says hourly figures go back about a month, and October ended nearly two months ago. It looks like you offer a question you say you cannot answer. 'What was Texas's average real-time wholesale price in October 2026?' avoids that."
+   },
+   {
+    "quote": "daily and monthly ones, several years",
+    "why": "The fold says crude oil prices go back to 1986, California's solar and wind to 2014 and daily electricity use to 2019. 'Several years' told me there was nothing here for a historian. Give the years instead."
+   },
+   {
+    "quote": "You can ask about US electricity demand, what power is made from, wind and solar turned away",
+    "why": "It starts with 'US', so I take the whole list to cover the country. The fold says wind and solar turned away is only for California and the central plains. I would spend one of my limited questions on Texas wind and get nothing. Add 'in California and the central plains' here."
+   },
+   {
+    "quote": "the central plains (SPP)",
+    "why": "Minor, but in American history the central plains are roughly Kansas and Nebraska. Your own definition runs from North Dakota to the Texas Panhandle, which is far more. Say 'the plains from North Dakota to the Texas Panhandle (SPP)'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Texas power plants opened in 2025: how long from asking to connect to running?",
+    "why": "It reads like something typed into a search engine, not a question a person asks, and I had to read it twice. 'How long did Texas power plants that opened in 2025 wait between asking to connect and running?' sounds human."
+   }
+  ],
+  "one_change": "Among the first four questions, give me one that covers many years, such as how much solar and wind California's grid has turned away each year since 2014, because you have those years and I only found that out inside a fold under the answers."
+ },
+ {
+  "page": "event_caiso_2020",
+  "who": "partner",
+  "purpose": "It goes back over California's rolling blackouts of summer 2020 with public hourly data, to show why the grid came up short just as the sun was setting and why it held a few days later.",
+  "click": true,
+  "why": "The second line is a real puzzle: lights out on the 14th, lights on four days later with more demand, and I want to know why. The first step tells me what I will see, so it costs me one scroll, but it only shows the 14th, so I would give it one chart and leave if the puzzle is still open.",
+  "after_first": "An hourly chart of 14 August with solar falling to nothing around 7 or 8 in the evening while the demand line is still near its top, and some mark for the two hours when power was being cut.",
+  "not_understood": [
+   {
+    "quote": "standby power, and fine adjustments, that a grid operator pays for",
+    "why": "Standby power I get. Adjustments to what? In my world a fine is a penalty, so for a second I thought somebody was being charged."
+   },
+   {
+    "quote": "The highest emergencies (Stage 3), in which they were ordered, ran from",
+    "why": "The second one runs from 6:27 to 6:48, which is 21 minutes, but the page also says some people were out for 90 minutes that evening. I cannot square the two. If it took the utilities longer to switch people back on, say so."
+   },
+   {
+    "quote": "California comes first: the blackouts of this heat wave were ordered there.",
+    "why": "First ahead of whom? The page is about California, and as far as I can see it is the only name in the lists. The heading 'Look at one region hour by hour' does the same: it makes me look for other regions."
+   },
+   {
+    "quote": "while it flows, enough for about eight hundred US homes",
+    "why": "I did the sum. At 800 homes each, 1,072 MW is about 860,000 homes, but the page says 491,600 homes and businesses. I suppose air conditioning and offices make up the difference, but I am guessing."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "The report counts only the three largest private utilities.",
+    "why": "In finance, private means not listed. If these are PG&E, Southern California Edison and San Diego Gas & Electric, all three belong to companies that trade on the New York Stock Exchange. The word is 'investor-owned', or just name the three."
+   },
+   {
+    "quote": "The widest gap came later",
+    "why": "On a page about blackouts I read 'gap' as the shortage, so I thought the worst shortage was on the 18th, the day with no blackouts. It means the rise over earlier years. Say 'The biggest rise over earlier years came later'."
+   },
+   {
+    "quote": "The hour-by-hour charts lack most of California's water power too.",
+    "why": "That is the chart I was told to open first, and the warning sits in the note about carbon. If the sources on it add up to less than demand, I would take the hole for the blackout. Put the warning right beside that chart, and say hydro, which is the word people use."
+   },
+   {
+    "quote": "On 14 August 2020 ordered blackouts cut off 491,600 homes and businesses in California",
+    "why": "Read alone, this is one evening and a full count. Further down I learn there was a second evening, with 321,000 cut off, and that the count covers only three utilities. 'At least 491,600' and 'the first of two evenings' would be straight with me."
+   },
+   {
+    "quote": "had power cut to",
+    "why": "Read quickly, 'power cut to 491,600 and then 321,000' sounds as if it was brought down to one number and then down to another. Say it 'cut off 491,600 homes and businesses, then 321,000 the next evening'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "ordered blackouts",
+    "why": "Nobody says this. The news said rolling blackouts, and with those words I would have known the event in one second. In the top line I first took 'ordered' for the verb and had to start again."
+   },
+   {
+    "quote": "This page has no chart of it.",
+    "why": "Sounds like a system message. It gives me the one number that explains why the 14th was the bad day, then says it did not draw it. With prices and carbon, that makes three things the page tells me it does not have."
+   },
+   {
+    "quote": "On the days of the blackouts demand peaked at",
+    "why": "Reads like a filled-in template: two peaks, then two percentages, and I have to match them to the two days myself, on a phone. Give each day its own line."
+   }
+  ],
+  "one_change": "Answer the puzzle where you raise it: make the first step the evening of the 14th next to the evening of the 18th, with solar and wind taken off demand, and say in one line why one failed and the other held."
+ },
+ {
+  "page": "event_caiso_2020",
+  "who": "student",
+  "purpose": "It takes me back to two evenings in the summer of 2020 when California switched off some of its own public on purpose, and lets me check, hour by hour, how much electricity people wanted and where it was coming from.",
+  "click": true,
+  "why": "The line under the title sets a real puzzle: the power was cut on the 14th but not four days later, when people wanted more of it. Then it gives me one chart and one evening to look at, which I can manage.",
+  "after_first": "A chart of 14 August by the hour, with solar sinking to nothing between about six and eight in the evening while the demand line has barely come down, and I hope some mark for when the blackouts began.",
+  "not_understood": [
+   {
+    "quote": "The highest emergencies (Stage 3), in which they were ordered, ran from {6:36} to {8:38 p.m.} and from {6:27} to {6:48 p.m.}",
+    "why": "On the second evening that is twenty-one minutes, yet another note says blackouts that evening lasted up to 90. On the first it is about two hours against 150 minutes. I can't tell whether one figure is wrong or the power simply came back late, and nothing says."
+   },
+   {
+    "quote": "Demand less solar and wind, which other power plants have to cover",
+    "why": "I first read it as an order: ask for less solar and wind. On a second go I took 'less' to mean 'minus'. It seems to be the number that explains the whole affair, so it should be the easiest sentence here, not the hardest."
+   },
+   {
+    "quote": "steps taken across the state",
+    "why": "Which steps, taken by whom? For a history seminar that is the part I need. In the words I have, the report is only 'its report with two state agencies', with no name or date, so I could not look it up or cite it."
+   },
+   {
+    "quote": "standby power, and fine adjustments, that a grid operator pays for",
+    "why": "Standby power I follow. I can't tell what a fine adjustment is, who makes it, or why anyone is paid for one."
+   },
+   {
+    "quote": "one million watts; while it flows, enough for about eight hundred US homes",
+    "why": "I tried it on the line about the blackouts. 1,072 MW at eight hundred homes each is about 860,000 homes, but the page says 491,600 homes and businesses. I suppose air conditioning and businesses explain it, but I had to guess."
+   },
+   {
+    "quote": "in seven regions, also its market",
+    "why": "What market? Nothing here says who sells power to whom, so this opens a question and leaves it."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "yet four days later, with demand higher, the grid operator ordered none",
+    "why": "If I stop here, as most people will, I think there was one evening of blackouts. There were two: 321,000 homes and businesses were cut off on the 15th as well. I also think the 18th was the harder evening, while a note far down says that what was left to cover after solar and wind was highest on the 14th."
+   },
+   {
+    "quote": "solar power runs out while demand is still high",
+    "why": "The sun goes down every evening, so this alone can't be why the power was cut on this one. I would go to the seminar saying solar did it. The page uses the report for counts and forecasts but never says why, in the report's view, the state was caught short."
+   },
+   {
+    "quote": "The hour-by-hour charts lack most of California's water power too.",
+    "why": "This is a warning about the very chart I am told to try first, and it sits at the end of a note on CO2. If the sources in that chart add up to less than demand, I will take the gap for the blackout. The warning belongs beside that chart."
+   },
+   {
+    "quote": "people using less power",
+    "why": "The page has already told me demand was higher on the 18th than on the 14th, so this looks like a contradiction. I think it means less than was forecast. Then say 'less than forecast'."
+   },
+   {
+    "quote": "had power cut to {491,600} and then {321,000} homes and businesses",
+    "why": "Read quickly, a number is falling: power cut down to 491,600, then to 321,000. Better: 'cut off 491,600 homes and businesses the first evening and 321,000 the second'."
+   },
+   {
+    "quote": "the grid operator's water power",
+    "why": "It sounds as if the operator owns dams. By the page's own definition it runs the grid, so 'the water power on its grid' would be safer."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "There is no chart of carbon intensity here.",
+    "why": "It sounds like an error message for something I never asked for. I came about blackouts, and this is three sentences on a chart that isn't there, about a term I had never met."
+   },
+   {
+    "quote": "This page has no chart of it.",
+    "why": "It has just given me the number that seems to explain the evening, and then it shrugs, like a machine listing its own contents. With prices and carbon, that makes three charts the page tells me it does not have."
+   },
+   {
+    "quote": "California comes first: the blackouts of this heat wave were ordered there.",
+    "why": "This is a program explaining how it sorts. First of what? California is the only region I see named."
+   }
+  ],
+  "one_change": "Answer your own puzzle in one line right under the title, why the power was cut on the 14th and not on the 18th, because the pieces of the answer now sit in two separate notes far down and neither says it is the answer."
+ },
+ {
+  "page": "event_caiso_2020",
+  "who": "engineer",
+  "purpose": "To show the public, hour by hour, how California came up short around sunset on two evenings in mid-August 2020, and why a day with a higher peak later that week got through without anyone being cut off.",
+  "click": true,
+  "why": "The opening line has a date, a count that agrees with the joint report as I remember it, and a real question, and it sends me to the right evening. But I would go in to check it, not to learn from it: the curve that answers the question, net demand, gets one sentence and no chart.",
+  "after_first": "The hours of 14 August, with solar dropping from several thousand megawatts to nothing between about 5 and 8 p.m. while demand comes only slowly off its 46,024 MW peak, gas and imports climbing to fill in, and a hole where the hydro should be.",
+  "not_understood": [
+   {
+    "quote": "California comes first: the blackouts of this heat wave were ordered there.",
+    "why": "First of what? California (CAISO) is the only region the page names."
+   },
+   {
+    "quote": "The hour-by-hour charts lack most of California's water power too.",
+    "why": "Most, or all? If these charts are CAISO, and EIA left out CAISO's hydro, all of it is gone. If some is left, the charts cover more than CAISO and the label 'California (CAISO)' is wrong. I cannot tell which area I am looking at."
+   },
+   {
+    "quote": "The highest emergencies (Stage 3), in which they were ordered",
+    "why": "On the second evening Stage 3 ran 21 minutes, 6:27 to 6:48, yet the blackouts are said to have lasted up to 90. On the first it is 122 minutes against 150. I suppose the utilities took longer to put people back, but the page does not say so, and a reader will think one set of figures is wrong."
+   },
+   {
+    "quote": "It credits steps taken across the state, and people using less power, for avoiding more blackouts.",
+    "why": "Which steps, and how many megawatts? This is the answer to the question in the opening line, and it is the vaguest sentence on the page. The 'far larger shortfalls' just before it have no number either."
+   },
+   {
+    "quote": "The widest gap came later",
+    "why": "On a page about a shortage I read 'gap' as supply short of demand and had to go back. It means demand above earlier years, so say that. The line before it says 'the same weekdays', and 15 August 2020 was a Saturday: write 'the same days of the week'."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "find the evening of the first blackouts: solar power runs out while demand is still high",
+    "why": "By the page's own note, the hourly chart it sends me to lacks most of California's hydro, and hydro is one of the things that climbs as solar fades. So the picture is short in exactly the hours I am told to look at, and the warning is tacked on the end of a note about carbon intensity. Put it on the hourly chart: 'Most hydropower is missing here; EIA's figures leave it out.'"
+   },
+   {
+    "quote": "yet four days later, with demand higher, the grid operator ordered none",
+    "why": "It compares the wrong peaks. The 18th had the higher daily peak, but what the other plants had to carry, demand less solar and wind, was highest on the 14th, as the page itself says much further down. By that measure the 18th was the easier evening, so the 'yet' is weaker than it sounds. Say 'with a higher afternoon peak', and give the net figure for the 18th next to the 41,499 MW."
+   },
+   {
+    "quote": "reserves: standby power, and fine adjustments, that a grid operator pays for",
+    "why": "It says who pays and not what they are for, which is the whole reason customers were cut. What CAISO ran short of is contingency reserve: capacity held back unloaded, or load ready to be dropped, that can replace a lost plant or line within ten minutes. 'Fine adjustments' is regulation, another service, and not what sets off a Stage 3."
+   },
+   {
+    "quote": "region: one of the thirteen areas EIA splits the Lower 48 into",
+    "why": "Not true of this page. CAISO is one balancing authority inside EIA's California region, which also takes in Los Angeles, Sacramento, Imperial and Turlock. A peak of 46,024 MW is CAISO alone; EIA's California would be roughly ten thousand megawatts higher. Say 'here, the area CAISO runs, about four fifths of California's demand'."
+   },
+   {
+    "quote": "On both days demand had passed its peak before the blackouts, which came as solar power ran out.",
+    "why": "The timing is right, but beyond the heat it is the only cause the page offers, so a reader goes home blaming solar. The joint report it quotes for its other facts names three causes, as I remember it: heat beyond what planning allowed for, planning targets that had not caught up with the early evening hours, and day-ahead market practices. That needs one sentence here."
+   },
+   {
+    "quote": "megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes",
+    "why": "That is a yearly average and it does not say so. The page's own count is 491,600 customers for 1,072 MW, about 460 to the megawatt, and the second evening gives the same. A reader who multiplies by eight hundred gets about 858,000 homes and thinks one figure is wrong. Say 'the average use of about eight hundred US homes; fewer on a hot evening'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Homes and businesses without power used none, so people would have used more than these charts show.",
+    "why": "A lecture on the obvious. The useful version has a number: the charts show demand after the cuts, and without them it would have been up to about 1,000 MW higher in those hours."
+   },
+   {
+    "quote": "the grid operator's water power",
+    "why": "Water power is a word for mills. Everybody, the public included, says hydropower. And CAISO owns none: an independent operator has no plants. 'Hydropower in its area' is what is meant."
+   },
+   {
+    "quote": "ordered blackouts",
+    "why": "Sounds translated. The definition is true, but the newspapers said rolling blackouts and the report says rotating outages. Use one of those, because that is what people will recognise and search for."
+   }
+  ],
+  "one_change": "Draw demand less solar and wind (net demand, to give it its name) for 14, 15 and 18 August on one set of axes with the Stage 3 hours shaded, because that curve answers your opening line and the page says it has no chart of it."
+ },
+ {
+  "page": "event_caiso_2022",
+  "who": "partner",
+  "purpose": "It replays the ten days in 2022 when California came one step from cutting people's power, and shows why early evening was the dangerous part.",
+  "click": true,
+  "why": "The first sentence gives me the day, the outcome and the size without jargon, and solar fading while everyone still wants power is the problem every battery company pitches me, so I would give that one chart a minute. I would not stay longer: nothing in the words says what kept the lights on, and it tells me early that it has no prices.",
+  "after_first": "A chart of California on 6 September where, from about 5 to 8 p.m., the solar line slides to almost nothing while the demand line barely comes down, leaving a hole something else had to fill.",
+  "not_understood": [
+   {
+    "quote": "The grid operator's record that day, {52,061} MW, is for a single moment.",
+    "why": "Record as in the most ever, or just the number it wrote down that day? If it is the all-time high, that is bigger news than the 32 percent, and it is buried under a chart."
+   },
+   {
+    "quote": "The widest gap in percent, {n}, came on {day}.",
+    "why": "Gap between what and what? And if another day stood further above earlier years than the 6th did, I do not get why the 6th was the emergency."
+   },
+   {
+    "quote": "Look at one region hour by hour",
+    "why": "Which region? The title is only California, so I do not know if I must pick one first. A later note says \"California comes first\", so there seem to be others, but nothing says which ones or why they are here."
+   },
+   {
+    "quote": "California (CAISO)",
+    "why": "By the page's own definitions these are two things: the operator runs most of California, and a region is one of EIA's areas. I cannot tell whose demand the line shows, or whether it covers the same ground as the operator's 52,061 MW."
+   },
+   {
+    "quote": "Power line emergency (Transmission Emergency)",
+    "why": "It has no definition. I cannot tell if a line broke, was near a fire, or was just too full."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "32 percent above the same weekday of the two years before",
+    "why": "Skimming on a phone I read this as \"two years before\", one day in 2020. It is the average of two days, and that is only explained under other words, \"earlier years\". Say \"32 percent above the average of the same Tuesday in 2020 and 2021\". Then I can also see that one of them is the Covid year."
+   },
+   {
+    "quote": "one million watts; while it flows, enough for about eight hundred US homes",
+    "why": "That is a home's average over the year, not a heat-wave evening with the air conditioning on, when it is far fewer. Multiply it by the 52,061 MW on this same page and you get about 42 million homes, more than California has people. Say \"about eight hundred US homes on an average day\"."
+   },
+   {
+    "quote": "declared its highest emergency but ordered no blackouts",
+    "why": "True of the grid operator, but as I remember it a few cities, Palo Alto and Alameda among them, cut some customers off that evening after a misunderstood message. A reader will take this line to mean nobody lost power. Say \"ordered no blackouts, though a few cities cut power by mistake\"."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Its list names no ordered blackouts.",
+    "why": "A lawyer covering himself. The first sentence says flatly there were none, then this one, about a list I have not reached yet, makes me doubt it."
+   },
+   {
+    "quote": "ordered blackouts are then near",
+    "why": "Stiff, like a bad translation. \"Ordered blackouts are the next step\" is how a person would say it."
+   }
+  ],
+  "one_change": "Answer the question your first sentence raises: say in one line what filled the hole when the solar went and kept the lights on that evening, whether gas, imports, batteries or people switching off."
+ },
+ {
+  "page": "event_caiso_2022",
+  "who": "student",
+  "purpose": "It lets someone who wasn't there go back over ten very hot days in California in 2022 and see how close the state came to cutting people's electricity, through the warnings sent out each day and charts of how much power was being used.",
+  "click": true,
+  "why": "It is one dated event with a near miss in it, the title is plain, and a day-by-day list of the grid operator's own notices is something I could cite in a seminar. I had to read the end of the opening sentence twice, but it did not make me leave.",
+  "after_first": "A chart of 6 September in California, hour by hour, where solar shrinks to nothing between late afternoon and about 8 p.m. while the line for demand stays high, so I can see that something else had to fill the space.",
+  "not_understood": [
+   {
+    "quote": "the same weekday of the two years before",
+    "why": "Every Tuesday for two years, or one Tuesday from each year? The definition ('matching days', 'averaged') points to one from each, but it does not say which week, or whether the peak is set against a peak. It also uses Sunday as its example, and 6 September 2022 was a Tuesday. 'The matching Tuesdays in 2020 and 2021' would settle most of it."
+   },
+   {
+    "quote": "The grid operator's record that day, {52,061} MW, is for a single moment.",
+    "why": "To a history student a record is a document. I cannot tell whether this is the most ever, or just what was logged that day. If it was the most the grid had ever carried, that is one of the best facts on the page, and it sits in a note under a chart."
+   },
+   {
+    "quote": "The widest gap in percent, {n}, came on {day}.",
+    "why": "Gap between what and what? It comes right after a sentence comparing an hour with a moment, so I first took it for the gap between those two, not between 2022 and the earlier years."
+   },
+   {
+    "quote": "Look at one region hour by hour",
+    "why": "The title is only about California, and no other region is named anywhere in the words. Which others are there, and do I have to pick the region and the date myself? 'California comes first' raises the same question: first of what?"
+   },
+   {
+    "quote": "in seven regions, also its market",
+    "why": "A market for what? I did not know the body that runs the wires might also run a market, and the definition stops there."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "declared its highest emergency but ordered no blackouts",
+    "why": "True as far as I know, but I remember news reports that a few Northern California cities, Palo Alto and Alameda among them, did cut some customers off that evening after a mixed-up message with the grid operator. I have not checked this. As written, a reader will conclude that nobody was cut off. If it checks out: 'ordered no blackouts, though a few cities cut some customers off by mistake'."
+   },
+   {
+    "quote": "California (CAISO)",
+    "why": "The page's own definitions say CAISO runs the grid for 'most of California', and that a region is one of EIA's thirteen areas. The label treats them as the same place. I believe EIA's California also takes in utilities outside CAISO, such as the city of Los Angeles's own. If so, the region's highest hour and the grid operator's 52,061 MW may cover different areas and should not be set side by side. Say which is drawn: 'all of California' or 'the part CAISO runs'."
+   },
+   {
+    "quote": "while it flows, enough for about eight hundred US homes",
+    "why": "A smaller point. That has to be a year-round average, not a record-hot evening with the air conditioning on, when a megawatt covers far fewer homes. Multiplied out, 52,061 MW would be over 41 million homes, more than California has people. Add 'on an average day'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "California comes first: the emergency was there.",
+    "why": "Reads like a campaign slogan, or a rule printed out by a program. 'California is listed first because the emergency was there' would do."
+   },
+   {
+    "quote": "Its list names no ordered blackouts.",
+    "why": "Sounds like a lawyer or a machine being careful. It is also weaker than the opening sentence, which says flatly that none were ordered, so I start to wonder which one the page can stand behind."
+   },
+   {
+    "quote": "We have no wholesale power prices for California in {2022}, so there is no price chart.",
+    "why": "Reads like a note the makers left for people who know their other pages. I never expected a price chart, and this comes near the top, where I still want to know what happened."
+   }
+  ],
+  "one_change": "Near the top, answer in one plain line the question the opening sentence raises: how did California get through that evening without ordering blackouts?"
+ },
+ {
+  "page": "event_caiso_2022",
+  "who": "engineer",
+  "purpose": "It goes back over the ten days of the 2022 California heat wave with hourly grid data and CAISO's notices: how far demand rose, which alerts went out, and how close the evening of 6 September came to load shedding.",
+  "click": true,
+  "why": "The opening gives me a date, an event and a number instead of a slogan, and it sends me to the right place: the evening, when solar drops and demand does not, is where that day nearly failed. It also admits it has no prices and separates an hourly average from an instantaneous peak, which most energy sites never do.",
+  "after_first": "On 6 September, from about 5 to 8 p.m., I expect solar to fall from several thousand megawatts to nothing while demand comes down only a little, with gas, hydro and imports making up the difference.",
+  "not_understood": [
+   {
+    "quote": "demand peaked 32 percent above the same weekday of the two years before",
+    "why": "Which hours are compared: highest hour against highest hour, or against the same clock hour? The definition of 'earlier years' tells me which days are averaged, not that. Until I find that definition, 'the same weekday of the two years' could be any of a hundred Tuesdays."
+   },
+   {
+    "quote": "The widest gap in percent, {n}, came on {day}.",
+    "why": "Gap between what and what, and for one hour or a whole day? It comes straight after the sentence about CAISO's instantaneous record, so at first I took it for the gap between the hourly figure and that record."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "region: one of the thirteen areas EIA splits the Lower 48 into",
+    "why": "By this definition 'California (CAISO)' is not a region. EIA's California region is CAISO plus Los Angeles, the Sacramento area (BANC), Turlock and Imperial. If the charts show that region, the label is wrong, and so is setting its highest hour beside CAISO's 52,061 MW. If they show CAISO alone, say 'the area CAISO runs, about four fifths of the state's demand'."
+   },
+   {
+    "quote": "declared its highest emergency but ordered no blackouts",
+    "why": "True of CAISO, but people will read it as 'nobody was cut off'. As I recall, a few city utilities in Northern California, Palo Alto and Alameda among them, did cut customers that evening after a mix-up between dispatchers. Better: 'ordered no blackouts, though a few cities cut power by mistake'."
+   },
+   {
+    "quote": "EEA: Energy Emergency Alert, the grid operators' own name for these emergencies",
+    "why": "Not their own. The name and the three levels are NERC's, the body that sets reliability rules for North America. CAISO only adopted them in 2022; its own names were stages 1, 2 and 3. Better: 'Energy Emergency Alert, the three-level scale for power shortages that grid operators across North America share'."
+   },
+   {
+    "quote": "earlier years: the matching days of the two years before, Sunday against Sunday, averaged",
+    "why": "A reader will take this for normal years, and it is not. California had another heat wave on 5 to 7 September 2020, with CAISO near 47,000 MW. Those are the days matched with 3 to 5 September 2022, so the gap on those three days comes out too small. Say so next to the chart."
+   },
+   {
+    "quote": "highest emergency: the third of three levels a grid operator declares; ordered blackouts are then near",
+    "why": "That is half of it. Level 3 means ordered blackouts are imminent or already in progress; Texas in February 2021 was at level 3 with millions of people already off. Better: 'ordered blackouts are then near or already under way'."
+   },
+   {
+    "quote": "Power line emergency (Transmission Emergency)",
+    "why": "Too narrow. A transmission emergency is any loss or overload on the high-voltage grid, transformers included; 'power line' makes people think of a wire down in the street. Better: 'High-voltage grid emergency'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Its list names no ordered blackouts.",
+    "why": "Sounds like a database query that came back empty. The opening line says flatly that none were ordered, then this backs off to what a list names, before any list has been mentioned. Say it once, straight."
+   }
+  ],
+  "one_change": "Open with what made the day famous, that demand hit 52,061 MW, a new all-time record for CAISO, and that it declared Energy Emergency Alert 3, and leave the 32 percent for the chart, where you can say which hours are compared."
+ },
+ {
+  "page": "event_elliott",
+  "who": "partner",
+  "purpose": "It replays the Christmas 2022 deep freeze on the American grid, area by area: how far power use jumped, how much generation dropped out, and where people were switched off.",
+  "click": true,
+  "why": "The Texas comparison made the number real at once, and I had Texas down as the place that goes dark, so hearing it was Tennessee and the Carolinas is worth one scroll. I would skip the paragraphs of figures on the way and be gone in a minute, because nothing tells me why the plants failed.",
+  "after_first": "An hourly line for Tennessee and the Carolinas on 23 and 24 December that climbs with the cold and then drops where the utilities switched people off, with those hours marked and, I hope, Texas next to it.",
+  "not_understood": [
+   {
+    "quote": "By UTC that is {23 December}, which may be why PJM's report gives that day.",
+    "why": "Your own definition puts PJM from New Jersey to Illinois, so I don't see why its report is dating a peak in the central plains, or whether you meant SPP. It reads like a note between the authors, not something for me."
+   },
+   {
+    "quote": "Duke Energy, in the Carolinas, {1,000} MW for {3} hours and {961} MW for {2}.",
+    "why": "Two rounds one after the other, or two parts of Duke at the same time? I can't tell, so I don't know whether the Carolinas lost 1,000 or nearly 2,000 at once."
+   },
+   {
+    "quote": "Go down to Tennessee and the Carolinas, hour by hour",
+    "why": "Hour by hour of what? Power used, plants down, people cut off? I guess it is demand, but this is the one line that is supposed to make me scroll."
+   },
+   {
+    "quote": "Tennessee and the Carolinas stand further down, among the regions.",
+    "why": "I don't get the difference between 'the six places' and 'the regions', or why the area that actually went dark is in the second list."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "At the storm's worst moment, in December 2022, 90,500 megawatts of power plants had failed or gave less than planned, about as much as Texas uses at its peak.",
+    "why": "It never says where. Texas is the only place named, so on a fast read I took this for a Texas story, and the next line tells me it isn't. Name the area that was counted, for example 'across the eastern half of the country', if that is what the count covers."
+   },
+   {
+    "quote": "over {5,400} MW in all. The Tennessee Valley Authority cut over {3,000} MW, for {7} hours; Duke Energy, in the Carolinas, {1,000} MW for {3} hours and {961} MW for {2}.",
+    "why": "I add up numbers for a living, and the parts you list come to about 4,960, not 5,400. Say 'the largest cuts were', or name who cut the rest."
+   },
+   {
+    "quote": "The Tennessee Valley Authority cut over {3,000} MW, for {7} hours",
+    "why": "It reads as if the same homes sat in the dark for seven hours straight, with the full 3,000 off the whole time. If people were switched off in turns, or the hours were spread over the two days, say so, because it changes how bad this was."
+   },
+   {
+    "quote": "The earlier days beside {23 December} are {Christmas Eve 2021} and {Christmas Day 2020}",
+    "why": "I first read 'beside' as the days next to it on the calendar. Better: 'We compare 23 December 2022 with Christmas Eve 2021 and Christmas Day 2020.'"
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Texas is the only one of the six places whose prices for {2022} we have and may show.",
+    "why": "Sounds like the lawyer wrote it. Say it plainly: 'Texas is the only one of the six whose 2022 prices we are allowed to publish.' It also leaves me with prices only for the place you just told me had no blackouts."
+   },
+   {
+    "quote": "At the worst moment {90,500} MW of plants had failed, had not started or gave less than planned, FERC and NERC found.",
+    "why": "I read this under the title ten seconds earlier, so it sounds like a machine repeating itself. The only news is who did the counting; put that in the first line and drop this one."
+   }
+  ],
+  "one_change": "Say near the top why the plants failed, whether frozen equipment, no gas or something else, because that is my first question and no sentence here answers it."
+ },
+ {
+  "page": "event_elliott",
+  "who": "student",
+  "purpose": "It shows, region by region and hour by hour, how the electricity supply held up in the big freeze just before Christmas 2022, and where companies had to switch customers off.",
+  "click": true,
+  "why": "It is a ready case for my seminar, with a surprise in it: the Tennessee Valley Authority, which I know from the New Deal, had to cut people off, and Texas did not. The subject keeps me, not the opening, which gives me a huge number and no reason for it.",
+  "after_first": "I expect a line of electricity use in Tennessee and the Carolinas for each hour of 23 and 24 December, climbing with the cold and then dropping, or marked, at the hours when customers were cut off.",
+  "not_understood": [
+   {
+    "quote": "demand: the power the grid has to supply, averaged over each hour",
+    "why": "When people are cut off, does this line fall or not? They still want the power, so I cannot tell what the Tennessee chart shows in the very hours you send me to look at."
+   },
+   {
+    "quote": "By UTC that is {23 December}, which may be why PJM's report gives that day.",
+    "why": "This is about the central plains, which your own list gives to SPP. Why is PJM, the Mid-Atlantic operator, the one dating their peak? I looked up every abbreviation and still could not follow it. It reads like a note between specialists."
+   },
+   {
+    "quote": "The Southeast is not one of the six places charted first. Tennessee and the Carolinas stand further down, among the regions.",
+    "why": "Six 'places', then 'the regions', and the definition of grid operator counts 'seven regions'. I cannot tell which is which, or why the part of the country that had the blackouts is left out of the six. Another note says Tennessee and the Carolinas are 'shown first', so I read both twice."
+   },
+   {
+    "quote": "Duke Energy, in the Carolinas, {1,000} MW for {3} hours and {961} MW for {2}.",
+    "why": "One company, two figures. Was it one cut after the other, or two parts of the Carolinas at the same time?"
+   },
+   {
+    "quote": "The Tennessee Valley Authority cut over {3,000} MW, for {7} hours",
+    "why": "How many people is that, and was it the same homes for seven hours or did they take turns? With your eight hundred homes to a megawatt I get 2.4 million homes, and I do not know whether that sum is fair."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "90,500 megawatts of power plants had failed or gave less than planned, about as much as Texas uses at its peak.",
+    "why": "It never says where these plants were. With Texas in the sentence I first thought of Texas, then of the whole country, and nothing further down settles it. Say which part of the country was counted."
+   },
+   {
+    "quote": "blackouts were ordered there, and none in Texas.",
+    "why": "The winter blackout I remember from the news was in Texas, so I stopped and wondered whether the page had mixed them up. Say that the Texas one was a different storm, in February 2021."
+   },
+   {
+    "quote": "Blackouts were ordered in the Southeast on {23} and {24 December}, over {5,400} MW in all.",
+    "why": "The cuts you then name come to about 4,960. After 'in all' I took them for the whole list. Either 'over 3,000' is really nearer 3,440, or other companies cut the rest; say which."
+   },
+   {
+    "quote": "The earlier days beside {23 December} are {Christmas Eve 2021} and {Christmas Day 2020}, when many businesses are closed.",
+    "why": "By the same rule 24 December, the other blackout day, is set beside Christmas Day 2021 and 26 December 2020. The note reads as if only the 23rd had this problem."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Texas is the only one of the six places whose prices for {2022} we have and may show.",
+    "why": "Sounds like a lawyer. It does not say who forbids the others, and it makes me wonder what else is left out."
+   },
+   {
+    "quote": "Go down to Tennessee and the Carolinas, hour by hour",
+    "why": "Sounds like a travel poster. For a second I was heading south on a map, not scrolling down a page, and it does not say what I will see hour by hour."
+   }
+  ],
+  "one_change": "Say in one sentence near the top why so many power plants failed at once, because it is the first thing my seminar will ask and the page never says."
+ },
+ {
+  "page": "event_elliott",
+  "who": "engineer",
+  "purpose": "To show, place by place and hour by hour, how the December 2022 cold pushed demand up while plants failed across the eastern US, and where customers had to be cut off because of it.",
+  "click": true,
+  "why": "The 90,500 MW, PJM and Duke figures match what I remember from the FERC, NERC and PJM reports, so whoever wrote this did the reading, and I want to see Tennessee's hourly load through the cut. I stay for that one chart, not for the opening, which never says which grid the 90,500 MW belongs to.",
+  "after_first": "Hourly demand for Tennessee and for the Carolinas, about 21 to 26 December, against the two earlier years: a steep climb into the 23rd, then notches on the 23rd and 24th where customers were cut off.",
+  "not_understood": [
+   {
+    "quote": "Go down to Tennessee and the Carolinas, hour by hour: blackouts were ordered there, and none in Texas.",
+    "why": "Go down how: scroll, or pick from a list? It reads like travel directions. And why Texas? I guess it is because people remember February 2021, but the page never says so."
+   },
+   {
+    "quote": "Tennessee and the Carolinas stand further down, among the regions.",
+    "why": "What are 'the regions', if not the six places? The page's own entry for grid operator calls those regions too. If these are EIA's regions, say so, because EIA has a separate Southeast that leaves out Tennessee and the Carolinas, and this page says the blackouts were 'in the Southeast'."
+   },
+   {
+    "quote": "By UTC that is {23 December}, which may be why PJM's report gives that day.",
+    "why": "Why is PJM's report dating a peak in the central plains, which is SPP's area? Nothing explains that, and then the page guesses at the reason. As I remember it, SPP's own record is dated 22 December; cite SPP and drop the guess."
+   },
+   {
+    "quote": "Texas is the only one of the six places whose prices for {2022} we have and may show.",
+    "why": "May show by whose leave? These operators post their prices in public. I understand the words but not the reason, and the prices I would want for this storm are PJM's."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "90,500 megawatts of power plants had failed or gave less than planned",
+    "why": "Where? The FERC and NERC count is for the Eastern Interconnection only. Texas runs its own grid and is not in it, yet the sentence ends on Texas. It also counts megawatts lost, not the size of the plants: a 1,000 MW unit held to 800 counts as 200. Say: 'across the eastern grid, power plants were 90,500 megawatts short of what they should have been able to give, all at the same moment.'"
+   },
+   {
+    "quote": "demand: the power the grid has to supply, averaged over each hour",
+    "why": "On a blackout page this word has to be right. The hourly figure is what the grid did supply. While customers are cut off it falls below what they wanted, so the drop looks like relief when it is the cut itself. Say: 'the power customers drew from the grid, averaged over each hour; it falls when they are cut off.'"
+   },
+   {
+    "quote": "Duke Energy, in the Carolinas, {1,000} MW for {3} hours and {961} MW for {2}.",
+    "why": "Reads as one company cutting twice. As I remember the report, these were two Duke utilities, Duke Energy Carolinas and Duke Energy Progress, on the same morning, the 24th, so not far off 2,000 MW was out together. The cuts listed also add up to about 4,960 MW, not 5,400: Kentucky (LG&E and KU) and two smaller South Carolina utilities are left out."
+   },
+   {
+    "quote": "The Tennessee Valley Authority cut over {3,000} MW, for {7} hours",
+    "why": "Reads as 3,000 MW held off for seven hours. From memory, TVA cut twice: a shorter one on the 23rd at roughly half that, and the long one on the 24th. 3,000 MW was the deepest point. Say: 'cut up to about 3,000 MW, some 7 hours in all over two days.'"
+   },
+   {
+    "quote": "megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes",
+    "why": "Eight hundred is a yearly average, and it does not say so. On a morning like that in the South, a home with electric heat takes several times its average, so a reader who turns 3,000 MW into 2.4 million homes is far too high. Say 'on average over a year', and drop 'while it flows': a megawatt is already a rate."
+   },
+   {
+    "quote": "The Mid-Atlantic's highest hour, {n} MW on {day}, agrees with PJM's figure.",
+    "why": "That figure is all of PJM, out to Illinois, as the page's own label says. Inside PJM, 'Mid-Atlantic' means only the eastern part, less than half the load. Say 'PJM's highest hour'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "The earlier days beside {23 December} are {Christmas Eve 2021} and {Christmas Day 2020}, when many businesses are closed.",
+    "why": "Reads like a machine translation. 'Beside 23 December' sounds like the next day on the calendar. Say '23 December 2022 is compared with Christmas Eve 2021 and Christmas Day 2020'. Admitting the weak comparison is good; keep that."
+   }
+  ],
+  "one_change": "Put the hourly Tennessee and Carolinas chart at the top, with the cut-off hours marked on it, instead of sending me down past six places where no blackouts were ordered."
+ },
+ {
+  "page": "event_uri",
+  "who": "partner",
+  "purpose": "It sets out in charts, day by day, how the Texas power market came apart in the February 2021 freeze: what power cost, how much reached people, how much was made, and how the rest of the country did on the same days.",
+  "click": true,
+  "why": "I remember that storm, the first line hands me a hard number, and the thing to try costs one touch. I would stay for the price chart and be gone before the table with nine columns, which I am not reading on a phone.",
+  "after_first": "A small box with the day and its average price, about USD 9,000 per megawatt-hour on 16, 17 or 18 February, with the lines for 2020 and 2019 lying near the floor.",
+  "not_understood": [
+   {
+    "quote": "the state's utility commission had ordered that prices reflect the power cut off",
+    "why": "This looks like the key to the whole story and I had to guess at it: did the regulator order the price held at the top while people were cut off? And by your own dates the blackouts ended late on the 17th, yet the price sat at the ceiling all through the 18th, so the reason given does not cover that last day."
+   },
+   {
+    "quote": "ceiling: the highest price the rules then allowed, nine dollars a kilowatt-hour",
+    "why": "The first line says nine dollars a kilowatt-hour, the words under the chart say USD 9,000 per megawatt-hour. I can guess it is the same price in a bigger unit, but the page never says so, and kilowatt-hour is not among the definitions."
+   },
+   {
+    "quote": "Expected means what the same days of the earlier years showed, allowing for the day of the week and the year. Growth since then counts as part of the difference.",
+    "why": "If you allow for the year, I would think growth has been taken out. The next sentence says it is left in. I cannot tell which."
+   },
+   {
+    "quote": "so the two can differ widely. Use either for how large the difference was, not for what caused it.",
+    "why": "If the two answers differ widely, I cannot use either one for the size. Tell me which one you stand behind."
+   },
+   {
+    "quote": "federal staff call them the largest ever ordered in the US",
+    "why": "Which staff, of which agency? It is the line I would want to repeat in a meeting, and I cannot do that on the word of unnamed staff."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "From 15 February 2021 blackouts were ordered in Texas, and for about 86 hours wholesale power stood near its ceiling",
+    "why": "Read fast, this says the blackouts lasted 86 hours. Lower down you say they ended late on 17 February, which is about 70 hours, and the price stayed up into the 19th. Better: 'From 15 to 17 February 2021 blackouts were ordered in Texas, and wholesale power stood near its ceiling of nine dollars a kilowatt-hour for about 86 hours, more than a day of it after the blackouts had ended.'"
+   },
+   {
+    "quote": "for about 86 hours",
+    "why": "Stated as plain fact, but it is your own count, and only under the chart do I learn that the government says 77. The very next line says three days. This is the number I would quote to someone, so say 'by our count' in the first line."
+   },
+   {
+    "quote": "Demand, MW",
+    "why": "To me demand is what people want. On these days the line is what they were given, as you say yourself at the top, so the Texas chart will look as if demand fell in the middle of a freeze. Call it 'Electricity delivered, MW', as your second chart does."
+   },
+   {
+    "quote": "megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes",
+    "why": "I multiplied it by the 20,000 MW cut off and got 16 million homes, which is more than Texas has. I remember about four and a half million homes and businesses in the dark. Eight hundred holds for an average hour of the year, not for a freeze with the heating on. Say so, and give the number of homes that lost power."
+   },
+   {
+    "quote": "The charts show the electricity customers got.",
+    "why": "The first chart under this sentence is a price, the third is electricity made and the fourth is carbon. Of those four only the second shows what customers got. Say 'The second chart shows the electricity customers got.'"
+   }
+  ],
+  "tone": [
+   {
+    "quote": "The estimate for each single day, below, learns the effect of weather from earlier years alone",
+    "why": "An estimate that 'learns' is a machine talking about itself, while the rest of the page sounds like a person. 'Judges the effect of weather by earlier years only' would do."
+   }
+  ],
+  "one_change": "Put an ordinary price beside the nine dollars in the first line (two or three cents on the same days a year earlier, I believe), because how many times higher it went is the thing I would remember and repeat."
+ },
+ {
+  "page": "event_uri",
+  "who": "student",
+  "purpose": "It uses charts to show what the February 2021 freeze did to electricity in Texas: what it cost in bulk, how much was made and how much reached people, set against the two winters before and the rest of the country.",
+  "click": true,
+  "why": "I remember this storm from the news, the title says exactly what I will get, and the first thing to try takes two seconds. I would read the first three charts and their notes, then stop at the estimate and the tables of regions, which read as if written for someone who already works with this.",
+  "after_first": "The 2021 line running flat along the top for 16, 17 and 18 February, a small box with the date and a price close to 9,000 dollars, and the 2019 and 2020 lines far below it near the bottom.",
+  "not_understood": [
+   {
+    "quote": "Late on {15 February} the state's utility commission had ordered that prices reflect the power cut off.",
+    "why": "I do not know what it means for a price to 'reflect' power that was cut off. Did the commission order the price up to the ceiling? If so, this is the most important sentence on the page for a historian, and it should say that in plain words."
+   },
+   {
+    "quote": "its ceiling of nine dollars a kilowatt-hour",
+    "why": "The top says nine dollars a kilowatt-hour, the note under the chart says USD 9,000 per megawatt-hour. Kilowatt-hour has no definition, and nothing says the two are the same price. The sentence also does not tell me whether nine dollars is twice the usual price or hundreds of times."
+   },
+   {
+    "quote": "The estimate for each single day, below, learns the effect of weather from earlier years alone, so the two can differ widely.",
+    "why": "Which two? I do not know what it means for an estimate to 'learn', or what the other one learned from. I would skip the whole part here."
+   },
+   {
+    "quote": "With those of two neighboring grids, federal staff call them the largest ever ordered in the US.",
+    "why": "Whose staff, and which two grids? The only federal office the page names is EIA, so I would credit EIA in my paper, and I suspect it is really the Federal Energy Regulatory Commission. Name the office and the report."
+   },
+   {
+    "quote": "EIA counts approximately {77} hours at or near the ceiling, by a rule of its own.",
+    "why": "What rule? The page leads with its own 86 and the federal office says 77. I cannot tell why they are nine hours apart or which one to cite."
+   },
+   {
+    "quote": "hub: a set of points on the wires whose average price stands for an area",
+    "why": "I can repeat it but not picture it. Why would a point on a wire have its own price, and why does Texas have several hubs?"
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "From {16} to {18 February} the price stood at its ceiling of USD {9,000} per megawatt-hour and hardly moved.",
+    "why": "The next sentence gives the power cut off as the reason. But by the page's own dates the blackouts ended late on 17 February, and its count of hours runs to the 19th. So I would wrongly think people were still being cut off on the 18th. If the price was kept at the ceiling for more than a day after the last blackout ended, say so: that is the story."
+   },
+   {
+    "quote": "megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes",
+    "why": "I used this on the 20,000 MW of blackouts and got sixteen million homes, which is more homes than Texas has. The news at the time said more than four million homes and businesses. Say how many customers were cut off, and that a home in a hard freeze uses far more than the average."
+   },
+   {
+    "quote": "During the blackouts Texas made more electricity than on the same days of earlier years, but less than people wanted.",
+    "why": "With no cause beside it, this tells me the power plants did fine and people simply asked for too much. As I remember it, close to half of the state's generating capacity was out at the worst, much of it because plants and the gas supply froze. That belongs in the same note."
+   },
+   {
+    "quote": "Demand, MW",
+    "why": "This heads the region's chart lower down. The page says its charts show what customers got, so in the blackouts this line falls because people were cut off, not because they asked for less. A chart called demand that drops in a blackout says the opposite. 'Electricity delivered', as over the second chart, is the right label."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Homes without power used none, so Texans wanted more than the charts show.",
+    "why": "It sounds like a machine doing subtraction. People sat in freezing houses and more than two hundred died by the state's own count. They did not 'want more', they needed heat, and the page never mentions them."
+   },
+   {
+    "quote": "We cannot tell how much of the difference is the weather.",
+    "why": "On a page about a winter storm this falls flat: my first thought was, what else would it be? It reads like a line printed on every page. The good reason, that the days were colder than any they compare with, is hidden behind words I have to point at."
+   }
+  ],
+  "one_change": "Say near the top, in one sentence with a named source, why the power ran short, because that is the first thing my seminar will ask and the page never answers it."
+ },
+ {
+  "page": "event_uri",
+  "who": "engineer",
+  "purpose": "It puts numbers on the February 2021 load shed in ERCOT: price, load served, generation and CO2 rate, day by day against 2019 and 2020, with the other EIA regions below for comparison.",
+  "click": true,
+  "why": "The date, the cap and the hours in the first line are right, and the note under it says the charts show what was delivered, not what was needed, which most sites on this storm miss. The thing to try is weak, though: a daily average sitting at the cap only repeats the sentence above it.",
+  "after_first": "The date and that day's average price, close to USD 9,000 per megawatt-hour on 16, 17 and 18 February, with 2020 and 2019 beside it at twenty or thirty dollars.",
+  "not_understood": [
+   {
+    "quote": "Expected means what the same days of the earlier years showed, allowing for the day of the week and the year. Growth since then counts as part of the difference.",
+    "why": "If you allow for the year, you have taken growth out. The next sentence says growth is still in. I cannot tell whether load growth since 2019 and 2020 is in the figure or not."
+   },
+   {
+    "quote": "so the two can differ widely. Use either for how large the difference was, not for what caused it.",
+    "why": "If the two estimates differ widely, they give two sizes. Then which one is the size?"
+   },
+   {
+    "quote": "With those of two neighboring grids, federal staff call them the largest ever ordered in the US.",
+    "why": "Whose staff? The only federal office the page names is EIA, so a reader will think it was EIA. I know it is the FERC and NERC staff report, and that the neighbors are SPP and MISO, only because I have read it. Name them."
+   },
+   {
+    "quote": "EIA counts approximately {77} hours at or near the ceiling, by a rule of its own.",
+    "why": "What rule? That is nine hours' difference on the headline number. Give EIA's threshold, or say that EIA does not publish one."
+   },
+   {
+    "quote": "earlier years: the same dates of the two years before, averaged",
+    "why": "The other event pages compare the same weekday. Here it is the same date, which puts Monday 15 February 2021 beside a Saturday and a Friday. Nothing says why this page does it differently."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "demand: the power the grid has to supply, averaged over each hour",
+    "why": "False on this page. During load shed the figure is what the grid served, and up to 20,000 MW that it had to supply and could not is missing from it. The note at the top gets this right; the definition and the label 'Demand, MW' over the Texas chart undo it. Say: the power the grid delivered, averaged over each hour; power cut off in a blackout is not in it."
+   },
+   {
+    "quote": "Late on {15 February} the state's utility commission had ordered that prices reflect the power cut off.",
+    "why": "This cannot explain the 18th. The page itself says the blackouts ended late on the 17th, yet the price stayed at the ceiling until the morning of the 19th. ERCOT held it there about 32 hours after the last cut was lifted, and the market monitor said it should have come down at once. Say: the commission ordered the price to the ceiling while customers were cut off, and ERCOT kept it there for more than a day after."
+   },
+   {
+    "quote": "megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes",
+    "why": "Eight hundred is the average over a year. Multiply it by the 20,000 MW on this same page and you get 16 million homes dark, more than Texas has. In that cold ERCOT itself counted about two hundred homes to a megawatt. Say: averaged over a year, enough for about eight hundred US homes; in a hard freeze, nearer two hundred."
+   },
+   {
+    "quote": "for about 86 hours wholesale power stood near its ceiling of nine dollars a kilowatt-hour",
+    "why": "The price stood there, not the power; a ceiling on power is in megawatts. Wholesale is quoted per megawatt-hour, and the notes under the chart say USD 9,000, but nothing says the two are one figure, and kilowatt-hour is not among the definitions. Say: the wholesale price stood near its ceiling of USD 9,000 per megawatt-hour, or nine dollars a kilowatt-hour."
+   },
+   {
+    "quote": "ceiling: the highest price the rules then allowed, nine dollars a kilowatt-hour",
+    "why": "It was the system-wide offer cap: a limit on what a seller could ask, not on the price. With a line congested, the price at a point could settle above it. Say: the most a seller was allowed to ask, USD 9,000 per megawatt-hour."
+   },
+   {
+    "quote": "The charts higher up take each earlier day's own highest hour instead, so the two do not match.",
+    "why": "Not on this page. The four charts higher up here are average price, electricity delivered, electricity made and carbon intensity, all by the day. None takes a highest hour. Leave the sentence out here."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Homes without power used none, so Texans wanted more than the charts show.",
+    "why": "'Wanted' is a cold word for people with no heat in a freeze that killed more than two hundred. Say 'needed'. The same goes for 'less than people wanted' under the chart of electricity made."
+   },
+   {
+    "quote": "learns the effect of weather from earlier years alone",
+    "why": "An estimate does not learn. That is software talking about itself. Say it is worked out from earlier years only."
+   }
+  ],
+  "one_change": "Show the shortage before the price: make the first chart the megawatts delivered hour by hour with the megawatts cut off stacked on top, and say in one line why the plants were off."
+ },
+ {
+  "page": "policy",
+  "who": "partner",
+  "purpose": "It is a watch list for people with money in energy or datacenters: what Washington's energy regulators are about to decide, how long you have to object, and which states have put conditions on plugging in a datacenter.",
+  "click": true,
+  "why": "Yes, but for one thing only: which states now put conditions on datacenters, because companies I back need that power. The sentence under the title nearly lost me with 81 cases mostly about one pipeline or dam each, and Texas and Virginia, the two states I would look up first, both have holes (no summary of Texas's Senate Bill 6, nothing from Virginia's commission since October).",
+  "after_first": "I expect to land on a state legislature's site with the full legal text, so I have left your page and am holding a statute I will not read on a phone, when the short \"What it requires\" column was what I wanted.",
+  "not_understood": [
+   {
+    "quote": "by the deadlines in their own documents",
+    "why": "I read it twice: open until those deadlines, or open according to them? It is small print in your very first sentence. 'Still open for public comment' would do."
+   },
+   {
+    "quote": "{7} for hundreds of megawatts",
+    "why": "Hundreds of megawatts of what: a power plant, a datacenter, a power line? It gives a size, not an event, so I cannot tell what earns a 7."
+   },
+   {
+    "quote": "{1} not shown",
+    "why": "Which one, and why? In a list of 28 that I might lean on for a deal, the one you leave out is the first I would ask about. Name the state and give the reason."
+   },
+   {
+    "quote": "Dth/d: dekatherms a day: how much gas a pipeline can carry, measured by heat",
+    "why": "I still cannot tell a big number from a small one. The megawatt entry gives me homes to compare with; this one gives me nothing."
+   },
+   {
+    "quote": "The largest cost, fine or size named each month, in each unit",
+    "why": "Size of what? A fine, a project's cost and a pipeline's capacity in one table, month by month: I do not see what I am supposed to learn from it."
+   },
+   {
+    "quote": "Filed: someone has asked.",
+    "why": "Asked whom, for what? I guess a company applying for a permit. And 'Scheduled', in the same list of boxes, is not explained at all: a hearing, a vote, a start date?"
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "US energy rules and datacenter laws in the making",
+    "why": "By your own count 14 of the 28 datacenter laws and bills are in effect and 5 more have passed, so most are made, not in the making. What already binds is what I need first. Say 'US energy rules and datacenter laws, proposed and in force'."
+   },
+   {
+    "quote": "Opened for comment: the last day may have passed, see Next step.",
+    "why": "Your first sentence says 81 cases are open for comment, but this box also brings up ones that have closed, so I cannot get from the 81 to the list of them. Add a box 'Open for comment now', or make the 81 a link to exactly those cases."
+   },
+   {
+    "quote": "Each name opens the law itself.",
+    "why": "Six of the 28 are only bills and two were vetoed or died, so for those no law opens. Say 'Each name opens the text of the law or bill'. The tip at the top has the same slip."
+   },
+   {
+    "quote": "We found no such law in {15} more states, which is not proof that there is none: {names}. We could not read the legislatures' sites in {6}: {names}.",
+    "why": "Another message admits there are states you have not looked in, such as Alaska, and this note leaves them out. I would take the table for the whole country. Add 'We have not looked in {n}: {names}'."
+   },
+   {
+    "quote": "other agencies' permits due",
+    "why": "I would read this as the day the permits come through. What is due is a decision, and it can be a no. Say 'other agencies' permit decisions due'."
+   },
+   {
+    "quote": "FERC: Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power",
+    "why": "Your first sentence talks about dams, and no entry says who decides on them; I believe it is FERC, which licenses private hydropower dams. Also, after two colons 'rules' reads as a noun. Say 'which rules on gas pipelines, hydropower dams, big power lines and wholesale power'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "That is not proof that there is none.",
+    "why": "A small lecture in logic, and it comes twice. 'There may still be one' says the same thing."
+   },
+   {
+    "quote": "it holds news releases of the Public Utility Commission of Texas, which must agree in writing before we show them",
+    "why": "Reads like a note from your lawyer pinned to the front door. A locked tab in the first row makes the site look half built. Leave those releases out and open the rest, or take the tab down until it opens."
+   }
+  ],
+  "one_change": "Lead with the datacenter laws instead of the 81 pipeline and dam cases: say how many are already in effect, from what size they apply and what they demand, and let me reach that table in one tap."
+ },
+ {
+  "page": "policy",
+  "who": "student",
+  "purpose": "It keeps watch on what federal agencies and state legislatures are deciding about pipelines, power plants and datacenters, tells you until when the public can still speak up, and sends you to the original documents.",
+  "click": true,
+  "why": "It promises me a primary source in one press, and state laws on datacenters are just what my seminar would argue about. I would stay for that table only: the sentence about 81 cases open for comment sounds meant for lawyers, not for me.",
+  "after_first": "The full text of one state's law, on the legislature's own site or as a PDF, long and in legal language, which means I will have left this page.",
+  "not_understood": [
+   {
+    "quote": "datacenters, factories and others whose demand is as big as a town's",
+    "why": "Demand for what? Neither the heading \"other large users\" nor this definition says electricity, and datacenters are in the news for water too. \"That use as much electricity as a town\" would do."
+   },
+   {
+    "quote": "open for public comment by the deadlines in their own documents",
+    "why": "I had to go back over it. Either I must comment by those deadlines, or you counted the cases by trusting the dates printed in them. I cannot tell which, and it is the first sentence of the page."
+   },
+   {
+    "quote": "as read in {November 2026}",
+    "why": "Read by whom, a person or the AI model? Elsewhere the page says when an AI model wrote a sentence. For what each state law requires, nothing here says so, and it is the first thing I would be asked if I cited it."
+   },
+   {
+    "quote": "The largest cost, fine or size named each month, in each unit",
+    "why": "Size of what, and which units? Dollars I follow, but I do not see what the biggest number of a month would teach me when a fine, a pipeline and a power plant sit in one table."
+   },
+   {
+    "quote": "{7} for hundreds of megawatts",
+    "why": "Hundreds of megawatts of what: a power plant, a datacenter, a line? A document has no megawatts, so I cannot tell what earns a 7."
+   },
+   {
+    "quote": "how much gas a pipeline can carry, measured by heat",
+    "why": "I do not see how gas is measured by heat, and nothing tells me whether a number is large. The megawatt gets its eight hundred homes; this gets nothing to compare with."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "US energy rules and datacenter laws in the making",
+    "why": "By the page's own count, 14 of the 28 state laws and bills are in effect and 5 more have passed, so most are made, not in the making. And the open federal cases are mostly about one project each, which sounds like a permit or a license, not a rule. \"New and proposed US energy rules, permits and datacenter laws\" would be closer."
+   },
+   {
+    "quote": "most of them about a single pipeline, dam or nuclear plant",
+    "why": "On a quick read it says most of the 81 are about the same pipeline. I think you mean \"most of them each about one pipeline, one dam or one nuclear plant\"."
+   },
+   {
+    "quote": "Each name opens the law itself.",
+    "why": "Eight of the 28, by the same count, are not laws: six are bills still under way and two were vetoed or died. For a historian that is a big difference. \"Each name opens the text of the law or bill\" would be true of all. The heading \"State laws\" has the same trouble."
+   },
+   {
+    "quote": "rules on gas pipelines, big power lines and wholesale power",
+    "why": "Dams are missing. The first sentence of the page names dams, yet no agency defined here is said to handle them. I believe it is FERC: the commission it grew out of was set up in 1920 to license dams. Also, \"rules on\" reads as a noun on a page about rules; \"decides on\" is clearer."
+   },
+   {
+    "quote": "Opened for comment",
+    "why": "I would tick this box to find the 81 open cases of the first sentence, but the note says the last day may have passed, and I only see that note if I point at Status. Give me a box that says \"Open for comment now\"."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "That is not proof that there is none.",
+    "why": "True, and I like the honesty. But the note under the table says it again, so with a state ticked I would read it twice on one screen, and the second time it is a lecture."
+   }
+  ],
+  "one_change": "Put the table of state laws right under the title, with a first sentence about it (how many laws, and what they make datacenters do), because it is what you tell me to try and it now sits below two lists, two tables and two charts."
+ },
+ {
+  "page": "policy",
+  "who": "engineer",
+  "purpose": "It keeps track of what the federal energy agencies have proposed and decided, with the dates to comment or intervene, and it lists the state laws and bills on datacenters and other large loads.",
+  "click": true,
+  "why": "Large loads fill my planning queue, and a table of state laws with the smallest user covered, the date and the requirement would spare me a stack of law-firm newsletters. I would use it as a pointer and not as a source: MISO and Virginia stop in October, and Texas's Senate Bill 6, the law we all ask about, gets no summary.",
+  "after_first": "The text of the bill on the state legislature's own site, which means my first click takes me off this page before I have seen what you say the law requires.",
+  "not_understood": [
+   {
+    "quote": "{7} for hundreds of megawatts",
+    "why": "Megawatts of what: new plant, new load, a line's capacity? One gas plant is hundreds of megawatts, on a US fleet of more than a million, so I cannot tell what a 7 is worth."
+   },
+   {
+    "quote": "Scheduled",
+    "why": "It is one of nine statuses, and the note on Status explains six and skips this one. A meeting, a vote, a decision?"
+   },
+   {
+    "quote": "The largest cost, fine or size named each month, in each unit",
+    "why": "A fine in dollars, a plant in MW and a pipeline in Dth/d, one maximum a month for each. I do not see what question that answers, and if 'size' means capacity, say capacity."
+   },
+   {
+    "quote": "open for public comment by the deadlines in their own documents",
+    "why": "I had to read it twice. 'Open by the deadlines' sounds as if they will open by then. I take it to mean 'going by the deadlines printed in the documents'."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes",
+    "why": "Eight hundred is right only for the yearly average, about 1.2 kW a home, and 'while it flows' does not say that. On a hot afternoon a megawatt carries a few hundred homes, and that is the hour we plan for. Say: 'one million watts: the average use of about eight hundred US homes, and of far fewer at a summer peak'."
+   },
+   {
+    "quote": "FERC: Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power",
+    "why": "The test is interstate, not big: the ERCOT grid in Texas is mostly outside FERC, and states approve the route of most lines. It also leaves out dams, which your first sentence names. Say: 'which approves interstate gas pipelines, licenses hydropower dams that are not federal, and sets the terms for interstate transmission and wholesale power'."
+   },
+   {
+    "quote": "US energy rules and datacenter laws in the making",
+    "why": "By your own count 14 of the 28 are in effect and 5 more have passed, so two thirds are made, not in the making. Say: 'US energy rules and datacenter laws, proposed and passed'."
+   },
+   {
+    "quote": "Final: decided, perhaps in effect by now.",
+    "why": "Then the box 'In effect' does not hold everything that is in effect, and whoever ticks it will believe it does. Move a final rule to 'In effect' on its date, or say beside the box that the list is short."
+   },
+   {
+    "quote": "Opened for comment: the last day may have passed, see Next step.",
+    "why": "You tell me 81 cases are open, and the one box that sounds like them lists closed ones too. Make it 'Open for comment', by today's date, and let it return those 81."
+   },
+   {
+    "quote": "Show every date: {n} more, rated lower or not yet rated",
+    "why": "Under a heading that says 'The month ahead' I take the list for complete. You say yourself that the newest documents are not rated yet, so the newest deadlines are the ones hidden. Show unrated dates from the start, marked 'not rated yet'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Filed: someone has asked.",
+    "why": "It talks down to me and says nothing. Asked whom, for what? 'A company has applied, for a permit or a rate; nothing is decided' is just as plain."
+   },
+   {
+    "quote": "Every document, rated (closed for now)",
+    "why": "A tab I cannot open is a 'coming soon' sign. Leave out the Texas news releases and open the rest, or take the tab down until you can."
+   }
+  ],
+  "one_change": "Lead with the datacenter laws, which the title promises and which you tell me to try first: put that table at the top with each law's megawatt threshold, instead of a sentence on pipelines and dams and a scroll past everything else."
+ }
+]

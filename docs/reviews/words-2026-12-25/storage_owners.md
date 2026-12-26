@@ -58,7 +58,7 @@ A visitor asks: Which company names are the large US batteries listed under, and
 - parent company: a company that owns other companies; one parent may have many names here
 - grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - the rest of the country: everywhere outside the seven grids that run a market, such as Florida or Arizona
-- full power (nameplate): the most its maker says a battery can deliver at any one moment
+- full power (nameplate): the most its maker says it can deliver at any one moment
 
 **Where the figure comes from:**
 

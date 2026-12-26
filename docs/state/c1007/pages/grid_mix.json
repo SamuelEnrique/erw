@@ -350,7 +350,7 @@
    "kind": "row label",
    "today": "Not itemized by EIA",
    "at": "site/components/mix/Now.tsx:52",
-   "new": "Left over: EIA's total less the rows above",
+   "new": "Left over: EIA's total minus the rows above",
    "why": "What the row is, by the method. Leave it out where it is zero in every column: two readers asked what it was."
   },
   {
@@ -558,7 +558,7 @@
    "kind": "link",
    "today": "Method, sources and gaps",
    "at": "site/components/grid/MixView.tsx:178",
-   "new": "Sources, method and what is missing",
+   "new": "How these figures are worked out, and what is missing",
    "why": "One name for this link on the whole site."
   },
   {
@@ -625,7 +625,7 @@
   },
   {
    "term": "net generation",
-   "means": "the electricity made, less what the power stations use themselves"
+   "means": "the electricity made, minus what the power stations use themselves"
   },
   {
    "term": "capacity",
@@ -691,7 +691,7 @@
   },
   {
    "term": "grid",
-   "means": "here, the area one grid operator runs, such as Texas or California"
+   "means": "here, the area one grid operator runs, such as most of Texas"
   },
   {
    "term": "CAISO",
@@ -735,7 +735,7 @@
    "when": "the figures did not load",
    "today": "The table could not be read just now:",
    "at": "site/components/grid/MixView.tsx:111",
-   "new": "This part could not be loaded. Reload the page in a minute.",
+   "new": "This part did not load. Reload the page in a minute.",
    "why": "Today a visitor sees 'working on it' and an error text on hover."
   },
   {

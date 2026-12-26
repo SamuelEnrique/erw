@@ -65,7 +65,7 @@
    "kind": "hint",
    "today": "What it does not say",
    "at": "site/app/curtailment/where-when/page.tsx:149",
-   "new": "What this does not tell you",
+   "new": "What this cannot tell you",
    "why": "The words settled on the price pages."
   },
   {
@@ -368,11 +368,11 @@
   },
   {
    "term": "grid",
-   "means": "here, the area one grid operator runs, such as Texas or California"
+   "means": "here, the area one grid operator runs, such as most of Texas"
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "ERCOT",
@@ -416,7 +416,7 @@
   },
   {
    "term": "gigawatt-hour (GWh)",
-   "means": "one thousand megawatt-hours, a year's use of about ninety-four US homes",
+   "means": "one thousand megawatt-hours, a year's electricity for about ninety-four US homes",
    "how": "docs/state/c1007/homes.py over site/data/states/us.json: 10,596 kWh a home a year, so 1 GWh is a year of 94.4 homes"
   },
   {

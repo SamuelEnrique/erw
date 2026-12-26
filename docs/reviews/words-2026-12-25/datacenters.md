@@ -104,16 +104,16 @@ A visitor asks: How much power have datacenters been promised, who has signed, a
 
 **Defined on this page, on pointing at the word:**
 
-- large user: in Texas, one site that asks for seventy-five megawatts or more
+- large user: a customer so big that special rules apply; in Texas, seventy-five megawatts or more
 - approved to take power: the grid operator lets the site switch on; the site may not have yet
 - seen running: what the approved sites took, each at its own highest hour that month
 - signed: the customer has an agreement with the utility; its kind differs by company
 - utility: a company or agency that sells power or runs the wires in one area
-- filing: a report a company must give the federal Securities and Exchange Commission
+- filing: a document that a company or a utility must hand to its regulator
 - round-the-clock buyer: one that takes the same amount of power every hour, day and night
 - supply above the expected peak (reserve margin): how far power plants are expected to exceed the highest demand, in percent
 - median: the middle value, with half of the others above it and half below
-- area: part of a region where buyers pay one average price; the trade says zone
+- price area: an area where everyone buying power for customers pays one average price
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - gigawatt (GW): one thousand megawatts
 - USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour

@@ -65,7 +65,7 @@ A visitor asks: Where is electricity use growing fastest in the United States?
 
 - demand: the power the grid has to supply, averaged over each hour
 - average hour: a year's electricity divided by its hours
-- busiest hour: the year's hour of highest demand; the trade calls it peak demand
+- busiest hour: the hour of highest demand in a year or season; the trade says peak
 - grid: here, the area one grid operator runs, such as most of Texas
 - Lower 48: the United States without Alaska and Hawaii
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes

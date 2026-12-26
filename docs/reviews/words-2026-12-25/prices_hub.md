@@ -77,6 +77,6 @@ A visitor asks: What has wholesale power cost in Texas over the last thirty days
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: Checking what wholesale electricity has been trading for in Texas, now and over the past month, and setting it against another market.
-- The graduate student, who would click: It shows what electricity sold for in Texas in each hour of the past month, once as agreed the day before and once as it came out at the last minute, and lets you hold that against another part of the country.
-- The grid engineer, who would click: It tracks what wholesale power cost at ERCOT's hub average over the last 30 days, day-ahead against real-time, and lets you set it against a hub or zone in another market.
+- The venture partner, who would click: To look up what electricity sells for in bulk in Texas, right now and over the past month, and set it against another part of the country.
+- The graduate student, who would click: It shows what electricity cost in bulk in Texas through each hour of the past month, the price agreed the day before against the price on the day itself, and lets me set Texas beside another part of the country.
+- The grid engineer, who would click: It shows what a megawatt-hour cost on the ERCOT market over the past month, the price fixed the day before against the price on the day, and lets you set it beside another region's.

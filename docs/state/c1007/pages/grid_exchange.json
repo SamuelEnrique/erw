@@ -324,7 +324,7 @@
  "terms": [
   {
    "term": "imports and exports",
-   "means": "power crossing between one grid and its neighbors; the trade says interchange"
+   "means": "power crossing between one grid and its neighbors; grid operators say interchange"
   },
   {
    "term": "taken in minus sent out",
@@ -332,7 +332,7 @@
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "Lower 48",
@@ -370,7 +370,7 @@
   },
   {
    "term": "grid",
-   "means": "here, the area one grid operator runs, such as Texas or California"
+   "means": "here, the area one grid operator runs, such as most of Texas"
   },
   {
    "term": "balancing authority",

@@ -51,6 +51,6 @@ A visitor asks: What happened to the power in California in the heat wave of Aug
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It goes back over the California blackouts of August 2020 with hourly electricity data, to show that the lights went out at dusk, when solar drops off, and not on the day people used the most.
-- The graduate student, who would click: To let someone who wasn't there see, hour by hour, how much electricity California needed and where it came from in the days of August 2020 when parts of the state were switched off on purpose.
-- The grid engineer, who would click: It records the August 2020 load shedding in California: which evenings CAISO had customers cut off, how far demand ran above 2018 and 2019, and how solar was dropping at those hours.
+- The venture partner, who would click: It goes back over California's rolling blackouts of summer 2020 with public hourly data, to show why the grid came up short just as the sun was setting and why it held a few days later.
+- The graduate student, who would click: It takes me back to two evenings in the summer of 2020 when California switched off some of its own public on purpose, and lets me check, hour by hour, how much electricity people wanted and where it was coming from.
+- The grid engineer, who would click: To show the public, hour by hour, how California came up short around sunset on two evenings in mid-August 2020, and why a day with a higher peak later that week got through without anyone being cut off.

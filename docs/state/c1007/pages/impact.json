@@ -1074,7 +1074,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts; used around the clock, about what eight hundred US homes use"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "kilowatt (kW)",
@@ -1086,7 +1086,7 @@
   },
   {
    "term": "heat rate",
-   "means": "the fuel a plant burns to make one megawatt-hour"
+   "means": "the fuel, in million British thermal units, that one megawatt-hour takes to make"
   },
   {
    "term": "MMBtu",
@@ -1094,7 +1094,7 @@
   },
   {
    "term": "severance tax",
-   "means": "a state tax on oil and gas as it leaves the ground"
+   "means": "a state tax on oil, gas, coal and other minerals taken from the ground"
   }
  ],
  "messages": [

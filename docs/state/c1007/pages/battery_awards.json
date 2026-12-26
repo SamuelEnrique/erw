@@ -76,7 +76,7 @@
    "kind": "legend",
    "today": "Energy, net of charging",
    "at": "site/app/cost-of-power/battery/awards/page.tsx:200",
-   "new": "Electricity, less charging bought a day ahead; Reserves; Some days missing",
+   "new": "Electricity, minus charging bought a day ahead; Reserves; Some days missing",
    "why": "'Less the cost of charging' would say all of it. Part of the charging is bought in real time and is not in this chart (C1003-112)."
   },
   {
@@ -428,7 +428,7 @@
    "kind": "column",
    "today": "Node less hub, day-ahead",
    "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:128",
-   "new": "Price at the batteries' own points less the Texas average, USD per MWh",
+   "new": "Price at the batteries' own points minus the Texas average, USD per MWh",
    "why": "Two figures in one cell, sold and bought: two columns would be clearer."
   },
   {
@@ -468,7 +468,7 @@
    "kind": "hint",
    "today": "its four dearest hours a day of real-time prices less its four cheapest, averaged",
    "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:194",
-   "new": "Each day's four most expensive hours less its four cheapest, averaged over {days} days",
+   "new": "Each day's four most expensive hours minus its four cheapest, averaged over {days} days",
    "why": ""
   },
   {
@@ -519,15 +519,15 @@
   },
   {
    "term": "sold a day ahead",
-   "means": "promised to the grid operator the day before, at that day's set price"
+   "means": "sold at auction the day before, at a price set for each hour"
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "day-ahead price",
-   "means": "the price set the day before for each hour's power"
+   "means": "the price an auction sets the day before for each hour's power"
   },
   {
    "term": "reserves",
@@ -539,15 +539,15 @@
   },
   {
    "term": "battery hours",
-   "means": "how many hours a full battery lasts at full power"
+   "means": "how many hours a full battery can run at full power"
   },
   {
    "term": "charging",
-   "means": "taking in energy to store it, from the grid or a plant beside it"
+   "means": "taking in electricity to store it, from the grid or a plant beside it"
   },
   {
    "term": "discharging",
-   "means": "giving stored energy back to the grid"
+   "means": "giving stored electricity back to the grid"
   },
   {
    "term": "kilowatt (kW)",
@@ -556,7 +556,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes",
+   "means": "one million watts; while it flows, enough for about eight hundred US homes",
    "how": "docs/state/c1007/terms.csv"
   },
   {
@@ -628,7 +628,7 @@
    "when": "in the box of explanations, on electricity",
    "today": "Each hour's awarded MW times the day-ahead price at the resource's own settlement point. A purchase, which is charging, is taken off.",
    "at": "site/app/cost-of-power/battery/awards/page.tsx:180",
-   "new": "Electricity: what each battery sold a day ahead, at the price of its own point on the grid, less what it bought a day ahead to charge. The rest of the charging is bought in real time, and is not here.",
+   "new": "Electricity: what each battery sold a day ahead, at the price of its own point on the grid, minus what it bought a day ahead to charge. The rest of the charging is bought in real time, and is not here.",
    "why": "Without the last sentence the figure reads as profit (C1003-112)."
   },
   {

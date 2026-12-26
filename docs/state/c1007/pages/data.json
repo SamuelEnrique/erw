@@ -400,11 +400,11 @@
   },
   {
    "term": "Python",
-   "means": "a programming language; our package loads the tables into it"
+   "means": "a free programming language, much used for data"
   },
   {
    "term": "Stata",
-   "means": "a statistics program many economists use; our package loads the tables into it"
+   "means": "a statistics program that many economists use"
   },
   {
    "term": "R",
@@ -415,8 +415,8 @@
    "means": "the world's standard clock, in winter six hours ahead of Texas, eight of California"
   },
   {
-   "term": "we need a license",
-   "means": "the publisher's permission is needed before we can show this figure"
+   "term": "not shown without its publisher's permission",
+   "means": "its publisher must agree in writing before we show it, and has not yet"
   },
   {
    "term": "EIA",

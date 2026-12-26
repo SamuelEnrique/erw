@@ -240,7 +240,7 @@ A visitor asks: What do power, natural gas and oil cost in the United States, an
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
 - clean fuel credit: a California certificate for one metric ton of CO2 a cleaner fuel avoids
-- capacity payment: what a plant is paid for being there, whether or not it runs
+- capacity payment: what some grids pay a plant or battery just for being ready to run
 - grid: here, the area one grid operator runs, such as most of Texas
 
 **Where the figure comes from:**

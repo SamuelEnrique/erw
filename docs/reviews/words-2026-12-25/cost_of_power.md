@@ -201,7 +201,7 @@ A visitor asks: What would a datacenter pay for its electricity, and where would
 - delivery: carrying electricity to a customer over the wires, which a utility charges for
 - high-voltage lines (transmission): the large lines that carry power across a region
 - cutting back: using less in expensive hours, by switching off or moving work
-- PUE: all the power a datacenter draws, divided by what its computers draw
+- PUE: power usage effectiveness: all a datacenter draws, divided by what its computers draw
 - four summer peaks (4CP): the busiest quarter-hour of each month from June to September in Texas
 - shortage charge (reserve adder): an amount Texas added to its prices when standby power ran short
 - Flex Alert: a call from California's grid operator to use less power for some hours

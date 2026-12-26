@@ -444,6 +444,10 @@
   {
    "term": "Texas average over single points",
    "means": "the plain average of every single point in Texas's four hubs"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
   }
  ],
  "messages": [

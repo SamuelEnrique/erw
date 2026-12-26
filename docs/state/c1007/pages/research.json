@@ -478,7 +478,7 @@
   },
   {
    "term": "imports and exports",
-   "means": "power crossing between one grid and its neighbors; the trade says interchange"
+   "means": "power crossing between one grid and its neighbors; grid operators say interchange"
   },
   {
    "term": "transmission charges",
@@ -522,11 +522,11 @@
   },
   {
    "term": "Python",
-   "means": "a programming language; the file repeats our calculation"
+   "means": "a free programming language, much used for data"
   },
   {
    "term": "Stata",
-   "means": "a statistics program many economists use; the file repeats our calculation"
+   "means": "a statistics program that many economists use"
   },
   {
    "term": "standard error (SE)",
@@ -534,7 +534,7 @@
   },
   {
    "term": "p-value (p)",
-   "means": "how often chance alone would give a result this large; small is strong evidence"
+   "means": "how often chance alone would give a result at least this large"
   }
  ],
  "messages": [

@@ -630,7 +630,7 @@
  "terms": [
   {
    "term": "large user",
-   "means": "in Texas, one site that asks for seventy-five megawatts or more"
+   "means": "a customer so big that special rules apply; in Texas, seventy-five megawatts or more"
   },
   {
    "term": "approved to take power",
@@ -646,11 +646,11 @@
   },
   {
    "term": "utility",
-   "means": "the company that brings power to the homes and businesses of an area"
+   "means": "a company or agency that sells power or runs the wires in one area"
   },
   {
    "term": "filing",
-   "means": "a report a company must give the federal Securities and Exchange Commission"
+   "means": "a document that a company or a utility must hand to its regulator"
   },
   {
    "term": "round-the-clock buyer",
@@ -665,12 +665,12 @@
    "means": "the middle value, with half of the others above it and half below"
   },
   {
-   "term": "area",
-   "means": "part of a region where buyers pay one average price; the trade says zone"
+   "term": "price area",
+   "means": "an area where everyone buying power for customers pays one average price"
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts; used around the clock, about what eight hundred US homes use"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "gigawatt (GW)",
@@ -682,7 +682,7 @@
   },
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "day-ahead price",
@@ -694,7 +694,7 @@
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "ERCOT",
@@ -723,6 +723,10 @@
   {
    "term": "ISO-NE",
    "means": "ISO New England, the grid operator for the six New England states"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
   }
  ],
  "messages": [

@@ -70,8 +70,8 @@ A visitor asks: Where does a figure come from, may I use it, and how do I cite i
 - table: one set of rows and columns, such as US crude oil imports by month
 - CSV: a plain table file that any spreadsheet can open
 - Redivis: an online service where universities publish research data
-- Python: a programming language; our package loads the tables into it
-- Stata: a statistics program many economists use; our package loads the tables into it
+- Python: a free programming language, much used for data
+- Stata: a statistics program that many economists use
 - R: a free statistics program; our package loads the tables into it
 - UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet

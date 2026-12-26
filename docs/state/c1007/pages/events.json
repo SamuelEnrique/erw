@@ -243,7 +243,7 @@
    "kind": "link",
    "today": "Method",
    "at": "site/app/events/page.tsx:67",
-   "new": "How this was worked out",
+   "new": "How these figures are worked out",
    "why": "The words every page now uses for its note on method."
   }
  ],
@@ -274,7 +274,7 @@
   },
   {
    "term": "grid operator",
-   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "EIA",

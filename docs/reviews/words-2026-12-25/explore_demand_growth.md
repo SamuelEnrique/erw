@@ -54,7 +54,7 @@ A visitor asks: At what time of day is electricity use growing most?
 **Defined on this page, on pointing at the word:**
 
 - demand: the power the grid has to supply, averaged over each hour
-- busiest hour: the year's hour of highest demand; the trade calls it peak demand
+- busiest hour: the hour of highest demand in a year or season; the trade says peak
 - grid: here, the area one grid operator runs, such as most of Texas
 - Lower 48: the United States without Alaska and Hawaii
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes

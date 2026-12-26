@@ -23,8 +23,8 @@
  "line": {
   "today": "The US battery fleet from EIA's monthly generator inventory, and how the batteries charge and discharge each hour from EIA-930. Method. What a battery earns doing it is on What a battery earns. How much has been built, and of what duration, is on the build-out; who reports each plant is on the owners.",
   "at": "site/app/storage/page.tsx:355",
-  "new": "In November 2026 the large batteries on the US grid could deliver 58,038 MW together, over a hundred times as much as ten years before. A full one lasted almost three hours on average.",
-  "template": "In {month} the large batteries on the US grid could deliver {operating_mw} MW together, {times_in_words} as much as ten years before. A full one lasted {hours_in_words} on average.",
+  "new": "In November 2026 the large batteries on the US grid could deliver 58,038 MW together, over a hundred times as much as ten years before.",
+  "template": "In {month} the large batteries on the US grid could deliver {mw} MW together, {times_ten_years_before_in_words}.",
   "figures": [
    {
     "text": "58,038",
@@ -412,7 +412,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "megawatt-hour (MWh)",
@@ -420,19 +420,19 @@
   },
   {
    "term": "capacity",
-   "means": "the most power a plant or battery can deliver at once"
+   "means": "the most power a plant or battery can deliver at any one moment"
   },
   {
    "term": "charging",
-   "means": "taking in energy to store it, from the grid or a plant beside it"
+   "means": "taking in electricity to store it, from the grid or a plant beside it"
   },
   {
    "term": "discharging",
-   "means": "giving stored energy back to the grid"
+   "means": "giving stored electricity back to the grid"
   },
   {
    "term": "battery unit",
-   "means": "one battery on EIA's list; a site may have several"
+   "means": "one entry on EIA's list, from a single container to a whole site"
   },
   {
    "term": "under construction",
@@ -448,7 +448,7 @@
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "balancing authority",
@@ -488,7 +488,7 @@
   },
   {
    "term": "UTC",
-   "means": "the world's standard clock, five hours ahead of New York in winter"
+   "means": "the world's standard clock, in winter six hours ahead of Texas, eight of California"
   },
   {
    "term": "the rest of the country",
@@ -497,7 +497,7 @@
   },
   {
    "term": "full power (nameplate)",
-   "means": "the most its maker says a battery can deliver at any one moment"
+   "means": "the most its maker says it can deliver at any one moment"
   }
  ],
  "messages": [
@@ -505,20 +505,20 @@
    "when": "the hourly figures could not be read, or none came back",
    "today": "no data for the last 24 hours: no rows",
    "at": "site/app/storage/page.tsx:347",
-   "new": "The hourly figures did not arrive, so there is no chart. Reload the page in a few minutes; the counts of batteries below do not depend on them.",
+   "new": "The hourly figures did not arrive, so there is no chart. Reload the page in a minute; the counts of batteries below do not depend on them.",
    "why": "The table of one day and the last charts do depend on them."
   },
   {
    "when": "the count of batteries could not be read",
    "today": "no data for the fleet: {reason}",
    "at": "site/app/storage/page.tsx:370",
-   "new": "The list of batteries could not be read. Reload the page in a few minutes, or open Batteries by place in the menu."
+   "new": "The list of batteries did not load. Reload the page in a minute, or open Batteries by place in the menu."
   },
   {
    "when": "the same, in the table of grid operators, the table of states and the bars by year",
    "today": "no data for the fleet by ISO; the fleet by state; planned additions",
    "at": "site/app/storage/page.tsx:381",
-   "new": "This part needs the list of batteries, which could not be read. Reload the page in a few minutes."
+   "new": "This part needs the list of batteries, which did not load. Reload the page in a minute."
   },
   {
    "when": "no grid has a whole day of battery use in the days read",

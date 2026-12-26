@@ -569,7 +569,7 @@
  "terms": [
   {
    "term": "electricity made (net generation)",
-   "means": "what power plants made, less what the plants used themselves"
+   "means": "what power plants made, minus what the plants used themselves"
   },
   {
    "term": "kilowatt-hour (kWh)",
@@ -585,11 +585,11 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "full power (nameplate)",
-   "means": "the most its maker says a plant can deliver at any one moment"
+   "means": "the most its maker says it can deliver at any one moment"
   },
   {
    "term": "full power in summer heat",
@@ -622,11 +622,11 @@
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs the high-voltage lines of an area; seven also run its market"
   },
   {
    "term": "severance tax",
-   "means": "a state tax on oil and gas as it leaves the ground"
+   "means": "a state tax on oil, gas, coal and other minerals taken from the ground"
   },
   {
    "term": "trillion Btu (TBtu)",
@@ -638,7 +638,7 @@
   },
   {
    "term": "gigawatt-hour (GWh)",
-   "means": "one thousand megawatt-hours"
+   "means": "one thousand megawatt-hours, a year's electricity for about ninety-four US homes"
   },
   {
    "term": "gigawatt (GW)",
@@ -659,13 +659,13 @@
    "when": "the pages' files have not arrived",
    "today": "The page's files are not on this server yet.",
    "at": "site/app/states/page.tsx:316",
-   "new": "The states' figures did not arrive. Reload the page in a few minutes."
+   "new": "The states' figures did not load. Reload the page in a minute."
   },
   {
    "when": "one state's file has not arrived",
    "today": "This place's file is not on this server.",
    "at": "site/app/states/page.tsx:327",
-   "new": "The figures for this state did not arrive. Reload the page, or pick another state."
+   "new": "The figures for this state did not load. Reload the page, or pick another state."
   },
   {
    "when": "a whole section has no figure for the place chosen",

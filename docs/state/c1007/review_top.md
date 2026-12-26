@@ -64,6 +64,8 @@ Most new labels are true today. Where code must change first, the page says "Cod
 
 ## What was not done
 
+- **The last readings were stopped part way, on your word, to save the allowance.** Rounds 12 to 14 were to give 126 answers and gave 51; 50 of them would click. What they call wrong is kept (`docs/state/c1007/readers/round12.json` to `round14.json`) and not worked in, but for one sentence of the battery film. It touches 18 pages: `demo_battery`, `explore_peak_premium`, `forecast`, `grid_clean`, `grid_mix`, `map_resources`, `prices_compare`, `prices_ercot`, `prices_hub`, `storage_places`, `ask`, `event_caiso_2020`, `event_caiso_2022`, `event_elliott`, `event_uri`, `policy`, `ai_energy`, `play_ev`. For these the table at the end may count fewer than three readers.
+- **The numbers review was last read at 23:42 UTC on 25 December.** Rows after C1003-181 are not looked at here.
 - **No page was seen.** The labels were read from the code; nothing was built and no browser was opened. Where a label sits on the page is as the code says.
-- **{{CHANGEDTOP}} pages changed at the top after their last readers.** The last table of this page names them.
+- **{{CHANGEDTOP}} pages changed at the top after their last readers.** The last table of this page names them. One page has had no reader at all: "What a datacenter pays: every grid on one page" (`cost_of_power_allgrids`).
 - **Eleven sorts of page have no words here,** because they stay shut on 4 January: Thesis Builder, Deals, Equities, Contracts, Shoulder, Digest, Roundup, Email, the method notes, Licenses and the Data standard. Research, Datacenters, Ask and About wait for your word and are written.

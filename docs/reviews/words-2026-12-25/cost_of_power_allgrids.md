@@ -181,7 +181,7 @@ A visitor asks: How do the regions of the country compare as places for a new da
 - four summer peaks (4CP): the busiest quarter-hour of each month from June to September in Texas
 - capacity charge: what some grids charge buyers to keep enough power plants ready
 - delivery: carrying electricity to a customer over the wires, which a utility charges for
-- large user: a customer so big that utilities have rules of their own for it
+- large user: a customer so big that special rules apply; in Texas, seventy-five megawatts or more
 - large utilities: here, utilities and agencies that keep supply equal to demand in their own area
 - supply above the expected peak (reserve margin): how far power plants are expected to exceed the highest demand, in percent
 - CO2 for each megawatt-hour used: from the plants that supplied a place, power from its neighbors counted

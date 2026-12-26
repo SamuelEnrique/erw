@@ -282,7 +282,7 @@
  "terms": [
   {
    "term": "severance tax",
-   "means": "a state tax on oil and gas as it leaves the ground"
+   "means": "a state tax on oil, gas, coal and other minerals taken from the ground"
   },
   {
    "term": "lease",
@@ -294,7 +294,7 @@
   },
   {
    "term": "barrel",
-   "means": "the unit oil is sold in, forty-two gallons"
+   "means": "forty-two US gallons, the unit oil is counted in"
   },
   {
    "term": "thousand cubic feet",
@@ -434,14 +434,14 @@
    "when": "under the result, Louisiana",
    "today": "",
    "at": "",
-   "new": "Louisiana taxes oil on what the first buyer paid, less trucking, barge and pipeline fees, or on the price buyers post for that field if higher; we use the price you type. Gas is taxed by volume, at a rate set anew each July.",
+   "new": "Louisiana taxes oil on what the first buyer paid, minus trucking, barge and pipeline fees, or on the price buyers post for that field if higher; we use the price you type. Gas is taxed by volume, at a rate set anew each July.",
    "why": "'Whatever its price' was wrong in part: the price you were paid does not count, and the rate itself is reset each 1 July (docs/methods/severance.md, 47:633(A)(5)(d))."
   },
   {
    "when": "under the result, New Mexico",
    "today": "",
    "at": "",
-   "new": "New Mexico taxes the price at the well less royalties to governments and tribes and fair trucking costs. The rates here are those for {April to August 2026}.",
+   "new": "New Mexico taxes the price at the well minus royalties to governments and tribes and fair trucking costs. The rates here are those for {April to August 2026}.",
    "why": "A newer table is out (C1003-167). Until it is in, add: 'Some counties' own rates have changed since.'"
   },
   {
