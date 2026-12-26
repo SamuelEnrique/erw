@@ -1,0 +1,30 @@
+# Energy Research Warehouse (ERW), docs/research/flagship (chain 1004)
+# How much of the gas-fired fleet ran at 3 a.m. on average, and in its busiest hour, years to November
+# Source: Form EIA-930 hourly net generation by region and fuel, ERW table eia930_region_fuel_hourly (retrieved 20261225T194044Z); fleet from Form EIA-860M, ERW table eia860m_operating_generators (retrieved 20261225T154212Z)
+# California from its own operator, as in gas_by_hour.csv. The lower 48 at 3 a.m. is given for the two years gas_by_hour.csv holds
+# Written 2026-12-26T00:19Z
+place,year_to_november,fleet_gw,at_3am_gw,at_3am_pct_of_fleet,busiest_hour_gw,busiest_hour_pct_of_fleet,busiest_hour_utc
+lower 48,2019,496.3,,,309.2,62.3,2019-08-05T21Z
+lower 48,2020,500.5,,,302.2,60.4,2020-08-13T21Z
+lower 48,2021,503.8,124.9,24.8,327.7,65.0,2021-07-27T21Z
+lower 48,2022,509.4,,,338.7,66.5,2022-07-20T22Z
+lower 48,2023,512.3,,,338.6,66.1,2023-07-28T21Z
+lower 48,2024,509.8,,,345.1,67.7,2024-08-01T22Z
+lower 48,2025,512.1,,,348.7,68.1,2025-07-30T00Z
+lower 48,2026,516.6,175.4,34.0,342.7,66.3,2026-08-18T00Z
+Texas,2019,58.7,14.5,24.7,48.8,83.2,2019-08-13T20Z
+Texas,2020,58.5,13.6,23.3,47.6,81.4,2020-08-14T20Z
+Texas,2021,59.3,12.9,21.7,47.3,79.8,2021-07-27T21Z
+Texas,2022,59.7,14.5,24.2,47.6,79.7,2022-07-09T21Z
+Texas,2023,60.4,18.4,30.4,51.2,84.8,2023-08-26T00Z
+Texas,2024,60.8,19.7,32.4,49.4,81.1,2024-01-17T01Z
+Texas,2025,61.0,20.7,33.9,48.8,80.0,2025-02-20T12Z
+Texas,2026,62.2,23.2,37.3,50.7,81.5,2026-01-26T03Z
+PJM,2019,90.2,25.7,28.5,66.3,73.6,2019-07-10T20Z
+PJM,2020,92.0,28.8,31.3,71.6,77.8,2020-08-10T17Z
+PJM,2021,94.3,27.8,29.5,69.5,73.6,2021-08-25T20Z
+PJM,2022,95.9,30.8,32.1,69.7,72.6,2022-07-20T22Z
+PJM,2023,96.9,34.4,35.5,75.2,77.6,2023-07-27T22Z
+PJM,2024,96.5,36.2,37.5,74.2,76.9,2024-08-27T20Z
+PJM,2025,96.5,36.7,38.0,75.9,78.7,2025-07-28T23Z
+PJM,2026,96.8,37.6,38.8,74.6,77.1,2026-07-02T00Z
