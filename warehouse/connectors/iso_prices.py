@@ -51,6 +51,7 @@ import requests
 
 import gridstatus
 from gridstatus import Ercot, Markets
+from gridstatus.base import NoDataFoundException
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 OUT_DIR = os.path.join(ROOT, "warehouse", "output")
@@ -1584,6 +1585,11 @@ def _ercot_dam(ctx):
                                    [], fwd), log)
 
 
+def _ercot_running_year():
+    """ERCOT's local year today (its own function, so that a test can set the clock)."""
+    return pd.Timestamp.now(tz=ERCOT_TZ).year
+
+
 def _ercot_rtm(ctx):
     log, start, end, run_id = ctx["log"], ctx["start"], ctx["end"], ctx["run_id"]
     e = TracedErcot()
@@ -1592,7 +1598,15 @@ def _ercot_rtm(ctx):
     hist = []
     for year in range(start.year, (end - pd.Timedelta(seconds=1)).year + 1):
         n = len(e.singles)
-        df = e.get_rtm_spp(year=year)
+        try:
+            df = e.get_rtm_spp(year=year)
+        except NoDataFoundException:
+            # session 30104, row C1003-131: ERCOT posts a year's workbook on the year's first Sunday at the earliest. Until
+            # then its daily report, read below, holds the days; an earlier year without a workbook still fails.
+            if year != _ercot_running_year():
+                raise
+            log(f"  NP6-785-ER {year}: ERCOT lists no workbook of the running year yet; its days come from NP6-905-CD")
+            continue
         doc, retrieved_at = e.singles[n]
         d = df[df["Location"].isin(ERCOT_HUBS)]
         hist.append(pd.DataFrame({
@@ -1607,7 +1621,8 @@ def _ercot_rtm(ctx):
         }))
         log(f"  NP6-785-ER {year}: {doc.constructed_name}, published {utc_iso(doc.publish_date)}, "
             f"hub rows {len(d)}, last interval {utc_iso(d['Interval Start'].max())}")
-    hist = pd.concat(hist, ignore_index=True)
+    hist = pd.concat(hist, ignore_index=True) if hist else pd.DataFrame(columns=[
+        "node", "interval_start", "value", "source", "source_url", "doc_name", "retrieved_at", "vintage"])
     hist["interval_start"] = pd.to_datetime(hist["interval_start"], utc=True)
     hist = hist[(hist["interval_start"] >= start) & (hist["interval_start"] < end)]
     hist_last = hist["interval_start"].max() if len(hist) else start - pd.Timedelta(minutes=15)

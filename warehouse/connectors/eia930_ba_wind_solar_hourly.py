@@ -70,7 +70,7 @@ def main(argv=None):
     results = []
     try:
         parts, lines = [], []
-        for name in rf.files_between():
+        for name in rf.posted(rf.files_between(), rf.saved_copy, log):
             got = rf.saved_copy(name)
             if not got:
                 raise RuntimeError(f"no saved copy of {name}: run eia930_region_hourly.py --download-only first")
