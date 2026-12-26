@@ -12,8 +12,9 @@ Energy Data Initiative's data lake (OEDI submission 3, "Tracking the Sun"), one 
 
 Each run takes the newest edition the lake lists (session 30103), or the one --edition names. On 25 December 2026 that was still
 2024's: the later ones (Berkeley Lab's page of August 2026, "U.S. Distributed Solar and Storage Data: 2026 Update", systems to
-the end of 2025) are a CSV behind a short link, https://bit.ly/trackingthesun2026, whose host's robots file could not be read,
-so it was not asked and this connector does not read that form.
+the end of 2025) are a CSV behind a short link, https://bit.ly/trackingthesun2026, which leads to Google Drive. Google's robots
+files bar machines from both of its download addresses (read on 26 December 2026), so the file was not fetched, and this
+connector does not read that form.
 
 The file holds one row a system (1.9 million in California's file alone; 118 MB as Parquet for the 2024 edition): too
 large to hold whole, so the table is its summary, as its header says:
