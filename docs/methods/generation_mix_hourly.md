@@ -158,14 +158,14 @@ The page face carries no method, by the owner's rule: a figure that is missing i
 | Wind and solar forecasts | forecast a day ahead against actual, by hour and by month (CAISO, ERCOT) | `site/data/mix_forecast.json` |
 | Since 2001 | net generation by state and fuel, by year | `site/data/mix_history.json` |
 
-All seven grids are on every per-grid view. MISO's and PJM's generation is EIA's (Form EIA-930), which is public; only their prices are not shown (below).
+All seven grids are on every per-grid view. MISO's, PJM's, NYISO's and ISO-NE's generation is EIA's (Form EIA-930), which is public; only their prices are not shown (below).
 
 ## The controls
 
 - **Select grids:** up to four. Lines are laid over each other on one chart; stacked areas sit side by side, each on its own scale.
 - **Share of peak:** each grid's MW as a percent of the highest hour of its own average-day demand in the period shown, so a small grid compares with a large one. On "Since 2001" the switch is the share of the state's generation.
 - **Add factors** (the average day, and year after year): one factor at a time on a second axis, the average day of the same period.
-  - Price: the grid's main hub, day-ahead (dashed) and real time (dotted), from `ercot_all_hub_prices_history` (ERCOT, from 2019), `iso_hub_prices_history` (CAISO, NYISO, SPP, ISO-NE, from September 2024) and the rolling hub tables. A real-time hour is the mean of its intervals when all are held. MISO's prices are paused and PJM's need a license: neither is read, and the page says "paused while terms are reviewed" and "licensed source needed".
+  - Price: the grid's main hub, day-ahead (dashed) and real time (dotted), from `ercot_all_hub_prices_history` (ERCOT, from 2019), `iso_hub_prices_history` (CAISO and SPP, from September 2024) and the rolling hub tables. A real-time hour is the mean of its intervals when all are held. MISO's prices are paused, and PJM's, NYISO's and ISO-NE's need a license (the last two since session 30104): none is read, and the page says "paused while terms are reviewed" and "licensed source needed".
   - Demand: EIA's hourly demand, already the line over the stack.
   - Temperature: the mean of the NOAA stations held for the grid (`noaa_isd_hourly`), degrees Fahrenheit; a station-hour is the mean of its observations in the hour. The table holds event windows, not every month, so many months read "not held yet".
   - Carbon intensity: `carbon_intensity_hourly`, intensity of generation, kg CO2 per MWh; California's hydro-gap hours are left out (EIA's figure divides by a total without hydro).

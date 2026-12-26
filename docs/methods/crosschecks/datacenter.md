@@ -38,7 +38,7 @@ The default is ERCOT's North zone. The note's own "Cross-checks" sets two other 
 | Figure | Ours | Published figure | Source | Gap | Reason |
 |---|---|---|---|---|---|
 | CAISO, SP15, real time, July 2026, a flat load, USD per MWh | 39.47 | California, industrial customers, July 2026: 25.11 cents per kWh, USD 251.10 per MWh | [EIA, *Electric Power Monthly*, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a), as the note holds it | -211.63 | Wholesale energy alone at one hub, against everything California's industry paid, in a state whose delivery and public-purpose charges are several times the energy |
-| NYISO, the New York City zone, day-ahead, July 2026 | 77.45 | New York, industrial customers, July 2026: 10.81 cents per kWh, USD 108.10 per MWh | the same | -30.65 | The same; EIA's is the whole state, where upstate industry buys cheaper power than the city's zone; day-ahead because July's real-time hours are held in part (289 of 744) |
+| NYISO, the New York City zone, day-ahead, July 2026 | held: license needed | New York, industrial customers, July 2026: 10.81 cents per kWh, USD 108.10 per MWh | the same | not given: it would give the price back | The same; EIA's is the whole state, where upstate industry buys cheaper power than the city's zone; day-ahead because July's real-time hours are held in part (289 of 744) |
 
 ## The largest gap, in one line
 

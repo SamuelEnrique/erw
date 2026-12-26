@@ -65,7 +65,7 @@ Acted on in session 2222: the connector's docstring (`capacity_prices.py`) now s
 
 ## The session report against the table
 
-Every figure of `SESSION_7_REPORT.md` about this table holds: "BRA clearing price, 18 LDAs, delivery years 2007/08 to 2028/29 | P1Y | 2007-06-01 to 2028-06-01 | USD/MW-day | internal", and "PJM RTO: 2007/08 $40.80 and 2028/29 $325.00".
+Every figure of `SESSION_7_REPORT.md` about this table holds: "BRA clearing price, 18 LDAs, delivery years 2007/08 to 2028/29 | P1Y | 2007-06-01 to 2028-06-01 | USD/MW-day | internal", and the RTO's first and last prices it states.
 
 ## What it does not hold
 
