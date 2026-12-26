@@ -100,7 +100,7 @@ def texas():
     G = lambda s, f: v.get((s, f), 0.0)
     utility = {s: G(s, "WND") + G(s, "SUN") for s in {a for a, _ in v}}; roofs = {s: utility[s] + G(s, "DPV") for s in utility}
     compare("wind and large solar", utility, F["texas"]["twh_2025"], 1); compare("with rooftops", roofs, F["texas"]["with_roofs"], 1)
-    top = sorted((s for s in roofs if s != "US"), key=lambda s: -roofs[s])[:9]; print("ranking with rooftops", [(s, round(roofs[s], 1)) for s in top])
+    top = sorted((s for s in roofs if len(s) == 2 and s not in ("US", "DC", "PR")), key=lambda s: -roofs[s])[:9]; print("ranking with rooftops", [(s, round(roofs[s], 1)) for s in top])
     for s in ("TX", "CA"):
         print(s, "share, large plants only", round(100 * utility[s] / G(s, "ALL"), 2), "| with rooftops in both", round(100 * roofs[s] / (G(s, "ALL") + G(s, "DPV")), 2))
     print("ratio with rooftops", roofs["TX"] / roofs["CA"], "without", utility["TX"] / utility["CA"])
@@ -134,6 +134,10 @@ def bill():
         ann[y] = paid[str(y)] * base / (sum(C[i][0] for i in k) / 9)
     compare("bill in 2026 dollars", real, F["bill"]["jan_sep_2026_dollars"], 1); compare("bill as paid", paid, F["bill"]["jan_sep_as_paid"], 1)
     for y in (2008, 2010, 2015, 2021, 2023, 2025, 2026): print(y, "real", round(real[str(y)], 2), "by mean index", round(ann[y], 2), "paid", round(paid[str(y)], 2), "kWh", round(use[y], 1), "real c/kWh", round(rp[y], 3))
+    mon = {str(y): sum(sales[f"{y}-{m:02d}"] * price[f"{y}-{m:02d}"] / cust[f"{y}-{m:02d}"] * base / C[f"{y}-{m:02d}"][0] for m in range(1, 10)) / 9 for y in range(2008, 2027)}
+    monp = {str(y): sum(sales[f"{y}-{m:02d}"] * price[f"{y}-{m:02d}"] / cust[f"{y}-{m:02d}"] for m in range(1, 10)) / 9 for y in range(2008, 2027)}
+    compare("plain mean of nine monthly bills, 2026 dollars", mon, F["bill"]["jan_sep_2026_dollars"], 1); compare("the same as paid", monp, F["bill"]["jan_sep_as_paid"], 1)
+    print("years above 2026 in 2026 dollars", [a for a in real if real[a] > real["2026"]], "highest", max(real, key=real.get), "lowest", min(real, key=real.get))
     r = real; print("2026 on 2021 %", 100 * (r["2026"] / r["2021"] - 1), "on 2010 %", 100 * (r["2026"] / r["2010"] - 1), "use on 2010", 100 * (use[2026] / use[2010] - 1), "price on 2010", 100 * (rp[2026] / rp[2010] - 1))
     print("real price a kWh by year", {y: round(v, 2) for y, v in rp.items()})
     ks = sorted(set(sales) & set(cust) & set(price) & set(C)); kk = [k for k in ks if k <= "2026-09"][-12:]; print("last 12 months with an index", kk[0], kk[-1])

@@ -42,7 +42,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **The finding on trade between regions should not open as it stands.** The Northwest did not send out the most power in 2024: 2,770 MW by its ties and not 4,419, and the Mid-Atlantic was first (C1003-218).
 
-**So far: 74 read. Right: 3. Right with a named mend: 55. Do not open: 16.**
+**Three of Research's first six cards should not open as they stand.** Gas and the price: the headline's 52 percent is of the hours when gas did not pay (C1003-224). Batteries by grid: it compares 2026 with itself (C1003-226). Batteries and curtailment: the sign turns with the right solar held fixed (C1003-228).
+
+**So far: 80 read. Right: 3. Right with a named mend: 58. Do not open: 19.**
 
 ## One line a page
 
@@ -64,6 +66,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/about` | **Do not open** | Its two counts and its sentence on copies are untrue (C1003-212 to 214). All three are words or a filter |
 | `/start` | **Do not open** | It gives the counts of C1003-212 and 213 and a link that has ended |
 | `Research: net electricity trade of the grid regions` | **Do not open** | Its first sentence names the wrong region (C1003-218) |
+| `Research card: does gas set the price less often?` | **Do not open** | Its headline reads as the opposite of its number (C1003-224) |
+| `Research card: batteries and midday prices, by grid` | **Do not open** | It compares 2026 with itself, and from 4 January with three days of 2027 (C1003-226) |
+| `Research card: batteries and curtailment` | **Do not open** | Its finding turns round with the right solar held fixed (C1003-228) |
 | `/curtailment` | **Right with a named mend** | The California share is said to cover January to November and covers January to October (C1003-1); SPP's western area: a reason that is not true (C1003-2); Texas, "the last 88 days" are 88 of 97 (C1003-3) |
 | `/storage` | **Right with a named mend** | The owners tab is two inventories old, under the words "Operating MW today" (C1003-7); Early batteries: energy called unreported that EIA reports (C1003-8); "The last 24 hours": California's line holds 8 of them (C1003-9) |
 | `/board` | **Right with a named mend** | Texas power on the price board is a day behind, against the board's own week table (C1003-11); The data machine still holds the closed-day gas prices, and could bring them back (C1003-12); World Bank prices stop at September and are not marked old (C1003-13) |
@@ -119,6 +124,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `Research: the wait from request to operation` | **Right with a named mend** | The report it cites gives another wait (C1003-221) |
 | `Research: gasoline over crude oil` | **Right with a named mend** | It starts from the lowest year of all (C1003-222) |
 | `Research: gas's share of power in ten states` | **Right with a named mend** | Every figure worked again agrees |
+| `Research card: batteries and midday prices in ERCOT` | **Right with a named mend** | "Over the same years" are not the same years (C1003-230) |
+| `Research card: batteries and curtailment by the hour` | **Right with a named mend** | "Net load alone" is not alone (C1003-231) |
+| `Research card: the queue that did not get built` | **Right with a named mend** | Repeats of requests only: 85 percent becomes 86, gas 82 becomes 83, other 89 becomes 90, and 3,591 GW becomes 3,580 (C1003-83) |
 | `Research: U.S. private datacenter construction` | **Right** | Every figure worked again agrees |
 | `Research: sources of U.S. electricity` | **Right** | Every figure worked again agrees |
 | `Research: commercial electricity sales by state` | **Right** | Every figure worked again agrees |
@@ -143,7 +151,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (61)
+### A main figure or sentence is wrong (65)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -306,6 +314,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: Each tie is read from the authority first in the alphabet (`warehouse/derived/grid_network.py:161-164`, `pair_flows` in `network_hourly.py`), and the two ends can differ even in direction. It is said only in a closed fold. The ruling of 29 November (`rulings-decided-2026-11-29.md`) asked for the grid's own total beside the sum; it is not built. Also the network and exchange views of every grid, `/learn/problems` set E question 2, the replication file, and **the film on `/demos/network`, which is public now** (by its written list of figures; the film was not watched).
 - Mend: Read EIA's total interchange (type TI) for the sentence and the table's first column. With no time, take the sentence out.
 
+**C1003-226. A year is compared with itself** (`Research card: batteries and midday prices, by grid`)
+
+- It says: From 13.8 times in 2026 to 13.8 times in 2026 to date
+- Right: From 3.3 in 2025 to 13.8. On 4 January it will set 13.8 against three days of 2027.
+- Cause: `batteries_lunch_grids.py:60` and `:217`: a year counts as whole at 90 percent.
+- Mend: Whole only once it has ended, and no comparison with a year of a few days.
+
 **C1003-57. ERCOT's queue is short by 131,627 MW** (`/cost-of-power?view=allgrids and view=grids`)
 
 - It says: 298,606 MW and 1,169 requests waiting, on all 14 ERCOT rows
@@ -389,6 +404,27 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: About 2,770 by its own ties and 2,787 by its neighbors' reports. The Mid-Atlantic is first, 3,727. California as the top importer stands. The 13 regions here add to about 300 MW; EIA's net imports are 1,573.
 - Cause: `build_queue.py:398-428` takes EIA's total for the region, a sum of its members; about 1,650 MW of ties inside the Northwest do not cancel. The same total is on `/cost-of-power?view=allgrids` (Northwest 4.5 percent, 6.5 by ties) and in the Northwest's net imports on the event pages (Elliott 3,107 out, 1,349 by ties); `/supply` is right.
 - Mend: Build it from the ties in `eia930_daily_interchange`, the mean of both reports; hold the finding back until then. Its "taken on" day is C1003-204.
+
+**C1003-224. The share in the headline is of the hours when gas did not pay** (`Research card: does gas set the price less often?`)
+
+- It says: Gas sets the price less often? In ERCOT the share rose to 52 percent in 2021
+- Right: The figures are right (52.0, 32.7, 40.9) and are of the hours priced below a gas plant's fuel cost.
+- Cause: `gas_sets_price.py:171`; `test_session30050_gas_headline.py` holds the words. Twice on `/research` too.
+- Mend: "The hours priced below a gas plant's fuel cost rose to".
+
+**C1003-227. An untrue sentence, and two trends the numbers cannot tell** (`Research card: batteries and midday prices, by grid`)
+
+- It says: The years in which that fleet was built are not on the chart; California and SPP are flat; SPP from September 2024
+- Right: 65 percent of the fleet came in the months drawn (11,306 of 17,502 MW). California's sign turns with whose load is used, and SPP's range is from 42 below to 77 above: neither can be told. SPP is held for 83 months from 2019.
+- Cause: `batteries_lunch_grids.py:393` and `:112` (demand with charging, C1003-51). `negative_prices_west` and `peak_hour_grids` say the same of SPP.
+- Mend: "About a third was built before"; the operator's own load; "cannot tell".
+
+**C1003-228. The sign depends on a solar figure that curtailment has already cut** (`Research card: batteries and curtailment`)
+
+- It says: Days with more charging see more curtailment, even with solar held fixed: 925 MWh more for each GWh
+- Right: With solar as it was before curtailment, 520 MWh less (error 129 to 154).
+- Cause: `batteries_curtailment.py:64` and `:82` hold delivered solar fixed; on `/research` too.
+- Mend: Solar before curtailment, and drop "without either being wrong" here (`:151`) and in the hourly card (`:322`).
 
 **C1003-87. California's growth in demand is batteries charging** (`/demand, as metered and with the weather taken out`)
 
@@ -572,7 +608,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (82)
+### A statement is untrue (84)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -868,6 +904,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `site/app/layout.tsx:47`.
 - Mend: Add: "unless the page says that a number is typed, assumed or from a cited document".
 
+**C1003-225. Gas at Henry Hub stands for gas in Texas, and five years of SPP are missing** (`Research card: does gas set the price less often?`)
+
+- It says: ERCOT 40.9 percent in 2025, 38.8 in 2019; SPP from 6 July 2023
+- Right: 31.9 and 27.7 at what Texas's plants paid; the note warns only of dearer gas. SPP is held from July 2018: 46.0, 36.8, 53.3, 52.3 and 35.6 for 2019 to 2023.
+- Cause: `gas_sets_price.py:37`.
+- Mend: Both prices, or the warning both ways; read `iso_hub_prices_history_2018`. Draw no bar for 2027 before the year is whole.
+
 **C1003-21. "Every month held" is only the full years** (`/cost-of-power/seller`)
 
 - It says: Every month held: 130.80 (Texas solar), 29.66 (California)
@@ -881,6 +924,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: 467 and 32,759: SPP marks 16,596 rows MONITORED, all with a price of zero, March to August 2014. The second of "bound most" never bound.
 - Cause: `congestion_page.py:170` and `:172` never read the state; also `constraints_binding_monthly`.
 - Mend: Leave those rows out.
+
+**C1003-230. "Over the same years" are not the same years** (`Research card: batteries and midday prices in ERCOT`)
+
+- It says: A fleet of November 2026 beside a multiple of 2025
+- Right: 13,909 MW at the end of 2025. 2026 to date is 23.8 times, about twice 2025, and no sentence says so. The fleet is C1003-147's too.
+- Cause: `batteries_lunch.py:237`.
+- Mend: The same dates, and 2026 named.
 
 **C1003-54. A stored answer of Ask is no longer true** (`/grid?grid=caiso`)
 
@@ -1148,7 +1198,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (51)
+### A date, a label or a small sum is wrong (53)
 
 **C1003-150. The page sends the browser how many rows the held lists have** (`/map`)
 
@@ -1506,6 +1556,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: Both right; 1987 is the lowest of the 39 years and a reader is not told.
 - Cause: `build_queue.py:493`.
 - Mend: "The lowest of the 39 years".
+
+**C1003-229. The title takes a cut as given** (`Research card: batteries and curtailment`)
+
+- It says: By how much do batteries cut curtailment
+- Right: Both cards say that they do not show cause.
+- Cause: Typed in both modules.
+- Mend: "Do batteries cut curtailment?".
+
+**C1003-231. "Net load alone" is not alone** (`Research card: batteries and curtailment by the hour`)
+
+- It says: Net load alone predicts 913; seen, 812
+- Right: That fit holds the hour and the month too; alone it gives 1,104. The finding stands.
+- Cause: The tile's label.
+- Mend: "Net load, the hour and the month predict".
 
 ### True, and unclear (29)
 
