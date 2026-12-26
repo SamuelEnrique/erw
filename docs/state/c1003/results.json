@@ -506,6 +506,57 @@
    "why": "Two sample questions meet California's demand (C1003-51) and the hybrids of C1003-57",
    "counts": "The one stored answer, 34.18, agrees. No model was called, so no answer to a visitor's own question was tried",
    "publisher": "none asked"
+  },
+  {
+   "slug": "f_trade",
+   "page": "Research: net electricity trade of the grid regions",
+   "verdict": "do not open",
+   "why": "Its first sentence names the wrong region (C1003-218)",
+   "counts": "On the last seven findings all 231 figures agree with their tables; the faults are in what the tables hold",
+   "publisher": "EIA: five regions' totals (equal)"
+  },
+  {
+   "slug": "f_co2",
+   "page": "Research: power's CO2 per MWh",
+   "verdict": "right with a named mend",
+   "counts": "With the finding on trade between regions",
+   "publisher": "EIA, 22 years (equal for the table used; its own rate for 2022 is 389 kg, 362 here)"
+  },
+  {
+   "slug": "f_coal",
+   "page": "Research: coal consumption by country",
+   "verdict": "right with a named mend",
+   "counts": "With the finding on trade between regions",
+   "publisher": "EIA: seven countries equal; the world and South Africa apart"
+  },
+  {
+   "slug": "f_wait",
+   "page": "Research: the wait from request to operation",
+   "verdict": "right with a named mend",
+   "counts": "With the finding on trade between regions",
+   "publisher": "Berkeley Lab's report: 61 months, 5.44 years here"
+  },
+  {
+   "slug": "f_gasoline",
+   "page": "Research: gasoline over crude oil",
+   "verdict": "right with a named mend",
+   "counts": "With the finding on trade between regions",
+   "publisher": "EIA (within one cent)"
+  },
+  {
+   "slug": "f_gasshare",
+   "page": "Research: gas's share of power in ten states",
+   "verdict": "right with a named mend",
+   "counts": "With the finding on trade between regions",
+   "publisher": "EIA, 20 shares (equal)"
+  },
+  {
+   "slug": "f_commercial",
+   "page": "Research: commercial electricity sales by state",
+   "verdict": "right",
+   "why": "",
+   "counts": "With the finding on trade between regions",
+   "publisher": "EIA, 12 figures (equal)"
   }
  ],
  "faults": [
@@ -3075,6 +3126,77 @@
    "cause": "`site/data/grid_ask_examples.json` is not compared after a table is built again",
    "mend": "Drop the two or ask again",
    "test": "Each stored figure equals its live value"
+  },
+  {
+   "id": 218,
+   "slug": "f_trade",
+   "rank": 1,
+   "order": 7.8,
+   "title": "The Northwest did not send out the most",
+   "says": "The Northwest sent out 4,419 MW on average, the most",
+   "right": "About 2,770 by its own ties and 2,787 by its neighbors' reports. The Mid-Atlantic is first, 3,727. California as the top importer stands. The 13 regions here add to about 300 MW; EIA's net imports are 1,573",
+   "cause": "`build_queue.py:398-428` takes EIA's total for the region, a sum of its members; about 1,650 MW of ties inside the Northwest do not cancel. The same total is on `/cost-of-power?view=allgrids` (Northwest 4.5 percent, 6.5 by ties) and in the Northwest's net imports on the event pages (Elliott 3,107 out, 1,349 by ties); `/supply` is right",
+   "mend": "Build it from the ties in `eia930_daily_interchange`, the mean of both reports; hold the finding back until then. Its \"taken on\" day is C1003-204",
+   "test": "First and last region equal `site/data/regions/trade`"
+  },
+  {
+   "id": 219,
+   "slug": "f_co2",
+   "rank": 2,
+   "order": 21,
+   "title": "The CO2 does not end in 2022, and is divided by too many MWh",
+   "says": "CO2 data end in 2022; 362 kg a MWh",
+   "right": "Only that table ends. EIA gives 389 for 2022, 356 for 2024 and 359 for 2025; 3.7 percent of the MWh here are of plants whose CO2 is left out",
+   "cause": "`build_queue.py:368-389`",
+   "mend": "`eia_power_co2_state_annual`, held to 2024",
+   "test": "The last year equals that table's; a test in `test_session12603_hostile.py` changes with it"
+  },
+  {
+   "id": 220,
+   "slug": "f_coal",
+   "rank": 2,
+   "order": 22,
+   "title": "A year behind EIA on the finding that leads Research",
+   "says": "2024: world 9,718 million short tons, South Africa 184.3",
+   "right": "9,715 and 183.6 now; 2025 is out: India still second with 1,365, and Turkey takes eighth place from Germany",
+   "cause": "The table was last read on 23 October",
+   "mend": "Read again and build for 2025",
+   "test": "The year is the table's newest"
+  },
+  {
+   "id": 221,
+   "slug": "f_wait",
+   "rank": 2,
+   "order": 23,
+   "title": "The report it cites gives another wait",
+   "says": "5.4 years in 2025",
+   "right": "Right by our rule, on 163 requests: ERCOT 69, PJM 47, the Southeast 19, California 14, SPP 11, the West 3, none from the other three. The report says 61 months and a slight fall, because it counts 128 of SPP's that its own file marks withdrawn or active",
+   "cause": "`build_queue.py:465`; `/queues` has the same figure",
+   "mend": "Both figures and the counts in the source line; \"requests\", not \"plants\"",
+   "test": "The line holds them"
+  },
+  {
+   "id": 222,
+   "slug": "f_gasoline",
+   "rank": 3,
+   "order": 59,
+   "title": "It starts from the lowest year of all",
+   "says": "2.04 dollars a barrel in 1987, 19.33 in 2025",
+   "right": "Both right; 1987 is the lowest of the 39 years and a reader is not told",
+   "cause": "`build_queue.py:493`",
+   "mend": "\"The lowest of the 39 years\"",
+   "test": "An end year that is the series' lowest or highest is named so"
+  },
+  {
+   "id": 223,
+   "slug": "f_gasshare",
+   "rank": 4,
+   "title": "\"The highest share\" can be read as of 2001",
+   "says": "The highest share",
+   "right": "Of 2025; in 2001 Florida was fourth",
+   "cause": "`build_queue.py:536`",
+   "mend": "Put the clause on 2001 last",
+   "test": "Read once"
   }
  ]
 }

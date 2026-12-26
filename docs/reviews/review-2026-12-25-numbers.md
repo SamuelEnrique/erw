@@ -40,7 +40,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **The known faults, about and start pages (`/data/faults`, `/about`, `/start`) should not open as they stand.** The first says that it lists every fault and that fixed ones show in no table; at least seven are missing and three tables were never built again (C1003-209, 210). The other two count tables that no visitor can read, and 59 as public that the license record does not clear (C1003-212, 213).
 
-**So far: 67 read. Right: 2. Right with a named mend: 50. Do not open: 15.**
+**The finding on trade between regions should not open as it stands.** The Northwest did not send out the most power in 2024: 2,770 MW by its ties and not 4,419, and the Mid-Atlantic was first (C1003-218).
+
+**So far: 74 read. Right: 3. Right with a named mend: 55. Do not open: 16.**
 
 ## One line a page
 
@@ -61,6 +63,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/data/faults` | **Do not open** | It says that it lists every fault and that no table shows a wrong figure for those it calls fixed, and neither is so (C1003-209, 210) |
 | `/about` | **Do not open** | Its two counts and its sentence on copies are untrue (C1003-212 to 214). All three are words or a filter |
 | `/start` | **Do not open** | It gives the counts of C1003-212 and 213 and a link that has ended |
+| `Research: net electricity trade of the grid regions` | **Do not open** | Its first sentence names the wrong region (C1003-218) |
 | `/curtailment` | **Right with a named mend** | The California share is said to cover January to November and covers January to October (C1003-1); SPP's western area: a reason that is not true (C1003-2); Texas, "the last 88 days" are 88 of 97 (C1003-3) |
 | `/storage` | **Right with a named mend** | The owners tab is two inventories old, under the words "Operating MW today" (C1003-7); Early batteries: energy called unreported that EIA reports (C1003-8); "The last 24 hours": California's line holds 8 of them (C1003-9) |
 | `/board` | **Right with a named mend** | Texas power on the price board is a day behind, against the board's own week table (C1003-11); The data machine still holds the closed-day gas prices, and could bring them back (C1003-12); World Bank prices stop at September and are not marked old (C1003-13) |
@@ -111,8 +114,14 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `/tour` | **Right with a named mend** | The paused digest (C1003-215) |
 | `/` | **Right with a named mend** | "Strongest flag of the day" is the twelfth, and a record is one new plant (C1003-216) |
 | `/ask` | **Right with a named mend** | Two sample questions meet California's demand (C1003-51) and the hybrids of C1003-57 |
+| `Research: power's CO2 per MWh` | **Right with a named mend** | The CO2 does not end in 2022, and is divided by too many MWh (C1003-219) |
+| `Research: coal consumption by country` | **Right with a named mend** | A year behind EIA on the finding that leads Research (C1003-220) |
+| `Research: the wait from request to operation` | **Right with a named mend** | The report it cites gives another wait (C1003-221) |
+| `Research: gasoline over crude oil` | **Right with a named mend** | It starts from the lowest year of all (C1003-222) |
+| `Research: gas's share of power in ten states` | **Right with a named mend** | Every figure worked again agrees |
 | `Research: U.S. private datacenter construction` | **Right** | Every figure worked again agrees |
 | `Research: sources of U.S. electricity` | **Right** | Every figure worked again agrees |
+| `Research: commercial electricity sales by state` | **Right** | Every figure worked again agrees |
 
 ## For Samuel to rule
 
@@ -134,7 +143,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (60)
+### A main figure or sentence is wrong (61)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -374,6 +383,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/metadata/build_status.py:244` counts a column of `coverage.csv`, not the verdict. Also `/start`, `/data` and `STATUS.md`.
 - Mend: Count the verdict.
 
+**C1003-218. The Northwest did not send out the most** (`Research: net electricity trade of the grid regions`)
+
+- It says: The Northwest sent out 4,419 MW on average, the most
+- Right: About 2,770 by its own ties and 2,787 by its neighbors' reports. The Mid-Atlantic is first, 3,727. California as the top importer stands. The 13 regions here add to about 300 MW; EIA's net imports are 1,573.
+- Cause: `build_queue.py:398-428` takes EIA's total for the region, a sum of its members; about 1,650 MW of ties inside the Northwest do not cancel. The same total is on `/cost-of-power?view=allgrids` (Northwest 4.5 percent, 6.5 by ties) and in the Northwest's net imports on the event pages (Elliott 3,107 out, 1,349 by ties); `/supply` is right.
+- Mend: Build it from the ties in `eia930_daily_interchange`, the mean of both reports; hold the finding back until then. Its "taken on" day is C1003-204.
+
 **C1003-87. California's growth in demand is batteries charging** (`/demand, as metered and with the weather taken out`)
 
 - It says: 2025 against 2019: +4.45 percent as metered, and +4.6 more than the temperature explains, a finding; 2024 and 2026 too
@@ -556,7 +572,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (79)
+### A statement is untrue (82)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -810,6 +826,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: As C1003-51; the page never names batteries.
 - Mend: Say so under the figure, or leave it out.
 
+**C1003-219. The CO2 does not end in 2022, and is divided by too many MWh** (`Research: power's CO2 per MWh`)
+
+- It says: CO2 data end in 2022; 362 kg a MWh
+- Right: Only that table ends. EIA gives 389 for 2022, 356 for 2024 and 359 for 2025; 3.7 percent of the MWh here are of plants whose CO2 is left out.
+- Cause: `build_queue.py:368-389`.
+- Mend: `eia_power_co2_state_annual`, held to 2024.
+
 **C1003-113. "A floor on market revenue" is not a floor** (`/cost-of-power/battery/awards`)
 
 - It says: So this is a floor on market revenue
@@ -817,12 +840,26 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page.tsx:158-159` and `:201`, `RealTime.tsx`; `tests/test_session115_page.py:112` and `:121` ask for the word.
 - Mend: "One part of market revenue; real time can add or take away".
 
+**C1003-220. A year behind EIA on the finding that leads Research** (`Research: coal consumption by country`)
+
+- It says: 2024: world 9,718 million short tons, South Africa 184.3
+- Right: 9,715 and 183.6 now; 2025 is out: India still second with 1,365, and Turkey takes eighth place from Germany.
+- Cause: The table was last read on 23 October.
+- Mend: Read again and build for 2025.
+
 **C1003-117. A visitor's own bill keeps Seattle's 26 days** (`/battery/customer`)
 
 - It says: On your numbers
 - Right: With all six bill and battery numbers typed over, the days stay 26: a Monday to Friday customer reads 12,028 where 21 days give 10,774.
 - Cause: `Calc.tsx:20` and `:40`.
 - Mend: Count the days among the example's numbers.
+
+**C1003-221. The report it cites gives another wait** (`Research: the wait from request to operation`)
+
+- It says: 5.4 years in 2025
+- Right: Right by our rule, on 163 requests: ERCOT 69, PJM 47, the Southeast 19, California 14, SPP 11, the West 3, none from the other three. The report says 61 months and a slight fall, because it counts 128 of SPP's that its own file marks withdrawn or active.
+- Cause: `build_queue.py:465`; `/queues` has the same figure.
+- Mend: Both figures and the counts in the source line; "requests", not "plants".
 
 **C1003-118. The footer says every number is read from the ERW's tables** (`/battery/customer`)
 
@@ -1111,7 +1148,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (50)
+### A date, a label or a small sum is wrong (51)
 
 **C1003-150. The page sends the browser how many rows the held lists have** (`/map`)
 
@@ -1463,7 +1500,14 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `eia_world_oil_monthly` was read before the revision.
 - Mend: Read again; name the parts.
 
-### True, and unclear (28)
+**C1003-222. It starts from the lowest year of all** (`Research: gasoline over crude oil`)
+
+- It says: 2.04 dollars a barrel in 1987, 19.33 in 2025
+- Right: Both right; 1987 is the lowest of the 39 years and a reader is not told.
+- Cause: `build_queue.py:493`.
+- Mend: "The lowest of the 39 years".
+
+### True, and unclear (29)
 
 **C1003-5. Texas zones: day-ahead and real-time prices in one table, unmarked** (`/curtailment`)
 
@@ -1660,3 +1704,10 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: About 1,941 trillion Btu are in both rows of the country; the retired are of January 2025 to November 2026.
 - Cause: `page.tsx`.
 - Mend: One clause each.
+
+**C1003-223. "The highest share" can be read as of 2001** (`Research: gas's share of power in ten states`)
+
+- It says: The highest share
+- Right: Of 2025; in 2001 Florida was fourth.
+- Cause: `build_queue.py:536`.
+- Mend: Put the clause on 2001 last.

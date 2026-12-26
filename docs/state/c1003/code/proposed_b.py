@@ -1,6 +1,6 @@
 """Chain 1003, slug proposed_b: findings 9 to 16 of docs/reviews/review-2026-12-22-findings.md worked again from the
 warehouse tables. Own code; nothing of docs/state/c980 is imported, its figures.json is read only to compare.
-Run: python proposed_b.py energy | venezuela | newpower | texas | bill | rigs | netoil | britain   (or all)
+Run: python proposed_b.py energy | venezuela | newpower | texas | bill | rigs | netoil | britain | clauses   (or all)
 """
 import json, os, sys
 os.environ.setdefault("POLARS_MAX_THREADS", "2")
@@ -116,7 +116,6 @@ def cpi():
 
 
 def bill():
-    s = series("eia_retail_sales_monthly", ["eia:sales:US:RES", "eia:customers:US:RES"]) if False else None
     d = scan("eia_retail_sales_monthly").filter(pl.col("entity").str.contains("US:RES")).select("entity", "variable", "unit", "ts_utc", "value").collect()
     p = scan("eia_retail_electricity_prices").filter(pl.col("entity").str.contains("US:RES")).select("entity", "variable", "unit", "ts_utc", "value").collect()
     print(d.group_by("entity", "variable", "unit").agg(pl.len(), pl.col("ts_utc").min().alias("a"), pl.col("ts_utc").max().alias("b")), p.group_by("entity", "variable", "unit").agg(pl.len(), pl.col("ts_utc").min().alias("a"), pl.col("ts_utc").max().alias("b")))
@@ -180,6 +179,32 @@ def britain():
         f = [x for x in fuels if key in x.lower() and "total" not in x.lower()]; print(nm, f); compare(nm, sh(f[0]), F["britain"][nm], 1); print({b: round(v, 2) for b, v in sh(f[0]).items() if b in ("1998", "2006", "2012", "2025")})
 
 
+def clauses():
+    """What the notes say beside the headline, and what they leave out."""
+    # 9: the same years with hydro, wind, sun and geothermal power counted at the heat a fossil plant would need
+    s = series("eia_primary_energy_monthly", ["eia:" + x for x in ("TETCBUS", "WYTCBUS", "SOTCBUS", "HVTCBUS", "GETCBUS")])
+    g = lambda e, a: sum(v for k, v in s["eia:" + e].items() if k[:4] == a) / 1000
+    for a, rates in (("2000", (10201,)), ("2025", (8500, 8700, 8900))):  # EIA's fossil heat rate, Btu a kWh; 2025 as a range
+        ren = sum(g(e, a) for e in ("WYTCBUS", "SOTCBUS", "HVTCBUS")); print("energy", a, "as published", round(g("TETCBUS", a), 2), "with fossil heat rate (geothermal left as is)", [round(g("TETCBUS", a) + ren * (r / 3412 - 1), 1) for r in rates])
+    # 11: energy by kind at usual capacity factors, batteries left out
+    d = scan("eia860m_operating_generators").filter(pl.col("status_date").str.starts_with("2026")).select("technology", "technology_group", "capacity_mw").collect().with_columns(pl.col("capacity_mw").cast(pl.Float64))
+    w = {k: v for k, v in d.group_by("technology_group").agg(pl.col("capacity_mw").sum()).iter_rows()}; cc = d.filter(pl.col("technology") == "Natural Gas Fired Combined Cycle")["capacity_mw"].sum(); ot = w["natural_gas"] - cc
+    for name, sun, wind, c1, c2 in (("usual", .235, .34, .58, .14), ("all gas at 60 percent", .235, .34, .60, .60)):
+        r = w["solar"] * sun + w["wind"] * wind; print("solar and wind share of the energy,", name, round(100 * r / (r + cc * c1 + ot * c2), 1))
+    # 15: how much of the balance is gas liquids (propane, ethane, butane), monthly figures of EIA
+    e = ["eia_petroleum_snd:" + x for x in ("MTTEXUS2", "MTTIMUS2", "MNGEXUS2", "MNGIMUS2", "MCREXUS2", "MCRIMUS2", "M_EPLLEA_EEX_NUS-Z00_2")]; q = series("eia_petroleum_snd_monthly", e); print({x: len(q[x]) for x in e})
+    import calendar
+    def mean(x, y, upto=12):
+        t = [(v, calendar.monthrange(int(k[:4]), int(k[5:7]))[1]) for k, v in q["eia_petroleum_snd:" + x].items() if k[:4] == y and int(k[5:7]) <= upto]; return sum(v * n for v, n in t) / sum(n for _, n in t) / 1000
+    for y in ("2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"):
+        t = mean("MTTIMUS2", y) - mean("MTTEXUS2", y); h = mean("MNGIMUS2", y) - mean("MNGEXUS2", y); print("net bought", y, "all", round(t, 2), "gas liquids", round(h, 2), "without gas liquids", round(t - h, 2), "(2026: January to July)" if y == "2026" else "")
+    # 14: this year so far
+    m = {ts[:10]: float(v) for ts, v in scan("eia_crude_production_state_monthly").filter((pl.col("variable") == "field_production_per_day") & (pl.col("entity") == "eia_crude_production:NUS:MCRFPUS")).select("ts_utc", "value").collect().iter_rows()}
+    print("crude 2026, months held", {k[:7]: v for k, v in m.items() if k >= "2026"})
+    # 16: what Britain bought from abroad
+    print("interconnector table", scan("desnz_uk_interconnector_flows_annual").select("entity", "variable", "unit", "node").unique().collect().rows()[:24])
+
+
 if __name__ == "__main__":
-    for w in (["energy", "venezuela", "newpower", "texas", "bill", "rigs", "netoil", "britain"] if sys.argv[1:] in ([], ["all"]) else sys.argv[1:]):
+    for w in (["energy", "venezuela", "newpower", "texas", "bill", "rigs", "netoil", "britain", "clauses"] if sys.argv[1:] in ([], ["all"]) else sys.argv[1:]):
         print("=====", w); globals()[w]()

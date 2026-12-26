@@ -90,4 +90,11 @@ Proposed (`docs/reviews/review-2026-12-22-findings.md`): 1 to 16
 | `/tour` | right with a named mend | none | With `/about`; its typed figures agree. The words "this week's" were not worked | none of its own |
 | `/` | right with a named mend | C1003-216 | With `/about`; the live prices of ERCOT and SPP were not worked | With `/about` |
 | `/ask` | right with a named mend | none | The one stored answer, 34.18, agrees. No model was called, so no answer to a visitor's own question was tried | none asked |
+| `Research: net electricity trade of the grid regions` | do not open | C1003-218 | On the last seven findings all 231 figures agree with their tables; the faults are in what the tables hold | EIA: five regions' totals (equal) |
+| `Research: power's CO2 per MWh` | right with a named mend | C1003-219 | With the finding on trade between regions | EIA, 22 years (equal for the table used; its own rate for 2022 is 389 kg, 362 here) |
+| `Research: coal consumption by country` | right with a named mend | C1003-220 | With the finding on trade between regions | EIA: seven countries equal; the world and South Africa apart |
+| `Research: the wait from request to operation` | right with a named mend | C1003-221 | With the finding on trade between regions | Berkeley Lab's report: 61 months, 5.44 years here |
+| `Research: gasoline over crude oil` | right with a named mend | C1003-222 | With the finding on trade between regions | EIA (within one cent) |
+| `Research: gas's share of power in ten states` | right with a named mend | C1003-223 | With the finding on trade between regions | EIA, 20 shares (equal) |
+| `Research: commercial electricity sales by state` | right | none | With the finding on trade between regions | EIA, 12 figures (equal) |
 <!-- results end -->

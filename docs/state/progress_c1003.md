@@ -80,3 +80,8 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 23:55 Storm and cold events: COVID **do not open** as it stands, the list and the other four right with a named mend; Research's first seven findings: two right, five with a named mend. Eleven rows (C1003-198 to 208).
 - 23:56 Research's last seven findings: first read done, with their second helper. The two groups of cards and proposed findings 1 to 16 are on their first read.
 - 23:58 `/data/faults`, `/about`, `/start`: **do not open** as they stand; home, tour and ask: right with a named mend. Nine rows (C1003-209 to 217).
+- 23:59 The rest of `/research` (charts of the day and their archive), the thesis report, `/digest`, `/roundup` and `/data`: added to the queue, first read begun. It is the last first read.
+- 23:59 A slip of this chain's: commit f2d0647476 was pushed at 23:58 UTC a few seconds after it was made, before its own held check had ended (two pushes overlapped). Its check runs after the push and its result goes in the next line; the new code files in it were searched by eye for figures and held none. From here one push at a time, and only the commit that was checked.
+- 00:01 The held check of f2d0647476 ended with nothing new.
+- 00:07 Research's 13 cards: first reads done, with their second helpers.
+- 00:08 Research's last seven findings: trade between regions **do not open** as it stands, commercial sales right, five right with a named mend. Six rows (C1003-218 to 223).

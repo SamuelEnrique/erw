@@ -113,6 +113,10 @@ def peak():
         sec = zz.filter(pl.col("hr") != 0).group_by("day").agg(pl.col("value").max().alias("second"))
         z = z.join(sec, on="day").with_columns((pl.col("value") - pl.col("second")).alias("lead"))
         if g == "caiso":
+            q = d.with_columns((pl.col("loc").dt.replace_time_zone(None) - pl.duration(hours=12)).alias("s")).with_columns(pl.col("s").dt.date().alias("sd"), pl.col("s").dt.hour().alias("sh"))
+            q = q.group_by(["sd", "sh"]).agg(pl.col("value").mean()).sort(["value", "sh"], descending=[True, False]).group_by("sd", maintain_order=True).first()
+            for (y,), x in sorted(q.with_columns(pl.col("sd").dt.year().alias("y")).group_by(["y"])):
+                print("   a day from noon to noon", y, "median dearest hour", (float(np.median(x["sh"].to_numpy())) + 12) % 24)
             print("   hour-0 days by month", z.with_columns(pl.col("day").str.slice(0, 7).alias("m")).group_by("m").len().sort("m").rows())
             print("   lead of hour 0 over the next hour: median", z["lead"].median(), " days led by under 5 dollars", z.filter(pl.col("lead") < 5).height, "of", z.height)
     tally()
@@ -131,7 +135,7 @@ def below():
         yh = h.with_columns(pl.col("day").str.slice(0, 4).alias("y"))
         yd = d.with_columns(pl.col("day").str.slice(0, 4).alias("y"))
         for (y,), q in sorted(yh.group_by(["y"])):
-            neg, n = q.filter(pl.col("value") < 0).height, q.height
+            neg, n = q.filter(pl.col("value").round(6) < 0).height, q.height   # a mean of exactly zero is not below zero
             iv = yd.filter((pl.col("y") == y) & (pl.col("value") < 0)).height
             i = int(y) - 2019
             same("negative_prices_west", (key, y), neg, ser[words]["values"][i])
@@ -141,7 +145,7 @@ def below():
                     same("negative_prices_west", (key, y, "share"), 100 * neg / n, N[f"{key}_{tag}_share"])
                     same("negative_prices_west", (key, y, "intervals"), iv, N[f"{key}_{tag}_intervals"])
             print(f"   {y}: {neg} of {n} hours ({100 * neg / n:.2f}%), {iv} intervals, zero exactly {q.filter(pl.col('value') == 0).height}, days held {q['day'].n_unique()}")
-        w = yh.filter(pl.col("value") < 0).with_columns(pl.col("day").str.slice(5).alias("md")).filter(pl.col("md") <= last[5:])
+        w = yh.filter(pl.col("value").round(6) < 0).with_columns(pl.col("day").str.slice(5).alias("md")).filter(pl.col("md") <= last[5:])
         print("   1 January to", last[5:], w.group_by("y").len().sort("y").rows())
     tally()
 
@@ -220,6 +224,11 @@ def flows():
         same("who_rescues_whom", ("bar", k, "event"), m.event[k], C["chart"]["series"][1]["values"][i])
     print(t[(t.flip != "same") | (t.flip_cal != t.flip) | (t.flip_own != t.flip)].round(0).to_string())
     print("with the same calendar days:", t.flip_cal.value_counts().to_dict(), "| on the authority's own report:", t.flip_own.value_counts().to_dict())
+    # did the sign already differ between the two baseline years, and what was it in January 2021, before the storm?
+    y0, y1, jan = net_of(d, base[18:], "mean").mean(), net_of(d, base[:18], "mean").mean(), net_of(d, span("2021-01-10", 22), "mean").mean()
+    k = pd.DataFrame({"feb 2019": y0, "feb 2020": y1, "10-31 jan 2021": jan, "window": w.mean()}).loc[m.index]
+    k["storm against both years"] = (k["feb 2019"] * k["feb 2020"] > 0) & (k["feb 2020"] * k.window < 0)
+    print(k.round(0).to_string())
     # the days of the widest fall and of the largest new exporter, pair by pair
     for k in ("azps", "pace", "swpp", "erco"):
         for nm, days in (("base19", base[18:]), ("base20", base[:18]), ("event", win)):
@@ -231,6 +240,98 @@ def flows():
     # the storm's own days, 14 to 19 February, against the window
     s = net_of(d, span("2021-02-14", 6), "mean").mean()
     print("14 to 19 February only:", {k: round(s[k]) for k in m.index})
+    tally()
+
+# ------------------------------------------------------------ a battery's day
+def swing():
+    f = TMP + "sw.parquet"
+    if not os.path.exists(f):
+        scan("node_basis_daily").filter(pl.col("variable") == "dam_spread_4h").select("ts_utc", "value", "node", "x_class").collect(engine="streaming").write_parquet(f)
+    d = pl.read_parquet(f).select("ts_utc", "value", "node", "x_class").to_pandas()
+    d["value"], d["day"] = pd.to_numeric(d.value), d.ts_utc.str[:10]
+    w = d[(d.day >= "2025-10-01") & (d.day <= "2026-09-30")]
+    C = card("siting_battery_swing")
+    N = C["numbers"]
+    s = w[w.x_class == "storage"]
+    g = s.groupby("node").value.agg(["mean", "median", "count", lambda x: x.quantile(.1), lambda x: x.quantile(.9)])
+    g.columns = ["mean", "median", "n", "p10", "p90"]
+    print("storage nodes", len(g), "days the table holds", w.day.nunique(), "doubled node-days", s.duplicated(["node", "day"]).sum(), "missing days", sorted(set(span("2025-10-01", 365)) - set(w.day))[:2], sorted(set(span("2025-10-01", 365)) - set(w.day))[-2:])
+    k = g[g.n >= 0.9 * w.groupby("node").day.nunique().max()].sort_values("mean")
+    n = "siting_battery_swing"
+    same(n, "nodes", len(k), N["nodes"])
+    for a, b in (("narrowest", k["mean"].iloc[0]), ("widest", k["mean"].iloc[-1]), ("median", k["mean"].median()), ("widest_p10", k.p10.iloc[-1]), ("widest_p90", k.p90.iloc[-1])):
+        same(n, a, float(b), N[a], 1e-4)
+    for i, x in enumerate(C["chart"]["x"]):
+        same(n, ("bar", x), int(((k["mean"] >= int(x)) & (k["mean"] < int(x) + 10)).sum()), C["chart"]["series"][0]["values"][i])
+    print(k.iloc[[0, -8, -7, -6, -5, -4, -3, -2, -1]].round(2).to_string())
+    print("nodes with the same mean to 4 places as another", k["mean"].round(4).duplicated(keep=False).sum(), "| mean above its own 90th percentile at", (k["mean"] > k.p90).sum(), "nodes")
+    top = s[s.node == N["widest_node"]].sort_values("value", ascending=False)
+    print("widest node's dearest days", top.head(12)[["day", "value"]].round(1).values.tolist(), "| mean without the 5 widest", round(top.value.iloc[5:].mean(), 2), "| rank by the middle day", int((k["median"] > k["median"][N["widest_node"]]).sum()) + 1, "of", len(k), "| widest middle day", k["median"].idxmax(), round(k["median"].max(), 2))
+    one = s[s.day != "2026-01-26"].groupby("node").value.mean().reindex(k.index).sort_values(ascending=False)
+    print("without 26 January 2026 alone:", N["widest_node"], round(one[N["widest_node"]], 2), "rank", one.index.get_loc(N["widest_node"]) + 1, "| widest then", one.index[0], round(one.iloc[0], 2))
+    # one storm's share of every node's mean
+    st = s[~s.day.between("2026-01-23", "2026-02-02")].groupby("node").value.mean().reindex(k.index)
+    print("without 23 January to 2 February: median", round(st.median(), 2), "widest", st.idxmax(), round(st.max(), 2), "narrowest", st.idxmin(), round(st.min(), 2))
+    out = pd.read_csv(ROOT + "site/public/findings/siting_battery_swing.csv", comment="#").set_index("node")
+    j = out.join(k)
+    print("file rows", len(out), "largest gap of mean, 10th, 90th:", (j["mean"] - j.swing_mean_usd_mwh).abs().max(), (j.p10 - j.swing_p10_usd_mwh).abs().max(), (j.p90 - j.swing_p90_usd_mwh).abs().max())
+    tally()
+
+# ------------------------------------------------------------ a gigawatt, flat and flexible
+def siting():
+    f = TMP + "da.parquet"
+    if not os.path.exists(f):
+        c = ["ts_utc", "value", "node"]
+        w = (pl.col("market") == "ercot_dam") & (pl.col("ts_utc") >= "2024-12-01") & (pl.col("ts_utc") < "2026-12-02")
+        pl.concat([scan(t).filter(w).select(c).with_columns(tab=pl.lit(t)).collect(engine="streaming") for t in ("ercot_zone_prices_history", "ercot_all_hub_prices_history")]).write_parquet(f)
+    d = pl.read_parquet(f).to_pandas()
+    d["value"], d["t"] = pd.to_numeric(d.value), pd.to_datetime(d.ts_utc, utc=True)
+    d["loc"] = d.t.dt.tz_convert("Etc/GMT+6")   # the site keeps hours in Central standard time
+    d["mon"] = d["loc"].dt.strftime("%Y-%m")
+    print("doubled hours", d.duplicated(["node", "t"]).sum())
+    tx = scan("texas_transmission_matrix").filter(pl.col("quantity") == "postage_stamp_rate").select("year", "matrix", "status", "amount", "docket").collect().to_pandas()
+    print(tx.to_string())
+    rate = float(tx[(tx.year == "2026") & (tx.matrix == "A")].amount.iloc[0])
+    G, F = card("siting_gigawatt"), card("siting_flexible")
+    w = d[(d.mon >= "2025-12") & (d.mon <= "2026-11")]
+    r = {}
+    for n, q in w.groupby("node"):
+        if n.startswith("HB_"):   # the site holds a hub's November 2026 as not whole (7 and 8 November are empty), so its twelve months are another twelve
+            q = d[(d.node == n) & (d.mon >= "2025-11") & (d.mon <= "2026-10")]
+            alt = w[(w.node == n)]
+            print("  ", n, "on December to November, as the card says:", len(alt), "hours, flat", round(alt.value.mean() + rate * 1000 / 8760, 2), "flexible", round(alt[alt.value < 1000].value.mean(), 2))
+        flat = q.value.mean() + rate * 1000 / 8760
+        on = q[q.value < 1000]
+        r[n] = dict(hours=len(q), energy=q.value.mean(), flat=flat, flex=on.value.mean(), lost=len(q) - len(on), days=sorted({str(x.date()) for x in q[q.value >= 1000]["loc"]}), top=q.value.max(),
+                    no_storm=q[~q["loc"].dt.strftime("%Y-%m-%d").between("2026-01-23", "2026-02-02")].value.mean())
+    t = pd.DataFrame(r).T
+    t["saved"] = t.flat - t.flex
+    print(t.sort_values("saved").to_string())
+    N = G["numbers"]
+    e, x = G["chart"]["series"][0]["values"], G["chart"]["series"][1]["values"]
+    for i, z in enumerate(G["chart"]["x"]):
+        same("siting_gigawatt", (z, "energy"), t.energy[z], e[i])
+        same("siting_gigawatt", (z, "wires"), rate * 1000 / 8760, x[i])
+    z = t[t.index.str.startswith("LZ_")].flat.sort_values()
+    print("cheapest and dearest zone", z.index[0], z.index[-1], "order as the card's", list(z.index) == G["chart"]["x"])
+    same("siting_gigawatt", "least", z.iloc[0], N["least_allin"])
+    same("siting_gigawatt", "most", z.iloc[-1], N["most_allin"])
+    same("siting_gigawatt", "year, least", z.iloc[0] * 7884000, N["least_year_usd"])
+    same("siting_gigawatt", "year, most", z.iloc[-1] * 7884000, N["most_year_usd"])
+    for i, z in enumerate(F["chart"]["x"]):
+        same("siting_flexible", (z, "flat"), t.flat[z], F["chart"]["series"][0]["values"][i])
+        same("siting_flexible", (z, "flexible"), t.flex[z], F["chart"]["series"][1]["values"][i])
+    M = F["numbers"]
+    for k, v in (("saved_least", t.saved.min()), ("saved_most", t.saved.max()), ("lost_fewest", t.lost.min()), ("lost_most", t.lost.max()), ("hub_flat", t.flat["HB_HUBAVG"]), ("hub_flex", t.flex["HB_HUBAVG"])):
+        same("siting_flexible", k, float(v), M[k])
+    print("the year before, zones' energy by calendar twelve months:", d[(d.mon >= "2024-12") & (d.mon <= "2025-11")].groupby("node").value.mean().round(2).to_dict())
+    q = scan("interconnection_durations").select("grid", "months_to_operation", "operation_year", "request_year", "fuel", "capacity_mw", "queue_id", "status", "operation_date").collect().to_pandas()
+    q["m"], q["y"] = pd.to_numeric(q.months_to_operation), pd.to_numeric(q.operation_year)
+    z = q[(q.y >= 2023) & (q.y <= 2025)]
+    print("months to operation, online 2023 to 2025", z.groupby("grid").m.agg(["median", "count"]).to_string(), "doubled requests", z.duplicated(["grid", "queue_id"]).sum())
+    same("siting_gigawatt", "ERCOT months", z[z.grid.str.lower() == "ercot"].m.median(), N["connect_least"])
+    same("siting_gigawatt", "CAISO months", z[z.grid.str.lower() == "caiso"].m.median(), N["connect_most"])
+    print("one row a request:", z.drop_duplicates(["grid", "queue_id"]).groupby("grid").m.median().to_dict())
     tally()
 
 
