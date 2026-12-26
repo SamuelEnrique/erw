@@ -63,6 +63,7 @@ CONFIG_COLS = ["run", "connector", "args", "minutes", "host", "tables", "keep", 
 STATUS_COLS = ["table", "connector", "answered_at", "asked_at", "outcome", "newest_before", "newest_after", "rows_before",
                "rows_after", "seconds", "detail"]
 SKIP = 75
+NOT_LIVE = "no live-set table matches; nothing loaded"   # load.py's last word, exit 1, when --only names no table of the live set
 THINNEST = {"period": 0.98, "ask": 0.90}
 RESPACE = {"hourly": 3, "daily": 3, "weekly": 3, "monthly": 4, "quarterly": 7, "semiannual": 14, "annual": 14, "irregular": 28}
 DISK_FLOOR_GB = 6.0   # below this no new pull starts: raw files are kept, and the machine shares its drive
@@ -494,6 +495,11 @@ class Refresh:
             out = os.path.join(self.stage, f"stores_{step.replace(' ', '_')}.out")
             with open(out, "w", encoding="utf-8") as f:
                 rc = self.run([sys.executable, os.path.join(self.root, cmd[0])] + cmd[1:], cwd=self.root, stdout=f, stderr=subprocess.STDOUT).returncode
+            if rc != 0 and step == "live set":
+                with open(out, encoding="utf-8", errors="replace") as f:
+                    if f.read().rstrip().endswith(NOT_LIVE):   # most public tables stay in Redivis: nothing to load is no fault
+                        self.log(f"live set: none of the {len(tables)} tables is in it")
+                        continue
             self.log(f"{step} of {len(tables)} tables exit={rc} ({os.path.relpath(out, self.root).replace(os.sep, '/')})")
             if rc != 0:
                 ok = False
