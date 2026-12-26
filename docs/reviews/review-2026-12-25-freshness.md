@@ -11,7 +11,7 @@ The tables behind the labs test's five questions are among them: state gas produ
 | Level, though the publisher itself is late | 22 |
 | Level with their inputs, which are behind | 13 |
 | Level | 302 |
-| Stopped by a rule we keep (ERCOT's list, a robots file, a license) | 27 |
+| Not asked that day: a rule we keep, or a server that was down | 27 |
 | Could not tell | 9 |
 
 Another 50 tables are held for a license and were not judged. Six helpers read the publishers' own pages and files, terms and robots files first.
