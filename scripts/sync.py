@@ -180,6 +180,45 @@ def classify(local, cloud, by_retrieval=False):
     return "diverged"
 
 
+def local_retrieval(path):
+    """The newest retrieved_at of a local CSV's rows, or None when it has no such column."""
+    import csv
+    with open(path, encoding="utf-8", newline="") as f:
+        reader = csv.reader(ln for ln in f if not ln.startswith("#"))
+        head = next(reader, [])
+        if "retrieved_at" not in head:
+            return None
+        k = head.index("retrieved_at")
+        return max((norm_ts(r[k]) or "" for r in reader if len(r) > k), default="") or None
+
+
+def mended_elsewhere(names, cloud_at, log):
+    """Of the tables that read as ahead or diverged, those whose published copy was retrieved later than every row here:
+    [(table, retrieved here, retrieved there)]. Session 30104, row C1003-12: a mend can take rows away. The daily run of
+    25 December 2026 dropped 18 prices of closed exchange days from eia_fuel_spot_prices, and this machine's longer copy of
+    the day before read as ahead, never to be replaced, with the advice to upload it, which would have undone the mend."""
+    out = []
+    for t in names:
+        here, there = local_retrieval(os.path.join(OUT, t + ".csv")), cloud_at.get(t)
+        if here and there and there[:19] > here[:19]:
+            out.append((t, here, there))
+    return out
+
+
+def set_aside(names, folder, log):
+    """A second name for each local copy before it is replaced, so that no row held here alone is lost."""
+    import shutil
+    stamp = time.strftime("%Y%m%dT%H%M%SZ", time.gmtime())
+    os.makedirs(folder, exist_ok=True)
+    for t in names:
+        src, dst = os.path.join(OUT, t + ".csv"), os.path.join(folder, f"{t}_{stamp}.csv")
+        try:
+            os.link(src, dst)
+        except OSError:
+            shutil.copy2(src, dst)
+        log(f"  the copy held here is kept as {os.path.relpath(dst, ROOT).replace(os.sep, '/')}")
+
+
 def open_read(acct, dataset):
     """A dataset's draft when one is open, else its last released version. Read only: never creates a draft."""
     d = acct.dataset(dataset, version="next")
@@ -227,6 +266,24 @@ def cloud_state(names, lic, cols, log):
             out[name] = (int(meta["numRows"]), newest)
         except Exception as exc:
             log(f"  could not read {name} on Redivis ({dataset}): {type(exc).__name__}: {str(exc)[:160]}")
+    return out
+
+
+def cloud_retrieval(names, lic, log):
+    """{table: the newest retrieved_at of its published rows}, from Redivis's statistics; a table unread is left out."""
+    sys.path.insert(0, os.path.join(ROOT, "warehouse", "redivis"))
+    import warnings
+    import upload as up
+    warnings.filterwarnings("ignore")
+    acct, opened, out = up.account(), {}, {}
+    for name in names:
+        dataset = up.dataset_for(lic.get(name, ""))
+        try:
+            if dataset not in opened:
+                opened[dataset] = open_read(acct, dataset)
+            out[name] = stat_newest(opened[dataset].table(name).variable("retrieved_at").get_statistics())
+        except Exception as exc:
+            log(f"  could not read {name}'s retrieval on Redivis: {type(exc).__name__}: {str(exc)[:160]}")
     return out
 
 
@@ -319,7 +376,7 @@ def restore(names, lic, log):
     return out
 
 
-def main(argv=None, cloud_reader=None, restorer=None):
+def main(argv=None, cloud_reader=None, restorer=None, retrieval_reader=None):
     ap = argparse.ArgumentParser(description="ERW sync: pull main, compare every table with Redivis, restore (session 59, 72)")
     ap.add_argument("--check", action="store_true", help="report only")
     ap.add_argument("--tables", help="only tables matching this regex")
@@ -327,6 +384,7 @@ def main(argv=None, cloud_reader=None, restorer=None):
     ap.add_argument("--no-git", action="store_true")
     a = ap.parse_args(argv)
     log = lambda m: print(m, flush=True)  # noqa: E731
+    retrieval_reader = retrieval_reader or ((lambda *_: {}) if cloud_reader else cloud_retrieval)
     cloud_reader, restorer = cloud_reader or cloud_state, restorer or restore
     if not a.no_git:
         log("git: " + pull())
@@ -352,6 +410,13 @@ def main(argv=None, cloud_reader=None, restorer=None):
             groups["not on Redivis"].append(t)
             continue
         groups[classify(local.get(t), cloud[t], by_retrieval=cols.get(t) == "retrieved_at")].append(t)
+    ask = [t for k in ("ahead", "diverged") for t in groups[k] if cols.get(t) != "retrieved_at"]
+    mended = mended_elsewhere(ask, retrieval_reader(ask, lic, log), log) if ask else []
+    for t, here, there in mended:
+        k = "ahead" if t in groups["ahead"] else "diverged"
+        groups[k].remove(t)
+        groups["behind"].append(t)
+        log(f"  {t}: more or other rows here, but retrieved {here} against {there} there: the later retrieval decides")
     log(f"tables in coverage: {len(cov)}; " + "; ".join(f"{k}: {len(v)}" for k, v in groups.items()) + f"; unread: {len(unread)}")
     fmt = lambda x: "none" if x is None else f"{x[0]:,} rows to {x[1] or 'no timestamp'}"  # noqa: E731
     for k in ("behind", "diverged"):
@@ -364,6 +429,8 @@ def main(argv=None, cloud_reader=None, restorer=None):
     todo = groups["missing"] + groups["behind"] + (groups["diverged"] if a.refresh else [])
     if a.check or not todo:
         return 1 if unread else 0
+    if mended:
+        set_aside([t for t, *_ in mended], os.path.join(ROOT, "runs", "sync_aside"), log)
     log(f"restoring {len(todo)} tables (the archive first, Redivis last: session 305)")
     got = restorer(todo, lic, log)
     failed = [t for t, (_, e, *_) in got.items() if e]
