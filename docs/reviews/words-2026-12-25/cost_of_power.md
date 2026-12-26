@@ -143,7 +143,7 @@ A visitor asks: What would a datacenter pay for its electricity, and where would
 | 24.135 | the table of A and B | Present value of the cost, at the hurdle rate | The cost of all years, as one sum paid today | |
 | 24.136 | the table of A and B | Fixed price with the same present value | One fixed price that would cost the same, USD per MWh | |
 | 24.137 | the table of A and B, last row | Levelized power per GPU-hour, over the years counted | Electricity for one AI chip, each hour, averaged over all years | |
-| 24.138 | the sixth of the page's six parts | What matters most | Which setting moves the cost most | |
+| 24.138 | the sixth of the page's six parts | What matters most | Which setting moves the result most | |
 | 24.139 | the heads of the chart's table | Per GPU-hour, lowered; Per GPU-hour, raised | Cost of one chip's hour: after one step down; after one step up | |
 | 24.140 | at the foot, after 'The default case hour by hour' | CSV; Stata do-file; Python mirror | Download the example hour by hour (CSV); the same sums in Stata; in Python | |
 | 24.141 | Message: the answer in one sentence, under the three figures | over the last twelve months; per MWh less than a flat load | On average USD {price} a megawatt-hour, or {cents} cents an hour for each AI chip, its share of the server and of the cooling included. No contract is counted: every hour is bought at that hour's {real-time} price in {place}. | |
@@ -235,10 +235,10 @@ A visitor asks: What would a datacenter pay for its electricity, and where would
 - The word 'scenario' stands in three answers before the page has said what A and B are. Leave it out of them while A and B are the same.
 - 'How soon?' is renamed because the part never says how soon. If a wait is ever measured, the old question can come back.
 - 'A bad month' prints its count ({n} of {of}), as Samuel asked on 4 December 2026. The battery page says 'about one in ten' of the same kind of figure.
-- Rows that move nothing (Years counted, Return the owners ask for) stand under 'Which setting moves the cost most' with USD 0.0000. Better left out, with one line: 'Not drawn, because they change nothing here: {list}.'
+- Rows that move nothing (Years counted, Return the owners ask for) stand under 'Which setting moves the result most' with USD 0.0000. Better left out, with one line: 'Not drawn, because they change nothing here: {list}.'
 - The menu name 'Datacenters' is Samuel's and is kept. Beside 'Datacenter tracker' a stranger cannot tell which one holds the list; 'Datacenter costs' would.
 - The three tabs above the title are written in battery.json, as are the scenario block (Copy A to B, Reset, Where A and B differ), the choices of 'Prices of' and the chart's own words. The first tab follows this title: 'What a datacenter would pay'.
-- The view 'Every place in one table' (?view=allgrids) is not in the list of pages, so nobody has written its words. It also has three open rows of the numbers check that only code or a new build can mend (C1003-57, 63 and 64). A stranger said on 22 December: no, he would not send it, for he never saw a price.
+- The view 'Every place in one table' (?view=allgrids) has words of its own now: cost_of_power_allgrids.json. Its name and this page's should not be read as the same thing.
 - The film on /demos/datacenter was recorded on 30 November 2026 and shows today's words; the same holds for the battery film. The tour quotes three headings of this page (site/lib/tour.ts:38).
 - On a phone the box stands above the answer. The answer first would do more for this page than any word.
 - Left alone, because no visitor sees them: the two CSV links for signed-in staff, and the parts no longer drawn (LoadForm, LoadWaits, RulesInMotion, LoadCharts, the three cards of LoadHeadline).
@@ -250,6 +250,6 @@ A visitor asks: What would a datacenter pay for its electricity, and where would
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It is a calculator for a datacenter's power bill: you set the size and the region, and it tells you what the last year of power would have cost at market prices, so you can hold one region against another.
-- The graduate student, who would click: It works out what the raw power for a big computing site would have cost over the past year in Texas, California or the plains states, and lets you change the place, the size and the running hours to see what that does to the total.
-- The grid engineer, who would click: It takes a datacenter's load and prices it hour by hour at past market prices in Texas, California or the central plains, so you can compare places, ways of running and contracts on the energy part of the bill.
+- The venture partner, who would click: It estimates the yearly power bill a big datacenter would have run up by simply buying at the going market rate, and lets you change the place, the size and how it buys or runs to see what moves that bill.
+- The graduate student, who would click: You make up a datacenter, say where in Texas, California or the plains it stands, and the page tells you roughly what a year of its electricity would have cost if it had bought it straight from the market.
+- The grid engineer, who would click: It works out from past market prices, hour by hour, what a datacenter of a given size would have paid if it had bought all its electricity on the wholesale market in Texas, California or the central plains, and lets you compare places and ways of running.

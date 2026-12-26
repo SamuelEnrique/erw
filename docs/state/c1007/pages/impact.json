@@ -12,7 +12,8 @@
  ],
  "data": [
   "site/data/forecast/property_rules.json",
-  "site/data/forecast/datacenter_announced.json"
+  "site/data/forecast/datacenter_announced.json",
+  "site/data/forecast/datacenter_rules.json"
  ],
  "question": "How many jobs and how much tax would a power plant or a datacenter bring to my state?",
  "menu": {
@@ -22,38 +23,38 @@
  "title": {
   "today": "Local impact",
   "at": "site/app/impact/page.tsx:43",
-  "new": "Jobs and taxes from a power plant or datacenter"
+  "new": "Jobs and taxes from a datacenter or power plant"
  },
  "line": {
   "today": "Jobs, earnings and state and local taxes of a wind, solar (photovoltaic or concentrating), gas, geothermal, coal or biomass plant or a datacenter, year by year from its construction to the end of its operation, with their present value: two scenarios side by side.",
   "at": "site/app/impact/page.tsx:45",
-  "new": "Building a two-hundred-megawatt wind farm in Texas in 2027 would give 515 people across the state a year's work; running it would keep 45 at work, by a federal laboratory's model.",
-  "template": "Building a {size} {plant} in {state} in {first_year} would give {jobs_building} people across the state a year's work; running it would keep {jobs_running} at work, by a federal laboratory's model.",
+  "new": "A typical announced datacenter promises 54 permanent jobs for each billion dollars it costs, and at least 25 states waive state sales tax on its equipment, by documents read up to 27 November 2026.",
+  "template": "A typical announced datacenter promises {jobs} permanent jobs for each billion dollars it costs, and at least {states} states waive state sales tax on its equipment, by documents read up to {date}.",
   "figures": [
    {
-    "text": "515",
-    "file": "docs/methods/forecast.md",
-    "expr": "int(re.search(r'As the page opens: (\\d+) construction job-years', d).group(1))",
-    "raw": 515,
-    "date": "2027",
-    "date_expr": "re.search(r'First construction year \\| (\\d{4})', d).group(1)",
-    "how": "The page reads its jobs from a database, so the figure is copied from the method note, which prints what the page shows as it opens: a wind farm of 200 megawatts in Texas, built in one year, 2027. It counts years of full-time work: 72 of the 515 at the site, the rest at suppliers in Texas and where the wages are spent."
+    "text": "54",
+    "file": "site/data/forecast/datacenter_announced.json",
+    "expr": "d['defaults']['permanent_jobs_per_billion']['median']",
+    "raw": 53.995782,
+    "date": "27 November 2026",
+    "date_expr": "d['computed']",
+    "how": "The middle one of 44 announced projects, from 7.5 to 133.2: the permanent jobs each company names in its own public document, over the money it names, in 2025 dollars. The page shows it in the hover on 'Permanent jobs at the site'. It is what companies promise and not a count of jobs."
    },
    {
-    "text": "45",
-    "file": "docs/methods/forecast.md",
-    "expr": "round(float(re.search(r'on site; ([\\d.]+) operating jobs a year', d).group(1)))",
-    "raw": 45,
-    "date": "2027",
-    "date_expr": "re.search(r'First construction year \\| (\\d{4})', d).group(1)",
-    "how": "The same sentence of the note: 44.7 jobs in each year the wind farm runs, 9.1 of them at the site."
+    "text": "25",
+    "file": "site/data/forecast/datacenter_rules.json",
+    "expr": "sum('equipment' in v['sales_exemption']['covers'] for v in d['states'].values() if 'sales_exemption' in v)",
+    "raw": 25,
+    "date": "27 November 2026",
+    "date_expr": "max(x['read'] for x in d['sources'].values())",
+    "how": "States whose law exempts a datacenter's equipment on stated conditions; a project of the page's starting size (1,000 megawatts, USD 12 billion, 322 jobs) meets them in all 25. Seven of the 25 waive the state's part of the tax and not the local part, hence 'state sales tax'. Seven other states decide case by case and are not counted. 'At least': Texas's law, for one, has not been read."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick Datacenter under What is built, then compare the jobs while it is built with the jobs once it runs."
+  "new": "Pick Datacenter under What is built, then Virginia under State, and see the jobs that stay and the sales tax the state gives up."
  },
  "controls": [
   {
@@ -113,6 +114,14 @@
    "why": "Things a person can picture. The last choice, Datacenter, stays as it is."
   },
   {
+   "where": "the same menu, its last choice",
+   "kind": "option",
+   "today": "Datacenter",
+   "at": "site/lib/forecastui.ts:76",
+   "new": "Datacenter",
+   "why": "Put it first in the list: two of the first three readers came for it."
+  },
+  {
    "where": "The project",
    "kind": "menu",
    "today": "State",
@@ -141,7 +150,7 @@
    "kind": "option",
    "today": "None planned in EIA-860M",
    "at": "site/app/impact/Forecast.tsx:156",
-   "new": "No project of this kind on the federal list for this state",
+   "new": "EIA lists no planned project of this kind in this state",
    "why": "EIA-860M is the name of a form."
   },
   {
@@ -157,7 +166,7 @@
    "kind": "hint",
    "today": "{n} planned in this state",
    "at": "site/app/impact/Forecast.tsx:159",
-   "new": "{n} planned in this state, from the federal energy statistics office's list",
+   "new": "{n} planned here, from EIA, the federal energy statistics office",
    "why": ""
   },
   {
@@ -165,7 +174,7 @@
    "kind": "box",
    "today": "Size, MW",
    "at": "site/lib/forecastui.ts:81",
-   "new": "Size, megawatts",
+   "new": "Size, megawatts as sent to the grid (for solar: AC)",
    "why": ""
   },
   {
@@ -253,15 +262,15 @@
    "kind": "box",
    "today": "Local content, % of JEDI's",
    "at": "site/lib/forecastui.ts:98",
-   "new": "Building money spent in the state, percent of what the model assumes",
-   "why": "JEDI is the name of the model; nobody outside knows it."
+   "new": "Construction money spent in the state; 100 keeps the model's own share",
+   "why": "'Percent of what the model assumes' left all three asking what 100 means."
   },
   {
    "where": "How much is spent inside the state",
    "kind": "box",
    "today": "Operating spending, % of JEDI's",
    "at": "site/lib/forecastui.ts:100",
-   "new": "Yearly cost of running it, percent of what the model assumes",
+   "new": "Yearly cost of running it; 100 keeps the model's own figure",
    "why": ""
   },
   {
@@ -285,8 +294,8 @@
    "kind": "box",
    "today": "Taxable share of spending, %",
    "at": "site/lib/forecastui.ts:105",
-   "new": "Share of the building cost that pays sales tax, percent",
-   "why": ""
+   "new": "Share of the construction cost that pays sales tax, percent",
+   "why": "'Building' was read both as the work and as the house."
   },
   {
    "where": "Taxes",
@@ -301,8 +310,8 @@
    "kind": "menu",
    "today": "Local option by ordinance or agreement",
    "at": "site/lib/forecastui.ts:109",
-   "new": "The county grants its special tax treatment",
-   "why": "Which treatment stays behind the mark beside it."
+   "new": "The plant has been granted the lower property tax named beside this box",
+   "why": "'Its special tax treatment' named nothing. In Nevada a state office grants it, not a county."
   },
   {
    "where": "the choices of that menu",
@@ -327,6 +336,14 @@
    "at": "site/lib/forecastui.ts:119",
    "new": "Local property tax, USD per 1,000 of taxable value",
    "why": "'Per 1,000' of what? In Texas this box is empty, and the property tax with it."
+  },
+  {
+   "where": "under that box",
+   "kind": "note",
+   "today": "",
+   "at": "",
+   "new": "Quoted per USD 100, as in Texas? Type ten times that number.",
+   "why": "Two readers would have typed a tenth of the rate."
   },
   {
    "where": "Taxes, where we have read no state rule",
@@ -365,7 +382,7 @@
    "kind": "box",
    "today": "Loading ratio, DC over AC",
    "at": "site/lib/forecastui.ts:151",
-   "new": "Megawatts of panels for each megawatt sent to the grid",
+   "new": "Megawatts of panels (DC) for each megawatt of inverters (AC)",
    "why": ""
   },
   {
@@ -421,7 +438,7 @@
    "kind": "option",
    "today": "None read in this state",
    "at": "site/app/impact/Datacenter.tsx:70",
-   "new": "We have read of none in this state",
+   "new": "We found none announced in this state",
    "why": ""
   },
   {
@@ -429,8 +446,8 @@
    "kind": "hint",
    "today": "{n} announced in this state",
    "at": "site/app/impact/Datacenter.tsx:80",
-   "new": "{n} in this state whose own papers say what they would bring",
-   "why": ""
+   "new": "{n} announced in this state, with figures from their own public documents",
+   "why": "'Papers' was read as newspapers."
   },
   {
    "where": "under that list, once one is picked",
@@ -445,7 +462,7 @@
    "kind": "box",
    "today": "Investment, USD million, 2025",
    "at": "site/lib/dcui.ts:57",
-   "new": "Cost of building and equipment, USD million (2025 dollars)",
+   "new": "Cost of construction and equipment, USD million (2025 dollars)",
    "why": ""
   },
   {
@@ -533,7 +550,7 @@
    "kind": "box",
    "today": "Building's taxable purchases, % of its cost",
    "at": "site/lib/dcui.ts:83",
-   "new": "Share of the building's cost that pays sales tax, percent",
+   "new": "What is bought for the building and pays sales tax, percent of its cost",
    "why": ""
   },
   {
@@ -637,8 +654,8 @@
    "kind": "column",
    "today": "Figure",
    "at": "site/app/impact/Forecast.tsx:371",
-   "new": "In the whole state, in 2025 dollars",
-   "why": "No row says today that these are the state's jobs and not the county's."
+   "new": "The whole state, unless marked 'at the site only'; 2025 dollars",
+   "why": "In most states a datacenter's jobs are counted at the site alone."
   },
   {
    "where": "at the head of columns A and B, the last line",
@@ -701,15 +718,15 @@
    "kind": "row",
    "today": "Construction output",
    "at": "site/app/impact/Forecast.tsx:243",
-   "new": "Goods and services sold in the state because it is built",
-   "why": ""
+   "new": "Goods and services produced in the state because it is built",
+   "why": "'Sold' would count turbines shipped in from elsewhere."
   },
   {
    "where": "the table",
    "kind": "row",
    "today": "Operating output, each year",
    "at": "site/app/impact/Forecast.tsx:244",
-   "new": "Goods and services sold in the state because it runs, each year",
+   "new": "Goods and services produced in the state because it runs, each year",
    "why": ""
   },
   {
@@ -765,15 +782,15 @@
    "kind": "row",
    "today": "Severance, each year",
    "at": "site/app/impact/Forecast.tsx:261",
-   "new": "Severance tax on the gas it burns, each year",
-   "why": ""
+   "new": "Severance tax that gas producers pay on the gas it burns, each year",
+   "why": "The plant does not pay it."
   },
   {
    "where": "the table",
    "kind": "row",
    "today": "Taxes, present value",
    "at": "site/app/impact/Forecast.tsx:263",
-   "new": "All taxes above over its life, worth today",
+   "new": "Total taxes over its life, worth today",
    "why": "The state's part and the local part of the sales tax are not counted twice."
   },
   {
@@ -781,7 +798,7 @@
    "kind": "row",
    "today": "Earnings, present value",
    "at": "site/app/impact/Forecast.tsx:265",
-   "new": "All pay above over its life, worth today",
+   "new": "Total pay over its life, worth today",
    "why": ""
   },
   {
@@ -965,7 +982,7 @@
    "kind": "title",
    "today": "Taxes, present value, in other states",
    "at": "site/app/impact/Forecast.tsx:512",
-   "new": "All taxes we can count over its life, worth today, by state",
+   "new": "Taxes over its life, worth today; property tax only where we have a rate",
    "why": "Some states show their property tax and some do not, so the bars do not compare like with like."
   },
   {
@@ -1008,8 +1025,12 @@
    "means": "work in shops, clinics and the like that the workers' pay supports"
   },
   {
-   "term": "federal laboratory's model",
-   "means": "a public calculator from the National Laboratory of the Rockies, named JEDI"
+   "term": "JEDI",
+   "means": "the jobs calculator of the National Laboratory of the Rockies, formerly NREL"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
   },
   {
    "term": "discount rate",
@@ -1024,12 +1045,24 @@
    "means": "the part of a property's value that the tax rate is applied to"
   },
   {
+   "term": "depreciation",
+   "means": "the value that property loses with age"
+  },
+  {
    "term": "2025 dollars",
    "means": "every year's money at the prices of that one year, so inflation is out"
   },
   {
    "term": "capacity factor",
    "means": "the share of its full output a plant really makes over a year"
+  },
+  {
+   "term": "solar-thermal plant",
+   "means": "a plant whose mirrors gather sunlight as heat to drive a turbine"
+  },
+  {
+   "term": "inverters (DC to AC)",
+   "means": "they turn a panel's direct current (DC) into the grid's alternating current (AC)"
   },
   {
    "term": "tax break for datacenters",
@@ -1090,7 +1123,7 @@
    "when": "we have read no property tax rule of this state for this kind of project, as for a wind farm in Oregon",
    "today": "No statute is held for this state and technology: a rate typed here is the reader's own, applied to the capital cost as it falls.",
    "at": "site/lib/forecastui.ts:131",
-   "new": "We have read no property tax rule of {state} for this kind of project. Type a rate and we apply it to the cost to build, less the wear of each year.",
+   "new": "We have read no property tax rule of {state} for this kind of project. Type a rate and we apply it to the cost to build, less each year's depreciation.",
    "why": ""
   },
   {
@@ -1118,7 +1151,7 @@
    "when": "every tax of the case is missing or truly zero",
    "today": "not held: every tax of this case is either not held or a true zero, so no sum is given",
    "at": "site/app/impact/Forecast.tsx:264",
-   "new": "We have no total for this case: each of its taxes is either zero or one we have no figure for.",
+   "new": "Every tax here is either zero or missing, so there is no total.",
    "why": ""
   },
   {
@@ -1129,10 +1162,38 @@
    "why": ""
   },
   {
+   "when": "beside the jobs, for every project",
+   "today": "",
+   "at": "",
+   "new": "These are the jobs the project supports. Work lost elsewhere, for instance at plants that run less because of it, is not taken off.",
+   "why": "The method note says so ('gross effects, not net ones', docs/methods/economic_impact.md) and the page does not."
+  },
+  {
+   "when": "beside the box on a lower property tax, for the state chosen",
+   "today": "",
+   "at": "",
+   "new": "Iowa: a county may value wind farms low at first. Michigan: a solar district pays a yearly fee. Nevada: the state's energy office may cut the tax by {55} percent for {20} years. Oregon: a county may agree to a yearly fee instead.",
+   "why": "One sentence, the chosen state's. From site/data/forecast/property_rules.json."
+  },
+  {
    "when": "we have read no tax break for datacenters in this state",
    "today": "no datacenter sales tax exemption of this state has been read",
    "at": "site/lib/dcimpact.ts:182",
-   "new": "We have read no tax break for datacenters in {state}, so this is the sales tax in full. There may be one we have not read.",
+   "new": "We found no tax break for datacenters in {state}, so this is the sales tax in full. We may have missed one.",
+   "why": ""
+  },
+  {
+   "when": "the state decides on such a tax break case by case, as Ohio and Nevada do",
+   "today": "the state's relief is held as words only, not applied",
+   "at": "site/lib/dcimpact.ts:183",
+   "new": "{state} decides on this tax break case by case, so we do not count it: the sales tax here is in full. {What the state says of it}.",
+   "why": ""
+  },
+  {
+   "when": "the project is too small for the state's tax break",
+   "today": "is below the statute's USD",
+   "at": "site/lib/dcimpact.ts:194",
+   "new": "This project is too small for {state}'s tax break, which asks for {at least 50 permanent jobs}. The sales tax is counted in full.",
    "why": ""
   },
   {
@@ -1153,14 +1214,14 @@
    "when": "the starting values of a datacenter are explained",
    "today": "The defaults below are medians over the announced projects the ERW has read ({n} in the list, as of {date})",
    "at": "site/app/impact/Datacenter.tsx:83",
-   "new": "The boxes start at the medians of the announced datacenters whose papers we have read: {n} of them, as of {date}. A datacenter near you may differ widely.",
-   "why": ""
+   "new": "These boxes start from what companies announced: the medians of {n} datacenters whose public documents we have read, as of {date}. They are promises, not counts of jobs. A datacenter near you may differ widely.",
+   "why": "A partner would have repeated the datacenter's jobs as a federal laboratory's figure."
   },
   {
    "when": "somebody asks for a battery, by an old link",
    "today": "NLR publishes no JEDI model for battery storage",
    "at": "site/lib/impact.ts:71",
-   "new": "We have no figure for a battery: the federal laboratory whose model we use has published none for batteries.",
+   "new": "We have no figure for a battery: JEDI, the model we use for power plants, has none for batteries.",
    "why": ""
   },
   {
@@ -1222,13 +1283,15 @@
  "doubts": [
   "The menu says 'Local impact' and nothing on the page is local: every job, wage and dollar is the state's. Samuel fixed the menu name on 12 October 2026, so it stays here; 'Jobs and taxes' would promise what the page gives.",
   "The total of the taxes leaves out property tax wherever the local rate is not typed, which is so for the very plant the page opens on. The code already writes 'without property tax'; the words above make it a sentence. Better still: open on a state whose property tax is known.",
-  "Scenarios A and B open as the same wind farm, so the table shows every number twice. B could open as the datacenter in the same state. This needs code.",
-  "The line's figure is copied from the method note, which gives what the page shows as it opens; the page itself reads its jobs from the database. The template must fill it from there.",
+  "The page should open on a datacenter in Virginia, not on a wind farm in Texas: two of the first three readers came for the datacenter, and the address /impact?tech=datacenter&state=va already gives it (the code reads both words). Virginia has the tax break, the property tax rule and a study of the jobs elsewhere; B could then be a wind farm in the same state, where today A and B open as the same plant. Code.",
+  "The old line counted 515 people for a wind farm: they are years of work, 72 of them at the site, and all three readers took them for people hired. The new line speaks of datacenters, so the page should open on one.",
   "The laboratory allows free use only if its whole notice stands in every copy, so the quoted notice in the source line stays word for word.",
   "The jobs come from models of 2009 to 2017 and the note says that solar plants run with fewer people now: the hover on 'Jobs once it runs' must keep that warning in plain words: 'for solar, read this as a high figure'.",
   "A datacenter may build its own gas plant, and the page does not count that. The row 'Severance tax on the gas it burns' therefore says only that a datacenter buys its electricity.",
   "No name of a single datacenter stands in these words. The list of announced datacenters shows names and figures, and rests on papers each project published.",
   "One chart draws a tall first bar and twenty-five years of nothing for a plant in Texas. A sentence under it would help: 'After the building years, only property tax and income tax go on.' It needs code to know which of the two apply.",
-  "Property tax by state: the numbers review names Texas, Illinois and Montana (C1003-168). The rules file shows the same hover over 19 more places for a wind farm, where we hold a note and no rate; for Arkansas, Indiana, Oklahoma and Utah the note says the state's pages could not be read. Three cases, three sentences. Montana's amount also leaves out a tax of 0.20 dollars a megawatt-hour that we have: code."
+  "Property tax by state: the numbers review names Texas, Illinois and Montana (C1003-168). The rules file shows the same hover over 19 more places for a wind farm, where we hold a note and no rate; for Arkansas, Indiana, Oklahoma and Utah the note says the state's pages could not be read. Three cases, three sentences. Montana's amount also leaves out a tax of 0.20 dollars a megawatt-hour that we have: code.",
+  "Texas: our file has no datacenter tax break of Texas, and the page opens there. To my knowledge its tax code has one, and I have not read it here: until a hand has, 'We found no tax break in Texas' will be read as 'there is none'.",
+  "Two readers ask for the jobs once it runs added up over its life, in years of work, beside the jobs while it is built: 45 jobs over thirty years are 1,350 years of work, more than the building gives. One more row. Code."
  ]
 }

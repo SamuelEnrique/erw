@@ -56,5 +56,5 @@ The new labels say what is so today. These want code, and each is written under 
 ## What the readers taught
 
 - **The sentence under the title decides it.** Of the {{READERS}} changes they asked for, {{FIRSTLINE}} were to that sentence. So each page has one figure there, with its day.
-- **The investor is the hardest to win:** {{NOPARTNER}} of the {{NOS}} who would not click. Two reasons come back: a page that opens on ourselves (our errors, our sources, our forecast), and one that asks for work before it gives an answer.
+- **The investor is the hardest to win:** {{NOPARTNER}} of the {{NOS}} who would not click. Two reasons come back: a figure that does not say what it is worth to anyone, and a first step that is a chore (look up a word, download a file, do a problem set).
 - **"Why?" follows nearly every figure.** Where our data cannot say, the page now says so in one line.

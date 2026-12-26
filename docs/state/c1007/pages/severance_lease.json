@@ -8,9 +8,10 @@
   "site/app/severance/page.tsx"
  ],
  "data": [
-  "site/data/severance_rules.json"
+  "site/data/severance_rules.json",
+  "site/data/severance_collections.json"
  ],
- "question": "What do my wells owe the state, and which of them may owe less?",
+ "question": "What tax do my wells owe the state, and which of them may owe less?",
  "menu": {
   "today": "",
   "new": ""
@@ -18,29 +19,38 @@
  "title": {
   "today": "Severance tax for a lease: every well, every month",
   "at": "site/app/severance/lease/view.tsx:37",
-  "new": "What your wells owe the state"
+  "new": "State tax on all the wells of a lease"
  },
  "line": {
   "today": "For each well and month the tool computes the state production tax at the base rate and with the reduced rates you tick, and flags each rule whose thresholds the well's own numbers meet, with the statute or agency page that states it.",
   "at": "site/app/severance/lease/view.tsx:40",
-  "new": "As of 30 September 2026, Texas and Louisiana grant at least 24 reduced rates and exemptions on oil and gas, and a well's own monthly numbers show which ones it may qualify for.",
-  "template": "As of {date}, Texas and Louisiana grant at least {count} reduced rates and exemptions on oil and gas, and a well's own monthly numbers show which ones it may qualify for.",
+  "new": "Taxed in full, Texas's oil would have brought the state USD 7.18 billion in the fiscal year 2026; it took in USD 5.88 billion, partly because some wells owe less or nothing.",
+  "template": "Taxed in full, Texas's oil would have brought the state USD {full} in the fiscal year {year}; it took in USD {collected}, partly because some wells owe less or nothing.",
   "figures": [
    {
-    "text": "24",
-    "file": "site/data/severance_rules.json",
-    "expr": "sum(len(p['options']) for s in d['states'].values() for p in s['products'].values())",
-    "raw": 24,
-    "date": "30 September 2026",
-    "date_expr": "d['version'][:10]",
-    "how": "The page's own list of rules: ten for Texas and fourteen for Louisiana, counted for oil, gas and condensate apart, so a rule that covers two of them counts twice. New Mexico has none in the list, because no page of the state that we read gives a rate. 'At least', because the method note names rules left out. The date is the day every rule was read from the states' own pages."
+    "text": "7.18",
+    "file": "site/data/severance_collections.json",
+    "expr": "[r['ours_usd'] for r in d['texas_oil'] if r['fiscal_year'] == max(q['fiscal_year'] for q in d['texas_oil']) and r['price'].startswith('Texas first purchase')][0] / 1e9",
+    "raw": 7.175971817,
+    "date": "2026",
+    "date_expr": "max(q['fiscal_year'] for q in d['texas_oil'])",
+    "how": "The full rate of 4.6 percent on all the oil EIA counts in Texas, at the price EIA counts at the well (Texas first purchase price), in the state's fiscal year 2026. The page's first tab prints it in the hover beside the tax at the full rate."
+   },
+   {
+    "text": "5.88",
+    "file": "site/data/severance_collections.json",
+    "expr": "[r['collected_usd'] for r in d['texas_oil'] if r['fiscal_year'] == max(q['fiscal_year'] for q in d['texas_oil'])][0] / 1e9",
+    "raw": 5.87655107,
+    "date": "2026",
+    "date_expr": "max(q['fiscal_year'] for q in d['texas_oil'])",
+    "how": "What the Texas Comptroller counted in. 'Partly': oil from enhanced recovery pays 2.3 percent and some wells nothing, but EIA's oil also holds condensate, which Texas taxes as gas, and the money counts refunds and late reports (the file's 'not_measured'). How much each explains is not measured."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Press Try it with made-up wells and see which of them may owe less."
+  "new": "Press Try it with made-up wells and see which of them may owe less tax."
  },
  "controls": [
   {
@@ -48,8 +58,8 @@
    "kind": "link",
    "today": "Severance tax calculator",
    "at": "site/app/severance/lease/view.tsx:36",
-   "new": "One month of oil or gas",
-   "why": "The words of the first tab. The tab stands right above, so the link could go."
+   "new": "The calculator for one month of oil or gas",
+   "why": "All three first readers met 'One month of oil or gas' and could not tell where it led."
   },
   {
    "where": "over the tool",
@@ -120,7 +130,7 @@
    "kind": "fold",
    "today": "state, well_id and month are required",
    "at": "site/app/severance/lease/LeaseTool.tsx:97",
-   "new": "What each column means; only state, well_id and month are needed",
+   "new": "What each column means; needed: state, well_id, month, and oil or gas",
    "why": "The column names are part of the file, so they stay as they are."
   },
   {
@@ -128,7 +138,7 @@
    "kind": "hint",
    "today": "USD per bbl; blank: the month's WTI Cushing mean from the warehouse",
    "at": "site/lib/lease.ts:29",
-   "new": "USD per barrel; if blank, the month's average US oil price",
+   "new": "USD per barrel; if blank, the month's average WTI price, at Cushing, Oklahoma",
    "why": ""
   },
   {
@@ -144,7 +154,7 @@
    "kind": "hint",
    "today": "YYYY-MM-DD; Louisiana's oil rate, and the windows of the horizontal, deep and high-cost gas rules",
    "at": "site/lib/lease.ts:32",
-   "new": "The day the well was finished, YYYY-MM-DD; several rules count from it",
+   "new": "The day the well was completed, YYYY-MM-DD; several rules count from it",
    "why": ""
   },
   {
@@ -184,15 +194,15 @@
    "kind": "hint",
    "today": "drilling and completion costs over the median for high-cost gas wells (TX high-cost gas)",
    "at": "site/lib/lease.ts:39",
-   "new": "Texas gas: the cost of the well over the median cost of such wells",
-   "why": ""
+   "new": "Texas gas: the well's cost divided by the median for high-cost gas wells",
+   "why": "'Over' was read as 'above'."
   },
   {
    "where": "the fold, beside nm_district",
    "kind": "hint",
    "today": "New Mexico: the TRD suffix (e.g. 2510) or the county, district and suffix label",
    "at": "site/lib/lease.ts:40",
-   "new": "New Mexico: the county and district, or their number in the state's tax table",
+   "new": "New Mexico's local tax: a number such as 2510, or county and tax district",
    "why": ""
   },
   {
@@ -232,8 +242,8 @@
    "kind": "result",
    "today": "Regulatory fees (not in the tax)",
    "at": "site/app/severance/lease/LeaseTool.tsx:121",
-   "new": "State cleanup fees, on top of the tax",
-   "why": "Texas only: its two cleanup fees, on oil and on gas."
+   "new": "Texas cleanup fees, on top of the tax",
+   "why": "The figure holds Texas's two fees alone: 'State cleanup fees' was read as complete for wells in two states."
   },
   {
    "where": "under the figures, a button",
@@ -288,8 +298,8 @@
    "kind": "menu",
    "today": "reduced rate or exemption",
    "at": "site/app/severance/lease/LeaseTool.tsx:187",
-   "new": "{Oil}: a way to owe less",
-   "why": "The words of the first tab."
+   "new": "{Oil}: choose a reduction",
+   "why": "'A way to owe less' was read as an advertisement by all three."
   },
   {
    "where": "the first line of that menu",
@@ -355,7 +365,11 @@
   },
   {
    "term": "exemption",
-   "means": "a rule that lets some wells pay less tax, or none"
+   "means": "a rule that frees a well from the tax, often for some years"
+  },
+  {
+   "term": "reduction",
+   "means": "any rule that lowers the tax: an exemption, a lower rate or a credit"
   },
   {
    "term": "low-producing well",
@@ -364,7 +378,19 @@
   },
   {
    "term": "stripper well",
-   "means": "Louisiana's name for a well that gives very little oil each day"
+   "means": "the trade's name for a well with a very small daily output"
+  },
+  {
+   "term": "high-cost gas well",
+   "means": "a gas well the Railroad Commission of Texas has certified as costly to drill"
+  },
+  {
+   "term": "completed (a well)",
+   "means": "drilled and made ready to produce"
+  },
+  {
+   "term": "cleanup fee (Texas)",
+   "means": "a small Texas charge on oil and gas, named for cleaning up oil fields"
   },
   {
    "term": "condensate",
@@ -373,6 +399,14 @@
   {
    "term": "thousand cubic feet",
    "means": "the unit gas is measured in at the well; the trade writes Mcf"
+  },
+  {
+   "term": "WTI",
+   "means": "West Texas Intermediate, the main US crude oil price"
+  },
+  {
+   "term": "Henry Hub",
+   "means": "the Louisiana pipeline junction whose gas price the country quotes"
   }
  ],
  "messages": [
@@ -380,15 +414,15 @@
    "when": "under the title, first of all",
    "today": "Your file stays on your computer. It is read and computed in this browser tab. Nothing in it is sent to this site's server or anywhere else, and nothing is stored: close the tab and it is gone.",
    "at": "site/app/severance/lease/view.tsx:50",
-   "new": "Your file stays on your computer. It is worked out in your own browser: nothing is sent, nothing is stored. Close the page and it is gone.",
+   "new": "Your file stays on your computer. It is worked out in your own browser: nothing is sent, nothing is stored. Close the page and the results are gone; your file is untouched.",
    "why": "An owner's first worry. It stands third today, under two paragraphs."
   },
   {
    "when": "under the title, what to give",
    "today": "Drop a CSV of your wells' monthly production, or paste the rows.",
    "at": "site/app/severance/lease/view.tsx:40",
-   "new": "Give the state, a name and the month for each well, with the oil or gas it brought up. Texas, Louisiana and New Mexico.",
-   "why": ""
+   "new": "Give the state, a name and the month for each well, with the oil or gas it brought up. We look for reductions in Texas and Louisiana; for New Mexico we work out the full tax only.",
+   "why": "New Mexico has lower rates for some wells, and its law could not be read as text (docs/methods/severance.md): an owner there must not read 'no saving' as an answer."
   },
   {
    "when": "beside the results, on the rates used",
@@ -478,14 +512,14 @@
    "when": "two reductions were chosen for one well and month",
    "today": "both ticked: only",
    "at": "site/lib/lease.ts:484",
-   "new": "Two reductions are chosen, and only one counts for a well in a month. We used {name}.",
+   "new": "Two reductions are chosen for the {oil} of {well}, and only one counts in a month. We used {name}.",
    "why": ""
   },
   {
    "when": "a Louisiana oil well has no completion date",
    "today": "completion_date not given:",
    "at": "site/lib/lease.ts:480",
-   "new": "No completion date given, so we took the rate for wells finished before 1 July 2025: {rate} percent.",
+   "new": "No completion date given, so we took the rate for wells completed before 1 July 2025: {rate} percent.",
    "why": "The most expensive case of the page: 12.5 percent instead of 6.5."
   },
   {
@@ -499,7 +533,7 @@
    "when": "beside the buttons, on what the wells might save",
    "today": "Potential savings take, for each well, month and product, the one flagged rule that saves the most (reduced rates do not stack).",
    "at": "site/app/severance/lease/LeaseTool.tsx:140",
-   "new": "What the wells might save counts one reduction for each well and month, the largest: the states allow only one reduced rate at a time.",
+   "new": "We count only the largest reduction for each well, month and product: the states allow one reduced rate at a time.",
    "why": ""
   },
   {
@@ -510,10 +544,17 @@
    "why": "In the figure itself: 'we have no figure'."
   },
   {
+   "when": "beside the fees, when the file has wells in Texas and in another state",
+   "today": "",
+   "at": "",
+   "new": "These are Texas's two cleanup fees alone. Louisiana has a fee of its own, which is not counted here.",
+   "why": "Today the warning shows only when no well is in Texas."
+  },
+  {
    "when": "under the last table, on the prices",
    "today": "are the month's hub means (hover for the label), not the value at the well, which is what the states tax.",
    "at": "site/app/severance/lease/LeaseTool.tsx:242",
-   "new": "Where your file gives no price we took the month's average US price. States tax the price at your own well, so put yours in the file for a closer answer.",
+   "new": "Where your file gives no price we took the month's average: WTI for oil, Henry Hub in Louisiana for gas. The price at your own well may be lower. Put it in the file: all but Louisiana's gas tax depends on it.",
    "why": ""
   },
   {
@@ -549,8 +590,8 @@
   "why": "The tool finds wells that may be taxed too much and says so nowhere on its first screen: four paragraphs of conditions come first. The new line gives the promise and the first press shows it on made-up wells."
  },
  "doubts": [
-  "The tool tests a well's numbers against 15 of the 24 reductions by itself; the others can only be chosen by hand (site/lib/lease.ts, flagsFor). The line says 'which ones it may qualify for' and not 'all'.",
-  "The words 'at least 24' count a rule once for oil and once for gas. The two states may have others: docs/methods/severance.md lists what was left out.",
+  "The tool tests a well's numbers against 15 of the 24 reductions in our list by itself; the others can only be chosen by hand (site/lib/lease.ts, flagsFor). The words say 'may owe less' and never 'all'.",
+  "The student asked for the list of the reductions, each with its state and its law. It stands at the foot of the first tab: a link to it here would serve whoever owns no well. Code.",
   "The first press needs its button near the top. Today it stands under the dashed box and the paste box, below the first screen on a phone.",
   "The names of the reductions come from severance_rules.json in the states' own words, as on the first tab.",
   "The terms 'severance tax' and 'lease' are repeated from the first tab, since a visitor may land here.",

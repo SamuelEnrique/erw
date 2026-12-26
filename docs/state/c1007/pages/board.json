@@ -25,42 +25,33 @@
  "line": {
   "today": "",
   "at": "",
-  "new": "Day-ahead wholesale power averaged USD 26.61 per megawatt-hour in Southern California on 25 December 2026; a barrel of US crude oil cost USD 86.64 on 22 December 2026, 48.9 percent more than a year before.",
-  "template": "Day-ahead wholesale power averaged USD {power_price} per megawatt-hour in Southern California on {power_date}; a barrel of US crude oil cost USD {oil_price} on {oil_date}, {oil_change} percent {more_or_less} than a year before.",
+  "new": "Day-ahead wholesale power in Texas averaged USD 27.88 per megawatt-hour on 24 December 2026, 36.9 percent more than on the same day a year before.",
+  "template": "Day-ahead wholesale power in Texas averaged USD {price} per megawatt-hour on {date}, {change} percent {more_or_less} than on the same day a year before.",
   "figures": [
    {
-    "text": "26.61",
+    "text": "27.88",
     "file": "site/data/board.json",
-    "expr": "next(r for r in d['rows'] if r['id'] == 'caiso-th-sp15-gen-apnd-da')['last']['v']",
-    "raw": 26.6104,
-    "date": "25 December 2026",
-    "date_expr": "next(r for r in d['rows'] if r['id'] == 'caiso-th-sp15-gen-apnd-da')['last']['t']",
-    "how": "The second of the twelve prices at the top: Southern California's day-ahead price, the average of the day's hours, printed there as 26.61. The Texas tile beside it is a day behind (C1003-11), so it does not lead."
+    "expr": "next(r for r in d['rows'] if r['id'] == 'ercot-hb-hubavg-da')['last']['v']",
+    "raw": 27.8821,
+    "date": "24 December 2026",
+    "date_expr": "next(r for r in d['rows'] if r['id'] == 'ercot-hb-hubavg-da')['last']['t']",
+    "how": "The Texas average (ERCOT), day-ahead: the average of the day's hours. The Texas row of the page is a day behind the others (C1003-11), so the sentence carries its own day."
    },
    {
-    "text": "86.64",
+    "text": "36.9",
     "file": "site/data/board.json",
-    "expr": "next(r for r in d['rows'] if r['id'] == 'eia-wti-cushing-spot')['last']['v']",
-    "raw": 86.64,
-    "date": "22 December 2026",
-    "date_expr": "next(r for r in d['rows'] if r['id'] == 'eia-wti-cushing-spot')['last']['t']",
-    "how": "The page's own WTI crude oil tile: EIA's daily spot price at Cushing, Oklahoma."
-   },
-   {
-    "text": "48.9",
-    "file": "site/data/board.json",
-    "expr": "next(r for r in d['rows'] if r['id'] == 'eia-wti-cushing-spot')['moves']['y']['pct']",
-    "raw": 48.92,
-    "date": "22 December 2026",
-    "date_expr": "next(r for r in d['rows'] if r['id'] == 'eia-wti-cushing-spot')['last']['t']",
-    "how": "The same tile's change over a year, printed as +48.9%: USD 86.64 against 58.18 on 22 December 2025."
+    "expr": "next(r for r in d['rows'] if r['id'] == 'ercot-hb-hubavg-da')['moves']['y']['pct']",
+    "raw": 36.95,
+    "date": "24 December 2026",
+    "date_expr": "next(r for r in d['rows'] if r['id'] == 'ercot-hb-hubavg-da')['last']['t']",
+    "how": "Against USD 20.36 on 24 December 2025, the same row's change on a year."
    }
   ]
  },
  "first": {
   "today": "Click any row to open it in the markets workbench. A group opens and closes on its title; every row is in the page either way.",
   "at": "site/components/board/BoardView.tsx:599",
-  "new": "Press Southern California power (CAISO): a chart shows what it cost each day, back to September 2024."
+  "new": "Press What evening electricity has cost in Texas since 2015: ten years ago the evening cost no more than the afternoon."
  },
  "controls": [
   {
@@ -1395,11 +1386,11 @@
   },
   {
    "term": "spark spread",
-   "means": "the price of power less the cost of the gas to make it"
+   "means": "the price of power minus the cost of the gas to make it"
   },
   {
    "term": "dark spread",
-   "means": "the price of power less the cost of the coal to make it"
+   "means": "the price of power minus the cost of the coal to make it"
   },
   {
    "term": "heat rate",
@@ -1451,7 +1442,7 @@
   },
   {
    "term": "crack spread",
-   "means": "the price of a barrel of gasoline or diesel, less a barrel of crude"
+   "means": "the price of a barrel of gasoline or diesel, minus a barrel of crude"
   },
   {
    "term": "citygate price",
@@ -1906,6 +1897,7 @@
   "California's Saturdays are peak hours in the table of peak prices and not in the week's table. One rule, with Saturday, would be right for that market (code); until then the head and the hover say it.",
   "Readers know the price at the pump, not New York Harbor's wholesale gasoline. The pump price, from the table lower down, would serve better among the first twelve.",
   "The first thing to press is a power price, the very one of the line. 'Back to September 2024' is docs/methods/price_board.md:226; the code can read it from the price's own file. Texas goes back to January 2019.",
-  "The hover of the spark spread names Texas; for the other grids of that table the code puts in their own names."
+  "The hover of the spark spread names Texas; for the other grids of that table the code puts in their own names.",
+  "The note on the places we do not show should stand under the tables, not above them: an investor met it before any price they could use. Code."
  ]
 }

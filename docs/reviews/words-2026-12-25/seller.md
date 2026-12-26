@@ -179,6 +179,6 @@ A visitor asks: What could a solar farm, a wind farm or a gas plant earn selling
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It is a calculator: choose a region of the US and a type of power plant, and it tells you roughly what that plant would have taken in at market prices over the past year, and whether that is enough to pay the bank and justify the investment.
-- The graduate student, who would click: It works out from past electricity prices what a solar, wind, battery or gas plant would have made by selling on the open market in Texas, California or the central plains, and whether that is enough to pay back the loan and make it worth building.
-- The grid engineer, who would click: To work out from past hourly prices what a solar, wind, battery or peaking gas plant would have taken in on the open market in Texas, California or SPP, and whether that would pay for building it.
+- The venture partner, who would click: You pick a US power market and a type of plant, and it shows what that plant would have taken in at past market prices, and whether that is enough to pay for building it.
+- The graduate student, who would click: You describe a power plant (solar, wind, battery or gas, how big, in which part of the country) and it tells you what it would have made selling its electricity in recent years, and whether that would have repaid the money spent building it.
+- The grid engineer, who would click: It reruns past hourly wholesale prices against a solar, wind, battery or gas plant in Texas, California or the central plains, to show what that plant would have taken in, how its price compared with the average, and whether that would have paid for building it.

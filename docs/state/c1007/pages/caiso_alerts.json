@@ -23,8 +23,8 @@
  "line": {
   "today": "When California's grid runs short, CAISO asks people to use less power: a Flex Alert, and in worse hours an Energy Emergency Alert or stage emergency.",
   "at": "site/app/grid/caiso/alerts/page.tsx:171",
-  "new": "On 38 alert days to 24 July 2024, 31 of them with a Flex Alert, we cannot show that Californians used less power than expected in such heat.",
-  "template": "On {alert days} alert days to {last alert day}, {days with a Flex Alert} of them with a Flex Alert, we cannot show that Californians used less power than expected in such heat.",
+  "new": "On 38 alert days to 24 July 2024, whatever Californians saved was probably less than 247 MW on average, by our closest model, and may have been nothing.",
+  "template": "On {alert days} alert days to {last alert day}, whatever Californians saved was probably less than {upper end} MW on average, by our closest model, and may have been nothing.",
   "figures": [
    {
     "text": "38",
@@ -36,13 +36,13 @@
     "how": "The page prints the count from a database (flex_alert_model, pooled_days); the method note holds the same count and the first and last alert day. 'Cannot show': the model with the smallest error on hot days it had not seen gives 503 MW more power used, not less, with a 90 percent range from 1,275 more to 247 less. Two of the five models do find a cut, of 861 and 897 MW."
    },
    {
-    "text": "31",
-    "file": "site/data/conditions/caiso.json",
-    "expr": "len({a[0] for a in d['alerts'] if a[1] == 'Flex Alert' and a[0] >= '2018-07' and a[0] != '2021-07-12'})",
-    "raw": 31,
+    "text": "247",
+    "file": "docs/methods/flex_alert_scorecard.md",
+    "expr": "int(float(re.search('interval of -1,274.9 to ([0-9.]+)[.]', d).group(1)))",
+    "raw": 247,
     "date": "24 July 2024",
-    "date_expr": "max([a[0] for a in d['alerts'] if a[1] in ['Flex Alert', 'EEA Watch', 'EEA1', 'EEA2', 'EEA3']])",
-    "how": "The operator's own list of notices, days with a Flex Alert since July 2018, less 12 July 2021, which the page leaves out. The other seven days had an emergency notice only (numbers review, C1003-138)."
+    "date_expr": "re.search('39 alert days from 2018-07-24 to ([0-9-]+)[.]', d).group(1)",
+    "how": "The upper end of the range of the model with the smallest error on hot days it had not seen: from 1,275 MW more power used to 247 less, nine times out of ten. Two of the five models find larger cuts, of 861 and 897 MW; the page says so."
    }
   ]
  },

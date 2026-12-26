@@ -35,7 +35,7 @@ A visitor asks: What is happening to US energy, and where can I find numbers I c
 | 1.27 | Economics, in its line | what a battery earns | what a large battery could earn | |
 | 1.28 | Economics, in its line | what a generator earns | what a new power plant could earn | |
 | 1.29 | Economics, in its line | the tax on a barrel | how states tax oil and gas | |
-| 1.30 | Economics: the words beside its figure | What the model's 4-hour battery in ERCOT would have earned with perfect foresight of prices | What a four-hour Texas battery could have taken in per kilowatt, before yearly costs | |
+| 1.30 | Economics: the words beside its figure | What the model's 4-hour battery in ERCOT would have earned with perfect foresight of prices | The most a four-hour Texas battery could have earned per kilowatt, before yearly costs | |
 | 1.31 | Economics: the same sentence goes on | with perfect foresight of prices | {month} to {month}, had every price been known in advance; our calculation | |
 | 1.32 | Economics: on that figure | 4-hour battery | Runs four hours on one charge; paid for power sold and reserve kept ready | |
 | 1.33 | Grid: how its line begins | The grid as it runs | How electricity is made, moved and used | |
@@ -122,6 +122,6 @@ A visitor asks: What is happening to US energy, and where can I find numbers I c
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It is a place to look up facts about American power, gas and oil, for people who want to quote a number and see where it came from.
-- The graduate student, who would click: It is the front page of a site that gathers government and grid numbers on American electricity, gas and oil, and sends you on to prices, maps of what is going up and some lessons, with sources so you can look things up yourself.
-- The grid engineer, who would click: It is the front page of a site that gathers published US power, gas and oil figures, mostly from EIA and the market operators, and leads you on to the charts, maps, calculators and lessons built from them.
+- The venture partner, who would click: A reference site put together by Stanford students, where you look up what energy costs in the US, what is being built and who makes money from it, with the source next to each number so you can trust it or quote it.
+- The graduate student, who would click: It is the front page of a student-run reference site where you can look up what electricity, natural gas and oil cost in the United States and what is being built to supply them, with a source for each number.
+- The grid engineer, who would click: It is the front page of a student-built site that collects public US power, gas and oil data, shows a handful of current prices, and sends you on to charts, maps, studies and teaching material.

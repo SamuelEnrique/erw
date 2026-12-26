@@ -1,0 +1,2582 @@
+[
+ {
+  "page": "about",
+  "who": "partner",
+  "purpose": "It tells me where a Stanford energy-data site gets its numbers, how it cleans them up so they can be compared, and what it is not allowed to show, so that I trust the rest of the site.",
+  "click": true,
+  "why": "The before-and-after with Texas, California and the plains shows their one claim in a few seconds, and it is a thumb-scroll away, so I would look. It would be a short stay: the first sentence nearly lost me, and who is behind it, the reason I open an About page, comes last.",
+  "after_first": "Three small samples from Texas, California and the central plains, each with its own column names, clock and codes, and below them one clean table where I can read the three prices side by side in the same unit.",
+  "not_understood": [
+   {
+    "quote": "built at Stanford's GSE, Doerr, and Engineering schools",
+    "why": "In finance GSE means Fannie Mae and Freddie Mac, and at Stanford I expected GSB, so I first took it for a typo. The definition says Graduate School of Education, and I still do not see why an education school is building an energy database."
+   },
+   {
+    "quote": "Of these, free to publish",
+    "why": "Of the rows or of the tables? It comes after 'Tables we hold', but the note behind the i says 'older figures included', which sounds like rows. I also do not know what the 'older figures' are or why they need a mention."
+   },
+   {
+    "quote": "Ask, which answers questions, picks the tables each question needs",
+    "why": "I read it three times. I think Ask is another page of the site, maybe a chatbot, but nothing here says so."
+   },
+   {
+    "quote": "grids we may not show",
+    "why": "Which ones, and who says no? If one of the big ones is missing I want to know that before I rely on this, and it is tucked inside a note I have to tap."
+   },
+   {
+    "quote": "How the Digest, our daily energy news, and the weekly Roundup are made",
+    "why": "Two things or three? I cannot tell if the Digest is the daily news or something separate."
+   },
+   {
+    "quote": "in seven regions, also its market",
+    "why": "Seven regions of where? I guess the United States from Texas and California, but the page never says so."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "see how three grid operators each publish their own prices, then the same prices in one table",
+    "why": "They are not all the same numbers. Further down it says the second table is averaged over each quarter hour, so a price published every five minutes will not match. I would try to tick one number across, fail, and think I had found an error. Say 'then those prices, averaged by the quarter hour, in one table'."
+   },
+   {
+    "quote": "live: updated every day, and the newest power prices every fifteen minutes",
+    "why": "The first sentence calls the whole thing live. In software that means a running feed, and by this definition only the power prices come close; the rest is a daily update. Put 'updated daily, power prices every fifteen minutes' in the sentence itself."
+   },
+   {
+    "quote": "A figure is shown only when its publisher allows it.",
+    "why": "The sentence beside it says an AI model took prices and dates from news and web pages, and the note on the counts leaves news outlets out of the publishers. Did those outlets all say yes? I doubt it. If facts taken from news are a separate case, say so, because rights to the data are the first thing I would check."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "a new live, harmonized reservoir of energy data",
+    "why": "First slide of a pitch deck: three adjectives and a metaphor before I learn what it is. It is a warehouse in the name and a reservoir in the sentence; in energy a reservoir holds oil or water, and in software I know data warehouses and data lakes. 'One database of energy data from many sources, all in the same format' would do."
+   }
+  ],
+  "one_change": "Open with who uses this and what they get from it, in plain words, instead of 'live, harmonized reservoir', because the page tells me in detail how the data is cleaned and never why I would want it."
+ },
+ {
+  "page": "about",
+  "who": "student",
+  "purpose": "It tells a newcomer where this site's energy numbers come from, how they are cleaned up and checked, and what the site is not allowed to show, so I can decide whether to trust it and cite it.",
+  "click": true,
+  "why": "I would stay for the two tables: I can check a cleaned-up price against the original the way I check a transcription, and I respect a page that admits its errors and says where an AI was used. But the first sentence nearly lost me, because four of its words need a definition and it still does not say which country, what kinds of figures or what years.",
+  "after_first": "Two tables: in the first, Texas, California and the central plains each write the place, time and price in their own way; in the second, those prices sit under the same columns, on one clock and in one unit, so I can compare the three places at the same quarter hour.",
+  "not_understood": [
+   {
+    "quote": "real-time price: the price set every few minutes as the power is used",
+    "why": "Whose price? My electric bill does not change every five minutes, so I suppose this is what power companies pay one another, but nothing on the page says so."
+   },
+   {
+    "quote": "the last is what publishers allow us to publish, older figures included",
+    "why": "Older than what? I cannot tell whether some figures may only come out after a wait, or whether out-of-date ones are in the count. I also cannot tell whether 'Of these, free to publish' counts rows or tables."
+   },
+   {
+    "quote": "ERW's own work, news outlets and grids we may not show are not counted among the publishers.",
+    "why": "I guess some grid operators forbid showing their prices, but it does not say which. For a seminar on American infrastructure I need to know which parts of the country are missing."
+   },
+   {
+    "quote": "Ask, which answers questions, picks the tables each question needs",
+    "why": "I read it as a broken sentence until I guessed that Ask is a page of the site. I still do not know whether a person, a search box or an AI does the answering."
+   },
+   {
+    "quote": "How the Digest, our daily energy news, and the weekly Roundup are made",
+    "why": "Two things or three? I cannot tell whether the Digest is the daily news or something beside it."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "then the same prices in one table",
+    "why": "By the page's own account they are averaged over each quarter hour, so a five-minute price in the first table may not be found in the second. I would try to match them and think I had caught an error. Say: 'then those prices in one table, averaged over each quarter hour'."
+   },
+   {
+    "quote": "The figures on this site come from {reports} reports by {publishers} publishers.",
+    "why": "The note behind the i says news outlets and the site's own work are left out of that count, yet further down some tables take a name, a date or a price from news. Anyone who does not open the note gets an incomplete tally of sources. Add 'not counting news outlets' to the sentence itself."
+   },
+   {
+    "quote": "live: updated every day, and the newest power prices every fifteen minutes",
+    "why": "To me live means right now. By this definition most of it is daily, and a reader who does not point at the word will not learn that. 'Updated daily' would be true with no definition."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "a new live, harmonized reservoir of energy data",
+    "why": "Grant-proposal prose. It is a warehouse that is also a reservoir, and on an energy site I first took reservoir to mean water or oil."
+   },
+   {
+    "quote": "built at Stanford's GSE, Doerr, and Engineering schools",
+    "why": "Campus shorthand that drops names before saying what the thing holds. Outside Stanford, GSE and Doerr mean nothing until you point at them, and then I wonder why an education school is building energy data."
+   },
+   {
+    "quote": "The site's pages read it; Data and methods says if it can be downloaded.",
+    "why": "Pages do not read. That is a programmer talking; 'the site's charts are drawn from it' would do."
+   }
+  ],
+  "one_change": "Open with a plain sentence that says what kinds of figures are in it, for which country and how many years back, because that is the first thing a historian asks and nothing I read here answers it."
+ },
+ {
+  "page": "about",
+  "who": "engineer",
+  "purpose": "It tells a newcomer where this Stanford energy database gets its numbers, how they are converted to one clock and one set of units and checked, and what its owners are allowed to show.",
+  "click": true,
+  "why": "Raw operator rows next to the converted ones is a claim I can check myself, and a column headed \"Quarter hour beginning (UTC)\" tells me somebody there knows interval beginning from interval ending. The sentence under the title nearly sent me away before I got that far.",
+  "after_first": "Three raw rows with three kinds of time stamp (Texas by local hour and interval, California in GMT, the plains by five-minute interval ending), then the same hubs on UTC quarter hours in dollars per megawatt-hour.",
+  "not_understood": [
+   {
+    "quote": "times out of step",
+    "why": "In my trade, out of step is a generator losing synchronism. Do they mean missing intervals, overlapping intervals or a wrong time zone? Say which."
+   },
+   {
+    "quote": "Ask, which answers questions, picks the tables each question needs",
+    "why": "I read Ask as a verb and had to start the sentence again. I think it is a page of this site, but nothing here says so."
+   },
+   {
+    "quote": "older figures included",
+    "why": "Older than what? It could mean past years, superseded values or tables no longer updated, and the count means something different in each case."
+   },
+   {
+    "quote": "grids we may not show",
+    "why": "Which ones? If a large market is missing, that is the first thing I need to know, and it sits unnamed behind an i. Also, it is the operator whose terms forbid it, not the grid."
+   },
+   {
+    "quote": "Stanford's GSE, Doerr, and Engineering schools",
+    "why": "The definition tells me GSE is the school of education. I still do not see what a school of education has to do with grid data."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Each grid operator publishes a price of power every five or fifteen minutes",
+    "why": "Their own definition says only seven also run a market. The rest, most of the Southeast for one, publish no such price. And it is not one price but thousands, one for each pricing point. Right words: \"Each of these three operators publishes real-time prices every five or fifteen minutes.\""
+   },
+   {
+    "quote": "The same prices in one table of ours, by the quarter hour",
+    "why": "Not the same prices. Where the operator publishes every five minutes, the second table holds an average of three, so anyone who tries to match the two tables row by row will fail. The paragraph above says averaged; the caption and the first thing to try do not. Right words: \"The same hubs in one table of ours, averaged over each quarter hour.\""
+   },
+   {
+    "quote": "updated every day, and the newest power prices every fifteen minutes",
+    "why": "That is not live. In a control room, live is a few seconds old. The definition takes back the word used under the title. Say \"updated daily, real-time prices every fifteen minutes\" and drop \"live\"."
+   },
+   {
+    "quote": "a document that a company or a utility must hand to its regulator",
+    "why": "Many filings are not compulsory, and not only companies make them: applications, comments, protests and interventions are all filings. Right words: \"a document formally submitted to a regulator\"."
+   },
+   {
+    "quote": "in seven regions, also its market",
+    "why": "Small, but true of the United States only. The operators in Ontario and Alberta run their markets too, and so do others abroad. Write \"in seven US regions\"."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "a new live, harmonized reservoir of energy data",
+    "why": "Brochure. Three adjectives and a metaphor before a single fact, and in my trade a reservoir is water behind a dam. The word is database."
+   },
+   {
+    "quote": "Rows of data we hold, open or not",
+    "why": "A row count is a boast, not a measure. One five-minute price at one point makes 105,120 rows a year. Which operators and which years would tell me something."
+   }
+  ],
+  "one_change": "Replace the sentence under the title with what is actually in the database: which grid operators, which quantities, from what year, and how often each is updated."
+ },
+ {
+  "page": "caiso_alerts",
+  "who": "partner",
+  "purpose": "It tries to find out whether telling Californians to save power on a very hot evening does anything, by setting what they used against a model's guess of what they would have used anyway, and it comes back with \"we can't tell\".",
+  "click": false,
+  "why": "The sentence under the title walks me through two counts and a date from 2024 and ends in \"we cannot show\", with no size on anything, so I have nothing to take into my next meeting. Then it wants me to find one evening from 2020 in a table that sits below another table about five models, on a phone.",
+  "after_first": "Two lines for that one evening, what California really used and what the model thought it would use, and I would bet the real one runs lower during the alert, because why else pick that day out of 38.",
+  "not_understood": [
+   {
+    "quote": "The same days: typical miss, either way, MW",
+    "why": "The column before it says 'average miss, high or low'. To me average and typical are the same thing, and so are 'high or low' and 'either way'. I suppose the highs and lows cancel out in one of them, but nothing says which."
+   },
+   {
+    "quote": "For the test, the hottest tenth of them was hidden from it, a fifth at a time.",
+    "why": "A fifth of what: of the hottest tenth, or of all the days? I know what holding data back for a test means, and I still had to read this three times."
+   },
+   {
+    "quote": "row two, plus both: the model we use",
+    "why": "Both what? I have to go back up, count rows and add two others together to learn what your main model is made of. On a phone I will not."
+   },
+   {
+    "quote": "averaged over two California hubs",
+    "why": "Hub is not in your definitions. Some place where power is traded, I guess, but I do not know which two, or why two can stand for the state."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "we cannot show that Californians used less power than expected in such heat",
+    "why": "I hear 'asking people does not work', and I would repeat it that way. Much further down you say the model could not see a saving of a few hundred megawatts, and that this does not show alerts fail. Say it up top: 'we cannot tell, because our model is too blunt to see a few hundred megawatts'."
+   },
+   {
+    "quote": "On 38 alert days to 24 July 2024, 31 of them with a Flex Alert",
+    "why": "The title is about asking people. By your own definitions nobody was asked on the other seven days, there was only an emergency warning, yet they go into the same average. Say 'on the 31 days California asked' and keep the seven apart."
+   },
+   {
+    "quote": "to 24 July 2024",
+    "why": "It is December 2026, so this looks like a page nobody has touched for over two years. Only the last lines tell me there has been no alert since. And if I read your note on prices right, that day had no Flex Alert, so it is not even the last time California asked. Give the date it last asked and say it has not asked since, which is also the more interesting news."
+   },
+   {
+    "quote": "On the same days the state and the utilities pay some customers to use less, and on 14 and 15 August 2020 power was cut to whole neighborhoods.",
+    "why": "This lists what else was going on and leaves out the evening I remember: on 6 September 2022 the state sent an emergency text to millions of phones, and the news said demand dropped within minutes. Anyone who remembers that will doubt the headline. Name that evening and say what your model finds for it."
+   },
+   {
+    "quote": "Worth, USD",
+    "why": "My eye goes to the money first. Only four of the 38 days have a figure, and by your own heading none of the four had a Flex Alert, so the only dollars on the page say nothing about what asking people is worth. Take the column out of this table."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "row two, plus more weight on humid heat",
+    "why": "Sounds like the builder's own notes, not something written for a visitor. Each label should make sense without the row above it."
+   }
+  ],
+  "one_change": "Open with the most it could have been, which you already have in your range, for example \"if people did save, it was no more than so many megawatts out of so many in use\", because I can use a ceiling and I cannot use \"we cannot show\"."
+ },
+ {
+  "page": "caiso_alerts",
+  "who": "student",
+  "purpose": "It checks whether Californians really cut back on electricity when the people running the grid appeal to them during heat waves, and reports that the evidence cannot settle it.",
+  "click": true,
+  "why": "In one reading I had the question and an honest answer, and whether public appeals work is something my seminar could argue about, so I would press the date. But the first block I meet is a table of five models, not the table of days I was sent to, and that is where I would start to drift.",
+  "after_first": "A chart of that one evening, noon to midnight, with one line for the electricity actually used and another for what the model predicted, and since the page picked this day out for me I expect the actual line to sit clearly below the predicted one during the alert hours.",
+  "not_understood": [
+   {
+    "quote": "Hot days without an alert: average miss, high or low, MW",
+    "why": "The next column is 'typical miss, either way'. Average and typical sound the same to me, and so do 'high or low' and 'either way'. I cannot tell what the second number adds."
+   },
+   {
+    "quote": "row two, plus more weight on a second hot day",
+    "why": "What does it mean for a calculation to put weight on a day, and is this the second hot day in a row? I also have to look back at row two to read the label at all."
+   },
+   {
+    "quote": "For the test, the hottest tenth of them was hidden from it, a fifth at a time.",
+    "why": "I gather the model was tested on days it had not seen, but a fifth of a tenth loses me, and nothing says why it was done in fifths."
+   },
+   {
+    "quote": "Three find no cut, among them the one that came closest on hot days.",
+    "why": "Is that one 'the model we use' from the table? The page also says 'our model' and 'that closest model' and never says whether they are the same, so I do not know which one the day-by-day figures rest on."
+   },
+   {
+    "quote": "Every day from July 2018 to {date} on which California's grid operator sent out a Flex Alert",
+    "why": "The link at the bottom goes back to 1998, so why start in 2018? That leaves out the blackouts of 2000 and 2001, the first thing my seminar would ask about, and the page gives no reason."
+   },
+   {
+    "quote": "averaged over two California hubs",
+    "why": "Hub is not explained. I cannot tell whether it is a place, a market or a company."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Below zero, more power was used than the model expected.",
+    "why": "In the chart of the model's misses, below zero means the opposite: less power was used than the model expected. Below zero should mean one thing on one page; turn one of the two around."
+   },
+   {
+    "quote": "On 38 alert days to 24 July 2024, 31 of them with a Flex Alert",
+    "why": "The title is about asking people, but by the page's own definitions only a Flex Alert asks them. On the other seven days the operator only warned of an emergency, so those days cannot say whether asking works, and the block on dollars is made only of such days. Give the answer for the 31 days, or say plainly what the other seven were."
+   },
+   {
+    "quote": "to 24 July 2024",
+    "why": "I took this to mean the study stopped more than two years ago. The last block suggests there has simply been no alert since. It also gives no start date. Better: 'Since July 2018 there have been 38 alert days, the last on 24 July 2024.'"
+   },
+   {
+    "quote": "Every alert day, ranked by how far demand fell below what we expected",
+    "why": "It sounds as if demand fell every time, while the page's closest model has it above what was expected on average. And one day is left out, so it is not every day. Better: 'Alert days, from the biggest drop below what we expected to the biggest rise above it.'"
+   },
+   {
+    "quote": "Solid line: the power used.",
+    "why": "The last block says this is what the grid had to supply, with rooftop panels already taken off, and that clouds can raise it though nobody uses more. So it is not the power used. Better: 'the power the grid supplied'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "row two, plus both: the model we use",
+    "why": "Reads like a note in somebody's spreadsheet, not a label written for a visitor."
+   },
+   {
+    "quote": "none of those had a Flex Alert, only an emergency",
+    "why": "'Only an emergency' comes out as an accidental joke, since an emergency sounds worse than a request. Better: 'an emergency warning, but no public call to save power'."
+   }
+  ],
+  "one_change": "Open the page on the evening of 18 August 2020 itself, with a few words saying that power had been cut to whole neighborhoods three days earlier, and put the table of five models lower down."
+ },
+ {
+  "page": "caiso_alerts",
+  "who": "engineer",
+  "purpose": "It checks whether demand on the California ISO's grid ran lower than the weather alone would predict on days since July 2018 when the operator called a Flex Alert or warned of an emergency, and it admits it cannot tell.",
+  "click": true,
+  "why": "The line under the title owns up to a null result, the units are right, and the page says how far off its own model is, which I rarely see on an energy site. 18 August 2020 is an evening the trade remembers, outages were warned of and did not come, so I would press it to judge whether their expected line is believable.",
+  "after_first": "Demand on 18 August 2020 from noon to midnight, a solid line against the model's dashed line and shaded band with the alert hours boxed, and I expect the solid line well below the dashed one, which is the opposite of what the headline prepared me for.",
+  "not_understood": [
+   {
+    "quote": "For the test, the hottest tenth of them was hidden from it, a fifth at a time.",
+    "why": "A fifth of what: of that tenth, or of all the days? I guess fivefold cross-validation on the hottest tenth, but I had to read it three times and I do this for a living. If my guess is right, write: 'We split the hottest tenth of those days into five groups and predicted each group with a model that had not seen it.'"
+   },
+   {
+    "quote": "Hot days without an alert: average miss, high or low, MW",
+    "why": "Next to it stands 'typical miss, either way, MW'. I take the first for the mean error with its sign, the bias, and the second for the root-mean-square error, though it could be the mean absolute error. 'Average' and 'typical' are the same word to most people, so it looks like one column printed twice. Name the two measures and say which sign means the model ran high."
+   },
+   {
+    "quote": "On 38 alert days to 24 July 2024",
+    "why": "Since when? The start, July 2018, only turns up above the table. And is 12 July 2021, the day left out, one of the 38? If it is, the finding rests on 37 days; if it is not, the words 'Every day' above the table are not true."
+   },
+   {
+    "quote": "warned of an emergency for its whole area",
+    "why": "Which notices count? The ISO used its own Stage 1, 2 and 3 until 2022 and energy emergency alerts since then, with a Watch that comes before level 1. The definition gives three levels and does not mention the Watch, and the seven days without a Flex Alert depend on it."
+   },
+   {
+    "quote": "row two, plus more weight on a second hot day",
+    "why": "In a regression, weight means counting those days more heavily in the fit. I suspect they mean an added term for heat that builds up from one day to the next. Those are two different models."
+   },
+   {
+    "quote": "Press 18 August 2020 in the table of alert days to see that evening",
+    "why": "The words are clear, the choice is not. If it is the day with the biggest drop of the 38, say so, because one picked evening will look like proof that alerts work, right under a line that says they cannot show it."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "On 38 alert days to 24 July 2024, 31 of them with a Flex Alert, we cannot show that Californians used less power than expected in such heat.",
+    "why": "Seven of the 38 days had no Flex Alert, so this does not answer the title. An emergency notice goes first to generators, utilities and traders; the call to the public is the Flex Alert. 'Californians' is also too wide: the demand is that of the ISO's area, about four fifths of the state's, without the cities of Los Angeles and Sacramento, which are two of the page's three weather cities. Right, if it holds for the 31 days alone: 'On the 31 days with a Flex Alert since July 2018, we cannot show that homes and businesses on the California ISO's grid used less power than expected in such heat.'"
+   },
+   {
+    "quote": "Below zero, the model expected more power than was used",
+    "why": "Here below zero means less power was used. One block earlier, on the money, it says 'Below zero, more power was used than the model expected.' Nearly the same words, opposite sign. Keep one convention for the whole page: above zero is less power used than expected, as in the tables."
+   },
+   {
+    "quote": "Each hour's difference times that hour's day-ahead wholesale price, averaged over two California hubs.",
+    "why": "The day-ahead market closes the morning before. Power left unused on the day is settled at the real-time price, and on a tight evening the two can be far apart. Use the real-time price, or call it 'a rough figure at day-ahead prices'. The four days priced had no Flex Alert either, so the block says nothing about asking people; I would cut it."
+   },
+   {
+    "quote": "model: a calculation of the power people would have used on such a day",
+    "why": "It leaves out the one condition that matters: with no alert. And what is calculated is grid demand, not what people used; the page says so itself at the bottom, where rooftop solar is already taken off. Right: 'a calculation of what demand would have been in that weather with no alert'."
+   },
+   {
+    "quote": "A saving of a few hundred megawatts would be real and still too small for it to see.",
+    "why": "Fair for one evening. But the finding is an average over all the alert days, where the misses partly cancel, so the miss on a typical day is the wrong yardstick. The range on the average is the right one. Say 'too small to see on any one evening', then quote the range for the average."
+   },
+   {
+    "quote": "megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes",
+    "why": "True as a yearly average, about 1.2 kW a home, but it does not say so. This page is about hot evenings, when a home with the air conditioner on draws two to four times that and a megawatt covers a few hundred homes. Right: 'one million watts; on a yearly average enough for about eight hundred US homes, far fewer on a hot evening'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "none of those had a Flex Alert, only an emergency",
+    "why": "A joke by accident. In a control room the emergency is the worse of the two, so 'only' is upside down. Say 'an emergency notice, but no call to the public'."
+   },
+   {
+    "quote": "Press a day for its evening.",
+    "why": "Clipped until it sounds like a line of verse. 'Press a day to see its evening' costs two more words."
+   },
+   {
+    "quote": "row two, plus both: the model we use",
+    "why": "Reads like a note in a spreadsheet. This is the model the whole page rests on, and I have to count rows and add up the others to learn what goes into it. Write it out."
+   }
+  ],
+  "one_change": "Lead the line under the title with the result in megawatts and its range, for the 31 Flex Alert days alone, and put the counts and dates after it."
+ },
+ {
+  "page": "conditions",
+  "who": "partner",
+  "purpose": "To go back to a hot week or a freeze and see how hard one region's power grid was pushed: power used against what was expected, how much plant was down, which lines were full, and what the public was told.",
+  "click": false,
+  "why": "The title is my subject and I got it at once, but the sentence under it gives me a demand figure from one afternoon four years ago, not what strained the grid, what it cost or whether the lights stayed on. Between two meetings I won't work a menu and read hourly charts to find that out; I'd forward it to the associate who covers energy.",
+  "after_first": "Charts of California for each day of that heat wave, hour by hour, with power used climbing every afternoon against the forecast, the plants that were down, and a list of the calls to save power.",
+  "not_understood": [
+   {
+    "quote": "on the middle day since {first month} the busiest hour averaged {median} MW, and at the highest hour {median out} MW of power plants were out of service or cut back",
+    "why": "Middle day sounds like halfway through the calendar. If you mean the median, say median, or a typical day. And I can't tell whether 'the highest hour' is the busiest hour or the worst hour for plants."
+   },
+   {
+    "quote": "Highest day of hours at the limit, all lines added up",
+    "why": "After the definition I know how it is counted, but 'highest day of hours' does not read as English, and nothing tells me whether 30 or 3,000 is a bad day."
+   },
+   {
+    "quote": "we have found no history that we may show",
+    "why": "Does the figure exist and you are not allowed to show it, or did nobody keep it? You call it the best sign of how close a grid came to running short, so I want to know which."
+   },
+   {
+    "quote": "The central plains count only plants out of service.",
+    "why": "Which grid is that? I guess Southwest Power Pool, but its definition never says central plains."
+   },
+   {
+    "quote": "reserves: standby power, and fine adjustments, that a grid operator pays for",
+    "why": "Adjustments of what? Standby power I get; the other half I don't."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "the most of any hour since July 2018",
+    "why": "Reads as if July 2018 was higher. It seems to be only where your data starts. Say 'the highest hour in our records, which begin in July 2018'. I also remember the press calling that day California's all-time record, which is the stronger line if it holds."
+   },
+   {
+    "quote": "Power plants out of service, MW",
+    "why": "For California your own note says this also counts plants that are running, only below full power. Your 'For scale' line has the right words: 'out of service or cut back'. And you offer me 'Compare with' above a chart where the note says California and the plains do not compare."
+   },
+   {
+    "quote": "hours at the limit: added up over all lines: ten lines full for three hours make thirty",
+    "why": "Another note says one line can be listed more than once in the same hour, so ten lines for three hours can come to more than thirty. The definition should say a line can count more than once."
+   },
+   {
+    "quote": "Hours each day with any extra price for scarcity, however small",
+    "why": "By your own note more than half of those hours came to under 5 cents a megawatt-hour, which is nothing. A count like that can make a calm day look tight. Count only the hours above a price that matters."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "This operator's written permission is needed before its {what} can be shown, and we do not have it yet.",
+    "why": "Sounds like a letter from their lawyer. 'We are not allowed to show this yet' would do."
+   },
+   {
+    "quote": "Most hours in a day with any extra price for scarcity, however small",
+    "why": "A machine's column name with a disclaimer stuck on the end. Nobody would say it aloud."
+   }
+  ],
+  "one_change": "Make the sentence under the title answer the title: what pushed California to the edge that day, and whether the lights stayed on."
+ },
+ {
+  "page": "conditions",
+  "who": "student",
+  "purpose": "It lets you go back to a bad day or week for electricity in one part of the country and see how much power people were using, how many plants were down, how full the lines were and what warnings went out.",
+  "click": true,
+  "why": "The title is plain, the thing to try is a single pick, and the list has the Texas freeze of 2021, which I know from the news and could bring to the seminar. The sentence under the title nearly lost me: it gives a number without saying what was counted or what happened to anyone that day.",
+  "after_first": "Charts of early September 2022, hour by hour, with California's power use climbing late each day to its top on the 6th beside what had been forecast, then the plants that were down, the full lines, and a table of the warnings sent out.",
+  "not_understood": [
+   {
+    "quote": "averaged 51,104 MW over its busiest hour",
+    "why": "Averaged 51,104 MW of what: power made, bought or used? The definition of a megawatt gives me homes, but not that. I only guessed 'used' from the chart titles further down."
+   },
+   {
+    "quote": "the grid's saving that hour if the line carried one megawatt more (shadow price)",
+    "why": "Saving of what, and for whom? I cannot see why a line carrying more would save money, so a high number on that chart would tell me nothing. 'Shadow price' does not help."
+   },
+   {
+    "quote": "Highest day of hours at the limit, all lines added up",
+    "why": "I cannot parse 'highest day of hours'. With the definition I work out 'the day with the most hours at the limit', but I still would not know if the total is a lot, because the 'For scale' line covers only power used and plants out."
+   },
+   {
+    "quote": "The grid operator's own record for 6 September 2022 is 52,061 MW",
+    "why": "To me a record is a document. I cannot tell whether this is the highest ever or only what the operator wrote down for that day, and that is the fact I would want to quote in a seminar."
+   },
+   {
+    "quote": "so around noon California's stands above what its customers use",
+    "why": "California's what? I had to go back to find 'demand'. And nothing says why batteries would be charging at noon."
+   },
+   {
+    "quote": "standby power, and fine adjustments, that a grid operator pays for",
+    "why": "Next to 'pays for' I read 'fine' as a penalty. If it means small corrections, I do not know what is being corrected."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "the most of any hour since July 2018",
+    "why": "In a newspaper, 'the most since July 2018' tells me July 2018 was higher. The box 'Or any day since July 2018' makes me think that is only where the figures start. Say 'the most of any hour in these figures, which start in July 2018', and if it was the highest ever on that grid, say that instead."
+   },
+   {
+    "quote": "on the middle day since {first month}",
+    "why": "I read this as the date halfway between then and now. I think it means a typical day, with half the days higher and half lower. 'On a typical day since ...' would do."
+   },
+   {
+    "quote": "at the highest hour {median out} MW of power plants were out of service or cut back",
+    "why": "Right after 'the busiest hour' I take this to be the same hour, when most power was used. From the row 'Highest amount out of service in any hour' I think it means the hour with the most plants out. Say 'in the hour with the most plants out'."
+   },
+   {
+    "quote": "A warning that covers three days has three lines, one for each day.",
+    "why": "Everywhere else on this page a line is a power line. Here it means rows of the table: 'has three rows, one for each day'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "publishes its {what} where automated reading is not allowed, or through an account we do not have",
+    "why": "It sounds like a machine explaining its own trouble. I am a person and could read it myself: tell me where it is published."
+   }
+  ],
+  "one_change": "Rewrite the sentence under the title so it says the 51,104 MW was power being used, and what that day meant for Californians: what they were warned of, and whether the lights stayed on."
+ },
+ {
+  "page": "conditions",
+  "who": "engineer",
+  "purpose": "A look back at the hard days on a few US grids, mostly heat waves and freezes: how much load there was against what was forecast, how much plant was unavailable, which lines were congested, and what the operator warned about.",
+  "click": true,
+  "why": "I know that day's 52,061 MW record, and \"averaged over its busiest hour\" told me at once why your figure is lower; most sites would have mixed the two up. One click to check the outages and warnings against my memory is worth it, but with no reserves, nothing I can see about customers being cut off, and no hourly download, I would not stay long.",
+  "after_first": "Hour-by-hour charts for roughly the first nine days of September 2022: California's demand against the day-ahead forecast with the top on the 6th, megawatts of plant out with the unplanned part marked, the congested lines, and below them the Flex Alerts and emergency notices day by day.",
+  "not_understood": [
+   {
+    "quote": "Each day's busiest hour against its forecast, MW",
+    "why": "The forecast for that same hour, or the highest hour of the forecast? They often fall at different times and give a different error. The page does not say."
+   },
+   {
+    "quote": "Lines at their limit; highest worth of one more megawatt, USD per megawatt-hour",
+    "why": "I only got it from \"(shadow price)\" in the definition; put those words on the chart. It still does not say which market: day-ahead is a plan, real time is what happened. And the title names two things but gives one unit; the count of lines has none."
+   },
+   {
+    "quote": "Batteries charging are counted as demand here, so around noon California's stands above what its customers use.",
+    "why": "Is the charging in the forecast too? If it is not, the noon gap between the two curves is batteries, not a forecast error, and the chart is comparing two different things."
+   },
+   {
+    "quote": "on the middle day since {first month} the busiest hour averaged {median} MW, and at the highest hour {median out} MW of power plants were out of service or cut back",
+    "why": "I guess you mean the median. \"The middle day\" reads as the date halfway through. And these look like two separate medians, which need not come from the same day, though the sentence says they do."
+   },
+   {
+    "quote": "reserves: standby power, and fine adjustments, that a grid operator pays for",
+    "why": "Fine adjustments of what? I guess regulation, the second-by-second balancing, but only because I did the job. Reserves are capacity held back and ready to run, not power."
+   },
+   {
+    "quote": "It is the highest single moment; ours is the average of an hour, so it is lower.",
+    "why": "Which one is lower? As written, the record is both the highest and the lower one. The last \"it\" should be \"ours\"."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "demand: the power the grid has to supply, averaged over each hour",
+    "why": "Not true on the worst days you list. In Texas in February 2021, and in California on 14 and 15 August 2020, customers were cut off, and the figure is then what was supplied, not what was needed. Texas had 20,000 MW cut at the worst point. A reader will see demand fall and think the forecast was far too high. Right words: \"the power the grid supplied, averaged over each hour; where customers were cut off, the need was higher\". And keep one word: the chart says \"power used\", the row says \"demand\"."
+   },
+   {
+    "quote": "averaged 51,104 MW over its busiest hour, the most of any hour since July 2018",
+    "why": "Averaged what? A grid does not average megawatts, its demand does. And \"since July 2018\" sounds as if July 2018 was higher. It was not; I take it that is only where your figures begin. That day holds the operator's all-time record; the one before was 50,270 MW in July 2006. Right words: \"demand on the grid that serves most of California averaged 51,104 MW over its busiest hour, the highest in our figures, which start in July 2018\"."
+   },
+   {
+    "quote": "megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes",
+    "why": "That is a home's use averaged over a whole year. On the days this page is about, a home draws three or four times that; ERCOT itself counts roughly 200 to 250 homes to a megawatt at its peak. Anyone who multiplies your outage figures by 800 will be badly wrong. Also, energy flows; a megawatt is the rate. Right words: \"one million watts: the average use of about eight hundred US homes over a year, but of only about 250 on a very hot day\"."
+   },
+   {
+    "quote": "hours at the limit: added up over all lines: ten lines full for three hours make thirty",
+    "why": "Your own note contradicts it: a line is listed once for each failure guarded against, so ten lines for three hours can make sixty. You are counting line-and-failure pairs; the trade says constraint-hours. And \"full\" is wrong: such a line usually carries less than its own rating, so that it survives the loss of another. Right words: \"each line, with each failure it is guarded against, counted once for every hour\"."
+   },
+   {
+    "quote": "line at its limit: a line or transformer carrying all the power it safely can",
+    "why": "The words can pass, but under a title about strain they read as danger. This is congestion. The market holds lines at their limit every day, and on the plains often most on windy nights with power to spare. It raises the cost; by itself it does not mean the grid was close to failing. Say that beside the chart. It can also be a group of lines, not only one line or transformer."
+   },
+   {
+    "quote": "Since then scarcity raises the price of power itself, so there is no separate figure to draw.",
+    "why": "There is one. Since 5 December 2025 ERCOT clears reserves together with power every five minutes and publishes a real-time price for each kind of reserve; that is where scarcity now shows separately. Right words: \"scarcity now shows in the price of power and in the real-time prices of reserves, which we do not show yet\". Also, 4 December was the last day with the old adder, so \"pick a day before then\" leaves out a valid day."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Highest day of hours at the limit, all lines added up",
+    "why": "Machine talk. I read it three times. \"Most hours at the limit in one day, all lines together\" says it."
+   },
+   {
+    "quote": "Most hours in a day with any extra price for scarcity, however small",
+    "why": "Sounds like a clause in a contract. It also counts two cents the same as thousands of dollars, so it tells me nothing about strain; hours above USD 100 would."
+   },
+   {
+    "quote": "its publisher must agree in writing before we show it, and has not yet",
+    "why": "A lawyer's note about your paperwork. Tell me it is missing and link me to the operator's own page."
+   }
+  ],
+  "one_change": "On the first chart, mark the hours when the operator cut customers off and how many megawatts, because without that the Texas freeze of 2021 looks like demand falling."
+ },
+ {
+  "page": "congestion",
+  "who": "partner",
+  "purpose": "It shows how much bottlenecks on the power grid push prices up in one area and down in another, at what times, and which lines are to blame, for two American grids.",
+  "click": true,
+  "why": "I got the title at once, a sixth of the price is big enough to matter, the number runs to yesterday, and trying it costs me one tap. I would not stay long after that tap: there is no dollar total, and Texas and the Mid-Atlantic, the two grids I hear about most, are missing.",
+  "after_first": "A chart of the hours of the day against the months for that northern price point, darkest where bottlenecks pushed the price up most, so I can see whether it is evenings, winters or all the time.",
+  "not_understood": [
+   {
+    "quote": "in the north of the central plains",
+    "why": "Which states? The grid's own definition runs from North Dakota to the Texas Panhandle, which I would call the Great Plains, so north could be the Dakotas or Nebraska. Name the states and I know at once whether I care."
+   },
+   {
+    "quote": "about a sixth of its price",
+    "why": "The north's price or the south's? I read percentages all day and the base matters. I guess the north's, but I should not have to guess."
+   },
+   {
+    "quote": "The figures do not say what a place would pay if no line were full.",
+    "why": "The same block has a column called 'Added or taken off by full lines'. My first move is to subtract that from the price, and this sentence tells me I can't without telling me why."
+   },
+   {
+    "quote": "Valley Electric's",
+    "why": "I know the other three utilities in that table. This one has no definition, and if it is the Nevada co-op it should not sit under California without a word."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Energy costs the same across a grid.",
+    "why": "Read on its own, it says the opposite of the title. Only one part of the price is the same everywhere. Say: 'The energy part of the price is the same across a grid.'"
+   },
+   {
+    "quote": "Texas, New York, New England and the Mid-Atlantic publish theirs where we may not read or reprint them",
+    "why": "It sounds as if those prices were secret, and 'publish where we may not read' makes no sense to me. Texas prices are on its grid operator's public website. If the trouble is the right to copy them, say: 'their terms do not let us collect or reprint them.'"
+   }
+  ],
+  "tone": [
+   {
+    "quote": "On the {line}, at the limit set in case {contingency} fails, one more megawatt would have saved most",
+    "why": "Sounds like a machine filling in blanks. This is the one sentence on the page with an investment in it, and I have to get through a condition about another line failing before I reach the point. Tell me which line was most worth upgrading and what that was worth, then the fine print."
+   },
+   {
+    "quote": "That worth added up over all its hours, USD per megawatt",
+    "why": "Reads like a bad translation. I would write 'Total value of one more megawatt, USD'."
+   }
+  ],
+  "one_change": "Put the yearly dollar cost of full lines on each grid at the top, the total you say the market monitors already publish, because a price per megawatt-hour does not tell me how big the problem is."
+ },
+ {
+  "page": "congestion",
+  "who": "student",
+  "purpose": "It shows how much more, or less, big buyers pay for electricity in different parts of the Plains and California because the wires to those places cannot carry any more, and which wires those are.",
+  "click": true,
+  "why": "The title is in plain words, the number under it comes with its size (a sixth), and the first step is one press, so I would try it. I would not stay long after that: the lines go by their operator's names with no map, and for a seminar on infrastructure I need to know where things are.",
+  "after_first": "A grid of colored squares for the north, hours of the day against months, darkest green where full lines pushed its price up most, so I could say something like \"it is worst on summer evenings\".",
+  "not_understood": [
+   {
+    "quote": "On the {line}, at the limit set in case {contingency} fails, one more megawatt would have saved most",
+    "why": "Three readings and I am still unsure. The note says a line has another limit for each failure the operator guards against, but not why losing one line should change what a different line may carry."
+   },
+   {
+    "quote": "Year the lines were full",
+    "why": "It sounds as if there was one such year. There is also a second list, Year of the prices, and I cannot tell which list changes which table, or why I would set them to different years."
+   },
+   {
+    "quote": "That worth added up over all its hours, USD per megawatt",
+    "why": "Dollars saved in one hour I can follow. A whole year's total in dollars per megawatt I cannot: is it money somebody paid? Further down you say you cannot add up a bill in dollars, so what was added up here?"
+   },
+   {
+    "quote": "hub: a set of points on the wires whose average price stands for an area",
+    "why": "I follow the sentence, but the North hub is the first thing I am told to press and nothing says which states it stands for. Same trouble with \"Valley Electric's\" under California: I cannot place it."
+   },
+   {
+    "quote": "Each grid's market monitor publishes a yearly total.",
+    "why": "\"Market monitor\" is never explained; it sounds like a screen. If it is an office that writes a yearly report, say so and name the report, because that total is the thing I would want to cite."
+   },
+   {
+    "quote": "publish theirs where we may not read or reprint them",
+    "why": "If it is published, how can you not be allowed to read it? I guess a website's terms forbid it, but I am guessing."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "in the north of the central plains",
+    "why": "Your own definition says this grid runs from North Dakota to the Texas Panhandle. That is the Great Plains. The Central Plains are, more or less, Nebraska and Kansas, so I pictured Nebraska against Kansas. Write \"the Great Plains\"."
+   },
+   {
+    "quote": "in which hours and months full lines raised its price most",
+    "why": "I took \"raised\" to mean above what it would have been with no full lines. Further down you say the figures do not tell that. Say what it is raised above: the one energy price the whole grid shares."
+   },
+   {
+    "quote": "Energy costs the same across a grid. Full lines put a place above or below that.",
+    "why": "Read alone, the first sentence denies the title. You mean one part of the price is the same everywhere: \"The energy part is the same across a grid; full lines, and power lost on the way, put a place above or below it.\""
+   },
+   {
+    "quote": "about a sixth of its price",
+    "why": "Whose price, the north's or the south's? The south is the last place named. Say \"about a sixth of the northern price\", if that is what you mean."
+   },
+   {
+    "quote": "SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle",
+    "why": "Another note says this market grew to the west on 1 April 2026. Then the definition leaves out its newest part. Add how far west it now goes."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "In 2026, to 24 December,",
+    "why": "It sounds like a form filling in its own blanks. A person would say \"So far in 2026\" and put the date in brackets. \"USD 5.34\" in the same sentence adds to it: a newspaper would print $5.34."
+   },
+   {
+    "quote": "California adds a part for CO2 since 1 May 2026",
+    "why": "It reads like a translation. \"Since 1 May 2026 California's price has also had a part for CO2\" is how a person would say it."
+   }
+  ],
+  "one_change": "In the first sentence, name the states you mean by the north and the south, and put a small map of the two beside it."
+ },
+ {
+  "page": "congestion",
+  "who": "engineer",
+  "purpose": "It shows how much transmission congestion pushed day-ahead prices up or down at the hubs and utility areas of SPP and CAISO, and which constraints were binding, how often and at what time of day.",
+  "click": true,
+  "why": "The second line gives me a number, the right unit, a period and a cause, and below it are binding constraints with hours and shadow prices, which I normally dig out of the operators' files. But I had to work out for myself that this is SPP's day-ahead market, North hub against South hub.",
+  "after_first": "A table of hours against months for SPP's North hub, green where congestion put its price up and blue where it brought it down, in USD per MWh, with its monthly averages in charts below.",
+  "not_understood": [
+   {
+    "quote": "about a sixth of its price",
+    "why": "Whose price, the north's or the south's? They are more than USD 5 apart, so the share is not the same for both."
+   },
+   {
+    "quote": "Worth of one more megawatt, USD an hour, on average",
+    "why": "Average over the hours at the limit, or over all hours of the year? The sentence above the lists, 'in an average hour, over {hours} hours of {year}', does not settle it, and for a line that is rarely at its limit the two are many times apart."
+   },
+   {
+    "quote": "Year the lines were full",
+    "why": "As the name of a menu this tells me nothing. I guess it sets the year for the two lists of lines, and 'Year of the prices' the year for the table of places, but I would have to try both to find out."
+   },
+   {
+    "quote": "The darkest square is {hours} hours, all years together.",
+    "why": "Does this table ignore the year I picked in the menu? And if it adds the years up, a month that falls in more years of the file looks fuller than it is. A share of hours would not have that problem."
+   },
+   {
+    "quote": "publish theirs where we may not read or reprint them",
+    "why": "Those operators post their binding constraints on public pages, and people in my job read them every day. I suppose their terms do not let a program collect them or a site reprint them. If so, say that."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "worth of one more megawatt: the grid's saving that hour if the line carried one megawatt more (shadow price)",
+    "why": "A line at its limit cannot carry one more. The shadow price is what a higher limit would save. And 'the grid' saves nothing: the saving is in the total cost of supply. Right words: 'how much less that hour's power would have cost to supply, in total, if the line's limit had been one megawatt higher (shadow price)'."
+   },
+   {
+    "quote": "line at its limit: a line or transformer carrying all the power it safely can",
+    "why": "These are day-ahead market results: the limit was reached in the auction's plan, not measured on the wire. In real time the hours differ. Many of these limits also keep room for the loss of another line, so the line itself is loaded below its rating. 'When this line is full, by hour and month' makes a reader think somebody metered it. Right words: 'a line or transformer to which the day-ahead plan gives all the power it may safely carry, with room kept in case another line fails'."
+   },
+   {
+    "quote": "Added or taken off by full lines, USD per MWh",
+    "why": "This is the congestion part of the price, counted from the operator's reference price, not from a price without congestion. Your own note says the figures 'do not say what a place would pay if no line were full', so for one place you cannot say added, taken off, raised or cut. Only the difference between two places, like the USD 5.34, stands by itself. Right words: 'Above or below the grid's energy price because of full lines, USD per MWh'."
+   },
+   {
+    "quote": "The {other line} was at its limit longest, {n} hours.",
+    "why": "By your own note each row is one limit, a line paired with one possible failure. So this counts the hours of one limit, not of the line. A line whose hours are split over several failures can be at its limit longer and still rank lower. Right words: 'The limit reached in the most hours was that of {other line} in case {contingency} fails, {n} hours'. The same goes for '{n} lines and other equipment' if it counts rows."
+   },
+   {
+    "quote": "California adds a part for CO2 since 1 May 2026",
+    "why": "Reads as if carbon entered California's price in 2026. Its gas plants have had the cost of allowances in their offers since 2013. What is new is a separate greenhouse gas part, which came when California's day-ahead market took in utilities outside the state. That is a break in the series like the one in the central plains, and you warn only about the plains. Right words: 'since 1 May 2026, when its day-ahead market took in utilities outside California, California also shows greenhouse gas costs as a separate part'."
+   },
+   {
+    "quote": "SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle",
+    "why": "Out of date by your own note that the market grew to the west on 1 April 2026. It now also runs part of the western grid, in Colorado, Wyoming and Utah among others. Right words: 'the grid operator from North Dakota to the Texas Panhandle and, since April 2026, for parts of the mountain West'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "That worth added up over all its hours, USD per megawatt",
+    "why": "Reads like a machine translation. The unit is right, the words are not. 'Sum over its hours at the limit, USD per megawatt' says it."
+   },
+   {
+    "quote": "Full lines, as a share of the price",
+    "why": "Machine shorthand. Lines are not a share of a price, their effect is. 'Effect of full lines, percent of the price'."
+   }
+  ],
+  "one_change": "Name the market and the two points in the sentence under the title (SPP's day-ahead market, North hub against South hub, and whose price the sixth is of), so that I know at once what the USD 5.34 is and it matches the 'North hub' you tell me to press."
+ },
+ {
+  "page": "cost_of_power",
+  "who": "partner",
+  "purpose": "It estimates the yearly power bill a big datacenter would have run up by simply buying at the going market rate, and lets you change the place, the size and how it buys or runs to see what moves that bill.",
+  "click": true,
+  "why": "I put money into this subject, the page opens with one dated figure I could repeat in my next meeting, and the thing to try is a single menu. What nearly loses me is that I cannot tell whether 30 million a year is a lot, and \"before delivery, taxes and fees\" tells me it is not the whole bill.",
+  "after_first": "California's yearly bill in millions, to set against the 29.72 million, and a good deal higher because everyone says California power is expensive; but the large figure is labelled an average price, so I may get dollars per megawatt-hour and have to hunt for the millions.",
+  "not_understood": [
+   {
+    "quote": "Size, MW",
+    "why": "Is that what the computers draw, or everything that goes through the meter? When a developer pitches me a hundred megawatts he often means the computers alone, with cooling on top. The page has a cooling multiple further down, so I cannot tell which hundred the 29.72 million pays for."
+   },
+   {
+    "quote": "Extra cost to build, USD per kW",
+    "why": "Extra over what? Building in B's place instead of A's, or the equipment that lets a site cut back? The note only says it starts at zero because no cost was published. If it means the place, property brokers publish building costs by city every year."
+   },
+   {
+    "quote": "Years of prices for 'Which of two choices costs less?'",
+    "why": "It is a setting in the box at the top, named after a question that only comes up in the fifth part of the page, so I cannot tell what it changes. 'Change it in scenario A', in the same box, has the same problem: I have not met a scenario A yet."
+   },
+   {
+    "quote": "Total, if the site has one meter and a power factor of 1",
+    "why": "The definition says it is how well a site uses its current and that one is perfect. I still do not know what that does to a bill, or whether a real site gets near one, so I do not know which of the two totals to use."
+   },
+   {
+    "quote": "two for California and one for New England",
+    "why": "The page offers Texas, California and the central plains. I do not know what New England is doing in the check, or where I would see that price."
+   },
+   {
+    "quote": "A power plant that sells to a datacenter beside it gives up this price.",
+    "why": "Gives it up how? My guess is that the plant could have sold to the grid at this price, so it is the least it would take in a deal with a neighbour. If that is the point, say so, because those are the deals I hear about."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Pick California (CAISO) under Grid and see what the same electricity would have cost at wholesale prices there.",
+    "why": "The page's own note then says a site there usually pays its utility's rate, not this price. So the first thing I am told to try gives me a number most sites there would not pay, and in a hurry I would take it for California's real cost. Put that warning in this line, or start me on something a Texas site could really do, such as switching off in the dearest hours."
+   },
+   {
+    "quote": "a hundred-megawatt datacenter in North Texas would have paid USD 29.72 million",
+    "why": "Only if it drew the full hundred megawatts in every hour of the year, and most run below their rating. The page says 'the same in every hour' further down, but not here. Say 'a datacenter drawing a hundred megawatts around the clock'."
+   },
+   {
+    "quote": "We have compared no wholesale price for Texas.",
+    "why": "The page opens on a Texas figure given to four digits, and only at the very foot admits it has checked no Texas price against anyone else's. In my trade that is a material disclosure, and it belongs next to the number."
+   },
+   {
+    "quote": "Texas (ERCOT); California (CAISO); Central plains (SPP)",
+    "why": "The biggest cluster of datacenters in the country is Northern Virginia, and it is not on the list. Nothing beside the list says so. From another message I gather some publishers have not given permission: name the missing grids and that reason right under the menu."
+   },
+   {
+    "quote": "Starts at {value}: an NVIDIA DGX H100 server's rated power, shared by eight chips.",
+    "why": "The H100 is a 2022 chip, and what goes into new datacenters now draws a good deal more per chip. So the big figure 'Electricity for one AI chip, each hour' is not the figure for anything being built today. Name the chip on that figure: 'for one NVIDIA H100'."
+   },
+   {
+    "quote": "Starts at {value}: what Lazard, an investment bank, uses for a power plant.",
+    "why": "The number is hidden from me here, so this is a thing to check. As I remember it, Lazard has owners asking 12 percent, and 7.7 percent is its blend of owners and lenders after tax. If the box starts near 7.7, 'return the owners ask for' is the wrong label: it is the cost of capital, owners and lenders together."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "At each hour's real-time wholesale price, with no contract, a hundred-megawatt datacenter in North Texas would have paid",
+    "why": "Two conditions before I learn who is paying, and a third after the number. It reads like a clause in a contract, not a first line. Start with the datacenter and the 29.72 million, then give the conditions."
+   },
+   {
+    "quote": "The cost of all years, as one sum paid today",
+    "why": "That is present value. Spelled out like this it sounds like a lesson and I have to translate it back. Put '(present value)' on the row itself, as you did with '(hurdle rate)'."
+   }
+  ],
+  "one_change": "Put the electricity cost of one chip's hour in the first line, next to what that chip rents for by the hour, so I can see in ten seconds whether power is a big cost or a small one."
+ },
+ {
+  "page": "cost_of_power",
+  "who": "student",
+  "purpose": "You make up a datacenter, say where in Texas, California or the plains it stands, and the page tells you roughly what a year of its electricity would have cost if it had bought it straight from the market.",
+  "click": true,
+  "why": "It gives me a real sum for a real place, and the first thing to try is a single menu, so finding out whether California is dearer costs me nothing. After that I would look at the part on how much new demand is approved, which is what my seminar would talk about, and leave the scenarios to people who are going to build one.",
+  "after_first": "The yearly total in millions changes from the North Texas figure to a California one, so I can say which is dearer, and I would hope to see both at once instead of having to remember 29.72.",
+  "not_understood": [
+   {
+    "quote": "Years of prices for 'Which of two choices costs less?'",
+    "why": "It sits in the box I am told to use first, but it names a question I only meet in the fifth part of the page. At that point I do not know which two choices, or what the years are for."
+   },
+   {
+    "quote": "Power for each AI chip, its share of the server",
+    "why": "The second half does not join on to the first: is it the chip's own power, or a slice of the whole server's? The answer sentence says 'its share of the server and of the cooling included', and that I can follow. 'Server' has no definition either."
+   },
+   {
+    "quote": "In the hours off: what a chip must earn to pay for its electricity",
+    "why": "If the chip is off, it earns nothing and uses nothing, so I cannot tell what this row is measuring."
+   },
+   {
+    "quote": "A power plant that sells to a datacenter beside it gives up this price.",
+    "why": "I guess it means the plant could have sold to the grid at this price instead, but I had to guess, and I do not see why I am being told."
+   },
+   {
+    "quote": "Total, if the site has one meter and a power factor of 1",
+    "why": "The definition says one is 'perfect', but not why that, or the number of meters, changes the bill, or whether a real site is ever like that."
+   },
+   {
+    "quote": "CO2 per megawatt-hour, its own hours against the grid's average, kilograms",
+    "why": "I do not know what 'its own hours' are. If it runs the same in every hour, the first choice in the menu, its hours are everybody's hours and there seems to be nothing to compare."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "What would it have paid?",
+    "why": "The first thing I am told to do is pick California, and there the page gives a price and then says a site 'usually pays its utility's rate, not this price'. So for two of the three grids the answer under this heading is not what it would have paid, and someone who only compares the two numbers takes home the wrong lesson. 'What would it have cost at wholesale prices?' would be true everywhere."
+   },
+   {
+    "quote": "We have compared no wholesale price for Texas.",
+    "why": "This is honest, but it is at the foot, and the figure the page opens with is a Texas one. The number I am most likely to quote is one it has not checked against anything published, and that belongs beside the number. By its own list (California and New England) the central plains has not been compared either, and the sentence does not say so. New England is not a place I can pick here."
+   },
+   {
+    "quote": "Zones: the price buyers pay there",
+    "why": "Austin and San Antonio are in this list. I believe both cities own their electric utilities, so a datacenter there would buy from the city at the city's rate. The warning about paying the utility's rate is listed only for California and the central plains, and it seems to be needed for those two cities as well."
+   },
+   {
+    "quote": "In {month} factories and other industrial customers in California paid USD {paid} a megawatt-hour, delivery included",
+    "why": "As written here, this also appears when I pick the central plains, and then it answers me about California. If the name does change with the place, ignore this."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "{documents} public documents give {n} figures on large new users in {place}: {mws} in megawatts and {waits} as a waiting time. The newest is of {date}.",
+    "why": "A machine counting its own files. The heading asks how much new demand is approved, and this tells me how many figures are on the shelf, not what any of them says."
+   },
+   {
+    "quote": "USD 29.72 million",
+    "why": "It reads like a bank form. An American newspaper would write $29.7 million, and this is the first number I meet."
+   }
+  ],
+  "one_change": "Start the sentence under the title with the datacenter and the sum instead of 'At each hour's real-time wholesale price, with no contract', and add a yardstick, such as that this is the electricity of about eighty thousand homes, because USD 29.72 million alone does not tell me whether that is a lot."
+ },
+ {
+  "page": "cost_of_power",
+  "who": "engineer",
+  "purpose": "It works out from past market prices, hour by hour, what a datacenter of a given size would have paid if it had bought all its electricity on the wholesale market in Texas, California or the central plains, and lets you compare places and ways of running.",
+  "click": true,
+  "why": "I can check the first sentence in my head: USD 29.72 million over 876,000 MWh is about USD 34 per MWh, which is about right for that zone, and it says what it leaves out. Most sites fail there, so I would try it, but I would not quote it yet: the foot of the page says the Texas price, which is the headline, was never compared with a published one.",
+  "after_first": "The yearly total and the average price switch at once to a California price area for the same 876,000 MWh, with a note that a site there would really pay its utility's rate, which is far higher.",
+  "not_understood": [
+   {
+    "quote": "Moves some work to cheaper hours each day",
+    "why": "A site that already draws its full 100 MW in every hour has no room to take more in the cheap hours. Does it go above its size, or was it running below it? The page does not say."
+   },
+   {
+    "quote": "Off in up to {n} hours a year, picked from day-ahead prices",
+    "why": "The day-ahead auction shows tomorrow only. To know which hours are the dearest of a year you need a price limit set beforehand, or the whole year in hand. The line does not say which rule it uses."
+   },
+   {
+    "quote": "Southern California; Central California; Northern California",
+    "why": "Are these SP15, ZP26 and NP15? Those are trading hubs, an average of what generators are paid. Buyers there pay the price of their utility's area. Without the market's own names I cannot tell which price I am looking at."
+   },
+   {
+    "quote": "Electricity at the {area} average price",
+    "why": "Average over what: the hubs, the zones, or every point on the grid? Weighted by load or not? These give different numbers."
+   },
+   {
+    "quote": "Years of prices for 'Which of two choices costs less?'",
+    "why": "A setting in the first box, named after a heading five parts further down. I cannot tell whether it changes the figures in front of me."
+   },
+   {
+    "quote": "Extra cost to build, USD per kW",
+    "why": "Extra over what, and per kW of what: the grid connection, the chips, the whole site? If it means the datacenter itself, published costs do exist, so 'we found no published cost' puzzles me."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "a hundred-megawatt datacenter in North Texas would have paid USD 29.72 million for electricity in the twelve months to November 2026, before delivery, taxes and fees",
+    "why": "True only if it draws 100 MW in every hour of the year, and a site called 100 MW rarely does. Say 'a datacenter drawing 100 megawatts in every hour'. Line losses and reserves (ancillary services) are also left out and not named, and buyers in ERCOT pay both on top of this price."
+   },
+   {
+    "quote": "High-voltage lines, all of Texas: the state regulator's yearly rate",
+    "why": "Not all of Texas. That single rate covers the ERCOT grid only. El Paso, much of the Panhandle and part of East Texas are outside it, and the page's own definition says ERCOT runs 'most of Texas'. Say 'all of ERCOT'."
+   },
+   {
+    "quote": "What each Texas utility charges for delivery, USD per MWh",
+    "why": "Wrong unit for a charge. At high voltage they bill by the kilowatt at the peaks, and by the meter, not by the MWh. USD per MWh is a conversion that holds only for a site that runs flat. Say 'What delivery comes to per MWh, for {size} in every hour'."
+   },
+   {
+    "quote": "carbon intensity: the CO2 released for each megawatt-hour made",
+    "why": "The figures say 'for each megawatt-hour it used'. Made and used are two different numbers, and the EIA publishes both: 'used' counts imports, and California imports a lot. Say which one it is and use the same word in both places."
+   },
+   {
+    "quote": "Hours with a shortage charge of USD {level} or more, to {date}",
+    "why": "The unit is missing: it is USD per MWh, an adder inside the price and not a charge on a bill. As I remember, ERCOT ended this adder on 5 December 2025, when it began to price reserves together with energy. So in the twelve months to November 2026 the count covers about four days, and a zero will be read as 'no shortage all year'. Put that in the row, not in a hover."
+   },
+   {
+    "quote": "A site in {place} usually pays its utility's rate, not this price.",
+    "why": "The page says this only for California and the central plains. It is just as true of Austin and San Antonio, which are in the Texas list: the city's own utility is the only seller there, so a datacenter does not buy at that zone's price. Show the same warning for them."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Sums by the Energy Research Warehouse.",
+    "why": "Sounds like a school exercise, and it is the wrong word: a sum is a total, and these are averages and products. Say 'Calculated by the Energy Research Warehouse', and 'the same calculation in Stata' at the foot."
+   }
+  ],
+  "one_change": "Name the exact price point in the first sentence, ERCOT's North load zone (LZ_NORTH), and say it is for 100 MW drawn in every hour, so that I can check the figure against my own records before I trust the rest."
+ },
+ {
+  "page": "curtailment",
+  "who": "partner",
+  "purpose": "It shows how much wind and solar power gets thrown away, mostly in California but also in Texas and the central plains, at which hours, for what reason, and whether batteries could have soaked it up.",
+  "click": true,
+  "why": "I get the title and the half a million homes in ten seconds, and it asks for only one tap, so I would give it that: power wasted at set hours is the pitch I hear from storage companies. I would not stay much longer, because the opening has no dollars in it.",
+  "after_first": "The charts switch to California's worst month, April 2026 as I read it, with a bar for each hour that is tallest around midday, and a split between full power lines nearby and too much power for the whole grid.",
+  "not_understood": [
+   {
+    "quote": "What a {4}-hour battery could have taken in, {2026}",
+    "why": "One battery, or all of them? Four hours tells me how long it lasts, not how big it is. Only a table head further down, 'As many as California has', hints that it may be the whole state's worth."
+   },
+   {
+    "quote": "What {4}-hour batteries could have caught, in percent of what batteries took in",
+    "why": "I expected a percent of the wasted electricity. Measured against what batteries took in, I cannot tell whether a high number is good or bad."
+   },
+   {
+    "quote": "Below and above what plants said they could keep up, by hour, MWh",
+    "why": "What is below and above? It never says 'output'. And the definition calls this the most a plant can keep up, so I do not see how anything gets above it until I reach the note about timing."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "On {88} of the {97} days to {24 December 2026}, wind and solar plants made {y} percent less than they had reported they could keep up.",
+    "why": "It reads as if nothing was lost on the other nine days. I think it means there is no data for them. The count does not fit either: the page says it began collecting on 28 September and has nothing from before, and from then to 24 December is 88 days, not 97. Say 'Over the 88 days we have data for, plants made {y} percent less than...' and give the first day."
+   },
+   {
+    "quote": "California left unused 6.52 percent of the electricity its wind and solar plants could have made",
+    "why": "Two decimals sound settled. Lower down the page admits the operator has two output figures, that it used the one giving the lower share, and that which is final is open. Say 'about 6.5 percent', and say how much higher it is by the other count."
+   },
+   {
+    "quote": "Of the unused electricity, the part that fell while batteries were charging",
+    "why": "To a finance person 'fell' means went down, so I first read this as batteries cutting the waste, nearly the opposite of the point. Say 'Share of the unused electricity lost while batteries were charging'. Same problem in 'the part that fell in hours priced below zero'."
+   },
+   {
+    "quote": "When the lines are full, or there is more sun and wind than anyone can use, the grid operator has plants make less.",
+    "why": "It sounds like an order. The page's own table lists three ways, with the price falling below what the plant asked for first and a direct order last. Say 'the price drops until plants turn down, or the grid operator orders them to'. And 'than anyone can use' is too strong; 'than the grid can take at that hour' is safer."
+   },
+   {
+    "quote": "Nobody publishes where it went unused, so we use an average price",
+    "why": "A flat claim about everybody. All the page can know is that it has not found it, which is how it puts it for Texas: 'We have found no such figure'. Use the same words here."
+   },
+   {
+    "quote": "choose one of them on the left",
+    "why": "I am on a phone, where a box like that usually sits on top, not on the left. Say 'in the Grid list'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Which is final is open.",
+    "why": "Reads like a machine translation; I had to go over it twice. Say 'It is not settled which one is final.'"
+   },
+   {
+    "quote": "The trade calls it curtailment.",
+    "why": "Sounds like an old schoolbook, and in my world 'the trade' is a position somebody put on. Say 'the industry'."
+   }
+  ],
+  "one_change": "Put the money in the first line: next to the half a million homes, say in dollars what that electricity was worth at those hours' prices, which the page already works out far below."
+ },
+ {
+  "page": "curtailment",
+  "who": "student",
+  "purpose": "It counts how much wind and solar power gets thrown away in California, the plains and Texas, shows at what time of day and for what reason, and asks whether batteries could have saved it.",
+  "click": true,
+  "why": "The title is plain, \"half a million homes\" is something I can bring to a seminar, and the thing to try tells me what I get for one press. I would read as far as the reasons and quit at the batteries, where I can no longer tell what is being measured.",
+  "after_first": "California's worst month, April 2026 if I read the note right, with a bar for each hour of the day, tallest around midday, and a split between full power lines and too much power for the whole grid.",
+  "not_understood": [
+   {
+    "quote": "Hours the battery lasts",
+    "why": "It is one of the three choices in the box at the top, and nothing so far has mentioned a battery. The definition tells me what the hours mean, but not whose battery it is or what changes on the page if I pick another number."
+   },
+   {
+    "quote": "What {4}-hour batteries could have caught, in percent of what batteries took in",
+    "why": "I read it three times. A percent of the unused electricity I would understand. A percent of what batteries took in I cannot picture, and I cannot tell whether a big number is good or bad news."
+   },
+   {
+    "quote": "As many as California has, MWh",
+    "why": "As many what? It sounds like a number of batteries, but the unit is an amount of electricity."
+   },
+   {
+    "quote": "Below and above what plants said they could keep up, by hour, MWh",
+    "why": "The title has no subject: what is below and above? I also do not see how a plant can make more than the most it says it can make. The note about the morning hours helps a little, but only after the chart has lost me."
+   },
+   {
+    "quote": "The plant offered to run at any price, and the market cut it back",
+    "why": "If it will take any price, I would expect it to be cut last. I do not know how a market cuts anyone back, or how this differs from the direct order in the next row."
+   },
+   {
+    "quote": "Lost tax credits are not counted.",
+    "why": "Which tax credits, and who loses them? This is the only mention, and for someone studying American policy it is the most interesting half-line in that section."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "On {88} of the {97} days to {24 December 2026}, wind and solar plants made {y} percent less than they had reported they could keep up.",
+    "why": "I read this as: they fell short on 88 days and did not on the other 9. The chart title and the \"days missing\" label suggest the 9 days are simply not in the count. Better: \"We have figures for 88 of the 97 days to 24 December 2026. Over those 88 days, wind and solar plants made y percent less than they had reported they could keep up.\""
+   },
+   {
+    "quote": "California left unused 6.52 percent of the electricity its wind and solar plants could have made from January to October 2026, a year's supply for about half a million US homes.",
+    "why": "\"A year's supply\" hangs on the nearest thing, which is everything the plants could have made, so it can be read as all of California's wind and sun serving only half a million homes. Ten months followed by \"a year's\" trips me too. Better as its own sentence: \"The unused part would supply about half a million US homes for a year.\""
+   },
+   {
+    "quote": "6.52 percent",
+    "why": "Two decimals promise an exactness the page takes back lower down, where it says the operator has two output figures and the share would be higher by the other one. I would quote 6.52 in a paper and be caught out. Say \"about 6.5 percent\", and say how much higher the other count makes it."
+   },
+   {
+    "quote": "Solar that could have been made",
+    "why": "In the key of the Texas chart by day this reads as everything the sun could have given, and the hourly Texas chart uses \"what could have been\" in just that sense. Here it seems to mean only the part that was not made. The card has the right words: \"could have been made and was not\"."
+   },
+   {
+    "quote": "California left unused",
+    "why": "The page's own definition says CAISO runs the grid for most of California, not all of it. I only learn that by pointing at a word. Say \"most of California\" once near the top, or I will repeat it as a figure for the whole state."
+   },
+   {
+    "quote": "Of the unused electricity, the part that fell while batteries were charging",
+    "why": "I first read \"fell\" as \"went down\". It means \"happened\". Better: \"the part left unused in hours when batteries were charging\"."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Which is final is open.",
+    "why": "Reads like a telegram or a translation. A person would say: \"The operator has not said which one is final.\""
+   },
+   {
+    "quote": "{150} months have a share, and {1} has too few days for one.",
+    "why": "This is a program reporting on itself. I do not need the tally to read the chart."
+   },
+   {
+    "quote": "How plants were turned down, as the grid operator reports since 2026",
+    "why": "Sounds translated: it should be \"has reported since 2026\". \"Turned down\" also sounds at first as if the plants were refused something."
+   },
+   {
+    "quote": "Hours when wholesale power cost under USD 5 a megawatt-hour, {Southern California}",
+    "why": "On a page only about American grids, \"USD 5\" reads like a bank form. A newspaper would print $5."
+   }
+  ],
+  "one_change": "In the sentence under the title, say what share of it was lost because the power lines nearby were full: that is the infrastructure story I came for, and now I have to work it out from two MWh figures further down."
+ },
+ {
+  "page": "curtailment",
+  "who": "engineer",
+  "purpose": "It keeps count of how much wind and solar output gets curtailed in the California, SPP and Texas areas, by month and by hour, and for California it also tries to say why, what it was worth and what batteries could have done about it.",
+  "click": true,
+  "why": "The first line tells me what the percent is a percent of and for which months, which most energy sites skip, and the method is one link away. I would press the record month to see whether the hours and the split between congestion and oversupply match what I saw from the desk.",
+  "after_first": "One month, almost surely in spring, with the hourly bars piled up from about nine in the morning to five in the afternoon, and a split between full lines and oversupply.",
+  "not_understood": [
+   {
+    "quote": "As many as California has, MWh",
+    "why": "As many what? Four hours is a duration, not a size, and a count of batteries is not in MWh. If you mean a fleet with California's megawatts and four hours of storage, say so and give the megawatts."
+   },
+   {
+    "quote": "What {4}-hour batteries could have caught, in percent of what batteries took in",
+    "why": "I cannot say what 100 percent would mean. The top is energy that was never made, the bottom is charging that did happen, and I have to guess that it is only the charging in those same hours."
+   },
+   {
+    "quote": "Hours when wholesale power cost under USD 5 a megawatt-hour, {Southern California}",
+    "why": "Day-ahead or real-time? The counts can differ a lot. A column called 'Which price' makes me suspect the places are not all on the same one, and then ranking them means little."
+   },
+   {
+    "quote": "what plants said they could make: the most each plant reports it can keep up, hour by hour",
+    "why": "I take this to be ERCOT's High Sustained Limit, but I had to guess. The page never gives the name, so I cannot check it against the source."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Wind and solar electricity left unused",
+    "why": "This sounds as if it was made and thrown away. It was never made: the plants were turned down. The next line gets it right with 'could have made', the title does not. Say 'How much wind and solar was turned down'."
+   },
+   {
+    "quote": "California left unused 6.52 percent",
+    "why": "Two things. It is the California ISO's area, not the state: Los Angeles, Sacramento and Imperial run their own grids, and your own definition says 'most of California'. And two decimals are false precision when a note further down says there are two output figures for 2026 and the other one gives a higher share. Say 'about 6.5 percent' and print the other result beside it."
+   },
+   {
+    "quote": "there is more sun and wind than anyone can use",
+    "why": "Oversupply is all generation against demand, not sun and wind alone. Gas plants at minimum load, nuclear, hydro and imports can still be running in those hours. Say 'or when all plants together make more than the area can use, store or export'."
+   },
+   {
+    "quote": "Full lines near the plants were the reason",
+    "why": "The line that limits a plant can be a long way from it. The operator's word 'local' is a category, not a distance. Say 'lines between the plants and the customers were full'. Same slip in 'beside a full line the true price was lower still': that holds only on the plants' side, and across the line the price was higher. Say 'behind a full line'."
+   },
+   {
+    "quote": "How plants were turned down, as the grid operator reports since 2026",
+    "why": "As far as I know, CAISO's daily curtailment reports have shown these same three types (economic, self-schedule cut, exceptional dispatch) for about ten years. If only your file starts in 2026, say 'in the file we use, since 2026'."
+   },
+   {
+    "quote": "Where the wholesale price falls close to zero",
+    "why": "Under USD 5 also counts every hour below zero, and in a California spring there are many of those. Say 'near zero or below'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "a year's supply for about half a million US homes",
+    "why": "The press-release unit. By the page's own definition of a megawatt-hour it comes to about 5 TWh, so print that. Ten months of output against 'a year's supply' also made me read it twice."
+   },
+   {
+    "quote": "Which is final is open.",
+    "why": "Reads like a machine translation. Say 'We do not know yet which one is final.'"
+   },
+   {
+    "quote": "Taken in by California's batteries",
+    "why": "Batteries charge. The page defines the word charging, then says 'taken in' and 'caught' instead, as if talking to a child."
+   }
+  ],
+  "one_change": "Put the energy and the right area in the first line: 'In the California ISO's area about 5 TWh of wind and solar (going by your own homes figure) was curtailed from January to October 2026, about 6.5 percent of what the plants could have made.'"
+ },
+ {
+  "page": "data",
+  "who": "partner",
+  "purpose": "The stockroom behind an energy data site: a catalogue of its raw tables, who each one came from, and a way to pull the permitted ones into Excel.",
+  "click": false,
+  "why": "I got the point in ten seconds, but the payoff is a spreadsheet file and I'm on a phone, and five weeks of hourly power prices is too short to check a founder's numbers against. I'd forward it to an associate and go to the page about what a datacenter would pay for electricity, the one line here that made me curious.",
+  "after_first": "A long list of tables drops open, I tap Download on one, and my phone saves a file with a few lines of source text on top and rows of dates and numbers under them.",
+  "not_understood": [
+   {
+    "quote": "not yet: some places need permission",
+    "why": "Which places: states, power markets, cities? Places don't need permission, the site does. And if part of the table is open, I don't see why I can't have that part."
+   },
+   {
+    "quote": "Of these, free to publish",
+    "why": "Free for whom? I can't tell if it means no charge to me, that they are allowed to put it out, or that I may use the numbers in a deck, which is the one I care about."
+   },
+   {
+    "quote": "Show the code",
+    "why": "Code that does what? My guess is the lines for Python, Stata or R, but the page says those packages can't be installed yet, so I'd be shown something that doesn't run."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "{n} tables: {n} open, whole or in part; {n} waiting for permission",
+    "why": "The line under the title says the open ones download, but a table open in part says \"not yet\" in the Download column. So this counts as open some tables I can't get. Better: \"{n} to download now, {n} open only in part, {n} waiting for permission\"."
+   },
+   {
+    "quote": "our package loads the tables into it",
+    "why": "Said of Python, Stata and R as if it works today; lower down the page says the packages are not released and cannot be installed. Right words: \"our package, not released yet, will load the tables into it\"."
+   },
+   {
+    "quote": "the open ones download as a spreadsheet file: US crude oil imports month by month since 1920, hourly power prices for the last five weeks",
+    "why": "Two items after a colon read as the whole stock, so at a glance I thought the site had two tables. Say \"for example\" before them."
+   },
+   {
+    "quote": "Every publisher: its reports, its tables here and its license",
+    "why": "Not every one: just under it comes \"Other publishers: {n}, whose tables are not in the list above\". Right words: \"The publishers of the tables listed above\"."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Rows of data we hold, open or not",
+    "why": "The first number under the title counts rows I can't have. In a pitch I'd call that a vanity metric; the number I want is how many tables I can download today."
+   },
+   {
+    "quote": "To cite a table, copy the citation from the first lines of its file.",
+    "why": "Homework rules right under the title, before I've seen a single number. It tells me the page is for students, not for me."
+   },
+   {
+    "quote": "A table of more than 500,000 rows stops with an error, so you never get part of one unawares.",
+    "why": "It sells a failed download as a favor, and nobody I know says \"unawares\"."
+   }
+  ],
+  "one_change": "Let me tap a table and see its latest rows right on the page, because on a phone I'll look at a number but I won't open a spreadsheet file."
+ },
+ {
+  "page": "data",
+  "who": "student",
+  "purpose": "It is a catalogue of American energy statistics, gathered from government offices and other publishers, where I can take a table away as a spreadsheet along with the footnote for it.",
+  "click": true,
+  "why": "Oil imports month by month back to 1920, with the source and a citation already in the file, is something I could use in a seminar paper. I would give up if most of the list turned out to be recent, or marked \"not open yet\".",
+  "after_first": "A long list of tables with the years each one covers and, when I press Download, a file that opens in Excel with a few lines about the source and a citation at the top and one row per month below, though I expect some tables to say \"not open yet\" where the button should be.",
+  "not_understood": [
+   {
+    "quote": "hourly power prices for the last five weeks",
+    "why": "I pay one rate on a monthly bill. Whose price changes every hour, and where? None of the definitions says, and this is in the second line I read."
+   },
+   {
+    "quote": "Of these, free to publish",
+    "why": "Free for me to print in my paper, or free for you to put on this site? Further down the word is \"open\", and I cannot tell whether it counts the same tables."
+   },
+   {
+    "quote": "Show the code",
+    "why": "What code? It could be the program that made the table, the lines to load it, or a catalogue number. The notes on the columns never mention this one."
+   },
+   {
+    "quote": "not yet: some places need permission",
+    "why": "What places: cities, states, or spots in the table? I cannot tell what part is missing or who has to say yes."
+   },
+   {
+    "quote": "a model, which can misread, took at least one column from news or filings; cite the document linked",
+    "why": "Which column? And what filings, court or company? Before I quote a number I need to know whether a machine read it, and this does not tell me which ones to check."
+   },
+   {
+    "quote": "shown on this site only",
+    "why": "Shown where? The list tells me about a table, but I see no button for looking at its numbers here. If these words stand where Download should be, I cannot do the first thing the page told me to do."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "the open ones download as a spreadsheet file: US crude oil imports month by month since 1920, hourly power prices for the last five weeks",
+    "why": "After the colon I first read this as the full list, as if only two tables were open. If they are examples, say so: \"for example, US crude oil imports month by month since 1920, or hourly power prices for the last five weeks\"."
+   },
+   {
+    "quote": "# Cite: {publisher and report}. Via the Energy Research Warehouse (ERW), table {name}, downloaded {22 December 2026}.",
+    "why": "As written, the same line serves for tables worked out by ERW. It then puts the publisher's name on numbers it never printed, and \"via\" says you only passed them along. For those it should read \"Worked out by the Energy Research Warehouse (ERW) from {publisher and report}, table {name}, downloaded ...\"."
+   },
+   {
+    "quote": "Python: a programming language; our package loads the tables into it",
+    "why": "It says the package works today, but lower down I read \"These packages are not released yet, so they cannot be installed.\" The Stata and R definitions do the same. Say \"our package, not released yet, will load the tables into it\"."
+   },
+   {
+    "quote": "Complete data",
+    "why": "In the row of links it promises me the complete data. I would press it early and land on a heading that says \"Complete data (not out yet)\". Put \"(not out yet)\" in the link too."
+   },
+   {
+    "quote": "Every publisher: its reports, its tables here and its license",
+    "why": "Right under it comes \"Other publishers: {n}, whose tables are not in the list above\", so it is not every publisher. \"Publishers of the tables listed here\" would be true."
+   },
+   {
+    "quote": "the file's first lines name its source, ready to cite",
+    "why": "The line I am told to copy has no web address, for the report or for this site, and a history footnote usually wants one. The address is on another line of the file, so I still have to put the note together myself."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Rows of data we hold, open or not",
+    "why": "The first number under the title counts rows, including ones I cannot have. It sounds like boasting; I would rather know how many tables I can take and how far back they go."
+   },
+   {
+    "quote": "A table of more than 500,000 rows stops with an error, so you never get part of one unawares.",
+    "why": "\"Stops with an error\" is machine talk and \"unawares\" is quaint. \"If a table has more than 500,000 rows, the download fails rather than giving you half of it\" would do."
+   },
+   {
+    "quote": "a small add-on that teaches a program one more job",
+    "why": "Storybook voice, and nobody teaches a job. \"An add-on that lets a program do one more thing\" is enough."
+   }
+  ],
+  "one_change": "Make \"US crude oil imports month by month since 1920\" in the top sentence a link that downloads that very table, so I do not have to open a long list and hunt for the one thing you just told me about."
+ },
+ {
+  "page": "data",
+  "who": "engineer",
+  "purpose": "A catalogue of US energy tables: you see who published each one and whether it may be shared, then take a copy with the reference already written at the top.",
+  "click": true,
+  "why": "Two plain lines tell me what is there, how far back it goes and that the source travels with the file, and one download is a cheap way to see whether they got the hours and units right. I could not plan with it yet: five weeks of hourly prices is 840 hours, a study year is 8,760, and the full history and the packages are marked not released.",
+  "after_first": "A CSV file whose first lines, marked \"#\", give the report, its web address, a date and a citation, then a header row and the values, I hope with a unit and a clear hour convention.",
+  "not_understood": [
+   {
+    "quote": "not yet: some places need permission",
+    "why": "Places? Pricing nodes, states, whole markets? If some markets' prices are held back, say \"some markets\" and name them. And if the table is open in part, why can I not download the open part?"
+   },
+   {
+    "quote": "hourly power prices, demand, generation and emissions",
+    "why": "Which price: day-ahead or real-time, at a hub, a zone or a node, in which markets, in $/MWh? The line under the title has the same gap, and a newcomer could take it for the rate on his bill; \"wholesale\" is the missing word. Emissions of what: CO2 only?"
+   },
+   {
+    "quote": "Hourly figures are dated by UTC, the world's standard clock.",
+    "why": "Is the stamp the start or the end of the hour? EIA's hourly grid data and ERCOT use hour ending, PJM's feed uses hour beginning. Without that word I can be one hour off, and the definition of UTC does not help."
+   },
+   {
+    "quote": "the day it was read",
+    "why": "Read by whom: you, when you collected it, or me, when I opened it? Elsewhere \"the day you read it\" means me and \"read by AI\" means a model. Your own note on \"Updated here on\" already has the right word: collected."
+   },
+   {
+    "quote": "Of these, free to publish",
+    "why": "Free for you to publish, or for me? I take it to mean the same as \"open\" above it and \"free to use\" further down. One status should have one word."
+   },
+   {
+    "quote": "Show the code",
+    "why": "Code that does what: loads the table, or computes it? The notes explain Time step, From, To and Download, but not Code."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "our package loads the tables into it",
+    "why": "Not today. Further down, the page says the packages \"are not released yet, so they cannot be installed\". Right words, for Python, Stata and R alike: \"our package, once released, will load the tables into it\". The same goes for \"The packages skip those lines by themselves\"."
+   },
+   {
+    "quote": "the open ones download as a spreadsheet file",
+    "why": "Going by your own definitions it is a CSV: plain text that a spreadsheet can open, with \"#\" lines above the header that get in the way of sorting until you remove them. Right words: \"download as a CSV file, which any spreadsheet opens\"."
+   },
+   {
+    "quote": "A table of more than 500,000 rows stops with an error, so you never get part of one unawares.",
+    "why": "The download stops, not the table. And the hourly files are a part: the last 35 days of a longer record. Going by the page, the file's first lines give the report, its address, a date and the citation, not that cut, so a colleague I pass the file to would not know. Right words: \"A download of more than 500,000 rows stops with an error instead of giving you a cut file\", and write \"last 35 days only\" at the top of the hourly files."
+   },
+   {
+    "quote": "As published: the publisher's own figures.",
+    "why": "Not quite, for hourly tables. The note on From and To says hourly figures are dated by UTC while the others keep the publisher's dates, so the hours were converted wherever the publisher uses local time. Anyone checking against the grid operator's own file needs to know. Right words: \"the publisher's own figures, with hours converted to UTC\"."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Rows of data we hold, open or not",
+    "why": "A big number for show. One price point makes 8,760 rows a year, so a row count says nothing about coverage, and by your own label part of it I cannot have. Years and markets covered would tell me something."
+   }
+  ],
+  "one_change": "In the line under the title, say exactly which hourly prices these are (wholesale, day-ahead or real-time, which markets, in $/MWh), so I know in ten seconds whether any of it is of use to me."
+ },
+ {
+  "page": "explore_interconnection",
+  "who": "partner",
+  "purpose": "It shows how many of the power plants and batteries that applied for a grid hookup in three US regions ever got built, how many gave up, and how long the ones that made it took.",
+  "click": true,
+  "why": "The line under the title is a fact I could repeat in my next meeting, and it leaves me asking whether the rest died or is still in line, which one menu pick promises to show. The title alone would have lost me: I thought of datacenters, and only the line below told me this is the interconnection queue my energy founders keep talking about.",
+  "after_first": "Bars for California, one per year, in megawatts, the last one being 2021 at about 106,000, with a sliver running and the rest split between dropped out and still waiting.",
+  "not_understood": [
+   {
+    "quote": "The wait may end on the planned start date, not the real one.",
+    "why": "Whose wait, and how does a wait end on a plan? My guess: for some plants you only have the planned start date, so the years shown may be off. Then say that."
+   },
+   {
+    "quote": "Requests in the median",
+    "why": "A median is one number, so I do not see what is in it. If it means how many plants the median was worked out from, say that."
+   },
+   {
+    "quote": "California's requests, each year up to the last with at least fifty",
+    "why": "At least fifty what? Only a message near the end told me it means the last year with fifty requests or more."
+   },
+   {
+    "quote": "Each grid operator has its own words for what became of a request.",
+    "why": "I get the words, not the warning. Can I compare the rows or not? If you sorted their words into yours, say so."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "We have no dropped-out requests for Texas, so its totals are too low.",
+    "why": "That is half the problem. With the failures missing, the share that made it looks far too good, and Texas against California is exactly what I would quote. Say 'so its totals are too low and its share cleared to connect looks too high', and repeat it by the side-by-side table, where the only note is about each operator's words."
+   },
+   {
+    "quote": "{Place}'s public list has fewer than fifty requests for each later year, so the charts stop at {year}.",
+    "why": "For California that means nothing after 2021, on a page with figures from November 2026. Did developers stop asking, or was the grid operator not taking requests? One note explains 2023 and no other year, so I would leave thinking nobody wants to build there anymore. Say why."
+   },
+   {
+    "quote": "still waiting: on the list, neither running nor dropped out; some are on hold",
+    "why": "By that definition a plant that has its approval and is under construction also counts as still waiting. I would read the label as stuck in line behind the grid operator. 'Not running yet' is what you can back up, and if the lists show who already has a signed agreement, that is the split I want."
+   },
+   {
+    "quote": "almost none was running by November 2026",
+    "why": "I have no reason to doubt it, but alone it says the grid is jammed. By your own definitions one plant may have several requests, and a dropped-out one may just have been given up by its developer, so some of the 106,000 MW may never have been a real plant. Finish the sentence: how much dropped out, how much is still waiting."
+   },
+   {
+    "quote": "Of those, cleared to connect",
+    "why": "I read this as paperwork: permission in hand, nothing built. The definition says it is allowed to start feeding the grid, which is much further along. 'Cleared to start sending power' would say it."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Of those, dropped out, percent",
+    "why": "That is a database field, not a person. 'Percent that dropped out' is how anyone would say it."
+   },
+   {
+    "quote": "You asked for a choice this page does not have.",
+    "why": "A machine telling me off. I asked for nothing, I opened a link someone sent me. 'This link points to a choice we do not have' is fairer."
+   }
+  ],
+  "one_change": "Open the page already counted in megawatts, so the 2021 bar behind that first sentence is there when I land, with no menu to set first."
+ },
+ {
+  "page": "explore_interconnection",
+  "who": "student",
+  "purpose": "It follows the applications companies filed to hook new power plants and batteries up to the electric grid in three parts of the country, and shows how many got built, how many fell away, and how long the successful ones took.",
+  "click": true,
+  "why": "The sentence under the title gives me one state, one year and one surprising result, and the next line tells me exactly which menu and which bar to look at. If a classmate had not sent it I might have passed, because the title alone does not tell me it is about new power plants.",
+  "after_first": "A row of bars, one for each year, ending in 2021 with probably the tallest, nearly all of it colored as dropped out or still waiting and at most a sliver colored as running.",
+  "not_understood": [
+   {
+    "quote": "the last bar is that year",
+    "why": "Which year? I think 2021, from the sentence above, but on a page dated late 2026 I expect the last bar to be a recent year. Just say 'the last bar is 2021'."
+   },
+   {
+    "quote": "The wait may end on the planned start date, not the real one.",
+    "why": "It reads like a forecast that somebody's wait could soon be over. I guess it warns that the years waited in the central plains are counted up to a promised date, but no wait has been mentioned yet at that spot on the page."
+   },
+   {
+    "quote": "California's requests, each year up to the last with at least fifty",
+    "why": "Fifty what? I only worked out that it means fifty requests from the longer message about the charts stopping early."
+   },
+   {
+    "quote": "Requests in the median",
+    "why": "The page tells me a median is a middle value, so I do not see how requests can be in it. Perhaps it is how many requests the middle value was worked out from?"
+   },
+   {
+    "quote": "in seven regions, also its market",
+    "why": "A market for what? I suppose electricity is bought and sold there, but the definition does not say so."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "the central plains",
+    "why": "Its own definition runs this region from North Dakota to the Texas Panhandle. To a historian the central plains are roughly Kansas and Nebraska, with the northern plains above and the southern plains below. The whole stretch is the Great Plains."
+   },
+   {
+    "quote": "Joining the grid in California, Texas and the central plains",
+    "why": "It does not say who is joining. In my field this sounds like farms and towns getting electricity in the 1930s, and only the next sentence corrects me. 'New power plants trying to join the grid in...' would be right."
+   },
+   {
+    "quote": "Of the 106,000 MW of power plants and batteries that developers asked to connect to California's grid in 2021",
+    "why": "The definition of request says one plant may have several, so I cannot tell whether the same plant is counted more than once in this total. If it is, 'almost none was running' sounds worse than it is. Say 'requests for 106,000 MW' and say whether repeats are in it."
+   },
+   {
+    "quote": "We have no dropped-out requests for Texas, so its totals are too low.",
+    "why": "I first read this as nobody dropping out in Texas. I think it means the list leaves them out. 'The Texas list leaves out requests that dropped out, so the real number of requests is higher' would be clear."
+   },
+   {
+    "quote": "{Place}'s public list has fewer than fifty requests for each later year, so the charts stop at {year}.",
+    "why": "For California this reads as if companies lost interest after 2021. Only 2023 is explained, as a gap in the list. The other later years get no reason, and I could easily repeat the wrong story in class."
+   },
+   {
+    "quote": "dropped out (withdrawn): given up by its developer, or canceled by the grid operator",
+    "why": "'Dropped out' sounds like the company's own choice, so from the chart alone I would write that developers gave up. If some were canceled by the grid operator, the label should be 'Dropped out or canceled'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Of those, dropped out, percent",
+    "why": "This is a spreadsheet heading, not something a person says. 'Percent that dropped out' is plainer."
+   },
+   {
+    "quote": "You asked for a choice this page does not have.",
+    "why": "I asked for nothing, I clicked a classmate's link. It sounds like a machine scolding me. 'This link asks for something this page does not have' would be fair."
+   }
+  ],
+  "one_change": "Right beside 106,000 MW, tell me how big that is, say against the most power California uses at its busiest hour, because I cannot tell whether almost none of it running is a scandal or just how this business works."
+ },
+ {
+  "page": "explore_interconnection",
+  "who": "engineer",
+  "purpose": "It takes the grid operators' own interconnection lists and counts, for each year of requests in CAISO, ERCOT and SPP, how many plants and batteries got built, how many were withdrawn, how many are still in the queue, and how long the finished ones took.",
+  "click": true,
+  "why": "I know that 2021 group, so I would stay to check the 106,000 MW and to see how much of it was withdrawn. The page also admits what its lists leave out, which most energy sites do not.",
+  "after_first": "The last bar, 2021, at about 106,000 MW and far above the years before it, mostly dropped out, with a smaller part still waiting and a sliver running.",
+  "not_understood": [
+   {
+    "quote": "The wait may end on the planned start date, not the real one.",
+    "why": "Which wait? It sits above the numbers, before any wait has been named. I take it to mean that for some SPP plants the years in the third chart run to the planned in-service date. It does not say how many, or whether that makes the median too short or too long."
+   },
+   {
+    "quote": "California's requests, each year up to the last with at least fifty",
+    "why": "Fifty requests, I suppose. It sits beside Reset and does not say whether it describes what I am looking at or what Reset brings back."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Texas's list never says a plant is running; we count those cleared to connect.",
+    "why": "By your own definition you count plants approved to synchronize, meaning allowed to generate onto the grid. Connecting is the step before: ERCOT approves a plant to energize first. Say 'approved to synchronize' or 'cleared to generate'. And 'never' may be too strong: as I recall, ERCOT's monthly report also lists approvals for commercial operation."
+   },
+   {
+    "quote": "MW here is a plant's full power, not its average over the year.",
+    "why": "Not for solar with a battery, which is much of California's 2021 list. The size usually quoted from that list is net MW to the grid, which is less than the panels and battery added together. Say 'MW here is the most each project asked to send into the grid at once', or say that you added up the parts, if you did."
+   },
+   {
+    "quote": "still waiting: on the list, neither running nor dropped out; some are on hold",
+    "why": "This also takes in projects with a signed interconnection agreement, some already under construction. They are not waiting for the grid operator, which is how most readers will take it. Say 'still active: under study, signed or being built; some are on hold'."
+   },
+   {
+    "quote": "We have no dropped-out requests for Texas, so its totals are too low.",
+    "why": "That is half of it. With the dropouts missing, the share cleared to connect also comes out too high, so the side-by-side table flatters Texas. Add 'and its share cleared to connect is too high'."
+   },
+   {
+    "quote": "almost none was running by November 2026",
+    "why": "Probably true, but it reads as a failure. Those requests are nearly all one study group, Cluster 14, and its final studies took the better part of three years, as I recall, so little could have been built by now. The news is how much dropped out and how much is still active, and the sentence gives neither."
+   },
+   {
+    "quote": "while it flows, enough for about eight hundred US homes",
+    "why": "True only at a home's average use. On a hot Texas afternoon the same megawatt serves closer to 250. Say 'enough for about eight hundred US homes at their average use'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Joining the grid",
+    "why": "Sounds like a leaflet for someone with panels on the roof. Plants connect to a grid, they do not join it, and the title never says the page is about requests and what became of them."
+   },
+   {
+    "quote": "You asked for a choice this page does not have.",
+    "why": "A machine telling me off for a link somebody else sent. Say 'This link asks for a choice the page does not have.'"
+   }
+  ],
+  "one_change": "Put the split in the sentence under the title: of the 106,000 MW, how much dropped out, how much is still active and how much is running."
+ },
+ {
+  "page": "grid_exchange",
+  "who": "partner",
+  "purpose": "It shows which parts of the US run on electricity brought in from next door, which ones have extra to send, and how that changes by the hour, the month and the year.",
+  "click": true,
+  "why": "Going from 22.7 to 8.1 in six years is the kind of number I would repeat in a partner meeting, and I want to see whether it was Canada or New York that pulled back. I would give it one tap; nothing here says why it fell, so if the chart does not show me who did it at a glance, I am gone.",
+  "after_first": "A month-by-month chart for New England going back to 2019, one line for Canada and one for New York, where I can see which of the two fell away.",
+  "not_understood": [
+   {
+    "quote": "Under Or pick another part of the country, pick New England",
+    "why": "Reads like a typo. It took me two goes to see that 'Or pick another part of the country' is the name of a list. And why 'another' part? I took New England for one of your seven, and your own note says that list is for places the seven leave out."
+   },
+   {
+    "quote": "The seven grids whose operator runs a market, {hour} on {date}",
+    "why": "A market in what? The definition only says 'also its market'. I guess wholesale power, and I still do not see why having one decides which grids get this table."
+   },
+   {
+    "quote": "The same, by the neighbor's count, MWh",
+    "why": "Both sides count the same electricity and get different answers, with a column for the gap. Nothing says why they differ or which one I should quote."
+   },
+   {
+    "quote": "Hours with figures: its own, the neighbor's, both",
+    "why": "Three numbers in one column about how much data came in, I think. I would not know what to do with them."
+   },
+   {
+    "quote": "inside it takes in more, and at the center a quarter or more of what it makes",
+    "why": "I had to finish the sentence myself. I think it means a grid at the center brings in, after what it sends out, at least a quarter as much as it generates."
+   },
+   {
+    "quote": "The figures are added up neighbor by neighbor, so EIA's total for a grid can differ, for some by hundreds of megawatts.",
+    "why": "I follow the words but not the upshot. Hundreds of megawatts is a whole power plant. Which total do I trust, yours or the government's?"
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "to see what Canada and New York sent it, month by month",
+    "why": "The chart's own heading says 'Taken in from each neighbor, minus what was sent back', so it is the net, not what they sent. Say 'to see how much more it took from Canada and New York than it sent back, month by month'."
+   },
+   {
+    "quote": "Taken in minus sent out, percent of the power it made",
+    "why": "The picture's percent is of what a grid made; the sentence on the grid's own page gives percent of its demand. Same grid, same hour, two different percentages, and I would end up comparing one with the other. Use percent of demand in both."
+   },
+   {
+    "quote": "California is drawn too small and too near the center: since 16 December 2025 EIA's figures leave out part of its solar and wind power.",
+    "why": "If the figures are short, California's row in the table under the picture is wrong too, not only the drawing, and the table is what I would copy from. Say 'California's power made is too low here, so its circle is too small and too near the center'."
+   },
+   {
+    "quote": "engineers say net imports",
+    "why": "Not just engineers. Anyone who has read a trade figure in a newspaper says net imports, and it is what I would search for. Say 'also called net imports'."
+   },
+   {
+    "quote": "grid: here, the area one grid operator runs, such as Texas or California",
+    "why": "Neither operator covers its whole state, as far as I know: El Paso is not on the Texas grid, and Los Angeles runs its own. Say 'such as most of Texas or most of California'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Taken in minus sent out, MW",
+    "why": "A machine. It is a formula used as a name, and it sits on nearly every table. 'Net imports' is two words and I know them."
+   },
+   {
+    "quote": "Neighbors with figures for this hour",
+    "why": "A machine reporting on itself. It is one of three headline numbers for a grid, and it only tells me how many neighbors' data arrived."
+   },
+   {
+    "quote": "How the circles are placed",
+    "why": "A lecture. It is the second part that opens to explain one picture, after 'How to read this picture'. If it takes two, the picture is not doing its job."
+   },
+   {
+    "quote": "the trade says interchange",
+    "why": "Sounds like an old hand talking, and next to 'imports and exports' I read 'the trade' as commerce. 'The industry calls it interchange' is plainer."
+   }
+  ],
+  "one_change": "Right under the title, say what share of New England's electricity that was in 2019 and in 2025 and which neighbor pulled back, because 8.1 million MWh gives me no sense of size, and you already have the wording further down: 'neighbors supplied {share} percent of what {place} used'."
+ },
+ {
+  "page": "grid_exchange",
+  "who": "student",
+  "purpose": "It is a kind of trade balance for electricity: which parts of the United States draw on power made next door (Canada and Mexico included), which ones ship it out, and how much, by the hour and by the month.",
+  "click": true,
+  "why": "A fall from 22.7 to 8.1 million in six years is change over time, which is my business, and the title and that sentence are in plain English, so I would try New England. I would probably leave after that one chart, because nothing in the words I read says why it fell.",
+  "after_first": "A chart with one line for Canada and one for New York, month by month from about 2019, in which I can see whose line sank and roughly when.",
+  "not_understood": [
+   {
+    "quote": "8.1 million MWh more electricity than it sent out in 2025",
+    "why": "The definition gives me one home for five weeks, and I still cannot tell whether 8.1 million of those is a tenth or a hundredth of what New England uses. There is a column called 'Percent of what it used' further down, so the page could tell me here."
+   },
+   {
+    "quote": "The seven are the grids whose operator runs a market.",
+    "why": "A market in what? The definition of grid operator only says 'also its market', which repeats the word. I also do not see why having a market decides which grids get into the table."
+   },
+   {
+    "quote": "The same, by the neighbor's count, MWh",
+    "why": "So the two sides keep separate tallies of the same electricity, and there is even a Difference column. I like that, it is like two customs ledgers, but nothing says why they disagree, which one to cite, or whose count the 8.1 million at the top is."
+   },
+   {
+    "quote": "Hours with figures: its own, the neighbor's, both",
+    "why": "I cannot tell whether this column holds one number or three, or what I am supposed to do with it. My guess is that it counts the hours each side reported, but it reads like a note for whoever built the table."
+   },
+   {
+    "quote": "inside it takes in more, and at the center a quarter or more of what it makes",
+    "why": "How does a grid take in a quarter of what it makes itself? I guess it means an amount equal to a quarter of its own output. I also first read 'inside it' as 'inside the ring' and had to start over."
+   },
+   {
+    "quote": "some grids lean on their neighbors every evening and others supply them",
+    "why": "Why the evening? It is the most interesting sentence on the page, and nothing I read says what changes at that hour."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "pick New England to see what Canada and New York sent it, month by month",
+    "why": "The chart's own heading says 'Taken in from each neighbor, minus what was sent back', so it shows the balance, not what they sent. In a month when New England sent back more than it got, the line would go below zero and I would not know what to make of it. Right words: 'to see how much more it took from Canada and from New York than it sent back, month by month'."
+   },
+   {
+    "quote": "Nearer the center: more taken in from neighbors.",
+    "why": "The table and the part on reading the picture say the distance is measured against what the grid makes, as a percentage, not as an amount. A very large grid could take in more than New England and still sit farther out. Right words: 'Nearer the center: takes in more, compared with what it makes itself.'"
+   },
+   {
+    "quote": "Press a circle to see who supplies that grid.",
+    "why": "I expected the names of power companies or power plants. What I would get is neighboring grids, and some of those take power from it instead of supplying it. Right words: 'Press a circle to see which neighbors send it power and which ones it sends power to.'"
+   },
+   {
+    "quote": "grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market",
+    "why": "Region is defined elsewhere as one of EIA's thirteen areas, so I concluded that each of the thirteen has one operator and seven of them have a market. The note under the table treats the seven grids and the thirteen regions as two different ways of dividing the map. Say 'one part of the country' here and keep 'region' for the thirteen."
+   },
+   {
+    "quote": "We have no figures yet on what {region} sends to and takes from its neighbors. Its hourly flows are on the Map of power flows.",
+    "why": "The second sentence contradicts the first: hourly flows are figures. I suppose the monthly totals are what is missing. Right words: 'We have not added up {region}'s months yet. Its hourly flows are on the Map of power flows.'"
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Under Or pick another part of the country, pick New England",
+    "why": "Sounds like a machine pasted a label into a sentence. 'Under Or pick' looked like a typing mistake until I worked out that it is the name of a list. Quotation marks or bold would fix it, if the real page does not already have them."
+   },
+   {
+    "quote": "This picture exists for the last week only. Press The week to {date}, or choose Map or Circles and lines.",
+    "why": "Same trouble, and colder. I cannot see where one button's name stops and the next begins, and a person would say 'We can only draw this picture for the past week.'"
+   }
+  ],
+  "one_change": "Add one line under the title saying why New England's intake fell by nearly two-thirds between 2019 and 2025, because the cause is the part I could bring to the seminar."
+ },
+ {
+  "page": "grid_exchange",
+  "who": "engineer",
+  "purpose": "It lets you look up net imports for each US grid operator and EIA region, by the hour and by the month, and see which neighbor the power came from or went to.",
+  "click": true,
+  "why": "The headline gives energy in an energy unit, and the drop fits what I know of Quebec's dry years, so I want to see how much of it is Canada and how much is New York. The note that EIA's signs run the other way, and the table that sets each side's count against the other's, tell me someone has actually worked with this data.",
+  "after_first": "A monthly chart of New England's net imports back to 2019, one line for New York and one for Canada, with the Canadian line doing most of the falling.",
+  "not_understood": [
+   {
+    "quote": "Under Or pick another part of the country, pick New England",
+    "why": "I took it for a typing error. 'Or pick another part of the country' seems to be the name of a list, but in plain text nothing marks it as a name, and a name that starts with 'Or' makes the sentence look broken."
+   },
+   {
+    "quote": "neighbors supplied {share} percent of what {place} used, {mwh} MWh",
+    "why": "Which quantity is the MWh: the net imports, or everything the place used? It stands right after 'used', so I read it as consumption. If it is net imports, write 'supplied {mwh} MWh, {share} percent of what {place} used'."
+   },
+   {
+    "quote": "Percent of what it used",
+    "why": "Is this the demand you define, or generation plus net imports? In EIA's data the two do not always match, and the page already has the word demand."
+   },
+   {
+    "quote": "The picture in figures, {hour} on {date}",
+    "why": "Hour beginning or hour ending? EIA stamps its hourly data at the end of the hour, and nothing here says which one you use. A slip of one hour matters on the evening ramp."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Inside it, some grids lean on their neighbors every evening and others supply them.",
+    "why": "In a control room, leaning on a neighbor means pulling power you did not schedule, with your area control error negative. It is an accusation. Power that is bought and scheduled is an import. Write: 'some grids import every evening and others export to them.'"
+   },
+   {
+    "quote": "grid: here, the area one grid operator runs, such as Texas or California",
+    "why": "No single operator runs all of either state. ERCOT carries about 90 percent of Texas load, without El Paso, most of the Panhandle or Beaumont. The California ISO carries about 80 percent of California's, without the city of Los Angeles or Sacramento. EIA's California region counts those two in, so one name covers two different areas on this page. Write: 'such as ERCOT, most of Texas, or the California ISO, most of California.'"
+   },
+   {
+    "quote": "Taken in minus sent out, percent of the power it made",
+    "why": "One grid's page gives the same quantity as a percent of its demand. A grid that makes 10,000 MW and nets 2,500 MW in shows 25 percent here and 20 percent there, for the same hour. Import share is normally stated against demand. Use 'net imports, percent of demand' in both places."
+   },
+   {
+    "quote": "to see what Canada and New York sent it, month by month",
+    "why": "The chart's own heading says it is what was taken in minus what was sent back, so it is net, not what they sent. The New York ties run both ways, and the cables to Long Island mostly carry power out of New England. Write: 'to see its net imports from Canada and from New York, month by month.'"
+   },
+   {
+    "quote": "We have no figures yet on what {region} sends to and takes from its neighbors. Its hourly flows are on the Map of power flows.",
+    "why": "It says there are no figures, then tells me where the hourly ones are. What is missing is the monthly total. Write: 'We have no monthly totals for {region} yet. Its hourly flows are on the Map of power flows.'"
+   },
+   {
+    "quote": "The grid",
+    "why": "As a menu name this promises far more than the page holds. The page covers only what crosses between areas, and its own definition says a grid is one operator's area, so there is no single 'the grid' here. Call it 'Imports and exports'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Taken in minus sent out",
+    "why": "Five column heads say this and two headings say it in longer words. It reads like a spreadsheet formula. Your own definition gives the term, net imports: two words, exact, and not hard for anyone. Put that in the heading and keep the plain words on hover."
+   },
+   {
+    "quote": "Press The week to {date}, or choose Map or Circles and lines.",
+    "why": "Button names dropped into a sentence with nothing to set them apart, the same trouble as the first instruction. Unless they are in bold on the page, it reads as if a script filled in the blanks."
+   }
+  ],
+  "one_change": "Turn the first instruction into a link that opens New England's net imports from Canada and New York by month since 2019, so one press shows me where the missing 14.6 million MWh went, instead of making me decode a sentence and hunt for a list."
+ },
+ {
+  "page": "grid_one",
+  "who": "partner",
+  "purpose": "To show how much power Texas is using, what it costs before it reaches a utility, what it is made from, and who is lining up to plug in.",
+  "click": true,
+  "why": "The word datacenter got me: what one would pay for power in Texas comes up in my own deals, and this says it has the answer by month. It nearly lost me, because I have to hunt down the page for the link on my phone, and nothing tells me whether 2.3 cents is cheap or expensive.",
+  "after_first": "A chart or table with one price per month for Texas, in dollars per megawatt-hour, and I hope a monthly bill for a datacenter of a given size.",
+  "not_understood": [
+   {
+    "quote": "The chart is filled once a day, so it can end before the figure at the top does.",
+    "why": "Which figure at the top, and how does a figure end? I think it means the chart can stop some hours earlier than the latest number, but I had to guess."
+   },
+   {
+    "quote": "Agreement signed",
+    "why": "Next to Still waiting, I cannot tell if these are part of the ones waiting or come on top of them, nor if the column counts projects or megawatts."
+   },
+   {
+    "quote": "Projects asking to connect",
+    "why": "One note says these are people who want to build a power plant, the next speaks of datacenters that asked for a connection. I cannot tell if datacenters are in this list or counted apart."
+   },
+   {
+    "quote": "written, with sources",
+    "why": "The other three labels tell me who did the work. This one does not say who wrote it, a person or the AI."
+   },
+   {
+    "quote": "named by their start",
+    "why": "I guess that 3 p.m. means three to four o'clock, but the page does not say so."
+   },
+   {
+    "quote": "it took geothermal plants and charging batteries for gas",
+    "why": "From California's page. I read it twice to see that took means mistook, and I still do not see how a battery that is charging, which uses power, passes for a gas plant, which makes it."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "What a datacenter would pay for electricity here",
+    "why": "It sits under the wholesale price, so I would walk into my next meeting saying a Texas datacenter pays 2.3 cents. It also pays for the wires and for whoever sells it the power, and the big ones sign long contracts. The page says this about a home bill but not about a datacenter. If the next page shows only the wholesale part, say: What the power alone would cost a datacenter here, at wholesale prices."
+   },
+   {
+    "quote": "{n} sites, built or proposed; {mw} MW where a source gives a size",
+    "why": "One count and one size for what exists and what is only announced. For an investor that difference is the whole question, and the total will read as far more than is really there. Better: {a} running, {b} proposed, with the megawatts of each."
+   },
+   {
+    "quote": "Wholesale power for the next day cost USD 23.40 per megawatt-hour",
+    "why": "I first read this as tomorrow's price. It is a thirty-day average of prices set one day ahead, and I only learn that at the end of the sentence. Better: Over the thirty days to 24 December 2026, wholesale power bought a day ahead averaged USD 23.40 per megawatt-hour on the main Texas grid, 2.3 cents a kilowatt-hour."
+   },
+   {
+    "quote": "9 and 10 move markets",
+    "why": "A score an AI gives to a story cannot know that. Better: 9 and 10 are stories it thinks could move prices."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Under The wholesale price of power, press What a datacenter would pay for electricity here, to see it month by month.",
+    "why": "Sounds like a machine reading its own headings aloud. Two titles run into one sentence and I had to read it twice to see where each one stops. A person would say: See what a datacenter would pay for power in Texas, month by month, and let me tap that."
+   },
+   {
+    "quote": "check each against its link",
+    "why": "It sets me homework. What I hear is that nobody there has checked the list."
+   }
+  ],
+  "one_change": "Say in the line under the title whether USD 23.40 is cheap or expensive, against a year ago or against another state, because a price with nothing beside it tells me nothing."
+ },
+ {
+  "page": "grid_one",
+  "who": "student",
+  "purpose": "It shows how the main power grid in Texas is doing: how much electricity gets used through the day, what it sells for before it reaches anyone's bill, what it is made from, and which power plants and datacenters want to be hooked up.",
+  "click": true,
+  "why": "Yes, for one press: the title is plain, and what datacenters pay for power is something our seminar would argue about. It is a thin reason, though, because the price under the title has nothing to compare it with, and nothing at the top says why Texas has a grid of its own, which is the history I would come for.",
+  "after_first": "Another page with a chart, one bar or point per month, of what a datacenter in Texas would pay for its electricity, though I cannot tell beforehand whether that is its whole bill or only the wholesale part.",
+  "not_understood": [
+   {
+    "quote": "The chart is filled once a day, so it can end before the figure at the top does.",
+    "why": "A figure does not end, and the figure at the top of the page is a price, not demand. I cannot tell which number is meant, or whether the chart I am looking at is out of date."
+   },
+   {
+    "quote": "what batteries and pumped water give back, minus what they take in",
+    "why": "Batteries I follow. Nothing on the page says how pumped water gives electricity back, or where it is pumped."
+   },
+   {
+    "quote": "A source with fewer hours than the rest is one EIA left out of some hours.",
+    "why": "I read it three times. To a historian a source is a document, and the page uses the word that way too ('Every figure names its source'), then uses it for gas or wind. I also cannot tell whether that fuel's total is then too low."
+   },
+   {
+    "quote": "degree day: one degree by which a day's average is above or below sixty-five Fahrenheit",
+    "why": "I can do the subtraction, but not why sixty-five, or what it is doing on a page about electricity. It never says this stands for heating and air conditioning, which is only my guess."
+   },
+   {
+    "quote": "hub: a set of points on the wires whose average price stands for an area",
+    "why": "'Trading hubs' made me picture a place where traders meet. Then I am told it is points on wires, and I do not see how a point on a wire has a price."
+   },
+   {
+    "quote": "Agreement signed",
+    "why": "It is a column in the same table as 'Still waiting'. I cannot tell whether the projects with a signed contract are part of the ones still waiting or should be added to them."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "2.3 cents a kilowatt-hour",
+    "why": "At a glance I took this for what Texans pay, and it is a small fraction of that. The part explaining how it differs from a home bill is closed up in the third block. Say it right there: 'before the wires, the utility and taxes that a home bill adds'."
+   },
+   {
+    "quote": "Texas electricity, hour by hour",
+    "why": "The sentence under it is a thirty-day average and the first thing I am told to try goes month by month, so nothing I meet first is by the hour. Either open with the latest hour of demand or take 'hour by hour' out of the title."
+   },
+   {
+    "quote": "9 and 10 move markets",
+    "why": "This is an AI model's guess written as a fact. Better: '9 and 10 are stories the model thinks could change energy prices'."
+   },
+   {
+    "quote": "Every figure names its source.",
+    "why": "The first figure on the page, USD 23.40, names none in the words I was given. I suppose it is ERCOT; the sentence should say so."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "USD 23.40 per megawatt-hour",
+    "why": "Sounds like a trading screen. An American newspaper writing about Texas would print $23.40."
+   },
+   {
+    "quote": "An AI model reads each story, writes the headline you see, and rates from 0 to 10 how much it matters to people who work in energy",
+    "why": "A machine grading the news, and for people who are not me. I was trained to quote a source in its own words, so I would want the newspaper's real headline, not one it never printed."
+   }
+  ],
+  "one_change": "In the sentence under the title, set the 2.3 cents beside something I know, such as what a Texas home pays or what the price was a year ago, so I can see at once whether it is cheap."
+ },
+ {
+  "page": "grid_one",
+  "who": "engineer",
+  "purpose": "It gathers the public figures for the ERCOT system in one place for people who never open ERCOT's own reports: hourly load against last week, hub prices, generation mix, the interconnection queue and a tally of datacenters.",
+  "click": true,
+  "why": "The first sentence gets the units right and names the market, the grid and the thirty days, which most energy sites fail to do, and what a large load pays is a question that crosses my desk in planning. I would press it mainly to check whether they counted transmission charges or only energy; for load I would stay with ERCOT's own screens, because this chart is filled once a day.",
+  "after_first": "A monthly chart or table in USD per MWh for a flat, round-the-clock load of a stated size in ERCOT, with a line saying whether it includes transmission charges, ancillary services and the retailer's margin or only the hub price.",
+  "not_understood": [
+   {
+    "quote": "to see it month by month",
+    "why": "What is 'it'? The hub price, or a datacenter's whole bill with transmission charges in it? Those are very different numbers, and the sentence sends me off this page without saying which."
+   },
+   {
+    "quote": "projects that asked to connect and still wait, neither running nor dropped out",
+    "why": "Are datacenters in this queue or not? The definition says projects, the fold says power plants, and a datacenter count sits in the same block. ERCOT studies large loads in a separate process, so say 'power plants and batteries, not large loads' if that is what it is."
+   },
+   {
+    "quote": "Agreement signed",
+    "why": "I cannot tell whether this column is part of 'Still waiting' or comes on top of it. The definition says the project 'may not be built yet', so some may already be running, and then they are not waiting."
+   },
+   {
+    "quote": "it took geothermal plants and charging batteries for gas",
+    "why": "A charging battery is load. I do not see how load gets counted as gas generation, unless the energy that charged it was added to gas output; if so, say that. And 'too little sun and wind' should be solar and wind output."
+   },
+   {
+    "quote": "written, with sources",
+    "why": "Written by whom? The other three labels tell me where the thing came from. On a page where a model writes the headlines, I want to know whether a person wrote this."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "{n} sites, built or proposed; {mw} MW where a source gives a size",
+    "why": "One total that adds running sites to ones only announced will be read as load on the grid, and much of it may never be built. Give two figures, MW running and MW proposed, and say MW of what: the connection asked for, or the computers alone."
+   },
+   {
+    "quote": "failing both, by its state",
+    "why": "Being in Texas does not put a site on this grid. El Paso is on the Western grid and Amarillo is in the Southwest Power Pool, so this rule can count sites here that ERCOT never serves. Use the county, or mark the grid as not known."
+   },
+   {
+    "quote": "The average wholesale price for Texas.",
+    "why": "It is not. It is the simple average of four ERCOT hubs, as your own definition says, not weighted by how much power is used at each, and it leaves out the parts of Texas outside ERCOT. Say: the simple average of prices at ERCOT's four main hubs."
+   },
+   {
+    "quote": "while it flows, enough for about eight hundred US homes",
+    "why": "True only as a yearly average. At a Texas summer peak the usual figure is nearer 250 homes, and this page is about hours and peaks. Say: what about 800 US homes use on average over a year."
+   },
+   {
+    "quote": "A home bill adds the wires, the utility and taxes.",
+    "why": "In most of ERCOT the utility is the wires company, and the home buys from a separate retailer. Say: a home bill adds delivery over the wires, the retailer's costs and margin, and taxes."
+   },
+   {
+    "quote": "Power line emergency (Transmission Emergency)",
+    "why": "It sits under 'When California warned that supply could run short', but a Transmission Emergency is called for trouble on a line or a transformer, and supply can be ample that day. Keep it out of the count of supply warnings, or say the count covers both."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "9 and 10 move markets",
+    "why": "Sounds like a trading newsletter. A model's score is a guess, and nothing here shows those stories moved a price. Say: 9 and 10 are stories the model expects to move prices."
+   },
+   {
+    "quote": "The state grid operator's own count is one press away:",
+    "why": "Sales patter inside a notice about bad data. Just give the link. Also, California's operator is a nonprofit corporation, not a state agency: 'California's grid operator', as you write elsewhere, is right."
+   }
+  ],
+  "one_change": "Make the first sentence keep the title's promise: demand in the latest hour published, in MW, with the hour named and the same hour a week before beside it, and put the thirty-day price second."
+ },
+ {
+  "page": "grid_us48",
+  "who": "partner",
+  "purpose": "A reference dashboard for US power: how heavy the load is on the whole country or on one regional grid, which fuels are carrying it, and how that has changed over about 25 years.",
+  "click": true,
+  "why": "One tap is cheap, I know ERCOT by ear, and power for data centers comes up in most infrastructure pitches I hear. I would not stay long, though: PJM, the grid with Virginia's data centers, is the one I would look up next, and it is not there.",
+  "after_first": "One big number for what most of Texas is drawing right now, how that compares with a week ago, and under it a ranked split of gas, wind, solar, coal and nuclear for that same hour.",
+  "not_understood": [
+   {
+    "quote": "This page has figures from the grid's own operator, who asks for written permission before anyone else publishes them, and we do not have it.",
+    "why": "Almost every other note credits EIA, a federal office that covers the whole Lower 48. So which figures here belong to the operator, and why can New York say no to showing them?"
+   },
+   {
+    "quote": "How much power all four use is under Demand growth.",
+    "why": "Demand growth is not one of the four tabs or any button on this page. I guess it is another page in the menu. It is also the page I would rather have been sent, so say where it is and make it a link."
+   },
+   {
+    "quote": "Central plains (SPP and one small neighbor)",
+    "why": "Central plains (SPP) is already a button in the row of grids. I cannot tell how the two differ, who the neighbor is, or which one I should press."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "more than in any other year since 2001",
+    "why": "To anyone in finance, 'the most since 2001' says 2001 was higher. I believe 2025 was the record outright, and 2001 is only where your data starts. Say 'the most on record', or 'the most in our data, which starts in 2001'."
+   },
+   {
+    "quote": "The last full day, {date}",
+    "why": "The fold says the day runs midnight to midnight UTC. For Texas in winter that starts at six in the evening the day before, so I could quote a busiest hour under the wrong date. Use the grid's own local day, or write 'the 24 hours to 6 pm Texas time' next to the date, not inside a fold."
+   },
+   {
+    "quote": "how much power most of Texas is using and what makes it",
+    "why": "This promises one live picture. The page's own notes say the sources arrive a day or so after the demand, so the two halves are from different hours. Say 'was using in the latest hour published, and what made its power a day or so before'."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Not here yet: New York, New England and the Mid-Atlantic to Illinois, whose operators have not given us permission to show their figures, and the Midwest to Louisiana, while we review its operator's terms.",
+    "why": "Reads like a legal notice, and it always sits right under the buttons, before I have seen a single number. 'Four grids are missing for now', with the reason one tap away, would do."
+   },
+   {
+    "quote": "Who answers, and from what",
+    "why": "Sounds like a riddle, or like a translation. It is an AI box, so say so: 'An AI answers, from our data'."
+   },
+   {
+    "quote": "Six in the evening means six to seven; EIA's own files name that hour by its end.",
+    "why": "A lecture for someone loading the files into a spreadsheet. I only need the first half."
+   },
+   {
+    "quote": "Taken in from its neighbors, minus what it sent out",
+    "why": "That is net imports, a term I know, and your own tab already says imports and exports. The long way round took me two reads on a phone."
+   }
+  ],
+  "one_change": "In the sentence under the title, give me the growth, meaning how many percent 2025 beat 2024 by and how flat the years before were, because that is the line I would repeat in my next meeting."
+ },
+ {
+  "page": "grid_us48",
+  "who": "student",
+  "purpose": "It lets you look up how much electricity the country, or one part of it such as Texas, is using, what that electricity is made from, and how both have changed since 2001.",
+  "click": true,
+  "why": "The title is plain and pressing Texas is one click; I remember the 2021 blackout there and would like to see what its power comes from. But I came for history, and the years seem to sit behind one link while the headings are about the newest hour and the last day, so I might not stay long.",
+  "after_first": "One large number for the power Texas is using right now, and under it bars showing how much of that comes from gas, wind, sun, coal and nuclear.",
+  "not_understood": [
+   {
+    "quote": "grid: here, the area one grid operator runs, such as Texas or California",
+    "why": "I had read that the country has three separate grids: East, West and Texas. Here each operator's area is a grid, the whole Lower 48 stands in the same row, and there are thirteen regions besides. I still cannot say how these fit together."
+   },
+   {
+    "quote": "in seven regions, also its market",
+    "why": "A market for what, and who buys and sells there? Nothing else on the page tells me that electricity is traded, so this half of the definition says nothing to me."
+   },
+   {
+    "quote": "How much power all four use is under Demand growth.",
+    "why": "I do not know whether Demand growth is another page, a tab or a button. And if these operators' figures may not be shown here, I do not see why their power use may be shown there."
+   },
+   {
+    "quote": "what batteries and pumped water give back, minus what they take in",
+    "why": "I can picture a battery. I cannot picture how pumped water stores electricity or gives it back, and nothing explains it."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "more than in any other year since 2001",
+    "why": "I read this as if 2001 was higher, or as if something happened that year. It seems to be only the year these figures begin. If 2025 is the most ever, say 'more than in any year before'; if you cannot say that, say 'the most in our figures, which begin in 2001'."
+   },
+   {
+    "quote": "The last full day, {date}",
+    "why": "I would take that date as an ordinary day, midnight to midnight where the power is used. Only a part I have to open says it is counted in UTC, so in winter it starts at six the evening before in Texas. I would put the wrong date in a paper. Say it next to the date: 'from six the evening before, Texas time'."
+   },
+   {
+    "quote": "Who answers, and from what",
+    "why": "'Who' made me expect a person. It is an AI model, and I learn that only after opening this. Better: 'An AI answers, from this site's data'."
+   }
+  ],
+  "tone": [],
+  "one_change": "Make the first thing to press the years since 2001, so I see how what makes our electricity has changed, instead of the newest hour in Texas."
+ },
+ {
+  "page": "grid_us48",
+  "who": "engineer",
+  "purpose": "It takes EIA's hourly grid data and shows load, generation by fuel, net interchange, day-ahead forecast error and CO2 rate for the Lower 48 or one operator's area, in words a layman can follow.",
+  "click": true,
+  "why": "The annual figure is right and in the right unit, and pressing Texas costs me one click, so I would do it and check the load against ERCOT's own dashboard. I would not stay long: PJM and MISO, the two biggest grids in the country, are missing.",
+  "after_first": "ERCOT's load in MW for the newest hour EIA has, the same hour a week earlier, the small net flow over the DC ties, and the gas, wind, solar, coal and nuclear behind it, with the fuel mix a day or two older than the load.",
+  "not_understood": [
+   {
+    "quote": "whose operators have not given us permission to show their figures",
+    "why": "Everything else on the page says the figures come from EIA, and EIA publishes hourly demand, sources and flows for PJM, NYISO and ISO-NE, free to reuse. So which figures need the operator's permission? The page never says."
+   },
+   {
+    "quote": "How much power all four use is under Demand growth.",
+    "why": "No tab or button on this page has that name, so I have to guess it is another page. And if all four can be shown there, I do not see why they cannot be shown here."
+   },
+   {
+    "quote": "How far off the forecast was over the day, on average",
+    "why": "Do the hours that were too high cancel the hours that were too low? Mean error and mean absolute error are two different numbers, and this label fits both."
+   },
+   {
+    "quote": "Central plains (SPP and one small neighbor)",
+    "why": "Which neighbor? I take it to be the Southwestern Power Administration, but the label should name it. There is also a 'Central plains (SPP)' in the row above, so I now have two of them and no word on why they differ."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "They store power and make none, so this row can fall below zero.",
+    "why": "Batteries and pumped storage store energy, not power. Power is the rate, in MW; what is stored is MWh, and this page defines both correctly elsewhere. Right words: 'They store energy made elsewhere, so this row can fall below zero.'"
+   },
+   {
+    "quote": "Other: sources EIA does not name, plus what batteries and pumped water give back, minus what they take in.",
+    "why": "This buries batteries in the leftovers. In California they have passed 10,000 MW in the evening and can be the largest single source in that hour, and Texas is going the same way. EIA reports battery storage and pumped storage separately, so give them their own row: 'Batteries, discharge minus charge'. And the term is pumped storage, not pumped water."
+   },
+   {
+    "quote": "We count a day from midnight to midnight UTC",
+    "why": "No US operator runs a UTC day. In winter that cut comes at four in the afternoon in California and six in the evening in Texas, just before the evening peak, so the busiest hour can land on the wrong date and the day's MWh will not match the operator's own. Count the day from midnight to midnight in the grid's local time."
+   },
+   {
+    "quote": "more than in any other year since 2001",
+    "why": "It reads as if 2001 was higher. It was not: about 3.74 billion MWh. 2001 is only where this series starts; EIA's annual totals go back to 1949 and 2025 is above all of them. Right words: 'the most in any year on record'."
+   },
+   {
+    "quote": "Pick a grid",
+    "why": "The first choice in that row is Lower 48, which is not a grid. It is three interconnections, East, West and Texas, joined by a few DC ties, and the page itself defines a grid as the area one operator runs. 'Pick an area' would be right."
+   },
+   {
+    "quote": "the utilities here each keep supply equal to demand in their own part of it",
+    "why": "Not each utility, only those that are balancing authorities. In Florida that is about ten; the dozens of small city utilities and co-ops sit inside their areas. Right words: 'the larger utilities here each balance supply and demand, for themselves and for the smaller ones inside their area.'"
+   }
+  ],
+  "tone": [
+   {
+    "quote": "How clean (CO2)",
+    "why": "'Clean' is a brochure word. The tab is about CO2 per megawatt-hour and says nothing about NOx or SO2. Call it 'CO2 per megawatt-hour'."
+   },
+   {
+    "quote": "Who answers, and from what",
+    "why": "'Who' sounds like a person at the other end. It is an AI model, and I learn that only after opening the fold. Put it on the label: 'An AI answers, from our data'."
+   }
+  ],
+  "one_change": "Show PJM, MISO, New York and New England from EIA's own hourly figures, which need no operator's permission; without them about two fifths of US demand is missing from the row of grids."
+ },
+ {
+  "page": "in_review",
+  "who": "partner",
+  "purpose": "The link I was sent goes to something they have not released, so this is a holding page that points me to the parts of their US energy data site that are live.",
+  "click": false,
+  "why": "I was sent one particular thing, it is not here, and the page never says what it was or gives a firm date, so I would go back and tell the sender the link is dead. What electricity costs in my state is a question for my house, not my work; the one I would have tapped, Datacenter tracker, is about twenty links down a list of nearly forty, and I would be gone before I reached it.",
+  "after_first": "I would pick California and expect a price per kilowatt-hour, ideally beside the national average, and a chart of how much of the state's power comes from gas, solar, hydro and nuclear.",
+  "not_understood": [
+   {
+    "quote": "More will open on 4 January 2027, and this may be one of them.",
+    "why": "You run the site, so you should know whether my page is in that batch. 'May' leaves me not knowing whether to come back on the 4th."
+   },
+   {
+    "quote": "US power plants and large batteries on the federal list, running or planned, on one map.",
+    "why": "Which list? It is written as if I already know it, and I cannot tell what gets onto it or what it leaves out."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "We are still checking this page; the ones below are open to everyone.",
+    "why": "A small thing: 'this page' on a screen normally means the one I am looking at, and that one is open. 'We are still checking it; the pages below are open to everyone' would be clear at once."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Energy one AI question takes",
+    "why": "It reads as if words fell out, like a label a machine cut short. A person would write 'How much energy one AI question uses'. That matters to me because it is one of the few I would tap."
+   }
+  ],
+  "one_change": "Say which page I was sent and put the open page closest to it first, instead of sending everyone to States."
+ },
+ {
+  "page": "in_review",
+  "who": "student",
+  "purpose": "It tells me the link my classmate sent leads to something they have not published yet, and gives me a directory of the rest of the site so I don't leave empty-handed.",
+  "click": true,
+  "why": "It says straight away that my link goes nowhere yet, and picking my own state is one easy click in plain words; further down, the project map, the storms page and the policy documents look useful for my seminar. I would still write to my classmate to ask what the page was supposed to be, because this one never says.",
+  "after_first": "A list or a map where I choose my state, then the price of electricity there, I hope next to the national average, and a chart of how much of its power comes from gas, coal, nuclear, water, wind and sun.",
+  "not_understood": [
+   {
+    "quote": "beside the grid operator's and what happened",
+    "why": "I don't know who the grid operator is: a company, a government office, one or many? I also stumbled on how a forecast of the next day can sit beside what happened, until I guessed it means past days."
+   },
+   {
+    "quote": "How close each big grid came to running short of power",
+    "why": "The line just above it says 'The grid' and means the whole country, so I thought there was one. Here there are several, and nothing says how many or which."
+   },
+   {
+    "quote": "on the federal list",
+    "why": "Which list, kept by which agency? It is written as if I should already know it, and for a seminar paper the name of the source is the first thing I need."
+   },
+   {
+    "quote": "The places and hours in which sellers paid to have their power taken.",
+    "why": "I read it twice to see whether a word was missing, as in 'sellers were paid'. If it is right, I have no idea why a seller would pay, and the name 'Spare power' does not help."
+   },
+   {
+    "quote": "More will open on 4 January 2027, and this may be one of them.",
+    "why": "I can't tell whether to come back on the 4th or not. They must know which pages they are opening, so 'may' leaves me where I was."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "We are still checking this page",
+    "why": "'This page' is the one on my screen, and it works. They mean the other one, the one I asked for. 'We are still checking it' would do."
+   },
+   {
+    "quote": "Power plants: What a wind farm or a gas plant could have earned at market prices.",
+    "why": "Running my eye down the names, I would open 'Power plants' to find the country's power plants, and I would get an earnings estimate. The plants themselves are under 'Project map' and 'Companies'. Call it 'What a power plant earns'."
+   },
+   {
+    "quote": "Storage: How many large batteries the US grid has, and when they fill and empty.",
+    "why": "This is what I would expect under 'Batteries', but the page called 'Batteries' is about what one could have earned. The names send me to the wrong one of the two. 'Batteries on the grid' and 'What a battery earns' would be clear."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Energy one AI question takes",
+    "why": "It reads like a label cut short by a machine, and I had to go over it twice. A person would say 'How much energy one AI question uses'."
+   }
+  ],
+  "one_change": "Tell me the name of the page my classmate's link was meant to open, and point me first to the open page closest to it, instead of to States whatever I came for."
+ },
+ {
+  "page": "in_review",
+  "who": "engineer",
+  "purpose": "It tells me the page behind the link has not been released yet, and lists the parts of the site I can use in the meantime.",
+  "click": false,
+  "why": "I followed a link to one page and got a closed door: no name, no subject, no firm date, and a first suggestion (my own state's price and fuel mix) that I know by heart. Congestion, Grid conditions and Curtailment would interest me, but they sit in a list of 37 and I would be gone before I reached them.",
+  "after_first": "My state's average retail price in cents per kWh, by type of customer and with its year, beside the share of its generation from each fuel, counted in MWh and not in installed MW.",
+  "not_understood": [
+   {
+    "quote": "We are still checking this page; the ones below are open to everyone.",
+    "why": "'This page' is the one I am reading, but you mean the other one, which you never name. Checking what, its figures? And 'open to everyone' makes me wonder whether mine is open to some people and I need a login."
+   },
+   {
+    "quote": "More will open on 4 January 2027, and this may be one of them.",
+    "why": "'May be' is no use to me. Do I come back on the 4th or not? If you know, say yes or no; if you do not, say so."
+   },
+   {
+    "quote": "on the federal list",
+    "why": "Which list? I would guess the EIA inventory of generators of 1 MW and over, but I should not have to guess. Name it, and give its size limit."
+   },
+   {
+    "quote": "how much is made, stored, bought and sold",
+    "why": "Nearly all gas, oil and power is bought and sold, so this tells me nothing. If you mean imported and exported, say that."
+   },
+   {
+    "quote": "What a large datacenter would have paid for its electricity, region by region.",
+    "why": "Wholesale energy alone, or the whole bill with transmission and demand charges? For a large load the difference is big. Same doubt about the gas plant that 'could have earned': before or after paying for its gas?"
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "How much wind and solar electricity went unused each month, and the reason given.",
+    "why": "Curtailed energy is not made and then left unused. It is never generated: the plant is held below what it could have made. Right words: 'How much wind and solar output was held back each month, and the reason given.'"
+   },
+   {
+    "quote": "Power plants and batteries waiting to be connected in the West and the Southeast, utility by utility.",
+    "why": "This reads as if they were built and waiting for a plug. An interconnection queue is a list of requests, and most are withdrawn and never built. Right words: 'Proposed power plants and batteries that have asked a utility for a grid connection; most are never built.'"
+   },
+   {
+    "quote": "Spare power: The places and hours in which sellers paid to have their power taken.",
+    "why": "The sentence is right, the name is not. To an operator, spare means reserve: capacity that is ready but not used. What you describe is a negative price, often at a spot where power is trapped behind a constraint while other places still pay for it. Call the page 'Negative prices'."
+   },
+   {
+    "quote": "How close each big grid came to running short of power, on any day since July 2018.",
+    "why": "That is measured by operating reserves against the requirement, and by declared emergencies (EEA 1 to 3). The public federal hourly data whose fuel breakdown starts in July 2018 holds demand, generation and interchange, not reserves. I cannot see the page, but if that is the source, the right words are: 'How high demand ran on each big grid, and what met it, on any day since July 2018.'"
+   },
+   {
+    "quote": "Storage: How many large batteries the US grid has",
+    "why": "Storage is also pumped hydro, which still holds more energy than all US batteries together. A count of batteries says little; their size is in MW and MWh. And there is no single US grid, there are three interconnections. Right words: 'Grid batteries: how much power they can deliver, how much energy they hold, and when they charge and discharge.'"
+   }
+  ],
+  "tone": [
+   {
+    "quote": "Energy one AI question takes",
+    "why": "Sounds like a machine wrote the label; I had to read it twice. 'Energy per AI question' is shorter and exact."
+   },
+   {
+    "quote": "when they fill and empty",
+    "why": "Talks down to me. Everyone who owns a phone knows 'charge', and 'discharge' is not hard."
+   }
+  ],
+  "one_change": "Name the page I asked for and put the open page closest to it in subject first, instead of sending everyone to States."
+ },
+ {
+  "page": "queues_places",
+  "who": "partner",
+  "purpose": "It tells me, for each power company in the West and Southeast, how many new plants and batteries asked to plug into its wires, and how many got built, gave up or are still in line.",
+  "click": true,
+  "why": "The sentence under the title is a funnel I can repeat in my next meeting: 998 in, about one in ten built, six in ten gone, and trying Florida costs me one tap. The title alone would not have held me, and I would not go through three tables between two meetings.",
+  "after_first": "Bonneville and Florida Power & Light in two columns, with Florida showing far fewer requests but a larger figure beside Running.",
+  "not_understood": [
+   {
+    "quote": "there, more has been built than at Bonneville, from a far shorter list",
+    "why": "More plants or more megawatts? The line above counts requests (97 built), the table is in MW, and no row is called built, only Running, so I do not know which two numbers to compare."
+   },
+   {
+    "quote": "Requests Berkeley Lab could collect",
+    "why": "It tells me some are missing, but not how many, or whether the gap is the same for the two utilities I am comparing. If one of them does not hand over its dropouts, it would look better than it is."
+   },
+   {
+    "quote": "from EIA's yearly survey",
+    "why": "The page explains Berkeley Lab and Bonneville but never says who EIA is. I have heard the letters, no more."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "97 had been built by the end of 2025 and six in ten had dropped out",
+    "why": "Not false, but it counts requests, while the Running and Dropped out figures below are labeled in MW. I would look for 97 and six in ten in the table, not find them, and might quote the MW share as if it were the same thing. Put the number of requests beside the MW."
+   },
+   {
+    "quote": "Requests ever made",
+    "why": "The page's own note says these are only the requests Berkeley Lab could collect, so it is not every request ever made. 'Requests in the record' would be right."
+   },
+   {
+    "quote": "No request of this kind is waiting here.",
+    "why": "If this shows wherever the table says 'none listed', it also shows on the Running, On hold and Dropped out rows, where 'waiting' is the wrong word. 'The record lists none here' would fit them all."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "free to use with credit",
+    "why": "To a software investor it reads for a second like a pricing plan with credits. 'Free to reuse if you name Berkeley Lab' says it."
+   }
+  ],
+  "one_change": "In the first table, show the percent of requests built and the percent dropped out for both utilities, so I can hold Florida's hit rate against Bonneville's one in ten."
+ },
+ {
+  "page": "queues_places",
+  "who": "student",
+  "purpose": "It lets you set two power companies or agencies side by side, in the parts of the country where no regional body runs the grid, and see how much of what asked to plug in got built, gave up or is still stuck in line.",
+  "click": true,
+  "why": "Only 97 built out of 998 surprised me, I know Bonneville from the New Deal, and trying Florida is one choice in a menu. But the page admits the record gives no reasons for dropping out, so I would get a puzzle without an answer and probably leave after a few minutes.",
+  "after_first": "Bonneville and Florida Power & Light in two columns, with far fewer than 998 requests on the Florida side and a bigger figure for what got built, though I would be looking for a number of plants to hold against the 97 and the row labels say I will get megawatts.",
+  "not_understood": [
+   {
+    "quote": "from EIA's yearly survey",
+    "why": "EIA is never spelled out and has no definition to point at, so I do not know whose survey this is and could not cite it."
+   },
+   {
+    "quote": "Requests Berkeley Lab could collect",
+    "why": "This hints that some requests are missing, but not which utilities or how many. That is the first thing I would ask of any source."
+   },
+   {
+    "quote": "free to use with credit",
+    "why": "I take it to mean I must name someone, but it does not say whether that is Berkeley Lab or this website, and I would need to know for a footnote."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Of 998 requests to connect a power plant or battery to Bonneville Power's lines in the Northwest, 97 had been built",
+    "why": "A request is not built, a plant is. The page's own definition says one plant may have several requests, so I cannot tell if 97 means plants or requests, or if some that dropped out were extra requests for a plant that did get built. Better: '97 had led to a running plant'."
+   },
+   {
+    "quote": "there, more has been built than at Bonneville, from a far shorter list",
+    "why": "Coming right after '97 had been built', I read this as more than 97 plants, but the table's Running row is in megawatts. If megawatts are meant, say 'more megawatts have been built'."
+   },
+   {
+    "quote": "Two waiting lists side by side",
+    "why": "The table under it starts with every request ever made and includes those running and those that dropped out, which by the page's own definitions are not waiting. 'Two utilities side by side' would be right."
+   },
+   {
+    "quote": "The higher the percent, the more of a state these lists speak for.",
+    "why": "Only true if Berkeley Lab has the list of every utility there. The page says it has the ones it 'could collect', and it even has a message for states with none. The percent is the most of a state the lists could cover, not what they do cover."
+   },
+   {
+    "quote": "No request of this kind is waiting here.",
+    "why": "If this also pops up on an empty cell in the Running, On hold or Dropped out rows, as the text suggests, it is wrong, because nothing in those rows is waiting. 'No request of this kind here' would work for all of them."
+   },
+   {
+    "quote": "Joining the grid in the West and Southeast, by utility",
+    "why": "To me the West starts with California. Only by pointing at the words do I learn that the area of California's grid operator is left out. Say so in plain sight near the top."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "The percent is of the state's power customers",
+    "why": "Nobody talks like this; it sounds like a label put together by a machine. 'The percentage is the share of the state's power customers' is how a person would say it."
+   },
+   {
+    "quote": "built after asking, and at work",
+    "why": "Clipped until it sounds like a machine. Who asked, and what is at work? 'Built after its request was made, and now in use' would read normally."
+   }
+  ],
+  "one_change": "Put the number of requests that were built, dropped out and are still waiting in the first table next to the megawatts, so I can find the 97 and the six in ten from the opening sentence and compare them with Florida's."
+ },
+ {
+  "page": "queues_places",
+  "who": "engineer",
+  "purpose": "It lets you look up, utility by utility outside the RTO areas, how much generation and storage has asked for an interconnection and whether it was built, was withdrawn or is still in the queue.",
+  "click": true,
+  "why": "Outside the regional operators these lists sit on dozens of separate utility pages, and here I can put two side by side from a source I know. I would pick my own neighbors before Florida, though.",
+  "after_first": "Florida Power & Light's column next to Bonneville's, with fewer requests ever made but more MW on the Running row, and no count of built requests to set against the 97, because those rows are in MW only.",
+  "not_understood": [
+   {
+    "quote": "more has been built than at Bonneville, from a far shorter list",
+    "why": "More requests or more MW? The sentence above counts requests, but the table gives what is running in MW only. And which list: every request ever made, or those still waiting? Your own definition of the queue is only the second."
+   },
+   {
+    "quote": "Of 998 requests to connect a power plant or battery to Bonneville Power's lines in the Northwest",
+    "why": "Since when? It gives an end, 2025, and no start. Ninety-seven built in ten years and ninety-seven in thirty are different facts. The table has the year of the first request, so put it in the sentence."
+   },
+   {
+    "quote": "MW here is a plant's full power, not its average over the year.",
+    "why": "Clear for a plain plant, silent on a mixed one. For 100 MW of solar and a 100 MW battery behind one 100 MW connection, do you count 100 or 200? Much of the western list is plants like that."
+   },
+   {
+    "quote": "No request of this kind is waiting here.",
+    "why": "If this shows on an empty Running or Dropped out cell, it makes no sense, because that row is not about waiting. I would expect: no request with this status in the record."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "there, more has been built than at Bonneville",
+    "why": "It compares two different businesses and does not say so. Florida Power & Light mostly connects plants it builds and owns itself. Bonneville owns no plants, so its requests come from others. Without that line a reader decides Florida handles requests better, which these numbers cannot show."
+   },
+   {
+    "quote": "Requests ever made",
+    "why": "Nobody has that number. Your own hover says these are the requests Berkeley Lab could collect, and some utilities post only what is still active. A list that has lost its old dropouts looks like a better success rate. Right words: Requests on record."
+   },
+   {
+    "quote": "Waiting; On hold; Running; Dropped out; Not known (each in MW)",
+    "why": "Two of these labels are loose. In a control room, running means on line and producing now; you mean in service. And waiting, by your own definition, takes in plants with a signed agreement that are already under construction. Right words: In service, and Active (in study, or signed and not yet in service)."
+   },
+   {
+    "quote": "The higher the percent, the more of a state these lists speak for.",
+    "why": "The percent counts customers, and plants do not go where the customers are. They go where there is land, wind, sun and room on a line. A state at 100 percent can also have utilities whose lists are not in the record. Right words: These lists cover only the part of the state outside the regional grid operators; the percent is the share of its power customers in that part."
+   },
+   {
+    "quote": "With no regional grid operator here, each utility keeps its own list of requests.",
+    "why": "Right for the 2025 record, but not for all of it today. From memory, the Southwest Power Pool took in part of the Rockies in April 2026, with Tri-State and parts of the Western Area Power Administration. If those are in your table, put the sentence in the past: at the end of 2025."
+   },
+   {
+    "quote": "Joining the grid in the West and Southeast, by utility",
+    "why": "A small one, and the next sentence puts it right. In the West, joining is what utilities do with a regional market, so I first took the page for that. Your own menu has the right words: Requests to connect, by utility."
+   }
+  ],
+  "tone": [],
+  "one_change": "Show the number of requests beside the MW on every row, so I can find the 97 and the six in ten in the table and compare Florida with Bonneville in the same unit."
+ },
+ {
+  "page": "seller",
+  "who": "partner",
+  "purpose": "You pick a US power market and a type of plant, and it shows what that plant would have taken in at past market prices, and whether that is enough to pay for building it.",
+  "click": true,
+  "why": "It is one tap, and solar going from well above the average price to well below it in three years is something I need to understand before I back anyone who sells into Texas. I would not fill in the cost boxes on a phone; I would forward the link to an associate for that.",
+  "after_first": "The large figure should switch from solar to a Texas gas peaker: dollars for the last twelve months after buying its gas, a price paid well above the average, and whether that covers its debt.",
+  "not_understood": [
+   {
+    "quote": "Texas solar power was worth 46 percent more than the average price in 2023, and 28.5 percent less than the average in the twelve months to October 2026.",
+    "why": "I get the words but not the reason. Did too much solar get built, or was 2023 a freak year that makes the drop look bigger? It is my first question and nothing in the words answers it."
+   },
+   {
+    "quote": "The buyer pays the contract price on an even amount every hour and takes the average market price on it, so nothing has to be delivered at night.",
+    "why": "I had to guess that this is a swap: the buyer pays a fixed price and the plant pays back the market price. 'Takes the average market price on it' hides who pays whom, and average over what. Say 'the plant pays the buyer the market price', or call it a swap."
+   },
+   {
+    "quote": "Price buyers pay in a zone",
+    "why": "It sits under 'Where it sells', and I am the seller. Does my plant get this price, or is it only what the buyer pays?"
+   },
+   {
+    "quote": "This table and the figures at the top weigh the hours in slightly different ways, so the same price can differ by a few cents.",
+    "why": "Which ways, and which figure is the right one? When the same number appears twice on a page and does not match, people in my business stop trusting both."
+   },
+   {
+    "quote": "This matters only once a scenario has a contract.",
+    "why": "I have picked a plant, not a scenario. The note above it calls them 'cases', and further down they are A and B. Use one word, and tell me about them before I need it."
+   },
+   {
+    "quote": "Middling: half are paid less",
+    "why": "Next to 'Average for the area' it sounds like the same choice. I suppose one is the mean and the other the median, but I would not know which to pick."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "income: what its electricity sells for, minus a gas plant's fuel; before yearly costs",
+    "why": "In finance, income is what is left after costs. This is revenue, and for the gas plant it is gross margin. Use those words, and put DSCR beside 'Debt payments covered' the way you put IRR beside yearly return."
+   },
+   {
+    "quote": "Income over the last twelve months, after paying for its gas",
+    "why": "This is a best case: every price known in advance and start-up costs left out. The page says 'the figure is generous' only in a note under a table, yet the first thing it asks me to do is set it against solar, which uses what real plants produced. Say 'at most' on the figure itself."
+   },
+   {
+    "quote": "What a power plant could earn",
+    "why": "As a title that reads like a forecast, and the figures are a look back at past prices. The page's own first heading is more honest: 'What could it have earned?'"
+   },
+   {
+    "quote": "gas peaker: a gas plant; here it runs whenever the price covers its gas",
+    "why": "The note under the table says the price must also cover 'its other cost of each MWh', and there is a box for that cost. The two do not agree, and I cannot tell whether that cost comes out of the income. It should say gas and other running costs."
+   },
+   {
+    "quote": "Federal tax credit for producing, USD per MWh",
+    "why": "As far as I know an owner takes either this or the credit for building on the same plant, not both. Two boxes with no word about that invite me to fill in both and see a return nobody would get."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "see what a plant that, unlike solar, waits for good prices could have earned",
+    "why": "A clause inside a clause, in the first thing I am told to do. On a phone I read it twice. 'Pick Gas peaker. Unlike solar, it can wait for a good price' says the same."
+   },
+   {
+    "quote": "28.5 percent less than the average",
+    "why": "46 is round and 28.5 is not, side by side in the most important sentence. It looks filled in by a machine. Round both."
+   }
+  ],
+  "one_change": "Under the title, give me dollars: what a Texas solar plant took in per kilowatt over the last twelve months next to what that kilowatt costs to build, because whether it pays is my question and two percentages do not answer it."
+ },
+ {
+  "page": "seller",
+  "who": "student",
+  "purpose": "You describe a power plant (solar, wind, battery or gas, how big, in which part of the country) and it tells you what it would have made selling its electricity in recent years, and whether that would have repaid the money spent building it.",
+  "click": true,
+  "why": "Solar going from well above the average price to well below it in about three years is something I could raise in the seminar, and the first step is one pick from a list of four. I would look at the chart of years and stop at \"Is it worth building?\", which is written for someone with a plant to finance, not for me.",
+  "after_first": "The solar figures give way to a gas plant's: what it took in over the last twelve months after paying for its gas, and a price it was paid that sits above the average instead of below it.",
+  "not_understood": [
+   {
+    "quote": "gas peaker: a gas plant; here it runs whenever the price covers its gas",
+    "why": "It is the first thing I am told to pick, and this does not say what makes it a peaker. Wouldn't any gas plant run when the price covers its gas? I am guessing it has to do with hours of peak demand."
+   },
+   {
+    "quote": "Debt payments covered",
+    "why": "I get the sum, but not the debt. I chose a plant and a state and nobody mentioned a loan; its terms are lower down, in a part I have to open. Further on it becomes 1.25 times, with no reason given for the 1.25."
+   },
+   {
+    "quote": "Price buyers pay in a zone",
+    "why": "It is a choice under \"Where it sells\". My plant is the seller, so why would it get the price that buyers pay?"
+   },
+   {
+    "quote": "Hours a year with a price below zero",
+    "why": "The California note tells me the plant pays to give its power away. Nothing tells me how a price gets below zero, or why the plant would not simply switch off."
+   },
+   {
+    "quote": "This table and the figures at the top weigh the hours in slightly different ways, so the same price can differ by a few cents.",
+    "why": "I do not know what the two ways are, or which of the two prices I should quote in a paper."
+   },
+   {
+    "quote": "The buyer pays the contract price on an even amount every hour and takes the average market price on it, so nothing has to be delivered at night.",
+    "why": "I cannot tell who pays whom, or how a solar plant sells the same amount at midnight without delivering anything."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "Texas solar power was worth 46 percent more than the average price in 2023",
+    "why": "It reads as if buyers paid extra for solar power because it was solar. From the page's own notes, a solar plant gets the same hourly price as anyone, so the gap comes only from the hours it sells in. Better: \"Texas solar plants sold in hours when power cost 46 percent more than the average in 2023\"."
+   },
+   {
+    "quote": "28.5 percent less than the average in the twelve months to October 2026",
+    "why": "Set beside 2023 this reads as a steady fall, but it is only two dates. I cannot tell whether 2023 was an ordinary year or a freak one, and if it was a freak the drop means much less. Say which it was, or give the years between."
+   },
+   {
+    "quote": "income: what its electricity sells for, minus a gas plant's fuel; before yearly costs",
+    "why": "The note on the gas plant says it also has an \"other cost of each MWh\" and runs only when the price covers both. Here only the fuel comes off, so I cannot tell whether that other cost is still inside the income shown. If it is taken off, say \"minus a gas plant's fuel and its other cost of each MWh\"."
+   },
+   {
+    "quote": "This battery only buys and sells electricity, with every price known in advance.",
+    "why": "Nobody knows every price in advance, so a real battery would have made less. The gas note admits its figure is generous; this one does not, and goes straight on to what more it could have earned. I would end up quoting a ceiling as a result. Add \"so this is the most it could have made by buying and selling\"."
+   }
+  ],
+  "tone": [
+   {
+    "quote": "After yearly costs that covers its debt payments {times} times; under one falls short.",
+    "why": "This is the page's answer in one sentence and it sounds like a machine reading out a spreadsheet. Nobody says a sum covers a debt 0.4 times. \"After yearly costs, that would pay 40 percent of the year's loan payments\" would do."
+   }
+  ],
+  "one_change": "Say right under the title why Texas solar went from above the average price to below it, and whether 2023 was an ordinary year, because that is the history I could bring to the seminar."
+ },
+ {
+  "page": "seller",
+  "who": "engineer",
+  "purpose": "It reruns past hourly wholesale prices against a solar, wind, battery or gas plant in Texas, California or the central plains, to show what that plant would have taken in, how its price compared with the average, and whether that would have paid for building it.",
+  "click": true,
+  "why": "The lead gives a capture price with its market, its period and what it is measured against, which most of these sites cannot manage, and the 2023 figure fits what I remember of that summer. A peaker is one click, and I know roughly what one earns in Texas, so it is a quick test of whether they know what they are doing.",
+  "after_first": "The first large figure should become a Texas peaker's income over the last twelve months after its gas, in USD per kW, with a price paid well above the average rather than below it, and probably too little to cover its debt payments.",
+  "not_understood": [
+   {
+    "quote": "Size, MW",
+    "why": "For solar, is this AC at the grid connection or DC of the panels? The two often differ by about 30 percent, and every USD per kilowatt on the page, income and building cost alike, depends on which it is."
+   },
+   {
+    "quote": "Average output in each hour of the year, MW, one number a line",
+    "why": "Which clock? Standard time or with daylight saving, hour beginning or hour ending, 8,760 lines or 8,784 in a leap year? One hour out spoils a solar result, and the page would not notice."
+   },
+   {
+    "quote": "This table and the figures at the top weigh the hours in slightly different ways, so the same price can differ by a few cents.",
+    "why": "Which ways? A price weighted by output is one sum. Two answers for one quantity with no reason given is where I stop trusting a table. Use one method, or name the difference."
+   },
+   {
+    "quote": "We can compare spots only in Texas, at the Texas average price, for the last twelve months.",
+    "why": "A spot is exactly the thing that is not at the average price, so this contradicts itself. I guess it means the list Where it sells must be left on Texas average. The line about other years, 'with the plant as it was set at the start', has the same trouble: set by whom, me or the page?"
+   },
+   {
+    "quote": "A and B are the same so far. Change a setting of B to compare them.",
+    "why": "Nothing in these words says what A and B are. Elsewhere they are 'the two cases' and 'scenario A'. Is A the plant I set in the box on the left? One name, introduced once, would do."
+   }
+  ],
+  "wrong": [
+   {
+    "quote": "What it costs to start up is left out, so the figure is generous.",
+    "why": "Only half the story. Leaving out starts pushes the figure up, but what a peaker is paid for standing by is left out too: reserves in Texas, and resource adequacy payments in California, where they are often the larger part of its income. There the figure is low, not generous. Say: 'Start costs are left out, which makes it too high. Payments for reserves and for being available are left out too, which makes it too low.'"
+   },
+   {
+    "quote": "takes the average market price on it, so nothing has to be delivered at night",
+    "why": "True, and it hides the risk. At night the plant delivers nothing but still owes the buyer the market price in cash, with no sales to pay it from. Fixed-volume contracts like this are what cost Texas wind farms so dearly in February 2021. Say: 'so at night the plant delivers nothing, but still owes the buyer that hour's market price.'"
+   },
+   {
+    "quote": "income: what its electricity sells for, minus a gas plant's fuel; before yearly costs",
+    "why": "Wrong for a battery, whose income must be net of the power it buys to charge. Incomplete for the peaker, because your own note says the price must also cover its other cost of each MWh. Say: 'what its electricity sells for, minus its gas, its other cost of each MWh, and the power a battery charges with; before yearly costs.'"
+   },
+   {
+    "quote": "Income at the area's average price",
+    "why": "Your own definition says the average price is the average over all hours, so this reads as output times one yearly price, which is the very thing a capture price is compared with. You mean each hour's output at that hour's hub price. The page uses 'average price' both for an average over hours and for an average over places. Call the second one the hub price; you already define hub."
+   },
+   {
+    "quote": "{n} places to sell",
+    "why": "A plant has one place to sell, the node it is connected to, and it cannot choose. The list holds hubs and load zones, and a zone price is what buyers are charged, not what a plant is paid. Call the list 'Price to use' instead of 'Where it sells', and say it stands in for the price at the plant's own node."
+   },
+   {
+    "quote": "gas peaker: a gas plant; here it runs whenever the price covers its gas",
+    "why": "That is true of any gas plant, so it does not say what a peaker is, and it disagrees with your own note, which adds the other cost of each MWh. It is also the first word you send people to. Say: 'a gas plant that is cheap to build and costly to run, so it runs only in the dearest hours; here, whenever the price covers its gas and its other cost of each MWh.'"
+   }
+  ],
+  "tone": [
+   {
+    "quote": "After yearly costs that covers its debt payments {times} times; under one falls short.",
+    "why": "Machine talk in the most important sentence on the page. It knows the number, so it should give the verdict and not the rule: 'After yearly costs, that does not cover its debt payments', or 'covers them 1.3 times'."
+   },
+   {
+    "quote": "see what a plant that, unlike solar, waits for good prices could have earned",
+    "why": "One clause folded inside another; I had to read it twice. A person would say: 'Pick Gas peaker. Unlike solar, it runs only when the price is high enough. See what that earned.'"
+   },
+   {
+    "quote": "Give B a contract that just meets its owners' return",
+    "why": "Sounds like a line of code turned into English. 'Give B the contract price it needs' says the same thing."
+   }
+  ],
+  "one_change": "Say in the lead why the figure turned round, starting with the scarcity prices of August and September 2023, because without that I suspect the year was picked for effect."
+ }
+]

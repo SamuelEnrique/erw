@@ -20,7 +20,7 @@ A visitor asks: Where does electricity travel, and what happens in a storm?
 
 **Defined on this page, on pointing at the word:**
 
-- grid: here, the area one grid operator runs, such as Texas or California
+- grid: here, the area one grid operator runs, such as most of Texas
 - grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - wholesale price: what power costs before a utility delivers it, not what most homes pay
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks

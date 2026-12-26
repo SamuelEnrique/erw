@@ -46,6 +46,7 @@ A visitor asks: What did the big storms and heat waves do to power prices and de
 - wholesale price: what power costs before a utility delivers it, not what most homes pay
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour
 - demand: the power the grid has to supply, averaged over each hour
+- ordered blackouts: customers cut off on purpose to keep the whole grid from failing
 - region: one of the thirteen areas EIA splits the Lower 48 into
 - grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
@@ -64,11 +65,11 @@ A visitor asks: What did the big storms and heat waves do to power prices and de
 - The menu says 'Events', which a stranger may read as talks and conferences. 'Storms and heat waves' says what is there; the spring of 2020 is the one page that is neither. If you keep 'Events', nothing else here changes.
 - The cards of six places show one place's demand, the Mid-Atlantic's, whatever the storm. For Elliott and the two cold spells Texas moved most of the six: its figure would say more.
 - The cards are not in order of date. By date, newest first, would be easier to follow.
-- The line on each card about blackouts is new and needs code. For the cold and heat of 2025 and 2026 our files do not say whether anyone was cut off, so those cards say nothing.
+- The line on each card about blackouts is new and needs code. For the two cold spells of 2025 and 2026 we know only that Texas's grid operator announced none, and for the heat of 2025 nothing, so those three cards say nothing.
 - Two earlier years can have storms of their own: January 2026 is set partly against January 2025. The pages of both cold spells say so; the cards have no room.
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: A lookup of nine rough patches for the US power system since 2020, eight of them weather and one of them COVID, showing how far prices and electricity use went from normal each time.
-- The graduate student, who would click: It shows what nine recent emergencies, mostly storms and heat waves, did to the price of electricity and to how much of it Americans used, set against the same dates in the years just before.
-- The grid engineer, who would click: It sets electricity use, and for Texas the wholesale price, during nine US events since 2020 against the average of the same days in the two years before.
+- The venture partner, who would click: It is a look-back at nine recent shocks to the American power system since 2020, mostly freezes and heat waves, showing how far prices or consumption moved from normal in each.
+- The graduate student, who would click: You pick one of nine bad stretches since 2020, mostly storms, cold and heat, and see how far power prices and electricity use in the places hit strayed from the same time of year in the two years before.
+- The grid engineer, who would click: You pick one of nine American emergencies, most of them weather, and see how far electricity use, and in Texas the wholesale price, moved away from the two years before.

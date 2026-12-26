@@ -2,7 +2,7 @@ today,was,settled,where,not,why
 Method|Method note|Method notes|How it is computed|How a figure here is formed|How this is computed,(?:Method|Method note|How (?:it is worked out|this was worked out|these figures are (?:made|added up|worked out)|these prices are gathered)),How these figures are worked out,controls,,eight labels for one link
 "Method, sources and gaps|Sources, method and gaps",.*,"How these figures are worked out, and what is missing",controls,,
 Side by side with|Place B|Compare with|Overlay,(?:Side by side with|Compare with|Place B|Overlay),Compare with,controls,,the second of two places
-Place A|Region A|A,(?:Place A|First place|First region),First place,controls,,
+Place A|Region A|A,(?:Place A|First place|First region),Place,controls,,
 Choose|Pick|Grid|Choose a grid,(?:Choose|Pick) a grid,Pick a grid,controls,,pick or choose
 ,Choose what to compare,Pick what to compare,controls,,
 ,Choose a place,Pick a place,controls,,

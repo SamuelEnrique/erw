@@ -254,7 +254,7 @@
   },
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "kilowatt-hour (kWh)",
@@ -262,7 +262,11 @@
   },
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
+  },
+  {
+   "term": "ordered blackouts",
+   "means": "customers cut off on purpose to keep the whole grid from failing"
   },
   {
    "term": "region",
@@ -282,7 +286,7 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "PJM",
@@ -376,7 +380,7 @@
   "The menu says 'Events', which a stranger may read as talks and conferences. 'Storms and heat waves' says what is there; the spring of 2020 is the one page that is neither. If you keep 'Events', nothing else here changes.",
   "The cards of six places show one place's demand, the Mid-Atlantic's, whatever the storm. For Elliott and the two cold spells Texas moved most of the six: its figure would say more.",
   "The cards are not in order of date. By date, newest first, would be easier to follow.",
-  "The line on each card about blackouts is new and needs code. For the cold and heat of 2025 and 2026 our files do not say whether anyone was cut off, so those cards say nothing.",
+  "The line on each card about blackouts is new and needs code. For the two cold spells of 2025 and 2026 we know only that Texas's grid operator announced none, and for the heat of 2025 nothing, so those three cards say nothing.",
   "Two earlier years can have storms of their own: January 2026 is set partly against January 2025. The pages of both cold spells say so; the cards have no room."
  ]
 }

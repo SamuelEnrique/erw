@@ -7,8 +7,8 @@ A visitor asks: What do power, natural gas and oil cost in the United States, an
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 12.1 | **Title** | Price board | US power, natural gas and oil prices | |
-| 12.2 | **Under the title** | (nothing) | Day-ahead wholesale power in Southern California averaged USD 26.61 per megawatt-hour on 25 December 2026, 10.6 percent more than on the same day a year before. | |
-| 12.3 | **Try first** | Click any row to open it in the markets workbench. A group opens and closes on its title; every row is in the page either way. | Press Southern California power (CAISO): a chart shows what it cost each day, back to September 2024. | |
+| 12.2 | **Under the title** | (nothing) | Day-ahead wholesale power in Texas averaged USD 27.88 per megawatt-hour on 24 December 2026, 36.9 percent more than on the same day a year before. | |
+| 12.3 | **Try first** | Click any row to open it in the markets workbench. A group opens and closes on its title; every row is in the page either way. | Press What evening electricity has cost in Texas since 2015: ten years ago the evening cost no more than the afternoon. | |
 | 12.4 | beside the title | Method, sources and gaps | How these figures are worked out, and what is missing | |
 | 12.5 | beside the title | ERCOT since 2015: the peak premium explorer | What evening electricity has cost in Texas since 2015 | |
 | 12.6 | beside the title | built 25 Dec 2026 | Updated {date} | |
@@ -203,7 +203,7 @@ A visitor asks: What do power, natural gas and oil cost in the United States, an
 - peak hours: 6 a.m. to 10 p.m. on working days; California's market adds Saturdays
 - off-peak hours: nights, Sundays, holidays and, outside California, Saturdays
 - spark spread: the price of power minus the cost of the gas to make it
-- dark spread: the price of power less the cost of the coal to make it
+- dark spread: the price of power minus the cost of the coal to make it
 - heat rate: the fuel, in million British thermal units, that one megawatt-hour takes to make
 - break-even heat rate: the most gas a plant could burn per megawatt-hour and still cover its fuel
 - daily price spread: the gap between a day's lowest and highest hourly prices
@@ -240,12 +240,12 @@ A visitor asks: What do power, natural gas and oil cost in the United States, an
 - we have no figure: nobody has published one that we have found, or we have not collected it
 - clean fuel credit: a California certificate for one metric ton of CO2 a cleaner fuel avoids
 - capacity payment: what a plant is paid for being there, whether or not it runs
-- grid: here, the area one grid operator runs, such as Texas or California
+- grid: here, the area one grid operator runs, such as most of Texas
 
 **Where the figure comes from:**
 
-- 26.61, 25 December 2026, from `site/data/board.json`. The second of the twelve prices at the top: Southern California's day-ahead price, the average of the day's hours, printed there as 26.61. The Texas tile beside it is a day behind (C1003-11), so it does not lead.
-- 10.6, 25 December 2026, from `site/data/board.json`. The same tile's change over a year: USD 26.61 against 24.06 on 25 December 2025. Both days are Christmas Day; 2025's was a Thursday, 2026's a Friday.
+- 27.88, 24 December 2026, from `site/data/board.json`. The Texas average (ERCOT), day-ahead: the average of the day's hours. The Texas row of the page is a day behind the others (C1003-11), so the sentence carries its own day.
+- 36.9, 24 December 2026, from `site/data/board.json`. Against USD 20.36 on 24 December 2025, the same row's change on a year.
 
 **To know:**
 
@@ -262,9 +262,10 @@ A visitor asks: What do power, natural gas and oil cost in the United States, an
 - Readers know the price at the pump, not New York Harbor's wholesale gasoline. The pump price, from the table lower down, would serve better among the first twelve.
 - The first thing to press is a power price, the very one of the line. 'Back to September 2024' is docs/methods/price_board.md:226; the code can read it from the price's own file. Texas goes back to January 2019.
 - The hover of the spark spread names Texas; for the other grids of that table the code puts in their own names.
+- The note on the places we do not show should stand under the tables, not above them: an investor met it before any price they could use. Code.
 
 **What its last readers took it for:**
 
-- The venture partner, who would not click: To look up what electricity, gas, oil and fuel cost in the US right now, see whether each is up or down, and pull the history or a spreadsheet if I need it.
-- The graduate student, who would click: To look up what electricity, natural gas, oil and motor fuel are selling for in the United States, mostly between companies and not to households, and to see how each of those prices has risen and fallen.
-- The grid engineer, who would click: A daily reference sheet of energy prices: wholesale power at three US grid operators, then gas, oil, fuels and a long tail of related markets, where you can open any one and see its past.
+- The venture partner, who would not click: A daily quote board for energy: look up what electricity, gas, oil and fuels sell for in bulk, see how each has moved, and take the numbers away in a spreadsheet.
+- The graduate student, who would click: It is a daily price sheet for American energy: you look up what electricity, gas, oil or fuel last sold for, see whether that is up or down, and open a chart of how any one of them has moved.
+- The grid engineer, who would click: To look up what wholesale power in three US grids, plus gas, oil and fuels, costs today, see how that compares with the past, and take the numbers away as a file.

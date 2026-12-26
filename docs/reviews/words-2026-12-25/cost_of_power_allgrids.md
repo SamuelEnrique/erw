@@ -28,7 +28,7 @@ A visitor asks: How do the regions of the country compare as places for a new da
 | 25.20 | that fold, two numbers | Energy band, USD per MWh; from; to | Price between {from} and {to}, USD per MWh | |
 | 25.21 | that fold, a box to tick | Only rows whose every cost part is held | Only places where we have every part of the cost | |
 | 25.22 | the box, the second fold | A and B, side by side | Compare two places | |
-| 25.23 | that fold, two menus and what they say at first | none | First place: pick a place; Compare with: no other place | |
+| 25.23 | that fold, two menus and what they say at first | none | Place: pick a place; Compare with: no other place | |
 | 25.24 | under the box. The kind of user acts at once; every other setting waits for this | Show | Show the result | |
 | 25.25 | the large figure | All grids; hubs and load zones priced | Places with a wholesale price we can show | |
 | 25.26 | the two figures beside it | grids priced; rows in all | Grids with a price, of seven; places in the table | |
@@ -71,7 +71,7 @@ A visitor asks: How do the regions of the country compare as places for a new da
 | 25.63 | the title of the second table | Where the next gigawatts can go | US regions, grids and large utilities, side by side | |
 | 25.64 | over the second table, a menu. It acts at once | Places listed | Places shown | |
 | 25.65 | the choices of Places shown | regions; market operators; balancing authorities | All places; Regions; The seven grids; Large utilities | |
-| 25.66 | over the second table, two menus. They act at once | A, side by side; B, side by side; none | First place: pick a place; Compare with: no other place | |
+| 25.66 | over the second table, two menus. They act at once | A, side by side; B, side by side; none | Place: pick a place; Compare with: no other place | |
 | 25.67 | beside those menus, once two places are chosen | Clear A and B | Stop comparing | |
 | 25.68 | over the second table, a fold | Columns shown | Columns: {n} of {all} shown | |
 | 25.69 | that fold, three buttons | Show these columns; Every column; The columns the table opens on | Show these {n} columns; Show all; Back to the first {n} | |
@@ -151,7 +151,7 @@ A visitor asks: How do the regions of the country compare as places for a new da
 | 25.143 | Message: a region with no wholesale market | not a market | no market price here | |
 | 25.144 | Message: a figure with too little behind it | too few | too little data for a figure | |
 | 25.145 | Message: the prices of the Midwest | paused | not shown while we review MISO's terms | |
-| 25.146 | Message: a region's panel, its first lines | the authorities its demand sums; left out of the sum; the hub its prices are read at; its clock | {place} is one of EIA's thirteen regions. Its demand adds up {n} local grids; {m} are left out because hours are missing. Its prices are those of {hub}. Hours are in {clock}. | |
+| 25.146 | Message: a region's panel, its first lines | the authorities its demand sums; left out of the sum; the hub its prices are read at; its clock | {place} is one of EIA's thirteen regions. Its demand adds up {n} grid areas; {m} are left out because hours are missing. Its prices are those of {hub}. Hours are in {clock}. | |
 | 25.147 | Message: a region's panel, on its cleanest hour | lowest; highest | Cleanest hour: {hour}, {a} kilograms of CO2 a megawatt-hour. Dirtiest: {hour}, {b}. | |
 | 25.148 | Message: a region whose details are missing | this place's own file is not on this build of the site; the table's row is all the page holds of it | The details of {place} did not load. The table below still has its main figures. | |
 | 25.149 | Message: the whole second table is missing | Every region, market operator and large balancing authority side by side; not built yet | The regions did not load. Reload the page in a minute. | |

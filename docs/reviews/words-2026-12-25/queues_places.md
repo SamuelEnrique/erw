@@ -84,6 +84,6 @@ A visitor asks: Where no regional grid operator runs the system, what became of 
 
 **What its last readers took it for:**
 
-- The venture partner, who would not click: To look up how much proposed power plant and battery capacity is in line for a grid hookup at each power company in the parts of the West and Southeast with no regional grid operator, and to put two of those companies side by side.
-- The graduate student, who would click: To look up how much planned power is still in line for a hookup to the grid at each power company or agency in the West and Southeast, and to set two of them side by side.
-- The grid engineer, who would click: It shows how many megawatts of proposed plants and batteries sit in the interconnection queue of each utility outside the seven ISOs and RTOs, and lets me set two of those utilities side by side.
+- The venture partner, who would click: It tells me, for each power company in the West and Southeast, how many new plants and batteries asked to plug into its wires, and how many got built, gave up or are still in line.
+- The graduate student, who would click: It lets you set two power companies or agencies side by side, in the parts of the country where no regional body runs the grid, and see how much of what asked to plug in got built, gave up or is still stuck in line.
+- The grid engineer, who would click: It lets you look up, utility by utility outside the RTO areas, how much generation and storage has asked for an interconnection and whether it was built, was withdrawn or is still in the queue.

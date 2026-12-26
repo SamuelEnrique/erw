@@ -24,8 +24,8 @@
  "line": {
   "today": "In the year the warehouse's second year of hub prices covers (September 2024 to August 2025), PJM, MISO, NYISO and ISO-NE each served their highest winter hour of demand on January 21 or 22, 2025, in EIA's hourly data.",
   "at": "site/app/events/cold-2025/page.tsx:46",
-  "new": "On 22 January 2025 demand for power in Texas peaked 48 percent above the same weekday of the two years before, yet real-time wholesale power cost no more that day than it had then.",
-  "template": "On {day} demand for power in Texas peaked {percent} percent above the same weekday of the two years before, yet real-time wholesale power cost no more that day than it had then.",
+  "new": "On 22 January 2025 demand for power in Texas peaked 48 percent above the same weekday of the two years before.",
+  "template": "On {day} demand for power in Texas peaked {percent} percent above the same weekday of the two years before.",
   "figures": [
    {
     "text": "48",
@@ -229,6 +229,7 @@
   "The labels and messages this page shares with the other event pages are in event_uri.",
   "The title carries the year because two January cold spells stand side by side; it cannot go out of date.",
   "Demand moved most in Texas, and the regions further down begin with the Mid-Atlantic. Beginning with Texas would follow the opening line.",
-  "That Texas announced no emergency rests on its grid operator's news releases, all of which we have. We have not read the notices of the other five, and no file of ours counts homes that lost power to ice."
+  "That Texas announced no emergency rests on its grid operator's news releases, all of which we have. We have not read the notices of the other five, and no file of ours counts homes that lost power to ice.",
+  "That the price in real time was no higher that day than on the same weekday of 2024 and 2023 is said lower down with blanks: its figures stand in a table of the warehouse, not in a file of the page, so the sentence under the title leaves it out."
  ]
 }

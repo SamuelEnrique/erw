@@ -28,8 +28,8 @@
  "line": {
   "today": "Every table in the site's catalogue, the publisher it comes from, and how each tool computes what it shows.",
   "at": "site/app/data/page.tsx:173",
-  "new": "Each table names its source, and the open ones download as a spreadsheet file: US crude oil imports month by month since 1920, hourly power prices for the last five weeks.",
-  "template": "Each table names its source, and the open ones download as a spreadsheet file: {US crude oil imports} month by month since {year}, hourly power prices for the last five weeks.",
+  "new": "Each table names its source, and the open ones download as a spreadsheet file, such as US crude oil imports month by month since 1920.",
+  "template": "Each table names its source, and the open ones download as a spreadsheet file, such as {US crude oil imports} month by month since {year}.",
   "figures": [
    {
     "text": "1920",

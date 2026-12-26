@@ -7,7 +7,7 @@ A visitor asks: How much energy does one question to an AI use, and who says so?
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 74.1 | **Title** | Energy per AI query, as published | The energy AI uses, as makers and researchers report it | |
-| 74.2 | **Under the title** | Each figure the publications read so far print for the energy of an AI query, a training run, a deployment or a fleet (a model maker's, a cloud operator's or a peer-reviewed paper's), not every figure ever printed, in the publication's own words, with its date and what it measures. | A typical text question to Google's Gemini assistant took 0.24 watt-hours of electricity in May 2025, by Google's own measurement. | |
+| 74.2 | **Under the title** | Each figure the publications read so far print for the energy of an AI query, a training run, a deployment or a fleet (a model maker's, a cloud operator's or a peer-reviewed paper's), not every figure ever printed, in the publication's own words, with its date and what it measures. | A typical text question to Google's Gemini assistant took 0.24 watt-hours of electricity in May 2025, by Google's own measurement: less than an average US home uses in one second. | |
 | 74.3 | **Try first** | (nothing) | Under What was measured choose A question to Gemini: Google itself gives three figures for it, depending on what is counted. | |
 | 74.4 | **In the menu** | AI energy use | Energy AI uses | |
 | 74.5 | over the table | What is measured | What was measured | |

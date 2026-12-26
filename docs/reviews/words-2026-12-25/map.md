@@ -146,6 +146,6 @@ A visitor asks: What power plants stand near me, and what is planned or being bu
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: A lookup map of the American power business: tap a place and see which plants and batteries run there, which are coming, how far along each one is, and which company is behind it.
-- The graduate student, who would click: It lets you look up any power plant in the country on a map, the ones that exist and the ones companies say they will build, state by state.
-- The grid engineer, who would click: It lets me look up any generating unit or battery in the country, running or proposed, see its size, status and operator, and add them up by state, fuel and grid region, with a few regions' connection queues laid on top.
+- The venture partner, who would click: To let anyone look up, place by place, what makes electricity in the US today, what is supposed to come next, and which company is behind each site.
+- The graduate student, who would click: It lets anyone look up, state by state, which power stations the country already has, which are going up and which exist only on paper, and who is behind each one.
+- The grid engineer, who would click: It lets you find US power plants and batteries on a map, whether running, under construction or still on paper, and sort them by state, grid, fuel, size and stage; for three grids it adds the projects still asking to connect.

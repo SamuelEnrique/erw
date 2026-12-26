@@ -135,7 +135,7 @@ A visitor asks: How much wind and solar electricity goes unused, when, and why?
 - curtailment: wind or solar power that was available and not taken
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
-- grid: here, the area one grid operator runs, such as Texas or California
+- grid: here, the area one grid operator runs, such as most of Texas
 - grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - CAISO: California Independent System Operator, the grid operator for most of California
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
@@ -179,6 +179,6 @@ A visitor asks: How much wind and solar electricity goes unused, when, and why?
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It lets you look up how much wind and solar power gets thrown away in California, the central plains and Texas, when and why it happens, and how much of it batteries might have saved.
-- The graduate student, who would click: It keeps count of how much power California, Texas and the Plains states could have got from wind and sun but turned away, and lets you look up when it happened, the reason, and roughly what it would have sold for.
-- The grid engineer, who would click: It reports how much wind and solar output was held back on the California, SPP and Texas systems, at which hours and for what cause, what it would have sold for, and how much of it batteries could have stored.
+- The venture partner, who would click: It shows how much wind and solar power gets thrown away, mostly in California but also in Texas and the central plains, at which hours, for what reason, and whether batteries could have soaked it up.
+- The graduate student, who would click: It counts how much wind and solar power gets thrown away in California, the plains and Texas, shows at what time of day and for what reason, and asks whether batteries could have saved it.
+- The grid engineer, who would click: It keeps count of how much wind and solar output gets curtailed in the California, SPP and Texas areas, by month and by hour, and for California it also tries to say why, what it was worth and what batteries could have done about it.

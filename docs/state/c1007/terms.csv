@@ -41,7 +41,7 @@ award,the amount a grid operator agreed to buy from a battery or plant,,
 net present value,"what the owners' future cash is worth today, minus what they put in",NPV,
 curtailment,wind or solar power that was available and not taken,,
 interconnection queue,"projects that asked to connect and still wait, neither running nor dropped out",,Six readers: the older words took in whoever dropped out
-imports and exports,power crossing between one grid and its neighbors; the trade says interchange,power exchange; interchange; net interchange,"All three readers of round 2 took a power exchange for a marketplace, which is what the trade means by it"
+imports and exports,power crossing between one grid and its neighbors; grid operators say interchange,power exchange; interchange; net interchange,"All three readers of round 2 took a power exchange for a marketplace, which is what the trade means by it"
 net demand,the demand left after wind and solar,net load; residual load,
 peaker,"a power plant, usually gas, run only when demand and prices are highest",CT,
 carbon intensity,the CO2 released for each megawatt-hour made,emission rate; emissions intensity,
@@ -65,13 +65,13 @@ PADD,"one of five federal oil regions, such as the Gulf Coast or East Coast",,
 median,"the middle value, with half of the others above it and half below",,
 break-even heat rate,the most gas a plant could burn per megawatt-hour and still cover its fuel,implied heat rate; market heat rate,
 battery unit,"one entry on EIA's list, from a single container to a whole site",,Three readers: 'unit' was explained by 'battery'
-grid,"here, the area one grid operator runs, such as Texas or California",,
+grid,"here, the area one grid operator runs, such as most of Texas",,
 trillion Btu (TBtu),"a trillion British thermal units, about the energy in 28,000 homes' yearly electricity",,"docs/state/c1007/homes.py over site/data/states/us.json: 293.1 GWh at 3,412 Btu a kWh, a year of 27,659 homes"
 terawatt-hour (TWh),one million megawatt-hours,,
 not published,the publisher left this figure out of its own table,not held,
 kilowatt (kW),one thousand watts of power; a US home uses 1.2 on average,,"docs/state/c1007/homes.py over site/data/states/us.json: 10,596 kWh a home a year, a mean of 1.21 kW"
 standard error (SE),"how far off an estimate typically is, by chance alone",,
-p-value (p),how often chance alone would give a result this large; small is strong evidence,,
+p-value (p),how often chance alone would give a result at least this large,,
 nominal dollars,"dollars as they were spent that year, not adjusted for inflation",,
 capacity market,"auctions that pay power plants, batteries and others to be ready when needed",,
 natural gas,"a gas, mostly methane, from underground wells; burned for heat and electricity",,

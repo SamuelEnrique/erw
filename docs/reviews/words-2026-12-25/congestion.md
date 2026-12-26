@@ -96,6 +96,6 @@ A visitor asks: What does it cost when power lines are full?
 
 **What its last readers took it for:**
 
-- The venture partner, who would not click: It shows how much jammed power lines push the wholesale price of electricity up or down from place to place, in the central plains and in California, and which lines and hours do it.
-- The graduate student, who would click: It shows which big power lines in the plains states and California run out of room, when that happens, and how much the jam pushes the wholesale cost of electricity up in some places and down in others.
-- The grid engineer, who would click: It shows how far transmission limits pushed wholesale prices up or down at the SPP and California hubs and load zones, and which lines were behind it, in which hours and months.
+- The venture partner, who would click: It shows how much bottlenecks on the power grid push prices up in one area and down in another, at what times, and which lines are to blame, for two American grids.
+- The graduate student, who would click: It shows how much more, or less, big buyers pay for electricity in different parts of the Plains and California because the wires to those places cannot carry any more, and which wires those are.
+- The grid engineer, who would click: It shows how much transmission congestion pushed day-ahead prices up or down at the hubs and utility areas of SPP and CAISO, and which constraints were binding, how often and at what time of day.

@@ -77,6 +77,7 @@ A visitor asks: How has the wholesale price of evening power in Texas changed si
 - demand: the power the grid has to supply, averaged over each hour
 - overdue: a newer figure should have come by now and has not
 - we have no figure: nobody has published one that we have found, or we have not collected it
+- Texas average over single points: the plain average of every single point in Texas's four hubs
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 
 **Where the figure comes from:**

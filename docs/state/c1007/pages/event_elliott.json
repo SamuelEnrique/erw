@@ -73,31 +73,31 @@
  "terms": [
   {
    "term": "earlier years",
-   "means": "the same weekdays of the two years before, averaged"
+   "means": "the matching days of the two years before, Sunday against Sunday, averaged"
   },
   {
-   "term": "ordered blackout",
-   "means": "some customers cut off on purpose, to keep the whole grid from failing"
+   "term": "ordered blackouts",
+   "means": "customers cut off on purpose to keep the whole grid from failing"
   },
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "capacity",
-   "means": "the most power a plant or battery can deliver at once"
+   "means": "the most power a plant or battery can deliver at any one moment"
   },
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
   },
   {
    "term": "PJM",
@@ -129,7 +129,7 @@
   },
   {
    "term": "FERC",
-   "means": "Federal Energy Regulatory Commission, which rules on gas pipelines and power sold between states"
+   "means": "Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power"
   },
   {
    "term": "NERC",
@@ -137,7 +137,7 @@
   },
   {
    "term": "UTC",
-   "means": "the world's standard clock, five hours ahead of New York in winter"
+   "means": "the world's standard clock, in winter six hours ahead of Texas, eight of California"
   }
  ],
  "messages": [
@@ -156,11 +156,18 @@
    "why": "Says where, who writes it, and that the forecast was far too low."
   },
   {
-   "when": "always, last under the opening line",
+   "when": "always, after that too",
    "today": "Demand here is demand served. PJM writes that on Dec. 23 and Dec. 24 it \"remained reliable, was able to serve its customers\"; the balancing authorities that shed firm load were in the southeast U.S. (FERC and NERC), among them TVA and Duke, which PJM writes \"were both in an EEA-3 and shedding load\". The baseline weeks hold Christmas too (the same weekdays of 2021 and 2020).",
    "at": "site/app/events/elliott-2022/page.tsx:54",
-   "new": "Blackouts were ordered in the Southeast, among others by the Tennessee Valley Authority and Duke Energy. Neither is one of the six places charted first; their regions stand further down.",
-   "why": "The question every visitor has is where the lights went out. Today the answer is in the grey words under the second paragraph."
+   "new": "Blackouts were ordered in the Southeast on {23} and {24 December}, over {5,400} MW in all. The Tennessee Valley Authority cut over {3,000} MW, for {7} hours; Duke Energy, in the Carolinas, {1,000} MW for {3} hours and {961} MW for {2}.",
+   "why": "How much, by whom and for how long, from the inquiry of FERC, NERC and the regional entities."
+  },
+  {
+   "when": "always, last under the opening line",
+   "today": "",
+   "at": "",
+   "new": "The Southeast is not one of the six places charted first. Tennessee and the Carolinas stand further down, among the regions.",
+   "why": "Sends the reader to where the blackouts were."
   },
   {
    "when": "always, beside the price chart",
@@ -239,6 +246,6 @@
   "The blackouts were in the Southeast, and the first charts leave the Southeast out. The part on the regions, where Tennessee and the Carolinas stand, would serve better higher up.",
   "The two reports by federal investigators and by PJM stay linked beside the words that rest on them.",
   "Readers recall that the inquiry's 90,500 megawatts are those of the eastern grid, which leaves out most of Texas. Our note does not say; the report will.",
-  "How many megawatts were cut off, in which hours and for how many homes is what all three asked. Our files do not hold it."
+  "How many homes lost power, and for how long each, is in no file of ours. The megawatts and the hours are, and the words now give them."
  ]
 }

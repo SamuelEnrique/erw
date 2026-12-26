@@ -14,7 +14,7 @@ A visitor asks: Can I ask about power in Texas and get the figure, its source an
 | 62.6 | inside the empty box | For example: how does ERCOT set prices? What was the Hub Average price yesterday? | For example: how are power prices set in Texas? | |
 | 62.7 | inside the box, after a first answer | Ask the next question: it is read as a continuation | Go on from the last answer, for example: and the year before? | |
 | 62.8 | the same button while an answer is on its way | Answering | Looking it up | |
-| 62.9 | the same button after a first answer | Ask next | You could ask next | |
+| 62.9 | the same button after a first answer | Ask next | Ask this too | |
 | 62.10 | beside the box, after a first answer | New conversation | Start over | |
 | 62.11 | under the box | Method note | How answers are made | |
 | 62.12 | under the title | the general chat | Ask about the whole country | |
@@ -43,7 +43,7 @@ A visitor asks: Can I ask about power in Texas and get the figure, its source an
 | 62.35 | Message: a refusal lists what was looked at | The tables read for this question | What we looked at | |
 | 62.36 | Message: a figure in the answer could not be checked | The warehouse does not hold that figure | No answer: a figure could not be checked | |
 | 62.37 | Message: the question takes for granted something the data does not show | The question assumes something the tables do not show. | One thing in your question does not match the data. | |
-| 62.38 | Message: you ask about another grid or something Ask does not cover | Ask ERCOT answers for the Texas grid, and for the other grids only what four pages of this site show: curtailment and free energy, what a datacenter pays, the capture price and the resource layers. | This box answers for Texas. Elsewhere it knows only the wind and solar power turned away, what a datacenter pays, what wind and solar plants are paid, and where sun and wind are strong. For the rest, press Ask about the whole country. | |
+| 62.38 | Message: you ask about another grid or something Ask does not cover | Ask ERCOT answers for the Texas grid, and for the other grids only what four pages of this site show: curtailment and free energy, what a datacenter pays, the capture price and the resource layers. | This box answers for Texas. Elsewhere it knows only how much wind and solar energy is turned away, what a datacenter pays, what wind and solar plants are paid, and where sun and wind are strong. For the rest, press Ask about the whole country. | |
 | 62.39 | Message: you came here from another page | Opened from {view} ({title}), set to: {settings}. A question that names no period or setting of its own uses these. | You came from {title}. Unless your question says otherwise, it is answered for what you were looking at there: {settings}. | |
 | 62.40 | Message: one line of an answer's table is empty | not held | we have no figure | |
 
@@ -54,6 +54,7 @@ A visitor asks: Can I ask about power in Texas and get the figure, its source an
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - wholesale price: what power costs before a utility delivers it, not what most homes pay
+- real-time price: the price set every few minutes as the power is used
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour
 - demand: the power the grid has to supply, averaged over each hour
 - Texas average (ERCOT): the plain average of prices at Texas's four main trading hubs

@@ -63,7 +63,7 @@ A visitor asks: Which parts of the US lean on their neighbors for power, and by 
 
 **Defined on this page, on pointing at the word:**
 
-- imports and exports: power crossing between one grid and its neighbors; the trade says interchange
+- imports and exports: power crossing between one grid and its neighbors; grid operators say interchange
 - taken in minus sent out: power from all neighbors, minus power sent to them; engineers say net imports
 - grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - Lower 48: the United States without Alaska and Hawaii
@@ -74,7 +74,7 @@ A visitor asks: Which parts of the US lean on their neighbors for power, and by 
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 - we have no figure: nobody has published one that we have found, or we have not collected it
-- grid: here, the area one grid operator runs, such as Texas or California
+- grid: here, the area one grid operator runs, such as most of Texas
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators
 
 **Where the figure comes from:**
@@ -93,6 +93,6 @@ A visitor asks: Which parts of the US lean on their neighbors for power, and by 
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: A trade balance for electricity: which parts of the US buy in more than they sell, which sell more than they buy, and who is on the other side.
-- The graduate student, who would click: It shows which parts of the country rely on electricity made next door, which ones have extra to pass along, and who sends to whom, by the hour and by the month.
-- The grid engineer, who would click: It shows net interchange for US balancing areas, by hour and by month, and which neighbors the imports come from, using EIA's hourly data and written for people who do not know the word interchange.
+- The venture partner, who would click: It shows which parts of the US run on electricity brought in from next door, which ones have extra to send, and how that changes by the hour, the month and the year.
+- The graduate student, who would click: It is a kind of trade balance for electricity: which parts of the United States draw on power made next door (Canada and Mexico included), which ones ship it out, and how much, by the hour and by the month.
+- The grid engineer, who would click: It lets you look up net imports for each US grid operator and EIA region, by the hour and by the month, and see which neighbor the power came from or went to.

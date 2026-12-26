@@ -29,8 +29,8 @@
  "line": {
   "today": "Is the grid tight, and is it congested: demand against the day-ahead forecast, the megawatts out of service, the constraints binding, the scarcity adder and the alerts and notices the operators list, each a strip on one time axis.",
   "at": "site/app/conditions/page.tsx:281",
-  "new": "On 6 September 2022 the grid that serves most of California averaged 51,104 MW over its busiest hour, the most of any hour since July 2018.",
-  "template": "On {date} the grid that serves {place} averaged {peak} MW over its busiest hour, the most of any hour since {first month}.",
+  "new": "On 6 September 2022, in a heat wave, California's demand averaged 51,104 MW over its busiest hour, the most since July 2018, and the grid operator declared its highest emergency without ordering blackouts.",
+  "template": "On {date}, {in what weather}, {place}'s demand averaged {peak} MW over its busiest hour, the most since {first month}, and {what the grid operator declared}.",
   "figures": [
    {
     "text": "51,104",

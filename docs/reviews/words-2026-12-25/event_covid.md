@@ -7,7 +7,7 @@ A visitor asks: How much less electricity did the country use in the first sprin
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 69.1 | **Title** | COVID-19: demand in the seven ISO grids, spring 2020 | US electricity use in the first spring of COVID-19 | |
-| 69.2 | **Under the title** | This page sets the electricity demand that each of the seven ISO grids, and the lower 48 states, served each day from 2020-03-01 to 2020-05-31 against the same weekday 364 and 728 days earlier, in 2019 and 2018. | In the week of 17 May 2020 the Lower 48 used 10.6 percent less electricity than a year earlier, part of it perhaps the weather's doing. | |
+| 69.2 | **Under the title** | This page sets the electricity demand that each of the seven ISO grids, and the lower 48 states, served each day from 2020-03-01 to 2020-05-31 against the same weekday 364 and 728 days earlier, in 2019 and 2018. | In the week of 17 May 2020 the Lower 48 used about a tenth less electricity than a year earlier, its deepest weekly drop after California's stay-at-home order, not adjusted for the weather. | |
 | 69.3 | **Try first** | (nothing) | Follow California's line in the first chart: above earlier years until the week of the stay-at-home order, below them for the six weeks after. | |
 | 69.4 | over the first chart | Weekly demand against the same weeks of earlier years, all grids | Electricity used each week, compared with earlier years | |
 | 69.5 | over the charts of each place | Each grid: daily demand served, 2020 and the same weekday of 2019 and 2018 | Daily use in each place, {2020} against {2019} and {2018} | |
@@ -45,6 +45,10 @@ A visitor asks: How much less electricity did the country use in the first sprin
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
 - NYISO: New York Independent System Operator, the grid operator for New York State
 - ISO-NE: ISO New England, the grid operator for the six New England states
+
+**Where the figure comes from:**
+
+- about a tenth, 17 May 2020, from `docs/reviews/events-faults-2026-11-16.md`. Electricity used in the week from Sunday 17 May 2020, against the same week of 2019: 10.6 percent less by EIA's hourly total. That total lacks one utility near Seattle in 2020 (row 89 of our review of the numbers), and with it the fall is nearer 10 percent; so the words say about a tenth. The order was of 19 March 2020; weeks are counted from 22 March, the first whole one after it.
 
 **To know:**
 

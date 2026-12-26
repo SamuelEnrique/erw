@@ -30,7 +30,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Start with States: pick your own, and see what electricity costs there and what its power plants run on."
+  "new": "Try {States}, the open page closest to the one you asked for: {pick your own, and see what electricity costs there}."
  },
  "controls": [
   {
@@ -315,7 +315,7 @@
    "title": {
     "today": "Where and when power is spare",
     "at": "site/lib/pages.ts:101",
-    "new": "Spare power"
+    "new": "Surplus power"
    },
    "line": {
     "today": "Where and when power went unused or unpaid: the wind and solar energy the grid operators curtailed, by hour of the day and month, and the hours each",
@@ -515,7 +515,7 @@
    "line": {
     "today": "Five real electricity bills built line by line from the tariffs (PG&E, SCE and SDG&E in California; Oncor and CenterPoint in Texas), and how much of",
     "at": "site/lib/pages.ts:163",
-    "new": "Real electricity bills from California and Texas, explained line by line."
+    "new": "Five example power bills from California and Texas, explained line by line."
    }
   },
   {
@@ -588,6 +588,7 @@
   "All three readers wanted to know which page was shut and the day it opens. Samuel's word of 4 December 2026 keeps the heading one generic line for every address, and I kept to it. The line under it could still say more without naming the page: the code knows which addresses open on 4 January 2027, and for those it can read 'It opens on 4 January 2027.'",
   "The list prints the long 'line' of site/lib/pages.ts for each page. The short lines here need a field of their own there (say 'short'), since the long ones are used elsewhere.",
   "The short line of a page must be read again when that page's own words are settled. The Deals pages, the Digest, the Roundup, the email, Thesis Builder, Power contracts, the energy company shares and the evening hours are left out: they stay shut.",
-  "The date in the message is the day named for the opening. If it moves, the message must move with it."
+  "The date in the message is the day named for the opening. If it moves, the message must move with it.",
+  "The first step names the open page closest to the address asked for: the code can take it from the same group of the menu. The heading stays one line for every address, as Samuel ruled. All six readers of two rounds asked for this."
  ]
 }

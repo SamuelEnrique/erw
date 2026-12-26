@@ -31,6 +31,7 @@ A visitor asks: What happened to demand for power, and to its price, in the cold
 - day-ahead price: the price an auction sets the day before for each hour's power
 - real-time price: the price set every few minutes as the power is used
 - wholesale price: what power costs before a utility delivers it, not what most homes pay
+- price of power in Texas: here, the plain average of prices at Texas's four main trading hubs
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office

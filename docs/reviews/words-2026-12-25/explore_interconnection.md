@@ -107,6 +107,6 @@ A visitor asks: How many requests to join the grid get built in California, Texa
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It shows the odds and the delay for a new power plant or battery trying to plug into a region's grid: how many applied each year, how many got built, how many gave up, and how long the survivors took.
-- The graduate student, who would click: It shows, year by year, how many would-be power plants and batteries applied to hook up to the grid in California, Texas or the central plains, and whether they got built, gave up, or are still stuck in line.
-- The grid engineer, who would click: It takes each year's requests to hook a new plant or battery up to the grid and shows how many got built, quit or are still in line, for California, Texas and SPP.
+- The venture partner, who would click: It shows how many of the power plants and batteries that applied for a grid hookup in three US regions ever got built, how many gave up, and how long the ones that made it took.
+- The graduate student, who would click: It follows the applications companies filed to hook new power plants and batteries up to the electric grid in three parts of the country, and shows how many got built, how many fell away, and how long the successful ones took.
+- The grid engineer, who would click: It takes the grid operators' own interconnection lists and counts, for each year of requests in CAISO, ERCOT and SPP, how many plants and batteries got built, how many were withdrawn, how many are still in the queue, and how long the finished ones took.

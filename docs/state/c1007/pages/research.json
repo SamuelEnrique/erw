@@ -25,13 +25,13 @@
  "title": {
   "today": "Research",
   "at": "site/app/research/page.tsx:216",
-  "new": "Energy findings, each with its chart and data"
+  "new": "What we found in US energy data, chart by chart"
  },
  "line": {
   "today": "One finding a day from US energy data, with its chart and its source. Below it, the findings library, by grid and topic. Method note.",
   "at": "site/app/research/page.tsx:170",
-  "new": "Half of the US power plants that started up in 2025 had asked to connect to the grid more than 5.4 years earlier, the time to build them included.",
-  "template": "Half of the US power plants that started up in {year} had asked to connect to the grid more than {years} years earlier, the time to build them included.",
+  "new": "Of the US power plants opened in 2025 that we could trace, half had asked to connect to the grid more than 5.4 years earlier, construction included.",
+  "template": "Of the US power plants opened in {year} that we could trace, half had asked to connect to the grid more than {years} years earlier, construction included.",
   "figures": [
    {
     "text": "5.4",
@@ -40,14 +40,14 @@
     "raw": 5.44,
     "date": "2025",
     "date_expr": "[f for f in d if f['id'] == 'queue_wait_to_operation'][0]['csv']['rows'][-1][0]",
-    "how": "The finding of 13 December 2026 (Berkeley Lab's count): the median of 163 plants with both dates, 5.44 years from the request to the first day of operation. Half took longer. For the plants of 2020 the median was 3.74 years."
+    "how": "Berkeley Lab's list of requests to connect (2026 edition), in the finding of 13 December 2026: 163 plants and batteries that opened in 2025 and whose two dates are known, the request and the start of commercial operation. The middle one took 5.44 years. New England gives no dates. For the 188 of 2020 it was 3.74 years."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Under Topic choose Waiting to connect to the grid, then press Show studies to see how many projects give up."
+  "new": "Under \"Topic\" choose \"Waiting to connect to the grid\", then press \"Show studies\" to see what share dropped out."
  },
  "controls": [
   {
@@ -55,8 +55,8 @@
    "kind": "tab",
    "today": "Today",
    "at": "site/components/research/Views.tsx:59",
-   "new": "Finding of the day",
-   "why": "On a day with no new finding the newest one stands there with an older date, so 'Today' is untrue. The new name also says what kind of thing it opens."
+   "new": "Latest finding",
+   "why": "There is not a new one every day, and an old date under 'Today' looks neglected. The new name is always true, and says what kind of thing it opens."
   },
   {
    "where": "beside the title",
@@ -135,8 +135,16 @@
    "kind": "menu",
    "today": "No single grid",
    "at": "site/lib/researchrules.ts:46",
-   "new": "The country as a whole",
-   "why": "These studies are about no single grid. The first choice of the list, 'All places', takes in every study."
+   "new": "Not about one region",
+   "why": "These studies are about no single grid. 'The country as a whole' sounded like 'All places'."
+  },
+  {
+   "where": "under Find a study, below the list of parts of the country (new)",
+   "kind": "note",
+   "today": "",
+   "at": "",
+   "new": "Other regions are missing: we have no permission to show their prices.",
+   "why": "All three readers missed the Mid-Atlantic and learned why only inside a study."
   },
   {
    "where": "in the list of topics",
@@ -155,11 +163,11 @@
    "why": "The words the other pages use."
   },
   {
-   "where": "in the list of topics, five choices that stay as they are",
+   "where": "in the list of topics, six choices that stay as they are",
    "kind": "menu",
-   "today": "Fuel prices; Curtailment; Batteries; Demand; Power prices",
+   "today": "Fuel prices; Curtailment; Batteries; Demand; Transmission charges; Power prices",
    "at": "site/lib/researchrules.ts:49",
-   "new": "Fuel prices; Curtailment; Batteries; Demand; Power prices",
+   "new": "Fuel prices; Curtailment; Batteries; Demand; Transmission charges; Power prices",
    "why": "Kept. They are listed so that the whole menu can be read."
   },
   {
@@ -207,7 +215,7 @@
    "kind": "link",
    "today": "Today's finding",
    "at": "site/app/research/page.tsx:226",
-   "new": "Finding of the day",
+   "new": "Latest finding",
    "why": "The tab's name."
   },
   {
@@ -231,15 +239,15 @@
    "kind": "heading",
    "today": "Today's finding",
    "at": "site/components/research/Daily.tsx:123",
-   "new": "Finding of the day",
-   "why": "The date stands on the next line."
+   "new": "Latest finding",
+   "why": "One name everywhere. The date stands on the next line."
   },
   {
    "where": "over the finding, on a day with no new one",
    "kind": "heading",
    "today": "The finding of {day}",
    "at": "site/components/research/Daily.tsx:123",
-   "new": "Newest finding, {17 December 2026}",
+   "new": "Latest finding, {17 December 2026}",
    "why": "A visitor should learn at once that nothing newer waits elsewhere."
   },
   {
@@ -303,7 +311,7 @@
    "kind": "button",
    "today": "Back to today's finding, or Back to the newest finding",
    "at": "site/components/research/Daily.tsx:135",
-   "new": "Back to the newest finding",
+   "new": "Back to the latest finding",
    "why": "True on every day, so one label serves."
   },
   {
@@ -423,8 +431,8 @@
    "kind": "button",
    "today": "Points with a fitted line",
    "at": "site/lib/chartforms.ts:27",
-   "new": "Dots with a line through them",
-   "why": "'Fitted' is a statistician's word."
+   "new": "Dots with a trend line",
+   "why": "'Fitted' is a statistician's word, and 'a line through them' could be one that joins the dots."
   },
   {
    "where": "under a study",
@@ -462,7 +470,7 @@
   },
   {
    "term": "interconnection queue",
-   "means": "projects waiting for permission to connect to the grid"
+   "means": "projects that asked to connect and still wait, neither running nor dropped out"
   },
   {
    "term": "curtailment",
@@ -541,7 +549,7 @@
    "when": "no study has been published at all",
    "today": "No card yet: no finding has run (data/findings/ is empty).",
    "at": "site/app/research/page.tsx:251",
-   "new": "No study is ready to read yet. The findings of the day are in the other tab.",
+   "new": "No study is ready to read yet. The findings are in the other tab.",
    "why": "Today's words name a folder of ours."
   },
   {
@@ -588,7 +596,7 @@
     "kind": "box",
     "today": "For example: how often did ERCOT's real-time price fall below zero in each month of 2025, and in which hours?",
     "at": "site/components/analysis/AskForm.tsx:49",
-    "new": "For example: how often did Texas power sell for less than nothing?",
+    "new": "For example: how often did Texas wholesale power sell for less than nothing?",
     "why": "The same question in words a stranger can picture. The month and the hours are the asker's to add."
    },
    {
@@ -621,7 +629,7 @@
     "today": "Ask the warehouse",
     "at": "site/components/analysis/AskForm.tsx:70",
     "new": "Send the question",
-    "why": "A person reads it. 'Ask' on this site is the box that answers at once."
+    "why": "A person reads it. 'Ask' on this site is the box where an AI model answers."
    }
   ],
   "messages": [
@@ -664,7 +672,7 @@
     "when": "the form has taken all it can that day",
     "today": "Today's requests are used up.",
     "at": "site/app/api/analysis/route.ts:64",
-    "new": "We have taken as many questions as we can answer today. Please send yours tomorrow, or try Ask, which answers at once.",
+    "new": "We have taken as many questions as we can answer today. Please send yours tomorrow, or try Ask, where an AI model answers within two minutes.",
     "why": "Says why, and what to do next."
    },
    {
@@ -763,10 +771,10 @@
  "doubts": [
   "The question form on this page is for the internal view only; its words wait under 'later'.",
   "The newest approved finding is of 17 December 2026. If none is approved before 4 January, the page opens on it: the new heading gives its date and does not say 'today'.",
-  "'Finding' (daily) and 'study' (library) are proposals. If Samuel wants one word, the two tabs need two others.",
+  "'Finding' (one chart, one sentence) and 'study' (with its method and code) are proposals. If one word is wanted, the two tabs need two others.",
   "Under each finding stands the code name of our table. The label 'Taken from' needs the table's plain title beside it.",
   "The headlines and captions of the findings and studies are Samuel's and are left as they are. The request flow, the week's chart and the chart archive are for the internal view and are not written here.",
   "Two readers asked who 'we' are before they would quote a figure. One line at the foot of every page, saying who runs ERW, would answer it.",
-  "All three readers wanted to press the 5.4 years and land on its chart. Today it is one card among the earlier findings; a link on the figure would do it."
+  "All three readers wanted to press the 5.4 years and land on its chart, with its source, the number of plants and the two dates beside it. A link on the figure would do it (code)."
  ]
 }

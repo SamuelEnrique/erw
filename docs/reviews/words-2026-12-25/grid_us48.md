@@ -94,7 +94,7 @@ A visitor asks: How much electricity is the United States using, and what is mak
 
 **Defined on this page, on pointing at the word:**
 
-- grid: here, the area one grid operator runs, such as Texas or California
+- grid: here, the area one grid operator runs, such as most of Texas
 - demand: the power the grid has to supply, averaged over each hour
 - Lower 48: the United States without Alaska and Hawaii
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
@@ -136,6 +136,6 @@ A visitor asks: How much electricity is the United States using, and what is mak
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: A place to look up how much electricity the country, or one piece of it like Texas, is drawing in a given hour, which fuels it came from, and how dirty it was.
-- The graduate student, who would click: It lets anyone look up how much electricity the country, or one large piece of it, was drawing at a recent hour, and whether that came from gas, coal, wind or something else.
-- The grid engineer, who would click: It shows the load on the Lower 48, or on one operator's system, hour by hour, with the fuels that met it, how the day-ahead forecast did, the exchange with neighbors and the CO2 rate, all from EIA's hourly grid data.
+- The venture partner, who would click: A reference dashboard for US power: how heavy the load is on the whole country or on one regional grid, which fuels are carrying it, and how that has changed over about 25 years.
+- The graduate student, who would click: It lets you look up how much electricity the country, or one part of it such as Texas, is using, what that electricity is made from, and how both have changed since 2001.
+- The grid engineer, who would click: It takes EIA's hourly grid data and shows load, generation by fuel, net interchange, day-ahead forecast error and CO2 rate for the Lower 48 or one operator's area, in words a layman can follow.

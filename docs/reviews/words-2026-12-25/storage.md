@@ -106,6 +106,6 @@ A visitor asks: How many large batteries are on the US grid, where are they, and
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It sizes up the US grid-storage market: how much battery has been built, where, who owns it, what is in the pipeline, and which hours the batteries actually run.
-- The graduate student, who would click: It shows how much battery storage has been hooked up to the American electricity system, where it is, who owns it and what is coming next, and how those batteries soak up power and give it back over a day.
-- The grid engineer, who would click: It keeps count of US battery storage at sites of one megawatt and up (in service, being built, planned, where, and who owns it) and shows hour by hour how those fleets charged and discharged, for the operators that publish it.
+- The venture partner, who would click: It shows how much battery storage the US grid has now, how fast that grew, where it is and who owns it, and at what hours those batteries buy and sell power.
+- The graduate student, who would click: It keeps a running tally of the big batteries plugged into America's electricity network: how many there are, where, who owns them, how fast they have multiplied, and at what hours they soak up power and send it out again.
+- The grid engineer, who would click: It tells you how much grid-scale battery power the US has, where it sits and what is coming, and shows at which hours each region's batteries charge and discharge.

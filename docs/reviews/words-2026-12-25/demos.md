@@ -8,7 +8,7 @@ A visitor asks: What can this site tell me, before I use it?
 |---|---|---|---|---|
 | 2.1 | **Title** | Demos | Three electricity questions, each answered in a ten-second film | |
 | 2.2 | **Under the title** | Three tools, ten seconds each, recorded from the real pages. | What a battery could earn, who sends electricity to whom, and what wholesale power costs a hundred-megawatt datacenter: USD 29.85 million in North Texas, before delivery, in the twelve months to October 2026. | |
-| 2.3 | **Try first** | (nothing) | The films play by themselves. Watch the first: when the battery lasts two hours instead of four, every year's income falls. | |
+| 2.3 | **Try first** | (nothing) | Start with the third film: of the hundred hours its datacenter switched off, 38 were among the hundred most expensive. | |
 | 2.4 | `/demos/battery`, title | What a battery earns | What a battery could earn, and whether it pays | |
 | 2.5 | `/demos/battery`, line | Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled. | Twenty years like this one would not repay the battery, even with every price known in advance (the first two results). A model, not a real battery; its debt is a fifth of the cost. | |
 | 2.6 | `/demos/network`, title | The power grid as a network | Who sends electricity to whom | |
@@ -45,6 +45,6 @@ A visitor asks: What can this site tell me, before I use it?
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It shows off an energy-data site with three silent clips, each running one of its calculators on a money question: what a battery makes, which regions lean on each other for power, and what a big datacenter spends on electricity.
-- The graduate student, who would click: It is a quick taster of a website about electricity: three short silent clips of its charts, so a newcomer can see what the site can tell them before using it.
-- The grid engineer, who would click: A shop window: three short silent screen recordings that show what the site's calculators do, for battery revenue, power exchanged between regions, and the energy cost of a big load.
+- The venture partner, who would click: To show me in half a minute, with three short silent clips, what this energy data site can work out about battery income, power moving between regions and a datacenter's power bill, so that I come back for its tools.
+- The graduate student, who would click: It is a sampler: three short silent clips of this site's own calculators at work, so a newcomer can see what it can tell you about the money and the traffic in electricity before using it.
+- The grid engineer, who would not click: It is a shop window for an energy data site: three silent clips of its calculators at work, on a battery's yearly income, California's power imports and the energy bill of a very large load.

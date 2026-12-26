@@ -26,9 +26,18 @@
  "line": {
   "today": "Tighter or looser than last week, last year and normal for the season",
   "at": "site/app/supply/page.tsx:224",
-  "new": "The US emergency oil reserve had 36.2 percent less crude on 11 December 2026 than a year before, and less than at that time of year in any of the five years before.",
-  "template": "The US emergency oil reserve had {reserve_change} percent {less_or_more} crude on {date} than a year before, and {less_than_at_that_time_of_year_in_any_of_the_five_years_before}.",
+  "new": "The US emergency oil reserve held 263.1 million barrels on 11 December 2026, 36.2 percent less than a year before.",
+  "template": "The US emergency oil reserve held {level} million barrels on {date}, {change} percent {less_or_more} than a year before.",
   "figures": [
+   {
+    "text": "263.1",
+    "file": "site/data/supply.json",
+    "expr": "round(next(r for r in d['rows'] if r['id'] == 'eia-wcsstus1')['last']['v'], 1)",
+    "raw": 263.1,
+    "date": "11 December 2026",
+    "date_expr": "next(r for r in d['rows'] if r['id'] == 'eia-wcsstus1')['last']['t']",
+    "how": "The page's own row Strategic Petroleum Reserve: 263.108 million barrels in the week that ended on 11 December 2026 (EIA, Weekly Petroleum Status Report)."
+   },
    {
     "text": "36.2",
     "file": "site/data/supply.json",

@@ -115,7 +115,7 @@ A visitor asks: Which parts of the country send power to which, hour by hour?
 
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators
 - area: the part of the grid that one balancing authority keeps in balance
-- imports and exports: power crossing between one grid and its neighbors; the trade says interchange
+- imports and exports: power crossing between one grid and its neighbors; grid operators say interchange
 - tie: the power lines that join two areas, counted as one
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
@@ -149,6 +149,6 @@ A visitor asks: Which parts of the country send power to which, hour by hour?
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It lets anyone see which parts of the country lean on their neighbors for electricity, at any hour since 2019, and how that shifted in a crisis like the Texas freeze.
-- The graduate student, who would click: To look up almost any hour since 2019 and see which parts of the country were living on their neighbors' electricity and which had some to spare.
-- The grid engineer, who would click: It shows how much power actually crossed between each pair of neighboring balancing areas, and which way, for any hour back to 2019, using EIA's hourly grid data with demand, CO2 and price hung on each area.
+- The venture partner, who would click: It lets me see which parts of the country lean on their neighbors for electricity and which ones feed them, at any hour I pick back to 2019.
+- The graduate student, who would click: It lets you replay any day since 2019 and see, hour by hour, which parts of the country were sending electricity to which others, with moments like the 2021 Texas freeze ready to open.
+- The grid engineer, who would click: It replays, hour by hour, the interchange between US balancing areas (and with Canada and Mexico) from EIA's hourly data, so you can see which areas were importing, from which neighbor, and how much.

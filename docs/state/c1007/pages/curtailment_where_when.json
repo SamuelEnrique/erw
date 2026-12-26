@@ -13,18 +13,18 @@
  "question": "When and where is there more electricity than buyers want?",
  "menu": {
   "today": "Where and when power is spare",
-  "new": "Spare power"
+  "new": "Surplus power"
  },
  "title": {
   "today": "Where and when power is spare",
   "at": "site/app/curtailment/where-when/page.tsx:146",
-  "new": "Where and when there is power to spare"
+  "new": "Where and when there is too much electricity"
  },
  "line": {
   "today": "Where and when power went unused or unpaid: the wind and solar energy the grid operators curtailed, by hour of the day and month, and the hours each hub and zone priced below zero, over every year held. Two places can stand side by side.",
   "at": "site/app/curtailment/where-when/page.tsx:148",
-  "new": "On the southern central plains, around Oklahoma, sellers in the real-time wholesale market paid to have their power taken in 17.1 percent of the hours from January to mid-December 2026, about one hour in six.",
-  "template": "{In or on the place}, sellers in the {real-time} wholesale market paid to have their power taken in {share} percent of the hours from {first_month} to {last_day}, about one hour in {n}.",
+  "new": "Around Oklahoma, in about one hour in six from January to mid-December 2026 (17.1 percent), sellers in the real-time wholesale market paid to have their power taken.",
+  "template": "{Around the place}, in about one hour in {n} from {first_month} to {last_day} ({share} percent), sellers in the {real-time} wholesale market paid to have their power taken.",
   "figures": [
    {
     "text": "17.1",
@@ -41,7 +41,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Press Central plains, south, to see at which hours of which months its price fell below zero."
+  "new": "Under Place, pick Central plains, south, around Oklahoma: the chart shows the hours and months in which its price fell below zero."
  },
  "controls": [
   {
@@ -201,8 +201,8 @@
    "kind": "hover",
    "today": "Mar, hour 14: 126,053. MWh curtailed in that hour of the day over the month's days. {source}",
    "at": "site/app/curtailment/where-when/page.tsx:62",
-   "new": "{March}, from {2 pm} to {3 pm}: {126,053} MWh left unused",
-   "why": "The unit beside its number, and an hour a person can place."
+   "new": "{March}, {2 pm} to {3 pm}, all days together: {126,053} MWh unused",
+   "why": "Round 9: three readers took it for one hour of one afternoon"
   },
   {
    "where": "the hover of a square, a hub or a zone",
@@ -339,6 +339,14 @@
    "at": "site/app/curtailment/where-when/page.tsx:202",
    "new": "How these figures are worked out",
    "why": "The words settled on the price pages."
+  },
+  {
+   "where": "the list Place and the ranking, a place's name",
+   "kind": "hover",
+   "today": "",
+   "at": "",
+   "new": "{Southwest Power Pool (SPP)}'s own name for it: {SPPSOUTH_HUB}",
+   "why": "Round 9: an engineer cannot check the figure without the operator's own name"
   }
  ],
  "terms": [
@@ -413,7 +421,11 @@
   },
   {
    "term": "standard time",
-   "means": "the winter clock, kept all year without the summer hour"
+   "means": "the winter clock, kept all year, with no daylight saving time"
+  },
+  {
+   "term": "Texas average over single points",
+   "means": "the plain average of every single point in Texas's four hubs"
   }
  ],
  "messages": [
@@ -421,36 +433,43 @@
    "when": "always, under the line",
    "today": "the wind and solar energy the grid operators curtailed, by hour of the day and month, and the hours each hub and zone priced below zero, over every year held",
    "at": "site/app/curtailment/where-when/page.tsx:148",
-   "new": "There are two signs of too much power: wind and solar plants told to make less, and prices below zero, when a seller pays the buyer. Pick a place to see its hours and months.",
-   "why": "Says why two different measures stand on one page."
+   "new": "There are two signs of too much electricity: wind and solar plants told to make less, and prices below zero, when a seller pays the buyer. The lines out of the area may be full, or the whole grid has more than it can use.",
+   "why": "Round 9: two readers: the page never mentions the lines. docs/methods/curtailment.md gives the two reasons, a congested line or more supply than the system could use or export"
+  },
+  {
+   "when": "always, after that",
+   "today": "",
+   "at": "",
+   "new": "A seller pays when stopping would cost more: some wind farms, for one, lose a federal tax credit on every megawatt-hour they do not make.",
+   "why": "Round 9: the first thing two readers asked. The reason is in docs/methods/generator_earns_algorithm.md, section 14.1: a plant that earns a credit on each megawatt-hour runs on while price and credit together are above zero"
   },
   {
    "when": "the hint under the title is opened",
    "today": "The view shows what the operators and the prices recorded. It gives no advice on where to put a load, and it makes no estimate of its own.",
    "at": "site/app/curtailment/where-when/page.tsx:149",
-   "new": "It shows what happened, not what will. It is no advice on where to build, and none of its figures is an estimate of ours.",
-   "why": "'Put a load' is the trade's way of saying build something that uses power."
+   "new": "It shows what happened, not what will. This is not advice on where to build, and we estimated none of these figures.",
+   "why": "Round 9: read like a legal notice in translation"
   },
   {
    "when": "always, under the first chart",
    "today": "The darkest cell is the grid's largest figure, 126,053; a pale grey cell holds no figure.",
    "at": "site/app/curtailment/where-when/page.tsx:70",
-   "new": "The darker the square, the more of it. The darkest here is {126,053 MWh}; with two places, each has its own scale. Gray means we have no figure.",
-   "why": "The unit was missing, 'grid' meant the chart, and nobody was told that two charts cannot be compared by their color."
+   "new": "The darker the square, the {more electricity went unused}. The darkest here is {126,053 MWh}. Gray means we have no figure. With two places, each chart has its own scale: do not compare their colors.",
+   "why": "Round 9: 'the more of it' said of what; for a hub or a zone: 'the {more of its hours were priced below zero}'"
   },
   {
    "when": "always, under the chart of a hub or a zone",
    "today": "Hours of the day and months in US Central standard time, no daylight saving shift. Real time where the place holds 95 percent of the year's hours, otherwise day-ahead, said per place and year. An hour of real time is the mean of its four 15-minute prices and counts only when all four are held.",
    "at": "site/app/curtailment/where-when/page.tsx:82",
-   "new": "Hours are in {US Central} standard time, the winter clock, all year. Prices are real-time where we have nearly all of the year's hours, otherwise day-ahead.",
-   "why": "The four quarter hours belong in the method note."
+   "new": "Hours are in {US Central} standard time, the winter clock, all year. Prices are real-time where we have at least 95 percent of the year's hours, otherwise day-ahead: compare only years and places of one kind.",
+   "why": "Round 9: gives the limit and what follows from it"
   },
   {
    "when": "always, under the chart of California",
    "today": "Hours of the day in Pacific clock time, as CAISO's five-minute record is.",
    "at": "site/app/curtailment/where-when/page.tsx:100",
-   "new": "Hours are as on the clock in California, with the summer hour.",
-   "why": "In summer this chart runs an hour later than the price charts."
+   "new": "Hours here follow California's own clock, daylight saving time included. The price charts keep winter time all year, so from March to November the same hour sits one square apart.",
+   "why": "Round 9: nobody says 'summer hour'; all three saw the two clocks collide"
   },
   {
    "when": "a hub or a zone has no price in the year chosen",
@@ -484,8 +503,8 @@
    "when": "the hover of a year with too few days",
    "today": "Fewer than 90 percent of the year's days are held.",
    "at": "site/app/curtailment/where-when/page.tsx:194",
-   "new": "{2026} is not complete yet, or too many of its days are missing for a total.",
-   "why": "The two cases a reader meets: California in 2026 is the first."
+   "new": "We have fewer than {90} percent of {2026}'s days, too few for a total.",
+   "why": "Round 9: an engineer asks for the limit"
   },
   {
    "when": "the hover of a year before the figures begin",
@@ -512,8 +531,8 @@
    "when": "always, above the ranking",
    "today": "",
    "at": "",
-   "new": "The choices at the top do not change this list. {Four} Texas places are counted on day-ahead prices, the rest on real-time ones: compare only places of one kind. The two Texas averages are left out.",
-   "why": "The list sets two kinds of price in one order (C1003-128)."
+   "new": "The choices at the top do not change this list. {Four} Texas places are counted on day-ahead prices, the rest on real-time ones: compare only places of one kind. The two Texas averages are left out, as neither is a single place.",
+   "why": "Round 9: says why, in plain words"
   },
   {
    "when": "under What is missing, New York's and New England's prices",
@@ -549,12 +568,19 @@
    "at": "site/data/curtailment/where_when.json:1",
    "new": "New England publishes a monthly figure, which we may not show without its permission. For New York, the Mid-Atlantic and the Midwest we have no figure.",
    "why": "Plain, and one sentence for three."
+  },
+  {
+   "when": "which years count is opened",
+   "today": "A year's share or total is written only when 95 percent of its hours (prices) or 90 percent of its days (curtailment) are held; else null.",
+   "at": "site/data/curtailment/where_when.json:1",
+   "new": "A year is drawn when we have at least 95 percent of its hours of prices, or 90 percent of its days of unused electricity.",
+   "why": "Round 9: an engineer: count for what, and what is the limit"
   }
  ],
  "uses": [
   {
    "word": "spare",
-   "means_here": "power there was more of than buyers wanted: left unused, or priced below zero",
+   "means_here": "power there was more of than buyers wanted: left unused, or priced below zero; on Conditions and Datacenters it is the reserve left before a grid runs short",
    "at": "site/app/curtailment/where-when/page.tsx:146",
    "quote": "Where and when power is spare"
   },
@@ -636,6 +662,11 @@
   "2026 stands as a whole year while it is not over; the words say January to mid-December, and the code must write the last day.",
   "On a phone the chart shows the hours to 9 am only, so California's midday is off the screen.",
   "The file does not say where the southern hub lies. 'Around Oklahoma' is from the site's own list of sites, where SPP's South hub stands for that state.",
-  "The page should not open until C1003-126 to 128 are mended in warehouse/derived/where_when.py: the central plains' 2026 total takes in a new area, their southern hub's years change from one price to the other, and the ranking mixes the two. The words say so; they do not mend it."
+  "The page should not open until C1003-126 to 128 are mended in warehouse/derived/where_when.py: the central plains' 2026 total takes in a new area, their southern hub's years change from one price to the other, and the ranking mixes the two. The words say so; they do not mend it.",
+  "'Spare' on Conditions and Datacenters is the reserve left before a grid runs short, the opposite of this page, so the title no longer says it. The menu still does: 'Surplus power' would be clear (shared.json and in_review.json hold it).",
+  "The file counts the hours below zero and not how far below they went. A partner: a cent and thirty dollars are two businesses. The average price of those hours, in the ranking, would answer.",
+  "California's unused power is on the everyday clock and its prices on the winter clock. The words warn; one clock for both would mend it. Likewise one scale for two places when both are shares of hours.",
+  "West Texas, North Texas, South Texas and Houston stand twice, as hub and as zone, and a reader cannot tell which to pick. Hubs alone would do on this page.",
+  "A student: Oklahoma is the Southern Plains and the whole area the Great Plains. 'Central plains' is the settled name, so it stays."
  ]
 }

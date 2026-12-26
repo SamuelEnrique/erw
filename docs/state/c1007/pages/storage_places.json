@@ -39,7 +39,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Pick your own state under First place and another under Compare with to see their large batteries side by side."
+  "new": "Pick your own state under Place and another under Compare with to see their large batteries side by side."
  },
  "controls": [
   {
@@ -87,7 +87,7 @@
    "kind": "menu",
    "today": "Place A",
    "at": "site/app/storage/places/page.tsx:77",
-   "new": "First place",
+   "new": "Place",
    "why": "The settled name of the first of two menus on every page."
   },
   {
@@ -255,7 +255,7 @@
    "kind": "link that acts",
    "today": "{rank}. {name} ({code})",
    "at": "site/app/storage/places/page.tsx:102",
-   "new": "The name; pressing it puts the place under First place",
+   "new": "The name; pressing it puts the place under Place",
    "why": "The name stays. Today nothing says that pressing it changes the table above."
   },
   {

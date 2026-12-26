@@ -35,6 +35,6 @@ A visitor asks: I know little about US energy: where do I start, and how long wi
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It is a guided route through the rest of this site, so an outsider like me can pick up the basics of the American power market in one short sitting.
-- The graduate student, who would click: It is a beginner's route through the rest of the site: it sends you to a handful of its pages in a set order and tells you what to notice on each, so you leave with a rough picture of the country's electricity.
-- The grid engineer, who would not click: It is a starting point for people new to the subject: it walks you through a handful of the site's other pages in a set order and tells you what to notice on each one.
+- The venture partner, who would click: It walks someone who does not follow the power business through this site's charts in a set order, so they come away knowing what American power is made from, what it costs, how much is needed and what is coming.
+- The graduate student, who would click: It is a beginner's way into a bigger website about American electricity: a short, ordered list of stops, each sending me to a different part of the site and telling me what to notice there.
+- The grid engineer, who would not click: It introduces the US power system to someone new to it, through a list of short stops that each send you to another page of the site to look at one thing.

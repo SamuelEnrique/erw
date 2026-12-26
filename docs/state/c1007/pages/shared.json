@@ -59,7 +59,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "In the menu, open Infrastructure, then States, and pick yours: what electricity costs homes there, and what its power plants run on."
+  "new": "In the menu, press Infrastructure, then States, for what homes pay in yours; or Economics, then Datacenters, for what one pays for power."
  },
  "controls": [
   {
@@ -267,8 +267,8 @@
    "kind": "link",
    "today": "Spare power",
    "at": "site/lib/pages.ts:101",
-   "new": "Spare power",
-   "why": "Kept."
+   "new": "Surplus power",
+   "why": "Spare is the word for plants standing by. This page is about power that nobody wants."
   },
   {
    "where": "the menu, Infrastructure",

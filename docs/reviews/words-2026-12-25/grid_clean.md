@@ -83,7 +83,7 @@ A visitor asks: How clean is my grid's electricity, and at what hour is it clean
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
 - clean: here, little CO2 for each megawatt-hour; other pollution is not counted
-- grid: here, the area one grid operator runs, such as Texas or California
+- grid: here, the area one grid operator runs, such as most of Texas
 - day-ahead price: the price an auction sets the day before for each hour's power
 
 **Where the figure comes from:**

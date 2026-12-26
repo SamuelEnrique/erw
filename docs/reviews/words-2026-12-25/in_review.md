@@ -8,7 +8,7 @@ A visitor asks: Why can I not see this page, and what can I see instead?
 |---|---|---|---|---|
 | 85.1 | **Title** | In review | The page you asked for is not open yet | |
 | 85.2 | **Under the title** | This tool is in review and will open when it is approved. | We are still checking this page; the ones below are open to everyone. | |
-| 85.3 | **Try first** | (nothing) | Start with States: pick your own, and see what electricity costs there and what its power plants run on. | |
+| 85.3 | **Try first** | (nothing) | Try {States}, the open page closest to the one you asked for: {pick your own, and see what electricity costs there}. | |
 | 85.4 | `/board`, line | Every price held on one dense screen: power by hub and zone, gas, crude, products, retail fuel and electricity, coal, metals, rates and credits, each | What power, natural gas, oil and gasoline cost, with the date of each price. | |
 | 85.5 | `/prices`, title | Prices | Power prices | |
 | 85.6 | `/prices`, line | Every public ISO hub and zone, the newest real-time interval and the day-ahead hour, and each hub's last 30 days; and, on the ERCOT tab, how ERCOT | Wholesale power prices in Texas, California and on the central plains, hour by hour. | |
@@ -31,7 +31,7 @@ A visitor asks: Why can I not see this page, and what can I see instead?
 | 85.23 | `/industry`, title | Energy use by industry | Industry | |
 | 85.24 | `/industry`, line | How much energy American industry uses, of which fuels, in which industries and states, and what EIA projects. | How much energy each kind of US factory uses, and from which fuels. | |
 | 85.25 | `/curtailment`, line | Wind and solar output curtailed, by grid, by day, month and hour, as a share of available output; where power is priced under USD 5 per MWh, by hub | How much wind and solar electricity went unused each month, and the reason given. | |
-| 85.26 | `/curtailment/where-when`, title | Where and when power is spare | Spare power | |
+| 85.26 | `/curtailment/where-when`, title | Where and when power is spare | Surplus power | |
 | 85.27 | `/curtailment/where-when`, line | Where and when power went unused or unpaid: the wind and solar energy the grid operators curtailed, by hour of the day and month, and the hours each | The places and hours in which sellers paid to have their power taken. | |
 | 85.28 | `/map`, line | Every EIA generator and ISO queue position on one US map, with filters; and, on the Resources tab, the natural resource itself: wind, sun, geothermal | US power plants and large batteries on the federal list, running or planned, on one map. | |
 | 85.29 | `/datacenters`, line | Datacenter facilities from the news, nine operators' site lists and the ISO queues: operator, place, MW, status. | How much power datacenters and other large users have asked for, signed for and are using. | |
@@ -53,7 +53,7 @@ A visitor asks: Why can I not see this page, and what can I see instead?
 | 85.45 | `/play/battery`, line | Run a home battery through a real day of ERCOT prices: charge cheap, sell dear, answer the fleet call, and see what perfect foresight would have | Run a home battery through a real Texas day, then see what the best plan would have made. | |
 | 85.46 | `/tour`, line | A guided path for a first visit, one page a stop with Back and Next: the three tools, the grid, research, the price board and the digest, then the | Ten minutes through the main pages, with one thing to look at on each. | |
 | 85.47 | `/learn/bill`, title | What is on a bill | What a power bill pays for | |
-| 85.48 | `/learn/bill`, line | Five real electricity bills built line by line from the tariffs (PG&E, SCE and SDG&E in California; Oncor and CenterPoint in Texas), and how much of | Real electricity bills from California and Texas, explained line by line. | |
+| 85.48 | `/learn/bill`, line | Five real electricity bills built line by line from the tariffs (PG&E, SCE and SDG&E in California; Oncor and CenterPoint in Texas), and how much of | Five example power bills from California and Texas, explained line by line. | |
 | 85.49 | `/learn/problems`, line | Eleven sets of questions for a class: know your grid; prices and your bill; when the grid broke; storage and taxes; networks and money; five on the | Eleven sets of questions for a class, each worked from this site's data. | |
 | 85.50 | `/play/ev`, title | Should your family get an EV? | Electric or gasoline car | |
 | 85.51 | `/play/ev`, line | For a middle-schooler and their parents: what driving costs in your state on gasoline and on electricity, payback and net present value, and every | What a year of driving costs in your state, on gasoline and on electricity. | |
@@ -72,9 +72,10 @@ A visitor asks: Why can I not see this page, and what can I see instead?
 - The list prints the long 'line' of site/lib/pages.ts for each page. The short lines here need a field of their own there (say 'short'), since the long ones are used elsewhere.
 - The short line of a page must be read again when that page's own words are settled. The Deals pages, the Digest, the Roundup, the email, Thesis Builder, Power contracts, the energy company shares and the evening hours are left out: they stay shut.
 - The date in the message is the day named for the opening. If it moves, the message must move with it.
+- The first step names the open page closest to the address asked for: the code can take it from the same group of the menu. The heading stays one line for every address, as Samuel ruled. All six readers of two rounds asked for this.
 
 **What its last readers took it for:**
 
-- The venture partner, who would not click: It is the sign on a locked door: the page I was sent is not ready for the public, so it points me to the rest of a site of figures about US electricity, oil and gas.
-- The graduate student, who would click: It is a stand-in for a page that has not been released: it tells me the link I was sent leads nowhere for now, and points me to the parts of an energy statistics site that do work.
-- The grid engineer, who would click: It is a holding page: the link I followed goes to something they have not finished checking, so they hand me an index of the pages that are finished.
+- The venture partner, who would not click: The link I was sent goes to something they have not released, so this is a holding page that points me to the parts of their US energy data site that are live.
+- The graduate student, who would click: It tells me the link my classmate sent leads to something they have not published yet, and gives me a directory of the rest of the site so I don't leave empty-handed.
+- The grid engineer, who would not click: It tells me the page behind the link has not been released yet, and lists the parts of the site I can use in the meantime.

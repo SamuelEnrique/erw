@@ -22,7 +22,7 @@ A visitor asks: Where is wholesale power cheapest in Texas, California and the c
 | 15.14 | the three large numbers | Most hours below zero | Most often below zero | |
 | 15.15 | the three large numbers | Widest daily spread | Widest gap on the average day | |
 | 15.16 | under the large numbers | A and B, side by side | Two places, side by side | |
-| 15.17 | Two places, side by side | A | First place | |
+| 15.17 | Two places, side by side | A | Place | |
 | 15.18 | the first option of both menus | none | Pick a place | |
 | 15.19 | Two places, side by side; this one must be pressed | Set side by side | Compare them | |
 | 15.20 | Two places, side by side, the table | B less A | Difference, second minus first | |
@@ -62,7 +62,7 @@ A visitor asks: Where is wholesale power cheapest in Texas, California and the c
 - price below zero: sellers pay to have power taken, often when wind and sun make too much
 - carbon intensity: the CO2 released for each megawatt-hour made
 - congestion: full lines that keep cheap power from reaching some places
-- grid: here, the area one grid operator runs, such as Texas or California
+- grid: here, the area one grid operator runs, such as most of Texas
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks

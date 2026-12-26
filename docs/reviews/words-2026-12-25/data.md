@@ -7,7 +7,7 @@ A visitor asks: Where does a figure come from, may I use it, and how do I cite i
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 80.1 | **Title** | Data and methods | Find, download and cite US energy data | |
-| 80.2 | **Under the title** | Every table in the site's catalogue, the publisher it comes from, and how each tool computes what it shows. | Each table names its source, and the open ones download as a spreadsheet file: US crude oil imports month by month since 1920, hourly power prices for the last five weeks. | |
+| 80.2 | **Under the title** | Every table in the site's catalogue, the publisher it comes from, and how each tool computes what it shows. | Each table names its source, and the open ones download as a spreadsheet file, such as US crude oil imports month by month since 1920. | |
 | 80.3 | **Try first** | To cite a table today, copy the line that begins # Cite: at the top of its CSV. | Open the list of tables and press Download beside the one you want: the file's first lines name its source, ready to cite. | |
 | 80.4 | the browser's tab | Data and methods | Find, download and cite US energy data | |
 | 80.5 | three counts under the title | Rows in the warehouse | Rows of data we hold, open or not | |
@@ -96,6 +96,6 @@ A visitor asks: Where does a figure come from, may I use it, and how do I cite i
 
 **What its last readers took it for:**
 
-- The venture partner, who would not click: It is the stockroom of an energy data site: a list of its datasets, where each one came from and whether you may take it, so an analyst can pull one into Excel and credit the source.
-- The graduate student, who would click: It is the source room behind an energy website: it shows which reports the site's numbers come from, lets you take the numbers away as a file, and tells you how to footnote them.
-- The grid engineer, who would click: It is the stockroom of an energy site: a list of tables copied or calculated from other people's reports, EIA's among them, showing who published each one and how it was calculated, with a file to take away that carries its own reference.
+- The venture partner, who would not click: The stockroom behind an energy data site: a catalogue of its raw tables, who each one came from, and a way to pull the permitted ones into Excel.
+- The graduate student, who would click: It is a catalogue of American energy statistics, gathered from government offices and other publishers, where I can take a table away as a spreadsheet along with the footnote for it.
+- The grid engineer, who would click: A catalogue of US energy tables: you see who published each one and whether it may be shared, then take a copy with the reference already written at the top.

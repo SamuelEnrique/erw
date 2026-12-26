@@ -118,7 +118,7 @@ A visitor asks: What is US electricity made from, and how has that changed?
 - UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
-- grid: here, the area one grid operator runs, such as Texas or California
+- grid: here, the area one grid operator runs, such as most of Texas
 
 **Where the figure comes from:**
 

@@ -24,8 +24,8 @@
  "line": {
   "today": "For the seven grid operators and each year since 2021: how much demand rose against the average of 2019 to 2021, how much of that the year's weather explains, and how much it does not.",
   "at": "site/app/demand/page.tsx:226",
-  "new": "The main Texas grid supplied 26.5 percent more electricity in 2025 than in an average year from 2019 to 2021, and the weather explains less than a tenth of that.",
-  "template": "{grid} supplied {percent} percent more electricity in {year} than in an average year from {first year} to {last year}, and the weather explains {share} of that.",
+  "new": "The grid that serves most of Texas supplied 26.5 percent more electricity in 2025 than on average from 2019 to 2021, lockdowns included; the weather explains less than a tenth of that.",
+  "template": "{grid} supplied {percent} percent more electricity in {year} than on average from {first year} to {last year}, lockdowns included; the weather explains {share} of that.",
   "figures": [
    {
     "text": "26.5 percent",
@@ -34,7 +34,7 @@
     "raw": 26.5497,
     "date": "2025",
     "date_expr": "max(y for y, r in d['grids']['ERCO']['years'].items() if r['energy'] and r['energy']['window'] == 'the year')",
-    "how": "The weather's part is 2.3716 percent, 0.09 of the growth: less than a tenth. The rest, 24.2, carries a give or take of 4.0."
+    "how": "The weather's part is 2.3716 percent, 0.09 of the growth: less than a tenth. The rest, 24.2, has a margin of error of 4.0."
    },
    {
     "text": "2019",
@@ -57,7 +57,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Under What to compare, press Summer's busiest hour to see a grid where heat explains all of the growth."
+  "new": "Under What to compare, press Winter's busiest hour: for Mid-Atlantic to Illinois (PJM), cold explains most of the growth."
  },
  "controls": [
   {
@@ -106,7 +106,7 @@
    "today": "The overnight minimum",
    "at": "site/lib/demandweather.ts:40",
    "new": "The quietest hour of the night",
-   "why": "Hover: what runs around the clock, a datacenter for one, shows best here."
+   "why": "Hover: the lowest hour between midnight and 6 a.m., averaged over the year's nights (site/lib/demandweather.ts:40)."
   },
   {
    "where": "the column on the left",
@@ -121,40 +121,40 @@
    "kind": "chart title",
    "today": ": growth against the average of 2019 to 2021, percent",
    "at": "site/components/demand/Weather.tsx:129",
-   "new": "Growth in {year} against an average year from 2019 to 2021, percent",
-   "why": "The section's heading already says what is compared."
+   "new": "Growth in {year} against the average of 2019 to 2021, lockdowns included, percent",
+   "why": "The base is named here, so its odd year is named here too."
   },
   {
    "where": "the chart",
    "kind": "legend",
    "today": "Explained by the temperature",
    "at": "site/components/demand/Weather.tsx:129",
-   "new": "The weather explains",
-   "why": "It is heat, cold and humidity."
+   "new": "Explained by the weather",
+   "why": "It is heat, cold and humidity. The two entries of the legend now read as a pair."
   },
   {
    "where": "the chart",
    "kind": "legend",
    "today": "Not explained, with its uncertainty",
    "at": "site/components/demand/Weather.tsx:129",
-   "new": "The weather does not explain, give or take",
-   "why": "The black line is the give or take."
+   "new": "Not explained by the weather; black line, the margin of error",
+   "why": "'Give or take' was read as 'roughly', or as a label cut in half."
   },
   {
    "where": "the table",
    "kind": "heading",
    "today": "By grid and year",
    "at": "site/components/demand/Weather.tsx:134",
-   "new": "Every grid, every year",
-   "why": "Plainer."
+   "new": "All seven grids, every year",
+   "why": "'Every grid' was read as the whole country."
   },
   {
    "where": "the table",
    "kind": "column head",
    "today": "Metered, MW",
    "at": "site/components/demand/Weather.tsx:137",
-   "new": "Power used, MW",
-   "why": "Same words as in Growth by grid."
+   "new": "Average hour, MW",
+   "why": "Of the year. For a busiest hour: 'Busiest hour, MW'; for the night: 'Quietest hour, MW'. Two readers took MW over a year for a total."
   },
   {
    "where": "the table",
@@ -185,15 +185,15 @@
    "kind": "column head",
    "today": "Give or take",
    "at": "site/components/demand/Weather.tsx:137",
-   "new": "Give or take",
-   "why": "Kept."
+   "new": "Margin of error, percent",
+   "why": "The words two readers asked for."
   },
   {
    "where": "the table",
    "kind": "column head",
    "today": "Finding",
    "at": "site/components/demand/Weather.tsx:137",
-   "new": "Clear of the give or take",
+   "new": "Larger than the margin of error",
    "why": "'yes' and 'no' then answer something. 'beyond' becomes 'hotter than it knew' or 'colder than it knew'."
   },
   {
@@ -201,15 +201,15 @@
    "kind": "fold",
    "today": "The check: years the fit had not seen",
    "at": "site/components/demand/Weather.tsx:147",
-   "new": "How far off it is on a year it had not seen",
-   "why": "Says what is checked."
+   "new": "How far off the method was when we tested it",
+   "why": "'It' was never introduced."
   },
   {
    "where": "under the table",
    "kind": "fold",
    "today": "The stations and their weights",
    "at": "site/components/demand/Weather.tsx:154",
-   "new": "The 35 airports whose weather it reads",
+   "new": "The 35 airports whose weather the method reads",
    "why": "What a station is. The number comes from the file."
   },
   {
@@ -225,16 +225,16 @@
    "kind": "fold",
    "today": "New England under two rules",
    "at": "site/components/demand/Weather.tsx:168",
-   "new": "New England, with one airport's gaps left out",
-   "why": "What the second rule does."
+   "new": "New England, counting hours when one airport is missing",
+   "why": "The old words said the opposite of the rule."
   },
   {
    "where": "under the table",
    "kind": "fold",
    "today": "California across December 2025",
    "at": "site/components/demand/Weather.tsx:180",
-   "new": "Did the federal count of California change in December 2025",
-   "why": "Same words as in Growth by grid."
+   "new": "Were California's federal figures an hour late",
+   "why": "What is checked: the hour stamped on each figure. 'The federal count of California' was read as the census."
   }
  ],
  "terms": [
@@ -244,15 +244,11 @@
   },
   {
    "term": "busiest hour",
-   "means": "the hour of the year when customers used the most power"
-  },
-  {
-   "term": "give or take",
-   "means": "the most the method was off by, on years it had not seen"
+   "means": "the hour of highest demand in that season; the trade calls it peak demand"
   },
   {
    "term": "what the weather explains",
-   "means": "the change that hotter, colder or more humid hours brought in earlier years"
+   "means": "the change to expect from a year's weather alone, judged by the earlier years"
   },
   {
    "term": "dew point",
@@ -270,28 +266,61 @@
   {
    "term": "EIA",
    "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
+  },
+  {
+   "term": "margin of error",
+   "means": "the method's largest miss on years kept from it in a test"
+  },
+  {
+   "term": "quietest hour of the night",
+   "means": "the lowest hour between midnight and six in the morning, averaged over every night"
+  },
+  {
+   "term": "grid operator",
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
   }
  ],
  "messages": [
   {
+   "when": "a small line under the sentence, always there",
+   "today": "",
+   "at": "",
+   "new": "EIA's figures say how much and where, not who: they cannot tell datacenters from other users.",
+   "why": "All fifteen readers of the five demand pages asked who uses the extra power. The method note lists it among what the table lacks (docs/methods/demand_growth.md)."
+  },
+  {
+   "when": "beside it, where the base is named",
+   "today": "",
+   "at": "",
+   "new": "Growth is measured against the average of 2019, 2020 and 2021, and 2020 was the year of the lockdowns. Against 2019 alone {grid} supplied {percent} percent more: see Growth by grid.",
+   "why": "All three distrusted the base. For Texas it hardly matters: 27.2 percent against 2019 alone (site/data/demand_growth.json, avg_demand_growth_since_2019_pct)."
+  },
+  {
    "when": "the sentence over the chart",
    "today": "grew by more than the temperature explains in of the grids that hold the figure",
    "at": "site/components/demand/Weather.tsx:103",
-   "new": "In {year}, {n} of the seven grids used more electricity than the weather explains: {grid} by {percent} percent, {grid} by {percent}, {grid} by {percent}. In the other {m} the difference is too small to tell.",
-   "why": "The give or take of each stands in the table. Name three; the chart has the rest."
+   "new": "In {year}, {n} of the seven grids supplied more electricity than the weather explains: {grid} by {percent} percent, {grid} by {percent}, {grid} by {percent}. In the other {m} the difference is within the margin of error.",
+   "why": "The margin of each stands in the table. Name three; the chart has the rest."
+  },
+  {
+   "when": "under the table, always there",
+   "today": "",
+   "at": "",
+   "new": "These are the seven grids whose operator runs a market. The Southwest, Arizona included, has most of the same figures under Your part of the country; for the rest, Florida among it, we have too few weather readings.",
+   "why": "Which places are missing, and where the one that is not stands. Checked in the thirteen files of site/data/regions/demand: outside the seven, only the Southwest has 2025 for the whole year."
   },
   {
    "when": "California chosen or named",
    "today": "",
    "at": "",
-   "new": "Batteries charging are counted as demand in California. Without them its growth does not clear the give or take in any year.",
+   "new": "Batteries charging are counted as demand in California. Without them its growth is within the margin of error in every year.",
    "why": "Numbers review, C1003-87. The page says nothing of it today."
   },
   {
    "when": "the same sentence, a grid that grew by less",
    "today": "and by less than it explains in",
    "at": "site/components/demand/Weather.tsx:105",
-   "new": "{grid} used {percent} percent less than its weather would explain.",
+   "new": "{grid} supplied {percent} percent less than its weather would explain.",
    "why": "Its own sentence."
   },
   {
@@ -305,8 +334,15 @@
    "when": "what the rest could be",
    "today": "What the remainder is not.",
    "at": "site/components/demand/Weather.tsx:110",
-   "new": "What the weather does not explain is everything else at once: people, heat pumps, cars, factories and datacenters on one side, rooftop solar and thrift on the other. We cannot tell them apart, and we do not guess.",
-   "why": "The question every reader asks, answered on the page and not on a hover."
+   "new": "What the weather does not explain is everything else at once: offices open again after the lockdowns, more people, electric heating and cars, factories and datacenters, with rooftop solar and efficient appliances pulling the other way. We cannot tell them apart.",
+   "why": "The question every reader asks. Two missed the reopening after the lockdowns; three read 'thrift' as going without."
+  },
+  {
+   "when": "under the chart, always there",
+   "today": "",
+   "at": "",
+   "new": "From 2019 to 2021 the method learned how each grid's demand follows heat, cold and humidity, hour by hour. It then works out the demand that {year}'s weather alone would have brought. What is left over is growth the weather does not explain.",
+   "why": "No line told them plainly what the method does, two readers said."
   },
   {
    "when": "the newest year, not yet whole",
@@ -319,21 +355,28 @@
    "when": "how to read the bars",
    "today": "How to read the bars",
    "at": "site/components/demand/Weather.tsx:128",
-   "new": "Gray: the growth the weather explains. Red: the rest. The black line is the give or take: a red bar that does not clear it tells nothing.",
+   "new": "Gray: the growth the weather explains. Red: the rest. The black line is the margin of error around the rest: where it crosses zero, the rest may be nothing but error.",
    "why": "Shorter; no 'half its black line'."
+  },
+  {
+   "when": "beside Summer's busiest hour and Winter's busiest hour",
+   "today": "",
+   "at": "",
+   "new": "Summer is June to September. Winter is December of the year before to February.",
+   "why": "Which months and which winter, two asked (site/lib/demandweather.ts:38)."
   },
   {
    "when": "how far off it is",
    "today": "What this check is",
    "at": "site/components/demand/Weather.tsx:148",
-   "new": "The method learns from 2019, 2020 and 2021. Here each is hidden in turn and guessed from the other two. The largest of the three misses is the give or take. 2020 had the lockdowns in it, which makes the test a hard one.",
-   "why": "What was done, in the order it was done."
+   "new": "As a test, each of the three years is hidden in turn and worked out from the other two; the largest miss is the margin of error. The method did not learn from the five days of February 2021 when Texas cut customers off.",
+   "why": "What was done, in order. The engineer asked about February 2021: the method does not learn from its 120 hours, 15 to 19 February (docs/methods/demand_weather.md:217); the test on Texas's winter still meets them."
   },
   {
    "when": "how the airports were chosen",
    "today": "How the stations were chosen and weighted",
    "at": "site/components/demand/Weather.tsx:157",
-   "new": "Five airports for each grid: the main one of each of its five largest metropolitan areas, counted by their people in 2020. An hour counts only when all five reported.",
+   "new": "Five airports for each grid: the main one of each of its five largest metropolitan areas, by population in 2020. An hour counts only when all five reported.",
    "why": "The rest belongs in the method."
   },
   {
@@ -347,8 +390,8 @@
    "when": "California's count checked",
    "today": "the error is smallest with demand as it is read",
    "at": "site/components/demand/Weather.tsx:184",
-   "new": "EIA dated California's hours one hour late until December 2025; we move them back. If we had it wrong, demand would fit the weather better an hour earlier or later. It does not, by more than {n} points.",
-   "why": "What was checked and why."
+   "new": "EIA dated California's hours one hour late until December 2025; we set them back. As a test we moved demand an hour each way: in {n} of {m} periods our hours fit the weather best, in the rest within {points} percentage points of best.",
+   "why": "What was checked and why. 'By more than n points' could be read two ways and did not say points of what."
   },
   {
    "when": "a missing figure",
@@ -421,9 +464,10 @@
  },
  "doubts": [
   "Not in the menu by itself, so 'menu' is empty: it is a view of Demand growth.",
-  "The growth here (26.5 percent) and the growth in Growth by grid (27.2 percent) are both of Texas in 2025: one against three years, one against 2019. The line and the chart title say which; comparing both with the same year would be better still.",
-  "'Summer's busiest hour ... heat explains all of the growth' is true of the Mid-Atlantic in 2025 (weather 8.6 percent, growth 7.7), the year the page opens on. If the year it opens on changes, the sentence must be checked.",
+  "The growth here (26.5 percent) and in Growth by grid (27.2 percent) are both of Texas in 2025: one against three years, one against 2019. A note now gives both; comparing both with the same year would be better still.",
+  "The first step rests on the Mid-Atlantic's winter hour of 2025: weather 13.4 of 20.6 percent. Its summer hour, which stood there before, was hotter than any the method knows, and the page itself does not count it. Check the sentence when the year the page opens on changes.",
   "The names of the grids in the chart are initials (ERCOT, PJM): use the place names.",
-  "In 2025 four of the seven grids grew by more than the weather explains, not five: California's part is batteries charging (numbers review, C1003-87). Take the charging off before the sums."
+  "In 2025 four of the seven grids grew by more than the weather explains, not five: California's part is batteries charging (numbers review, C1003-87). Take the charging off before the sums.",
+  "Texas's winter margin is 37.8 percent: the test year that holds February 2021 misses by that much. The bar says nothing; better left out than drawn."
  ]
 }

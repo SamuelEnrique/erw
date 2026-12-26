@@ -16,7 +16,7 @@ A visitor asks: How much do real batteries in Texas take in, beside what they co
 | 21.8 | the hover on a bar | USD per kW awarded day-ahead | {month}: electricity {a}, reserves {b}, USD per kilowatt | |
 | 21.9 | the first table's title | By month | Each month, beside perfect timing | |
 | 21.10 | the first table, a column | Days held | Days counted | |
-| 21.11 | the second table, the same column | Days held | Days we have, of the whole year | |
+| 21.11 | the second table, the same column | Days held | Days counted, of the whole year | |
 | 21.12 | the first table, a column | Resources | Batteries | |
 | 21.13 | both tables, a column | Energy, USD per kW | Electricity, USD per kW | |
 | 21.14 | both tables, a column | Ancillary services, USD per kW | Reserves, USD per kW | |
@@ -62,13 +62,13 @@ A visitor asks: How much do real batteries in Texas take in, beside what they co
 | 21.54 | a title inside the last part | What the hub price misses: | How prices at the batteries' own points differ | |
 | 21.55 | the box at the foot, its title | Two points side by side | Compare two places where batteries stand | |
 | 21.56 | the hover on that title | its four dearest hours a day of real-time prices less its four cheapest, averaged | Each day's four most expensive hours minus its four cheapest, averaged over {days} days | |
-| 21.57 | the box at the foot, two menus | Point | Place A; Place B | |
-| 21.58 | the first line of both menus | Choose a point | Choose a place, by the grid operator's code | |
+| 21.57 | the box at the foot, two menus | Point | First place; Compare with | |
+| 21.58 | the first line of both menus | Choose a point | Pick a place, by the grid operator's code | |
 | 21.59 | the box at the foot, the button. It must be pressed | Compare | Compare A and B | |
-| 21.60 | the box at the foot, before a place is chosen | No point chosen | Choose a place above | |
+| 21.60 | the box at the foot, before a place is chosen | No point chosen | Pick a place above | |
 | 21.61 | the box at the foot, under each figure | widest first | {place} of {all}, widest gap first; Texas average: USD {average} | |
 | 21.62 | Message: the answer in one sentence, first on the page. Today it stands in the last part | the months held whole, the fleet's day-ahead awards come to USD | From {first} to {last}, after paying to charge, Texas's batteries took in USD {total} per kilowatt: USD {a} sold a day ahead and USD {b} more in real time, at the Texas average price. Perfect timing would have brought USD {c}. | |
-| 21.63 | Message: the sentence over the chart | their day-ahead awards came to USD | In {month}, Texas had {n} batteries with {size} megawatts between them. A day ahead they sold USD {total} per kilowatt: USD {a} of electricity, less the charging they bought that day, and USD {b} of reserves. | |
+| 21.63 | Message: the sentence over the chart | their day-ahead awards came to USD | In {month}, Texas had {n} batteries with {size} megawatts between them. A day ahead they sold USD {total} per kilowatt: USD {a} of electricity, less the charging bought the same way, and USD {b} of reserves. | |
 | 21.64 | Message: under the chart | Day-ahead awards only, per kW of the fleet's MW: a floor on market revenue, with no real-time settlement, no deployment energy and no contracts in it. | One part of what batteries earn: only what was sold the day before. Real time can add to it or take away, as the last part shows. Contracts are private, so no figure here has them. A striped bar lacks some days of its month. | |
 | 21.65 | Message: in the box of explanations, on the batteries counted | Every Energy Storage Resource in ERCOT's file for the month, one that was out or testing included. | Batteries: every one on the list that ERCOT, the Texas grid operator, published for the month, also those out of service or being tested. | |
 | 21.66 | Message: in the box of explanations, on size | The sum of each resource's highest limit (its High Sustained Limit) in the month. | Megawatts: the most each battery could deliver in the month, added up. | |

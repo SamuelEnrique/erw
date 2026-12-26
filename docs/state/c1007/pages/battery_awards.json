@@ -100,7 +100,7 @@
    "kind": "column",
    "today": "Days held",
    "at": "site/app/cost-of-power/battery/awards/page.tsx:208",
-   "new": "Days we have",
+   "new": "Days counted",
    "why": "A cell reads '{n} of {days in the month}'."
   },
   {
@@ -108,7 +108,7 @@
    "kind": "column",
    "today": "Days held",
    "at": "site/app/cost-of-power/battery/awards/page.tsx:234",
-   "new": "Days we have, of the whole year",
+   "new": "Days counted, of the whole year",
    "why": "For 2026 it says '243 of 243', which reads as a finished year. Count against the year's own days: 243 of 365 (numbers review, C1003-115)."
   },
   {
@@ -476,7 +476,7 @@
    "kind": "menu",
    "today": "Point",
    "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:200",
-   "new": "Place A; Place B",
+   "new": "First place; Compare with",
    "why": ""
   },
   {
@@ -484,7 +484,7 @@
    "kind": "option",
    "today": "Choose a point",
    "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:202",
-   "new": "Choose a place, by the grid operator's code",
+   "new": "Pick a place, by the grid operator's code",
    "why": "The list holds codes such as ABINDUST_RN; we have no plain names for them."
   },
   {
@@ -500,7 +500,7 @@
    "kind": "empty",
    "today": "No point chosen",
    "at": "site/app/cost-of-power/battery/awards/RealTime.tsx:216",
-   "new": "Choose a place above",
+   "new": "Pick a place above",
    "why": ""
   },
   {
@@ -589,7 +589,7 @@
    "when": "the sentence over the chart",
    "today": "their day-ahead awards came to USD",
    "at": "site/lib/storageawards.ts:173",
-   "new": "In {month}, Texas had {n} batteries with {size} megawatts between them. A day ahead they sold USD {total} per kilowatt: USD {a} of electricity, less the charging they bought that day, and USD {b} of reserves.",
+   "new": "In {month}, Texas had {n} batteries with {size} megawatts between them. A day ahead they sold USD {total} per kilowatt: USD {a} of electricity, less the charging bought the same way, and USD {b} of reserves.",
    "why": "Real-time sales are not in it, so it may not stand alone at the top."
   },
   {

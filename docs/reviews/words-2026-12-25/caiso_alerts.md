@@ -7,7 +7,7 @@ A visitor asks: When California asks people to use less power, do they?
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 34.1 | **Title** | The Flex Alert scorecard: CAISO, 2018 to 2024 | When California asks people to use less power | |
-| 34.2 | **Under the title** | When California's grid runs short, CAISO asks people to use less power: a Flex Alert, and in worse hours an Energy Emergency Alert or stage emergency. | On 38 alert days to 24 July 2024, 31 of them with a Flex Alert, we cannot show that Californians used less power than expected in such heat. | |
+| 34.2 | **Under the title** | When California's grid runs short, CAISO asks people to use less power: a Flex Alert, and in worse hours an Energy Emergency Alert or stage emergency. | On 38 alert days to 24 July 2024, whatever Californians saved was probably less than 247 MW on average, by our closest model, and may have been nothing. | |
 | 34.3 | **Try first** | (nothing) | Press 18 August 2020 in the table of alert days to see that evening: the power used against what our model expected. | |
 | 34.4 | the browser's tab | The Flex Alert scorecard, CAISO | California's Flex Alerts: did people use less power | |
 | 34.5 | above the title | Flex Alert scorecard | California's Flex Alerts | |
@@ -74,7 +74,7 @@ A visitor asks: When California asks people to use less power, do they?
 **Where the figure comes from:**
 
 - 38, 24 July 2024, from `docs/methods/flex_alert_scorecard.md`. The page prints the count from a database (flex_alert_model, pooled_days); the method note holds the same count and the first and last alert day. 'Cannot show': the model with the smallest error on hot days it had not seen gives 503 MW more power used, not less, with a 90 percent range from 1,275 more to 247 less. Two of the five models do find a cut, of 861 and 897 MW.
-- 31, 24 July 2024, from `site/data/conditions/caiso.json`. The operator's own list of notices, days with a Flex Alert since July 2018, less 12 July 2021, which the page leaves out. The other seven days had an emergency notice only (numbers review, C1003-138).
+- 247, 24 July 2024, from `docs/methods/flex_alert_scorecard.md`. The upper end of the range of the model with the smallest error on hot days it had not seen: from 1,275 MW more power used to 247 less, nine times out of ten. Two of the five models find larger cuts, of 861 and 897 MW; the page says so.
 
 **To know:**
 
@@ -88,6 +88,6 @@ A visitor asks: When California asks people to use less power, do they?
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It checks whether California's public calls to save electricity on very hot days actually lowered use, day by day, and reports that it could not find a drop it can be sure of.
-- The graduate student, who would click: It checks whether people in California really cut their electricity use on the days the grid operator publicly asked them to, by setting those evenings beside what you would expect in that heat, and its answer is that it cannot prove they did.
-- The grid engineer, who would click: It checks whether the calls and emergency notices from California's grid operator really brought the evening load down on hot days, by setting each such day's demand against a load model, and it reports that it could not prove a cut.
+- The venture partner, who would not click: It tries to find out whether telling Californians to save power on a very hot evening does anything, by setting what they used against a model's guess of what they would have used anyway, and it comes back with "we can't tell".
+- The graduate student, who would click: It checks whether Californians really cut back on electricity when the people running the grid appeal to them during heat waves, and reports that the evidence cannot settle it.
+- The grid engineer, who would click: It checks whether demand on the California ISO's grid ran lower than the weather alone would predict on days since July 2018 when the operator called a Flex Alert or warned of an emergency, and it admits it cannot tell.

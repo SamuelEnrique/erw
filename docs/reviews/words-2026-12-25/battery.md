@@ -200,6 +200,6 @@ A visitor asks: How much could a grid battery earn, and does that pay for buildi
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It works out what a big battery on the Texas or California grid would have made at real past prices, and whether that is enough to pay back the people who put up the money.
-- The graduate student, who would click: It is a calculator for judging whether a very large battery wired into the Texas or California power system would ever pay back the people who built it.
-- The grid engineer, who would click: It works out what a battery of a chosen size and duration would have made at past prices in Texas or California, and whether that would have paid back the people who built it.
+- The venture partner, who would click: It lets you check whether putting a very large battery on the Texas or California grid would have been a good investment, using past market prices and whatever building costs and loan terms you type in.
+- The graduate student, who would click: It works out how much money one big battery plugged into the Texas or California power grid would have brought in at past prices, and whether that would ever pay back the people who built it.
+- The grid engineer, who would click: It works out the most a grid-scale battery in Texas or California could have taken in at past market prices, by trading energy and selling reserves, and whether that would pay for building it.

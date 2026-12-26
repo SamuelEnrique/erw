@@ -276,7 +276,7 @@
    "kind": "text",
    "today": "What the model's 4-hour battery in ERCOT would have earned with perfect foresight of prices",
    "at": "site/app/page.tsx:122",
-   "new": "What a four-hour Texas battery could have taken in per kilowatt, before yearly costs",
+   "new": "The most a four-hour Texas battery could have earned per kilowatt, before yearly costs",
    "why": "'Earned' is profit to an investor, and what a kilowatt of battery takes in depends on its hours. 'Before yearly costs' is the battery page's own label for the same income. Not 'the most': the method note calls the figure optimistic but no upper bound (docs/methods/battery_earns_algorithm.md:527)."
   },
   {

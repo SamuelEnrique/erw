@@ -21,13 +21,13 @@
  "title": {
   "today": "Severance tax calculator: Texas, Louisiana, New Mexico",
   "at": "site/app/severance/page.tsx:78",
-  "new": "What a state takes from an oil or gas well"
+  "new": "What an oil or gas well owes in state tax"
  },
  "line": {
   "today": "What a month of oil, gas or condensate owes in state production taxes at the base rate, what it owes with the reduced rates and exemptions a well may qualify for, and the difference.",
   "at": "site/app/severance/page.tsx:81",
-  "new": "Texas took in USD 5.88 billion from its severance tax on oil in the fiscal year 2026, yet a well brought back after two idle years can owe nothing for five years.",
-  "template": "Texas took in USD {collected} from its severance tax on oil in the fiscal year {year}, yet a well brought back after two idle years can owe nothing for five years.",
+  "new": "Texas took in USD 5.88 billion from its severance tax on oil in the fiscal year 2026, yet a well brought back after two idle years can owe none of this tax for five years.",
+  "template": "Texas took in USD {collected} from its severance tax on oil in the fiscal year {year}, yet a well brought back after two idle years can owe none of this tax for five years.",
   "figures": [
    {
     "text": "5.88",
@@ -36,14 +36,14 @@
     "raw": 5.876551,
     "date": "2026",
     "date_expr": "max(r['fiscal_year'] for r in d['texas_oil'])",
-    "how": "What the Texas Comptroller counted in as oil production tax in the state's fiscal year 2026, from its yearly table of all revenue. The page prints it whole (USD 5,876,551,070) in the hover beside its tax at the base rate. The second half of the line is a rule of the page's own list: site/data/severance_rules.json, tx_oil_inactive, 0.0 percent of market value for five years, for a well the Railroad Commission of Texas has certified as a two-year inactive well (Tax Code, section 202.056(b))."
+    "how": "What the Texas Comptroller counted in as oil production tax in the state's fiscal year 2026, from its yearly table of all revenue. The page prints it whole (USD 5,876,551,070) in the hover beside its tax at the base rate. The second half of the line is a rule of the page's own list: site/data/severance_rules.json, tx_oil_inactive, 0.0 percent of market value for five years, for a well the Railroad Commission of Texas has certified as a two-year inactive well (Tax Code, section 202.056(b)). 'None of this tax': the state's cleanup fee of USD 0.00625 a barrel stays, and the page shows it in a row of its own."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Press Two-Year Inactive Well Exemption and see the tax on a thousand barrels fall to nothing."
+  "new": "Press Two-Year Inactive Well Exemption and see the tax on a thousand barrels fall to zero."
  },
  "controls": [
   {
@@ -115,8 +115,8 @@
    "kind": "hint",
    "today": "one owner's share of the volume (a one-eighth royalty: the month's volume divided by 8) gives the tax on that share",
    "at": "site/app/severance/Calculator.tsx:130",
-   "new": "For your own share, type your share: with a one-eighth royalty, an eighth",
-   "why": ""
+   "new": "For your own share: with a one-eighth royalty on 1,000 barrels, type 125",
+   "why": "The box takes barrels. All three first readers asked whether to type a fraction."
   },
   {
    "where": "a number",
@@ -131,8 +131,8 @@
    "kind": "menu",
    "today": "Well completion",
    "at": "site/app/severance/Calculator.tsx:142",
-   "new": "When the well was finished",
-   "why": "'Completion' is the trade's word for making a drilled well ready to produce."
+   "new": "When the well was completed, that is, made ready to produce",
+   "why": "The law counts from the day a well is completed, which can be months after its drilling ends; the date decides between 12.5 and 6.5 percent. 'Finished' was read as 'finished producing'."
   },
   {
    "where": "the choices of that menu",
@@ -171,7 +171,7 @@
    "kind": "menu",
    "today": "Ad valorem production: your unit's county, district and suffix (TRD's 2026 table)",
    "at": "site/app/severance/Calculator.tsx:161",
-   "new": "Local tax on production: your county and district",
+   "new": "Local tax on production: your county and tax district",
    "why": "'Ad valorem' and 'TRD' are explained nowhere."
   },
   {
@@ -187,7 +187,7 @@
    "kind": "title",
    "today": "Reduced rate or exemption (one per well and month)",
    "at": "site/app/severance/Calculator.tsx:170",
-   "new": "Ways to owe less, one at a time",
+   "new": "Ways to owe less, one for each well and month",
    "why": "The best part of the page, under a lawyer's title."
   },
   {
@@ -290,7 +290,7 @@
   },
   {
    "term": "royalty",
-   "means": "the landowner's share of what the wells bring in"
+   "means": "the share paid to whoever owns the oil and gas under the land"
   },
   {
    "term": "barrel",
@@ -306,7 +306,15 @@
   },
   {
    "term": "exemption",
-   "means": "a rule that lets some wells pay less tax, or none"
+   "means": "a rule that frees a well from the tax, often for some years"
+  },
+  {
+   "term": "reduction",
+   "means": "any rule that lowers the tax: an exemption, a lower rate or a credit"
+  },
+  {
+   "term": "completed (a well)",
+   "means": "drilled and made ready to produce"
   },
   {
    "term": "fiscal year",
@@ -327,6 +335,10 @@
   {
    "term": "local tax on production (ad valorem)",
    "means": "a New Mexico county tax on the value of the oil or gas produced"
+  },
+  {
+   "term": "tax district",
+   "means": "an area with a local tax rate of its own, numbered within each county"
   }
  ],
  "messages": [
@@ -334,8 +346,8 @@
    "when": "under the title, small: what is covered and what it is not",
    "today": "An estimate for education and planning, not tax advice. Deductions such as marketing costs vary by state: they are listed, and computed only where the state's rule states them",
    "at": "site/app/severance/page.tsx:85",
-   "new": "Texas, Louisiana and New Mexico. An estimate to learn and plan with, not tax advice.",
-   "why": "Eight lines of exceptions stand before the first box today. Each belongs beside the state it concerns, in the message below."
+   "new": "Texas takes {4.6} percent of what oil is worth at the well, New Mexico {7.14} and Louisiana {12.5}, or {6.5} from wells completed since July 2025. An estimate to learn and plan with, not tax advice.",
+   "why": "The title asks what a state takes; two of the first three readers missed the rate. All four stand in site/data/severance_rules.json; New Mexico's is the sum of its three state taxes, before the local one."
   },
   {
    "when": "under the title, on the second tab",
@@ -345,11 +357,18 @@
    "why": ""
   },
   {
-   "when": "under the price box, while it holds the price we put there",
+   "when": "under the price box for oil, while it holds the price we put there",
    "today": "A hub price is not the value at the well, which is what the states tax.",
    "at": "site/app/severance/Calculator.tsx:140",
-   "new": "This is the average US oil price of {month}, from EIA, the federal energy statistics office. The state taxes the price at your well, so type the one on your own statement.",
+   "new": "This is the average price in {month} of WTI, the main US crude oil, from EIA, the federal energy statistics office. The state taxes the price at your well, so type the one on your own statement.",
    "why": "For gas: 'the average gas price at Henry Hub, Louisiana, in {month}'."
+  },
+  {
+   "when": "the same, for gas",
+   "today": "A hub price is not the value at the well, which is what the states tax.",
+   "at": "site/app/severance/Calculator.tsx:140",
+   "new": "This is the average price in {month} at Henry Hub, the Louisiana junction whose gas price the country quotes, worked out for a thousand cubic feet. Texas and New Mexico tax the price at your well, so type the one on your own statement.",
+   "why": "Louisiana taxes gas by volume, so no price is needed there."
   },
   {
    "when": "the same, once a visitor has chosen a month",
@@ -383,21 +402,21 @@
    "when": "New Mexico, no county chosen",
    "today": "no district chosen: left out of the total",
    "at": "site/app/severance/Calculator.tsx:209",
-   "new": "The county's own tax is not in this total. It runs from {low} to {high} percent: choose your county and district to add it.",
+   "new": "The local tax is not in this total. It runs from {low} to {high} percent: choose your county and tax district, as the state's tax table lists them, to add it.",
    "why": ""
   },
   {
    "when": "the hover beside the tax at the full rate",
    "today": "The base rate on a hub price is not what a state collects. It was measured for Texas oil: on all of Texas's oil, 4.6 percent of EIA's production at this tool's default price (WTI Cushing monthly means) is",
    "at": "site/app/severance/Calculator.tsx:216",
-   "new": "The full rate on all of Texas's oil would have brought USD {full} in the fiscal year {year}. The state took in USD {collected}, because some wells pay less or nothing and the price at the well is another.",
-   "why": "The second reason is the page's own: at EIA's price at the Texas well the gap is a little smaller."
+   "new": "The full rate on all of Texas's oil would have brought USD {a} in fiscal {year} at the WTI price, USD {b} at the well's own price. The state took in USD {c}. Some wells owe less; how much that explains is not measured.",
+   "why": "The old sentence blamed the price at the well, which explains almost nothing: 7.22 billion against 7.18 (site/data/severance_collections.json)."
   },
   {
    "when": "the hover beside the month, on the price and the credit",
    "today": "The credit follows the Comptroller's certified price of the month chosen here.",
    "at": "site/app/severance/Calculator.tsx:66",
-   "new": "The credit depends on the oil or gas price that the Texas Comptroller, the state's tax office, certified for that month, in 2005 dollars, not on the price you type. We have these prices up to {month}.",
+   "new": "The credit depends on an average price that the Texas Comptroller, the state's tax office, publishes for each month in 2005 dollars, not on the price you type. We have it up to {month}.",
    "why": "The month is named and never called the newest: three more months are out (C1003-166)."
   },
   {
@@ -411,8 +430,8 @@
    "when": "under the result, Louisiana",
    "today": "",
    "at": "",
-   "new": "Louisiana taxes oil on what the first buyer paid, less trucking, barge and pipeline fees, or on the posted price of the field if that is higher. Gas is taxed by volume, whatever its price.",
-   "why": "From the same note, without section numbers. Condensate is taxed on its whole value."
+   "new": "Louisiana taxes oil on what the first buyer paid, less trucking, barge and pipeline fees, or on the price buyers post for that field if higher; we use the price you type. Gas is taxed by volume, at a rate set anew each July.",
+   "why": "'Whatever its price' was wrong in part: the price you were paid does not count, and the rate itself is reset each 1 July (docs/methods/severance.md, 47:633(A)(5)(d))."
   },
   {
    "when": "under the result, New Mexico",
@@ -471,6 +490,8 @@
   "Who bears the tax, the company or each owner, is a question every landowner will ask. The page says it has not read a rule on it, and the new words do not answer it either.",
   "The names of the reductions come from severance_rules.json as the states write them ('Enhanced Oil Recovery (EOR), Exempt Type 05'). The form numbers help whoever files; a stranger would want a plain name before them.",
   "Two of the state tables are behind (C1003-166 and 167): Texas's certified prices stop at August 2026 and September to November are out; New Mexico has a table from September 2026 on, with 11 of 35 district rates changed and the state's own unchanged. The words name each month and never say 'latest'. Neither figure of the first screen rests on them. Both should be in before the page opens.",
-  "'Two-Year Inactive Well Exemption' stands in the list for Texas oil, which is where the page opens. The first step fails if another state is chosen first."
+  "'Two-Year Inactive Well Exemption' stands in the list for Texas oil, which is where the page opens. The first step fails if another state is chosen first.",
+  "Louisiana's gas rate: three readers say the state resets it from the past year's Henry Hub price. Our method note has the reset and not the price it follows, so the words stop at 'set anew each July'. Whoever has read 47:633(A)(5)(d) can add it.",
+  "Why Texas frees a revived well from the tax, and since when, is asked by the student. Our rules file gives the law and no reason."
  ]
 }

@@ -61,6 +61,7 @@ A visitor asks: What does wholesale power cost at this hour in Texas, California
 - ISO-NE: ISO New England, the grid operator for the six New England states
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
+- Texas average over single points: the plain average of every single point in Texas's four hubs
 
 **Where the figure comes from:**
 
@@ -78,6 +79,6 @@ A visitor asks: What does wholesale power cost at this hour in Texas, California
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It is a price board for bulk electricity: what it trades for in the regional US markets right now, what it was priced at the day before, and how that moved over the past month.
-- The graduate student, who would click: It lets you check what electricity is selling for in bulk at the moment, before it ever becomes a household bill, and see how much that differs from one part of the country to another.
-- The grid engineer, who would click: It lists the latest real-time and day-ahead wholesale prices at the main trading points of the US power markets it is allowed to show, which comes down to Texas, California and the central plains, with a month of hourly history behind each one.
+- The venture partner, who would click: It is a quote screen for bulk electricity: the spot price now, next to what yesterday's auction fixed for the same hour, in three parts of the US.
+- The graduate student, who would click: It tells you what bulk electricity is selling for at the moment in three parts of the country, beside what had been agreed for the same hour a day earlier.
+- The grid engineer, who would click: It puts the latest real-time and day-ahead wholesale electricity prices at the ERCOT, CAISO and SPP trading hubs in one place, and lets me open the past month for any one of them.

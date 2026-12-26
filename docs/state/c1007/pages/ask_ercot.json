@@ -53,7 +53,7 @@
    "today": "Ask ERCOT",
    "at": "site/components/ask/AskPanel.tsx:246",
    "new": "Your question about Texas power",
-   "why": "'Ask ERCOT' says the visitor writes to the grid operator itself, which is untrue."
+   "why": "'Ask ERCOT' says the visitor writes to the grid operator itself, which is untrue. The code joins 'Ask' and the grid's name at this line."
   },
   {
    "where": "inside the empty box",
@@ -92,8 +92,8 @@
    "kind": "button",
    "today": "Ask next",
    "at": "site/components/ask/AskPanel.tsx:251",
-   "new": "Ask",
-   "why": "As on /ask: 'Ask next' reads as an order to ask about something called next."
+   "new": "Ask this too",
+   "why": "As on /ask: the box waits for one more question."
   },
   {
    "where": "beside the box, after a first answer",
@@ -231,11 +231,15 @@
   },
   {
    "term": "grid operator",
-   "means": "the body that runs a region's power system and its market"
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
   },
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
+  },
+  {
+   "term": "real-time price",
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "kilowatt-hour (kWh)",
@@ -243,11 +247,11 @@
   },
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   },
   {
-   "term": "the Texas average",
-   "means": "one price for Texas: the plain average of the prices at its trading hubs"
+   "term": "Texas average (ERCOT)",
+   "means": "the plain average of prices at Texas's four main trading hubs"
   },
   {
    "term": "not shown without its publisher's permission",
@@ -354,7 +358,7 @@
    "when": "you ask about another grid or something Ask does not cover",
    "today": "Ask ERCOT answers for the Texas grid, and for the other grids only what four pages of this site show: curtailment and free energy, what a datacenter pays, the capture price and the resource layers.",
    "at": "site/lib/chat/ready.ts:104",
-   "new": "This box answers for Texas. Elsewhere it knows only the wind and solar power turned away, what a datacenter pays, what wind and solar plants are paid, and where sun and wind are strong. For the rest, press Ask about the whole country.",
+   "new": "This box answers for Texas. Elsewhere it knows only how much wind and solar energy is turned away, what a datacenter pays, what wind and solar plants are paid, and where sun and wind are strong. For the rest, press Ask about the whole country.",
    "why": "'Capture price' and 'resource layers' lost the stranger."
   },
   {

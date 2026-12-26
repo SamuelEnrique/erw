@@ -19,13 +19,13 @@
  "title": {
   "today": "Demand growth",
   "at": "site/app/explore/demand-growth/page.tsx:86",
-  "new": "When US electricity use has grown most"
+  "new": "How much electricity use has grown, by hour and month"
  },
  "line": {
   "today": "Demand growth is how much more power a grid used than in 2019: the change in its average hour (or its highest hour) of metered demand, in percent, over the whole year, the year so far, one month or one hour of the day.",
   "at": "site/app/explore/demand-growth/page.tsx:87",
-  "new": "At two in the morning the main Texas grid supplied 31.8 percent more power in 2025 than in 2019, the fastest growth of any hour of the day.",
-  "template": "At {hour} {grid} supplied {percent} percent more power in {year} than in {first year}, the fastest growth of any hour of the day.",
+  "new": "At two in the morning the grid that serves most of Texas supplied 31.8 percent more power in 2025 than in 2019, its largest rise in percent at any hour.",
+  "template": "At {hour} {grid} supplied {percent} percent more power in {year} than in {first year}, its largest rise in percent at any hour.",
   "figures": [
    {
     "text": "31.8 percent",
@@ -49,7 +49,7 @@
  "first": {
   "today": "",
   "at": "",
-  "new": "Under Time of the year or day, pick At 2 a.m. to see how much each grid's nights have grown."
+  "new": "Under Time of the year or day, pick At 2 a.m. to compare the rise on every grid at that hour."
  },
  "controls": [
   {
@@ -57,8 +57,8 @@
    "kind": "browser title",
    "today": "Demand growth explorer",
    "at": "site/app/explore/demand-growth/page.tsx:41",
-   "new": "When US electricity use has grown most",
-   "why": "The tab beside it reads 'Demand growth' too."
+   "new": "How much electricity use has grown, by hour and month",
+   "why": "The tab beside it reads 'Demand growth' too. 'When' was read as which decade, and no chart sets hour against hour."
   },
   {
    "where": "above the charts",
@@ -129,7 +129,7 @@
    "kind": "headline",
    "today": "The year so far: growth since 2019",
    "at": "site/app/explore/demand-growth/page.tsx:143",
-   "new": "{grid}, January to {month} {year}: growth on the same months of 2019",
+   "new": "{grid}, January to {month} {year}: growth against the same months of 2019",
    "why": "Which months. Give it its MW line like the other two."
   },
   {
@@ -170,7 +170,7 @@
    "today": "Change, MW",
    "at": "site/app/explore/demand-growth/page.tsx:192",
    "new": "Growth, MW",
-   "why": "One word for one thing."
+   "why": "One word for one thing. This column answers the engineer: in megawatts another hour leads."
   },
   {
    "where": "the second chart",
@@ -193,8 +193,8 @@
    "kind": "chart title",
    "today": "by year, MW",
    "at": "site/app/explore/demand-growth/page.tsx:229",
-   "new": "{grid}: power used, {time}, MW",
-   "why": "What the bars are."
+   "new": "{grid}: average power supplied, {time}, MW",
+   "why": "What the bars are. For the busiest hour: 'power supplied in the busiest hour'. MW over a year was read as a total."
   },
   {
    "where": "the second table",
@@ -236,7 +236,7 @@
   },
   {
    "term": "busiest hour",
-   "means": "the hour of the year when customers used the most power"
+   "means": "the year's hour of highest demand; the trade calls it peak demand"
   },
   {
    "term": "grid",
@@ -262,9 +262,31 @@
   {
    "term": "we have no figure",
    "means": "nobody has published one that we have found, or we have not collected it"
+  },
+  {
+   "term": "hours counted",
+   "means": "hours of the year with a sound figure; the average is made from them"
+  },
+  {
+   "term": "grid operator",
+   "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
   }
  ],
  "messages": [
+  {
+   "when": "a small line under the sentence, always there",
+   "today": "",
+   "at": "",
+   "new": "EIA's figures say how much and where, not who: they cannot tell datacenters from other users.",
+   "why": "All fifteen readers of the five demand pages asked who uses the extra power. The method note lists it among what the table lacks (docs/methods/demand_growth.md)."
+  },
+  {
+   "when": "beside it, an hour of the day in the sentence",
+   "today": "",
+   "at": "",
+   "new": "That is in percent, and nights start from less. In megawatts {grid} added the most at {hour}: {mw} MW.",
+   "why": "All three said it. Texas: 13,428 MW at four in the afternoon, against 11,578 at two in the morning (site/data/demand_growth.json, growth_mw_h16 and _h02)."
+  },
   {
    "when": "how fresh the figures are",
    "today": "was last computed on",
@@ -283,8 +305,22 @@
    "when": "what the figures include",
    "today": "Weather is not removed: a year's demand is what was metered that year.",
    "at": "site/app/explore/demand-growth/page.tsx:67",
-   "new": "The weather is in these figures: a hot or a cold year grows more. Demand growth has a view without it.",
-   "why": "Where to go for the other."
+   "new": "The weather is not taken out: a year hotter in summer or colder in winter than 2019 shows more growth, a milder one less. The page Demand growth has the figures without it, under Without the weather.",
+   "why": "Where to go for the other. 'Demand growth has a view' was read as growth having an opinion, by all three."
+  },
+  {
+   "when": "under the menu Time of the year or day",
+   "today": "",
+   "at": "",
+   "new": "Each hour is its average over the year's days, in the grid's own local time, daylight saving included; the Lower 48 is in Eastern time. At 2 a.m. is the hour from 2 to 3.",
+   "why": "On whose clock, two asked (site/lib/demandpage.ts:35)."
+  },
+  {
+   "when": "an hour of daylight chosen",
+   "today": "",
+   "at": "",
+   "new": "Power from rooftop panels that a building uses itself is not counted, so use at midday may have grown more than these figures show.",
+   "why": "The engineer's point; the method note has it (docs/methods/demand_growth.md, 'What the table does not hold')."
   },
   {
    "when": "California's demand, on hover",
@@ -304,7 +340,7 @@
    "when": "the Lower 48 and its busiest hour",
    "today": "The table gives no peak for the Lower 48: its demand is EIA's sum over every balancing authority, faulty hours included, so its highest hour could be a fault",
    "at": "site/app/explore/demand-growth/page.tsx:159",
-   "new": "We give no busiest hour for the Lower 48: the total has faulty hours in it, and one of them would win. Every single grid has one below.",
+   "new": "We give no busiest hour for the Lower 48: some operators' false readings are still in its total. One hardly moves a year's average, but it would pass for the busiest hour. The other grids have theirs below.",
    "why": "Same words as on Demand growth."
   },
   {
@@ -339,8 +375,8 @@
    "when": "California's batteries, how it is worked out",
    "today": "demand counts what California's batteries draw when they charge; the last column takes the charging off.",
    "at": "site/app/explore/demand-growth/Charging.tsx:16",
-   "new": "The federal count of California's use includes the power batteries take in to give back later. The last column leaves it out.",
-   "why": "Why anyone would take it off."
+   "new": "EIA's figure for California's electricity use includes the power batteries take in to give back later. The last column leaves it out.",
+   "why": "Why anyone would take it off. 'The federal count of California' was read as the census on the other demand pages."
   },
   {
    "when": "California's batteries, no figures",
@@ -353,15 +389,15 @@
    "when": "at the foot, the way to the other page",
    "today": "The same table is drawn on Demand growth, with the map of where the growth sits by month and hour of the day",
    "at": "site/app/explore/demand-growth/page.tsx:256",
-   "new": "Demand growth shows every month and hour of one grid at once, and ranks the grids.",
+   "new": "The page Demand growth shows every month and hour of one grid at once, and ranks the seven grids.",
    "why": "'The same table is drawn on Demand growth' stood on a page of that name."
   },
   {
    "when": "at the foot, on forecasts",
    "today": "The table holds no forecast.",
    "at": "site/app/explore/demand-growth/page.tsx:260",
-   "new": "Nothing here is a forecast. What the grid operators themselves expect is under Cost of power, all grids.",
-   "why": "Kept in substance."
+   "new": "Nothing here is a forecast. What the grid operators themselves expect of their busiest hours stands on the page Datacenters, under Every place in one table.",
+   "why": "Kept in substance, with the names that page and its tab have now; nobody looks for a forecast of use under 'cost'."
   }
  ],
  "uses": [
@@ -410,13 +446,14 @@
  ],
  "gain": {
   "score": 4,
-  "why": "That Texas's nights grew more than its afternoons is the best thing on the page, and it lies behind a menu called 'Window'. Two pages with the title 'Demand growth' get two titles."
+  "why": "That Texas's nights grew more in percent than its afternoons is the best thing on the page, and it lies behind a menu called 'Window'. Two pages with the title 'Demand growth' get two titles."
  },
  "doubts": [
   "Not in the menu, so 'menu' is empty. The address has the word 'explore'; the page does not.",
-  "The page opens on the whole year; opened on the night hour it would show the line's own figure at once.",
-  "Why the nights grew most is not in the source, so the page must not say datacenters.",
+  "The page opens on the whole year; opened on the night hour it would show the line's own figure at once. A chart of all 24 hours of the grid picked, in percent and in MW, would answer the title; the table has the rows.",
+  "Why the nights grew most in percent is not in the source, so the page must not say datacenters.",
   "It repeats much of Demand growth. If only one of the two opens on 4 January, let it be that one, with the hours of the day under it.",
-  "California's growth here is batteries charging (numbers review, C1003-87). Their charging is known by the hour from June 2018, not from June 2025 (C1003-90). The Lower 48's 2020 and 2021 are off by about 0.7 of a point (C1003-89)."
+  "California's growth here is batteries charging (numbers review, C1003-87). Their charging is known by the hour from June 2018, not from June 2025 (C1003-90). The Lower 48's 2020 and 2021 are off by about 0.7 of a point (C1003-89).",
+  "Batteries in Texas: its demand at EIA leaves their charging out, by a test on 840 hours of November and December 2026 (see the doubts of demand). So the 31.8 percent at two in the morning is not batteries, if the same holds for 2025."
  ]
 }

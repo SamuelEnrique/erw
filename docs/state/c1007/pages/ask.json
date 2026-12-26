@@ -23,13 +23,13 @@
  "title": {
   "today": "Ask the warehouse",
   "at": "site/app/ask/page.tsx:39",
-  "new": "Ask for a figure on US electricity"
+  "new": "Ask a question about US electricity"
  },
  "line": {
   "today": "A question about ERCOT, CAISO and SPP prices, US demand and generation, or fuel spot prices, answered from the warehouse's own tables. Every figure is checked against the results of the queries made for it.",
   "at": "site/app/ask/page.tsx:57",
-  "new": "Ask in your own words, such as how much solar power California's grid turned away in 2024. You get the figure, 3.2 million megawatt-hours, and who published it.",
-  "template": "Ask in your own words, such as how much solar power California's grid turned away in {year}. You get the figure, {million_mwh} million megawatt-hours, and who published it.",
+  "new": "Ask how much solar energy California's grid turned away in 2024, and an AI model answers from published data, with its source: 3.2 million megawatt-hours.",
+  "template": "Ask how much solar energy {place}'s grid turned away in {year}, and an AI model answers from published data, with its source: {million_mwh} million megawatt-hours.",
   "figures": [
    {
     "text": "3.2",
@@ -39,14 +39,14 @@
     "scale": 1e-06,
     "date": "2024",
     "date_expr": "re.search('start=([0-9]{4})', [e for e in d['grids']['caiso']['examples'] if e['id'] == 's267:q13'][0]['sources'][0]['filter']).group(1)",
-    "how": "A stored answer of this same box, graded right: 3,192,600 MWh, the sum of California's twelve monthly figures for 2024. The page itself draws the Texas answer of the same file."
+    "how": "A stored answer of this same box, graded right: 3,192,600 MWh, the sum of the twelve monthly figures for 2024 that California's grid operator publishes. The page itself draws the Texas answer of the same file."
    }
   ]
  },
  "first": {
   "today": "Type a question, or pick one below.",
   "at": "site/app/ask/AskWarehouse.tsx:155",
-  "new": "Pick one of the questions under the box and press Ask. The answer, with its source, can take two minutes."
+  "new": "Pick one of the questions under the box and press Ask: the answer names its source."
  },
  "controls": [
   {
@@ -66,20 +66,20 @@
    "why": "Kept."
   },
   {
-   "where": "under the box, first line (new: today it stands in a fold under the answers)",
-   "kind": "note",
-   "today": "",
-   "at": "",
-   "new": "It knows US electricity: demand, sources, and what crude oil and natural gas cost.",
-   "why": "All three readers wanted to know what the box knows before waiting two minutes."
-  },
-  {
    "where": "under the box, second line (new)",
    "kind": "note",
    "today": "",
    "at": "",
-   "new": "Power prices only for Texas (ERCOT), California (CAISO) and the central plains (SPP).",
-   "why": "The same. The names are the ones the trade knows."
+   "new": "Wholesale power prices only for Texas (ERCOT), California (CAISO) and the central plains (SPP).",
+   "why": "'Power prices' reads as the price on a home's bill."
+  },
+  {
+   "where": "under the box, third line (new)",
+   "kind": "note",
+   "today": "",
+   "at": "",
+   "new": "Hourly figures go back about a month; daily and monthly ones, several years.",
+   "why": "Whoever asks about a day in 1973 should know before waiting. The years themselves are in the fold below."
   },
   {
    "where": "inside the box, after a first answer",
@@ -110,8 +110,8 @@
    "kind": "button",
    "today": "Ask next",
    "at": "site/app/ask/AskWarehouse.tsx:159",
-   "new": "Ask",
-   "why": "'Ask next' reads as an order to ask about something called next."
+   "new": "Ask this too",
+   "why": "The box waits for one more question. 'Ask next' reads as an order to ask about something called next."
   },
   {
    "where": "under the box, after a first answer",
@@ -130,28 +130,36 @@
    "why": "Kept."
   },
   {
+   "where": "a ready-made question (new), the first of the list",
+   "kind": "button",
+   "today": "",
+   "at": "",
+   "new": "How much more electricity does the US use than in 2019?",
+   "why": "All eight of today's are about Texas or California, and none looks back further than a year."
+  },
+  {
    "where": "a ready-made question",
    "kind": "button",
    "today": "How many megawatts of large loads, such as datacenters, had ERCOT approved to energize as of its June 2026 status report?",
    "at": "site/lib/chat/starters.ts:27",
-   "new": "How many megawatts of large users had ERCOT approved to start by June 2026?",
-   "why": "The grid operator approves them, not the state; 'start' is what 'energize' means."
+   "new": "By June 2026, how many megawatts had ERCOT approved large users to draw?",
+   "why": "'Approved to start' left open whether they may build or draw power."
   },
   {
    "where": "a ready-made question",
    "kind": "button",
    "today": "By Berkeley Lab's count, how many months did the typical power project that began operating in ERCOT in 2025 take from its interconnection request to operation?",
    "at": "site/lib/chat/starters.ts:28",
-   "new": "How long did Texas power plants opened in 2025 take, from request to opening?",
-   "why": "Readers asked whether 2025 was the year they asked or the year they opened."
+   "new": "Texas power plants opened in 2025: how long from asking to connect to running?",
+   "why": "Says from when to when. 'From request to opening' could be a building permit."
   },
   {
    "where": "a ready-made question",
    "kind": "button",
    "today": "What was the average real-time price at ERCOT's Houston hub over the last 7 days?",
    "at": "site/lib/chat/starters.ts:29",
-   "new": "What was Houston's average real-time power price over the last seven days?",
-   "why": "Names the price: Houston has several."
+   "new": "What was Houston's average real-time wholesale power price over the last seven days?",
+   "why": "Wholesale, not the price on a bill. The answer names which of Houston's prices it used."
   },
   {
    "where": "a ready-made question",
@@ -166,24 +174,24 @@
    "kind": "button",
    "today": "How much solar and wind power did CAISO curtail in November 2026?",
    "at": "site/lib/chat/starters.ts:31",
-   "new": "How much solar and wind power did California turn away in November 2026?",
-   "why": "'Left unused' read as power that was made and then lost."
+   "new": "How much solar and wind energy did California's grid turn away in November 2026?",
+   "why": "'Curtail' is the trade's word, and the answer comes in megawatt-hours, which is energy."
   },
   {
    "where": "a ready-made question",
    "kind": "button",
    "today": "How many megawatts of solar are waiting in ERCOT's interconnection queue?",
    "at": "site/lib/chat/starters.ts:32",
-   "new": "How much solar is waiting to connect to the Texas grid?",
-   "why": "The queue, said as what it is."
+   "new": "How many megawatts of solar projects have asked to connect to the Texas grid?",
+   "why": "Most of these projects are requests on paper; 'waiting' sounds as if the panels stood there."
   },
   {
    "where": "a ready-made question",
    "kind": "button",
    "today": "What was the average real-time energy price at ERCOT's hub average in October 2026, for a datacenter drawing power around the clock?",
    "at": "site/lib/chat/starters.ts:33",
-   "new": "What did round-the-clock wholesale power cost a Texas datacenter in October 2026, before delivery?",
-   "why": "Readers would have taken it for the datacenter's bill: delivery comes on top."
+   "new": "What was Texas's average real-time wholesale price over every hour of October 2026?",
+   "why": "Nobody publishes what one datacenter paid. This is the market's price, in every hour of the month."
   },
   {
    "where": "a ready-made question",
@@ -206,8 +214,8 @@
    "kind": "note",
    "today": "Up to 15 questions a day. An answer can take up to two minutes.",
    "at": "site/app/ask/AskWarehouse.tsx:179",
-   "new": "Up to {n} questions a day. An answer can take two minutes.",
-   "why": "Shorter."
+   "new": "Up to {n} questions a day, {limit} an hour.",
+   "why": "Both limits at once. The wait is told once, while the answer is on its way."
   },
   {
    "where": "beside the title",
@@ -321,15 +329,15 @@
   },
   {
    "term": "megawatt (MW)",
-   "means": "one million watts of power, the average use of about eight hundred US homes"
+   "means": "one million watts; while it flows, enough for about eight hundred US homes"
   },
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "demand",
-   "means": "the power customers are using at one moment"
+   "means": "the power the grid has to supply, averaged over each hour"
   },
   {
    "term": "generation",
@@ -341,7 +349,7 @@
   },
   {
    "term": "interconnection queue",
-   "means": "projects waiting for permission to connect to the grid"
+   "means": "projects that asked to connect and still wait, neither running nor dropped out"
   },
   {
    "term": "EIA",
@@ -361,11 +369,11 @@
   },
   {
    "term": "UTC",
-   "means": "the world's standard clock, five hours ahead of New York in winter"
+   "means": "the world's standard clock, in winter six hours ahead of Texas, eight of California"
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "large users",
@@ -385,6 +393,13 @@
   }
  ],
  "messages": [
+  {
+   "when": "always, under the box, first line (new: today it stands in a fold under the answers)",
+   "today": "",
+   "at": "",
+   "new": "You can ask about US electricity demand, what power is made from, wind and solar turned away, projects asking to connect, large users approved in Texas, and natural gas and crude oil prices.",
+   "why": "What the box knows, before anyone waits for an answer. Large users, projects and unused solar were missing, and four of the ready-made questions are about them."
+  },
   {
    "when": "an answer is on its way",
    "today": "An answer takes several queries, up to two minutes.",
@@ -501,8 +516,8 @@
    "when": "you come from the page of a grid whose prices we may not show",
    "today": "{grid}'s prices are held while their terms are reviewed, so this box asks about the whole warehouse. Its demand and generation, from the EIA, can still be asked.",
    "at": "site/app/ask/page.tsx:47",
-   "new": "The prices of {place} are not shown without their publisher's permission. You can still ask about its demand and its electricity by source, which the federal energy statistics office (EIA) publishes.",
-   "why": "The settled words. For the Midwest: 'paused while terms are reviewed'."
+   "new": "The prices of {place} are not shown without their publisher's permission. You can still ask about its demand and what its electricity is made from, which the federal energy statistics office (EIA) publishes.",
+   "why": "The settled words. For the Midwest to Louisiana: 'not shown while we review MISO's terms'."
   },
   {
    "when": "you have asked more than one question",
@@ -515,8 +530,15 @@
    "when": "you open What you can ask, and what you cannot",
    "today": "Each answer is written from queries of the tables the site reads. A figure the warehouse does not hold is said to be missing. Hour-by-hour prices and demand cover about the last month; the daily, monthly and yearly tables go further back.",
    "at": "site/app/ask/page.tsx:66",
-   "new": "Demand and electricity by source for the whole country; crude oil and natural gas prices; power prices for Texas, California and the central plains. No forecasts, no advice. Hourly figures go back about a month, daily demand to {2019}, daily Texas prices to {2015}.",
-   "why": "Names the places, and the first years, which a historian asked for."
+   "new": "Demand and what electricity is made from, across the US; wind and solar turned away in California and the central plains; large users approved in Texas; projects that asked to connect and how long they took; prices of wholesale power, natural gas and crude oil.",
+   "why": "The whole list, with the places."
+  },
+  {
+   "when": "after that, in the same fold",
+   "today": "",
+   "at": "",
+   "new": "Crude oil prices go back to {1986}, California's solar and wind turned away to {2014}, daily prices of power in Texas to {2015}, each day's electricity use to {2019}. Hour by hour, about the last month. No forecasts, no advice.",
+   "why": "The first years, which a historian asked for, and what the box does not do."
   },
   {
    "when": "you point at How this answer was made",
@@ -600,13 +622,13 @@
   "why": "'Ask the warehouse' tells a stranger nothing, the sample answer is a line of database codes, and the ready-made questions name hubs and queues. In plain questions the page is the easiest one on the site to try."
  },
  "doubts": [
-  "How it differs from /research: there the findings are already worked out, here the visitor asks. The two titles say it: 'Energy findings, each with its chart and data', and 'Ask for a figure on US electricity'.",
+  "How it differs from /research: there the findings are already worked out, here the visitor asks. The two titles say it: 'What we found in US energy data, chart by chart', and 'Ask a question about US electricity'.",
   "The day's ceiling for all visitors together is USD 3 (site/lib/chat/limits.json). A question to Ask ERCOT cost about USD 0.02 in October (docs/methods/ask_ercot.md); this box was not measured there. On the opening day the ceiling may be reached early, and its message is what later visitors will read.",
-  "Each ready-made question was tested in its exact words, several times. The new wordings must be asked again before they go up: 'power' for Texas and 'Southern California' for SP15 must bring back the same figures.",
-  "The sample answer on the page is stored word for word and reads as a database log ('HB_HUBAVG', 'cost_of_power_monthly'). Words around it do not mend it: ask one plain question again and store that answer.",
+  "Of today's eight ready-made questions six were tried five times each, the first two only once (site/lib/chat/starters.ts). In the new words each must be tried again, and must bring back the same figure, before it goes up. The one about the whole country has never been asked: if its answer is not steady, leave it out.",
+  "The sample answer on the page is stored word for word and reads as a database log ('HB_HUBAVG', 'cost_of_power_monthly'). Words around it do not mend it: ask the question of the opening line again and store that answer, so that the two agree.",
   "The names of the data in the list of sources are codes. They need the plain titles the data page has.",
   "Messages only a program meets ('send JSON', 'unknown grid') are left out, and so is the reviewer link's own limit.",
   "The first years (2015 for Texas prices by the day, 2019 for demand by the day) are from docs/coverage.md. The page should read them from the list of tables Ask itself uses.",
-  "One reader would lose patience at two minutes: the eight ready-made questions could show stored answers at once."
+  "All three readers would wait two minutes once and not again. The ready-made questions could show an answer at once, worked out beforehand and dated; only a visitor's own question would then take the wait. This needs code."
  ]
 }

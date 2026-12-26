@@ -69,7 +69,7 @@ A visitor asks: On which grid, and at which hour, is wholesale electricity cheap
 - real-time price: the price set every few minutes as the power is used
 - day-ahead price: the price an auction sets the day before for each hour's power
 - steady user: one that uses the same amount of electricity in every hour, day and night
-- grid: here, the area one grid operator runs, such as Texas or California
+- grid: here, the area one grid operator runs, such as most of Texas
 - grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California

@@ -63,6 +63,7 @@ A visitor asks: How much more does wholesale power cost in Texas in the evening 
 - median: the middle value, with half of the others above it and half below
 - middle half: the half of all prices nearest the middle, leaving a quarter on either side
 - we have no figure: nobody has published one that we have found, or we have not collected it
+- Texas average over single points: the plain average of every single point in Texas's four hubs
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 
 **Where the figure comes from:**

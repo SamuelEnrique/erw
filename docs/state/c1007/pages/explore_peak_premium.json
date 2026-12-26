@@ -440,6 +440,10 @@
   {
    "term": "we have no figure",
    "means": "nobody has published one that we have found, or we have not collected it"
+  },
+  {
+   "term": "Texas average over single points",
+   "means": "the plain average of every single point in Texas's four hubs"
   }
  ],
  "messages": [

@@ -24,8 +24,8 @@
  "line": {
   "today": "A home's electricity bill pays for much more than the power itself: the wires and poles on the street, the high-voltage grid, meters, state programs and credits.",
   "at": "site/app/learn/bill/page.tsx:79",
-  "new": "At September 2026 wholesale prices, the electricity itself is 11.7 percent of a San Francisco home's power bill. The local wires cost more than three times as much.",
-  "template": "At {month} wholesale prices, the electricity itself is {percent} percent of a San Francisco home's power bill. The local wires cost more than three times as much.",
+  "new": "Bought at September 2026 wholesale prices, the electricity itself would be 11.7 percent of a San Francisco home's power bill; most of the rest pays for the wires.",
+  "template": "Bought at {month} wholesale prices, the electricity itself would be {percent} percent of a San Francisco home's power bill; most of the rest pays for the wires.",
   "figures": [
    {
     "text": "11.7",
@@ -34,14 +34,14 @@
     "raw": 11.7,
     "date": "September 2026",
     "date_expr": "re.search('the bar reads ([A-Z][a-z]+ [0-9]{4}), NP15', d).group(1)",
-    "how": "USD 26.91 of a bill of USD 229.63 for 600 kilowatt-hours at PG&E's winter prices: 600 kilowatt-hours at Northern California's average real-time price of September 2026, USD 44.85 a megawatt-hour. The line for the local wires (Distribution) is USD 88.27, from the prices in site/data/bill_rules.json."
+    "how": "USD 26.91 of a bill of USD 229.63 for 600 kilowatt-hours at PG&E's winter prices: 600 kilowatt-hours at Northern California's average real-time price of September 2026, USD 44.85 a megawatt-hour. No home is charged that price: the bill's own line for the electricity, Generation, is USD 69.45. The wires (Distribution USD 88.27, Transmission with its two riders USD 30.62) are 59 percent of the other USD 202.72. All from the prices in site/data/bill_rules.json."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Under Build a bill open the line Distribution, the largest of all: it pays for the wires and poles in the street."
+  "new": "Under Build a bill press Houston (CenterPoint): the same use of electricity costs less than half as much there."
  },
  "controls": [
   {
@@ -93,12 +93,20 @@
    "why": "Says percent of what is used. The hours are those of the higher price."
   },
   {
-   "where": "Build a bill: Southern California and San Diego",
+   "where": "Build a bill: Southern California",
    "kind": "box",
    "today": "Share in super off-peak hours, percent",
    "at": "site/app/learn/bill/BillCalc.tsx:96",
-   "new": "Used in the cheapest hours of the day, percent",
-   "why": "'Super off-peak' is the utility's name for them."
+   "new": "Used between {8} a.m. and {4} p.m., percent",
+   "why": "The hours of the lowest price, by name, as the box above gives its own. All three could not fill it in."
+  },
+  {
+   "where": "Build a bill: San Diego",
+   "kind": "box",
+   "today": "Share in super off-peak hours, percent",
+   "at": "site/app/learn/bill/BillCalc.tsx:96",
+   "new": "Used from midnight to {6} a.m., on weekends to {2} p.m., percent",
+   "why": "San Diego's cheapest hours are not Edison's (site/data/bill_rules.json)."
   },
   {
    "where": "Build a bill: Northern and Southern California",
@@ -113,24 +121,24 @@
    "kind": "box",
    "today": "Your baseline allowance for this bill, kWh (on your SDG&E bill; default 0, so no credit)",
    "at": "site/app/learn/bill/BillCalc.tsx:118",
-   "new": "The baseline allowance on your bill, kilowatt-hours",
-   "why": "Shorter."
+   "new": "The baseline allowance on your bill, for the whole month, kilowatt-hours",
+   "why": "A daily amount or a monthly one: a factor of thirty, an engineer said."
   },
   {
    "where": "Build a bill: Northern California",
    "kind": "menu",
    "today": "Income tier (default 3: no CARE or FERA discount)",
    "at": "site/app/learn/bill/BillCalc.tsx:84",
-   "new": "Income tier ({3} means no discount for a low income)",
-   "why": "Without the initials of two programs."
+   "new": "Income tier ({3} if you get no low-income discount)",
+   "why": "The old words read as if poorer homes got none."
   },
   {
    "where": "Build a bill: Northern and Southern California",
    "kind": "checkbox",
    "today": "This bill carries the California Climate Credit (August or September)",
    "at": "site/app/learn/bill/BillCalc.tsx:89",
-   "new": "Take off the state's climate credit, which comes twice a year",
-   "why": "Says what ticking it does."
+   "new": "Take off USD {36.18}, the state's climate credit, given twice a year",
+   "why": "'Take off' could mean that the credit goes. With the sum it cannot."
   },
   {
    "where": "Build a bill: the two in Texas",
@@ -161,24 +169,24 @@
    "kind": "label",
    "today": "Total; Per kWh, all in",
    "at": "site/app/learn/bill/BillCalc.tsx:155",
-   "new": "Total; For each kilowatt-hour, everything included",
-   "why": "'All in' is slang."
+   "new": "Total; For each kilowatt-hour, before taxes and local fees",
+   "why": "'Everything included' was not so: taxes and local fees are left out."
   },
   {
    "where": "under the bills",
    "kind": "heading",
    "today": "Ten terms",
    "at": "site/app/learn/bill/page.tsx:124",
-   "new": "Ten words you meet on a bill",
-   "why": "Says where they come from."
+   "new": "Ten words that help you read a bill",
+   "why": "No bill prints 'wholesale price'."
   },
   {
    "where": "beside our own text",
    "kind": "label",
    "today": "written, cited",
    "at": "site/app/learn/bill/page.tsx:28",
-   "new": "our words, with their sources",
-   "why": "A finished thought."
+   "new": "written, with sources",
+   "why": "The words the grid page uses for the same label; the old ones read as a stamp."
   },
   {
    "where": "under the five bills",
@@ -200,7 +208,7 @@
   },
   {
    "term": "generation",
-   "means": "what the utility pays to make or buy the electricity"
+   "means": "what your supplier pays to make or buy the electricity"
   },
   {
    "term": "distribution",
@@ -220,15 +228,19 @@
   },
   {
    "term": "climate credit",
-   "means": "money California takes off every home's power bill twice a year"
+   "means": "carbon-market money that California takes off big private utilities' bills twice a year"
   },
   {
    "term": "price list",
-   "means": "the prices a state has approved for a utility; the trade says tariff"
+   "means": "prices a state approved for a utility; power companies call it a tariff"
   },
   {
    "term": "real-time price",
    "means": "the price set minutes before the power is used"
+  },
+  {
+   "term": "fixed daily charge",
+   "means": "the part of the grid's cost you pay however little you use"
   }
  ],
  "messages": [
@@ -236,22 +248,36 @@
    "when": "always, under the opening line",
    "today": "This page builds five real bills line by line from the utilities' own tariffs, a PG&E, an SCE and an SDG&E home in California and a home in Oncor's and in CenterPoint's area of Texas, then shows how much of each is the wholesale price of energy.",
    "at": "site/app/learn/bill/page.tsx:80",
-   "new": "Three bills from California and two from Texas, built line by line from the utilities' own price lists. Each shows how much of it the electricity would cost at its wholesale price.",
-   "why": "The places in place of five company names."
+   "new": "Three bills from California and two from Texas, each for {600} kilowatt-hours. California's come from the utilities' own price lists. In Texas only the wires do: the price of the energy is our starting guess, set to match the state's average.",
+   "why": "'From the utilities' own price lists' was not so for the energy in Texas, usually the largest line. All three."
+  },
+  {
+   "when": "when a reader points at 600 kilowatt-hours",
+   "today": "",
+   "at": "",
+   "new": "The same use for all five homes, so that the bills can be compared. In {2024} the average home used {503} kilowatt-hours a month in California and {1,096} in Texas, by EIA's count.",
+   "why": "Is 600 a studio or a big house, asked two (docs/methods/bill.md, The cross-check)."
+  },
+  {
+   "when": "always, beside the three bills from California",
+   "today": "Bundled service (PG&E buys the power)",
+   "at": "site/data/bill_rules.json:58",
+   "new": "These homes buy their power from the utility itself. Where a city or county program buys it, the utility still delivers it, but the power has another price, which is not here.",
+   "why": "Three readers know that San Francisco has such a program; our note says that no such price is in the bills."
   },
   {
    "when": "always, after that",
    "today": "For learning, not a bill: the rates are the tariffs' as read on 2026-09-30 (PG&E, Oncor) and 2026-10-01 (SCE, SDG&E, CenterPoint), taxes and local fees are not included, and your usage and plan differ.",
    "at": "site/app/learn/bill/page.tsx:84",
-   "new": "For learning, not to pay by. The prices are those in force on {1 October 2026}. Taxes and local fees are left out, and your own use and plan will differ.",
-   "why": "One date and three facts."
+   "new": "An example, not your bill. The prices are those in force on {1 October 2026}. Taxes and local fees are left out, and your own use and plan will differ.",
+   "why": "The old words read as a translation."
   },
   {
    "when": "always, in each of the five bills",
    "today": "Total: {n} USD for {n} kWh. Wholesale energy: {n} USD, {n} percent of the bill, at {n} USD/MWh ({month}).",
    "at": "site/app/learn/bill/page.tsx:97",
-   "new": "USD {229.63} for {600} kilowatt-hours. At the wholesale price of {September 2026} the electricity itself would cost USD {26.91}, or {11.7} percent of the bill.",
-   "why": "One sentence, and one decimal."
+   "new": "USD {229.63} for {600} kilowatt-hours. At the real-time wholesale price of {September 2026}, USD {44.85} a megawatt-hour, the electricity itself would cost USD {26.91}, or {11.7} percent of the bill.",
+   "why": "With the price it rests on, which an engineer wanted beside it."
   },
   {
    "when": "the wholesale price did not come",
@@ -264,8 +290,22 @@
    "when": "always, under the bar that splits the bill",
    "today": "Wholesale energy {n}, {n} percent: {n} kWh at the load-weighted real-time price of {place}, {n} per MWh in {month}. Everything else, {n}: the wires and poles that carry power to the home, the high-voltage grid, fixed charges, state programs and credits.",
    "at": "site/app/learn/bill/BillCalc.tsx:167",
-   "new": "The electricity itself, at its wholesale price: USD {26.91}. The other USD {202.72} pays for the wires and poles, the high-voltage grid, fixed charges, state programs, and what the utility pays for power above that price.",
-   "why": "The last item is missing today: a utility pays more for its power than the wholesale price."
+   "new": "At its wholesale price the electricity would cost USD {26.91}. The bill charges USD {69.45} for it, under Generation: what {PG&E} pays to make or buy it. The rest is for wires, the high-voltage grid, state programs and wildfire charges.",
+   "why": "What the bill itself charges for the electricity, which all three asked for. The sum is the bill's own line."
+  },
+  {
+   "when": "the same, for a bill from Texas",
+   "today": "",
+   "at": "",
+   "new": "At its wholesale price the electricity would cost USD {23.70}. Your plan charges USD {54.42} for it. The rest is for the wires, the high-voltage grid and the meter.",
+   "why": "In Texas a seller you choose charges for the energy, so there is no line called Generation."
+  },
+  {
+   "when": "the same, for the bill from San Diego",
+   "today": "",
+   "at": "",
+   "new": "At its wholesale price the electricity would cost USD {23.11}. San Diego's price list gives one price for the electricity, the wires and the programs together, so we cannot say what it charges for the electricity alone.",
+   "why": "Its price list has one total rate (site/data/bill_rules.json)."
   },
   {
    "when": "always, under the bill",
@@ -292,15 +332,15 @@
    "when": "Southern California in summer is chosen",
    "today": "Not billed in summer: SCE's summer has no super off-peak hours (8 a.m. to 4 p.m. is off-peak then), so this share moves nothing until the season is winter.",
    "at": "site/app/learn/bill/BillCalc.tsx:98",
-   "new": "In summer this utility has no cheapest hours, so this number changes nothing until you choose winter.",
-   "why": "The same, shorter."
+   "new": "In summer Edison charges the same from {8} a.m. to {4} p.m. as at night, so this number changes nothing until you choose winter.",
+   "why": "Some hours are always the cheapest; what goes is the extra-cheap block."
   },
   {
    "when": "a bill from Texas is chosen",
    "today": "Your plan's energy charge, USD per kWh (default {n}, an assumption). Default: {derivation}.",
    "at": "site/app/learn/bill/BillCalc.tsx:124",
-   "new": "In most of Texas you choose who sells you power, so the price is yours to type. We start from the one that makes the bill equal the Texas average of {July 2026}.",
-   "why": "Why there is a box here and none for California."
+   "new": "In most of Texas you choose who sells you power, so the price is yours to type. We start from {9.07} cents, which brings this bill to {15.88} cents a kilowatt-hour, what Texas homes paid on average in {July 2026}.",
+   "why": "The average of what, asked all three."
   }
  ],
  "uses": [
@@ -334,9 +374,13 @@
   "why": "Everyone gets this bill and few can say what it pays for. Today the page begins with the codes of five price lists."
  },
  "doubts": [
+  "Three readers say that most homes in San Francisco buy their power from the city's own program, not from PG&E. No file of ours has that, nor the program's price; the new words say that these homes buy from the utility.",
   "A visitor from any other state finds no bill near his own. The names of the five say so at once.",
   "Each home uses 600 kilowatt-hours a month. The average home used 503 in California and 1,096 in Texas in 2024, by EIA's figures.",
   "The share of 11.7 percent is that of September 2026, from a note of 17 November; the page itself works it out again from a newer month.",
-  "In Southern California the utility's own name is Southern California Edison; people there say Edison."
+  "In Southern California the utility's own name is Southern California Edison; people there say Edison.",
+  "The first step compares USD 95.28 in Houston with USD 229.63 in San Francisco for 600 kilowatt-hours. Houston's energy price is our starting guess, set so that its bill equals EIA's Texas average of July 2026; the message under the opening line says so.",
+  "What the bill charges for the electricity itself (Generation, USD 69.45, 30 percent) would be a second figure worth a place on each card beside the wholesale one. All three readers asked for it.",
+  "One reader looks for the utility's profit: no price list shows it as a line of its own."
  ]
 }

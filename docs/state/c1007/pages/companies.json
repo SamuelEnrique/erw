@@ -222,8 +222,8 @@
    "kind": "note",
    "today": "Footprint MW is the sum of what a company operates, owns, plans and has in the queue. A generator it both owns and operates counts once.",
    "at": "site/app/companies/page.tsx:141",
-   "new": "Total adds these three and part-owned plants; a Texas project can count twice.",
-   "why": "All three objected to the sum. It does count twice: of 40 companies with megawatts planned and waiting, 29 have the same number in both, such as Gransolar Texas Four, 380 and 380, total 760."
+   "new": "Total adds all three columns, plus part-owned plants; Texas projects can count twice.",
+   "why": "All three objected to the sum. Of 40 companies with megawatts both planned and waiting in Texas, 29 have the two within five percent of each other, such as Gransolar Texas Four: 380 and 380, total 760. Compared by megawatts, not project by project."
   },
   {
    "where": "the table",
@@ -294,8 +294,8 @@
    "kind": "hover",
    "today": "EIA utility id {number}",
    "at": "site/lib/companydb.ts:175",
-   "new": "EIA's own number for this company",
-   "why": "Plainer."
+   "new": "EIA's own ID for this company",
+   "why": "'Number' read as a figure."
   },
   {
    "where": "under the table",
@@ -502,7 +502,7 @@
  },
  "doubts": [
   "The license record marks the company tables 'license needed' as a whole, because deals, datacenters and policy news feed them. The file this page reads has only the public rows, and the figure of the line is EIA's own. If the page must wait for the license, so must the line.",
-  "All three readers would drop the total and rank by what is in service. It adds plants that stand to plans that may never be built, a Texas project can be in it twice (29 companies), and a row does not add up to it, because the plants a company owns part of have no column: Florida Power & Light runs 40,818 and plans 969, and the total says 42,015. A decision and code; the first name stays the same.",
+  "All three readers would drop the total and rank by what is in service. It adds plants that stand to plans that may never be built; a Texas project seems to be in it twice at 29 companies, whose planned and waiting megawatts match within five percent; and a row does not add up to it, because the plants a company owns part of have no column: Florida Power & Light runs 40,818 and plans 969, and the total says 42,015. A decision and code; the first name stays the same.",
   "One owner stands behind many rows: the twelve that carry the name Duke add up to 60,860 MW, more than the largest single company. A reader would see each owner's companies added up: EIA's list names no parent, and the file knows one for 18 companies only.",
   "On a phone every MW column, the one that ranks the list included, is off the screen.",
   "The file was built on 30 November from October's list of plants in service and September's planned one (row C1003-163: 61 generators, 5,907 MW, stand in both); the storage pages and the map have November's.",

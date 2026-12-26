@@ -7,7 +7,7 @@ A visitor asks: How close did my grid come to running short of power?
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 32.1 | **Title** | Grid conditions | What strained US power grids, day by day | |
-| 32.2 | **Under the title** | Is the grid tight, and is it congested: demand against the day-ahead forecast, the megawatts out of service, the constraints binding, the scarcity adder and the alerts and notices the operators list, each a strip on one time axis. | On 6 September 2022 the grid that serves most of California averaged 51,104 MW over its busiest hour, the most of any hour since July 2018. | |
+| 32.2 | **Under the title** | Is the grid tight, and is it congested: demand against the day-ahead forecast, the megawatts out of service, the constraints binding, the scarcity adder and the alerts and notices the operators list, each a strip on one time axis. | On 6 September 2022, in a heat wave, California's demand averaged 51,104 MW over its busiest hour, the most since July 2018, and the grid operator declared its highest emergency without ordering blackouts. | |
 | 32.3 | **Try first** | (nothing) | Under Heat wave, freeze or other event, pick California's heat wave of September 2022 to see each of its days hour by hour. | |
 | 32.4 | the browser's tab | Grid conditions | Grid conditions: what strained US power grids | |
 | 32.5 | above the charts | Operator | Grid | |
@@ -63,7 +63,7 @@ A visitor asks: How close did my grid come to running short of power?
 **Defined on this page, on pointing at the word:**
 
 - demand: the power the grid has to supply, averaged over each hour
-- grid: here, the area one grid operator runs, such as Texas or California
+- grid: here, the area one grid operator runs, such as most of Texas
 - grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - out of service: power plant capacity that cannot be used; in California, plants cut back as well
@@ -101,6 +101,6 @@ A visitor asks: How close did my grid come to running short of power?
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It lets you go back to a bad day, or the last few weeks, on one regional US power system and see what put it under pressure: people using more than expected, plants that were down, or wires that were full.
-- The graduate student, who would click: To look up a date, or a famous freeze or heat wave since 2018, and see why a region's electricity came under pressure then: how much people used, how many plants were down, which lines were full, and what warnings went out.
-- The grid engineer, who would click: To go back to a given day since mid-2018, in one US grid operator's area, and see load against the day-ahead forecast, generation outages, congestion, Texas's reserve adder and the operator's public notices in one place.
+- The venture partner, who would not click: To go back to a hot week or a freeze and see how hard one region's power grid was pushed: power used against what was expected, how much plant was down, which lines were full, and what the public was told.
+- The graduate student, who would click: It lets you go back to a bad day or week for electricity in one part of the country and see how much power people were using, how many plants were down, how full the lines were and what warnings went out.
+- The grid engineer, who would click: A look back at the hard days on a few US grids, mostly heat waves and freezes: how much load there was against what was forecast, how much plant was unavailable, which lines were congested, and what the operator warned about.

@@ -8,13 +8,13 @@ A visitor asks: How much battery power does my state have, and what is being bui
 |---|---|---|---|---|
 | 51.1 | **Title** | Batteries in every authority and state | Large batteries, state by state | |
 | 51.2 | **Under the title** | Every battery of EIA's monthly generator inventory, by the balancing authority and the state EIA gives it: what operates, in power and energy, when it started, and what is planned. Any two side by side; the seven grids are among the authorities, as the storage page counts them. What one earns is on the battery tab. | Texas's large batteries could give more power at any one moment than any other state's in November 2026, 19,855 MW, but a full battery in California runs about twice as many hours. | |
-| 51.3 | **Try first** | (nothing) | Pick your own state under First place and another under Compare with to see their large batteries side by side. | |
+| 51.3 | **Try first** | (nothing) | Pick your own state under Place and another under Compare with to see their large batteries side by side. | |
 | 51.4 | above the title | Battery storage | Storage | |
 | 51.5 | under the title | What is counted | What these figures count | |
 | 51.6 | on that hint | Every battery unit (prime mover BA) of EIA-860M, placed by its own balancing authority and state as EIA prints them | Every battery at a site of one megawatt or more; none in homes. | |
 | 51.7 | under the first sentences | (nothing) | They store power when it is plentiful and sell it when it is scarce. | |
 | 51.8 | under the title | License: public (EIA). EIA-860M edition 2026-11; file built 2026-12-25. | From EIA's monthly list of power plants and batteries, {month}; free to reuse | |
-| 51.9 | above the first table | Place A | First place | |
+| 51.9 | above the first table | Place A | Place | |
 | 51.10 | above the first table | Place B | Compare with | |
 | 51.11 | both menus | Authority: {name} ({code}), {grid} | Balancing authority: ERCOT, for most of Texas | |
 | 51.12 | both menus | No authority named in EIA-860M | Batteries with no balancing authority given | |
@@ -34,7 +34,7 @@ A visitor asks: How much battery power does my state have, and what is being bui
 | 51.26 | the list of balancing authorities | Grid | Its regional power market, if any | |
 | 51.27 | both lists | MWh (where given) | Stored when full, MWh | |
 | 51.28 | both lists | Planned MW | Being built or planned, MW | |
-| 51.29 | every name in the two lists | {rank}. {name} ({code}) | The name; pressing it puts the place under First place | |
+| 51.29 | every name in the two lists | {rank}. {name} ({code}) | The name; pressing it puts the place under Place | |
 | 51.30 | every number | edition 2026-11, as the ERW's tables eia860m_operating_generators and eia860m_planned_generators hold it. | From EIA's monthly list of power plants, batteries included (Form EIA-860M), {month} | |
 | 51.31 | Message: no battery in the place reports how much it stores | not held | not published | |
 | 51.32 | Message: nothing is being built or planned for that year | not held | none | |

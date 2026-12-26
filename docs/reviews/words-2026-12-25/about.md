@@ -65,6 +65,6 @@ A visitor asks: Who makes these figures, and why should I trust them?
 
 **What its last readers took it for:**
 
-- The venture partner, who would not click: It tells a newcomer what this Stanford energy database is, how numbers from outside publishers get cleaned, checked and cleared for showing before they appear on the site, and who is behind it.
-- The graduate student, who would click: It explains how a Stanford group gathers energy numbers from many publishers, tidies them into matching tables and checks them, and who does the work, so that you can decide whether to trust the site.
-- The grid engineer, who would click: It is there to convince me the site's numbers can be trusted: who collects them, how raw files from different operators are cleaned and checked, and what the licenses let them show.
+- The venture partner, who would click: It tells me where a Stanford energy-data site gets its numbers, how it cleans them up so they can be compared, and what it is not allowed to show, so that I trust the rest of the site.
+- The graduate student, who would click: It tells a newcomer where this site's energy numbers come from, how they are cleaned up and checked, and what the site is not allowed to show, so I can decide whether to trust it and cite it.
+- The grid engineer, who would click: It tells a newcomer where this Stanford energy database gets its numbers, how they are converted to one clock and one set of units and checked, and what its owners are allowed to show.

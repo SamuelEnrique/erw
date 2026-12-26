@@ -7,7 +7,7 @@ A visitor asks: Does the US have more natural gas and oil stored than usual, and
 | No. | Where | Words today | New words | Yes or no |
 |---|---|---|---|---|
 | 17.1 | **Title** | Supply and trade | US natural gas, oil and electricity supply against recent years | |
-| 17.2 | **Under the title** | Tighter or looser than last week, last year and normal for the season | The US emergency oil reserve had 36.2 percent less crude on 11 December 2026 than a year before, and less than at that time of year in any of the five years before. | |
+| 17.2 | **Under the title** | Tighter or looser than last week, last year and normal for the season | The US emergency oil reserve held 263.1 million barrels on 11 December 2026, 36.2 percent less than a year before. | |
 | 17.3 | **Try first** | (nothing) | Press Emergency oil reserve, last row of the second table: a chart sets this year against the five years before. | |
 | 17.4 | beside the title | Method, sources and gaps | How these figures are worked out, and what is missing | |
 | 17.5 | beside the title | built 22 Dec 2026 | Updated {date}; weekly figures to {the newest week's date} | |
@@ -116,7 +116,7 @@ A visitor asks: Does the US have more natural gas and oil stored than usual, and
 | 17.108 | the second half, under its heading | each side's report | both sides' own counts | |
 | 17.109 | the second half, under its heading | Six regions are new to the site | In six regions, utilities and federal agencies run the grid, each its own part | |
 | 17.110 | the second half, under its heading | How a figure here is formed | How these figures are worked out | |
-| 17.111 | the second half, the first menu | Region A | First place | |
+| 17.111 | the second half, the first menu | Region A | Place | |
 | 17.112 | the second half, the second menu | Region B | Second region | |
 | 17.113 | the second half, the second menu, its first choice | None | No other place | |
 | 17.114 | both menus, the choice Central | Central | Central plains | |
@@ -225,7 +225,7 @@ A visitor asks: Does the US have more natural gas and oil stored than usual, and
 - Brent: the North Sea crude oil that most world prices follow
 - Henry Hub: the Louisiana pipeline junction whose gas price the country quotes
 - sold a day ahead: bought and sold at auction the day before, hour by hour
-- grid: here, the area one grid operator runs, such as Texas or California
+- grid: here, the area one grid operator runs, such as most of Texas
 - grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
 - region: one of the thirteen areas EIA splits the Lower 48 into
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators
@@ -244,6 +244,7 @@ A visitor asks: Does the US have more natural gas and oil stored than usual, and
 
 **Where the figure comes from:**
 
+- 263.1, 11 December 2026, from `site/data/supply.json`. The page's own row Strategic Petroleum Reserve: 263.108 million barrels in the week that ended on 11 December 2026 (EIA, Weekly Petroleum Status Report).
 - 36.2, 11 December 2026, from `site/data/supply.json`. The page's own row Strategic Petroleum Reserve, column On last year, printed there as -36.2%: 263.108 million barrels in the week that ended on 11 December 2026 against 412.171 a year before (EIA, Weekly Petroleum Status Report). The minus sign is said in words, 'less'. 'Less than in any of the five years before' is the same row: its five-year low for that week is 352.54 million barrels. The reserve's 263.108 and its date are answer r11 of docs/benchmark/keys.json, read twice. The page's second figure, gas in storage, left the line: the numbers review finds its comparison wrong (C1003-100).
 
 **To know:**
@@ -265,6 +266,6 @@ A visitor asks: Does the US have more natural gas and oil stored than usual, and
 
 **What its last readers took it for:**
 
-- The venture partner, who would click: It tells me whether the US has more or less oil and gas put away than it usually does at this time of year and then, a long way down, which parts of the country lean on their neighbors for power.
-- The graduate student, who would click: It is a weekly check on whether the United States has more or less natural gas, oil and fuel on hand than it usually has at this time of year, with a second part on which regions send electricity to which.
-- The grid engineer, who would click: To show whether the US holds more or less gas and oil than it usually does at this time of year, from the government's weekly and monthly reports, and then, lower on the same page, how much power each part of the country takes from its neighbors and what it generates with.
+- The venture partner, who would not click: It is a reference board that tells you whether America's oil, gas and power numbers are normal for the season or out of line, and lower down it shows which parts of the country ship electricity to which.
+- The graduate student, who would click: To let anyone check how much gas, oil, fuel and electricity the US has stored, makes and trades right now, and whether that is a lot or a little next to the last five years.
+- The grid engineer, who would click: It tracks US oil and gas stocks, output and trade from the federal reports, showing how far each is from its five-year average, and adds a separate part on power flows between regions and each region's generation mix.

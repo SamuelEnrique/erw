@@ -140,6 +140,6 @@ A visitor asks: How much electricity is Texas using, what makes it, and what doe
 
 **What its last readers took it for:**
 
-- The venture partner, who would not click: It is a public dashboard of the Texas power market: how much electricity the state is using, what it sells for wholesale, what makes it, and who is waiting to plug in, datacenters included.
-- The graduate student, who would click: It shows how much electricity Texas uses from one hour to the next, and below that what the power sells for, what it is made from, and which new plants and datacenters want to plug in.
-- The grid engineer, who would click: A public status sheet for the main Texas grid, written for people outside the trade: load by the hour, wholesale prices, what generated the power, who is waiting to connect, and the news about it.
+- The venture partner, who would click: To show how much power Texas is using, what it costs before it reaches a utility, what it is made from, and who is lining up to plug in.
+- The graduate student, who would click: It shows how the main power grid in Texas is doing: how much electricity gets used through the day, what it sells for before it reaches anyone's bill, what it is made from, and which power plants and datacenters want to be hooked up.
+- The grid engineer, who would click: It gathers the public figures for the ERCOT system in one place for people who never open ERCOT's own reports: hourly load against last week, hub prices, generation mix, the interconnection queue and a tally of datacenters.
