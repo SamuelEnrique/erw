@@ -578,6 +578,21 @@ class TheStep(unittest.TestCase):
         self.assertTrue(self.r.stores([]))
         self.assertEqual(self.asked, [])
 
+    def test_tables_that_are_not_in_the_live_set_need_no_load(self):
+        """On 26 December 2026 Belgium's table was taken alone: load.py found none of the live set in it and left 1, which would
+        have failed the step on every night that brought no live table."""
+        for word, passes in ((rd.NOT_LIVE, True), (rd.NOT_LIVE + "\nFAILED: the database did not answer", False), ("FAILED: coverage.csv is older", False)):
+            def run(cmd, word=word, **k):
+                load = "load.py" in cmd[1]
+                k["stdout"].write(f"--only ['^(t)$']: {word}\n" if load else "done\n")
+                return types.SimpleNamespace(returncode=int(load))
+            self.r.run = run
+            self.assertEqual(self.r.stores(["t"]), passes, word)
+            self.assertEqual(self.r.waiting(), set() if passes else {"t"}, word)
+            self.r.waiting(set())
+        with open(os.path.join(ROOT, "warehouse", "supabase", "load.py"), encoding="utf-8") as f:
+            self.assertIn(rd.NOT_LIVE, f.read(), "the loader's own words: change both")
+
     def test_no_table_is_taken_without_the_data_lock(self):
         verdicts, _ = rd.pull_all(self.r, ["eia_steo"], self.conf, {"t": "period"}, {"x:y"}, 5)
         self.lock.require.side_effect = RuntimeError("the data lock is held by another run")
