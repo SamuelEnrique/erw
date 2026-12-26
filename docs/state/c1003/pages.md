@@ -126,4 +126,10 @@ Proposed (`docs/reviews/review-2026-12-22-findings.md`): 1 to 16
 | `Proposed finding 6: Germany and coal` | right | none | Not on the site. On proposed findings 1 to 8, 147 of 149 figures and chart points agree; the other two moved with the November inventory | Germany's grid agency, 24 figures, and EIA (equal) |
 | `Proposed finding 7: gas power in 2002` | right with a named mend | C1003-252 | Not on the site. On proposed findings 1 to 8, 147 of 149 figures and chart points agree; the other two moved with the November inventory | EIA's November inventory (equal) |
 | `Proposed finding 8: Microsoft and Denmark` | right with a named mend | C1003-253 | Not on the site. On proposed findings 1 to 8, 147 of 149 figures and chart points agree; the other two moved with the November inventory | EIA (countries revised); Microsoft's report, from the copy saved on 19 November |
+| `/research, its charts and weeks` | right with a named mend | C1003-254, C1003-255, C1003-256, C1003-257 | 31 charts of the day (1,896 points), 7 of the week, about 330 figures of the gas export report and all 117 rows of `/data`; three files over 420 MB were not counted | EIA: gas exports, oil and gas prices (equal); the two diesel series (apart from the label) |
+| `/digest` | right with a named mend | C1003-258 | The figures of its newest issues, with `/research`; its news items were not worked | With `/research` |
+| `/roundup` | right with a named mend | none | With `/research` | With `/research` |
+| `/data` | right with a named mend | C1003-259 | All 117 rows; no held table shows a row | none asked |
+| `/data/standard` | right | none | Its statements agree with the code. Read by one helper only, who found no fault | none asked |
+| `/thesis/us-lng-export-terminals (internal)` | right with a named mend | C1003-260, C1003-261 | About 330 figures agree; all nine quotations stand word for word. No licensed company data, and a visitor gets no page | EIA's December outlook, the Energy Department's list, two companies' filings (equal) |
 <!-- results end -->

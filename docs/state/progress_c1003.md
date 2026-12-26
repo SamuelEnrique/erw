@@ -5,8 +5,11 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 
 ## If this window stops here (kept current)
 
-- Helpers' reports are on lab-desktop in `runs/c1003/first/` and `runs/c1003/second/` (not in git); what was settled is in `docs/state/c1003/pages.md`.
-  Go on with the first line of "The queue" that has no result there. The pages were read once, 25 December 21:17 UTC, into `runs/c1003/pages/`.
+- **The chain is finished.** Nothing is left in its queue and no helper runs. The review is `docs/reviews/review-2026-12-25-numbers.md`; the rows, C1003-1 to 261, are in this branch's copy of
+  `docs/state/landing_request_window1.md` for window 1. All of it is built by `docs/state/c1003/build.py` from `docs/state/c1003/results.json`: change that file and run it.
+- Helpers' reports are on lab-desktop in `runs/c1003/first/` and `runs/c1003/second/`, and what is held for a license in `runs/c1003/held_page_files.md`. None of these is in git, and `runs/` goes with the worktree: keep
+  the worktree `erw-c1003` until the rows are landed.
+- Left as found: `bt.parquet`, `dem.parquet` and `fe.parquet` (69 MB) in the worktree's root, which no helper called its own.
 
 ## Steps
 
@@ -92,3 +95,5 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 00:19 Proposed findings 9 to 16: two **not as written**, one right, five right with a named mend. Seven rows (C1003-240 to 246).
 - 00:19 Research's charts, the thesis, the digest, the Roundup and `/data`: first read done, with their second helper. No first read is left.
 - 00:22 Proposed findings 1 to 8: one **not as written** (3), one right (6), six right with a named mend. Seven rows (C1003-247 to 253). Findings 3, 5, 7 and 8 belong on that review's list of those to run again.
+- 00:33 Research's charts and weeks, the digest, the Roundup, `/data` and the gas export report: right with a named mend; `/data/standard` right. Eight rows (C1003-254 to 261).
+- 00:33 End. 109 pages, findings and cards, 261 rows. Session numbers used: 45000 to 45031. Nothing landed; the main checkout, the warehouse and the site were read only.

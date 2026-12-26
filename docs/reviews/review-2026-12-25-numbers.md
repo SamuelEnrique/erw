@@ -2,7 +2,7 @@
 
 For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; each mend is a row for window 1.
 
-**103 pages, findings and cards read. Right: 6. Right with a named mend: 73. Do not open: 24.**
+**109 pages, findings and cards read. Right: 7. Right with a named mend: 78. Do not open: 24.**
 
 **The sums are sound and some of what they rest on is not.** Of the many figures worked again, nearly all equal the ERW's own tables. The faults are in what a table holds, how old a page's file is, or what a sentence claims.
 
@@ -29,7 +29,7 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 
 **The one to read first is Generators (`/cost-of-power/seller`),** because you said yes to it on 22 December: a Texas solar plant is shown earning about a fifth too much (C1003-19).
 
-**What this did not check.** Most tool pages were read as they open and their other views from files, not in a browser. The routes a visitor could take to held prices and hidden cards were read in the code and not tried on the live site. ERCOT's site and others that bar programs were not asked, so ERCOT's prices were held against saved copies. No question was sent to `/ask`. No mend here has been built.
+**What this did not check.** Most tool pages were read as they open and their other views from files, not in a browser. The routes a visitor could take to held prices and hidden cards were read in the code and not tried on the live site. ERCOT's site and others that bar programs were not asked, so ERCOT's prices were held against saved copies. No question was sent to `/ask`. No mend here has been built. Not read at all: `/deals`, `/contracts`, `/equities`, `/attention`, `/shoulder`, `/privacy`, `/terms`, `/data/licenses`, the draft reports, and the grid pages of the four grids whose data is held. One page, `/data/standard`, was read by one helper only.
 
 ## One line a page
 
@@ -108,7 +108,7 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 | `Research: U.S. share of the world's oil and liquids` | **Right with a named mend** | Three years have been revised, and "liquids" is not explained (C1003-208) |
 | `/tour` | **Right with a named mend** | The paused digest (C1003-215) |
 | `/` | **Right with a named mend** | "Strongest flag of the day" is the twelfth, and a record is one new plant (C1003-216) |
-| `/ask` | **Right with a named mend** | Two sample questions meet California's demand (C1003-51) and the hybrids of C1003-57 |
+| `/ask` | **Right with a named mend** | Two sample questions meet California's demand (C1003-51) and ERCOT's queue (C1003-57) |
 | `Research: power's CO2 per MWh` | **Right with a named mend** | The CO2 does not end in 2022, and is divided by too many MWh (C1003-219) |
 | `Research: coal consumption by country` | **Right with a named mend** | A year behind EIA on the finding that leads Research (C1003-220) |
 | `Research: the wait from request to operation` | **Right with a named mend** | The report it cites gives another wait (C1003-221) |
@@ -132,12 +132,18 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 | `Proposed finding 5: China's solar in one year` | **Right with a named mend** | A year old, with a number that has no source (C1003-251) |
 | `Proposed finding 7: gas power in 2002` | **Right with a named mend** | A label one too low, a clause missing, and years that move (C1003-252) |
 | `Proposed finding 8: Microsoft and Denmark` | **Right with a named mend** | The bars are from before EIA's revision (C1003-253) |
+| `/research, its charts and weeks` | **Right with a named mend** | Two labels on charts (C1003-254, 255). The findings and cards have their own lines |
+| `/digest` | **Right with a named mend** | A record given with the wrong record before it (C1003-258) |
+| `/roundup` | **Right with a named mend** | Its label on the Lower 48's batteries (C1003-255), and the pause of C1003-215 |
+| `/data` | **Right with a named mend** | The counts of C1003-212 and 213, and tables called whole that are not (C1003-259) |
+| `/thesis/us-lng-export-terminals (internal)` | **Right with a named mend** | Two sentences that hold for part of what they cover (C1003-260) |
 | `Research: U.S. private datacenter construction` | **Right** | Every figure worked again agrees |
 | `Research: sources of U.S. electricity` | **Right** | Every figure worked again agrees |
 | `Research: commercial electricity sales by state` | **Right** | Every figure worked again agrees |
 | `Research card: siting a gigawatt (shut)` | **Right** | Every figure worked again agrees |
 | `Proposed finding 10: more oil from Venezuela than from Saudi Arabia` | **Right** | Run it again after EIA's release of 31 December |
 | `Proposed finding 6: Germany and coal` | **Right** | Every figure worked again agrees |
+| `/data/standard` | **Right** | Every figure worked again agrees |
 
 ## For Samuel to rule
 
@@ -158,12 +164,12 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 12. **Hours that EIA filled later.** Its six-month files now hold four hours that the events leave blank. With them California's effect of 2020 goes from 11.47 to 9.92 percent and New England's of 2025 from 6.75 to 9.69. The pages say that nothing is filled: keep that, or take them?
 13. **Rates of utilities whose terms are strict** (`/learn/bill`). As written: PG&E bars programs that copy for use on a website; Edison's host refuses all robots; San Diego allows personal use and no republication without leave; Oncor and CenterPoint are in the license record as "needs written permission". Your ruling of session 140 calls tariff lines public filings and is on CenterPoint's record only. Does it cover all five? Without a yes, the page should wait.
 14. **San Diego's season** (C1003-189): by the letter of your ruling of 14 October the page would open on summer.
-15. **Battery cards at launch** (C1003-237): `/research` hides them by your ruling of 4 December, and their addresses would open with it on 4 January. Shut for the public too?
+15. **Battery cards at launch** (C1003-237): `/research` hides them by your ruling of 4 December, and their addresses would open with it on 4 January. By the code, the daily chart pictures answer at their addresses already, those on batteries too (C1003-257). Shut for the public too?
 16. **The rig count** (C1003-244): the count is Baker Hughes's, which EIA prints "with permission". Our record calls the table public, and it is in the live set, the Redivis lists and the package. Hold it as ICE's prices are held until its terms are read, or let it stand?
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (71)
+### A main figure or sentence is wrong (74)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -571,6 +577,20 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 - Cause: `site/app/congestion/page.tsx:164-167` leaves the contingency out.
 - Mend: Name the contingency in the sentence.
 
+**C1003-254. Heating oil is called diesel** (`/research, its charts and weeks`)
+
+- It says: New York Harbor ultra-low sulfur diesel: 3.61 dollars a gallon (10 December), 3.25 (23 December)
+- Right: EIA names that series No. 2 heating oil. Diesel was 3.81, down 0.25, then 3.37, down 0.35.
+- Cause: `warehouse/analysis/watch.py:62-63` and `plain_names.json`. Also `/research/2026-W49`, the gallery and both pictures; `/board` is right.
+- Mend: Series `EER_EPD2DXL0_PF4_Y35NY_DPG`; build the names and the gallery again and correct the stored charts.
+
+**C1003-255. "Lower 48 battery discharge" leaves out the largest fleets** (`/research, its charts and weeks`)
+
+- It says: 44,284 MWh a day in the week of 30 November
+- Right: At least about 100,600: California, New York and PJM are not in it (32 percent of the MW), and one grid's charging is taken from another's discharge. It grew as grids began to report, 4 in November 2024 and 23 now.
+- Cause: The label in `watch.py`. Also the Roundups of weeks 41 and 45 and the charts of 17 and 24 December; `/storage` says it rightly.
+- Mend: Name the three and the netting.
+
 **C1003-166. The "latest" certified price for Texas wells is three months old** (`/severance`)
 
 - It says: Gas 1.36 dollars, oil 53.55, for August 2026; a gas well of 60 Mcf a day owes 1,266.03 dollars for later months
@@ -641,6 +661,13 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 - Cause: C1003-141; `eia930_all_emissions` lacks SPP from December 2025 to February 2026 by a rule since mended, and `EventWindow.tsx:113` has no guard.
 - Mend: As C1003-141; write those days again; guard the sentence.
 
+**C1003-258. A record given with the wrong record before it** (`/digest`)
+
+- It says: 12 November: the record until now was 765,381 MWh, in July 2024
+- Right: 1,034,451, in July 2026. August's 1,060,504 is still the highest, by 2.5 percent. The correction shows in the internal view only.
+- Cause: `CORRECTIONS` in `research/page.tsx` is drawn for the newest chart only.
+- Mend: The line in `ISSUE_NOTES` (`site/lib/digest.ts:487`).
+
 **C1003-145. The share of people outside the seven grids is worked from the wrong thing** (`/queues/places`)
 
 - It says: California 0.1 percent, Kentucky 82.1, Missouri 5.1; Oklahoma and Maine not listed
@@ -662,7 +689,7 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (91)
+### A statement is untrue (94)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -1301,7 +1328,28 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (62)
+**C1003-256. A week still shows the double count of SPP's curtailment** (`/research, its charts and weeks`)
+
+- It says: `/research/2026-W49`: 73,543 MWh, down 537,675
+- Right: 67,530, down 415,292.
+- Cause: The stored line was not made again after the mend of 24 December. No published Roundup has it.
+- Mend: Correct the line.
+
+**C1003-259. Seven tables start later here than their row says** (`/data`)
+
+- It says: The smaller tables whole
+- Right: Sales to customers and industry's energy start in September 2024, not 2001; the daily carbon and curtailment tables on 17 September 2026; hourly carbon in October 2025; supply by authority in September 2025.
+- Cause: `live_set.yaml:249-281`; `site/app/data/page.tsx:383`; also `site/lib/chat/tools.ts:117`.
+- Mend: Name them with their first day here.
+
+**C1003-260. Two sentences that hold for part of what they cover** (`/thesis/us-lng-export-terminals (internal)`)
+
+- It says: 1.0 million tonnes a year rests on an expansion applied for; exports run above baseload
+- Right: 4.5 of the 25.25 rests on plants not decided (Texas LNG 2.0, Rio Grande's sixth train 1.5, one expansion 1.0). Exports ran below baseload from 2019 to 2022.
+- Cause: `site/data/thesis/us-lng-export-terminals.json`.
+- Mend: Name the three; name the years.
+
+### A date, a label or a small sum is wrong (63)
 
 **C1003-150. The page sends the browser how many rows the held lists have** (`/map`)
 
@@ -1737,7 +1785,14 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 - Cause: The table was read on 23 October.
 - Mend: Read again and draw 2025.
 
-### True, and unclear (29)
+**C1003-257. A false record, changes one cent off, and pictures that answer now** (`/research, its charts and weeks`)
+
+- It says: 7 October: PJM's batteries added 223.0 MW, the record until now being 110.0; changes such as 0.18
+- Right: May 2026 had 208.9; 0.19. Five charts are off by 0.01, because both values are rounded first. By the code, not tried, every daily picture answers anyone at its address today, those on batteries too; none is of held data.
+- Cause: `watch.py:224`; proofs are copied to `public/digest-charts`, which `site/proxy.ts` does not name.
+- Mend: Take the proofs out; round once; decide with question 15 whether battery pictures stay open.
+
+### True, and unclear (30)
 
 **C1003-5. Texas zones: day-ahead and real-time prices in one table, unmarked** (`/curtailment`)
 
@@ -1941,3 +1996,10 @@ For Samuel. Chain 1003, from 25 December 2026. Internal. Nothing was landed; eac
 - Right: Of 2025; in 2001 Florida was fourth.
 - Cause: `build_queue.py:536`.
 - Mend: Put the clause on 2001 last.
+
+**C1003-261. "Six new projects" of eight** (`/thesis/us-lng-export-terminals (internal)`)
+
+- It says: 1,000 to 1,368 dollars a tonne
+- Right: Right for six; the two left out are its ends, CP2 (1,625 to 1,675) and Sabine Pass (929 to 1,000).
+- Cause: The same file.
+- Mend: Say so.
