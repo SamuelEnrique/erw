@@ -93,12 +93,48 @@ def tag(name):
     return name.replace("EIA930_BALANCE_", "").replace(".csv", "")
 
 
+# Session 30104, row C1003-133: for a file it has not posted EIA answers HTTP 200 with a web page. So a saved copy counts only
+# when it is the CSV, and the file of a half-year that has just begun may be missing for its first days: the files before it
+# are read and the tables go on. After NEW_HALF_DAYS the reader stops and says so, as for any other file.
+# eia930_ba_interchange_hourly.py and eia930_region_fuel_hourly.py use these three.
+NEW_HALF_DAYS = 10
+
+
+def is_csv(content):
+    """Whether bytes begin as a six-month file does: its first column's name, after a byte order mark or a quote."""
+    return content[:64].lstrip(b'\xef\xbb\xbf"').startswith(b"Balancing")
+
+
+def newest_csv(folder, name):
+    """The newest saved copy of a file that is the CSV, or None."""
+    for path in sorted(glob.glob(os.path.join(folder, "*", f"*{name}")), reverse=True):
+        with open(path, "rb") as f:
+            if is_csv(f.read(64)):
+                return path
+    return None
+
+
+def just_begun(name, today=None):
+    """Whether a file is that of a half-year in its first NEW_HALF_DAYS days (UTC)."""
+    today = today or dt.datetime.now(dt.timezone.utc).date()
+    year, first = name[:-len(".csv")].split("_")[-3:-1]
+    return 0 <= (today - dt.date(int(year), 1 if first == "Jan" else 7, 1)).days < NEW_HALF_DAYS
+
+
+def posted(names, saved, log, today=None):
+    """names without the file of a half-year that has just begun and has no saved copy (saved: the caller's saved_copy)."""
+    late = [n for n in names if just_begun(n, today) and not saved(n)]
+    for n in late:
+        log(f"  {n}: EIA has not posted it yet; the files before it are read")
+        print(f"  {n}: not posted yet", flush=True)
+    return [n for n in names if n not in late]
+
+
 def saved_copy(name):
     """(path, retrieved_at, last_modified) of the newest saved copy of a file under warehouse/raw/<connector>/."""
-    found = sorted(glob.glob(os.path.join(RAW_READ, CONNECTOR, "*", f"*{name}")))
-    if not found:
+    path = newest_csv(os.path.join(RAW_READ, CONNECTOR), name)
+    if not path:
         return None
-    path = found[-1]
     man = pd.read_csv(os.path.join(os.path.dirname(path), "manifest.csv"), dtype=str)
     m = man[man["file"] == os.path.basename(path)].iloc[-1]
     return path, ip.utc_iso(pd.Timestamp(m["retrieved_at"])), m.get("last_modified")
@@ -119,7 +155,11 @@ def download(names, run_id, log, skip_saved=False):
                 log(f"  {name}: {type(e).__name__} on try {attempt + 1}")
                 if attempt == 2:
                     raise
-        if r.status_code != 200 or not r.content.lstrip(b'\xef\xbb\xbf"').startswith(b"Balancing"):
+        if r.status_code != 200 or not is_csv(r.content):
+            if just_begun(name):
+                log(f"  {name}: HTTP {r.status_code}, {len(r.content)} bytes, not the CSV: EIA has not posted it yet")
+                print(f"  {name}: not posted yet", flush=True)
+                continue
             raise RuntimeError(f"{url}: HTTP {r.status_code}, {len(r.content)} bytes, not the CSV")
         log(f"downloaded {url}: {len(r.content):,} bytes, Last-Modified {r.headers.get('Last-Modified')}")
         print(f"  {name}: {len(r.content):,} bytes", flush=True)
@@ -245,6 +285,7 @@ def main(argv=None):
         if args.download_only:
             log.close()
             return 0
+        names = posted(names, saved_copy, log)
         paths = {t: os.path.join(ip.OUT_DIR, t + ".csv") for t in TABLES}
         for t, p in paths.items():
             ip._require_lock(p, f"writing {t}")
