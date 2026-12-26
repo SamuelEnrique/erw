@@ -461,6 +461,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - `ercot_node_planned_generation` counts 39 percent more projects a node. The queue did not grow (1,758 rows in October, 1,747 now): since session 7022 its reader calls a signed agreement active, not completed.
 - The freshness gate named 110 tables before the take and names 6 after it: five of Energy-Charts and the Texas production dump. On 25 December 193 were behind; 182 of those are level now.
 - 02:50 Gate 84 started on `68e55892cc` (the take's records, the three mends, the review); its suite passed at 03:01 (15,627 tests, 683 skipped).
+- **Landing 84's first gate (03:13 UTC) found one fault:** `site/data/siting/headroom.json`, which no schedule built, still held August's capacity of each grid while the live set held November's. `siting_page.py --peak-capacity` levels that one key and the night now runs it. The second gate (`d4f4538e28`, 03:21 to 03:48 UTC) passed every step.
 
 ### Session 30103: the 21 written findings whose figures move with the refreshed tables
 
