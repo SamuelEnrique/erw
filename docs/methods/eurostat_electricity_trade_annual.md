@@ -1,4 +1,4 @@
-# Eurostat's annual electricity imports and exports by partner country: 39 European countries and two aggregates, 167 partners, 2010 to 2024 (nrg_ti_eh and nrg_te_eh, electricity)
+# Eurostat's annual electricity imports and exports by partner country: 39 European countries and two aggregates, 167 partners, from 2010 (nrg_ti_eh and nrg_te_eh, electricity)
 
 Energy Research Warehouse (ERW), method note written in session 2429 (chain 115) for a table first written on 24 October 2026 (session 2432 of chain 115, `archive/sessions/SESSION_2432_REPORT.md`). Eurostat's terms, the countries they allow and the shared country lists are described in `docs/methods/eurostat_renewable_capacity_annual.md` (session 2129). The same publisher's monthly electricity balance, whose imports and exports this table's partner totals are checked against, is the table `eurostat_electricity_monthly`; its hard coal and crude oil imports by partner are `docs/methods/eurostat_hard_coal_imports_annual.md` and `docs/methods/eurostat_crude_imports_monthly.md`.
 

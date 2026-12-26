@@ -1,4 +1,4 @@
-# The UK's de-rated plant capacity, 1996 to 2025 (DESNZ's DUKES 5.7)
+# The UK's de-rated plant capacity, from 1996 (DESNZ's DUKES 5.7)
 
 Energy Research Warehouse (ERW), method note written in session 2731 (chain 137) for a table first written on 25 October 2026 (session 2734).
 

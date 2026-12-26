@@ -1,4 +1,4 @@
-# LNG peak-shaving storage a year, 1969 and 1980 to 2024: additions to and withdrawals from LNG storage, the U.S. and the states (EIA, Natural Gas Annual)
+# LNG peak-shaving storage a year, 1969 and from 1980: additions to and withdrawals from LNG storage, the U.S. and the states (EIA, Natural Gas Annual)
 
 Energy Research Warehouse (ERW), method note written in session 2289 (chain 104) for a table first written on 24 October 2026 (session 2292 of chain 104, its report `archive/sessions/SESSION_2292_REPORT.md`).
 

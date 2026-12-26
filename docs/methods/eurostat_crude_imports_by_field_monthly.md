@@ -1,4 +1,4 @@
-# Eurostat's monthly crude oil imports by field of production: the EU as a whole, 818 crude streams and the total, volume, value, price, API gravity and sulphur, January 2016 to September 2026 (nrg_ti_coifpm, EU_V)
+# Eurostat's monthly crude oil imports by field of production: the EU as a whole, 818 crude streams and the total, volume, value, price, API gravity and sulphur, from January 2016 (nrg_ti_coifpm, EU_V)
 
 Energy Research Warehouse (ERW), method note written in session 2429 (chain 115) for a table first written on 24 October 2026 (session 2427 of chain 115, `archive/sessions/SESSION_2427_REPORT.md`, commit `2926e490`). Eurostat's terms, the countries they allow and the shared country lists are described in `docs/methods/eurostat_renewable_capacity_annual.md` (session 2129). The same publisher's crude oil imports by country of origin, whose EU total this table's volumes are checked against, are `docs/methods/eurostat_crude_imports_monthly.md`; its monthly oil balance is `docs/methods/eurostat_oil_monthly.md`. EIA's crude imports and crude stream prices cover the United States only.
 

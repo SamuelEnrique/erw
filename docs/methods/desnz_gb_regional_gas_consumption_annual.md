@@ -1,4 +1,4 @@
-# Great Britain's gas consumption and meters a year by country and region, 2005 to 2024, weather corrected (DESNZ's Subnational gas consumption statistics)
+# Great Britain's gas consumption and meters a year by country and region, from 2005, weather corrected (DESNZ's Subnational gas consumption statistics)
 
 Energy Research Warehouse (ERW), method note written in session 2695 (chain 135) for a table first written on 25 October 2026 (session 2698).
 

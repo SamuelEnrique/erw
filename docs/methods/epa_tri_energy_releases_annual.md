@@ -1,4 +1,4 @@
-# The energy industries' toxic releases by facility, chemical and year, 2015 to 2023 (EPA's Toxics Release Inventory)
+# The energy industries' toxic releases by facility, chemical and year, from 2015 (EPA's Toxics Release Inventory)
 
 Energy Research Warehouse (ERW), method note written in session 2129 (chain 079) for a table first written on 23 October 2026 (session 2121, `archive/sessions/SESSION_2121_REPORT.md`).
 

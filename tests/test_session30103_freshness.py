@@ -15,6 +15,7 @@ import datetime as dt
 import io
 import json
 import os
+import re
 import sys
 import tempfile
 import types
@@ -815,6 +816,29 @@ class TheYearOfSubRegions(unittest.TestCase):
             rc, asked, wrote = self.run_year("--since", "2027-02-10")
         self.assertEqual((rc, asked), (1, []))
         wrote.assert_not_called()
+
+
+
+class ATitleNamesNoEnd(unittest.TestCase):
+    """A table that is asked for again outgrows an end written in its method note's title ("1990 to 2024"): the title says
+    when the series begins."""
+
+    def test_no_title_of_a_refreshed_table_says_when_it_ends(self):
+        month = "(?:January|February|March|April|May|June|July|August|September|October|November|December)"
+        end = re.compile(rf"(?:18|19|20)\d\d to (?:\d{{1,2}} )?(?:{month} (?:or {month} )?)?20\d\d|as of \d{{1,2}} {month}")
+        late, read = [], 0
+        for name, conf in rd.config().items():
+            for stem in [*conf["tables"], conf["connector"]]:
+                path = os.path.join(ROOT, "docs", "methods", stem + ".md")
+                if os.path.exists(path):
+                    read += 1
+                    with open(path, encoding="utf-8") as f:
+                        title = f.readline().strip()
+                    # Italy's says where its hours end and its quarter hours begin
+                    if end.search(title) and "a quarter hour from 2026" not in title:
+                        late.append(f"{stem}: {title}")
+        self.assertGreater(read, 200)
+        self.assertEqual(late, [])
 
 
 if __name__ == "__main__":

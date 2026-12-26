@@ -1,4 +1,4 @@
-# EIA's annual net generation by balancing authority, a year, 2023 to 2025 (EIA, Form EIA-923 annual files, summed by plant)
+# EIA's annual net generation by balancing authority, a year, from 2023 (EIA, Form EIA-923 annual files, summed by plant)
 
 Energy Research Warehouse (ERW), method note written in session 2256 (chain 102) for a table first written on 19 October 2026 (session 323).
 

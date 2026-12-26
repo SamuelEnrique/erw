@@ -1,4 +1,4 @@
-# Eurostat's annual hard coal imports by country of origin: 39 European countries and two aggregates, 167 partners, 2010 to 2024 (nrg_ti_sff, hard coal)
+# Eurostat's annual hard coal imports by country of origin: 39 European countries and two aggregates, 167 partners, from 2010 (nrg_ti_sff, hard coal)
 
 Energy Research Warehouse (ERW), method note written in session 2429 (chain 115) for a table first written on 24 October 2026 (session 2426 of chain 115, `archive/sessions/SESSION_2426_REPORT.md`, commit `4602544b`). Eurostat's terms, the countries they allow and the shared country lists are described in `docs/methods/eurostat_renewable_capacity_annual.md` (session 2129). The same publisher's monthly solid fuels balance, whose hard coal imports this table's partner totals are checked against, is `docs/methods/eurostat_solid_fuels_monthly.md`; its crude oil imports by partner are `docs/methods/eurostat_crude_imports_monthly.md`. EIA's coal tables cover the United States only.
 
