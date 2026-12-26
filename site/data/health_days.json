@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-12-25T18:20Z",
+ "written": "2026-12-26T18:27Z",
  "green_days": 0,
- "counted_to": "2026-12-24",
+ "counted_to": "2026-12-25",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -7966,6 +7966,86 @@
    "stale": [
     {
      "at": "2026-12-24T15:45",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    }
+   ]
+  },
+  "2026-12-25": {
+   "rows": 792,
+   "failed": 1,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 475,
+     "skipped": 5,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "daily prices": {
+     "ok": 21,
+     "skipped": 10,
+     "retried": 0,
+     "failed": 1,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 19,
+     "skipped": 8,
+     "retried": 0,
+     "failed": 0,
+     "runs": 27
+    },
+    "latest prices": {
+     "ok": 97,
+     "skipped": 3,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 152,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 0,
+     "runs": 153
+    },
+    "local:lab-desktop": {
+     "ok": 14,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 14
+    },
+    "local:portable-laptop": {
+     "ok": 1,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    },
+    "local:samueloldlaptop": {
+     "ok": 3,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 3
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-25T17:43",
+     "workflow": "daily prices",
+     "step": "redivis_upload",
+     "reason": "WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=None, read=False, redirect=None, status=None)) after connection broken by 'MustDowngradeError('Could not complete the HttpVersion.h3 han"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-25T16:01",
      "workflow": "daily prices",
      "step": "ercot_as_prices",
      "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
