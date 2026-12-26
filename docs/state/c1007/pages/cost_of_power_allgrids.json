@@ -1144,6 +1144,10 @@
   {
    "term": "not shown without its publisher's permission",
    "means": "its publisher must agree in writing before we show it, and has not yet"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
   }
  ],
  "messages": [

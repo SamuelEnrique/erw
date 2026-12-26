@@ -69,7 +69,7 @@ A visitor asks: Is my part of the country using more electricity than it did?
 - margin of error: the method's largest miss on years kept from it in a test
 - what the weather explains: the change to expect from a year's weather alone, judged by the earlier years
 - busiest hour: the year's hour of highest demand; the trade calls it peak demand
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 
 **Where the figure comes from:**
 

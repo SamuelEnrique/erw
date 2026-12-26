@@ -110,7 +110,7 @@ A visitor asks: What power plants stand near me, and what is planned or being bu
 - capacity: the most power a plant or battery can deliver at any one moment
 - planned: reported to the federal government by its developer; some are never built
 - interconnection queue: projects that asked to connect and still wait, neither running nor dropped out
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle

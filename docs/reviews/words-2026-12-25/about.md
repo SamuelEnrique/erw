@@ -10,8 +10,8 @@ A visitor asks: Who makes these figures, and why should I trust them?
 | 82.2 | **Under the title** | The Energy Research Warehouse is a new live, harmonized reservoir of energy data built at Stanford's GSE, Doerr, and Engineering schools. | (no change) | |
 | 82.3 | **Try first** | (nothing) | Under One format for every source, see how three grid operators each publish their own prices, then the same prices in one table. | |
 | 82.4 | the first section | The data architecture | How the data is put together | |
-| 82.5 | the three counts | Rows in the warehouse | Rows of data we hold, open or not | |
-| 82.6 | the three counts | Tables | Tables we hold | |
+| 82.5 | the three counts | Rows in the warehouse | Rows of data we have, open or not | |
+| 82.6 | the three counts | Tables | Tables we have | |
 | 82.7 | the three counts | Public | Of these, free to publish | |
 | 82.8 | the first section | One shape | One format for every source | |
 | 82.9 | under that heading, the first table | Before | As they publish it | |
@@ -32,7 +32,7 @@ A visitor asks: Who makes these figures, and why should I trust them?
 | 82.24 | Message: the count of our data did not load | no data for the live catalogue: {reason} | The count of our data did not load: our database did not answer. Please open the page again in a few minutes. | |
 | 82.25 | Message: always, under the counts of our data | The site's tools read {n} tables with public rows, {n} rows, from {n} publishers and {n} source reports. | The figures on this site come from {reports} reports by {publishers} publishers. | |
 | 82.26 | Message: always, under the counts | Counted from the site's catalogue; last updated {date}. | Counted on {date}. | |
-| 82.27 | Message: the reader points at the i beside the counts | A table is counted when some of its rows may be republished; rows a publisher has not cleared are held, and a table whose every row is held is not counted. Rows counts every row of those tables, held rows and rows older than the site shows included. | We hold more than we may show. The first two counts take in everything; the last is what publishers allow us to publish, older figures included. ERW's own work, news outlets and grids we may not show are not counted among the publishers. | |
+| 82.27 | Message: the reader points at the i beside the counts | A table is counted when some of its rows may be republished; rows a publisher has not cleared are held, and a table whose every row is held is not counted. Rows counts every row of those tables, held rows and rows older than the site shows included. | We have more than we may show. The first two counts take in everything; the last is what publishers allow us to publish, older figures included. ERW's own work, news outlets and grids we may not show are not counted among the publishers. | |
 | 82.28 | Message: always, over the two tables of prices | The real-time price at a trading hub, as three grids publish it and as one table holds it. | Each grid operator publishes a price of power every five or fifteen minutes, under its own column names, clock and codes. Below are rows from Texas, California and the central plains, then the same prices in one table, averaged over each quarter hour. | |
 | 82.29 | Message: always, over the map of tools and tables | Two tools name the tables they read, shown here. Ask queries the public tables a question needs, each Research finding names its own table, and Thesis Builder charts EIA series from the warehouse. | The drawing shows {the pages drawn}. Ask, which answers questions, picks the tables each question needs; every article under Research names the table its figures come from. | |
 | 82.30 | Message: the map of tools and tables did not load | no data for the lineage map: {reason} | The map of tools and tables did not load: our database did not answer. Please open the page again in a few minutes. | |
@@ -48,7 +48,7 @@ A visitor asks: Who makes these figures, and why should I trust them?
 - GSE: Stanford's Graduate School of Education
 - Doerr: the Stanford Doerr School of Sustainability
 - harmonized: put into the same units, clock and names, so that figures can be compared
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - real-time price: the price set every few minutes as the power is used
 - UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 - live: updated every day, and the newest power prices every fifteen minutes

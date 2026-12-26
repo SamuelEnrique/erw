@@ -63,7 +63,7 @@
    "kind": "label",
    "today": "Rows in the warehouse",
    "at": "site/components/look/WarehouseCounts.tsx:32",
-   "new": "Rows of data we hold, open or not",
+   "new": "Rows of data we have, open or not",
    "why": "The count takes in rows no visitor may see; all three readers asked to have it said beside the number."
   },
   {
@@ -71,7 +71,7 @@
    "kind": "label",
    "today": "Tables",
    "at": "site/components/look/WarehouseCounts.tsx:36",
-   "new": "Tables we hold",
+   "new": "Tables we have",
    "why": "As the count before it."
   },
   {
@@ -298,7 +298,7 @@
    "when": "the reader points at the i beside the counts",
    "today": "A table is counted when some of its rows may be republished; rows a publisher has not cleared are held, and a table whose every row is held is not counted. Rows counts every row of those tables, held rows and rows older than the site shows included.",
    "at": "site/app/about/page.tsx:82",
-   "new": "We hold more than we may show. The first two counts take in everything; the last is what publishers allow us to publish, older figures included. ERW's own work, news outlets and grids we may not show are not counted among the publishers.",
+   "new": "We have more than we may show. The first two counts take in everything; the last is what publishers allow us to publish, older figures included. ERW's own work, news outlets and grids we may not show are not counted among the publishers.",
    "why": "A gross number was shown as if it were net, said an investor."
   },
   {

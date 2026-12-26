@@ -60,10 +60,11 @@ A visitor asks: Where no regional grid operator runs the system, what became of 
 - developer: a company that finds sites, builds on them, and often sells them on
 - Berkeley Lab: Lawrence Berkeley National Laboratory, a federal research laboratory in California
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - request: an application to connect a plant or battery; one plant may have several
 - still waiting (active): on the list, neither running, dropped out nor on hold
 - not known: Berkeley Lab's record does not say what became of the request
+- EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 
 **Where the figure comes from:**
 

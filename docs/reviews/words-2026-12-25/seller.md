@@ -142,7 +142,7 @@ A visitor asks: What could a solar farm, a wind farm or a gas plant earn selling
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - kilowatt (kW): one thousand watts of power; a US home uses 1.2 on average
 - perfect foresight: as if every price had been known in advance
-- battery hours: how many hours a full battery lasts at full power
+- battery hours: how many hours a full battery can run at full power
 - day-ahead price: the price an auction sets the day before for each hour's power
 - real-time price: the price set every few minutes as the power is used
 - reserves: standby power, and fine adjustments, that a grid operator pays for
@@ -159,6 +159,10 @@ A visitor asks: What could a solar farm, a wind farm or a gas plant earn selling
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
+- MISO: Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana
+- PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
+- NYISO: New York Independent System Operator, the grid operator for New York State
+- ISO-NE: ISO New England, the grid operator for the six New England states
 
 **Where the figure comes from:**
 

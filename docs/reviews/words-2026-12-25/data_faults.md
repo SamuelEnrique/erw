@@ -107,7 +107,7 @@ A visitor asks: Can I trust the published figures, and what is wrong with them?
 
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - Form EIA-930: the federal report of each hour's demand, generation, imports and exports, grid by grid
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - demand: the power the grid has to supply, averaged over each hour
 - generation: the electricity that power plants, wind farms and solar farms make
 - Lower 48: the United States without Alaska and Hawaii
@@ -120,7 +120,7 @@ A visitor asks: Can I trust the published figures, and what is wrong with them?
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
 - NYISO: New York Independent System Operator, the grid operator for New York State
 - ISO-NE: ISO New England, the grid operator for the six New England states
-- FERC: Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power
+- FERC: Federal Energy Regulatory Commission: oversees interstate gas pipelines and wholesale power, except ERCOT's
 
 **Where the figure comes from:**
 

@@ -71,7 +71,7 @@ A visitor asks: Where is electricity use growing fastest in the United States?
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - NYISO: New York Independent System Operator, the grid operator for New York State
 - rest of the country: everywhere outside the seven grids that run a market, such as Florida or Arizona
 - hours counted: hours of the year with a sound figure; the average is made from them

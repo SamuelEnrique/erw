@@ -43,7 +43,7 @@ A visitor asks: Which company names are the large US batteries listed under, and
 - large battery: a battery at a site of one megawatt or more, not one at home
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
-- battery hours: how many hours a full battery lasts at full power
+- battery hours: how many hours a full battery can run at full power
 - battery unit: one entry on EIA's list, from a single container to a whole site
 - being built or planned: on EIA's list and not yet in service; some are never built
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
@@ -56,7 +56,7 @@ A visitor asks: Which company names are the large US batteries listed under, and
 - NYISO: New York Independent System Operator, the grid operator for New York State
 - ISO-NE: ISO New England, the grid operator for the six New England states
 - parent company: a company that owns other companies; one parent may have many names here
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - the rest of the country: everywhere outside the seven grids that run a market, such as Florida or Arizona
 - full power (nameplate): the most its maker says a battery can deliver at any one moment
 

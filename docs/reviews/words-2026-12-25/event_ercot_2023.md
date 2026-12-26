@@ -29,7 +29,7 @@ A visitor asks: What happened to the power in Texas in the heat of August and Se
 - demand: the power the grid has to supply, averaged over each hour
 - earlier years: the matching days of the two years before, Sunday against Sunday, averaged
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - EEA: Energy Emergency Alert, the grid operators' own name for these emergencies

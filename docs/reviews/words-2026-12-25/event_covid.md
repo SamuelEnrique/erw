@@ -37,7 +37,7 @@ A visitor asks: How much less electricity did the country use in the first sprin
 - day-ahead price: the price an auction sets the day before for each hour's power
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - region: one of the thirteen areas EIA splits the Lower 48 into
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - CAISO: California Independent System Operator, the grid operator for most of California
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle

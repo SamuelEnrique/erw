@@ -146,7 +146,7 @@ A visitor asks: How much could a grid battery earn, and does that pay for buildi
 **Defined on this page, on pointing at the word:**
 
 - perfect foresight: as if every price had been known in advance
-- battery hours: how many hours a full battery lasts at full power
+- battery hours: how many hours a full battery can run at full power
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - kilowatt (kW): one thousand watts of power; a US home uses 1.2 on average
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks

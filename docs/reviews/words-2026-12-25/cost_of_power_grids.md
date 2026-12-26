@@ -70,7 +70,7 @@ A visitor asks: On which grid, and at which hour, is wholesale electricity cheap
 - day-ahead price: the price an auction sets the day before for each hour's power
 - steady user: one that uses the same amount of electricity in every hour, day and night
 - grid: here, the area one grid operator runs, such as most of Texas
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
@@ -80,6 +80,9 @@ A visitor asks: On which grid, and at which hour, is wholesale electricity cheap
 - carbon intensity: the CO2 released for each megawatt-hour made
 - we have no figure: nobody has published one that we have found, or we have not collected it
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
+- MISO: Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana
+- PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
+- EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 
 **Where the figure comes from:**
 

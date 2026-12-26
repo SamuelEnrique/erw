@@ -607,7 +607,7 @@
    "when": "always, one line in place of the empty prices of the strip",
    "today": "license needed",
    "at": "site/components/NoData.tsx:10",
-   "new": "New York, New England, and the Mid-Atlantic to Illinois (PJM): showing their prices needs the publisher's permission. Midwest to Louisiana (MISO): not shown while we review MISO's terms. We hold no prices for the Southeast and most of the West.",
+   "new": "New York, New England, and the Mid-Atlantic to Illinois (PJM): not shown without their publishers' permission. Midwest to Louisiana (MISO): not shown while we review MISO's terms. We have no prices for the Southeast and most of the West.",
    "why": "Half the strip read 'license needed' and looked broken. One line says it once, and it is complete: all three readers of the shorter one saw that the Mid-Atlantic was missing from it."
   },
   {

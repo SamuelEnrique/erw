@@ -28,7 +28,7 @@ A visitor asks: What happened to the power in California in the heat wave of Sep
 - demand: the power the grid has to supply, averaged over each hour
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - earlier years: the matching days of the two years before, Sunday against Sunday, averaged
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - CAISO: California Independent System Operator, the grid operator for most of California
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - region: one of the thirteen areas EIA splits the Lower 48 into

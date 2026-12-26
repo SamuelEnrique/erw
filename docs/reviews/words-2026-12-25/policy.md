@@ -78,18 +78,19 @@ A visitor asks: Which energy rules and laws are coming, and can I still have a s
 - comment: a letter anyone may send an agency before it decides
 - proposed rule: a rule an agency has drafted and must ask the public about
 - case: one matter before an agency, under one file number, with all its documents
-- FERC: Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power
+- FERC: Federal Energy Regulatory Commission: oversees interstate gas pipelines and wholesale power, except ERCOT's
 - NRC: Nuclear Regulatory Commission, which licenses the nation's nuclear plants
 - EPA: Environmental Protection Agency, which sets the limits on pollution
 - DOE: Department of Energy, which sets energy policy and licenses exports of power and gas
 - BLM: Bureau of Land Management, which leases federal land for oil, gas and solar
 - CPUC: California Public Utilities Commission, which sets what the state's private utilities may charge
 - large users: datacenters, factories and others whose demand is as big as a town's
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - importance: how much a document may change the energy business, as an AI model judges
 - AI model: a computer program trained to read and write text
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - Dth/d: dekatherms a day: how much gas a pipeline can carry, measured by heat
+- MISO: Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana
 
 **Where the figure comes from:**
 

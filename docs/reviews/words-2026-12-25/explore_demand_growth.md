@@ -58,11 +58,11 @@ A visitor asks: At what time of day is electricity use growing most?
 - grid: here, the area one grid operator runs, such as most of Texas
 - Lower 48: the United States without Alaska and Hawaii
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
-- charging: taking in energy to store it, from the grid or a plant beside it
+- charging: taking in electricity to store it, from the grid or a plant beside it
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - we have no figure: nobody has published one that we have found, or we have not collected it
 - hours counted: hours of the year with a sound figure; the average is made from them
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 
 **Where the figure comes from:**
 

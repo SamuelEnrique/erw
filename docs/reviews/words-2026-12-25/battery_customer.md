@@ -72,7 +72,7 @@ A visitor asks: How much would a battery take off my business's power bill?
 - demand: the power the grid has to supply, averaged over each hour
 - kilowatt (kW): one thousand watts of power; a US home uses 1.2 on average
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour
-- battery hours: how many hours a full battery lasts at full power
+- battery hours: how many hours a full battery can run at full power
 - round-trip efficiency: the share of the electricity used to charge a battery that it gives back
 - peak hours on a bill: the hours when your utility charges its higher price
 - utility: a company or agency that sells power or runs the wires in one area

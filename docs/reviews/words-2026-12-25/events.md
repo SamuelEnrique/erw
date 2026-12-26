@@ -48,12 +48,13 @@ A visitor asks: What did the big storms and heat waves do to power prices and de
 - demand: the power the grid has to supply, averaged over each hour
 - ordered blackouts: customers cut off on purpose to keep the whole grid from failing
 - region: one of the thirteen areas EIA splits the Lower 48 into
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - Lower 48: the United States without Alaska and Hawaii
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
 - Flex Alert: a call from California's grid operator to use less power for some hours
+- CAISO: California Independent System Operator, the grid operator for most of California
 
 **Where the figure comes from:**
 

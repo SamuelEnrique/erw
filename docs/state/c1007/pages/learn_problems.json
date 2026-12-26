@@ -24,24 +24,24 @@
  "line": {
   "today": "Questions for an undergraduate class, answered from the warehouse's own tables. Each question names its tables, and each answer opens to a worked solution with the actual numbers and a line on why it matters.",
   "at": "site/app/learn/problems/page.tsx:21",
-  "new": "In October 2026 the real-time wholesale price of power in Texas averaged USD 40.81 a megawatt-hour higher at seven in the evening than at eleven in the morning. Students work out such figures themselves.",
-  "template": "In {month} the real-time wholesale price of power in Texas averaged USD {gap} a megawatt-hour higher at {most_expensive_hour} than at {cheapest_hour}. Students work out such figures themselves.",
+  "new": "In October 2026 the real-time wholesale price of power in Texas averaged USD 62.40 a megawatt-hour between seven and eight in the evening, almost three times what it was between eleven and noon.",
+  "template": "In {month} the real-time wholesale price of power in Texas averaged USD {price} a megawatt-hour between {most_expensive_hour}, {times_in_words} what it was between {cheapest_hour}.",
   "figures": [
    {
-    "text": "40.81",
+    "text": "62.40",
     "file": "site/data/problem_editions/2026-11-21.json",
-    "expr": "[p['v'] for p in [q for q in [s for s in d['sets'] if s['slug'] == 'prices-and-your-bill'][0]['questions'] if q['id'] == 'b5'][0]['answer'] if isinstance(p, dict)][2]",
-    "raw": 40.8103,
+    "expr": "[p['v'] for p in [q for q in [s for s in d['sets'] if s['slug'] == 'prices-and-your-bill'][0]['questions'] if q['id'] == 'b5'][0]['answer'] if isinstance(p, dict)][1]",
+    "raw": 62.3983,
     "date": "October 2026",
     "date_expr": "re.search('[0-9]{4}-[0-9]{2}', str([q for q in [s for s in d['sets'] if s['slug'] == 'prices-and-your-bill'][0]['questions'] if q['id'] == 'b5'][0]['answer'])).group(0)",
-    "how": "The answer to a question of the set on power prices and a home bill: the average real-time price in Texas for each hour of the day over October 2026. The hour from 7 p.m. averaged USD 62.40 and the hour from 11 a.m. USD 21.59, Texas time."
+    "how": "The answer to question 4 of the set Power prices and a home bill: the real-time price at Texas's four main trading hubs (ERCOT), averaged over the month for each hour of the day. The hour from 7 p.m. was the most expensive; the hour from 11 a.m., at USD 21.59, the cheapest."
    }
   ]
  },
  "first": {
   "today": "",
   "at": "",
-  "new": "Open Power prices and a home bill: a worked example stands first, and five questions follow with their answers folded away."
+  "new": "Open Power prices and a home bill. It starts with a worked example, then asks five questions; press Show answer to check yours."
  },
  "controls": [
   {
@@ -57,8 +57,8 @@
    "kind": "link",
    "today": "The live set",
    "at": "site/app/learn/problems/page.tsx:50",
-   "new": "With the newest figures",
-   "why": "'Live set' is a workshop word. The numbers of this one change."
+   "new": "The questions, with the newest figures",
+   "why": "'Live set' is a workshop word, and today it is plain text beside two links. Make it a link: it opens the same page as the set's name."
   },
   {
    "where": "under each set, the second",
@@ -81,16 +81,16 @@
    "kind": "label",
    "today": "Grid: {names}. Tables: {names}. Skills: {skills}.",
    "at": "site/app/learn/problems/page.tsx:41",
-   "new": "Places; What a student practices",
-   "why": "The names of our tables go: they fill the screen and tell a teacher nothing."
+   "new": "Places; What you do in it",
+   "why": "A sentence in place of three lists: the tables' names and the skills go. Each set's sentence is in each, under look, the same as in learn_set.json."
   },
   {
    "where": "under each set",
    "kind": "link",
    "today": "The set's data, CSV",
    "at": "site/app/learn/problems/page.tsx:46",
-   "new": "The data for this set (CSV)",
-   "why": "Plainer."
+   "new": "Every figure in this set, answers included (CSV)",
+   "why": "The file holds the worked answers too (site/lib/problemkit.ts:198); 'the data for this set' let a teacher think it did not."
   },
   {
    "where": "beside the title",
@@ -104,7 +104,7 @@
  "terms": [
   {
    "term": "problem set",
-   "means": "a few questions on one subject, each answered from data a student can download"
+   "means": "a few questions on one subject, answered from figures you look up"
   },
   {
    "term": "worked answer",
@@ -112,28 +112,58 @@
   },
   {
    "term": "students' copy",
-   "means": "the questions with that day's figures, which never change, and no answers"
+   "means": "the questions with the figures as they stood on that date, without answers"
   },
   {
    "term": "wholesale price",
-   "means": "what power costs before a utility delivers it, not what a home pays"
+   "means": "what power costs before a utility delivers it, not what most homes pay"
   },
   {
    "term": "real-time price",
-   "means": "the price set minutes before the power is used"
+   "means": "the price set every few minutes as the power is used"
   },
   {
    "term": "USD per megawatt-hour",
    "means": "the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour"
+  },
+  {
+   "term": "kilowatt-hour (kWh)",
+   "means": "the unit on a home power bill; a thousand make one megawatt-hour"
+  },
+  {
+   "term": "hub",
+   "means": "a set of points on the wires whose average price stands for an area"
+  },
+  {
+   "term": "megawatt-hour (MWh)",
+   "means": "one megawatt for one hour, about what a US home uses in five weeks"
+  },
+  {
+   "term": "CSV",
+   "means": "a plain table file that any spreadsheet can open"
   }
  ],
  "messages": [
   {
+   "when": "always, a small line under the opening line",
+   "today": "",
+   "at": "",
+   "new": "That is the real-time price at Texas's four main trading hubs, averaged over the month. Finding it, and the USD {21.59} of late morning, is question {4} of Power prices and a home bill.",
+   "why": "Names the price, as the engineer asked, gives the other one, and says what a set has you do."
+  },
+  {
    "when": "always, under the opening line",
    "today": "Each set comes two ways. The live set asks its questions of the newest data, so its numbers move as the tables update. A dated edition keeps the numbers of its day: its students' copy has no answers, each question comes with the rows it needs, and its teacher's copy has every answer, ready to print.",
    "at": "site/app/learn/problems/page.tsx:26",
-   "new": "For a college class, about {45} minutes each. A set with the newest figures changes as the data does. For homework take the dated copies: one for students, without answers, and one for the teacher, ready to print.",
-   "why": "How long, for whom, and which one to hand out."
+   "new": "Each set asks five to seven questions and links to the figures each one needs. Adding, dividing and percentages are nearly all the math; a spreadsheet saves time on the longer tables. Allow {40} to {50} minutes. Answers stay closed until you press for them.",
+   "why": "What a set asks of you, which the student and the investor could not tell. The longest table a question needs has 96 lines."
+  },
+  {
+   "when": "always, after that, for teachers",
+   "today": "Each set comes two ways. The live set asks its questions of the newest data, so its numbers move as the tables update. A dated edition keeps the numbers of its day: its students' copy has no answers, each question comes with the rows it needs, and its teacher's copy has every answer, ready to print.",
+   "at": "site/app/learn/problems/page.tsx:26",
+   "new": "For a class there are dated copies, whose figures never change: one for students, without answers, and one for the teacher, ready to print. The teacher's copy is open to everyone, students included.",
+   "why": "All three saw that any student can open the answers. A teacher has to know it before giving homework."
   },
   {
    "when": "a set has no dated copy yet",
@@ -146,15 +176,15 @@
    "when": "a set also uses the figures behind other pages",
    "today": "It also reads the figures behind this site's own pages; its CSV says which.",
    "at": "site/app/learn/problems/page.tsx:45",
-   "new": "It also uses figures from other pages of this site. The data file names them.",
-   "why": "Plainer."
+   "new": "Some of its figures also stand on other pages of this site. The file (CSV) lists every one, with its source.",
+   "why": "Two asked whether the file holds the figures or only names where they are. It holds them."
   },
   {
    "when": "a reader points at 'for teachers'",
    "today": "Table keys by set: {names}. Every figure carries its check key, recomputed by site/scripts/check-values.mjs. Method note: {address}.",
    "at": "site/lib/problemkit.ts:96",
-   "new": "Every figure in a set comes from data you can download, and is worked out again by a check before it goes up. How the sets are made is on the page behind this link.",
-   "why": "The names of our files are of no use to a teacher."
+   "new": "Every figure in a set comes from data you can download. A second program reads that data again and compares each figure with the one on the page. How the sets are made is on the page behind this link.",
+   "why": "'A check' by whom, asked all three; and beside prices 'goes up' reads as 'rises'."
   }
  ],
  "uses": [
@@ -188,8 +218,339 @@
   "why": "A teacher needs three things, for whom, how long and the copy with answers, and finds them under table names and file paths."
  },
  "doubts": [
+  "Three sets have an answer that our review of the figures doubts: Two power grids compared, Power sent between grids, and How far off our forecast of Texas demand was. learn_set.json says which.",
   "The set on the forecast's report card has no dated copy yet. The other ten have those of 21 November 2026.",
   "In the dated copies of 21 November four answers rest on a part day of battery data (14 November), marked as mended since. A new copy before 4 January should put them right.",
-  "If a twelfth set is approved, the title changes with it: the page can count them."
+  "If a twelfth set is approved, the title changes with it: the page can count them. The names and lines of the sets are those of learn_set.json, and stand once in the code (site/lib/problems.ts:642)."
+ ],
+ "each": [
+  {
+   "address": "/learn/problems/know-your-grid",
+   "title": {
+    "today": "Know your grid: ERCOT and CAISO side by side",
+    "at": "site/lib/problems.ts:643",
+    "new": "Two power grids compared, Texas and California"
+   },
+   "line": {
+    "today": "Peak demand, generation mix, the battery cycle and carbon intensity, from the latest data.",
+    "at": "site/lib/problems.ts:643",
+    "new": "On one autumn day, 14 November 2026, making a megawatt-hour of electricity on the Texas grid released 281 kilograms of CO2, more than twice as much as on California's main grid.",
+    "figures": [
+     {
+      "text": "281",
+      "file": "site/data/problem_editions/2026-11-21.json",
+      "expr": "[p['v'] for p in [q for q in [s for s in d['sets'] if s['slug'] == 'know-your-grid'][0]['questions'] if q['id'] == 'a4'][0]['answer'] if isinstance(p, dict)][0]",
+      "raw": 280.9279,
+      "date": "14 November 2026",
+      "date_expr": "re.search('[0-9]{4}-[0-9]{2}-[0-9]{2}', str([q for q in [s for s in d['sets'] if s['slug'] == 'know-your-grid'][0]['questions'] if q['id'] == 'a4'][0]['answer'][0])).group(0)",
+      "how": "The answer to question 1 of the set, in its copy of 21 November 2026. California's main grid: 124 kilograms. The CO2 is EIA's estimate; California's electricity is the grid operator's own count. The day is counted by UTC: in Texas it began at 6 p.m. the evening before."
+     }
+    ]
+   },
+   "look": {
+    "today": "read a grid's hourly demand and generation tables and compare two grids by a difference, a ratio and a share",
+    "at": "site/lib/problemkit.ts:33",
+    "new": "You find the hour of highest demand, work out what share of the electricity came from gas, and say how much more, or how many times more, one grid used than the other."
+   }
+  },
+  {
+   "address": "/learn/problems/prices-and-your-bill",
+   "title": {
+    "today": "Prices and your bill",
+    "at": "site/lib/problems.ts:646",
+    "new": "Power prices and a home bill"
+   },
+   "line": {
+    "today": "Load-weighted against simple prices, the shape premium, the wholesale share of two real bills, and the cheapest and dearest hour.",
+    "at": "site/lib/problems.ts:646",
+    "new": "Bought at September 2026 wholesale prices, the electricity itself would be 11.7 percent of a San Francisco home's power bill.",
+    "figures": [
+     {
+      "text": "11.7",
+      "file": "site/data/problem_editions/2026-11-21.json",
+      "expr": "[p['v'] for p in [q for q in [s for s in d['sets'] if s['slug'] == 'prices-and-your-bill'][0]['questions'] if q['id'] == 'b3'][0]['answer'] if isinstance(p, dict)][2]",
+      "raw": 11.718047170686397,
+      "date": "September 2026",
+      "date_expr": "re.search('[0-9]{4}-[0-9]{2}', [p['k'] for p in [q for q in [s for s in d['sets'] if s['slug'] == 'prices-and-your-bill'][0]['questions'] if q['id'] == 'b3'][0]['answer'] if isinstance(p, dict)][2]).group(0)",
+      "how": "The answer to question 2 of the set: USD 26.91 of a bill of USD 229.63 for 600 kilowatt-hours, the same bill as on What a power bill pays for."
+     }
+    ]
+   },
+   "look": {
+    "today": "tell a load-weighted price from a simple one and find the wholesale share of a real retail bill",
+    "at": "site/lib/problemkit.ts:40",
+    "new": "You tell a plain average price from one weighted by how much power is used, and find the wholesale part of two example bills."
+   }
+  },
+  {
+   "address": "/learn/problems/when-the-grid-broke",
+   "title": {
+    "today": "When the grid broke: four events",
+    "at": "site/lib/problems.ts:649",
+    "new": "How two storms and two heat waves strained power grids"
+   },
+   "line": {
+    "today": "Winter Storm Uri, CAISO's August 2020 heat, Winter Storm Elliott and ERCOT's 2023 heat, one question each and one comparing two.",
+    "at": "site/lib/problems.ts:649",
+    "new": "During Winter Storm Uri, on 17 February 2021, real-time wholesale power in Texas reached USD 9,052 a megawatt-hour, more than five times the highest of the same days in the two years before.",
+    "figures": [
+     {
+      "text": "9,052",
+      "file": "site/data/problem_editions/2026-11-21.json",
+      "expr": "[p['v'] for p in [q for q in [s for s in d['sets'] if s['slug'] == 'when-the-grid-broke'][0]['questions'] if q['id'] == 'c1'][0]['answer'] if isinstance(p, dict)][0]",
+      "raw": 9051.55,
+      "date": "17 February 2021",
+      "date_expr": "re.search('[0-9]{4}-[0-9]{2}-[0-9]{2}', str([q for q in [s for s in d['sets'] if s['slug'] == 'when-the-grid-broke'][0]['questions'] if q['id'] == 'c1'][0]['answer'][0])).group(0)",
+      "how": "The answer to question 4 of the set: the highest quarter-hour at Texas's four main trading hubs, averaged. The highest of the same days in 2019 and 2020 was USD 1,691.63."
+     }
+    ]
+   },
+   "look": {
+    "today": "measure an extreme event against a baseline of normal days and compare two events on the same figure",
+    "at": "site/lib/problemkit.ts:48",
+    "new": "You measure storms and heat waves against the same days of earlier years, then set two of them side by side."
+   }
+  },
+  {
+   "address": "/learn/problems/storage-and-taxes",
+   "title": {
+    "today": "Storage and taxes",
+    "at": "site/lib/problems.ts:653",
+    "new": "Batteries in Texas, and the taxes on oil and gas"
+   },
+   "line": {
+    "today": "How much energy ERCOT's batteries give back, when they charge and discharge, what one home battery cycle earns, and the oil and gas production taxes of three states.",
+    "at": "site/lib/problems.ts:653",
+    "new": "At October 2026 wholesale prices in Texas, filling a home battery at eleven each morning, the cheapest hour, and emptying it at seven each evening, the most expensive, would have earned 49 cents a day.",
+    "figures": [
+     {
+      "text": "49",
+      "file": "site/data/problem_editions/2026-11-21.json",
+      "expr": "100 * [p['v'] for p in [q for q in [s for s in d['sets'] if s['slug'] == 'storage-and-taxes'][0]['questions'] if q['id'] == 'd3'][0]['answer'] if isinstance(p, dict)][0]",
+      "raw": 49.19464124213452,
+      "date": "October 2026",
+      "date_expr": "re.search('average hour of ([0-9]{4}-[0-9]{2})', [q for q in [s for s in d['sets'] if s['slug'] == 'storage-and-taxes'][0]['questions'] if q['id'] == 'd3'][0]['q']).group(1)",
+      "how": "The answer to question 4 of the set, for the battery of our game (13.5 kilowatt-hours; of every hundred put in, ninety come back out: our assumption), filled in the hour from 11 a.m. and emptied in the hour from 7 p.m. at the month's average real-time price of each hour."
+     }
+    ]
+   },
+   "look": {
+    "today": "compute a battery's round trip and one cycle's earnings, and a well's production tax in three states",
+    "at": "site/lib/problemkit.ts:55",
+    "new": "You find how much of the electricity put into Texas's batteries came back out, what one full charge earns at home, and the tax three states take on a thousand barrels of oil."
+   }
+  },
+  {
+   "address": "/learn/problems/networks-and-money",
+   "title": {
+    "today": "Networks and money",
+    "at": "site/lib/problems.ts:657",
+    "new": "Power sent between grids, and what power plants earn"
+   },
+   "line": {
+    "today": "ERCOT's ties and the biggest exporter in the network's newest hour, a solar plant's capture rate, a battery's debt cover, and what a plant earned in Winter Storm Uri.",
+    "at": "site/lib/problems.ts:657",
+    "new": "Even with every price known in advance, a large battery in Texas that only bought and sold power would have made its loan payment in just 26 of the 99 months to September 2026.",
+    "figures": [
+     {
+      "text": "26",
+      "file": "site/data/problem_editions/2026-11-21.json",
+      "expr": "[p['v'] for p in [q for q in [s for s in d['sets'] if s['slug'] == 'networks-and-money'][0]['questions'] if q['id'] == 'e4'][0]['answer'] if isinstance(p, dict)][0]",
+      "raw": 26,
+      "date": "September 2026",
+      "date_expr": "re.search('to ([0-9]{4}-[0-9]{2})', [q for q in [s for s in d['sets'] if s['slug'] == 'networks-and-money'][0]['questions'] if q['id'] == 'e4'][0]['q']).group(1)",
+      "how": "The answer to question 4 of the set: a battery of 100 megawatts that runs for four hours, 60 percent of its cost borrowed at 8 percent over twenty years, one charge a day."
+     },
+     {
+      "text": "99",
+      "file": "site/data/problem_editions/2026-11-21.json",
+      "expr": "[p['v'] for p in [q for q in [s for s in d['sets'] if s['slug'] == 'networks-and-money'][0]['questions'] if q['id'] == 'e4'][0]['answer'] if isinstance(p, dict)][1]",
+      "raw": 99,
+      "date": "September 2026",
+      "date_expr": "re.search('to ([0-9]{4}-[0-9]{2})', [q for q in [s for s in d['sets'] if s['slug'] == 'networks-and-money'][0]['questions'] if q['id'] == 'e4'][0]['q']).group(1)",
+      "how": "The months from July 2018 to September 2026."
+     }
+    ]
+   },
+   "look": {
+    "today": "read a grid's ties to its neighbors and judge what a solar plant and a battery earn against their debt",
+    "at": "site/lib/problemkit.ts:62",
+    "new": "You follow power from one grid to the next, see what price a solar plant got, and judge whether a battery could repay its loan."
+   }
+  },
+  {
+   "address": "/learn/problems/who-trades-with-whom",
+   "title": {
+    "today": "Who trades with whom: power between regions",
+    "at": "site/lib/problemsets/who-trades-with-whom.ts:20",
+    "new": "Power that crosses from one region to another"
+   },
+   "line": {
+    "today": "Tennessee's net imports from each neighbour in a month, two sides' reports of one flow and the gap between them, a pair of regions that disagreed about which way the power ran, and a border where only one side reports.",
+    "at": "site/lib/problemsets/who-trades-with-whom.ts:21",
+    "new": "In 2019 grid operators in the Mid-Atlantic reported sending 2.4 million megawatt-hours to the Tennessee Valley; the Tennessee Valley reported that the power went the other way.",
+    "figures": [
+     {
+      "text": "2.4",
+      "file": "site/data/regions/trade_matrix.json",
+      "expr": "[r for r in d['region_pairs'] if r['a'] == 'MIDA' and r['b'] == 'TEN' and r['year'] == 2019][0]['a_report_mwh'] / 1000000",
+      "raw": 2.437201,
+      "date": "2019",
+      "date_expr": "[r for r in d['region_pairs'] if r['a'] == 'MIDA' and r['b'] == 'TEN' and r['year'] == 2019][0]['year']",
+      "how": "Part of the answer to question 7 of the set. The Tennessee Valley reported sending 6.6 million megawatt-hours to the Mid-Atlantic. Both reports are EIA's, hour by hour."
+     }
+    ]
+   },
+   "look": {
+    "today": "read a region's net imports by neighbour, compare two sides' reports of one flow, and say which report a quoted number is",
+    "at": "site/lib/problemsets/who-trades-with-whom.ts:27",
+    "new": "You add up what the Tennessee Valley took from each neighbor in a month, and see how two sides can report one flow differently."
+   }
+  },
+  {
+   "address": "/learn/problems/storm-across-the-country",
+   "title": {
+    "today": "A storm across the country: Elliott and Uri",
+    "at": "site/lib/problemsets/storm-across-the-country.ts:21",
+    "new": "Two winter storms, hour by hour and region by region"
+   },
+   "line": {
+    "today": "Winter Storm Elliott in Tennessee and the Carolinas beside Winter Storm Uri in Texas: the highest hour of demand against the baseline, what ran in that hour, and the power that moved between regions.",
+    "at": "site/lib/problemsets/storm-across-the-country.ts:22",
+    "new": "In Winter Storm Elliott, in December 2022, demand for power in the Tennessee Valley reached 33,225 megawatts, two thirds more than at the same hour in the two years before.",
+    "figures": [
+     {
+      "text": "33,225",
+      "file": "site/data/regions/events/elliott_2022.json",
+      "expr": "max(x for x in d['regions']['TEN']['demand_mw'] if x is not None)",
+      "raw": 33225,
+      "date": "December 2022",
+      "date_expr": "d['start'][:7]",
+      "how": "The answer to question 1 of the set: the hour from 7 p.m. on 23 December 2022, Central time. The average of the same hour on the same weekday one and two years earlier was 19,830 megawatts."
+     }
+    ]
+   },
+   "look": {
+    "today": "find a region's highest hour of a storm, set it against the baseline, and read what ran and what moved in that hour",
+    "at": "site/lib/problemsets/storm-across-the-country.ts:28",
+    "new": "You find the hour when demand was highest in two storms, which plants ran in it, and how much power neighbors sent."
+   }
+  },
+  {
+   "address": "/learn/problems/under-the-ground-and-in-the-wind",
+   "title": {
+    "today": "What is under the ground and in the wind",
+    "at": "site/lib/problemsets/under-the-ground-and-in-the-wind.ts:18",
+    "new": "How much sun, wind and underground heat America has"
+   },
+   "line": {
+    "today": "The resource map's layers read in their own units: the wind and the sun, a modelled wind farm's capacity factor, geothermal sites, power that dams without turbines could make, and biomass counted in tonnes.",
+    "at": "site/lib/problemsets/under-the-ground-and-in-the-wind.ts:19",
+    "new": "By a 2008 estimate of the US Geological Survey, underground hot water near California's Salton Sea could supply 2,210 megawatts of power, a quarter of what all the country's known fields could.",
+    "figures": [
+     {
+      "text": "2,210",
+      "file": "site/data/resources/manifest.json",
+      "expr": "[x for x in d['layers'] if x['id'] == 'geothermal_hydrothermal_sites'][0]['stats']['max']",
+      "raw": 2209.9,
+      "date": "2008",
+      "date_expr": "re.search('[0-9]{4}', [x for x in d['layers'] if x['id'] == 'geothermal_hydrothermal_sites'][0]['vintage']).group(0)",
+      "how": "The answer to question 5 of the set: the largest of 253 known fields, which together could supply 9,061 megawatts (the survey's middle estimate)."
+     }
+    ]
+   },
+   "look": {
+    "today": "read a resource layer's legend and unit, tell a resource estimate from a power plant's output, and turn MWh per MW into hours",
+    "at": "site/lib/problemsets/under-the-ground-and-in-the-wind.ts:25",
+    "new": "You read maps of wind, sun, underground heat, dams and plant matter, each in its own unit, and turn a year's energy into hours at full power."
+   }
+  },
+  {
+   "address": "/learn/problems/where-energy-goes",
+   "title": {
+    "today": "Where energy goes: industry, by fuel and by state",
+    "at": "site/lib/problemsets/where-energy-goes.ts:23",
+    "new": "What US factories run on, by industry and by state"
+   },
+   "line": {
+    "today": "The industrial sector's energy month by month and what electrical losses add, the manufacturing industries that use the most and on which fuels, a factory that makes its own power, and two states compared.",
+    "at": "site/lib/problemsets/where-energy-goes.ts:24",
+    "new": "In 2022 US chemical plants generated 60 million megawatt-hours of electricity on their own sites, equal to more than a quarter of all they used.",
+    "figures": [
+     {
+      "text": "60",
+      "file": "site/data/industry.json",
+      "expr": "d['industries']['industries']['325']['electricity_mwh']['us']['elec_onsite_generation'] / 1000000",
+      "raw": 60.426,
+      "date": "2022",
+      "date_expr": "d['industries']['survey_year']",
+      "how": "The answer to question 7 of the set: 60,426,000 megawatt-hours generated on site, against 210,095,000 used. EIA's survey of manufacturers, 2022."
+     }
+    ]
+   },
+   "look": {
+    "today": "read the industrial sector's energy by source and by industry, tell end use from losses, and compare industries and states by a share and a ratio",
+    "at": "site/lib/problemsets/where-energy-goes.ts:30",
+    "new": "You find which industries use the most energy and on which fuels, how much is lost in making and moving electricity, and how Texas compares with Louisiana."
+   }
+  },
+  {
+   "address": "/learn/problems/your-own-balancing-authority",
+   "title": {
+    "today": "Your own balancing authority: what it owns, what is coming, how clean it is, whom it leans on",
+    "at": "site/lib/problemsets/your-own-balancing-authority.ts:31",
+    "new": "The power system where you live"
+   },
+   "line": {
+    "today": "The Tennessee Valley Authority's power plants and its largest, what it plans to build and retire, what its nuclear and gas plants generated against what they could, the neighbour it imports from, two grids' carbon side by side, and how fast its demand grew.",
+    "at": "site/lib/problemsets/your-own-balancing-authority.ts:32",
+    "new": "Nuclear plants are a fifth of the Tennessee Valley's power plants by size, and made 40.7 percent of its electricity in the twelve months to November 2026.",
+    "figures": [
+     {
+      "text": "40.7",
+      "file": "site/data/regions/authority/tva.json",
+      "expr": "d['burns']['share_pct']['nuclear']",
+      "raw": 40.71,
+      "date": "November 2026",
+      "date_expr": "d['burns']['months'][1]",
+      "how": "Question 2 of the set, with the newest figures. Nuclear plants are 8,835 of 44,707 megawatts, 19.8 percent. EIA's hourly generation and its list of generators."
+     }
+    ]
+   },
+   "look": {
+    "today": "read a balancing authority's own facts, compare a fleet's share of capacity with its share of generation, and say whom an authority leans on and how clean its power is",
+    "at": "site/lib/problemsets/your-own-balancing-authority.ts:38",
+    "new": "You find the largest plant, what is planned and what is closing, and how fast demand grew, then ask the same of the grid where you live."
+   }
+  },
+  {
+   "address": "/learn/problems/a-forecasts-report-card",
+   "title": {
+    "today": "A forecast's report card: the ERW forecast against the operator's and two simple rules",
+    "at": "site/lib/problemsets/a-forecasts-report-card.ts:30",
+    "new": "How far off our forecast of Texas demand was"
+   },
+   "line": {
+    "today": "How far a day-ahead forecast of Texas's demand was from what happened, in megawatts and in percent, beside the grid operator's own forecast and two rules that need no model (the same hour of the latest day held, and of a week before)",
+    "at": "site/lib/problemsets/a-forecasts-report-card.ts:31",
+    "new": "Our forecast of the next day's power demand in Texas, which ignores the weather, missed by 4.9 percent on average in the two years to 23 December 2026, more than twice the grid operator's miss.",
+    "figures": [
+     {
+      "text": "4.9",
+      "file": "site/data/predict/scores.json",
+      "expr": "[r for r in d['rows'] if r[:5] == ['region-tex', 'demand', 'erw', 'last_2_years', '']][0][7]",
+      "raw": 4.935,
+      "date": "23 December 2026",
+      "date_expr": "d['span']['demand']['last_day']",
+      "how": "Question 1 of the set asks it in megawatts. The grid operator's own forecast missed by 2.05 percent on the same hours."
+     }
+    ]
+   },
+   "look": {
+    "today": "read a forecast's score table, tell an error in megawatts from an error in percent, compare two forecasts on the same hours, and say where and when a forecast is furthest off",
+    "at": "site/lib/problemsets/a-forecasts-report-card.ts:37",
+    "new": "You score a forecast against what happened, set it beside the grid operator's and two simple guesses, and find the hour when it misses most."
+   }
+  }
  ]
 }

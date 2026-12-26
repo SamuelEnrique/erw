@@ -74,8 +74,8 @@ A visitor asks: What should I look at here, and where do I go next?
 
 **Defined on this page, on pointing at the word:**
 
-- battery hours: how many hours a full battery lasts at full power
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- battery hours: how many hours a full battery can run at full power
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - region: one of the thirteen areas EIA splits the Lower 48 into
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - Lower 48: the United States without Alaska and Hawaii

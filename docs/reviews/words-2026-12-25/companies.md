@@ -65,7 +65,7 @@ A visitor asks: Which companies run US power plants, how big is each, and where 
 - part-owned: the company's share of a plant that has more than one owner
 - nuclear regulator (NRC): U.S. Nuclear Regulatory Commission, the federal agency that licenses reactors
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - full power (nameplate): the most its maker says a plant can deliver at any one moment

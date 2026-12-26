@@ -61,7 +61,8 @@ A visitor asks: Is electricity use really growing, or was it just a hot year?
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - margin of error: the method's largest miss on years kept from it in a test
 - quietest hour of the night: the lowest hour between midnight and six in the morning, averaged over every night
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
+- PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
 
 **Where the figure comes from:**
 

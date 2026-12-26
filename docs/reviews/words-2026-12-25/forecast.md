@@ -148,7 +148,7 @@ A visitor asks: How much power will your region need the next day, and how far o
 - average miss: how far a forecast was from what happened, above or below, on average
 - miss in percent: the miss as a share of what happened in that hour
 - shaded range: the range around our forecast that eight in ten past misses stayed within
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - region: one of the thirteen areas EIA splits the Lower 48 into
 - Lower 48: the United States without Alaska and Hawaii
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
@@ -163,6 +163,8 @@ A visitor asks: How much power will your region need the next day, and how far o
 - backtest: a forecast method tried on past days it had not seen
 - National Weather Service: the federal government's weather forecaster
 - repeating an earlier day: the simplest forecast: each hour copies the same hour of an earlier day
+- ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
+- MISO: Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 
 **Where the figure comes from:**

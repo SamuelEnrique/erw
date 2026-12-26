@@ -117,7 +117,7 @@ A visitor asks: What happened to the power in Texas in the winter storm of Febru
 - carbon intensity: the CO2 released for each megawatt-hour made
 - likely range: a range that should contain the true figure nineteen times in twenty
 - region: one of the thirteen areas EIA splits the Lower 48 into
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California

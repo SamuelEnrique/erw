@@ -17,12 +17,12 @@ curtailment,The share runs to October and the megawatt-hours to November (row C1
 curtailment_where_when,The page should not open until rows C1003-126 to 128 are mended: SPP's 2026 takes in a new area and the ranking mixes two markets. Code must also write the last day counted.
 explore_interconnection,"Shares are printed as 0.71; the words say percent, so code must multiply by a hundred."
 map_queues,"Shares are printed as 0.71; the words say percent, so code must multiply by a hundred."
-grid_clean,"The hours are UTC: ""cleanest hour"" in the grid's own time needs code."
-grid_us48,The four tabs share one title and have no line today: each needs a place for both.
+grid_clean,"The hours are UTC: ""cleanest hour"" in the grid's own time needs code. No `/grid` page opens before row C1003-65 of the numbers review is mended."
+grid_us48,The four tabs share one title and have no line today: each needs a place for both. No `/grid` page opens before row C1003-65 of the numbers review is mended.
 seller,The page should not open until row C1003-19 is mended: a Texas solar plant's income stands about a fifth too high.
 forecast,"The page should not open until row C1003-105 is mended: it names a winner where its own check says there is none. The grid operator's miss should stand in percent, like the other two."
-supply,The page should not open until row C1003-100 is mended: gas in storage against normal is not worked EIA's way. The oil reserve should be the first card.
-grid_network,The view should not open until its first sentence is mended (row C1003-41).
+supply,"The page should not open until row C1003-100 is mended: gas in storage against normal is not worked EIA's way. The oil reserve should be the first card. Two states share one wording: a figure we may not show, and one its publisher only sells. Code must tell them apart."
+grid_network,The view should not open until its first sentence is mended (row C1003-41). No `/grid` page opens before row C1003-65 of the numbers review is mended.
 data_faults,The text of each entry names our sessions and approvals and is written in warehouse/faults/faults.yaml: it must be rewritten there.
 not_found,The link to Ask is new and needs one line of code.
 queues,The shares must be worked out again first (row C1003-83).
@@ -39,7 +39,7 @@ queues_places,The table gives outcomes in MW only and the sentence counts reques
 states,"Rows C1003-153 to 156 and 145: build generation and gas again, draw imports and exports, print the day two authorities ended, mend the percents of people. The letters A and B before names must go."
 storage_places,A Washington utility is shown with batteries that stand in Texas and Arizona (row C1003-147). Code must drop the letters A and B before the names.
 map,"Fourteen marks stand in another state or in the sea (row C1003-148), and Texas's reactors are drawn as hybrids (C1003-149)."
-grid_exchange,New England's total for a year is not printed on the page yet: code must add up the twelve months.
+grid_exchange,New England's total for a year is not printed on the page yet: code must add up the twelve months. No `/grid` page opens before row C1003-65 of the numbers review is mended.
 congestion,"""The most expensive"" list counts one case of a line, not the line (row C1003-122)."
 policy,"The page should not open until rows C1003-159 to 162 are mended: withdrawn and delayed rules are said to take effect, and closed comment periods to be open."
 event_caiso_2020,"The page should not open until rows C1003-172 and 173 are mended: it draws the carbon chart these words say is missing, and a fall in water power that is hours EIA left out."
@@ -49,3 +49,11 @@ severance,"Prices and rates must name their months: Texas's newest certified pri
 impact,"The page should open on a datacenter (`/impact?tech=datacenter&state=va`), not on a Texas wind farm. A state whose rule we have without its local rate needs its own message (row C1003-168)."
 ai_energy,Three figures of whole companies show no year on the page (row C1003-171).
 datacenters,Check that the pause of 3 August still holds on the day the page opens.
+grid_one,No `/grid` page opens before row C1003-65 of the numbers review is mended. California's page should not open as it stands (rows C1003-51 and 52).
+grid_mix,No `/grid` page opens before row C1003-65 of the numbers review is mended.
+board,"Two states share one wording: a figure we may not show, and one its publisher only sells. Code must tell them apart."
+play_battery,"Show every price per kilowatt-hour, and open on the August day of the first sentence. USD 60.97 on today's page holds USD 16.18 of the game's own bonus: without it the plan earns USD 44.79."
+play_ev,The first sentence needs a second form for when the electric car costs no more to buy. A person must confirm the two car prices.
+learn_bill,Show the bill's own charge for the electricity (USD 69.45) beside its wholesale price (USD 26.91).
+learn_problems,"Three sets have answers the numbers review doubts: Know your grid, question 3 and the worked example (C1003-51); Networks and money, question 3 (C1003-41); The forecast's report card, the last question (C1003-105). The 65 questions inside the sets still use our own words and were not rewritten."
+learn_set,"Take the teacher's link and the answers off the students' copy: the file named as data holds the answers too. Build a new dated copy, because 14 November 2026 is a part day."

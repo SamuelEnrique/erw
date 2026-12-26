@@ -102,7 +102,7 @@ A visitor asks: How much electricity is the United States using, and what is mak
 - net generation: the electricity made, minus what the power stations use themselves
 - carbon intensity: the CO2 released for each megawatt-hour made
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - region: one of the thirteen areas EIA splits the Lower 48 into
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators
 - UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California

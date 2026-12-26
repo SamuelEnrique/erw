@@ -1514,11 +1514,18 @@
    "why": "The reason is the whole message."
   },
   {
-   "when": "a row waits for its publisher's permission, or for a license ERW does not have",
+   "when": "a row waits for its publisher's permission",
    "today": "licensed source needed",
    "at": "site/lib/supply.ts:37",
    "new": "not shown without its publisher's permission",
    "why": "One phrase for both cases, as settled. The hover says which it is."
+  },
+  {
+   "when": "a figure its publisher only sells, and we have not bought",
+   "today": "licensed source needed",
+   "at": "site/lib/supply.ts:37",
+   "new": "we have no figure: its publisher sells it",
+   "why": "Two states had one wording: what we have and may not show, and what we never had."
   },
   {
    "when": "a row waits for its publisher's permission (Samuel's words)",

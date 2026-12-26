@@ -28,7 +28,7 @@ A visitor asks: Which US factories use the most energy, and what do they run on?
 - trillion Btu (TBtu): a trillion British thermal units, about the energy in 28,000 homes' yearly electricity
 - industrial sector: factories, farms, mines, oil and gas fields and building sites; not datacenters
 - manufacturing: factories alone, oil refineries among them
-- net electricity: electricity bought or made without fuel, minus sales; power from fuel counts as fuel
+- net electricity: electricity a factory buys or makes without fuel, minus what it sells
 - electrical system losses: energy lost making electricity and carrying it to the customer
 - HGL: hydrocarbon gas liquids: propane, ethane and others that turn liquid under pressure
 - coke and breeze: coke is baked coal for making iron; breeze is its small pieces

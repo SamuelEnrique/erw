@@ -86,6 +86,7 @@ A visitor asks: What tax do my wells owe the state, and which of them may owe le
 - thousand cubic feet: the unit gas is measured in at the well; the trade writes Mcf
 - WTI: West Texas Intermediate, the main US crude oil price
 - Henry Hub: the Louisiana pipeline junction whose gas price the country quotes
+- EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 
 **Where the figure comes from:**
 

@@ -7,8 +7,10 @@ sys.stdout.reconfigure(encoding="utf-8")
 import os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from onetmpl import T
-B = (os.environ.get("C1007_PAGES") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "pages")).replace("\\", "/").rstrip("/") + "/"
+B = (os.environ.get("C1007_PAGES") or "C:/Users/lossa/Documents/erw-c1007/docs/state/c1007/pages").rstrip("/") + "/"
 WRITE = "--write" in sys.argv[1:]
+_was = os.path.join(os.path.dirname(os.path.abspath(__file__)), "lines_f67.json")
+WAS = json.load(open(_was, encoding="utf-8")) if os.path.exists(_was) else {}
 # page: (how the line of 23:08 began, the one sentence)
 L = {
     "ai_energy": ("A typical text question", "A typical text question to Google's Gemini assistant took 0.24 watt-hours of electricity in May 2025, by Google's own measurement."),
@@ -58,7 +60,7 @@ for page, (began, new) in L.items():
     sentences = len(re.findall(r"[.!?](?:\s|$)", old))
     if old == new:
         continue
-    if not old.startswith(began):
+    if not old.startswith(began) or old != WAS.get(page, old):  # a helper changed it after I shortened it: theirs stands
         print(f"{page}: CHANGED SINCE ({sentences} sentences): {old}\n      mine: {new}")
         continue
     nums = {re.sub(r"[^\d.]", "", x).strip(".") for x in re.findall(r"\d[\d,.]*", new)}

@@ -64,7 +64,7 @@ A visitor asks: How close did my grid come to running short of power?
 
 - demand: the power the grid has to supply, averaged over each hour
 - grid: here, the area one grid operator runs, such as most of Texas
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - out of service: power plant capacity that cannot be used; in California, plants cut back as well
 - line at its limit: a line or transformer carrying all the power it safely can

@@ -164,27 +164,28 @@ A visitor asks: What do power, natural gas and oil cost in the United States, an
 | 12.156 | Message: the hover of license needed | own terms ask for permission to republish its prices, and none is recorded yet (docs/licenses.md, site/data/license_status.json): license needed. This row is held, not shown, until a permission is recorded. | We have these prices and may not show them yet: {grid}'s terms ask for written permission, and we do not have it. | |
 | 12.157 | Message: a MISO price | paused while terms are reviewed | not shown while we review MISO's terms | |
 | 12.158 | Message: the hover of a MISO price | MISO's prices are paused while its terms are reviewed; no MISO value is shown. | MISO's terms forbid automated reading of its site, so we stopped on 4 October 2026. No MISO price is shown until the terms are settled. | |
-| 12.159 | Message: a price its publisher only sells or licenses (PJM's prices, the regional gas hubs', the futures) | licensed source needed | not shown without its publisher's permission | |
-| 12.160 | Message: the hover of a PJM price | PJM publishes its prices under a license the ERW does not hold. | Anyone can read PJM's prices on its own site. Showing them here takes a license from PJM, and we do not have one yet. | |
-| 12.161 | Message: a price ERW has not gathered | not held yet | we have no figure | |
-| 12.162 | Message: a price older than it should be, and in place of its changes | stale | overdue | |
-| 12.163 | Message: the hover of a date, for an overdue price | days before the board was built on | {n} days old when this page was updated on {date}. A {daily power} price is overdue after {limit} days. | |
-| 12.164 | Message: the hover in place of a change, for an overdue price | Not shown: the series is stale | No change is shown, because the price itself is overdue. | |
-| 12.165 | Message: there is no earlier value to measure a change from | The value this move is measured from is not held. | We have no value for the day this change would be measured from. | |
-| 12.166 | Message: a monthly price in the column of a day's change | series has no move over a | This price comes once a month, so it has no change over a day. | |
-| 12.167 | Message: a price with fewer than two values to draw | A trend line needs two points held. | We have only one value, and a line needs two. | |
-| 12.168 | Message: too little of the year to place a price in it | The one-year range is drawn once enough of the last 365 days are held. | Drawn once we have about half a year of this price. | |
-| 12.169 | Message: a week with a day missing | A week's mean needs the measure on all 7 days. | A week's average needs all seven days, and we do not have every one. | |
-| 12.170 | Message: always, under the week's table | Heat rate, week: each day's day-ahead mean over the Henry Hub spot price EIA dates on that day, or on the newest trading day up to 4 days before. Not any plant's heat rate, and not a regional gas hub's. | Break-even heat rate: the day-ahead price of power divided by Henry Hub's gas price. An efficient (combined-cycle) plant burns about 7 million British thermal units per megawatt-hour, so a higher figure pays for its fuel. Gas elsewhere can cost far more or less. | |
-| 12.171 | Message: the hover of What a Texas gas plant has left after fuel, and of the names in the table of power minus fuel | Indicative: Henry Hub is in Louisiana, not the gas a plant in this grid burns, and 7 is an assumed heat rate | The day-ahead price of power, minus 7 million British thermal units of gas for each megawatt-hour, at Henry Hub's price in Louisiana. A Texas plant pays another price for its gas; showing that one takes a license we do not have. | |
-| 12.172 | Message: a price's history is being fetched | Reading the series. | Loading this price's history. | |
-| 12.173 | Message: a price's history could not be fetched | The series could not be read: | This price's history did not load. Press its name again, or reload the page. | |
-| 12.174 | Message: the dates chosen hold nothing | No value of this series is held in the window chosen. | We have no value between these dates. Choose a longer period. | |
-| 12.175 | Message: the price does not come by the hour | Only power hubs and ancillary services are held by the hour. | Only power and reserve prices come by the hour. | |
-| 12.176 | Message: the second price does not come by the hour | The second series is not held by the hour, so both are shown by the day. | The second price does not come by the hour, so both are drawn by the day. | |
-| 12.177 | Message: the averages of peak and off-peak hours, on a daily chart | hourly step only | needs hourly prices | |
-| 12.178 | Message: always, above the question box | Questions of the board's own derived tables, answered by the general chat: every number from a query, each hub's value with its own date. | Ask in your own words. Every number in the answer comes from these prices, with its date. | |
-| 12.179 | Message: the hover of Day-ahead, peak hours, in the week's table | The mean of the on-peak means of the latest 7 weekdays that hold one (hours ending 7 to 22 local, Monday to Friday, NERC holidays off) | Peak hours run from 6 am to 10 pm, local time, Monday to Friday, without the power trade's six holidays, such as Thanksgiving. California's market adds Saturday: the table of peak prices counts it, this one does not. | |
+| 12.159 | Message: a price we may not show without a license: PJM's | licensed source needed | not shown without its publisher's permission | |
+| 12.160 | Message: a price its publisher only sells, and we have not bought: the regional gas hubs, the futures, uranium | licensed source needed | we have no figure: its publisher sells it | |
+| 12.161 | Message: the hover of a PJM price | PJM publishes its prices under a license the ERW does not hold. | Anyone can read PJM's prices on its own site. Showing them here takes a license from PJM, and we do not have one yet. | |
+| 12.162 | Message: a price ERW has not gathered | not held yet | we have no figure | |
+| 12.163 | Message: a price older than it should be, and in place of its changes | stale | overdue | |
+| 12.164 | Message: the hover of a date, for an overdue price | days before the board was built on | {n} days old when this page was updated on {date}. A {daily power} price is overdue after {limit} days. | |
+| 12.165 | Message: the hover in place of a change, for an overdue price | Not shown: the series is stale | No change is shown, because the price itself is overdue. | |
+| 12.166 | Message: there is no earlier value to measure a change from | The value this move is measured from is not held. | We have no value for the day this change would be measured from. | |
+| 12.167 | Message: a monthly price in the column of a day's change | series has no move over a | This price comes once a month, so it has no change over a day. | |
+| 12.168 | Message: a price with fewer than two values to draw | A trend line needs two points held. | We have only one value, and a line needs two. | |
+| 12.169 | Message: too little of the year to place a price in it | The one-year range is drawn once enough of the last 365 days are held. | Drawn once we have about half a year of this price. | |
+| 12.170 | Message: a week with a day missing | A week's mean needs the measure on all 7 days. | A week's average needs all seven days, and we do not have every one. | |
+| 12.171 | Message: always, under the week's table | Heat rate, week: each day's day-ahead mean over the Henry Hub spot price EIA dates on that day, or on the newest trading day up to 4 days before. Not any plant's heat rate, and not a regional gas hub's. | Break-even heat rate: the day-ahead price of power divided by Henry Hub's gas price. An efficient (combined-cycle) plant burns about 7 million British thermal units per megawatt-hour, so a higher figure pays for its fuel. Gas elsewhere can cost far more or less. | |
+| 12.172 | Message: the hover of What a Texas gas plant has left after fuel, and of the names in the table of power minus fuel | Indicative: Henry Hub is in Louisiana, not the gas a plant in this grid burns, and 7 is an assumed heat rate | The day-ahead price of power, minus 7 million British thermal units of gas for each megawatt-hour, at Henry Hub's price in Louisiana. A Texas plant pays another price for its gas; showing that one takes a license we do not have. | |
+| 12.173 | Message: a price's history is being fetched | Reading the series. | Loading this price's history. | |
+| 12.174 | Message: a price's history could not be fetched | The series could not be read: | This price's history did not load. Press its name again, or reload the page. | |
+| 12.175 | Message: the dates chosen hold nothing | No value of this series is held in the window chosen. | We have no value between these dates. Choose a longer period. | |
+| 12.176 | Message: the price does not come by the hour | Only power hubs and ancillary services are held by the hour. | Only power and reserve prices come by the hour. | |
+| 12.177 | Message: the second price does not come by the hour | The second series is not held by the hour, so both are shown by the day. | The second price does not come by the hour, so both are drawn by the day. | |
+| 12.178 | Message: the averages of peak and off-peak hours, on a daily chart | hourly step only | needs hourly prices | |
+| 12.179 | Message: always, above the question box | Questions of the board's own derived tables, answered by the general chat: every number from a query, each hub's value with its own date. | Ask in your own words. Every number in the answer comes from these prices, with its date. | |
+| 12.180 | Message: the hover of Day-ahead, peak hours, in the week's table | The mean of the on-peak means of the latest 7 weekdays that hold one (hours ending 7 to 22 local, Monday to Friday, NERC holidays off) | Peak hours run from 6 am to 10 pm, local time, Monday to Friday, without the power trade's six holidays, such as Thanksgiving. California's market adds Saturday: the table of peak prices counts it, this one does not. | |
 
 **Kept as they are:** Jump to; Heating oil and propane, weekly; Trend; monthly; Grid; Show; Every hub and zone; Area; Copy link; Close; Python.
 
@@ -206,7 +207,7 @@ A visitor asks: What do power, natural gas and oil cost in the United States, an
 - dark spread: the price of power minus the cost of the coal to make it
 - heat rate: the fuel, in million British thermal units, that one megawatt-hour takes to make
 - break-even heat rate: the most gas a plant could burn per megawatt-hour and still cover its fuel
-- daily price spread: the gap between a day's lowest and highest hourly prices
+- daily price spread: the gap between a day's dearest and cheapest hours; the page says how many
 - reserves: standby power, and fine adjustments, that a grid operator pays for
 - USD per MW, per hour: what one megawatt is paid for standing by for one hour
 - Henry Hub: the Louisiana pipeline junction whose gas price the country quotes
@@ -214,14 +215,14 @@ A visitor asks: What do power, natural gas and oil cost in the United States, an
 - Mcf: one thousand cubic feet of gas
 - WTI: West Texas Intermediate, the main US crude oil price
 - Brent: the North Sea crude oil that most world prices follow
-- spot price: the price for delivery within days, not at a later date
-- futures: contracts to buy or sell in a later month at a price agreed today
+- spot price: the price for a sale delivered soon: next-day gas, crude within weeks
+- futures: contracts to buy or sell in a later month, at a price agreed beforehand
 - crack spread: the price of a barrel of gasoline or diesel, minus a barrel of crude
 - citygate price: what gas costs where a pipeline hands it to a local utility
 - first purchase price: what the first buyer pays for crude oil at the well
 - refiner acquisition cost: what refiners pay for crude oil, delivery included
 - LNG: liquefied natural gas, chilled so that a ship can carry it
-- PADD: one of five federal oil regions, such as the Gulf Coast or East Coast
+- PADD: one of five federal oil districts, such as the Gulf Coast or East Coast
 - carbon permit: permit to release a ton of CO2: metric in California, short in the Northeast
 - Treasury yield: the interest rate the US government pays to borrow
 - coincident peak: the busiest quarter-hour of a Texas summer month; use in it sets grid charges

@@ -305,6 +305,10 @@
   {
    "term": "we have no figure",
    "means": "nobody has published one that we have found, or we have not collected it"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
   }
  ],
  "messages": [

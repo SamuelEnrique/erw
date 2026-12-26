@@ -136,7 +136,7 @@ A visitor asks: How much wind and solar electricity goes unused, when, and why?
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - grid: here, the area one grid operator runs, such as most of Texas
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - CAISO: California Independent System Operator, the grid operator for most of California
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
@@ -152,8 +152,8 @@ A visitor asks: How much wind and solar electricity goes unused, when, and why?
 - price below zero: sellers pay to have power taken, often when wind and sun make too much
 - hub: a set of points on the wires whose average price stands for an area
 - zone: an area where everyone buying power for customers pays one average price
-- charging: taking in energy to store it, from the grid or a plant beside it
-- battery hours: how many hours a full battery lasts at full power
+- charging: taking in electricity to store it, from the grid or a plant beside it
+- battery hours: how many hours a full battery can run at full power
 - what plants said they could make: the most each plant reports it can keep up, hour by hour
 - terawatt-hour (TWh): one million megawatt-hours
 

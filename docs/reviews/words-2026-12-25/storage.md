@@ -69,13 +69,13 @@ A visitor asks: How many large batteries are on the US grid, where are they, and
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - capacity: the most power a plant or battery can deliver at any one moment
-- charging: taking in energy to store it, from the grid or a plant beside it
-- discharging: giving stored energy back to the grid
+- charging: taking in electricity to store it, from the grid or a plant beside it
+- discharging: giving stored electricity back to the grid
 - battery unit: one entry on EIA's list, from a single container to a whole site
 - under construction: being built, or built and not yet in commercial operation
 - planned, not started: reported to the federal government by its developer, with no building begun
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California

@@ -456,6 +456,10 @@
   {
    "term": "Dth/d",
    "means": "dekatherms a day: how much gas a pipeline can carry, measured by heat"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
   }
  ],
  "messages": [

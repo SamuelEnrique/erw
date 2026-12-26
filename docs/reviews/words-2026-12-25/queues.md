@@ -76,7 +76,7 @@ A visitor asks: What becomes of the requests to connect new power plants to the 
 - on hold (suspended): paused by its developer; counted apart from those waiting
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - median: the middle value, with half of the others above it and half below
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois

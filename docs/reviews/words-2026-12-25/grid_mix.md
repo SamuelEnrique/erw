@@ -119,6 +119,8 @@ A visitor asks: What is US electricity made from, and how has that changed?
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
 - grid: here, the area one grid operator runs, such as most of Texas
+- CAISO: California Independent System Operator, the grid operator for most of California
+- PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
 
 **Where the figure comes from:**
 

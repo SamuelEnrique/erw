@@ -39,7 +39,7 @@ A visitor asks: Why can I not see this page, and what can I see instead?
 | 85.31 | `/companies`, line | Every company the warehouse names in a public row: EIA's operators, owners and utilities, ERCOT's queue and the NRC's licensees (the policy agencies | The companies that own and run US power plants, each with its plants. | |
 | 85.32 | `/states`, title | Every state | States | |
 | 85.33 | `/states`, line | What a state runs on and how that changed since 2001, what its homes, businesses and industry buy and pay, what is built and what is coming, who | Your own state: what electricity costs there and what its power plants run on. | |
-| 85.34 | `/queues/places`, title | Queues outside the seven grids | Waiting to connect, by utility | |
+| 85.34 | `/queues/places`, title | Queues outside the seven grids | Requests to connect, by utility | |
 | 85.35 | `/queues/places`, line | The public interconnection queues of the utilities and federal power marketers of the West and the Southeast, outside the seven grid operators, and | Power plants and batteries waiting to be connected in the West and the Southeast, utility by utility. | |
 | 85.36 | `/storage/places`, title | Batteries in every authority and state | Batteries by place | |
 | 85.37 | `/storage/places`, line | Every battery of EIA's monthly generator inventory, by the balancing authority and the state EIA gives it: what operates, in power and energy, when | The large batteries of any two states side by side, and those still planned. | |
@@ -48,13 +48,13 @@ A visitor asks: Why can I not see this page, and what can I see instead?
 | 85.40 | `/events`, title | Events | Storms and heat waves | |
 | 85.41 | `/events`, line | What happened to a grid during a major event, day by day, against the same days of earlier years: Winter Storm Uri, COVID-19 in the seven ISO grids, | What winter storms and heat waves did to power prices and to demand. | |
 | 85.42 | `/policy`, line | Energy rules, proposed rules and notices from the Federal Register and agency news, scored, with impact reads of the significant ones. | What federal agencies have proposed and decided about energy, with the documents. | |
-| 85.43 | `/ai-energy`, title | Energy per AI query, as published | Energy one AI question takes | |
+| 85.43 | `/ai-energy`, title | Energy per AI query, as published | Energy AI uses | |
 | 85.44 | `/ai-energy`, line | Each figure the publications read so far print for the energy of an AI query, a training run, a deployment or a fleet, in the publication's own | What has been published on how much energy AI uses, and who measured it. | |
 | 85.45 | `/play/battery`, line | Run a home battery through a real day of ERCOT prices: charge cheap, sell dear, answer the fleet call, and see what perfect foresight would have | Run a home battery through a real Texas day, then see what the best plan would have made. | |
 | 85.46 | `/tour`, line | A guided path for a first visit, one page a stop with Back and Next: the three tools, the grid, research, the price board and the digest, then the | Ten minutes through the main pages, with one thing to look at on each. | |
 | 85.47 | `/learn/bill`, title | What is on a bill | What a power bill pays for | |
 | 85.48 | `/learn/bill`, line | Five real electricity bills built line by line from the tariffs (PG&E, SCE and SDG&E in California; Oncor and CenterPoint in Texas), and how much of | Five example power bills from California and Texas, explained line by line. | |
-| 85.49 | `/learn/problems`, line | Eleven sets of questions for a class: know your grid; prices and your bill; when the grid broke; storage and taxes; networks and money; five on the | Eleven sets of questions for a class, each worked from this site's data. | |
+| 85.49 | `/learn/problems`, line | Eleven sets of questions for a class: know your grid; prices and your bill; when the grid broke; storage and taxes; networks and money; five on the | Eleven sets of questions on US energy, each answered step by step. | |
 | 85.50 | `/play/ev`, title | Should your family get an EV? | Electric or gasoline car | |
 | 85.51 | `/play/ev`, line | For a middle-schooler and their parents: what driving costs in your state on gasoline and on electricity, payback and net present value, and every | What a year of driving costs in your state, on gasoline and on electricity. | |
 | 85.52 | `/data`, line | Every public table with its dates, rows, source and license; the data standard and the methods. | Where our figures come from, with the tables to download and cite. | |

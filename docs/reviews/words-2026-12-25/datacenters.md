@@ -120,8 +120,14 @@ A visitor asks: How much power have datacenters been promised, who has signed, a
 - wholesale price: what power costs before a utility delivers it, not what most homes pay
 - day-ahead price: the price an auction sets the day before for each hour's power
 - real-time price: the price set every few minutes as the power is used
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
+- CAISO: California Independent System Operator, the grid operator for most of California
+- SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
+- MISO: Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana
+- PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
+- NYISO: New York Independent System Operator, the grid operator for New York State
+- ISO-NE: ISO New England, the grid operator for the six New England states
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 
 **Where the figure comes from:**

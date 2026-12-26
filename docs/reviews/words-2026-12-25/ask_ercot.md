@@ -52,7 +52,7 @@ A visitor asks: Can I ask about power in Texas and get the figure, its source an
 **Defined on this page, on pointing at the word:**
 
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - wholesale price: what power costs before a utility delivers it, not what most homes pay
 - real-time price: the price set every few minutes as the power is used
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour

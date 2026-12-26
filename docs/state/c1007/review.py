@@ -53,6 +53,7 @@ def same(a, b):
 
 
 FIRST = re.compile(r"first sentence|opening sentence|opening line|under the title|first line|in that sentence", re.I)  # a change a reader asks for in the sentence under the title
+CHANGED = {r["page"]: r for r in rows("changed_since.csv")}  # changed.py: what is different since the last reading
 NEEDS = {r["file"]: r["needs"] for r in rows("needs.csv")}  # what code must do before the new words are true
 
 
@@ -161,16 +162,16 @@ def kept_answers():
 
 def read_table(got, listed, number, meta):
     """One line a page: how many read it, how often, and how many of its last readers would click."""
-    out = ["| Page | Readers | Would click, last reading | Who would not, and why |", "|---|---|---|---|"]
+    out = ["| Page | Readings | Would click, last reading | Who would not, and why | Changed since at the top |", "|---|---|---|---|---|"]
     for n in sorted(listed, key=lambda x: number[x]):
         rounds = got.get(n)
         if not rounds:
-            out.append(f"| {number[n]}. {meta[n]['name']} | none | | |")
+            out.append(f"| {number[n]}. {meta[n]['name']} | none | | | |")
             continue
         last = rounds[max(rounds)]
         no = [f"The {a['who']}: {cell(a['why'], 240)}" for a in last if not a["click"]]
         total = sum(len(v) for v in rounds.values())
-        out.append(f"| {number[n]}. {meta[n]['name']} | {total}, in {len(rounds)} reading{'s' if len(rounds) > 1 else ''} | {sum(a['click'] for a in last)} of {len(last)} | {' '.join(no)} |")
+        out.append(f"| {number[n]}. {meta[n]['name']} | {total}, in {len(rounds)} reading{'s' if len(rounds) > 1 else ''} | {sum(a['click'] for a in last)} of {len(last)} | {' '.join(no)} | {CHANGED.get(n, {}).get('top', '')} |")
     return out
 
 
@@ -215,7 +216,8 @@ def main():
     every = [a for r in got.values() for v in r.values() for a in v]
     last = [a for r in got.values() for a in r[max(r)]]
     for k, v in {"PAGES": len(listed), "ROWS": marks + len(settled) + len(terms), "LABELS": labels, "READERS": len(every), "CLICKS": sum(a["click"] for a in every), "LASTREADERS": len(last),
-                 "LASTCLICKS": sum(a["click"] for a in last), "NOS": sum(not a["click"] for a in every), "NOPARTNER": sum(not a["click"] for a in every if a["who"] == "partner"),
+                 "LASTCLICKS": sum(a["click"] for a in last), "NOFIGURE": sum(not json.load(open(os.path.join(PAGES, n + ".json"), encoding="utf-8"))["line"].get("figures") for n in listed),
+                 "CHANGEDTOP": sum(bool(r["top"]) for r in CHANGED.values()), "NOS": sum(not a["click"] for a in every), "NOPARTNER": sum(not a["click"] for a in every if a["who"] == "partner"),
                  "FIRSTLINE": sum(bool(FIRST.search(str(a["one_change"]))) for a in every), "READPAGES": len(got), "CLASHES": len(settled), "TERMS": len(terms)}.items():
         text = text.replace("{{" + k + "}}", f"{v:,}")
     unfilled = re.findall(r"\{\{[A-Z]+\}\}", text)

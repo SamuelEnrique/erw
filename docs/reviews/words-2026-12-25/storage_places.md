@@ -48,11 +48,11 @@ A visitor asks: How much battery power does my state have, and what is being bui
 - large battery: a battery at a site of one megawatt or more, not one at home
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
-- battery hours: how many hours a full battery lasts at full power
+- battery hours: how many hours a full battery can run at full power
 - battery unit: one entry on EIA's list, from a single container to a whole site
 - being built or planned: reported to the federal government by its developer; some are never built
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California

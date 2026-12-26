@@ -72,7 +72,7 @@ A visitor asks: What does this company run, what does it plan, and how big is it
 - generator: one entry on EIA's list: a turbine, or a block of panels or batteries
 - nuclear regulator (NRC): U.S. Nuclear Regulatory Commission, the federal agency that licenses reactors
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - deal: a sale, a financing or a power contract that a news story reported

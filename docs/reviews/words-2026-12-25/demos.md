@@ -25,13 +25,13 @@ A visitor asks: What can this site tell me, before I use it?
 
 **Defined on this page, on pointing at the word:**
 
-- battery hours: how many hours a full battery lasts at full power
+- battery hours: how many hours a full battery can run at full power
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - wholesale price: what power costs before a utility delivers it, not what most homes pay
 - real-time price: the price set every few minutes as the power is used
 - day-ahead price: the price an auction sets the day before for each hour's power
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 
 **Where the figure comes from:**
 

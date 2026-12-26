@@ -411,42 +411,42 @@
    "why": "The old words set a day against an hour: all three."
   },
   {
-   "when": "when a day is chosen: Winter Storm Uri",
+   "when": "a day is chosen: Winter Storm Uri",
    "today": "2021-02-15, the first day of ERCOT's rotating outages.",
    "at": "site/data/battery_levels.json:15",
    "new": "{15 February 2021}, the first day of the blackouts of Winter Storm Uri. For {14} hours of it the wholesale price in Texas was above USD {8} a kilowatt-hour.",
    "why": "Says what a price near the cap was."
   },
   {
-   "when": "when a day is chosen: the spring day",
+   "when": "a day is chosen: the spring day",
    "today": "2026-04-26: the narrowest range of real-time prices of any day, March to May 2026.",
    "at": "site/data/battery_levels.json:661",
    "new": "{26 April 2026}: on no other day from March to May 2026 did the Texas price move so little, {1.8} cents a kilowatt-hour from lowest to highest.",
    "why": "Without 'range'."
   },
   {
-   "when": "when a day is chosen: the day with a lot of solar power",
+   "when": "a day is chosen: the day with a lot of solar power",
    "today": "2026-08-29: solar made 19.5 percent of ERCOT's net generation, the most of the days the warehouse holds EIA's fuel mix for (32 complete days, 2026-08-26 to 2026-09-26).",
    "at": "site/data/battery_levels.json:984",
    "new": "{29 August 2026}: solar plants made {19.5} percent of the electricity on the Texas grid, the most of the {32} days we had figures for.",
    "why": "Without the warehouse."
   },
   {
-   "when": "when a day is chosen: the day when power cost less than nothing",
+   "when": "a day is chosen: the day when power cost less than nothing",
    "today": "2025-01-05: the lowest average real-time price of any day since 2015.",
    "at": "site/data/battery_levels.json:1307",
    "new": "{5 January 2025}: the lowest average price of any day in Texas since {2015}. For {17} hours whoever took power was paid to take it.",
    "why": "Says what a price below zero means."
   },
   {
-   "when": "when a day is chosen: the cheapest midday",
+   "when": "a day is chosen: the cheapest midday",
    "today": "2026-04-27: the lowest midday price of any day held from 2025-09-01 on, a mean of -22.13 USD/MWh from 10:00 to 15:00 Pacific, when California's solar floods the grid.",
    "at": "site/data/battery_levels.json:1630",
    "new": "{27 April 2026}: from 10 a.m. to 3 p.m. the price in Southern California was {2.2} cents a kilowatt-hour below zero on average, the lowest midday of the {441} days we compared.",
    "why": "The hours in words, the unit of the page."
   },
   {
-   "when": "when a day is chosen: the evening the price rose most",
+   "when": "a day is chosen: the evening the price rose most",
    "today": "2026-07-24: the largest rise of any day held from 2025-09-01 on, from a 53.37 USD/MWh mean at 12:00 to 15:00 Pacific to 462.27 at 18:00 to 21:00, 408.90 USD/MWh, as the sun sets and demand stays high.",
    "at": "site/data/battery_levels.json:1954",
    "new": "{24 July 2026}: from early afternoon to evening the price in Southern California rose by {41} cents a kilowatt-hour, the most of the {441} days we compared.",
@@ -502,7 +502,7 @@
    "why": "The figures are those of 10 August 2023; the unit is the page's."
   },
   {
-   "when": "when the game is over, under that sentence",
+   "when": "the game is over, under that sentence",
    "today": "",
    "at": "",
    "new": "USD {16.18} of the perfect battery's USD {60.97} is the game's bonus for the most expensive hour. Without it the same plan earns USD {44.79}.",
@@ -572,14 +572,14 @@
    "why": "An engineer asked which prices, and the name of California's market."
   },
   {
-   "when": "when a reader points at the best scores",
+   "when": "a reader points at the best scores",
    "today": "The leaderboard ranks version 5 plays only against version 5 plays with the same mode, battery and add-ons",
    "at": "site/app/play/battery/page.tsx:130",
    "new": "The score is what you earned, in dollars. Only games of the same day, the same difficulty and the same battery are ranked together.",
    "why": "Nothing said what a score is, nor that a bigger battery is ranked apart."
   },
   {
-   "when": "when the text or the picture to share is made",
+   "when": "the text or the picture to share is made",
    "today": "I earned with one home battery percent of perfect foresight No battery My fleet of homes",
    "at": "site/app/play/battery/Game.tsx:134",
    "new": "{A hot August day, 10 August 2023}: I earned USD {n} with a home battery, {n} percent of what the perfect battery made. The prices are real, the battery is not.",

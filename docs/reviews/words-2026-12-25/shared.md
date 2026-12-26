@@ -21,9 +21,9 @@ A visitor asks: What is this site, and where do I find what I came for?
 | 6.13 | the menu, Grid | Spare power | Surplus power | |
 | 6.14 | the menu, Infrastructure | Capital flows | Money raised | |
 | 6.15 | the menu, Infrastructure: the heading over its last names | States and authorities | By state and place | |
-| 6.16 | the menu, Infrastructure, under By state and place | Queues by place | Waiting to connect, by utility | |
+| 6.16 | the menu, Infrastructure, under By state and place | Queues by place | Requests to connect, by utility | |
 | 6.17 | the menu, Analysis | Events | Storms and heat waves | |
-| 6.18 | the menu, Analysis | AI energy use | Energy one AI question takes | |
+| 6.18 | the menu, Analysis | AI energy use | Energy AI uses | |
 | 6.19 | the menu, Games | What is on a bill | What a power bill pays for | |
 | 6.20 | the menu, Games | The EV game | Electric or gasoline car | |
 | 6.21 | on each name in the menu | (nothing) | {the title of that page} | |
@@ -69,8 +69,8 @@ A visitor asks: What is this site, and where do I find what I came for?
 | 6.61 | the same chart as a table | Assumption, Step | Setting, Change tried | |
 | 6.62 | two scenarios on a phone, read aloud | The scenario in view | The scenario you are looking at | |
 | 6.63 | two scenarios side by side, the last column | B against A | B compared with A | |
-| 6.64 | the counts of our data (Data and methods, About) | Rows in the warehouse | Rows of data we hold, open or not | |
-| 6.65 | the counts of our data | Tables | Tables we hold | |
+| 6.64 | the counts of our data (Data and methods, About) | Rows in the warehouse | Rows of data we have, open or not | |
+| 6.65 | the counts of our data | Tables | Tables we have | |
 | 6.66 | the counts of our data | Public | Of these, free to publish | |
 | 6.67 | after a table's name: the publisher's own figures | source | as published | |
 | 6.68 | on as published | As the publisher published it, reshaped only | The publisher's own figures; only the layout is ours | |
@@ -113,7 +113,7 @@ A visitor asks: What is this site, and where do I find what I came for?
 
 **Defined on this page, on pointing at the word:**
 
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
@@ -125,7 +125,7 @@ A visitor asks: What is this site, and where do I find what I came for?
 - day-ahead price: the price an auction sets the day before for each hour's power
 - real-time price: the price set every few minutes as the power is used
 - local price: the wholesale price of power at one point on the grid
-- PADD: one of five federal oil regions, such as the Gulf Coast or East Coast
+- PADD: one of five federal oil districts, such as the Gulf Coast or East Coast
 - curtailment: wind or solar power that was available and not taken
 - congestion: full lines that keep cheap power from reaching some places
 - severance tax: a state tax on oil, gas, coal and other minerals taken from the ground

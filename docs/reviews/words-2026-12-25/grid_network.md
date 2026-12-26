@@ -130,7 +130,7 @@ A visitor asks: Which parts of the country send power to which, hour by hour?
 - day-ahead price: the price an auction sets the day before for each hour's power
 - peak hours: 6 a.m. to 10 p.m. on working days; California's market adds Saturdays
 - hub: a set of points on the wires whose average price stands for an area
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 
 **Where the figure comes from:**

@@ -357,6 +357,10 @@
   {
    "term": "not known",
    "means": "Berkeley Lab's record does not say what became of the request"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
   }
  ],
  "messages": [

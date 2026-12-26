@@ -65,6 +65,8 @@ A visitor asks: Where is wholesale power cheapest in Texas, California and the c
 - grid: here, the area one grid operator runs, such as most of Texas
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
+- SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
+- MISO: Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 
 **Where the figure comes from:**

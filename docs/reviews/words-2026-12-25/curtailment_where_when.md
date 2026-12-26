@@ -74,7 +74,7 @@ A visitor asks: When and where is there more electricity than buyers want?
 - hub: a set of points on the wires whose average price stands for an area
 - zone: an area where everyone buying power for customers pays one average price
 - grid: here, the area one grid operator runs, such as most of Texas
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle

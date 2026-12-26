@@ -361,42 +361,42 @@
    "why": "A third date that fitted neither price."
   },
   {
-   "when": "when a reader points at the miles",
+   "when": "a reader points at the miles",
    "today": "15,000 miles a year: the yearly distance fueleconomy.gov's fuel cost estimates assume (its 2025 Fuel Economy Guide)",
    "at": "site/lib/ev.ts:11",
    "new": "{15,000} miles a year is what the government's fueleconomy.gov counts with. Change it to yours.",
    "why": "Without the name of the guide."
   },
   {
-   "when": "when a reader points at the gasoline car's miles a gallon",
+   "when": "a reader points at the gasoline car's miles a gallon",
    "today": "27 mpg: the 2025 Chevrolet Equinox FWD, combined city and highway (fueleconomy.gov, vehicle 48061)",
    "at": "site/lib/ev.ts:12",
    "new": "{27} miles a gallon is the 2025 Chevrolet Equinox, city and highway together, from fueleconomy.gov.",
    "why": "Without the vehicle's number."
   },
   {
-   "when": "when a reader points at the electric car's use",
+   "when": "a reader points at the electric car's use",
    "today": "0.31 kWh a mile: the 2025 Chevrolet Equinox EV FWD, 31.24 kWh per 100 miles combined (fueleconomy.gov, vehicle 48697)",
    "at": "site/lib/ev.ts:13",
    "new": "{0.31} kilowatt-hours a mile, counted at the plug, is the 2025 Chevrolet Equinox EV, from fueleconomy.gov: one kilowatt-hour takes it about {3} miles.",
    "why": "Says how far one goes, and that it is counted at the plug (site/app/play/ev/Decisions.tsx, the choice named cars)."
   },
   {
-   "when": "when a reader points at the price of the gasoline car",
+   "when": "a reader points at the price of the gasoline car",
    "today": "$28,600: the starting price Chevrolet lists for the 2025 Equinox LT, before destination (chevrolet.com, its previous-year page, as a search read it on 15 October 2026). To confirm: type the price a dealer quotes you",
    "at": "site/lib/ev.ts:14",
    "new": "USD {28,600} is the starting price of the 2025 Chevrolet Equinox LT, as we read it on {15 October 2026}. Delivery to the dealer costs extra. Better to type the price a dealer quotes you.",
    "why": "'To confirm' is a note to ourselves."
   },
   {
-   "when": "when a reader points at the price of the electric car",
+   "when": "a reader points at the price of the electric car",
    "today": "$33,600: the starting price of the 2025 Equinox EV LT1 before destination; GM's own announcement gave $34,995 with the $1,395 destination charge (as a search read it on 15 October 2026). To confirm: type the price a dealer quotes you",
    "at": "site/lib/ev.ts:15",
    "new": "USD {33,600} is the starting price of the 2025 Chevrolet Equinox EV, as we read it on {15 October 2026}. Delivery to the dealer costs extra. Better to type the price a dealer quotes you.",
    "why": "The same."
   },
   {
-   "when": "when a reader points at the interest rate",
+   "when": "a reader points at the interest rate",
    "today": "5 percent: a round rate the game chooses, for you to change. It says how much less money counts the later it comes.",
    "at": "site/lib/ev.ts:20",
    "new": "{5} percent is our choice. Put in what your money would earn if you kept it, or what a loan for the car would cost.",

@@ -73,7 +73,7 @@ A visitor asks: How many requests to join the grid get built in California, Texa
 - developer: a company that finds sites, builds on them, and often sells them on
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - median: the middle value, with half of the others above it and half below
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - CAISO: California Independent System Operator, the grid operator for most of California
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle

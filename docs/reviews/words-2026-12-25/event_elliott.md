@@ -30,7 +30,7 @@ A visitor asks: What happened to the power in the Christmas storm of 2022, Winte
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - capacity: the most power a plant or battery can deliver at any one moment
 - wholesale price: what power costs before a utility delivers it, not what most homes pay
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
 - MISO: Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
@@ -38,7 +38,7 @@ A visitor asks: What happened to the power in the Christmas storm of 2022, Winte
 - NYISO: New York Independent System Operator, the grid operator for New York State
 - ISO-NE: ISO New England, the grid operator for the six New England states
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
-- FERC: Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power
+- FERC: Federal Energy Regulatory Commission: oversees interstate gas pipelines and wholesale power, except ERCOT's
 - NERC: North American Electric Reliability Corporation, which sets the grid's reliability rules
 - UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 

@@ -166,7 +166,7 @@ A visitor asks: How do the regions of the country compare as places for a new da
 **Defined on this page, on pointing at the word:**
 
 - region: one of the thirteen areas EIA splits the Lower 48 into
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - Lower 48: the United States without Alaska and Hawaii
 - hub: a set of points on the wires whose average price stands for an area
@@ -197,10 +197,11 @@ A visitor asks: How do the regions of the country compare as places for a new da
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour
-- FERC: Federal Energy Regulatory Commission: rules on gas pipelines, big power lines and wholesale power
+- FERC: Federal Energy Regulatory Commission: oversees interstate gas pipelines and wholesale power, except ERCOT's
 - not published: the publisher left this figure out of its own table
 - we have no figure: nobody has published one that we have found, or we have not collected it
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
+- MISO: Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana
 
 **Where the figure comes from:**
 

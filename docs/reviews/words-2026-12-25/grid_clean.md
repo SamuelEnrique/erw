@@ -77,7 +77,7 @@ A visitor asks: How clean is my grid's electricity, and at what hour is it clean
 - covered in the same hour: carbon-free power that was made in the very hour the customer used it
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
@@ -85,6 +85,7 @@ A visitor asks: How clean is my grid's electricity, and at what hour is it clean
 - clean: here, little CO2 for each megawatt-hour; other pollution is not counted
 - grid: here, the area one grid operator runs, such as most of Texas
 - day-ahead price: the price an auction sets the day before for each hour's power
+- ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 
 **Where the figure comes from:**
 

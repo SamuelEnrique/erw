@@ -407,6 +407,10 @@
   {
    "term": "Henry Hub",
    "means": "the Louisiana pipeline junction whose gas price the country quotes"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
   }
  ],
  "messages": [

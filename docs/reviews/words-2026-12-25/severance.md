@@ -73,6 +73,7 @@ A visitor asks: How much of my oil or gas does the state take, and could it be l
 - Henry Hub: the Louisiana pipeline junction whose gas price the country quotes
 - local tax on production (ad valorem): a New Mexico county tax on the value of the oil or gas produced
 - tax district: an area with a local tax rate of its own, numbered within each county
+- EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 
 **Where the figure comes from:**
 

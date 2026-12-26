@@ -65,7 +65,7 @@ A visitor asks: What is happening to US energy, and where can I find numbers I c
 | 1.57 | Games, in its line | eleven problem sets for a class | use the problem sets in class | |
 | 1.58 | Games: the words beside its figure | Batteries EIA lists as operating in ERCOT, standby and out-of-service units among them, the real fleet the battery game sets beside your own. | What the large batteries on Texas's main grid could deliver together (EIA) | |
 | 1.59 | at the foot; Data and methods is the link | Every figure of the strip and the groups is read from the ERW's tables and checked against them, and today's chart from its table | Where each figure comes from, and how it is worked out: Data and methods | |
-| 1.60 | Message: always, one line in place of the empty prices of the strip | license needed | New York, New England, and the Mid-Atlantic to Illinois (PJM): showing their prices needs the publisher's permission. Midwest to Louisiana (MISO): not shown while we review MISO's terms. We hold no prices for the Southeast and most of the West. | |
+| 1.60 | Message: always, one line in place of the empty prices of the strip | license needed | New York, New England, and the Mid-Atlantic to Illinois (PJM): not shown without their publishers' permission. Midwest to Louisiana (MISO): not shown while we review MISO's terms. We have no prices for the Southeast and most of the West. | |
 | 1.61 | Message: the newest price of a grid has not arrived | latest_prices has no row for ercot:HB_HUBAVG | The newest price here has not reached us yet. Press to see the earlier ones. | |
 | 1.62 | Message: the newest price of a fuel has not arrived | eia_fuel_spot_prices has no row for eia:henry_hub | EIA's newest price has not reached us yet. Press to see the earlier ones. | |
 | 1.63 | Message: no daily chart has been drawn | No daily chart is held yet (docs/digest/charts/ is empty). | No chart to show just now; one is drawn on most weekdays. The prices above are not affected. | |
@@ -80,7 +80,7 @@ A visitor asks: What is happening to US energy, and where can I find numbers I c
 - wholesale price: what power costs before a utility delivers it, not what most homes pay
 - USD per megawatt-hour: the unit wholesale power is priced in; USD 10 is one cent a kilowatt-hour
 - real-time price: the price set every few minutes as the power is used
-- spot price: the price for delivery within days, not at a later date
+- spot price: the price for a sale delivered soon: next-day gas, crude within weeks
 - Henry Hub: the Louisiana pipeline junction whose gas price the country quotes
 - MMBtu: one million British thermal units, the unit gas is priced in
 - WTI: West Texas Intermediate, the main US crude oil price
@@ -90,7 +90,7 @@ A visitor asks: What is happening to US energy, and where can I find numbers I c
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
 - PJM: PJM Interconnection, the grid operator from New Jersey to Illinois
 - MISO: Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - kilowatt-hour (kWh): the unit on a home power bill; a thousand make one megawatt-hour

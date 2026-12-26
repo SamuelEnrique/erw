@@ -103,15 +103,16 @@ A visitor asks: How much do real batteries in Texas take in, beside what they co
 - day-ahead price: the price an auction sets the day before for each hour's power
 - reserves: standby power, and fine adjustments, that a grid operator pays for
 - award: the amount a grid operator agreed to buy from a battery or plant
-- battery hours: how many hours a full battery lasts at full power
-- charging: taking in energy to store it, from the grid or a plant beside it
-- discharging: giving stored energy back to the grid
+- battery hours: how many hours a full battery can run at full power
+- charging: taking in electricity to store it, from the grid or a plant beside it
+- discharging: giving stored electricity back to the grid
 - kilowatt (kW): one thousand watts of power; a US home uses 1.2 on average
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - median: the middle value, with half of the others above it and half below
 - we have no figure: nobody has published one that we have found, or we have not collected it
+- EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 
 **Where the figure comes from:**
 

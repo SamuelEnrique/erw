@@ -339,6 +339,10 @@
   {
    "term": "tax district",
    "means": "an area with a local tax rate of its own, numbered within each county"
+  },
+  {
+   "term": "EIA",
+   "means": "U.S. Energy Information Administration, the federal government's energy statistics office"
   }
  ],
  "messages": [

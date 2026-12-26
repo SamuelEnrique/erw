@@ -23,7 +23,7 @@ A visitor asks: What did the June 2025 heat do to demand for power, from the Mid
 
 - earlier years: the matching days of the two years before, Sunday against Sunday, averaged
 - demand: the power the grid has to supply, averaged over each hour
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - megawatt (MW): one million watts; while it flows, enough for about eight hundred US homes
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - carbon intensity: the CO2 released for each megawatt-hour made

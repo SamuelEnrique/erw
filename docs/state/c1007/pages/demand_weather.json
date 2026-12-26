@@ -278,6 +278,10 @@
   {
    "term": "grid operator",
    "means": "whoever runs a region's high-voltage grid; in seven regions, also its market"
+  },
+  {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
   }
  ],
  "messages": [

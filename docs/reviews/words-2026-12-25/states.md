@@ -100,7 +100,7 @@ A visitor asks: What does each state make its electricity from, and what do its 
 - being built or planned: on EIA's list and not yet in service; some are never built
 - nominal dollars: dollars as they were spent that year, not adjusted for inflation
 - balancing authority: whoever keeps supply equal to demand in one area; the largest are grid operators
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - severance tax: a state tax on oil, gas, coal and other minerals taken from the ground
 - trillion Btu (TBtu): a trillion British thermal units, about the energy in 28,000 homes' yearly electricity
 - EIA: U.S. Energy Information Administration, the federal government's energy statistics office

@@ -393,7 +393,7 @@
    "title": {
     "today": "Queues outside the seven grids",
     "at": "site/lib/pages.ts:130",
-    "new": "Waiting to connect, by utility"
+    "new": "Requests to connect, by utility"
    },
    "line": {
     "today": "The public interconnection queues of the utilities and federal power marketers of the West and the Southeast, outside the seven grid operators, and",
@@ -471,7 +471,7 @@
    "title": {
     "today": "Energy per AI query, as published",
     "at": "site/lib/pages.ts:147",
-    "new": "Energy one AI question takes"
+    "new": "Energy AI uses"
    },
    "line": {
     "today": "Each figure the publications read so far print for the energy of an AI query, a training run, a deployment or a fleet, in the publication's own",
@@ -528,7 +528,7 @@
    "line": {
     "today": "Eleven sets of questions for a class: know your grid; prices and your bill; when the grid broke; storage and taxes; networks and money; five on the",
     "at": "site/lib/pages.ts:165",
-    "new": "Eleven sets of questions for a class, each worked from this site's data."
+    "new": "Eleven sets of questions on US energy, each answered step by step."
    }
   },
   {

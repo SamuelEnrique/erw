@@ -924,6 +924,14 @@
   {
    "term": "repeating an earlier day",
    "means": "the simplest forecast: each hour copies the same hour of an earlier day"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
+  },
+  {
+   "term": "MISO",
+   "means": "Midcontinent Independent System Operator, the grid operator from Minnesota to Louisiana"
   }
  ],
  "messages": [

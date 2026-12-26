@@ -221,6 +221,7 @@ A visitor asks: What would a datacenter pay for its electricity, and where would
 - SPP: Southwest Power Pool, the grid operator from North Dakota to the Texas Panhandle
 - not shown without its publisher's permission: its publisher must agree in writing before we show it, and has not yet
 - we have no figure: nobody has published one that we have found, or we have not collected it
+- EIA: U.S. Energy Information Administration, the federal government's energy statistics office
 
 **Where the figure comes from:**
 

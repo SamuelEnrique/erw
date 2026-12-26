@@ -295,6 +295,10 @@
   {
    "term": "Flex Alert",
    "means": "a call from California's grid operator to use less power for some hours"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
   }
  ],
  "messages": [

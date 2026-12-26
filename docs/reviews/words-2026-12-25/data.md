@@ -10,8 +10,8 @@ A visitor asks: Where does a figure come from, may I use it, and how do I cite i
 | 80.2 | **Under the title** | Every table in the site's catalogue, the publisher it comes from, and how each tool computes what it shows. | Each table names its source, and the open ones download as a spreadsheet file, such as US crude oil imports month by month since 1920. | |
 | 80.3 | **Try first** | To cite a table today, copy the line that begins # Cite: at the top of its CSV. | Open the list of tables and press Download beside the one you want: the file's first lines name its source, ready to cite. | |
 | 80.4 | the browser's tab | Data and methods | Find, download and cite US energy data | |
-| 80.5 | three counts under the title | Rows in the warehouse | Rows of data we hold, open or not | |
-| 80.6 | three counts under the title | Tables | Tables we hold | |
+| 80.5 | three counts under the title | Rows in the warehouse | Rows of data we have, open or not | |
+| 80.6 | three counts under the title | Tables | Tables we have | |
 | 80.7 | three counts under the title | Public | Of these, free to publish | |
 | 80.8 | under the counts | What {Cost of power} reads, and where it comes from | For example, the tables behind the page {What a datacenter would pay for electricity} | |
 | 80.9 | that example | Table, Last read, Kind | Table, Updated here on, Published or worked out | |

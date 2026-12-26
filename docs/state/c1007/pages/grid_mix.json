@@ -692,6 +692,14 @@
   {
    "term": "grid",
    "means": "here, the area one grid operator runs, such as Texas or California"
+  },
+  {
+   "term": "CAISO",
+   "means": "California Independent System Operator, the grid operator for most of California"
+  },
+  {
+   "term": "PJM",
+   "means": "PJM Interconnection, the grid operator from New Jersey to Illinois"
   }
  ],
  "messages": [

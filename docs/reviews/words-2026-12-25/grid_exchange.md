@@ -65,7 +65,7 @@ A visitor asks: Which parts of the US lean on their neighbors for power, and by 
 
 - imports and exports: power crossing between one grid and its neighbors; grid operators say interchange
 - taken in minus sent out: power from all neighbors, minus power sent to them; engineers say net imports
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - Lower 48: the United States without Alaska and Hawaii
 - region: one of the thirteen areas EIA splits the Lower 48 into
 - demand: the power the grid has to supply, averaged over each hour

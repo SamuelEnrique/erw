@@ -442,6 +442,10 @@
   {
    "term": "day-ahead price",
    "means": "the price an auction sets the day before for each hour's power"
+  },
+  {
+   "term": "ERCOT",
+   "means": "Electric Reliability Council of Texas, the grid operator for most of Texas"
   }
  ],
  "messages": [

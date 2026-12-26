@@ -179,7 +179,14 @@
    "why": "Two readers took the figures for the two states, and one asked how the two grids differ to begin with (site/lib/siting.ts:765; question 2 of Networks and money: ERCOT has two neighbors)."
   },
   {
-   "when": "always, under the opening line",
+   "when": "always, under that: what you do in this set",
+   "today": "After this set a student can {can}.",
+   "at": "site/app/learn/problems/[slug]/page.tsx:95",
+   "new": "You find the hour of highest demand, work out what share of the electricity came from gas, and say how much more, or how many times more, one grid used than the other.",
+   "why": "What you do, not what you will be able to do: 'reads like a language course', said the student. Each set's own sentence is in each, under look."
+  },
+  {
+   "when": "always, after that",
    "today": "Every answer is computed from the warehouse's tables when the page is built, so the numbers move as the data updates.",
    "at": "site/app/learn/problems/[slug]/page.tsx:93",
    "new": "The figures are the newest we have, and change as more come in. For figures that stay the same, take the dated copy.",
@@ -193,18 +200,11 @@
    "why": "Said where it matters, beside the answer it explains."
   },
   {
-   "when": "always, after that",
-   "today": "After this set a student can {can}.",
-   "at": "site/app/learn/problems/[slug]/page.tsx:95",
-   "new": "You pick out a day's highest hour, add up what gas plants made, and work out how much more, how many times more, and what percent.",
-   "why": "What you do, not what you will be able to do: 'reads like a language course', said the student. Each set's own sentence is in each, under look."
-  },
-  {
-   "when": "always, in the box for teachers",
+   "when": "always, in the box for teachers of the set Two power grids compared, Texas and California",
    "today": "About 45 minutes. Prerequisites: MW against MWh, reading a daily and an hourly table. Students should open /grid/ercot, /grid/caiso, /mix, /storage and /emissions, and the tables linked under each question on /data.",
    "at": "site/lib/problems.ts:644",
    "new": "About {45} minutes. It helps to know that a megawatt is a rate, like a speed, and a megawatt-hour an amount, like a distance, and to be able to read a table. Open the pages below first.",
-   "why": "The student could not tell whether she met the old demand. Each set's own words for this box are in each, under teacher."
+   "why": "The student could not tell whether she met the old demand. Now the sentence says what the two units are."
   },
   {
    "when": "always, under a question about one day",
@@ -233,6 +233,76 @@
    "at": "site/app/learn/problems/[slug]/[edition]/page.tsx:33",
    "new": "The figures of this copy were fixed on {21 November 2026} and do not change, so the whole class has the same answers as its teacher. The teacher's copy is open to everyone.",
    "why": "Why to use it, and what a teacher must know before handing it out."
+  },
+  {
+   "when": "always, in the box for teachers of the set Power prices and a home bill",
+   "today": "About 40 minutes. Prerequisites: a weighted average, USD per MWh against cents per kWh (divide by 10). Students should open /cost-of-power, /learn/bill and the method page for the cost of power.",
+   "at": "site/lib/problems.ts:647",
+   "new": "About {40} minutes. It helps to know a weighted average, and that USD {10} a megawatt-hour is one cent a kilowatt-hour. Open the pages below first.",
+   "why": "The unit is explained instead of 'divide by 10'."
+  },
+  {
+   "when": "always, in the box for teachers of the set How two storms and two heat waves strained power grids",
+   "today": "About 50 minutes. Prerequisites: percent change, a baseline (the same weekdays of earlier years). Students should open /events and the four event pages, and read each page's note on what contradicted the headline story.",
+   "at": "site/lib/problems.ts:650",
+   "new": "About {50} minutes. You should be able to work out a percent change. Each event is measured against the same days of earlier years. On its own page, read what did not fit the story told at the time.",
+   "why": "'Prerequisites' and 'baseline' in plain words."
+  },
+  {
+   "when": "always, in the box for teachers of the set Batteries in Texas, and the taxes on oil and gas",
+   "today": "About 45 minutes. Prerequisites: MWh against kWh, a percent of value, a round trip efficiency. Students should open /storage, /play/battery, /cost-of-power and /severance, and read the cited rule behind each tax.",
+   "at": "site/lib/problems.ts:654",
+   "new": "About {45} minutes. You should be able to take a percentage of a value and turn megawatt-hours into kilowatt-hours. Open the pages below first, and read the law behind each tax.",
+   "why": "Without the addresses, which stand as links under this box."
+  },
+  {
+   "when": "always, in the box for teachers of the set Power sent between grids, and what power plants earn",
+   "today": "About 45 minutes. Prerequisites: MW against MWh, a weighted price, a ratio. Students should open /network (pick ERCOT, slide to the last hour), /cost-of-power/seller (solar, then battery, at ERCOT) and the Uri event page. The network's hour moves as the hourly refresh runs; the money questions move when the seller's snapshot is rebuilt.",
+   "at": "site/lib/problems.ts:658",
+   "new": "About {45} minutes. You should know a ratio and a weighted price. On the page about the network choose Texas and the last hour; on the page about what a plant could earn choose solar, then the battery. The network's figures change every hour.",
+   "why": "Without the workings of our refresh."
+  },
+  {
+   "when": "always, in the box for teachers of the set Power that crosses from one region to another",
+   "today": "About 45 minutes. Prerequisites: MWh, the sign of a flow (above zero an import), a ratio. Students should open /supply and its section The whole country (pick Tennessee), read the tables Net imports by month and by neighbour and Who trades with whom, and the method page of the regions. The page writes GWh: divide a file's MWh by 1,000.",
+   "at": "site/lib/problemsets/who-trades-with-whom.ts:22",
+   "new": "About {45} minutes. Above zero, a region took electricity in; below zero, it sent electricity out. On the supply page go to Electricity: who sends it to whom, region by region, and choose Tennessee. The page counts in gigawatt-hours, a thousand megawatt-hours each.",
+   "why": "Says what above and below zero mean, and names the part of the page as it is now called."
+  },
+  {
+   "when": "always, in the box for teachers of the set Two winter storms, hour by hour and region by region",
+   "today": "About 45 minutes. Prerequisites: MW, a baseline (the same days of earlier years), the sign of a flow. Students should open /events/elliott-2022 and /events/uri-2021 at The whole country, read the table Each region across the event, pick a region under A region hour by hour and read its charts at the hour a question names (UTC).",
+   "at": "site/lib/problemsets/storm-across-the-country.ts:23",
+   "new": "About {45} minutes. Each storm is measured against the same days of earlier years. On its page go down to the part on every region, choose the one asked for, and read the charts at the hour the question names, which is given in UTC.",
+   "why": "The old words list three headings; the reader needs to know how far down to go."
+  },
+  {
+   "when": "always, in the box for teachers of the set How much sun, wind and underground heat America has",
+   "today": "About 40 minutes. Prerequisites: a unit and what it measures (m/s, kWh per square metre per day, MW, MWh, tonnes), a ratio, a share. Students should open the resources tab of /map, switch each layer on and read its legend, and open the Method note at the foot for each layer's unit, vintage and grain. Some figures (a layer's totals) are in the list of layers itself, site/data/resources/manifest.json.",
+   "at": "site/lib/problemsets/under-the-ground-and-in-the-wind.ts:20",
+   "new": "About {40} minutes. You should be able to work out a ratio and a percentage. On the map switch each layer on and read its key; the note at the foot gives its unit and year. Some totals are only in the data file.",
+   "why": "The old words name a file no reader can find."
+  },
+  {
+   "when": "always, in the box for teachers of the set What US factories run on, by industry and by state",
+   "today": "About 45 minutes. Prerequisites: TBtu (a trillion British thermal units), a share, a ratio, the difference between a survey of factories and a count of a whole sector. Students read site/data/industry.json, the file the industry page draws, and the method note; every figure is EIA's as printed.",
+   "at": "site/lib/problemsets/where-energy-goes.ts:25",
+   "new": "About {45} minutes. Energy is counted in trillions of British thermal units (TBtu). One source is a survey of factories, the other a count of all industry, farms and mines included, so their totals differ. Every figure is EIA's, as printed.",
+   "why": "The two sources give different totals: said, not hinted at."
+  },
+  {
+   "when": "always, in the box for teachers of the set The power system where you live",
+   "today": "About 45 minutes. Prerequisites: MW against MWh, a share, a ratio, a difference in percentage points. Students open the Grid tool's map (/grid, the network view, Map), click the Tennessee Valley Authority and read the block Its own facts; then repeat any question for the authority they live in, from its own file under site/data/regions/authority/. The worked answers read site/data/regions/authority/tva.json, erco.json and ciso.json.",
+   "at": "site/lib/problemsets/your-own-balancing-authority.ts:33",
+   "new": "About {45} minutes. On the map of the network choose the Tennessee Valley Authority and read its own facts. Then ask the same questions of the grid operator where you live: the map has the same facts for the others.",
+   "why": "The old words name four files; the map shows the same facts."
+  },
+  {
+   "when": "always, in the box for teachers of the set How far off our forecast of Texas demand was",
+   "today": "About 45 minutes. Prerequisites: an absolute error, a mean, a percent of a value, a difference in percentage points, a ratio. Students open /forecast, read \"How it has done\" for Texas, and find each figure in site/data/predict/scores.json, the file the page draws. The ERW forecast is a model's output, not a published figure; the operator's forecast is the operator's own. The set asks how each scored and takes no side.",
+   "at": "site/lib/problemsets/a-forecasts-report-card.ts:32",
+   "new": "About {45} minutes. An error counts the same whether the forecast was too high or too low. On the forecast's page read the past results for Texas first. Our forecast comes from a model; the grid operator's is its own. The set takes no side.",
+   "why": "The old words name a file no reader can find."
   }
  ],
  "each": [
@@ -262,12 +332,7 @@
    "look": {
     "today": "read a grid's hourly demand and generation tables and compare two grids by a difference, a ratio and a share",
     "at": "site/lib/problemkit.ts:33",
-    "new": "You pick out a day's highest hour, add up what gas plants made, and work out how much more, how many times more, and what percent."
-   },
-   "teacher": {
-    "today": "About 45 minutes. Prerequisites: MW against MWh, reading a daily and an hourly table. Students should open /grid/ercot, /grid/caiso, /mix, /storage and /emissions, and the tables linked under each question on /data.",
-    "at": "site/lib/problems.ts:644",
-    "new": "About {45} minutes. It helps to know that a megawatt is a rate, like a speed, and a megawatt-hour an amount, like a distance, and to be able to read a table. Open the pages below first."
+    "new": "You find the hour of highest demand, work out what share of the electricity came from gas, and say how much more, or how many times more, one grid used than the other."
    }
   },
   {
@@ -297,11 +362,6 @@
     "today": "tell a load-weighted price from a simple one and find the wholesale share of a real retail bill",
     "at": "site/lib/problemkit.ts:40",
     "new": "You tell a plain average price from one weighted by how much power is used, and find the wholesale part of two example bills."
-   },
-   "teacher": {
-    "today": "About 40 minutes. Prerequisites: a weighted average, USD per MWh against cents per kWh (divide by 10). Students should open /cost-of-power, /learn/bill and the method page for the cost of power.",
-    "at": "site/lib/problems.ts:647",
-    "new": "About {40} minutes. It helps to know a weighted average, and that USD {10} a megawatt-hour is one cent a kilowatt-hour. Open the pages below first."
    }
   },
   {
@@ -309,7 +369,7 @@
    "title": {
     "today": "When the grid broke: four events",
     "at": "site/lib/problems.ts:649",
-    "new": "What storms and heat waves did to four power grids"
+    "new": "How two storms and two heat waves strained power grids"
    },
    "line": {
     "today": "Winter Storm Uri, CAISO's August 2020 heat, Winter Storm Elliott and ERCOT's 2023 heat, one question each and one comparing two.",
@@ -331,11 +391,6 @@
     "today": "measure an extreme event against a baseline of normal days and compare two events on the same figure",
     "at": "site/lib/problemkit.ts:48",
     "new": "You measure storms and heat waves against the same days of earlier years, then set two of them side by side."
-   },
-   "teacher": {
-    "today": "About 50 minutes. Prerequisites: percent change, a baseline (the same weekdays of earlier years). Students should open /events and the four event pages, and read each page's note on what contradicted the headline story.",
-    "at": "site/lib/problems.ts:650",
-    "new": "About {50} minutes. You should be able to work out a percent change. Each event is measured against the same days of earlier years. On its own page, read what did not fit the story told at the time."
    }
   },
   {
@@ -348,7 +403,7 @@
    "line": {
     "today": "How much energy ERCOT's batteries give back, when they charge and discharge, what one home battery cycle earns, and the oil and gas production taxes of three states.",
     "at": "site/lib/problems.ts:653",
-    "new": "At October 2026 wholesale prices in Texas, a home battery filled in the month's cheapest hour of the day and emptied in its most expensive would have earned 49 cents a day.",
+    "new": "At October 2026 wholesale prices in Texas, filling a home battery at eleven each morning, the cheapest hour, and emptying it at seven each evening, the most expensive, would have earned 49 cents a day.",
     "figures": [
      {
       "text": "49",
@@ -365,11 +420,6 @@
     "today": "compute a battery's round trip and one cycle's earnings, and a well's production tax in three states",
     "at": "site/lib/problemkit.ts:55",
     "new": "You find how much of the electricity put into Texas's batteries came back out, what one full charge earns at home, and the tax three states take on a thousand barrels of oil."
-   },
-   "teacher": {
-    "today": "About 45 minutes. Prerequisites: MWh against kWh, a percent of value, a round trip efficiency. Students should open /storage, /play/battery, /cost-of-power and /severance, and read the cited rule behind each tax.",
-    "at": "site/lib/problems.ts:654",
-    "new": "About {45} minutes. You should be able to take a percentage of a value and turn megawatt-hours into kilowatt-hours. Open the pages below first, and read the law behind each tax."
    }
   },
   {
@@ -382,7 +432,7 @@
    "line": {
     "today": "ERCOT's ties and the biggest exporter in the network's newest hour, a solar plant's capture rate, a battery's debt cover, and what a plant earned in Winter Storm Uri.",
     "at": "site/lib/problems.ts:657",
-    "new": "By buying and selling power alone, a large battery in Texas would have covered its loan in only 26 of the 99 months to September 2026, had every price been known in advance.",
+    "new": "Even with every price known in advance, a large battery in Texas that only bought and sold power would have made its loan payment in just 26 of the 99 months to September 2026.",
     "figures": [
      {
       "text": "26",
@@ -408,11 +458,6 @@
     "today": "read a grid's ties to its neighbors and judge what a solar plant and a battery earn against their debt",
     "at": "site/lib/problemkit.ts:62",
     "new": "You follow power from one grid to the next, see what price a solar plant got, and judge whether a battery could repay its loan."
-   },
-   "teacher": {
-    "today": "About 45 minutes. Prerequisites: MW against MWh, a weighted price, a ratio. Students should open /network (pick ERCOT, slide to the last hour), /cost-of-power/seller (solar, then battery, at ERCOT) and the Uri event page. The network's hour moves as the hourly refresh runs; the money questions move when the seller's snapshot is rebuilt.",
-    "at": "site/lib/problems.ts:658",
-    "new": "About {45} minutes. You should know a ratio and a weighted price. On the page about the network choose Texas and the last hour; on the page about what a plant could earn choose solar, then the battery. The network's figures change every hour."
    }
   },
   {
@@ -442,11 +487,6 @@
     "today": "read a region's net imports by neighbour, compare two sides' reports of one flow, and say which report a quoted number is",
     "at": "site/lib/problemsets/who-trades-with-whom.ts:27",
     "new": "You add up what the Tennessee Valley took from each neighbor in a month, and see how two sides can report one flow differently."
-   },
-   "teacher": {
-    "today": "About 45 minutes. Prerequisites: MWh, the sign of a flow (above zero an import), a ratio. Students should open /supply and its section The whole country (pick Tennessee), read the tables Net imports by month and by neighbour and Who trades with whom, and the method page of the regions. The page writes GWh: divide a file's MWh by 1,000.",
-    "at": "site/lib/problemsets/who-trades-with-whom.ts:22",
-    "new": "About {45} minutes. Above zero, a region took electricity in; below zero, it sent electricity out. On the page of supply open the part on the whole country and choose Tennessee. The page counts in gigawatt-hours, the file in megawatt-hours, a thousand to one."
    }
   },
   {
@@ -476,11 +516,6 @@
     "today": "find a region's highest hour of a storm, set it against the baseline, and read what ran and what moved in that hour",
     "at": "site/lib/problemsets/storm-across-the-country.ts:28",
     "new": "You find the hour when demand was highest in two storms, which plants ran in it, and how much power neighbors sent."
-   },
-   "teacher": {
-    "today": "About 45 minutes. Prerequisites: MW, a baseline (the same days of earlier years), the sign of a flow. Students should open /events/elliott-2022 and /events/uri-2021 at The whole country, read the table Each region across the event, pick a region under A region hour by hour and read its charts at the hour a question names (UTC).",
-    "at": "site/lib/problemsets/storm-across-the-country.ts:23",
-    "new": "About {45} minutes. Each storm is measured against the same days of earlier years. On its page open the part on the whole country, choose the region, and read the charts at the hour the question names, which is given in UTC."
    }
   },
   {
@@ -510,11 +545,6 @@
     "today": "read a resource layer's legend and unit, tell a resource estimate from a power plant's output, and turn MWh per MW into hours",
     "at": "site/lib/problemsets/under-the-ground-and-in-the-wind.ts:25",
     "new": "You read maps of wind, sun, underground heat, dams and plant matter, each in its own unit, and turn a year's energy into hours at full power."
-   },
-   "teacher": {
-    "today": "About 40 minutes. Prerequisites: a unit and what it measures (m/s, kWh per square metre per day, MW, MWh, tonnes), a ratio, a share. Students should open the resources tab of /map, switch each layer on and read its legend, and open the Method note at the foot for each layer's unit, vintage and grain. Some figures (a layer's totals) are in the list of layers itself, site/data/resources/manifest.json.",
-    "at": "site/lib/problemsets/under-the-ground-and-in-the-wind.ts:20",
-    "new": "About {40} minutes. You should be able to work out a ratio and a percentage. On the map switch each layer on and read its key; the note at the foot gives its unit and year. Some totals are only in the data file."
    }
   },
   {
@@ -543,12 +573,7 @@
    "look": {
     "today": "read the industrial sector's energy by source and by industry, tell end use from losses, and compare industries and states by a share and a ratio",
     "at": "site/lib/problemsets/where-energy-goes.ts:30",
-    "new": "You find which industries use the most energy and on which fuels, how much is lost on the way as electricity, and how Texas compares with Louisiana."
-   },
-   "teacher": {
-    "today": "About 45 minutes. Prerequisites: TBtu (a trillion British thermal units), a share, a ratio, the difference between a survey of factories and a count of a whole sector. Students read site/data/industry.json, the file the industry page draws, and the method note; every figure is EIA's as printed.",
-    "at": "site/lib/problemsets/where-energy-goes.ts:25",
-    "new": "About {45} minutes. Energy is counted in trillions of British thermal units (TBtu). One source is a survey of factories, the other a count of all industry, farms and mines included, so their totals differ. Every figure is EIA's, as printed."
+    "new": "You find which industries use the most energy and on which fuels, how much is lost in making and moving electricity, and how Texas compares with Louisiana."
    }
   },
   {
@@ -578,11 +603,6 @@
     "today": "read a balancing authority's own facts, compare a fleet's share of capacity with its share of generation, and say whom an authority leans on and how clean its power is",
     "at": "site/lib/problemsets/your-own-balancing-authority.ts:38",
     "new": "You find the largest plant, what is planned and what is closing, and how fast demand grew, then ask the same of the grid where you live."
-   },
-   "teacher": {
-    "today": "About 45 minutes. Prerequisites: MW against MWh, a share, a ratio, a difference in percentage points. Students open the Grid tool's map (/grid, the network view, Map), click the Tennessee Valley Authority and read the block Its own facts; then repeat any question for the authority they live in, from its own file under site/data/regions/authority/. The worked answers read site/data/regions/authority/tva.json, erco.json and ciso.json.",
-    "at": "site/lib/problemsets/your-own-balancing-authority.ts:33",
-    "new": "About {45} minutes. On the map of the network choose the Tennessee Valley Authority and read its own facts. Then ask the same questions of the grid operator where you live: the map has the same facts for the others."
    }
   },
   {
@@ -612,11 +632,6 @@
     "today": "read a forecast's score table, tell an error in megawatts from an error in percent, compare two forecasts on the same hours, and say where and when a forecast is furthest off",
     "at": "site/lib/problemsets/a-forecasts-report-card.ts:37",
     "new": "You score a forecast against what happened, set it beside the grid operator's and two simple guesses, and find the hour when it misses most."
-   },
-   "teacher": {
-    "today": "About 45 minutes. Prerequisites: an absolute error, a mean, a percent of a value, a difference in percentage points, a ratio. Students open /forecast, read \"How it has done\" for Texas, and find each figure in site/data/predict/scores.json, the file the page draws. The ERW forecast is a model's output, not a published figure; the operator's forecast is the operator's own. The set asks how each scored and takes no side.",
-    "at": "site/lib/problemsets/a-forecasts-report-card.ts:32",
-    "new": "About {45} minutes. An error counts the same whether the forecast was too high or too low. On the forecast's page read the past results for Texas first. Our forecast comes from a model; the grid operator's is its own. The set takes no side."
    }
   }
  ],
@@ -647,12 +662,12 @@
  "doubts": [
   "The questions themselves are full of our own words, such as 'the latest day both are held'. They need the same care, set by set.",
   "The first readers saw another line: demand in Texas and in California on 19 November. It is gone, for the review (C1003-51) finds batteries charging in California's demand. The worked example and question 3 still compare it: a line under them now says so; CAISO's own demand in its place would be better.",
-  "Question 5 of the forecast's report card sets our forecast above the operator's in California, where the operator is scored against another demand (C1003-105). The review asks for Tennessee instead.",
-  "Question 3 of Power sent between grids (Networks and money) names the area that sent out most power, a sum of flows between neighbors. Our review of the figures doubts such sums (C1003-41). Please have it changed or taken out before 4 January.",
+  "The last question of the forecast's report card sets our forecast above the operator's in California, where the operator is scored against another demand (C1003-105). The review asks for Tennessee instead.",
+  "Question 3 of Power sent between grids (Networks and money) names the area that sent out most power, a sum of flows between neighbors that our review doubts (C1003-41). Question 5 counts what a solar plant in Texas earned in the storm of 2021 with the model the review finds wrong for Texas (C1003-19). Please have both checked or taken out before 4 January.",
   "The copy of 21 November still holds a part day: Texas's batteries on 14 November. Questions 2 and 5 here rest on it, and questions 1 and 2 of Storage and taxes. Our review marks the data as mended, so a new copy should put them right.",
   "A twelfth set, on an oil company's accounts, waits for approval and is not in this list.",
   "The students' copy has a link to the teacher's copy under its title (site/app/learn/problems/[slug]/[edition]/page.tsx:36). Please take it off; the list of sets has it.",
-  "Each set's words are in each: title, line, look (for 'After this set a student can', and for the list of skills on /learn/problems) and teacher (the box for teachers, without file names). Lines read from the copy of 21 November change with the next copy.",
+  "Each set's name, line and look are in each. look takes the place of 'After this set a student can' and of the list of skills on /learn/problems. Lines read from the copy of 21 November change with the next copy.",
   "The teacher's words send a class to pages by what they hold, not by name. When every page has its final name, a link in its place is better."
  ]
 }

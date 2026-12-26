@@ -50,7 +50,7 @@ A visitor asks: What does wholesale power cost at this hour in Texas, California
 - megawatt-hour (MWh): one megawatt for one hour, about what a US home uses in five weeks
 - hub: a set of points on the wires whose average price stands for an area
 - zone: an area where everyone buying power for customers pays one average price
-- grid operator: whoever runs a region's high-voltage grid; in seven regions, also its market
+- grid operator: whoever runs the high-voltage lines of an area; seven also run its market
 - UTC: the world's standard clock, in winter six hours ahead of Texas, eight of California
 - ERCOT: Electric Reliability Council of Texas, the grid operator for most of Texas
 - CAISO: California Independent System Operator, the grid operator for most of California

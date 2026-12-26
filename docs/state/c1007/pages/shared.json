@@ -268,7 +268,7 @@
    "today": "Spare power",
    "at": "site/lib/pages.ts:101",
    "new": "Surplus power",
-   "why": "Spare is the word for plants standing by. This page is about power that nobody wants."
+   "why": "As in curtailment_where_when.json, which says why."
   },
   {
    "where": "the menu, Infrastructure",
@@ -339,7 +339,7 @@
    "kind": "link",
    "today": "Queues by place",
    "at": "site/lib/pages.ts:130",
-   "new": "Waiting to connect, by utility",
+   "new": "Requests to connect, by utility",
    "why": "As in queues_places.json, which says why."
   },
   {
@@ -387,7 +387,7 @@
    "kind": "link",
    "today": "AI energy use",
    "at": "site/lib/pages.ts:147",
-   "new": "Energy one AI question takes",
+   "new": "Energy AI uses",
    "why": "As in ai_energy.json, which says why."
   },
   {
@@ -851,7 +851,7 @@
    "kind": "label",
    "today": "Rows in the warehouse",
    "at": "site/components/look/WarehouseCounts.tsx:31",
-   "new": "Rows of data we hold, open or not",
+   "new": "Rows of data we have, open or not",
    "why": "The count takes in rows no visitor may see; it is said beside the number."
   },
   {
@@ -859,7 +859,7 @@
    "kind": "label",
    "today": "Tables",
    "at": "site/components/look/WarehouseCounts.tsx:35",
-   "new": "Tables we hold",
+   "new": "Tables we have",
    "why": "As the count before it."
   },
   {

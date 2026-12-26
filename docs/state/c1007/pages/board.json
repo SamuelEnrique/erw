@@ -1587,11 +1587,18 @@
    "why": "Gives the reason and the day, both from the board's own note on the row."
   },
   {
-   "when": "a price its publisher only sells or licenses (PJM's prices, the regional gas hubs', the futures)",
+   "when": "a price we may not show without a license: PJM's",
    "today": "licensed source needed",
    "at": "site/lib/board.ts:83",
    "new": "not shown without its publisher's permission",
    "why": "One phrase for 'the publisher has not allowed it'; the hover says which case it is."
+  },
+  {
+   "when": "a price its publisher only sells, and we have not bought: the regional gas hubs, the futures, uranium",
+   "today": "licensed source needed",
+   "at": "site/lib/board.ts:83",
+   "new": "we have no figure: its publisher sells it",
+   "why": "Two states had one wording: what we have and may not show, and what we never had."
   },
   {
    "when": "the hover of a PJM price",
