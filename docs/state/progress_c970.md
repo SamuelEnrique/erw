@@ -447,3 +447,32 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   files bar machines from both download addresses. Marked barred (`38d03799c5`); a person may fetch it.
 - 00:08 Session 30104, while the gate ran: rows C1003-131 to 133, the first days of 2027 (`d54dd52e57`, 16 tests; the old code fails them). 00:10 row C1003-12, the sync (`e65e48ba42`, 5 tests): read
   against Redivis without writing, the new rule moves seven tables that had stood still here and leaves the 21 that only this machine writes.
+
+### Session 30103: the 21 written findings whose figures move with the refreshed tables
+
+Each finding's own reproduce script was run on the held table and on the staged one (`runs/c1005/findcheck.py`, 183 findings, 162 hold). The last column is the move as a share of the change the finding
+states. None of the 21 has been posted. The publishers' revisions are taken; the drafts wait for Samuel.
+
+| Finding | Table | First year | Last year | Move |
+|---|---|---|---|---|
+| `power-vs-citygate-state-pow-ne` | `eia_gas_prices_state_monthly` | 2002: -0.23, unchanged | 2025: 2.34 to 1.23 | 43.4% |
+| `power-vs-citygate-state-pow-wv` | `eia_gas_prices_state_monthly` | 2002: -0.39, unchanged | 2024: -3.20 to -3.98 | 27.6% |
+| `hosting-revenue-us-rev518` | `census_qss_utilities_hosting_quarterly` | 2004: 55.39, unchanged | 2024: 374.94 to 395.05 | 6.3% |
+| `wog-oil-use-wog-chn` | `eia_world_oil_gas_annual` | 1980: 1,940, unchanged | 2024: 16,371 to 16,948 | 4.0% |
+| `co2-total-co2-ind` | `eia_world_energy_co2_annual` | 1980: 269.95, unchanged | 2024: 2,872 to 2,964 | 3.5% |
+| `state-power-share-burn-pa` | `eia_gas_consumption_state_monthly` | 2001: 3.80, unchanged | 2025: 61.64 to 60.09 | 2.7% |
+| `wog-oil-use-wog-worl` | `eia_world_oil_gas_annual` | 1980: 63,137, unchanged | 2024: 103,110 to 104,150 | 2.6% |
+| `state-power-share-burn-nh` | `eia_gas_consumption_state_monthly` | 2001: 2.25, unchanged | 2025: 56.51 to 57.80 | 2.4% |
+| `quakes-m3-eq-texas` | `usgs_comcat_earthquakes_south_central` | 2010: 9.00, unchanged | 2025: 67.00 to 66.00 | 1.7% |
+| `wog-gas-exports-wog-worl` | `eia_world_oil_gas_annual` | 1990: 10,898, unchanged | 2024: 43,810 to 44,367 | 1.7% |
+| `transport-co2-share-us-transport-co2-share` | `eia_co2_state_annual` | 2001: 32.29 to 32.20 | 2022: 37.29 to 37.32 | 1.7% |
+| `state-production-share-prod-pa` | `eia_gas_production_state_monthly` | 2001: 0.61, unchanged | 2025: 17.76 to 18.01 | 1.5% |
+| `industrial-vs-citygate-state-ind-mi` | `eia_gas_prices_state_monthly` | 2001: 0.95, unchanged | 2025: 4.56 to 4.61 | 1.3% |
+| `power-co2-share-us-power-co2-share` | `eia_co2_state_annual` | 2001: 39.29 to 39.19 | 2022: 31.05 to 31.04 | 1.2% |
+| `coal-co2-share-us-coal-co2-share` | `eia_co2_state_annual` | 2001: 36.25 to 36.21 | 2022: 19.16 to 19.01 | 0.9% |
+| `wog-gas-wog-irn` | `eia_world_oil_gas_annual` | 1980: 250.00, unchanged | 2024: 9,853 to 9,770 | 0.9% |
+| `wog-crude-wog-worl` | `eia_world_oil_gas_annual` | 1980: 59,558, unchanged | 2025: 84,463 to 84,675 | 0.8% |
+| `co2-total-co2-chn` | `eia_world_energy_co2_annual` | 1980: 1,597, unchanged | 2024: 12,716 to 12,627 | 0.8% |
+| `conus-temperature-conus-temp` | `noaa_climdiv_state_monthly` | 2000: 1.24, unchanged | 2025: 2.61 to 2.60 | 0.6% |
+| `wog-gas-exports-wog-qat` | `eia_world_oil_gas_annual` | 1990: 0.00, unchanged | 2024: 4,439 to 4,412 | 0.6% |
+| `state-production-share-prod-wv` | `eia_gas_production_state_monthly` | 2001: 0.90, unchanged | 2025: 8.33 to 8.29 | 0.5% |
