@@ -87,3 +87,5 @@ Times UTC. Model spend USD 0 (no model API called). Branch `wip/c1003-numbers`, 
 - 00:08 Research's last seven findings: trade between regions **do not open** as it stands, commercial sales right, five right with a named mend. Six rows (C1003-218 to 223).
 - 00:09 Research's first six cards: three **do not open** as they stand, three right with a named mend. Eight rows (C1003-224 to 231).
 - 00:10 Proposed findings 9 to 16: first read done, with their second helper.
+- 00:12 Proposed findings 1 to 8: first read done, with their second helper.
+- 00:15 Research's last seven cards: two **do not open** as they stand, one right, four right with a named mend. Eight rows (C1003-232 to 239).

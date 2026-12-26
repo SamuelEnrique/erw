@@ -103,4 +103,11 @@ Proposed (`docs/reviews/review-2026-12-22-findings.md`): 1 to 16
 | `Research card: batteries and midday prices in ERCOT` | right with a named mend | C1003-230 | On the first six cards 2,949 of 2,955 comparisons agree; the other six come from a day added since. The errors agree with a second count | With the card by grid |
 | `Research card: batteries and curtailment by the hour` | right with a named mend | C1003-231 | On the first six cards 2,949 of 2,955 comparisons agree; the other six come from a day added since. The errors agree with a second count | California's 24 hours of 15 April 2026 (equal) |
 | `Research card: the queue that did not get built` | right with a named mend | none | On the first six cards 2,949 of 2,955 comparisons agree; the other six come from a day added since. The errors agree with a second count | Berkeley Lab's file, on `/queues` |
+| `Research card: who rescues whom` | do not open | C1003-232 | On the last seven cards 656 of 660 figures agree; the other four are C1003-236 | EIA: ERCOT, SPP and PacifiCorp East in the storm (within 2 percent) |
+| `Research card: the dearest hour, by grid` | do not open | C1003-233 | On the last seven cards 656 of 660 figures agree; the other four are C1003-236 | California's prices of 15 July 2025 and ERCOT's of 24 December (equal). SPP's were not read |
+| `Research card: the dearest hour moved` | right with a named mend | C1003-234 | On the last seven cards 656 of 660 figures agree; the other four are C1003-236 | With the card by grid |
+| `Research card: hours below zero in the west` | right with a named mend | C1003-235, C1003-236 | On the last seven cards 656 of 660 figures agree; the other four are C1003-236 | ERCOT's prices of 24 December (equal) |
+| `Research card: siting, the battery's swing` | right with a named mend | C1003-237, C1003-238 | On the last seven cards 656 of 660 figures agree; the other four are C1003-236 | ERCOT's saved file of 26 January (equal) |
+| `Research card: siting, flexible load (shut)` | right with a named mend | C1003-239 | On the last seven cards 656 of 660 figures agree; the other four are C1003-236 | none asked |
+| `Research card: siting a gigawatt (shut)` | right | none | On the last seven cards 656 of 660 figures agree; the other four are C1003-236 | none asked |
 <!-- results end -->

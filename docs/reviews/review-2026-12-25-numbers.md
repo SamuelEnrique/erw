@@ -44,7 +44,9 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 **Three of Research's first six cards should not open as they stand.** Gas and the price: the headline's 52 percent is of the hours when gas did not pay (C1003-224). Batteries by grid: it compares 2026 with itself (C1003-226). Batteries and curtailment: the sign turns with the right solar held fixed (C1003-228).
 
-**So far: 80 read. Right: 3. Right with a named mend: 58. Do not open: 19.**
+**Two more of Research's cards should not open as they stand.** Who rescues whom: no authority turned as the card says (C1003-232). The dearest hour by grid: California's moved later, not earlier (C1003-233).
+
+**So far: 87 read. Right: 4. Right with a named mend: 62. Do not open: 21.**
 
 ## One line a page
 
@@ -69,6 +71,8 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `Research card: does gas set the price less often?` | **Do not open** | Its headline reads as the opposite of its number (C1003-224) |
 | `Research card: batteries and midday prices, by grid` | **Do not open** | It compares 2026 with itself, and from 4 January with three days of 2027 (C1003-226) |
 | `Research card: batteries and curtailment` | **Do not open** | Its finding turns round with the right solar held fixed (C1003-228) |
+| `Research card: who rescues whom` | **Do not open** | Its count of authorities that turned is untrue (C1003-232) |
+| `Research card: the dearest hour, by grid` | **Do not open** | It gives the wrong direction for California (C1003-233) |
 | `/curtailment` | **Right with a named mend** | The California share is said to cover January to November and covers January to October (C1003-1); SPP's western area: a reason that is not true (C1003-2); Texas, "the last 88 days" are 88 of 97 (C1003-3) |
 | `/storage` | **Right with a named mend** | The owners tab is two inventories old, under the words "Operating MW today" (C1003-7); Early batteries: energy called unreported that EIA reports (C1003-8); "The last 24 hours": California's line holds 8 of them (C1003-9) |
 | `/board` | **Right with a named mend** | Texas power on the price board is a day behind, against the board's own week table (C1003-11); The data machine still holds the closed-day gas prices, and could bring them back (C1003-12); World Bank prices stop at September and are not marked old (C1003-13) |
@@ -127,9 +131,14 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 | `Research card: batteries and midday prices in ERCOT` | **Right with a named mend** | "Over the same years" are not the same years (C1003-230) |
 | `Research card: batteries and curtailment by the hour` | **Right with a named mend** | "Net load alone" is not alone (C1003-231) |
 | `Research card: the queue that did not get built` | **Right with a named mend** | Repeats of requests only: 85 percent becomes 86, gas 82 becomes 83, other 89 becomes 90, and 3,591 GW becomes 3,580 (C1003-83) |
+| `Research card: the dearest hour moved` | **Right with a named mend** | California's first full year, a cause, and a month (C1003-234) |
+| `Research card: hours below zero in the west` | **Right with a named mend** | "Worst" and "most" pass over this year and SPP (C1003-235); An hour of exactly zero counts as below it (C1003-236) |
+| `Research card: siting, the battery's swing` | **Right with a named mend** | Cards that Research hides open by their address (C1003-237); One day is almost half of the widest node (C1003-238) |
+| `Research card: siting, flexible load (shut)` | **Right with a named mend** | Six hubs are of other months than the card says (C1003-239) |
 | `Research: U.S. private datacenter construction` | **Right** | Every figure worked again agrees |
 | `Research: sources of U.S. electricity` | **Right** | Every figure worked again agrees |
 | `Research: commercial electricity sales by state` | **Right** | Every figure worked again agrees |
+| `Research card: siting a gigawatt (shut)` | **Right** | Every figure worked again agrees |
 
 ## For Samuel to rule
 
@@ -151,7 +160,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 
 ## The faults, worst first
 
-### A main figure or sentence is wrong (65)
+### A main figure or sentence is wrong (68)
 
 **C1003-71. Public now, the datacenter film: "the 100 most expensive hours" are not** (`/demos, /demos/battery, /demos/network, /demos/datacenter (**public now**)`)
 
@@ -222,6 +231,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: The claim stands in 2 (PacifiCorp East and Western Lower Colorado). Against its own demand California's operator misses by 2.25 percent, and SPP's by 1.43: both closer than the ERW. The page's own check flags 17 of the 19. "The operator's was closer" held in all 45 places where it is said.
 - Cause: `site/app/forecast/view.tsx:329-357` never reads the flag. The problem set "A forecast's report card" repeats it for California (4.08 against 4.71; on sound months the operator is closer).
 - Mend: Name no winner where a month of the 30 days is flagged. In the problem set take Tennessee, or sound months only.
+
+**C1003-237. Cards that Research hides open by their address** (`Research card: siting, the battery's swing`)
+
+- It says: Not shown on `/research`
+- Right: This card and the four on batteries have no line of their own in `release.ts`, so each address opens to every visitor on the day `/research` does. The other two siting cards have one and stay shut.
+- Cause: `site/lib/release.ts:124`. Read in the code, not tried.
+- Mend: A "review" line for each card that `cardShown` hides, if they are meant to stay shut.
 
 **C1003-100. Gas in storage against "Normal" is not EIA's comparison** (`/supply`)
 
@@ -426,6 +442,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `batteries_curtailment.py:64` and `:82` hold delivered solar fixed; on `/research` too.
 - Mend: Solar before curtailment, and drop "without either being wrong" here (`:151`) and in the hourly card (`:322`).
 
+**C1003-232. Eleven authorities did not turn in the storm** (`Research card: who rescues whom`)
+
+- It says: 6 authorities turned exporter during Winter Storm Uri, 5 turned importer; PacifiCorp East the largest new exporter
+- Right: None held one sign in both years before it, on its own report and its neighbors', and then turned. PacifiCorp East sent 14,315 MWh a day in 2019 and took 15,029 in 2020. The large imports of ERCOT and SPP stand, and both already took more than they sent in 2020.
+- Cause: `who_rescues_whom.py:113-119` pools the two years, and averages reports that disagree in sign. Also its table, its film's file and the card's other events.
+- Mend: Ask for one sign in each year, in the mean and in its own report, and 1,000 MWh a day: none turns exporter and one importer.
+
+**C1003-233. California's dearest hour moved later, not earlier** (`Research card: the dearest hour, by grid`)
+
+- It says: Earlier in California
+- Right: Later, past 22:00: peaks from 22:00 to 05:00 are 12.9, 19.4, 35.4 and 39.2 percent of days from 2023 to 2026. On a day from noon to noon the middle hour is 19, 21, 22, 23. Texas stands (17 to 19).
+- Cause: `peak_hour_grids.py:208` and `peak_hour_moved.py:122` take a middle hour across midnight; `analysisflow.ts:34` still says five grids.
+- Mend: "Past 22:00 in California", and a day from noon to noon.
+
 **C1003-87. California's growth in demand is batteries charging** (`/demand, as metered and with the weather taken out`)
 
 - It says: 2025 against 2019: +4.45 percent as metered, and +4.6 more than the temperature explains, a finding; 2024 and 2026 too
@@ -608,7 +638,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `page_keep.py:84` keeps the old row whenever the runner's history is shorter, and `:138` then holds Henry Hub and every spark and heat row to it. ERCOT was behind in all seven builds checked since 18 December.
 - Mend: Join the new days to the held series and work the row out again.
 
-### A statement is untrue (84)
+### A statement is untrue (87)
 
 **C1003-24. The Texas storm case pays reserve prices that today's cap forbids** (`/cost-of-power/battery`)
 
@@ -939,6 +969,13 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: q12 and q15 in `eval_s302_fixtures.json`.
 - Mend: Take both off, or run them again.
 
+**C1003-234. California's first full year, a cause, and a month** (`Research card: the dearest hour moved`)
+
+- It says: The first full year is 2025; a later peak is what a solar-heavy grid does to prices; inventory of August 2026
+- Right: 2024 (366 days, 48.1 percent in the evening), which the chart leaves out; the next sentence says that no cause is shown; the inventory is November's, on both cards.
+- Cause: `peak_hour_moved.py:197-216`, `peak_hour_grids.py:284`.
+- Mend: The first year of 300 days; drop the sentence; print the table's month.
+
 **C1003-109. PJM's operator is said to miss the peak's hour, on clocks that differ** (`/forecast`)
 
 - It says: Its hour, exactly: the ERW 50.5 percent, PJM 12.4
@@ -946,12 +983,26 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: The two series are stamped an hour apart.
 - Mend: "Not compared" for PJM, Arizona, California and their regions.
 
+**C1003-235. "Worst" and "most" pass over this year and SPP** (`Research card: hours below zero in the west`)
+
+- It says: West's worst year was 2022 with 1,014 hours; in 2025 West still had the most
+- Right: 2026 has 1,047 already, in the same paragraph. In 2025 SPP North, on the card, had 1,044 and West 637.
+- Cause: `negative_prices_west.py:114`, `:148` and `:167`.
+- Mend: Count this year; "of ERCOT's hubs".
+
 **C1003-47. Five companies with figures are left out and not named** (`/datacenters`)
 
 - It says: Missing: Google with Black Hills
 - Right: Arizona Public Service (5,800 MW committed), WEC in Wisconsin (3,200 and 1,300), Black Hills (over 3,000), ALLETE and Otter Tail have figures and no line.
 - Cause: Typed words in `UtilityFilings.tsx`, and `lines_980.csv`.
 - Mend: Draw Arizona and Wisconsin, name the rest.
+
+**C1003-238. One day is almost half of the widest node** (`Research card: siting, the battery's swing`)
+
+- It says: PALACIOS_RN, 105.86 dollars; a few days
+- Right: 46.7 percent is 26 January 2026. Without it 56.56, 52nd of 195, and JUNCTION_RN leads with 86.36.
+- Cause: `siting-card.mjs:183`; the node list of all grids too.
+- Mend: Name the day.
 
 **C1003-84. The words on hybrids are not true of ERCOT** (`/queues`)
 
@@ -1198,7 +1249,7 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Cause: `warehouse/connectors/eia860m_retired_all.py:73-86` drops the column; the words stand at `buildout/view.tsx:125`. Samuel's ruling of 29 November that these stay blank was given on the same wrong premise.
 - Mend: Carry the column, build and load `storage_buildout_monthly` again, correct the words.
 
-### A date, a label or a small sum is wrong (53)
+### A date, a label or a small sum is wrong (55)
 
 **C1003-150. The page sends the browser how many rows the held lists have** (`/map`)
 
@@ -1570,6 +1621,20 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 - Right: That fit holds the hour and the month too; alone it gives 1,104. The finding stands.
 - Cause: The tile's label.
 - Mend: "Net load, the hour and the month predict".
+
+**C1003-236. An hour of exactly zero counts as below it** (`Research card: hours below zero in the west`)
+
+- It says: West 638 in 2025, Houston 130 in 2026; intervals from 2018
+- Right: 637 and 129; the count starts in 2019.
+- Cause: `negative_prices_west.py:80-92`; also `q_ercot_hub_price.py:334` and `q_caiso_hub_rt.py:171`.
+- Mend: Round the mean first; take the span after the filter.
+
+**C1003-239. Six hubs are of other months than the card says** (`Research card: siting, flexible load (shut)`)
+
+- It says: December 2025 to November 2026, row by row; 43.21 and 32.54 dollars
+- Right: The hubs are of November 2025 to October 2026; 43.01 and 32.32 on the months printed.
+- Cause: `siting-card.mjs:115`, as C1003-64.
+- Mend: As there.
 
 ### True, and unclear (29)
 

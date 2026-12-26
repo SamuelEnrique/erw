@@ -39,3 +39,5 @@ film on `/demos/network`, which visitors can watch today (C1003-41).
 **The finding on trade between regions should not open as it stands.** The Northwest did not send out the most power in 2024: 2,770 MW by its ties and not 4,419, and the Mid-Atlantic was first (C1003-218).
 
 **Three of Research's first six cards should not open as they stand.** Gas and the price: the headline's 52 percent is of the hours when gas did not pay (C1003-224). Batteries by grid: it compares 2026 with itself (C1003-226). Batteries and curtailment: the sign turns with the right solar held fixed (C1003-228).
+
+**Two more of Research's cards should not open as they stand.** Who rescues whom: no authority turned as the card says (C1003-232). The dearest hour by grid: California's moved later, not earlier (C1003-233).

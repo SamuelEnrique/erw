@@ -603,6 +603,58 @@
    "why": "Repeats of requests only: 85 percent becomes 86, gas 82 becomes 83, other 89 becomes 90, and 3,591 GW becomes 3,580 (C1003-83)",
    "counts": "On the first six cards 2,949 of 2,955 comparisons agree; the other six come from a day added since. The errors agree with a second count",
    "publisher": "Berkeley Lab's file, on `/queues`"
+  },
+  {
+   "slug": "c_rescue",
+   "page": "Research card: who rescues whom",
+   "verdict": "do not open",
+   "why": "Its count of authorities that turned is untrue (C1003-232)",
+   "counts": "On the last seven cards 656 of 660 figures agree; the other four are C1003-236",
+   "publisher": "EIA: ERCOT, SPP and PacifiCorp East in the storm (within 2 percent)"
+  },
+  {
+   "slug": "c_peakgrids",
+   "page": "Research card: the dearest hour, by grid",
+   "verdict": "do not open",
+   "why": "It gives the wrong direction for California (C1003-233)",
+   "counts": "On the last seven cards 656 of 660 figures agree; the other four are C1003-236",
+   "publisher": "California's prices of 15 July 2025 and ERCOT's of 24 December (equal). SPP's were not read"
+  },
+  {
+   "slug": "c_peak",
+   "page": "Research card: the dearest hour moved",
+   "verdict": "right with a named mend",
+   "counts": "On the last seven cards 656 of 660 figures agree; the other four are C1003-236",
+   "publisher": "With the card by grid"
+  },
+  {
+   "slug": "c_negative",
+   "page": "Research card: hours below zero in the west",
+   "verdict": "right with a named mend",
+   "counts": "On the last seven cards 656 of 660 figures agree; the other four are C1003-236",
+   "publisher": "ERCOT's prices of 24 December (equal)"
+  },
+  {
+   "slug": "c_swing",
+   "page": "Research card: siting, the battery's swing",
+   "verdict": "right with a named mend",
+   "counts": "On the last seven cards 656 of 660 figures agree; the other four are C1003-236",
+   "publisher": "ERCOT's saved file of 26 January (equal)"
+  },
+  {
+   "slug": "c_flexible",
+   "page": "Research card: siting, flexible load (shut)",
+   "verdict": "right with a named mend",
+   "counts": "On the last seven cards 656 of 660 figures agree; the other four are C1003-236",
+   "publisher": "none asked"
+  },
+  {
+   "slug": "c_gigawatt",
+   "page": "Research card: siting a gigawatt (shut)",
+   "verdict": "right",
+   "why": "",
+   "counts": "On the last seven cards 656 of 660 figures agree; the other four are C1003-236",
+   "publisher": "none asked"
   }
  ],
  "faults": [
@@ -3339,6 +3391,102 @@
    "cause": "The tile's label",
    "mend": "\"Net load, the hour and the month predict\"",
    "test": "The words are gone"
+  },
+  {
+   "id": 232,
+   "slug": "c_rescue",
+   "rank": 1,
+   "order": 7.84,
+   "title": "Eleven authorities did not turn in the storm",
+   "says": "6 authorities turned exporter during Winter Storm Uri, 5 turned importer; PacifiCorp East the largest new exporter",
+   "right": "None held one sign in both years before it, on its own report and its neighbors', and then turned. PacifiCorp East sent 14,315 MWh a day in 2019 and took 15,029 in 2020. The large imports of ERCOT and SPP stand, and both already took more than they sent in 2020",
+   "cause": "`who_rescues_whom.py:113-119` pools the two years, and averages reports that disagree in sign. Also its table, its film's file and the card's other events",
+   "mend": "Ask for one sign in each year, in the mean and in its own report, and 1,000 MWh a day: none turns exporter and one importer",
+   "test": "14,000 and 15,000 the other way, then 11,000, is no turn"
+  },
+  {
+   "id": 233,
+   "slug": "c_peakgrids",
+   "rank": 1,
+   "order": 7.85,
+   "title": "California's dearest hour moved later, not earlier",
+   "says": "Earlier in California",
+   "right": "Later, past 22:00: peaks from 22:00 to 05:00 are 12.9, 19.4, 35.4 and 39.2 percent of days from 2023 to 2026. On a day from noon to noon the middle hour is 19, 21, 22, 23. Texas stands (17 to 19)",
+   "cause": "`peak_hour_grids.py:208` and `peak_hour_moved.py:122` take a middle hour across midnight; `analysisflow.ts:34` still says five grids",
+   "mend": "\"Past 22:00 in California\", and a day from noon to noon",
+   "test": "A peak that moves from 20 to 0 is not earlier"
+  },
+  {
+   "id": 234,
+   "slug": "c_peak",
+   "rank": 2,
+   "order": 26,
+   "title": "California's first full year, a cause, and a month",
+   "says": "The first full year is 2025; a later peak is what a solar-heavy grid does to prices; inventory of August 2026",
+   "right": "2024 (366 days, 48.1 percent in the evening), which the chart leaves out; the next sentence says that no cause is shown; the inventory is November's, on both cards",
+   "cause": "`peak_hour_moved.py:197-216`, `peak_hour_grids.py:284`",
+   "mend": "The first year of 300 days; drop the sentence; print the table's month",
+   "test": "Years of 179, 366 and 365 days give 2024"
+  },
+  {
+   "id": 235,
+   "slug": "c_negative",
+   "rank": 2,
+   "order": 27,
+   "title": "\"Worst\" and \"most\" pass over this year and SPP",
+   "says": "West's worst year was 2022 with 1,014 hours; in 2025 West still had the most",
+   "right": "2026 has 1,047 already, in the same paragraph. In 2025 SPP North, on the card, had 1,044 and West 637",
+   "cause": "`negative_prices_west.py:114`, `:148` and `:167`",
+   "mend": "Count this year; \"of ERCOT's hubs\"",
+   "test": "A year in part above every whole one is named"
+  },
+  {
+   "id": 236,
+   "slug": "c_negative",
+   "rank": 3,
+   "order": 62,
+   "title": "An hour of exactly zero counts as below it",
+   "says": "West 638 in 2025, Houston 130 in 2026; intervals from 2018",
+   "right": "637 and 129; the count starts in 2019",
+   "cause": "`negative_prices_west.py:80-92`; also `q_ercot_hub_price.py:334` and `q_caiso_hub_rt.py:171`",
+   "mend": "Round the mean first; take the span after the filter",
+   "test": "0.08, -0.05, -0.04 and 0.01 are not below zero"
+  },
+  {
+   "id": 237,
+   "slug": "c_swing",
+   "rank": 1,
+   "order": 1.5,
+   "title": "Cards that Research hides open by their address",
+   "says": "Not shown on `/research`",
+   "right": "This card and the four on batteries have no line of their own in `release.ts`, so each address opens to every visitor on the day `/research` does. The other two siting cards have one and stay shut",
+   "cause": "`site/lib/release.ts:124`. Read in the code, not tried",
+   "mend": "A \"review\" line for each card that `cardShown` hides, if they are meant to stay shut",
+   "test": "Every hidden card has one"
+  },
+  {
+   "id": 238,
+   "slug": "c_swing",
+   "rank": 2,
+   "order": 28,
+   "title": "One day is almost half of the widest node",
+   "says": "PALACIOS_RN, 105.86 dollars; a few days",
+   "right": "46.7 percent is 26 January 2026. Without it 56.56, 52nd of 195, and JUNCTION_RN leads with 86.36",
+   "cause": "`siting-card.mjs:183`; the node list of all grids too",
+   "mend": "Name the day",
+   "test": "A day over a quarter of the sum is named"
+  },
+  {
+   "id": 239,
+   "slug": "c_flexible",
+   "rank": 3,
+   "order": 63,
+   "title": "Six hubs are of other months than the card says",
+   "says": "December 2025 to November 2026, row by row; 43.21 and 32.54 dollars",
+   "right": "The hubs are of November 2025 to October 2026; 43.01 and 32.32 on the months printed",
+   "cause": "`siting-card.mjs:115`, as C1003-64",
+   "mend": "As there",
+   "test": "Every row's months equal the printed ones"
   }
  ]
 }
