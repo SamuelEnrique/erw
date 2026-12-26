@@ -460,6 +460,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   live set refused it; the codebook lacked `planned_retirement_year`, a column of session 30072.
 - `ercot_node_planned_generation` counts 39 percent more projects a node. The queue did not grow (1,758 rows in October, 1,747 now): since session 7022 its reader calls a signed agreement active, not completed.
 - The freshness gate named 110 tables before the take and names 6 after it: five of Energy-Charts and the Texas production dump. On 25 December 193 were behind; 182 of those are level now.
+- 02:50 Gate 84 started on `68e55892cc` (the take's records, the three mends, the review); its suite passed at 03:01 (15,627 tests, 683 skipped).
 
 ### Session 30103: the 21 written findings whose figures move with the refreshed tables
 
