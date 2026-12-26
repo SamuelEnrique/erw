@@ -1,7 +1,7 @@
 # Energy Research Warehouse (ERW): finding batteries_curtailment, BY HOW MUCH DO BATTERIES CUT CURTAILMENT
-# Computed 2026-12-25T01:17:19Z by warehouse/analysis/findings/batteries_curtailment.py; method /data/methods/automated_analysis_findings on the ERW site
+# Computed 2026-12-26T01:10:09Z by warehouse/analysis/findings/batteries_curtailment.py; method /data/methods/automated_analysis_findings on the ERW site
 # Rows: one per Pacific day: curtailed MWh (as counted), solar and wind curtailed, battery charging and discharging MWh, solar generation MWh, intervals and hours held
-# Sources: caiso_curtailment_daily, caiso_battery_storage, caiso_fuel_supply. Pearson r of curtailed_mwh with charging_mwh over these rows: 0.248178 (r squared 0.061593, the R2 of the charging-alone fit)
+# Sources: caiso_curtailment_daily, caiso_battery_storage, caiso_fuel_supply. Pearson r of curtailed_mwh with charging_mwh over these rows: 0.246819 (r squared 0.060919, the R2 of the charging-alone fit)
 day,month,curtailed_mwh,curtailed_solar_mwh,curtailed_wind_mwh,charging_mwh,discharging_mwh,solar_mwh,battery_intervals,solar_hours
 2025-08-24,2025-08,2036.8590000000002,1998.526,38.333,48199.416666666664,38733.916666666664,172551.25,288,24
 2025-08-25,2025-08,3874.701,3745.157,129.544,41692.666666666664,36154.166666666664,141688.75,288,24
@@ -484,3 +484,4 @@ day,month,curtailed_mwh,curtailed_solar_mwh,curtailed_wind_mwh,charging_mwh,disc
 2026-12-20,2026-12,7340.3060000000005,6308.764,1031.542,58706.916666666664,45680.666666666664,122012.9167,288,24
 2026-12-21,2026-12,15108.743,3201.142,11907.601,53797.416666666664,44920.416666666664,109824.0835,288,24
 2026-12-22,2026-12,11387.13,7313.998,4073.132,58768.0,55096.08333333333,133466.9169,288,24
+2026-12-23,2026-12,8920.527,7972.674,947.853,63766.416666666664,59042.83333333333,137997.1665,288,24

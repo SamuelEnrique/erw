@@ -1,4 +1,4 @@
-# U.S. net imports of crude oil and petroleum products by partner, a month, January 2010 to July 2026: crude oil, total petroleum products and the two together, by country, the world and three groups (EIA, Petroleum Supply Monthly)
+# U.S. net imports of crude oil and petroleum products by partner, a month, from January 2010: crude oil, total petroleum products and the two together, by country, the world and three groups (EIA, Petroleum Supply Monthly)
 
 Energy Research Warehouse (ERW), method note written in session 2415 (chain 114) for a table first written on 24 October 2026 (session 2412 of chain 114, its report `archive/sessions/SESSION_2412_REPORT.md`).
 

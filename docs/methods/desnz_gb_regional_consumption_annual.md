@@ -1,4 +1,4 @@
-# Great Britain's electricity consumption and meters a year by country and region, 2005 to 2024 (DESNZ's Subnational electricity consumption statistics)
+# Great Britain's electricity consumption and meters a year by country and region, from 2005 (DESNZ's Subnational electricity consumption statistics)
 
 Energy Research Warehouse (ERW), method note written in session 2695 (chain 135) for a table first written on 25 October 2026 (session 2693).
 

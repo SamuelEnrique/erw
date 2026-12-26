@@ -1,4 +1,4 @@
-# Canada's supply and disposition of crude oil and of natural gas by province, a month, January 2016 to July or August 2026 (Statistics Canada, tables 25-10-0063-01 and 25-10-0086-01)
+# Canada's supply and disposition of crude oil and of natural gas by province, a month, from January 2016 (Statistics Canada, tables 25-10-0063-01 and 25-10-0086-01)
 
 Energy Research Warehouse (ERW), method note written in session 2185 (chain 097) for a table first written on 24 October 2026 (session 2179).
 

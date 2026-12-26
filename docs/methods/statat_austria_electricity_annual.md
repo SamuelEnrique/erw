@@ -1,4 +1,4 @@
-# Austria's electricity balance, 1970 to 2024 (Statistics Austria's energy balances)
+# Austria's electricity balance, from 1970 (Statistics Austria's energy balances)
 
 Energy Research Warehouse (ERW), method note written in session 2773 (chain 140) for a table first written on 25 October 2026 (session 2764).
 
