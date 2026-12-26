@@ -442,3 +442,8 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 174 newer tables staged in the main checkout's `runs/refresh/`, about a million rows more than held; none taken yet: the data lock is the nightly run's.
 - Room on the drive was needed. Under ruling 23 of 17 December (thin, never delete) eleven finished work folders, each clean, pushed and idle for over a day, were thinned with `git sparse-checkout`:
   erw-w3-4100, erw-posts, erw-w2-predict, erw-w3-chk, erw-s141-freeze, erw-s141-notes, erw-w4, erw-w2-c906, erw-w3, erw-c980, erw-c975. `git -C <folder> sparse-checkout disable` brings one back whole.
+- 23:59 Gate 83 started on `a7118b83e5`. The nightly run still holds the data lock.
+- 00:00 (26 December) Energy-Charts still answers HTTP 503. Tracking the Sun's 2026 edition: bit.ly's robots file can be read now and welcomes robots, but the link leads to Google Drive, whose robots
+  files bar machines from both download addresses. Marked barred (`38d03799c5`); a person may fetch it.
+- 00:08 Session 30104, while the gate ran: rows C1003-131 to 133, the first days of 2027 (`d54dd52e57`, 16 tests; the old code fails them). 00:10 row C1003-12, the sync (`e65e48ba42`, 5 tests): read
+  against Redivis without writing, the new rule moves seven tables that had stood still here and leaves the 21 that only this machine writes.

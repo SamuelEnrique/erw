@@ -265,7 +265,10 @@ the power plan is unchanged. `-Worker` also registers the worker to start at log
    restored from its Redivis dataset (the public one or the internal one, as coverage's license says), with its provenance
    header from Redivis's `erw_headers` table, and checked against Redivis's row count. A table present with another row
    count is reported (a data machine may hold rows newer than the last upload); `--refresh` replaces it. `--check` only
-   reports.
+   reports. Since session 30104 a table that is longer here, or holds other rows, is replaced when the published copy was
+   retrieved later (a mend can take rows away); the copy held here is kept first, in `runs/sync_aside/`. On 26 December
+   2026 that was seven tables of GitHub's daily run, carbon intensity and the network among them, which had stood still
+   on the data machine for up to five weeks.
 
 The archive (`warehouse/archive/`, and the private Supabase Storage bucket `erw-archive`) holds every row ever written, by
 month; `python warehouse/archive/restore.py <table>` rebuilds a table Redivis lacks. Raw source files stay on the data
