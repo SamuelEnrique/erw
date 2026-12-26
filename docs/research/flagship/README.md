@@ -25,18 +25,17 @@ Energy Research Warehouse (ERW), December 2026. One piece in full and two of a p
 | `quietest_hours_by_region`, `_by_place`, `_by_pjm_zone`, `_by_texas_zone` | `by_place.py` | piece, chart 3 |
 | `quietest_hour` | `quietest_hour.py` | piece (Dominion) |
 | `shape_of_growth` | `shape.py` | piece, chart 2 |
-| `repair_season` | `repair_season.py` | piece |
 | `same_temperature` | `same_temperature.py` | piece |
 | `floor_average_peak`, `quiet_nights_by_month` | `floor_and_peak.py` | piece |
 | `gas_night_days`, `gas_by_hour`, `night_growth_by_fuel` | `gas_night.py` | piece, chart 4 |
-| `gas_fleet`, `batteries`, `bills`, `rooftop_solar` | the script of the same name | piece |
+| `gas_fleet`, `gas_room`, `bills`, `rooftop_solar` | the script of the same name | piece |
 | `ercot_large_loads` | `texas_zones.py` | piece |
 | `two_counts` | `night_floor.py` | piece (Berkeley Lab's count) |
 | `texas_free_power`, `_by_hour`, `_other_rules` | `texas_free_power.py` | piece, page on Texas, charts 5 and 6 |
-| `texas_why` | `texas_why.py` | page on Texas |
+| `texas_why` | `texas_why.py` | piece, page on Texas |
 | `forecasts_graded`, `forecasts_in_short` | `forecasts_graded.py` | page on forecasts, chart 7 |
 
-Kept from earlier drafts and used by neither: `night_floor_by_region`, `_by_place`, `_by_pjm_zone`, `_by_texas_zone`, `_other_rules`, `bills_by_state`, `texas_nights`, and the pictures in `charts/earlier/`. They count each region on its own quietest nights, which gives nearly the same rise (41 GW) and a level that no one night ever had.
+Kept from earlier drafts and used by neither: `night_floor_by_region`, `_by_place`, `_by_pjm_zone`, `_by_texas_zone`, `_other_rules`, `bills_by_state`, `texas_nights`, `batteries`, `repair_season`, and the pictures in `charts/earlier/`. They count each region on its own quietest nights, which gives nearly the same rise (41 GW) and a level that no one night ever had.
 
 ## Three rules the counts share (`scripts/common.py`)
 

@@ -16,7 +16,7 @@ The wind has not stopped. It made more power at night in 2026 than in any year s
 | Wind | 10.1 | 15.2 | 16.3 |
 | Left for everything else | 26.9 | 30.6 | 35.2 |
 
-In two years the Texas night has added 5.8 gigawatts of demand and 1.1 of wind. Whatever makes the difference has to be paid for its fuel, or for having waited.
+In two years the Texas night has added 5.8 gigawatts of demand and 1.1 of wind. Whatever makes the difference has to be paid for its fuel, or for having waited. That is not the whole reason, though. The count fell from 130 to 17 in a single year, and demand had been growing for many.
 
 The day went the other way. Solar output between 9 a.m. and 4 p.m. went from 1.1 gigawatts in 2019 to 23.7 in 2026. The cheapest hour of the Texas day, by its median price, was 3 a.m. in every year from 2015 to 2023. It is now 10 in the morning. The dearest hour was 3 in the afternoon in 2019 and is 7 in the evening now. The two stood USD 10 a megawatt-hour apart in 2019 and stand USD 24 apart in 2026.
 

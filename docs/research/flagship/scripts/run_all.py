@@ -10,7 +10,7 @@ import sys
 import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ORDER = ["one_moment", "quietest_day", "one_grid_at_a_time", "by_place", "repair_season", "same_temperature", "shape", "floor_and_peak", "night_floor", "quietest_hour", "gas_night", "gas_fleet", "batteries",
+ORDER = ["one_moment", "quietest_day", "one_grid_at_a_time", "by_place", "repair_season", "same_temperature", "shape", "floor_and_peak", "night_floor", "quietest_hour", "gas_night", "gas_fleet", "gas_room", "batteries",
          "bills", "rooftop_solar", "texas_zones", "texas_free_power", "texas_why", "forecasts_graded", "places", "bills_by_state", "texas_nights", "charts", "sums", "sums_pages"]
 
 if __name__ == "__main__":

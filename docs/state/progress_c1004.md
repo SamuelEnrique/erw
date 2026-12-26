@@ -25,9 +25,26 @@ Energy Research Warehouse (ERW). Sessions 46000 to 46999 (checked free on 25 Dec
 - EIA's own national line, a daily one, was found in the public tables and set beside the rebuilt sum: on the median day they are within 0.2 GW in every year but 2026 (0.8).
 - The recounter has been at work since 22:50 UTC on the numbers alone. Its interim agrees with the lead on the headline within 0.5 GW.
 
+- 00:12 UTC: the other two finalists are written, one page each (`page_texas.md`, `page_forecasts.md`), with a check of every figure (`scripts/sums_pages.py`).
+- 00:17 to 00:24 UTC: the first pass of three readers reported (6.5, 6.5 and 6 of 10; two would forward it, narrowly, and one would not).
+- About 00:24 UTC: **Samuel's word: save the allowance, start no new helper, pass or step, finish what is in hand, and stop.** The recounter had its report written and was stopped. No helper is running.
+- 00:29 UTC: the draft is mended on what the recount and the first pass found. `sums.py` finds 57 lines of figures and 16 claims right and none wrong; `sums_pages.py` 24 and 8. The recount is in `recount.md`, the readers in `readers.md`, Samuel's page in `docs/reviews/review-2026-12-25-flagship.md`. Steps A, B, C and E are done. Step D is done for the recount and for one reading pass of up to four.
+
+## Left undone
+
+1. **Readers:** passes 2 to 4. Nobody has read the mended draft, and nobody has read the two pages. The piece has not had a cold proofread.
+2. **The other half of the 43 GW.** Every reader asked for a table of what it could be. Looked at and not filed, 2019 to 2026: Far West Texas +4.3 GW (filed, `quietest_hours_by_texas_zone`); sales in Virginia, commerce +4.1 GW and everything +3.8; in Texas commerce +5.1, industry +5.0, homes +2.3; battery-electric cars up by 5.1 million since the end of 2018 (`afdc_vehicle_registrations_annual`). For bitcoin mines we hold no meter, and EIA's estimate was not opened (its site refuses automated readers).
+3. **Charts:** 2, 4 and 5 from noon to noon, and Texas year by year. The line of chart 1 at 357 GW in place of 359: 409, 427, 199, 141, 77, 17 and 0 hours in 2019 and 2021 to 2026.
+4. **Why the cheap Texas nights went in 2025.** Tried and not filed: a rule learned from demand less wind in 2019 to 2023 gives 92, 51 and 23 cheap night hours for 2024, 2025 and 2026. There were 130, 17 and 4. So demand and wind explain most of the fall and not all of it. Batteries charging at night, the price of gas and the new market of 5 December 2025 were not tested.
+5. **Weather by year.** Tried and not filed: at the same temperature the night rise over 2019 is 3.0, 12.6, 15.4, 23.9, 31.7 and 43.3 GW in 2021 to 2026. The jump of 2026 is therefore not the weather.
+6. **The gas figures.** The recount has gas up 49.35 GW at night where the piece has 50.2. The cause was not found.
+7. **Not recounted:** the average and highest hour, and `gas_room`.
+8. **December.** The count stops at 30 November. Counting the whole of 2026 means changing the window in the scripts (`common.py`, `one_moment.py` and those that test for November) and running `run_all.py` again.
+9. **ERCOT.** A reader saw, in search results only, a notice of 18 December that approvals have partly resumed. It was not opened, and the piece does not mention it.
+10. `run_all.py` was not run from end to end after the last mends. Each script changed since was run on its own, and `gas_night.py` changed only in its opening note.
+
 ## If this window stops here
 
-1. Step D, first half: a second helper works out every number of `draft.md` from the tables without opening `docs/research/flagship/scripts/`, `data/`, `runs/c1004/own/`, `runs/c1004/h*/` or `runs/c1004/hostile/`. Its interim report is `runs/c1004/recount/report.md` (ignored by git). Compare, mend, and write `docs/research/flagship/recount.md`.
-2. Step D, second half: up to four passes of three fresh readers, each alone, with `brief_readers.md`; answers and what was changed go in `docs/research/flagship/readers.md`. Push after each pass.
-3. Step E: `page_texas.md` (chart 6) and `page_forecasts.md` (chart 7), one page each; their data and charts are made. Then `docs/reviews/review-2026-12-25-flagship.md`, the draft's path first, and stop.
-4. To run a script: `ERW_OUTPUT` set to the main checkout's `warehouse/output`, and the main checkout's `.venv`. Before every push: `bash runs/c1004/check_tree.sh` (about three minutes; it runs `held_public` over `docs/` and `runs/` and the em dash count, and both must pass on the tree that is pushed).
+It has stopped, by Samuel's word. Everything is pushed on `wip/c1004-flagship` and nothing has landed. To take it up again: read `docs/reviews/review-2026-12-25-flagship.md` for Samuel's answers, then the list above from the top.
+
+To run a script, set `ERW_OUTPUT` to the main checkout's `warehouse/output` and use the main checkout's `.venv`. Before every push run `bash runs/c1004/check_tree.sh` (about three minutes): `held_public` over `docs/` and `runs/`, and the em dash count, must both pass on the tree that is pushed. The working files, among them the trials named above, are in `runs/c1004/own/` on lab-desktop, which git ignores.

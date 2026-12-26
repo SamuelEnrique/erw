@@ -6,8 +6,8 @@ output by hour of the day. Writes data/gas_night_days.csv, data/gas_by_hour.csv 
               breaks on 16 December 2025 and sits an hour late from November 2023 to December 2025 (ERW table known_data_faults)
     a day     counts when at least 11 of the 13 hold all their hours in both windows; the same regions stand on both sides
 
-A regional fuel hour is used as reported when it is above zero and within 25 percent of the median of the four hours around it (gas) or as
-reported (the other fuels). An hour in which a region's gas reading stands still, one value for six hours or more, is left out for every fuel. Energy Research Warehouse (ERW), chain 1004."""
+In the count of days a region's gas hour is used when it is above zero and within 25 percent of the median of the four hours around it. The growth by
+fuel and hour takes every fuel as reported. An hour in which a region's gas reading stands still, one value for six hours or more, is left out for every fuel. Energy Research Warehouse (ERW), chain 1004."""
 
 import sys
 
