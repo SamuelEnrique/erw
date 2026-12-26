@@ -32,6 +32,7 @@ pair table's first and second reports (eia930_region_pair_hourly, docs/methods/e
 
 import argparse
 import datetime as dt
+import glob
 import json
 import os
 import sys
@@ -47,7 +48,16 @@ import iso_prices as ip  # noqa: E402
 
 SOURCE = "erw:interchange_pairs"
 METHOD_URL = "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md"
-YEARS = range(2018, 2027)
+
+
+def years_held(out=None, root=None):
+    """2018 to the newest year whose interchange table is held (session 30104: the list ended in 2026). A year missing between
+    them still stops the build, at its table."""
+    out, root = out or ip.OUT_DIR, root or os.path.join(ROOT, "warehouse", "output")
+    held = [int(p[-8:-4]) for d in (out, root) for p in glob.glob(os.path.join(d, "eia930_ba_interchange_hourly_20[0-9][0-9].csv"))]
+    return range(2018, max(held, default=2026) + 1)
+
+
 ET = "America/New_York"
 PAIR_COLS = ["entity", "variable", "ts_utc", "value", "unit", "freq", "source", "x_level", "x_a", "x_b", "x_basis",
              "x_a_report_mwh", "x_b_report_mwh", "x_gap_mwh", "x_hours_a", "x_hours_b", "x_hours_both", "x_direction"]
@@ -126,7 +136,7 @@ def event_windows():
     out = []
     for e in evs:
         y0 = int(e["start"][:4])
-        for y in YEARS:
+        for y in years_held():
             k = y - y0
             try:
                 s = (pd.Timestamp(e["start"]) + pd.DateOffset(years=k)).strftime("%Y-%m-%d")
@@ -180,7 +190,7 @@ def main(argv=None):
     windows = event_windows()
     daily, monthly, events, partners = [], [], [], []
     sources = []
-    for y in list(YEARS) + ["region"]:
+    for y in list(years_held()) + ["region"]:
         if y == "region":
             w = hourly_pairs_region()
             tag = "eia930_region_pair_hourly"

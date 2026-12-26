@@ -41,6 +41,7 @@ ercot_dam_hub_prices_2023,ercot_all_hub_prices_history,market=ercot_dam;year=202
 ercot_dam_hub_prices_2024,ercot_all_hub_prices_history,market=ercot_dam;year=2024,year,29,2026-09-29
 ercot_dam_hub_prices_2025,ercot_all_hub_prices_history,market=ercot_dam;year=2025,year,29,2026-09-29
 ercot_dam_hub_prices_2026,ercot_all_hub_prices_history,market=ercot_dam;year=2026,year,29,2026-09-29
+ercot_dam_hub_prices_2027,ercot_all_hub_prices_history,market=ercot_dam;year=2027,year,30104,2026-12-26
 ercot_rtm_hub_prices_2015,ercot_all_hub_prices_history,market=ercot_rtm;year=2015,year,29,2026-09-29
 ercot_rtm_hub_prices_2016,ercot_all_hub_prices_history,market=ercot_rtm;year=2016,year,29,2026-09-29
 ercot_rtm_hub_prices_2017,ercot_all_hub_prices_history,market=ercot_rtm;year=2017,year,29,2026-09-29
@@ -53,3 +54,4 @@ ercot_rtm_hub_prices_2023,ercot_all_hub_prices_history,market=ercot_rtm;year=202
 ercot_rtm_hub_prices_2024,ercot_all_hub_prices_history,market=ercot_rtm;year=2024,year,29,2026-09-29
 ercot_rtm_hub_prices_2025,ercot_all_hub_prices_history,market=ercot_rtm;year=2025,year,29,2026-09-29
 ercot_rtm_hub_prices_2026,ercot_all_hub_prices_history,market=ercot_rtm;year=2026,year,29,2026-09-29
+ercot_rtm_hub_prices_2027,ercot_all_hub_prices_history,market=ercot_rtm;year=2027,year,30104,2026-12-26
