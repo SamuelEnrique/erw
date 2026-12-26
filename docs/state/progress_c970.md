@@ -5,10 +5,14 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 81 (the last at 23:05 UTC, 24 December).
+0. Live, each with 0 differences in 29 pages: landings 1 to 82 (the last on 25 December).
 0a. **The driver** (`runs/c970/drive3.sh <in flight> <gate running> <last>` since 24 December, 19:20: a full drive holds back a gate, not a landing; log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **Landing 82 is in its gate** (sessions 30101 and 30102, the archive's value that goes back and `archive.py settle`, with these notes, `wip/c970-land82`). After it, and after the nightly run has ended: under the data lock on the data machine: `curtailment.py --retotal`, `iso_curtailment_monthly.py`, coverage, `archive.py write --tables` for the two, `archive.py settle --tables spp_curtailment_daily --tables iso_curtailment_monthly --tables battery_stack_monthly` (read what it shows, then `--apply`), the load, `curtailment_shares.py`. December 2019 must read 3.3019, SPP's November 2026 wind 944,514.323 MWh. Then nothing waits except `wip/c970-opening` (only on Samuel's word, 4 January) and `wip/c970-demos` (question 5). The last: (81: 30100, California's December 2019 share stays on the fuller month; these notes; 80: C997-5, 30099, the curtailment files and records, these notes; 79: 30098, SPP's old total leaves the stored answers) (76: 30094, the siting files published each night, and 30097, the tests run by name; 77: 30095, the four queues weekly)**,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
+0b. **Samuel's word of 00:27 UTC, 26 December, governs:** finish the mended feeds and land them, then look for no more; then the rows C1003-131 to 133,
+   C1003-65 and C1003-71 to 73 of `wip/c1003-numbers`, one landing at a time; `wip/c970-demos` is not landed; then stop and wait. Landing 83 is the feeds (session 30103,
+   pushed 00:42 UTC). Then the staged tables are taken under the data lock (`runs/c970/take.sh` on the data machine, then the derived ones) and landing 84 carries that
+   job's papers. 85 is C1003-131 to 133, 86 is C1003-65, 87 is C1003-71 to 73. Written and tested on `wip/c970-freshness` but **not on his list, so not landed:** C1003-12 (`scripts/sync.py`).
+0c. **Landing 82's data step still waits**, and is not on that list either: under the data lock on the data machine: `curtailment.py --retotal`, `iso_curtailment_monthly.py`, coverage, `archive.py write --tables` for the two, `archive.py settle --tables spp_curtailment_daily --tables iso_curtailment_monthly --tables battery_stack_monthly` (read what it shows, then `--apply`), the load, `curtailment_shares.py`. December 2019 must read 3.3019, SPP's November 2026 wind 944,514.323 MWh. Then nothing waits except `wip/c970-opening` (only on Samuel's word, 4 January) and `wip/c970-demos` (question 5). The last: (81: 30100, California's December 2019 share stays on the fuller month; these notes; 80: C997-5, 30099, the curtailment files and records, these notes; 79: 30098, SPP's old total leaves the stored answers) (76: 30094, the siting files published each night, and 30097, the tests run by name; 77: 30095, the four queues weekly)**,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
    gated from its own branch (`task/c970-land-28` to `-75` on the data machine; the session numbers are below).
@@ -476,3 +480,12 @@ states. None of the 21 has been posted. The publishers' revisions are taken; the
 | `conus-temperature-conus-temp` | `noaa_climdiv_state_monthly` | 2000: 1.24, unchanged | 2025: 2.61 to 2.60 | 0.6% |
 | `wog-gas-exports-wog-qat` | `eia_world_oil_gas_annual` | 1990: 0.00, unchanged | 2024: 4,439 to 4,412 | 0.6% |
 | `state-production-share-prod-wv` | `eia_gas_production_state_monthly` | 2001: 0.90, unchanged | 2025: 8.33 to 8.29 | 0.5% |
+
+### Session 30104: the rows of `wip/c1003-numbers` Samuel named (26 December)
+
+- **C1003-131 to 133 (the first days of 2027).** Three things assumed the running year is 2026: ERCOT's yearly price workbook, the hub history's list of members, and EIA's half-year file of 2027,
+  which EIA posts some days into January. Each now passes over what is not posted yet and still fails on an earlier year that is missing. 16 tests, all failing on the old code.
+- **C1003-65.** The mix views and eight method notes keep to the license rule for every grid; the drawing function has the test itself, so a page file cannot bring a held series back. `/cost-of-power` counts the
+  two published figures that now wait for a license beside the others. The private details stay on the data machine.
+- **C1003-71 to 73.** One line under each public film says what its figures leave unsaid. Each figure was counted again first, and all agree with the rows: 38 of the 100 dearest hours, USD 30.10 and 125 hours; 6,931 and
+  7,434 MW (31.46 percent) in EIA's own file; USD 58.4, 24.6 and 28.4 million lost over twenty years. 7 tests.
