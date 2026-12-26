@@ -63,3 +63,4 @@
 /* the second read's mends (session 44108): one line of column names for all six tables, and the company where most investors meet */
 .np .d-co-head[data-most] span { font-weight: 650; color: var(--ink); } @media (min-width: 900px) { .np .d-tables section[data-again] .ledger thead { visibility: collapse; } }
 .np .d-grid .d-co-head[data-out] span { color: var(--grey); font-weight: 400; }
+@media (max-width: 899px) { .np .d-phone:not(:has(a)) { color: var(--grey); } }
