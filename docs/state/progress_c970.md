@@ -504,4 +504,5 @@ states. None of the 21 has been posted. The publishers' revisions are taken; the
   7,434 MW (31.46 percent) in EIA's own file; USD 58.4, 24.6 and 28.4 million lost over twenty years. 7 tests.
 - **Landing 85** (rows 131 to 133) merged 04:32 and live 04:35 UTC on 26 December (`eef8aaf948`): 29 pages before and after, 0 differences. Landing 86 carries row 65 and landing 87 rows 71 to 73.
 - Gate 86 (`e4884f4e47`) passed every step at 04:45 UTC and was pushed at 04:46; gate 87 (`51600ce13e`) started at 04:47.
+- **Landing 86** (row 65) merged 05:03 and live 05:06 UTC (`32dc07f5ed`): 0 differences. New York's and New England's page files hold no price series on main, and a visitor gets the in-review page at the grid pages, the method notes and `/cost-of-power`. Gate 87 passed every step at 05:14; `/demos` looked at on its build at 1280 and 390 pixels: three lines, none cut, no sideways scroll.
 - **After them the landing desk stops and waits for Samuel**, on his word of 26 December. `wip/c970-demos` and every other row of chain 1003 stay where they are.
