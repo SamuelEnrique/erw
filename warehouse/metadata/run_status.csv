@@ -15967,3 +15967,10 @@ run_id,runner,connector,table,market,status,detail
 20261226T155917Z,github,eia930_daily_interchange,eia930_daily_interchange,all,ok,"972,299 rows held (354 new), 2026-12-21 to 2026-12-24 asked again; 1,369 rows pulled this run"
 20261226T155935Z,github,eia930_daily_demand,eia930_daily_demand,all,ok,"195,859 rows held (67 new), 2026-12-21 to 2026-12-25 asked again; 335 rows pulled this run"
 20261226T155952Z,github,ercot_storage_dam,ercot_storage_dam,all 2026-12-26,gap,"publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: stopped after 15 minutes, nothing written"
+20261227T100255Z,github,supabase_vacuum,catalogue,all,ok,0.2 MB -> 0.1 MB
+20261227T100255Z,github,supabase_vacuum,entities,all,ok,144.6 MB -> 107.6 MB
+20261227T100255Z,github,supabase_vacuum,events,all,ok,69.3 MB -> 65.4 MB
+20261227T100255Z,github,supabase_vacuum,headers,all,ok,0.9 MB -> 0.6 MB
+20261227T100255Z,github,supabase_vacuum,series,all,ok,1551.3 MB -> 1488.2 MB
+20261227T100255Z,github,supabase_vacuum,sources,all,ok,0.7 MB -> 0.3 MB
+20261227T100255Z,github,supabase_vacuum,supabase,all,ok,pg_database_size 1987.5 MB -> 1882.9 MB
