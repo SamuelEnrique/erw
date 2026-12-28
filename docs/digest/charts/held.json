@@ -1,4 +1,13 @@
 {
+ "scan-record-02791836c7b0": {
+  "fact": "onrr_revenue:federal:onshore:39155_trumbull:royalties:oil_gas:gas:unprocessed_gas revenue: USD -65,780 in September 2026, the lowest monthly value held since January 2005. The record until now was USD 25.92, in September 2014.",
+  "held_on": "2026-12-28",
+  "jump_pct": 253880.2,
+  "old_record": 25.92,
+  "series_key": "entity=onrr_revenue:federal:onshore:39155_trumbull:royalties:oil_gas:gas:unprocessed_gas|variable=revenue|market=|node=Trumbull, Ohio: Royalties, Gas, Unprocessed Gas|freq=P1M",
+  "table": "onrr_revenue_monthly",
+  "value": -65779.84
+ },
  "scan-record-0e43863943af": {
   "fact": "onrr_revenue:federal:onshore:40047_garfield:royalties:oil_gas:oil:oil revenue: USD 5,461.2 in July 2026, the highest monthly value held since January 2003. The record until now was USD 720.4, in February 2009.",
   "held_on": "2026-10-23",
@@ -16,6 +25,15 @@
   "series_key": "entity=eia_product_supplied:MGAUPP32|variable=product_supplied_per_day|market=|node=Gulf Coast (PADD 3) Product Supplied of Aviation Gasoline (Thousand Barrels per Day)|freq=P1M",
   "table": "eia_product_supplied_monthly",
   "value": -11.0
+ },
+ "scan-record-14aae7fa669e": {
+  "fact": "statcan_pp:nb:finished_motor_gasoline imports: 94,184 m3 in October 2026, the highest monthly value held since January 2019. The record until now was 58,871 m3, in June 2020.",
+  "held_on": "2026-12-28",
+  "jump_pct": 60.0,
+  "old_record": 58871.0,
+  "series_key": "entity=statcan_pp:nb:finished_motor_gasoline|variable=imports|market=|node=New Brunswick: Imports, supply: Finished motor gasoline|freq=P1M",
+  "table": "statcan_petroleum_products_monthly",
+  "value": 94184.0
  },
  "scan-record-1866f27ef040": {
   "fact": "onrr_revenue:federal:onshore:56043_washakie:royalties:oil_gas:gas:unprocessed_gas revenue: USD -174,643 in August 2026, the lowest monthly value held since January 2005. The record until now was USD -18,084, in November 2013.",
@@ -61,6 +79,15 @@
   "series_key": "entity=eurostat_oil:DE:O4600|variable=flow:INTMARB|market=|node=Oil products: International maritime bunkers|freq=P1M",
   "table": "eurostat_oil_monthly",
   "value": 35732.0
+ },
+ "scan-record-2755d602db6f": {
+  "fact": "onrr_revenue:federal:onshore:35015_eddy:royalties:oil_gas:oil:inlet_scrubber revenue: USD 1,999,574 in October 2026, the highest monthly value held since March 2014. The record until now was USD 1,309,861, in September 2026. Before the months new in this scan, the record was USD 716,219, in August 2023.",
+  "held_on": "2026-12-28",
+  "jump_pct": 52.7,
+  "old_record": 1309860.76,
+  "series_key": "entity=onrr_revenue:federal:onshore:35015_eddy:royalties:oil_gas:oil:inlet_scrubber|variable=revenue|market=|node=Eddy, New Mexico: Royalties, Oil, Inlet Scrubber|freq=P1M",
+  "table": "onrr_revenue_monthly",
+  "value": 1999574.05
  },
  "scan-record-295925a6435d": {
   "fact": "eia861m:11251:NE industrial_revenue: USD 6,033,000 in July 2026, the highest monthly value held since January 2017. The record until now was USD 4,719,000, in August 2022.",
@@ -143,6 +170,15 @@
   "table": "eurostat_oil_monthly",
   "value": -516.0
  },
+ "scan-record-49ceb73f88fa": {
+  "fact": "eia861m:12293:TN commercial_customers: 58,497 count in August 2026, the highest monthly value held since January 2017. The record until now was 44,924 count, in April 2018.",
+  "held_on": "2026-12-28",
+  "jump_pct": 30.2,
+  "old_record": 44924.0,
+  "series_key": "entity=eia861m:12293:TN|variable=commercial_customers|market=|node=City of Memphis - (TN)|freq=P1M",
+  "table": "eia861m_utility_sales_monthly",
+  "value": 58497.0
+ },
  "scan-record-4c5014cb85e5": {
   "fact": "eurostat_oil:MT:O4630 flow:STATDIFF: 1,201.0 t in June 2026, the highest monthly value held since February 2020. The record until now was -2.00 t, in June 2020.",
   "held_on": "2026-11-06",
@@ -160,6 +196,24 @@
   "series_key": "entity=eia_product_supplied:MGAUPP12|variable=product_supplied_per_day|market=|node=East Coast (PADD 1) Product Supplied of Aviation Gasoline (Thousand Barrels per Day)|freq=P1M",
   "table": "eia_product_supplied_monthly",
   "value": 19.0
+ },
+ "scan-record-507efdd2f4d0": {
+  "fact": "eia861m:6641:MS total_customers: 0.0000 count in September 2026, the lowest monthly value held since January 2017. The record until now was 47,827 count, in February 2017.",
+  "held_on": "2026-12-28",
+  "jump_pct": 100.0,
+  "old_record": 47827.0,
+  "series_key": "entity=eia861m:6641:MS|variable=total_customers|market=|node=4-County Electric Power Assn|freq=P1M",
+  "table": "eia861m_utility_sales_monthly",
+  "value": 0.0
+ },
+ "scan-record-518af853ff78": {
+  "fact": "onrr_revenue:federal:onshore:22099_st_martin:other_revenues:oil_gas:oil_gas_pre_production:none revenue: USD -17,700 in November 2026, the lowest monthly value held since August 2003. The record until now was USD -8,990.3, in March 2010.",
+  "held_on": "2026-12-28",
+  "jump_pct": 96.9,
+  "old_record": -8990.29,
+  "series_key": "entity=onrr_revenue:federal:onshore:22099_st_martin:other_revenues:oil_gas:oil_gas_pre_production:none|variable=revenue|market=|node=St. Martin, Louisiana: Other revenues, Oil & gas (pre-production)|freq=P1M",
+  "table": "onrr_revenue_monthly",
+  "value": -17700.0
  },
  "scan-record-56b1bf830f57": {
   "fact": "Net generation from other gases in Indiana: 65,787 MWh in June 2026, the lowest monthly value held since January 2001. The record until now was 88,633 MWh, in May 2009.",
@@ -251,6 +305,24 @@
   "table": "eia_petroleum_exports_by_destination",
   "value": 3243.0
  },
+ "scan-record-657e52768ca2": {
+  "fact": "eurostat_oil:AT:O4680 flow:STATDIFF: 7,886.0 t in October 2026, the highest monthly value held since November 2019. The record until now was 682.0 t, in January 2023.",
+  "held_on": "2026-12-28",
+  "jump_pct": 1056.3,
+  "old_record": 682.0,
+  "series_key": "entity=eurostat_oil:AT:O4680|variable=flow:STATDIFF|market=|node=Fuel oil: Statistical differences|freq=P1M",
+  "table": "eurostat_oil_monthly",
+  "value": 7886.0
+ },
+ "scan-record-661acf22a68e": {
+  "fact": "onrr_revenue:federal:onshore:22721_s_pass:other_revenues:oil_gas:oil_gas_pre_production:none revenue: USD -136.5 in November 2026, the lowest monthly value held since August 2003. The record until now was USD -76.48, in May 2023.",
+  "held_on": "2026-12-28",
+  "jump_pct": 78.5,
+  "old_record": -76.48,
+  "series_key": "entity=onrr_revenue:federal:onshore:22721_s_pass:other_revenues:oil_gas:oil_gas_pre_production:none|variable=revenue|market=|node=S Pass, Louisiana: Other revenues, Oil & gas (pre-production)|freq=P1M",
+  "table": "onrr_revenue_monthly",
+  "value": -136.53
+ },
  "scan-record-669808fa949e": {
   "fact": "onrr_revenue:federal:onshore:39155_trumbull:royalties:oil_gas:oil:oil revenue: USD 7,794.5 in June 2026, the highest monthly value held since January 2003. The record until now was USD 2,544.1, in September 2008.",
   "held_on": "2026-10-23",
@@ -259,6 +331,15 @@
   "series_key": "entity=onrr_revenue:federal:onshore:39155_trumbull:royalties:oil_gas:oil:oil|variable=revenue|market=|node=Trumbull, Ohio: Royalties, Oil, Oil|freq=P1M",
   "table": "onrr_revenue_monthly",
   "value": 7794.49
+ },
+ "scan-record-69edefe88814": {
+  "fact": "statcan_oil:nt net_inventory_changes: -66,573 m3 in September 2026, the lowest monthly value held since January 2016. The record until now was -12,014 m3, in August 2019.",
+  "held_on": "2026-12-28",
+  "jump_pct": 454.1,
+  "old_record": -12014.0,
+  "series_key": "entity=statcan_oil:nt|variable=net_inventory_changes|market=|node=Northwest Territories: Net inventory changes|freq=P1M",
+  "table": "statcan_oil_gas_supply_monthly",
+  "value": -66573.0
  },
  "scan-record-6a4bb05ecabf": {
   "fact": "eurostat_elec:HU net_production:N9000: 522,716 MWh in August 2026, the lowest monthly value held since January 2016. The record until now was 957,498 MWh, in August 2022.",
@@ -314,6 +395,15 @@
   "table": "eia_petroleum_snd_monthly",
   "value": 1253.0
  },
+ "scan-record-7cd0af771950": {
+  "fact": "onrr_revenue:federal:onshore:30083_richland:royalties:oil_gas:natural_gas_liquids:gas_plant_products revenue: USD 141,865 in September 2026, the highest monthly value held since February 2003. The record until now was USD 79,656, in July 2020.",
+  "held_on": "2026-12-28",
+  "jump_pct": 78.1,
+  "old_record": 79655.94,
+  "series_key": "entity=onrr_revenue:federal:onshore:30083_richland:royalties:oil_gas:natural_gas_liquids:gas_plant_products|variable=revenue|market=|node=Richland, Montana: Royalties, Natural gas liquids, Gas Plant Products|freq=P1M",
+  "table": "onrr_revenue_monthly",
+  "value": 141865.0
+ },
  "scan-record-814e626fc703": {
   "fact": "eurostat_gas_balance:AT statistical_differences: 3,937,542 MWh in September 2026, the highest monthly value held since January 2020. The record until now was 376,175 MWh, in February 2023.",
   "held_on": "2026-11-06",
@@ -340,6 +430,15 @@
   "series_key": "entity=eurostat_oil:DE:O4600|variable=flow:BKFLOW|market=|node=Oil products: Backflows|freq=P1M",
   "table": "eurostat_oil_monthly",
   "value": 169460.0
+ },
+ "scan-record-864677282554": {
+  "fact": "eia_petroleum_exports:NUS-NUK:EPM0F exports: 1,113.0 kbbl in August 2026, the highest monthly value held since January 2015. The record until now was 592.0 kbbl, in October 2022.",
+  "held_on": "2026-12-28",
+  "jump_pct": 88.0,
+  "old_record": 592.0,
+  "series_key": "entity=eia_petroleum_exports:NUS-NUK:EPM0F|variable=exports|market=|node=GBR, Finished Motor Gasoline|freq=P1M",
+  "table": "eia_petroleum_exports_by_destination",
+  "value": 1113.0
  },
  "scan-record-87071d13c5fa": {
   "fact": "eia_petroleum_snd:MGFSCP21 stock_change: 3,958.0 kbbl in June 2026, the highest monthly value held since January 2015. The record until now was 821.0 kbbl, in June 2015.",
@@ -404,6 +503,15 @@
   "table": "eurostat_crude_imports_monthly",
   "value": 10016.0
  },
+ "scan-record-a6316140e573": {
+  "fact": "onrr_revenue:federal:onshore:20093_kearny:other_revenues:oil_gas:oil_gas_pre_production:none revenue: USD -72,582 in October 2026, the lowest monthly value held since January 2003. The record until now was USD -49,077, in January 2007.",
+  "held_on": "2026-12-28",
+  "jump_pct": 47.9,
+  "old_record": -49076.62,
+  "series_key": "entity=onrr_revenue:federal:onshore:20093_kearny:other_revenues:oil_gas:oil_gas_pre_production:none|variable=revenue|market=|node=Kearny, Kansas: Other revenues, Oil & gas (pre-production)|freq=P1M",
+  "table": "onrr_revenue_monthly",
+  "value": -72581.5
+ },
  "scan-record-a95a087cdfe0": {
   "fact": "eurostat_oil:BG:O4600 flow:IMP: 62,448 t in August 2026, the lowest monthly value held since January 2016. The record until now was 91,325 t, in May 2024.",
   "held_on": "2026-12-10",
@@ -440,6 +548,15 @@
   "table": "eurostat_oil_monthly",
   "value": 43010.0
  },
+ "scan-record-bd60308bcbc7": {
+  "fact": "eia_petroleum_exports:NUS-NJO:EPP0 exports: 1,668.0 kbbl in August 2026, the highest monthly value held since January 2015. The record until now was 1,010.0 kbbl, in December 2022.",
+  "held_on": "2026-12-28",
+  "jump_pct": 65.1,
+  "old_record": 1010.0,
+  "series_key": "entity=eia_petroleum_exports:NUS-NJO:EPP0|variable=exports|market=|node=JOR, Total Petroleum Products|freq=P1M",
+  "table": "eia_petroleum_exports_by_destination",
+  "value": 1668.0
+ },
  "scan-record-c042c99bf3cf": {
   "fact": "eia_petroleum_exports:NUS-NDR:EPLLPA exports_per_day: 105.0 kbbl/d in July 2026, the highest monthly value held since January 2015. The record until now was 60.00 kbbl/d, in December 2020.",
   "held_on": "2026-10-23",
@@ -466,6 +583,15 @@
   "series_key": "entity=eurostat_crude_imp:BE:OM|variable=imports|market=|node=Crude oil imports from Oman|freq=P1M",
   "table": "eurostat_crude_imports_monthly",
   "value": 111500.0
+ },
+ "scan-record-c6ba3a9fd207": {
+  "fact": "onrr_revenue:federal:onshore:30085_roosevelt:royalties:oil_gas:oil:drip_or_scrubber_condensate revenue: USD -1,085.2 in November 2026, the lowest monthly value held since February 2003. The record until now was USD -271.4, in February 2010.",
+  "held_on": "2026-12-28",
+  "jump_pct": 299.8,
+  "old_record": -271.44,
+  "series_key": "entity=onrr_revenue:federal:onshore:30085_roosevelt:royalties:oil_gas:oil:drip_or_scrubber_condensate|variable=revenue|market=|node=Roosevelt, Montana: Royalties, Oil, Drip or Scrubber Condensate|freq=P1M",
+  "table": "onrr_revenue_monthly",
+  "value": -1085.18
  },
  "scan-record-c6e083697d3b": {
   "fact": "eia_petroleum_snd:MGFSCP22 stock_change_per_day: 132.0 kbbl/d in June 2026, the highest monthly value held since January 2015. The record until now was 27.00 kbbl/d, in June 2015.",
@@ -584,6 +710,15 @@
   "table": "onrr_revenue_monthly",
   "value": -50149.27
  },
+ "scan-record-f057232bec56": {
+  "fact": "onrr_revenue:federal:onshore:35039_rio_arriba:rents:oil_gas:oil_gas_pre_production:none revenue: USD 95,330 in November 2026, the highest monthly value held since January 2003. The record until now was USD 41,016, in August 2013.",
+  "held_on": "2026-12-28",
+  "jump_pct": 132.4,
+  "old_record": 41016.0,
+  "series_key": "entity=onrr_revenue:federal:onshore:35039_rio_arriba:rents:oil_gas:oil_gas_pre_production:none|variable=revenue|market=|node=Rio Arriba, New Mexico: Rents, Oil & gas (pre-production)|freq=P1M",
+  "table": "onrr_revenue_monthly",
+  "value": 95330.5
+ },
  "scan-record-f4dd7ba1dea0": {
   "fact": "eurostat_crude_imp:DE:AE imports: 402,680 t in August 2026, the highest monthly value held since January 2016. The record until now was 289,931 t, in October 2023.",
   "held_on": "2026-12-10",
@@ -592,6 +727,15 @@
   "series_key": "entity=eurostat_crude_imp:DE:AE|variable=imports|market=|node=Crude oil imports from United Arab Emirates|freq=P1M",
   "table": "eurostat_crude_imports_monthly",
   "value": 402680.0
+ },
+ "scan-record-f5984288dccd": {
+  "fact": "onrr_revenue:federal:onshore:08029_delta:other_revenues:oil_gas:oil_gas_pre_production:none revenue: USD 21,084 in October 2026, the highest monthly value held since September 2003. The record until now was USD 12,847, in October 2017.",
+  "held_on": "2026-12-28",
+  "jump_pct": 64.1,
+  "old_record": 12846.64,
+  "series_key": "entity=onrr_revenue:federal:onshore:08029_delta:other_revenues:oil_gas:oil_gas_pre_production:none|variable=revenue|market=|node=Delta, Colorado: Other revenues, Oil & gas (pre-production)|freq=P1M",
+  "table": "onrr_revenue_monthly",
+  "value": 21084.3
  },
  "scan-record-fb374da4cb65": {
   "fact": "eia_product_supplied:MGAUPP31 product_supplied: -338.0 kbbl in June 2026, the lowest monthly value held since January 2017. The record until now was -18.00 kbbl, in November 2023.",
