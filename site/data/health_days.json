@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-12-27T18:02Z",
+ "written": "2026-12-28T18:17Z",
  "green_days": 0,
- "counted_to": "2026-12-26",
+ "counted_to": "2026-12-27",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -8112,6 +8112,78 @@
    "stale": [
     {
      "at": "2026-12-26T15:47",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    }
+   ]
+  },
+  "2026-12-27": {
+   "rows": 730,
+   "failed": 2,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "daily prices": {
+     "ok": 21,
+     "skipped": 10,
+     "retried": 0,
+     "failed": 1,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 17,
+     "skipped": 10,
+     "retried": 0,
+     "failed": 0,
+     "runs": 27
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 84,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 1,
+     "runs": 86
+    },
+    "weekly vacuum": {
+     "ok": 1,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-27T00:18",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "push to main refused: 1 failing tests: the suite stopped before naming a test"
+    },
+    {
+     "at": "2026-12-27T17:24",
+     "workflow": "daily prices",
+     "step": "redivis_upload",
+     "reason": "FAIL price_board_peak_offpeak: RuntimeError: refused: 5,742 rows would shrink the rolling-window table below the 5,751 rows last uploaded (2026-12-24T16:57:42Z); if that is intended, --allow-shrink pr"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-27T15:41",
      "workflow": "daily prices",
      "step": "ercot_as_prices",
      "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
