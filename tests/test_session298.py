@@ -91,9 +91,11 @@ class TheOtherRulings(unittest.TestCase):
 
     def test_6a_potomac_is_a_cross_check_row_and_the_page_counts_21(self):
         note = src("docs", "methods", "generator_earns_algorithm.md")
-        self.assertIn("| ERCOT gas peaker, 2024: a margin over fuel of USD 34.01 per MWh run", note)
+        # chain 1010, item GEN-14: the row sets the model's USD per kW-year beside the monitor's, which is per kW-year too
+        # (it held "a margin over fuel of USD 34.01 per MWh run" first and "averaged only $68 per MWh" for the monitor)
+        self.assertIn("| ERCOT gas peaker, 2024: USD 71.59 per kW-year against the monitor's 68, +5 percent. The model's figure is a margin over fuel of USD 34.01 per MWh run", note)
         self.assertIn("[Potomac Economics, 2024 State of the Market Report for the ERCOT Electricity Markets, June 2025, page 80, \"1. Interpreting Single-Year Net Revenues\" and Figure 56](https://www.potomaceconomics.com/wp-content/uploads/2025/06/2024-State-of-the-Market-Report.pdf)", note)
-        self.assertIn("averaged only $68 per MWh", note)
+        self.assertIn("averaged USD 68 per kW-year in 2024", note)
         page = src("site", "app", "cost-of-power", "seller", "page.tsx")
         self.assertIn('<span data-checked-against="34">Checked against: 34 published figures', page)   # session 463: 21 until then
         self.assertIn("Potomac Economics", page)
