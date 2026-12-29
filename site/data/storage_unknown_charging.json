@@ -1,0 +1,31 @@
+{
+ "what": "ERW: what one balancing authority files with EIA-930 in the column \"Net Generation (MW) from Unknown Energy Storage\" beside its battery column, over the whole local days of one month, MWh. Its battery column never goes below zero and its unknown column never above: the unknown column is its batteries' charging, which EIA's Lower 48 battery series leaves out. Worked out by warehouse/derived/storage_unknown_charging.py from EIA's own six-month file.",
+ "by": "warehouse/derived/storage_unknown_charging.py",
+ "source": "U.S. Energy Information Administration, Form EIA-930, Hourly Electric Grid Monitor, six-month balance file",
+ "source_url": "https://www.eia.gov/electricity/gridmonitor/about",
+ "file": "EIA930_BALANCE_2026_Jul_Dec.csv",
+ "file_url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jul_Dec.csv",
+ "file_last_modified": "Mon, 28 Dec 2026 15:46:51 GMT",
+ "retrieved_at": "2026-12-28T21:33:32Z",
+ "authority": {
+  "code": "AZPS",
+  "name": "Arizona Public Service"
+ },
+ "month": "2026-12",
+ "first_day": "2026-12-01",
+ "last_day": "2026-12-27",
+ "days": 27,
+ "unknown_energy_storage": {
+  "column": "Net Generation (MW) from Unknown Energy Storage",
+  "mwh_above_zero": 0,
+  "mwh_below_zero": -367929,
+  "mwh_a_day": 13627
+ },
+ "battery_storage": {
+  "column": "Net Generation (MW) from Battery Storage",
+  "mwh_above_zero": 323397,
+  "mwh_below_zero": 0,
+  "mwh_a_day_above_zero": 11978
+ },
+ "other_authorities_with_an_unknown_value": []
+}

@@ -355,6 +355,7 @@ export type StorageUnit = {
   state: string | null;
   iso: string | null;
   planned_year: string | null;
+  eia_status?: string | null; // chain 1010 (AST-12): EIA's own status code (TS: construction complete, not yet in commercial operation)
   mwh: string | null; // session 34: EIA's Nameplate Energy Capacity (MWh); none for planned units
   vintage?: string | null; // session 7542: the EIA-860M inventory the row is of ("2026-09"), so the fleet tab can name its month
 };
@@ -362,7 +363,7 @@ export type StorageUnit = {
 export async function storageUnits(): Promise<StorageUnit[]> {
   return rest<StorageUnit>(
     "entities",
-    { select: "entity_id,capacity_mw,status,state:extra->>state,iso:extra->>iso,planned_year:extra->>planned_year,mwh:extra->>energy_capacity_mwh,vintage", table_name: "eq.storage_capacity", order: "entity_id" },
+    { select: "entity_id,capacity_mw,status,state:extra->>state,iso:extra->>iso,planned_year:extra->>planned_year,eia_status:extra->>eia_status,mwh:extra->>energy_capacity_mwh,vintage", table_name: "eq.storage_capacity", order: "entity_id" },
     HOURLY,
     20_000,
   );

@@ -12,7 +12,8 @@ import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { STORAGE_DECISIONS } from "@/lib/decisions";
 import { daysAgo, series, storageUnits, type SeriesRow, type StorageUnit } from "@/lib/data";
 import { amount, count, day, shown } from "@/lib/format";
-import { DISCHARGED_TITLE, inventory, notHeld } from "@/lib/storagefleet"; // session 7542: the read of 16 November 2026
+import { BUILT_NOT_RUNNING, BUILT_NOT_RUNNING_TITLE, DISCHARGED_TITLE, inventory, notHeld, unknownChargingWords, type UnknownCharging } from "@/lib/storagefleet"; // session 7542: the read of 16 November 2026
+import unknownChargingJson from "@/data/storage_unknown_charging.json"; // chain 1010 (AST-11)
 import { attempt } from "@/lib/supabase";
 import { one, tabOf } from "@/lib/tabs";
 import { TIER_LABEL, TIER_TITLE } from "@/lib/tiers";
@@ -62,6 +63,8 @@ const NO_CHARGE_WORDS = " ISO-NE's and SPP's lines never go below zero: they rep
 // 50 units and 524.3 MW in EIA's full list of August 2026).
 const FLEET_STATUS_WORDS = "Operating is EIA's operating inventory, which also counts units on standby and units out of service (EIA's codes SB, OS and OA). Retired holds only the units retired in the inventory's year and the year before, not every battery ever retired.";
 const BUILD = ["under_construction", "planned"];
+// chain 1010 (AST-11): the charging the Lower 48 row lacks, from the site's own file of EIA's column (lib/storagefleet.ts)
+const UNKNOWN_CHARGING = unknownChargingWords(unknownChargingJson as unknown as UnknownCharging);
 
 function Tier({ tier }: { tier: "derived" | "source" }) {
   return (
@@ -185,6 +188,9 @@ function ByState({ units }: { units: StorageUnit[] }) {
 function ByYear({ units }: { units: StorageUnit[] }) {
   const future = units.filter((u) => BUILD.includes(u.status ?? "") && u.planned_year);
   const years = Array.from(new Set(future.map((u) => u.planned_year!))).sort();
+  // chain 1010 (AST-12): of the first year's bar, the units EIA lists as built and not yet running
+  const first = years[0];
+  const built = first ? future.filter((u) => u.planned_year === first && u.eia_status === BUILT_NOT_RUNNING) : [];
   return (
     <>
       <div className="max-w-md">
@@ -198,6 +204,9 @@ function ByYear({ units }: { units: StorageUnit[] }) {
           </span>
         ))}
       </div>
+      <p className="mt-2 max-w-3xl text-sm" data-dates-slip="1">
+        These dates slip.{built.length ? <> EIA lists <MW units={built} check={`year_ts_mw|${first}`} /> MW of the {first} bar as <span title={BUILT_NOT_RUNNING_TITLE} className="cursor-help border-b border-dotted border-muted">built and not yet running</span>.</> : null}
+      </p>
     </>
   );
 }
@@ -279,6 +288,7 @@ function Cycle({ rows }: { rows: SeriesRow[] }) {
       <p className="mt-1 text-[11px] text-muted" data-no-ratio-note="1">
         The Lower 48 row has no ratio: some balancing authorities report battery discharging to EIA and no charging ({named} on this day), so the national total is not a balanced account. Read each grid&apos;s own row.
       </p>
+      {UNKNOWN_CHARGING ? <p className="mt-1 text-[11px] text-muted" data-lower48-charging="1" title={UNKNOWN_CHARGING.title}>{UNKNOWN_CHARGING.words}</p> : null}
       <p className="mt-1 text-[11px] text-muted">
         From EIA-930&apos;s hourly battery net generation (positive discharging, negative charging), complete local days only;
         CAISO&apos;s row from CAISO&apos;s own 5-minute Total batteries, averaged to hours, complete Pacific days.
