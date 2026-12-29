@@ -54,6 +54,7 @@ Since 29 December 2026 (chain 1010):
 ## What comes with every figure
 
 - **Table, publisher and license.** The license says what the publisher's terms allow, and gives the day those terms were read and their address.
+- **Commercial use.** Each publisher also carries `commercial_use`: what its terms allow to someone who sells the result, from the same record (`warehouse/metadata/license_verdicts.csv`). For most publishers it is the same as the license. For some it is stricter: SPP's files may be copied freely, except within a commercial publication. When commercial_use says permission is needed, say so with the figure.
 - **Vintage and retrieval time.** Many publishers give no vintage. The answer then says so, and the time of retrieval stands for it.
 - **Missing steps.** If hours or days of the window are not in the live set, the answer says how many.
 
