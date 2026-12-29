@@ -3,17 +3,19 @@
 // ink, the rest in the rule colour; "Stop 3 of 7"; Back and Next as plain links, so the path is the address. The brand's
 // rules only (docs/brand.md): square, no motion, cardinal for nothing but the links.
 import { SiteLink as Link } from "@/components/SiteLink";
-import { STOPS, stopPath } from "@/lib/tour";
+import { stopPath } from "@/lib/tour";
+import { shownStops } from "./stops";   // chain 1010, TEA-23: a stop whose page is shut has no segment
 
 export function TourBar({ at }: { at: number }) {
-  const n = STOPS.length;
+  const stops = shownStops();
+  const n = stops.length;
   const back = at <= 1 ? "/tour" : stopPath(at - 1);
   const next = at < n ? stopPath(at + 1) : null;
   return (
     <nav className="mb-6" aria-label="The tour" data-tour-bar={at}>
       {/* one segment a stop, each a link 24 px tall (the brand's smallest target) around an 8 px bar */}
       <div className="mb-1 flex gap-1">
-        {STOPS.map((s, i) => (
+        {stops.map((s, i) => (
           <Link key={s.href} href={stopPath(i + 1)} aria-label={`Stop ${i + 1}: ${s.title}`} aria-current={i + 1 === at ? "step" : undefined} className="block flex-1 py-2">
             <span className={`block h-2 ${i + 1 <= at ? "bg-[var(--color-ink)]" : "bg-[var(--color-rule)]"}`} />
           </Link>
