@@ -12,7 +12,7 @@ import { Tip } from "@/components/tool/ToolPage";
 import { Num } from "@/components/Num";
 import { TECHS, stateName } from "@/lib/impact";
 import { compute, type Rules } from "@/lib/severance";
-import { displayOf, inputsKey, jobsText, run, stat, unpack, usdText, type Inputs, type Packed, type Params, type Result, type TechKey } from "@/lib/forecast";
+import { displayOf, inputsKey, jobsText, run, stat, unpack, usdText, wageShare, type Inputs, type Packed, type Params, type Result, type TechKey } from "@/lib/forecast";
 import { FIELDS, GROUPS, STATE_LIST, clampTo, dropParam, queryWithProjects, resolve, stateOfIx, techOfIx, type Both, type FieldDef, type Values } from "@/lib/forecastui";
 import type { Planned } from "@/lib/forecast";
 import { csvOf, pythonOf, stataOf } from "@/lib/forecastfiles";
@@ -279,6 +279,15 @@ const LINES: Line[] = [
   { key: "pvearn", label: "Earnings, present value", tip: "Every year's earnings discounted the same way.", figure: "pv:earnings", fmt: usd },
 ];
 
+/** Chain 1010, IMP-09: what share of a plant's earnings the income tax is worked on (lib/forecast.ts, wageShare). JEDI's
+ *  earnings hold benefits; until a publisher's share of wages is typed (data/forecast/earnings_wages.json) the whole is taxed. */
+function wagesWords(P: Params): string {
+  const s = wageShare(P);
+  return s < 1
+    ? `The tax is worked on ${plain(s * 100, 1)} percent of the earnings, the share of wages and salaries in wages, salaries and benefits${P.wages?.source ? ` (${P.wages.source})` : ""}.`
+    : "The earnings are wages, salaries and benefits, and the tax is worked on the whole of them; benefits are not all taxed as wages, so this is an upper reading.";
+}
+
 /** The income tax row's words for a state whose figure is not the table's (Arizona's standard deduction), each state once */
 function incomeWords(states: string[], P: Params): string {
   return [...new Set(states)].map((s) => P.income.states[s]?.tip).filter(Boolean).map((t) => ` ${t}`).join("");
@@ -401,7 +410,7 @@ function Compare({ sc, names, dcNames, P, P2 }: { sc: Record<View, Scn>; names: 
                 <th scope="row" className="col-span-2 px-3 pb-0 pt-1.5 font-normal sm:table-cell sm:pb-1.5">{l.label}<Tip id={`l-${l.key}`} label={l.label}>{
                   !anyDc ? (l.tipFor ? `${l.tip} ${l.tipFor(x, P)}` : l.tip)
                     : `${l.tip}${l.key === "prop1" ? ` ${views.map((p) => dcPropTip(p) ?? (l.tipFor ? l.tipFor({ a: x[p], b: x[p] }, P).split(" B: ")[0].replace(/^A: /, `${p.toUpperCase()}: `) : "")).join(" ")}` : ""}${DC_TIP[l.key] ? ` ${DC_TIP[l.key]}` : ""}${l.key === "pvtax" ? views.map((p) => { const s = sc[p]; if (!s.dc || !s.r.ok) return ""; const left = dcLeftOut(s.r, s.x as DcInputs); return left.length ? ` ${p.toUpperCase()} leaves out ${left.map((l) => l.words).join(" and ")} (not held in this run).` : ""; }).join("") : ""}`
-                }{l.key === "income" ? incomeWords(views.map((p) => sc[p].x.state), P) : ""}</Tip></th>
+                }{l.key === "income" && views.some((p) => !sc[p].dc) ? <span data-wages-share={wageShare(P)}> {anyDc ? `For a plant: ${wagesWords(P).replace(/^T/, "t")}` : wagesWords(P)}</span> : null}{l.key === "income" ? incomeWords(views.map((p) => sc[p].x.state), P) : ""}</Tip></th>
                 {views.map((p) => {
                   const res = r[p];
                   const cls = "px-3 py-1.5 text-right sm:table-cell";

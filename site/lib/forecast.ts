@@ -46,6 +46,9 @@ export type Params = {
    *  figure the publisher's; absent in older callers, where solar's operating spending stays JEDI's own */
   solarOm?: { eia: { fixed_om_usd_per_year: number; land_lease_usd_per_year: number; mw_ac: number; dc_ac_ratio: number; dollar_year: number; url?: string };
     jedi: { om_usd_per_kw_dc: number; dollar_year: number; url?: string } };
+  /** chain 1010, IMP-09: the share of a job's earnings that is wages and salaries (earnings_wages.json); null or absent
+   *  where no publisher's figure is typed, and the income tax is then worked on the whole of the earnings */
+  wages?: { share: number | null; source?: string | null; url?: string | null };
   /** session 4218: sales tax exemptions read from statutes (sales_exemptions.json); absent in older callers */
   exemptions?: { states: Record<string, Partial<Record<TechKey, { exempt_pct: number; tip?: string; exempt_of?: string }>>> };
 };
@@ -235,6 +238,12 @@ export function defaults(P: Params, tech: TechKey, state: string): Inputs {
 export const round = (v: number, d: number) => Math.round(v * 10 ** d) / 10 ** d;
 
 // ---- income tax (section 6) ----------------------------------------------------------------------------------------
+/** Chain 1010, IMP-09: the share of each job's average earnings the income tax is worked on. JEDI's earnings are wages,
+ *  salaries and benefits; a state taxes the wages. 1 (the whole) where no share is typed in earnings_wages.json. */
+export function wageShare(P: Params): number {
+  const s = P.wages?.share;
+  return typeof s === "number" && s > 0 && s <= 1 ? s : 1;
+}
 /** One single filer's state income tax on wages w (2025 dollars), by the state's 2026 brackets */
 export function incomeTax(s: IncomeState | undefined, w: number): number {
   if (!s || s.none || !(w > 0)) return 0;
@@ -373,20 +382,21 @@ export function run(x: Inputs, rows: Row[], P: Params, sev?: Severance | null): 
     } else sevNote = x.instate > 0 ? "no severance rule held for this state" : "no in-state fuel given";
   } else sevNote = x.tech === "coal" ? "the coal the plant burns is not modelled, and no coal severance rule is held" : x.tech === "biopower" ? "the biomass the plant burns is not modelled" : "a wind, solar or geothermal plant burns no gas";
   const st = P.income.states[x.state];
+  const ws = wageShare(P);   // chain 1010, IMP-09: the wages' share of the earnings, 1 where none is typed
   const years: Year[] = [];
   let propRule: string | null = null, propHeld = false, propGap = false;
   for (let i = 0; i < x.build; i++) {
     const f = 1 / x.build;
     const jobs = scale(c.jobs, f), earnings = scale(c.earnings, f), output = scale(c.output, f);
     years.push({ year: x.start + i, phase: "construction", jobs, earnings, output, property: null,
-      sales: salesTotal === null ? null : salesTotal * f, income: jobs.total > 0 ? jobs.total * incomeTax(st, earnings.total / jobs.total) : 0, severance: null,
+      sales: salesTotal === null ? null : salesTotal * f, income: jobs.total > 0 ? jobs.total * incomeTax(st, ws * earnings.total / jobs.total) : 0, severance: null,
       mwh: null, value: null });
   }
   for (let i = 0; i < x.life; i++) {
     const p = propertyTax(P, x, i);
     if (p.tax !== null) { propHeld = true; propRule = p.rule; } else propGap = true;
     years.push({ year: x.start + x.build + i, phase: "operations", jobs: { ...o.jobs }, earnings: { ...o.earnings }, output: { ...o.output },
-      property: p.tax, sales: null, income: o.jobs.total > 0 ? o.jobs.total * incomeTax(st, o.earnings.total / o.jobs.total) : 0,
+      property: p.tax, sales: null, income: o.jobs.total > 0 ? o.jobs.total * incomeTax(st, ws * o.earnings.total / o.jobs.total) : 0,
       severance: x.tech === "natural_gas" ? sevYear : null,
       mwh: Number.isFinite(x.cf) ? x.mw * 8760 * x.cf : null, value: p.value ?? null });
   }

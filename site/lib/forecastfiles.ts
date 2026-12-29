@@ -45,6 +45,9 @@ export function bundle(P: Params, x: Inputs, rows: Row[], r: Result) {
       operations: Object.fromEntries(["onsite", "supply_chain", "induced", "total"].map((e) => [e, Object.fromEntries(["jobs", "earnings", "output"].map((m) => [m, per("operations", e, m)]))])) },
     deflator: { y2025: P.deflator.index["2025"], jedi_year: jc ? P.deflator.index[String(jc.dollar_year)] : null },
     income: st ? { none: !!st.none, brackets: st.brackets, standard_deduction: st.standard_deduction_single ?? 0, exemption: st.personal_exemption_single ?? 0, credit: st.personal_credit_single ?? 0 } : null,
+    // chain 1010, IMP-09: the share of each job's earnings the income tax is worked on (1: the whole, no share typed);
+    // lib/forecast.ts's wageShare, written out here because this file imports nothing but types
+    wage_share: typeof P.wages?.share === "number" && P.wages.share > 0 && P.wages.share <= 1 ? P.wages.share : 1,
     property: rules,
     btu_per_cf: P.gas.btu_per_cf,
     severance_per_mcf: y1 && y1.severance !== null && mcf > 0 ? y1.severance / mcf : null,
@@ -156,7 +159,7 @@ def run(d):
     for i in range(x["build"]):
         jobs, earn = c["jobs"]["total"] / x["build"], c["earnings"]["total"] / x["build"]
         years.append(dict(year=x["start"] + i, jobs=jobs, earnings=earn, property=None, sales=None if sales is None else sales / x["build"],
-                          income=jobs * income_tax(d["income"], earn / jobs) if jobs > 0 else 0.0, severance=None))
+                          income=jobs * income_tax(d["income"], d["wage_share"] * earn / jobs) if jobs > 0 else 0.0, severance=None))
     sev = None
     if x["tech"] == "natural_gas" and d["severance_per_mcf"] is not None:
         mcf = x["mw"] * 8760 * x["cf"] * x["heat"] / 1000 / (d["btu_per_cf"] / 1000) * x["instate"] / 100
@@ -164,7 +167,7 @@ def run(d):
     for i in range(x["life"]):
         jobs, earn = o["jobs"]["total"], o["earnings"]["total"]
         years.append(dict(year=x["start"] + x["build"] + i, jobs=jobs, earnings=earn, property=property_tax(d, i), sales=None,
-                          income=jobs * income_tax(d["income"], earn / jobs) if jobs > 0 else 0.0, severance=sev))
+                          income=jobs * income_tax(d["income"], d["wage_share"] * earn / jobs) if jobs > 0 else 0.0, severance=sev))
     disc = lambda y: 1 / (1 + x["rate"] / 100) ** (y - x["start"])
     tot = lambda k: sum(y[k] for y in years if y[k] is not None) if any(y[k] is not None for y in years) else None
     op = [y["property"] for y in years[x["build"]:]]
@@ -210,7 +213,7 @@ export function stataOf(P: Params, x: Record<View, Inputs>, rows: Record<View, R
       `scalar sales_all = ${xi.taxable === null ? "." : `spend * ${xi.taxable} / 100 * ${xi.sales} / 100 * (1 - ${xi.exempt} / 100)`}`,
       `set obs ${xi.build + xi.life}`, `gen int year = ${xi.start} + _n - 1`, `gen byte build = _n <= ${xi.build}`,
       `gen double jobs = cond(build, c_jobs / ${xi.build}, o_jobs)`, `gen double earnings = cond(build, c_earn / ${xi.build}, o_earn)`,
-      "gen double w = earnings / jobs",
+      `gen double w = earnings / jobs * ${d.wage_share}`,   // chain 1010, IMP-09: the wages' share of the earnings (1: the whole)
       `gen double taxable_w = max(0, w - ${d.income?.standard_deduction ?? 0} - ${d.income?.exemption ?? 0})`, "gen double tax_one = 0");
     if (d.income && !d.income.none) {
       d.income.brackets.forEach((b, i) => {
