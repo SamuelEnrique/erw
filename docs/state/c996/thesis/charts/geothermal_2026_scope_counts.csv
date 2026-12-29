@@ -1,7 +1,7 @@
 # The niche in numbers for page 1 of version 5: the counts are the counts of status_v5 in geothermal_2026_map_segments.csv, and the money is the first tier of the companies in scope.
 # tier = reported marks the one row that takes in what named papers reported.
 # After the proof: every sum of private money in this file is a floor; the last three rows are the range of ours beside the floor (page 12), and megawatts under contract are the first tier's: Fervo's 1,054, without the 100 MW that Amazon says it is working with NV Energy to add from Zanskar, which page 10's sum of 1,154 holds.
-# Version 8: 68 names put to the tests and 29 left out, with the seven candidates of geothermal_2026_candidates_tests.csv; the companies in scope are 27 as before.
+# Version 8: 68 names put to the tests and 29 left out, with the seven candidates of geothermal_2026_candidates_tests.csv; the companies in scope are 27 as before. In the thesis of 24 pages the range of ours beside the floor is on page 13, not the page 12 of an earlier note.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 what,value,unit,source,tier
 "companies in scope (core and in scope, not proven); a 28th is known by report only",27,count,charts/geothermal_2026_map_segments.csv,first

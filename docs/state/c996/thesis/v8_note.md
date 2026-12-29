@@ -1,61 +1,62 @@
-# Version 8 of the geothermal thesis: the editor's note (session 40141, 29 December 2026)
-
-**Counts.** 24 pages; 25,999 words before the references (limit 26,000; version 7 had 23,958); 235 sources and 26 papers cited; 73 rows in `v8_added.md`. Pages opened by the editor: 0. Web searches: 0.
-**Checks.** `runs/c996/editor8/check8.py`: exit 0, 0 fails. `sums.py`: exit 0 (plain run and `--write8`). Neither was piped.
-**Clock (UTC).** Start 08:55:12. First sums run 09:14:20. First whole version 8 on disk 09:24:34 (28,815 words). Down to 26,562 at 09:43:08. First checker run 09:47:45. Whole read 09:51 to 09:54 on a build of 26,225 words. Last build 10:04:20. Both checks at exit 0 from 10:05:01. Hand-over about 10:08: 73 minutes against a plan of 80.
-**How it is made.** `runs/c996/editor8/tov8.py` rebuilds version 8 from version 7 by exact replacements and fails loudly; `sums.py --write8` writes the data files (run it before and after the build: the files index reads the thesis); `added8.py` writes `v8_added.md`; `mk_check8.py` makes the checker from version 7's.
-
+# Version 8 of the geothermal thesis: the editor's note (session 40141, 29 December 2026; the one mend made the same day)
+**Counts.** 24 pages; 26,397 words before the references after the mend (limit 26,400 for the mend alone; 25,999 at the hand-over, limit 26,000; version 7 had 23,958); 235 sources and 26 papers cited; 76 rows in `v8_added.md` (73 at the hand-over). Pages opened by the editor: 0. Web searches: 0.
+**Checks.** `runs/c996/editor8/check8.py`: exit 0, 0 fails. `sums.py`: exit 0 (plain run and `--write8`). Neither was piped. Both were run again after the last build of the mend.
+**Clock (UTC).** Start 08:55:12. First whole version 8 on disk 09:24:34. Whole read 09:51 to 09:54. Hand-over 10:05:32, about 70 minutes against a plan of 80. The mend: start 10:31:06; first build with it 10:42; the changed sentences read in place from 10:46; last build 10:47:32, after three mends found in that read (an "its" that pointed at the preprint, a clause of page 2 that said what a closed page holds, a shorter pointer on page 9), each read again.
+**How it is made.** `runs/c996/editor8/tov8.py` rebuilds version 8 from version 7 by exact replacements and fails loudly; the mend's replacements are in `runs/c996/editor8/mend8.py`, which `tov8.py` runs; `sums.py --write8` writes the data files (run it before and after the build: the files index reads the thesis); `added8.py` writes `v8_added.md`; `mk_check8.py` makes the checker from version 7's.
 ## What changed, by page
-- 1 to 3: 68 names tested (61), 29 left out (22); the four sources of candidates; a paragraph on the eight candidates and two new clauses of the rule; monitoring sentence names the one federal project; page 1 gains the two largest buyers' share and names both reported totals.
-- 4, 11: megawatts by buyer (336, 124, 511, 847; 80.4%), each called ours; the portfolio's join to the contracts called ours.
-- 5: the two unread records said once, with what each would take; January's 22.2 MW pointed to page 10; two press sentences, each in its paper's voice (R34, R36).
-- 6, 9: the weakest cover 0.72 in the headline, the text and the committee's table; the 5-year tax class beside the straight line; own money after tax with the loan and the credit; the preferred layer.
-- 8: the first sum called a bound that cannot hold; the guide cited to S14; sources and uses by quarter to June 2028 at USD 5,500 and 7,000.
-- 10: Blue Mountain on its buyer's two figures (4,435 and 4,032), the EIA's nameplate named once; Nabors's words on Quaise quoted.
-- 13, 14: Alberta's sums as the page writes them; the converted floor as a row; what each reported total adds; the reported investors' count.
-- 15, 16: Mazama's place, year and chief executive as reported cells (R15).
-- 18: three questions (where, what to prove, whom to call); 19: GreenFire 55 months; 20: the incumbents today, the six kinds counted; 23: Series B median 97.0, a fleet against the wells; 24: the lists follow.
-- Every headline is at most 25 words and three figures. No table of version 7 was shortened or moved.
-
+1 to 3: 68 names tested, 29 left out, four sources of candidates, the eight candidates and two clauses of the rule. 4, 11: megawatts by buyer, each ours. 5: two unread records; two press sentences (R34, R36). 6, 9: weakest cover 0.72; the 5-year tax class; own money after tax; the preferred layer. 8: a bound that cannot hold; sources and uses by quarter. 10: Blue Mountain on two figures. 13, 14: Alberta's sums; the converted floor; reported investors. 15, 16: Mazama's reported cells. 18 to 24: three questions, GreenFire 55 months, the incumbents today, six kinds counted, Series B median 97.0, a fleet against the wells. No table of version 7 was shortened or moved.
 ## Part 2: the sixteen faults
-1 done (one list, five rounds, 97.0; 63.5 without Quaise's). 2 done (one date, through 2027, in the conditions file). 3 done. 4 done (called what it is; page 6 follows). 5 done (two rows, each with what it is of; the range keeps 4,435). 6 done. 7 done. 8 done. 9 done (both tested alike; the rule gains two clauses in words; Canopus fails the product sentence on its own page; counts remade through `sums.py`). 10 done. 11 done. 12 done in the text; the figure is the chart maker's. 13 done. 14 done (each named for what it adds). 15 done. 16 done, and checked on every page.
-
+All 16 done; fault 12 in the text, its figure the chart maker's. Detail by fault is in the hand-over's copy of this note (commit 2212fd4ec0).
 ## Part 3: the seven points
-1 done. 2 done (one row; Eavor's round stays apart). 3 in part: the count and the money on page 14, the names in `geothermal_2026_investors_reported.csv`, no column on the page. 4 done. 5 done.
-6 in part: "where" and "whom to call" are lists and not tables (see the lapses); the fleet and the six kinds' counts are in; the second paper on the supplier with a run and a paragraph setting Nabors's words against belief V4 were written and left out for length (the words stand on pages 10, 14 and 23).
-7 in part: the incumbents today in one paragraph; the yearly count of hot wells said as looked for on page 24; the Gulf's wells a year (1.5, ours, kept in the files) and the purchases since 2020 (F37, F38) left out for length.
-
+1, 2, 4 and 5 done. 3 in part: the count and the money on page 14, the names in `geothermal_2026_investors_reported.csv`, no column on the page.
+6 in part: "where" and "whom to call" are lists and not tables (see the lapses); the second paper on the supplier with a run and a paragraph setting Nabors's words against belief V4 were left out for length.
+7 in part: the incumbents today in one paragraph; the Gulf's wells a year (kept in the files) and the purchases since 2020 (F37, F38) left out for length.
 ## Part 6: the eleven rulings as applied
-1 NOV's sheet is out; page 20 has Baker Hughes's own page (S436) and the third party's list named as such (S404), and says three majors' pages are not readable by us; F24 and F25 are not used. 2 ESG Today: no word copied; R4 and R33 described; a check bars a quotation in a sentence that cites them. 3 such rows stand as ruled; of the hosts the ruling names, gtcanalytics.com is cited (S432). 4 GW6 stands once, on page 5, as the magazine's comment (R36); GW7 to GW9 are not used. 5 applied on page 13, once, in no total. 6 applied (pages 15, 16, 24). 7 applied (page 8's stack, page 24). 8 applied. 9 applied; the yearly rates are in `v8_added.md`; no row takes the 100% allowance. 10 applied (page 3). 11 each said where it bears (pages 5, 8, 9, 24), but for the price of XGS Energy's purchase: see the last section.
-
+1 NOV's sheet out; page 20 has Baker Hughes's own page (S436) and the third party's list (S404). 2 ESG Today: no word copied; a check bars a quotation in a sentence citing R4 or R33. 3 gtcanalytics.com is cited (S432). 4 GW6 once, on page 5 (R36). 5 page 13, once, in no total. 6 pages 15, 16, 24. 7 page 8 and page 24. 8 and 9 applied. 10 page 3. 11 each said where it bears, but for XGS Energy's purchase (last section).
 ## What I cut
-Repetition and sentences that restate a table: page 4's second sentence on renegotiation and its pointer to page 11; page 9's pointer to the first table; page 12's last sentence on disclosure; page 14's pointer to page 19; page 17's list of the file's other rows; page 18's pointer to page 20 and its line on dated questions; page 19's sentence on other leads, its closing pointer and the suppliers' detail; page 21's unit of sale; page 22's counts of beliefs; page 24's paragraph on the unread record (now on page 5). Shortened: pages 1, 3, 5, 7, 8, 10, 16, 21. Written and then left out: see Part 3, and a third paper (R35).
-
+Repetition and sentences that restate a table on pages 4, 9, 12, 14, 17, 18, 19, 21, 22 and 24; shortened: pages 1, 3, 5, 7, 8, 10, 16, 21. Written and then left out: see Part 3, and a third paper (R35).
 ## Choices where a person might have been asked
-- 24 pages kept: a new opening page for Part IV would have renumbered every reference late in the run.
-- An established oilfield supplier is named and not counted; page 3 says PetroQuip would otherwise be in scope, not proven.
-- Sources and uses: payables of USD 181.4 million paid from the cash; running costs are the third quarter's operating loss less stock-based compensation; no revenue of Phase I; each said in the sentence.
-- Quaise's offering is listed as a Series B on Nabors's words, and the median without it is printed beside.
-- GreenFire's months run from 3 May 2022; "written 24 December 2026" stays on line 2, with the day of the mend on line 3.
-- Figures were not touched. The chart maker may need to redraw `fervo_funding` (its alt text changed), `plant_sales`, `firstcheck_table`, `scope_counts`, `conditions_kind` and `committee_page`.
-
+24 pages kept. An established oilfield supplier is named and not counted. Sources and uses: payables paid from the cash, running costs the third quarter's operating loss less stock-based compensation, no revenue of Phase I. Quaise's offering listed as a Series B on Nabors's words, the median without it beside. GreenFire's months run from 3 May 2022. Figures were not touched by the editor.
 ## My lapses
 - lapse: page 18's check reads every table row of that page as a supplier, so two of the three tables the directions ask for could not be tables. I left the check and made them lists.
-- lapse: my first builds were 2,800 words over; an hour went to fitting. The whole read was made before the last mends; pages 3, 4, 5, 7 to 10, 13, 14 and 16 to 24 were re-read in their changed sentences, not whole.
-- lapse: three faults of my own were found in the read and mended: "the last row here" pointed to the wrong row after I added two; a cut left "such a layer" with nothing before it; and I had Paris Smalls start Eden "as a Ph.D. student", which the page does not say.
-- lapse: a line on XGS Energy's purchase rested on the titles of search results alone; I took it out.
-- lapse: I had numbered Part 3's points wrongly in my working notes and corrected them from the directions.
-- Changes to version 7's checks: file names; the sums' output; 25 words and three figures a headline; 26 pages; 26,000 words; a note of 80 lines; the current basis first. No check was narrowed and no exemption added. The import of `sums.py` refreshed a compiled copy under `thesis/__pycache__`, which git ignores.
-
+- lapse: my first builds were 2,800 words over; an hour went to fitting. The whole read came before the last mends of the hand-over; after it only the changed sentences were re-read.
+- lapse: three faults of my own were found in that read and mended (a "last row" pointer, a sentence left without its antecedent, a founder's sentence that said more than its page).
+- lapse: a line on XGS Energy's purchase rested on the titles of search results alone; I took it out. I had numbered Part 3's points wrongly in my working notes for a time.
+- lapse, found by the proof and the marks: 24 rows of the proof and 10 rows of `v8_added.md` were mine to have caught; among them a dropped condition (E21), a hedge dropped (E48), two headlines without their assumptions, and "the company said" for a preprint.
+- Changes to version 7's checks: file names; the sums' output; 25 words and three figures a headline; 26 pages; 26,000 words, then 26,400 for the mend by the coordinator's ruling; a note of 80 lines; the current basis first. No check was narrowed otherwise and no exemption added.
 ## After the third reading
-No third reading of version 8 has been made. This heading and the next are kept because version 7's checker asks for them.
-
+No third reading of version 8 has been made. This heading is kept because version 7's checker asks for it.
 ## After the proof and the second read
-No proof or second read of version 8 has been made yet.
-
+The one mend, by `runs/c996/editor8/mend_rulings.md`: the proof's 24 rows, the marks, then the chart maker's six points. No page opened, no search, no new fact: three sentences were settled from rows already checked in the store (E74 to E76 and the rows named below).
+- Proof 1: GreenFire 55 in the appendix line and in the line of `sums.py` (the part of version 6).
+- Proof 2: the label, not the sum: "every step of this table but the second row's conversion, and that line", on page 13, in `range_steps.csv` and in the appendix.
+- Proof 3: page 6 names the column by its heading and says what it holds, a page's own figure or, with a dagger, a sum of ours.
+- Proof 4: page 9's headline says "over fifteen years, the credit sold"; the price of the credit stands in the first sentence under it.
+- Proof 5: S323 is "a preprint, not peer reviewed, by three authors, two of them the founders" at its first use on pages 1 and 5, "the preprint" after; page 6's text does not use it; page 20 and the appendix follow.
+- Proof 6: "4 of its 15 rows, and one row that is not in the file". Proof 7: page 19's closing sentence is marked our inference, on the pages read, and says no page says that developer buys from a company of the list.
+- Proof 8: "the eight blocks it calls Cape Google 400" on pages 9 and 22 and in `beliefs_table.csv`.
+- Proof 9: settled from the store's row D16: the quarterly report says "with commercial contracts in place" of the 466 alone; page 4 and the appendix say so in the same words.
+- Proof 10: page 23's headline says the top stands "on assumed wells and price". Proof 11: `beliefs_table.csv`, V3, has lost the clause that ordered four companies.
+- Proof 12: one account of 400C Energy's award on pages 2, 13 and 19 and in `firstcheck_table.csv`. Proof 13: `toolmakers_rows.csv` cites S261 for 400C Energy.
+- Proof 14: settled from the store's row X25: the investor's own page names the chief executive (S215); pages 16 and 24 and `origins_place.csv` say so; place and year stay reported.
+- Proof 15: page 15 keeps "not readable by us: its own site"; `startups_card.csv` holds the same words in `place_v8` and `founded_v8`.
+- Proof 16: `seedlist_teams.csv`, column `tests_of_page_3_v8`. Proof 17 and 18: `companies_table.csv`, three columns ending `_v8`.
+- Proof 19: page 7 gives the lowest close and the close of 23 December 2026 and calls 2.26 the ratio of those two.
+- Proof 20: the appendix prints the parts before rounding (43.746, 29.946, 181.392, 18.686, 791.246, 429.672); the Rounding line covers a product and a chain; page 8 says so under its table.
+- Proof 21: S238 is cited on page 1; S353, S231, S394 and S209 are off the Sources lines of pages 5, 13, 19 and 23.
+- Proof 22: "whom to call" stays, with a clause; the two sentences now say that only the company can say. Proof 23: the three conclusions (pages 7, 20, 22) are marked our inference with the pages they rest on; page 22's is a condition.
+- Proof 24: "Will Fleckenstein" as the school's page prints it, with the paper's "William" named on page 21 and in the file.
+- E1, E4, E8, E21, E48, E54: the reader's wording, or the file's, as ruled. E6: "selected and in negotiations". E36: Coso's row, last of the printed table.
+- E16: the sentence names the chain's own record and the plant months file; the row's address names each half. E3: the megawatts file's header line is mended.
+- E30, E31, E34, E43, E44: the figures stand; proof 20's parts are printed. E55 and E72: true as printed; E72's row now shows the assumptions.
+- Chart maker 1 and 2: two figure lines added word for word (pages 8, 9); page 9 says the figure draws both debts; the page takes the file's "negative".
+- Chart maker 3 to 5: `fervo_funding.csv` has `label_on_page_8_v8`; `committee_page.csv` says five bases; `scope_counts.csv` has a note for page 13. Chart maker 6: three columns ending `_v8` in `contracts_buyers.csv` hold 511, 336 and 80.4, each called ours (the checker admits one file on a Data line).
+- Not as ruled: proof 12's path is "closed to our reader", with no reason named, since the closed-hosts file gives another reason than a robots file; `v8_added.md` marks a changed row "changed in the mend", the checker's wording, with the proof's row in its last cell.
+- Not done: `wells_tests.csv` and `startups_card.csv` keep their earlier cells (the new words are in columns ending `_v8`); the chart maker may need to redraw the figures of pages 9, 21 and 23 (two headlines and one cell changed).
+- lapse of the mend: the first build was 4 words over and the first checker run had 20 fails (the first column's wording, one address, three page references without the page's word); each was mended in the line, the checker left as it was. The checker holds this section to 30 lines, so some rows share a line.
 ## For Samuel's ruling
-- ESG Today: may it stand at all (ruling 2)? Hosts with no terms page: gtcanalytics.com is newly cited (ruling 3). geoexpro.com: one row is used; three of its pages were read against two allowed, which was not meant (ruling 4).
+- ESG Today: may it stand at all (ruling 2)? Hosts with no terms page: gtcanalytics.com is newly cited (ruling 3). geoexpro.com: one row is used; three of its pages were read against two allowed (ruling 4).
 - XGS Energy's purchase is on no page read, so the thesis does not say its price was not found. Should a paper be opened for it?
 - Should page 18's check be scoped to its own table, so that "where" and "whom to call" can be tables?
 - The clause on established suppliers is the editor's wording of the rule: is twenty years in the trade the right line?
-- The limit of 26,000 words left out what Part 3 above names. Is the limit or the content to give way?
+- 400C Energy's `/media` path: is it closed by the site's robots file, as the mend's ruling says, or for the reason the closed-hosts file gives? The thesis names no reason until this is settled. By the same ruling pages 13 and 19 say that the sum stands on that path, beside page 2's rule that the thesis never says what such a page holds: may that stand?

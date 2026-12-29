@@ -3751,6 +3751,7 @@ def v6():
         d = r["last_round_date"]
         ms[r["company"]] = months(d, DAY_READ6) if (len(d) >= 7 and d[:4].isdigit() and d[5:7].isdigit()) else None
     ms["Criterion Energy Partners"] = months("2022-03-08", DAY_READ6)   # its one dated round, a strategic investment with no sum (rounds_class.csv)
+    ms["GreenFire Energy"] = months("2022-05-03", DAY_READ6)   # the mend of version 8 (proof row 1): its last dated entry of money on a page read is the strategic investment of 3 May 2022 (S233), the treatment used for Criterion
     K["months_since"] = ms
     K["pause"] = (500000 / 38400.0, 1000000 / 28500.0, 500000 / 192000.0, 1000000 / 142500.0)
     K["gom"] = 100 * 25 / 2897.0
@@ -4957,6 +4958,119 @@ def _setrows8_do(name, fn, note, cols=(), newrows=(), key=None):
     write(name, head + newcols, out, notes)
 
 
+def _mendrows8(name, fn, note, cols=()):
+    """The one mend of version 8: cells changed by fn(row) where a ruling names the cell, columns ending _v8 added at the right; no column renamed, moved or removed.
+    A file carries one note of the mend: an earlier wording of it is replaced, and no other note is touched."""
+    global _notes
+    _notes_all = _notes
+    _notes = lambda nm: [n for n in _notes_all(nm) if not n.startswith("Version 8, the mend:")]
+    try:
+        _setrows8_do(name, fn, note, cols)
+    finally:
+        _notes = _notes_all
+
+
+def _renote8(name, old, new):
+    """One note of a file reworded where a ruling names it. Fails loudly if no note holds the old words and none holds the new."""
+    rows = read(name, every=True)
+    head = list(rows[0].keys())
+    notes = _notes(name)
+    if not any(old in n for n in notes):
+        if any(new in n for n in notes):
+            return
+        raise SystemExit("no note of %s holds: %s" % (name, old))
+    write(name, head, [[r[k] for k in head] for r in rows], [n.replace(old, new) for n in notes])
+
+
+def _mend8(V):
+    """The data files' part of the one mend of version 8 (29 December 2026), by the rulings on the proof's rows and the second readers' marks."""
+    # proof rows 8 and 11: the beliefs file as page 22 prints it
+    def belfix(r):
+        if r["id"] == "V3":
+            r["what_would_settle_it"] = "a second developer with blocks under construction"
+        if r["id"] == "D2":
+            r["what_would_settle_it"] = r["what_would_settle_it"].replace("the eight blocks that serve Google", "the eight blocks it calls Cape Google 400")
+    _mendrows8("beliefs_table", belfix, "Version 8, the mend: belief V3's settling fact names no company and no year, as page 22 prints it; belief D2's eight blocks are worded as the company's release words them (geothermal_2026_unit_inputs.csv).")
+
+    # proof rows 13 and 24: 400C Energy's own account on its own page; GTO Technologies' founder as each page read prints him
+    def toolfix(r):
+        if r["company"] == "400C Energy":
+            r["a_named_customer"] = r["a_named_customer"].replace("[S243]", "[S261]")
+            r["sources"] = "S261" if r["sources"] == "S243" else r["sources"]
+        if r["company"] == "GTO Technologies":
+            r["people"] = "Will Fleckenstein, a founder by the school's page, written William Fleckenstein in the company's paper, and Patrick Mays, of Lakewood, Colorado [S347, S388]"
+    _mendrows8("toolmakers_rows", toolfix, "Version 8, the mend: 400C Energy's own account is cited to its own page (S261); GTO Technologies' founder is named as each page read prints him.")
+
+    # proof row 15: the two blanks of page 15, in the wording of page 2
+    def cardfix(r):
+        if r["company"] == "Mazama Energy":
+            r["place_v8"] = "not readable by us: its own site; reported: based in Frisco, Texas (R15)"
+            r["founded_v8"] = "not readable by us: its own site; reported: launched in 2023, the paper's word (R15)"
+        if r["company"] == "XGS Energy":
+            r["founded_v8"] = "not readable by us: its own site"
+    _mendrows8("startups_card", cardfix, "Version 8, the mend: place_v8 and founded_v8 hold the blank as page 15 prints it for Mazama Energy and XGS Energy, whose own sites our reader may not open: 'not given on the pages read' in the checked record says the pages read are silent, and a company's place and year would stand on its own site.",
+               cols=("place_v8", "founded_v8"))
+
+    # proof row 16: the six companies were put through the tests of page 3
+    def teamfix(r):
+        r["tests_of_page_3_v8"] = "a team, not a company: not put through the tests" if "team" in r["team"] else "put through the tests of page 3 (geothermal_2026_candidates_tests.csv): not in scope"
+    _mendrows8("seedlist_teams", teamfix, "Version 8, the mend: tests_of_page_3_v8 replaces what scope_tests_v6 says: the six companies of this file were put through the tests of page 3 in version 8 and none is in scope; the two teams were not.",
+               cols=("tests_of_page_3_v8",))
+
+    # proof rows 17 and 18: the dates and the reported total the pages print
+    def cofix(r):
+        if r["company"] == "Eden GeoPower":
+            r["status_line_date_v8"] = "2024-02-13"
+        if r["company"] == "Ozark Integrated Circuits":
+            r["status_line_date_v8"] = "2025-05"
+        if r["company"] == "Zanskar":
+            r["reported_total_v8"], r["reported_gap_to_first_tier_usd_million_v8"] = "USD 180 million of equity in all [R29]", "23.0"
+    _mendrows8("companies_table", cofix, "Version 8, the mend: status_line_date_v8 holds the date pages 15 and 19 print where it is later than status_line_date (Eden GeoPower, Ozark Integrated Circuits); reported_total_v8 and its gap hold Zanskar's reported total as geothermal_2026_gaps_known.csv has it. A blank in these columns means the earlier column stands.",
+               cols=("status_line_date_v8", "reported_total_v8", "reported_gap_to_first_tier_usd_million_v8"))
+
+    # proof row 5: the wells file's cell beside the words page 5 prints for the preprint
+    def wellfix(r):
+        if any(v == "the company, in a paper of September 2024" for k, v in r.items() if not k.endswith("_v8")):
+            r["who_reports_as_page_5_prints_it_v8"] = "a preprint of September 2024, not peer reviewed, by three authors, two of them the founders (S323)"
+    _mendrows8("wells_tests", wellfix, "Version 8, the mend: who_reports_as_page_5_prints_it_v8 holds the words page 5 prints for the paper of September 2024: a preprint, not peer reviewed, by three authors, two of them the company's founders (S323). A blank means the earlier column stands.",
+               cols=("who_reports_as_page_5_prints_it_v8",))
+
+    # the megawatts file: the third header line no longer says that no subtraction is made
+    _renote8("megawatts_account", "Southern California Edison's and Calchoice's megawatts stay 'no page says' in every file and on every page: no subtraction is made for one buyer alone.",
+             "Southern California Edison's and Calchoice's megawatts stay 'no page says' as a page's own figure; since version 8 a subtraction of ours for each stands beside it, called ours.")
+
+    # the chart maker's points: the labels of page 8, and the headline figures of page 11 in the file its figure draws
+    lab = {"left to spend on Cape Station's 499 MW (99 MW of Phase I, 33 of them operating, and 400 MW of Phase II): our first sum": "a bound that cannot hold, kept to show the span: left to spend on the 499 MW if nothing had been spent beyond the sum placed in service",
+           "cash short of it": "cash short of that bound",
+           "left to spend on the same 499 MW: our second sum": "left to spend, our sum, on one assumption: all of that net plant is on these 499 MW",
+           "cash over it": "cash over it (a minus sign: short)"}
+    seen = []
+
+    def fundfix(r):
+        if r["line"] in lab:
+            r["label_on_page_8_v8"] = lab[r["line"]]
+            seen.append(r["line"])
+    _mendrows8("fervo_funding", fundfix, "Version 8, the mend: label_on_page_8_v8 holds the words page 8 prints for the two sums: the first is a bound that cannot hold, the second is our sum on one assumption. A blank means the line's own words stand.",
+               cols=("label_on_page_8_v8",))
+    if len(seen) != len(lab):
+        raise SystemExit("fervo_funding: %d of %d lines found for the labels of page 8" % (len(seen), len(lab)))
+    sce, cal, goog, two, two_share, goog_share, sce_share = V["buyers"]
+    hit = []
+
+    def buyfix(r):
+        if r["seller"] == "Fervo Energy" and r["buyer"] == "Google" and r["mw"] == "396":
+            r["google_megawatts_under_contract_our_sum_v8"] = "%.0f" % goog
+            r["two_largest_buyers_share_of_1054_percent_our_sum_v8"] = "%.1f" % two_share
+            hit.append(1)
+        if r["seller"] == "Fervo Energy" and r["mw"] == "658":
+            r["southern_california_edison_megawatts_our_subtraction_v8"] = "%.0f" % sce
+            hit.append(2)
+    _mendrows8("contracts_buyers", buyfix, "Version 8, the mend: three columns hold the figures of page 11's headline, each ours and on no page: Google's %.0f MW (our sum of 396 and its 115 inside the row of the six earlier contracts), Southern California Edison's %.0f MW (our subtraction, 384 less Clean Power Alliance's 48) and the two buyers' share of the 1,054 MW under contract (%.0f over 1,054). Each stands once, on the row it belongs to; the same sums are in geothermal_2026_megawatts_account.csv."
+               % (goog, sce, two), cols=("google_megawatts_under_contract_our_sum_v8", "southern_california_edison_megawatts_our_subtraction_v8", "two_largest_buyers_share_of_1054_percent_our_sum_v8"))
+    if sorted(hit) != [1, 2]:
+        raise SystemExit("contracts_buyers: the two rows of the headline's figures were not found once each")
+
+
 def build_v8():
     f1 = lambda x: "%.1f" % x
     # the sources that are new: each a page a checked row of 29 December 2026 was read on
@@ -4993,7 +5107,7 @@ def build_v8():
             r["value"] = str(leftout)
         if r["what"] == "names put to the tests":
             r["value"] = str(names)
-    _setrows8("scope_counts", scfix, "Version 8: 68 names put to the tests and 29 left out, with the seven candidates of geothermal_2026_candidates_tests.csv; the companies in scope are 27 as before.",
+    _setrows8("scope_counts", scfix, "Version 8: 68 names put to the tests and 29 left out, with the seven candidates of geothermal_2026_candidates_tests.csv; the companies in scope are 27 as before. In the thesis of 24 pages the range of ours beside the floor is on page 13, not the page 12 of an earlier note.",
               newrows=[{"what": "the floor with stated foreign-currency sums converted (two sums of TLS Geothermics in euros)", "value": f1(V["converted"][2]), "unit": "USD million", "source": "charts/geothermal_2026_memo_currency.csv", "tier": "first, converted by us"}], key="what")
     # the conditions, the committee's file, the median
     def condfix(r):
@@ -5018,11 +5132,18 @@ def build_v8():
         if r["number"].startswith("cash against what Cape Station"):
             r["headline_case"] = "515.2 over, if all of the whole company's net plant is on these megawatts and Phase II costs USD 5,500 a kW; %s left at the end of June 2028 after running costs, payables and debt due" % f1(V["su"]["5500"]["end"])
             r["worst_case_on_a_page"] = "84.8 short if Phase II costs USD 7,000 a kW; %s short at the end of June 2028 on the same uses, before loans not drawn, the credit's sale and the federal loan" % f1(-V["su"]["7000"]["end"])
-    _setrows8("committee_page", comfix, "Version 8: the cover's worst case is the downside table's weakest first year, 0.72; the cash row's worst case is the sum at USD 7,000 a kW and the sources and uses to the end of June 2028, not a sum in which nothing had been spent.")
+        if r["number"].startswith("operating geothermal plant sold or agreed"):
+            r["headline_case"] = r["headline_case"].replace("on four bases", "on five bases")    # the mend: Blue Mountain stands on two bases since version 8, so three sales stand on five
+    _setrows8("committee_page", comfix, "Version 8: the cover's worst case is the downside table's weakest first year, 0.72; the cash row's worst case is the sum at USD 7,000 a kW and the sources and uses to the end of June 2028, not a sum in which nothing had been spent; the three sales stand on five bases, Blue Mountain on two (geothermal_2026_plant_sales.csv).")
     # one sale on two megawatt figures
-    _setrows8("plant_sales", lambda r: None, "Version 8: Blue Mountain stands on two figures of its buyer: 'a 20MW facility' (S51, S353) and 22 under 'Generating capacity (MW)', gross less auxiliary power by the table's footnote (S353); the EIA's inventory gives three generators of 15 MW of nameplate each (T4), which divides nothing here.",
+    BLUE_BASIS = "22 under 'Generating capacity (MW)' in the buyer's annual report for 2025: generally gross generating capacity less auxiliary power, by its footnote"
+
+    def bluefix(r):
+        if r["sale"] == "Blue Mountain, the same price on generating capacity":
+            r["basis_of_the_mw"] = BLUE_BASIS     # the mend (the mark of E48): the footnote's 'generally' is kept
+    _setrows8("plant_sales", bluefix, "Version 8: Blue Mountain stands on two figures of its buyer: 'a 20MW facility' (S51, S353) and 22 under 'Generating capacity (MW)', generally gross less auxiliary power by the table's footnote (S353); the EIA's inventory gives three generators of 15 MW of nameplate each (T4), which divides nothing here. The sales are three, on five bases.",
               newrows=[{"sale": "Blue Mountain, the same price on generating capacity", "when": "closed 2025-06-18", "status": "closed", "price_usd_million": "88.7", "mw": "22.0", "usd_per_kw": "%.0f" % V["blue"][1],
-                        "basis_of_the_mw": "22 under 'Generating capacity (MW)' in the buyer's annual report for 2025: gross generating capacity less auxiliary power", "note": "the same sale as the row on 20 MW; in no range of the thesis's headline",
+                        "basis_of_the_mw": BLUE_BASIS, "note": "the same sale as the row on 20 MW; in no range of the thesis's headline",
                         "source": "S353", "kind_of_row": "a sale", "what_the_price_buys_v6": "a geothermal plant or a share of one", "geothermal_megawatts_alone_v6": "yes"}], key="sale")
     # megawatts by buyer, by our subtraction
     sce, cal, goog, two, two_share, goog_share, sce_share = V["buyers"]
@@ -5045,9 +5166,11 @@ def build_v8():
             r["public_awards_note_v7"] = "the months run from the strategic investment of 3 May 2022 (S233), the last dated entry of money on a page read, as for Criterion Energy Partners"
         if r["company"] == "Rodatherm Energy":
             r["public_awards_note_v7"] = "funding of $8,000,000 from Emissions Reduction Alberta toward a project of $46,400,000 at Milford, Utah, by the agency's release of 7 July 2026 (S430); the release names no currency: read by us as Canadian dollars, the agency being Alberta's; in no sum in US dollars"
+        if r["company"] == "400C Energy":     # the mend (proof row 12): one account of the award on pages 2, 13 and 19 and here
+            r["public_awards_note_v7"] = "not readable by us: the Department's list names the company and gives no sum (S217); the company's page that gives it is on a path of its own site, /media, that is closed to our reader, the rest of its site being read"
         if r["company"] in where:
             r["last_round_usd_million_v8"], r["cheque_of_usd_0_5_million_percent_of_the_round_v8"], r["cheque_of_usd_3_million_percent_of_the_round_v8"] = f1(where[r["company"]][1]), f1(where[r["company"]][3]), f1(where[r["company"]][4])
-    _setrows8("firstcheck_table", fcfix, "Version 8: GreenFire Energy's months run from its strategic investment of May 2022, the treatment used for Criterion Energy Partners; Rodatherm Energy's award is worded as the agency's release gives it; three columns set a cheque of USD 0.5 to 3 million beside the last round with a sum on a page.",
+    _setrows8("firstcheck_table", fcfix, "Version 8: GreenFire Energy's months run from its strategic investment of May 2022, the treatment used for Criterion Energy Partners; Rodatherm Energy's award is worded as the agency's release gives it; 400C Energy's award has one account, that of pages 2, 13 and 19; three columns set a cheque of USD 0.5 to 3 million beside the last round with a sum on a page.",
               cols=("last_round_usd_million_v8", "cheque_of_usd_0_5_million_percent_of_the_round_v8", "cheque_of_usd_3_million_percent_of_the_round_v8"), key="company")
     # the tax class beside the straight line
     def atfix(r):
@@ -5120,13 +5243,16 @@ def build_v8():
     # Mazama Energy's reported cells
     def orfix(r):
         if r["company"] == "Mazama Energy":
-            r["reported_place_v8"], r["reported_founded_v8"], r["reported_people_v8"], r["reported_source_v8"] = "Frisco, Texas (reported)", "launched in 2023 (reported; the paper's word)", "chief executive Sriram Vasantharajan, a chemical engineer who previously worked on complex oil and gas wells (reported)", "R15"
-    _setrows8("origins_place", orfix, "Version 8: four columns hold what a named paper reported of Mazama Energy's place, year and chief executive (reported, R15); the first-tier cells are unchanged.",
+            r["reported_place_v8"], r["reported_founded_v8"], r["reported_people_v8"], r["reported_source_v8"] = "Frisco, Texas (reported)", "launched in 2023 (reported; the paper's word)", "the chief executive, whom its investor's page names (Sriram Vasantharajan, S215), is a chemical engineer who previously worked on complex oil and gas wells (reported)", "R15"
+    _setrows8("origins_place", orfix, "Version 8: four columns hold what a named paper reported of Mazama Energy's place and year and of its chief executive's earlier trade (reported, R15); his name stands on its investor's own page (S215), in the first tier; the first-tier cells are unchanged.",
               cols=("reported_place_v8", "reported_founded_v8", "reported_people_v8", "reported_source_v8"))
     # the range: the floor with stated foreign-currency sums converted
     rs_head = list(read("range_steps", every=True)[0].keys())
     conv_row = dict(zip(rs_head, ["the floor with stated foreign-currency sums converted: two sums of TLS Geothermics in euros, at yearly average rates", f1(V["converted"][2]), "1012.6", f1(V["converted"][3]), "first, converted by us", "%.3f" % V["converted"][2], "1012.557"]))
-    _setrows8("range_steps", lambda r: None, "Version 8: one row sets beside the floor the two sums a company's own page states in euros, converted at the Federal Reserve's yearly average rates (geothermal_2026_memo_currency.csv); Eavor's round of 2023 stays a labelled line apart.", newrows=[conv_row])
+    def rangefix(r):     # the mend (proof row 2): the label of the last row says which steps it takes; its sum is unchanged
+        r["step"] = r["step"].replace("with every step of this table taken and one labelled line", "with every step of this table but the conversion of two sums in euros, and one labelled line")
+    _setrows8("range_steps", rangefix, "Version 8: one row sets beside the floor the two sums a company's own page states in euros, converted at the Federal Reserve's yearly average rates (geothermal_2026_memo_currency.csv); Eavor's round of 2023 stays a labelled line apart. The label of the row at 2,382.9 now says what it holds: every step but that conversion, and the labelled line; the sum is version 7's.", newrows=[conv_row])
+    _mend8(V)
     # the index of the files, from the thesis of version 8
     thesis = os.path.join(HERE, THESIS8)
     pages = {}
@@ -5180,6 +5306,12 @@ def sums_v8():
     p("Blue Mountain: 88.7 on 20 MW; on 22 MW; January 2025's average MW, 16,501 MWh over 744 hours", "%.0f; %.0f; %.1f" % V["blue"])
     p("megawatts by buyer: Southern California Edison, 384 - 48; Calchoice, 460 - 336; Google, 396 + 115; the two largest; their share; Google's; Edison's", "%.0f; %.0f; %.0f; %.0f; %.1f%%; %.1f%%; %.1f%%" % V["buyers"])
     p("months to December 2026: from May 2022; from March 2022", "%d; %d" % V["months"])
+    # the mend of version 8: the parts before rounding of the chains whose printed parts end 0.1 to 0.3 away, and the label of the range's last row
+    run_ = OPLOSS_Q3_8 - STOCKCOMP_Q3_8
+    p("the mend, sources and uses before rounding: operating loss; less stock-based compensation; running costs a quarter; over seven quarters; payables; current debt", "%.3f; %.1f; %.3f; %.1f; %.3f; %.3f" % (OPLOSS_Q3_8, STOCKCOMP_Q3_8, run_, 7 * run_, PAYABLES_8, DEBT_CURRENT_8))
+    M7_ = v7()
+    p("the mend, one kilowatt before rounding: revenue a year; the level payment on USD 4,300", "%.3f; %.3f" % (M7_["rev_kw"], V["cover"][2]))
+    p("the mend, the range's last row (page 13): every step but the conversion of two sums in euros, and the labelled line; the leader's share", "%.1f; %.1f%%" % (M7_["every"][1], M7_["every"][2]))
     p("the floor with stated foreign-currency sums converted: " + " + ".join("%.1f" % x for x in V["converted"][0]) + "; with the floor; the leader's share", "%.1f; %.1f; %.1f%%" % V["converted"][1:])
     c = V["coverage_reported"]
     p("counted rows; with no investor on the round's page; named by a paper (reported); still none; USD million named by a paper; still none; its share", "%d; %d; %d; %d; %.1f; %.1f; %.1f%%" % c[:7])
