@@ -9,7 +9,7 @@ import { pfKey, type Segment } from "@/lib/pagefile";
 import { LineChart, type Line } from "@/components/LineChart";
 import { ChartFrame, SourceLine, ToolHeader, ToolPage, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import { TableDownloads } from "@/components/tool/TableDownloads";
-import { ALL, MONTHS, maxAbs, monthT, yearOf, type Congestion, type Constraint, type Place } from "@/lib/congestion";
+import { ALL, MONTHS, daysHeld, maxAbs, monthT, periodAverage, yearOf, type Congestion, type Constraint, type Place } from "@/lib/congestion";
 import { constraintNoun, constraintWords, identifies } from "@/lib/constraintwords";  // session 30059: what the element is, in the operator's own names
 import raw from "@/data/conditions/congestion.json";
 import { CongestionDecisions } from "./Decisions";
@@ -30,6 +30,7 @@ const one = (q: Query, k: string) => (typeof q[k] === "string" ? (q[k] as string
 const NONE = "none";
 const usd = (v: number) => `${v.toFixed(2)} USD/MWh`;
 const whole = (v: number) => Math.round(v).toLocaleString("en-US");
+const two = (v: number) => v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });   // chain 1010, PRI-01: a price in the lead, its unit in the sentence's own words (the form check-values reads)
 const pct = (v: number) => `${v.toFixed(1)}%`;
 // Session 10220 (congestion audit, finding 3): the window a figure covers, in the operator's own days (the file's time
 // stamps are UTC; an SPP hour from 18:00 Central standard time is the next day in UTC).
@@ -149,7 +150,8 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
     ];
     return { key: k, highlight: k === ck, cells: by === "cost" ? [cells[0], cells[4], cells[1], cells[2], cells[3]] : cells };
   };
-  const head = ["Constraint, and the operator's code for it", "Hours bound", "Mean shadow price", "Highest", "Summed (USD/MWh x hours)"];
+  // chain 1010, PRI-01: the sum of a price in USD per MWh over hours is in USD per MW (it was headed "Summed (USD/MWh x hours)")
+  const head = ["Constraint, and the operator's code for it", "Hours bound", "Mean shadow price", "Highest", "Summed, USD per MW"];
   const headCost = [head[0], head[4], head[1], head[2], head[3]];
   // the answer first, from the two lists' own first rows
   const lead = (() => {
@@ -159,10 +161,17 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
     if (!y1 || !y2 || y1.cost === null) return null;
     const at = (k: string, f: string) => pfKey(PF, ["constraints", op, "constraints", k, ...(year === ALL ? [] : ["by_year", year]), f] as Segment[]);
     const s = `${src.constraints}. ${F.sign_rule}`;
+    // chain 1010, PRI-01: the lead gives the limit's average shadow price over every hour of the period (its sum over
+    // the hours it bound, divided by the hours of the days held), then its mean over the hours it bound. It called the
+    // limit by its cost and gave the sum as USD per MWh; the sum stays in its column, in USD per MW. The first row of the
+    // list ranked by the sum is the first by the average: one period, one divisor
+    const days = daysHeld(O, year), avg = periodAverage(y1.cost, days);
+    if (avg === null) return null;
     return (
       <p className="mb-3 max-w-3xl font-serif text-xl leading-snug" data-congestion-lead={k1}>
-        In {F.operators.find((o) => o.id === op)?.name ?? op}&apos;s day-ahead market, {year === ALL ? `${years[0]} to ${years[years.length - 1]}` : year === years[years.length - 1] ? `${year} to ${dayOf(localDay(O.last, op))}` : year}, the costliest limit
-        was {constraintNoun(c1.name, c1.monitored)}: its shadow price summed to <Fig v={y1.cost} src={`${F.cost_rule} ${s}`} k="lead-c" check={at(k1, "cost")} fmt={whole} /> USD per MWh over
+        In {F.operators.find((o) => o.id === op)?.name ?? op}&apos;s day-ahead market, {year === ALL ? `${years[0]} to ${years[years.length - 1]}` : year === years[years.length - 1] ? `${year} to ${dayOf(localDay(O.last, op))}` : year}, the limit with the highest average shadow price
+        was {constraintNoun(c1.name, c1.monitored)}: <Fig v={avg} src={`Its shadow price summed over the hours it bound (${whole(y1.cost)} USD per MW), divided by the ${whole(days * 24)} hours of the ${whole(days)} days held, ${yearWords}. ${s}`} k="lead-a" fmt={two} /> USD per MWh over
+        every hour of the period, <Fig v={y1.abs_mean} src={`Mean size of its shadow price over the hours it bound. ${s}`} k="lead-c" check={at(k1, "abs_mean")} fmt={two} /> over
         the <Fig v={y1.hours} src={`Hours it bound in the day-ahead market, ${yearWords}. ${s}`} k="lead-h" check={at(k1, "hours")} fmt={whole} /> hours it bound.{" "}
         {k1 === k2 ? "It was also the limit that bound most." : <>The limit that bound most was {constraintNoun(c2.name, c2.monitored)}, in <Fig v={y2.hours} src={`Hours it bound in the day-ahead market, ${yearWords}. ${s}`} k="lead-m" check={at(k2, "hours")} fmt={whole} /> hours.</>}
       </p>
@@ -223,7 +232,7 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
             {/* Session 9001, row H1: each list has a visible heading, so a reader can tell the two apart. */}
             <h3 className="mb-1 mt-4 font-serif text-base text-accent" data-list-heading="hours">Bound most: ranked by hours bound</h3>
             <ToolTable minWidth={720} caption={`${F.operators.find((o) => o.id === op)?.name}: the constraints that bound most hours, ${yearWords}`} head={head} rows={top.by_hours.map(rowOf("hours"))} />
-            <h3 className="mb-1 mt-5 font-serif text-base text-accent" data-list-heading="cost">Cost most: ranked by shadow price summed over the hours bound</h3>
+            <h3 className="mb-1 mt-5 font-serif text-base text-accent" data-list-heading="cost">Cost most: ranked by shadow price summed over the hours bound, which is also the order of the average over every hour</h3>
             <ToolTable minWidth={720} caption={`${F.operators.find((o) => o.id === op)?.name}: the constraints whose shadow price summed highest, ${yearWords}`} head={headCost} rows={top.by_cost.map(rowOf("cost"))} />
           </>
         ) : <p className="text-sm text-muted">No constraint of this operator is held.</p>}

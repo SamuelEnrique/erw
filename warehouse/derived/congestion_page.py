@@ -291,8 +291,12 @@ def main(argv=None):
         "unit": "USD/MWh", "market": "day-ahead",
         "sign_rule": "Shadow prices are as each operator prints them: SPP's negative, CAISO's positive. Ranks, means "
                      "and highs use the size of the price (its absolute value).",
-        "cost_rule": "A constraint's cost here is its shadow price summed over the hours it bound (USD/MWh times hours), "
-                     "a ranking of how often and how dearly it bound; no flow is published, so no dollar total is made.",
+        # chain 1010, PRI-01: the sum was called "a constraint's cost" and given as "USD/MWh times hours". It is no cost
+        # (no flow is published) and its unit is USD per MW; over the hours of the days held it is the average shadow price
+        "cost_rule": "A constraint's shadow price summed over the hours it bound, in USD per MW (a price in USD per MWh "
+                     "added up over hours): a ranking of how often and how dearly it bound. Divided by every hour of the "
+                     "days held it is the constraint's average shadow price over the period. No flow is published, so "
+                     "no dollar total is made.",
         "share_rule": "A month's congestion share is its mean congestion part over its mean LMP, times 100; none when the "
                       "mean LMP is not above zero.",
         "operators": OPERATORS,

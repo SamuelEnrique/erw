@@ -24,7 +24,7 @@ export const CONGESTION_DECISIONS: CongestionDecision[] = [
     def: "The size of the price.",
     source: "The operators' files; the page file's sign_rule." },
   { key: "cost", session: "session 9000",
-    text: "\"Cost most\" ranks by the shadow price summed over the hours a constraint bound. No flow is published with the day-ahead shadow prices, so no dollar total is made.",
+    text: "\"Cost most\" ranks by the shadow price summed over the hours a constraint bound. No flow is published with the day-ahead shadow prices, so no dollar total is made. The sum is in USD per MW (a price in USD per MWh, added up over hours). The page's first sentence divides it by every hour of the days held: a limit's average shadow price over every hour of the period, counting an hour it did not bind as zero. One period has one count of hours, so the two orders are the same.",
     def: "Summed shadow price.",
     source: "The page file's cost_rule." },
   { key: "share", session: "session 9000",

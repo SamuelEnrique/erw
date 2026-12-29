@@ -29,7 +29,12 @@ class CongestionWords(unittest.TestCase):
             top = O["top"][year]
             fig = lambda k: O["constraints"][k] if year == "all" else O["constraints"][k]["by_year"][year]
             c, h = fig(top["by_cost"][0]), fig(top["by_hours"][0])
-            self.assertIn(f"summed to {round(c['cost']):,} USD per MWh over the {c['hours']:,} hours", d["lead"])
+            # chain 1010, PRI-01 moved this pin: the lead held "summed to <sum> USD per MWh over the <n> hours". A sum of
+            # prices over hours is not a price per MWh; the lead now gives the average over every hour of the period
+            # (the sum over the hours of the days held) and the mean over the hours bound. The sum stays in its column.
+            days = sum(O["days_held"].values()) if year == "all" else O["days_held"][year]
+            self.assertIn(f": {c['cost'] / (days * 24):,.2f} USD per MWh over every hour of the period, {c['abs_mean']:,.2f} over the {c['hours']:,} hours it bound.", d["lead"])
+            self.assertNotIn("summed to", d["lead"])
             if top["by_cost"][0] != top["by_hours"][0]:
                 self.assertIn(f"in {h['hours']:,} hours.", d["lead"])
             hours, cost = d["tables"]
