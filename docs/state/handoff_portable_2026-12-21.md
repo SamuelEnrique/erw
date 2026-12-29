@@ -290,7 +290,7 @@ session records in `~\.claude\projects\`.
 ## The repaired laptop (session 34100)
 
 Run on the repaired laptop itself (`portable-laptop`, Windows user `samen`, an ARM64 machine, Windows 11 Home) from
-09:27 to about 10:50 UTC on 29 December 2026 (01:27 to 02:50 Pacific), unattended. Model spend USD 0. Landed nothing,
+09:27 to about 10:35 UTC on 29 December 2026 (01:27 to 02:35 Pacific), unattended. Model spend USD 0. Landed nothing,
 deleted nothing, pushed neither `main` nor a `task/` branch, printed no secret value, and left no tracked file under
 `site/` changed (one was rewritten by a script and put back; see "The type check"). Session numbers 34100 to 34199: no
 report in `archive/sessions/`, no branch and no mention in the repository at 09:55 UTC; this session took 34100.
@@ -394,3 +394,61 @@ and the sources still there: `erw-laptop-keep\ado` to `C:\Users\samen\ado` (37 f
 - This machine has no git identity (`~\.gitconfig` does not exist). This page's commits carry the name and address of
   the page's earlier commits, given on the command line; no git configuration was written for it.
 - Item 10's merge left alone.
+
+### The morning list
+
+The same text as `Desktop\MORNING.txt` on the laptop.
+
+```text
+not ready: the .env file is not on this laptop
+
+Session 34100, the repaired laptop (portable-laptop, Windows user samen), 29 December 2026, 01:27 to about 02:35
+Pacific. Model spend USD 0. Nothing landed, nothing deleted, no tracked file under site/ changed, no secret printed.
+The full record: docs/state/handoff_portable_2026-12-21.md, "The repaired laptop", on wip/handoff-portable (pushed).
+
+DONE
+- Clone: C:\Users\samen\Documents\erw, main at f6e758a518, complete history, 1,812 branches fetched.
+- Tools, no administrator: git 2.56.1, Node 22.24.0 (zip, under C:\Users\samen\tools, on the user PATH),
+  Python 3.14.11, Claude Code 2.1.358 (signed in).
+- This laptop is ARM64. Five pinned Python packages have no ARM64 build, so Python 3.14.11 x64 was added for this
+  user and .venv is made from it. All 123 pinned packages installed.
+- setup.ps1 -Role code -Name portable-laptop: every step passed but .env (exit 1 for that alone).
+  Role: portable-laptop, code. freeze.py: no freeze. held_public.py on main: exit 0, nothing new.
+  sync.py and precheck.py: exit 1, for the keys only (precheck 4 of 6).
+- The four skills, two plugins and the chrome-devtools MCP server: installed by session 201's commands, each proven
+  by one small run. Impeccable runs on its x64 engine (it publishes none for ARM64).
+- Thesis tests: 961 passed, 5 skipped, exit 0 (18 December: 957 and 9; the same 966 tests).
+  Type check: tsc --noEmit exit 0, after npm run content and next typegen (no build).
+- Installed: Chrome, Google Drive (Stanford Drive is G:), Zoom, Slack, Claude desktop, Word, Excel, PowerPoint,
+  OneNote, the new Outlook. Not installed: Stata, classic Outlook, the Chrome Remote Desktop host.
+- No Google Drive or OneDrive backup of Documents is on, and none was turned on.
+- Copied from the Stanford Drive (not moved): ado to C:\Users\samen\ado (37 files), My Notebook to the Desktop
+  (11 files).
+- The handoff page: two commits pushed to wip/handoff-portable.
+
+NEEDS SAMUEL, IN ORDER
+1. .env: copy it from the desktop (in Chrome, remotedesktop.google.com/access) to C:\Users\samen\Documents\erw\.env.
+   It is not on the Stanford Drive (no erw-laptop-keep\env-portable-laptop.txt). The 17 names: EIA_API_KEY,
+   ANTHROPIC_API_KEY, PJM_API_KEY, REDIVIS_API_TOKEN, REDIVIS_OWNER, SUPABASE_URL, SUPABASE_ANON_KEY,
+   SUPABASE_SERVICE_KEY, SUPABASE_DB_URL, GH_TOKEN, EMAIL_TOKEN_SECRET, RESEND_API_KEY, DIGEST_RECIPIENTS,
+   DIGEST_FROM, SITE_URL, INTERNAL_COSTS_TOKEN, ASK_VISITOR_SALT.
+2. The clock is 16 hours fast. Settings, Time & language, Date & time: turn on "Set time automatically", click
+   "Sync now". If that is greyed out, in an administrator PowerShell: Start-Service w32time; w32tm /resync
+3. Git has no name on this laptop. In PowerShell: git config --global user.name "Samuel Enrique"
+   then: git config --global user.email <the address your commits use>
+4. Then, in C:\Users\samen\Documents\erw: powershell -ExecutionPolicy Bypass -File scripts\setup.ps1 -Role code -Name portable-laptop -SkipSite
+   It should end "== ready: portable-laptop is a code machine".
+5. Then: .venv\Scripts\python.exe scripts\sync.py  and  .venv\Scripts\python.exe scripts\precheck.py --what "first session"
+   Both should exit 0. After that the laptop is ready for chains.
+6. If .venv is ever made again on this laptop, make it with: py -3.14 -m venv .venv  (before setup.ps1; the plain
+   "python" is the ARM64 build and cannot install pandas).
+7. Open a new Claude Code window in Documents\erw and type /memory: the 16 project memories should be there. If not,
+   the copy is G:\My Drive\erw-laptop-keep\claude-memory. In the same window type /impeccable to see the skills load.
+8. Stata: install it with your license (it asks for an administrator). Its ado folder is already in place.
+9. Sign in where needed (not checked): Slack, Zoom, the Claude desktop app, Office.
+10. Chrome Remote Desktop host, only if this laptop is to be reached from elsewhere: remotedesktop.google.com/access,
+    "Set up remote access" (asks for an administrator).
+11. Checklist item 10, yours: merging wip/handoff-erw-c915 into wip/c915-private-data conflicts in
+    package/src/erw/private/seal.py and docs/methods/private_data.md. Not attempted.
+12. Checklist item 11, yours: decide on the 13 wip/handoff-local-* branches and wip/handoff-erw-c305-r.
+```
