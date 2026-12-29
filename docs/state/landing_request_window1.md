@@ -1944,3 +1944,14 @@ Samuel's word, 24 December: go on. Branch `wip/c997-labs`, main merged at `b5aaa
 - `/board`: the closed days leave the WTI and Henry Hub lines, so a mean or a rank within the year can move in the last digit.
 - `/equities`: the same days leave its price lines. `/ask` and `/data`: the rows themselves.
 - `/internal/decisions`: Henry Hub's monthly means. `/cost-of-power/seller`: no figure moves, since it carries Friday's price over a day without one, and all seven Henry Hub rows repeated it.
+
+<!-- chain 1010 start -->
+
+Chain 1010 (window 1, sessions 49100 and 49101, 29 December 2026): the January 4 method fixes, on `wip/c1010-methods`. Nothing is landed. One row a fix that is committed; the commit is in `docs/state/progress_c1010.md`.
+
+| id | Rank | Page | What it says | What is right | Cause | Mend | Test |
+|---|---|---|---|---|---|---|---|
+
+Rank 1: a main figure or sentence is wrong. 2: a statement is untrue. 3: a date, a label or a small sum is wrong. 4: true, and unclear.
+
+<!-- chain 1010 end -->
