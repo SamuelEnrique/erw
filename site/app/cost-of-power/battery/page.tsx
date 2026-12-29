@@ -29,6 +29,8 @@ import { Income } from "./Income";
 import { V } from "./nums";
 import { NODE_LIST, placeNotes } from "./place";
 import { internalView, reviewRows, rowsOf, stressRowsOf } from "./read";
+import { RealFleet } from "./RealFleet";   // chain 1010, BAT-01: the model's battery beside Texas's real fleet, under the headline
+import { REAL_FLEET, realFleet } from "@/lib/battery/realfleet";
 import { BatteryCharts, BatteryDecisions, BatteryHeadline, BatterySensitivity, Scenarios } from "./Scenarios";
 import { Settings } from "./Settings";
 import { StormCap } from "./Storm";   // chain 1010, BAT-04: the storm week's reserve prices beside the two caps
@@ -100,6 +102,7 @@ export const dynamic = "force-dynamic";
 const METHOD = "/data/methods/battery_stack";
 const MONITOR = `${METHOD}#caiso-market-monitor`;
 const ALGORITHM = "/data/methods/battery_earns_algorithm";
+const REAL_FLEET_NOTE = `${ALGORITHM}#real-fleet`;   // chain 1010, BAT-01: how the fleet's figure under the headline is counted
 const DISPATCH = "/battery/erw_2026_battery_dispatch.csv", DO_FILE = "/battery/erw_2026_battery_replication.do", MIRROR = "/battery/erw_2026_battery_replication.py";
 const MONTHS_CSV = "/cost-of-power/battery/months.csv";
 const STRESS_DOWNLOAD = "/api/download?table=battery_stack_stress_daily";
@@ -186,6 +189,9 @@ export default async function Battery({ searchParams }: { searchParams: Promise<
   const fleetKey = fleetX ? inputsKey(fleetX) : "";
   const fleetStat = (s: string) => (fleetX ? stat(fleetRows, [], fleetX, s) : null);
   const fleetEnergy = fleet ? fleetStat(`year_kw:${fleet.year}:energy`) : null, fleetReg = fleet ? fleetStat(`year_kw:${fleet.year}:${fleet.regulationStreams}`) : null;
+  // chain 1010, BAT-01: what Texas's real fleet made over the months its table holds whole, beside this battery over
+  // the same months, both from the page file (lib/battery/realfleet.ts; no new read). ERCOT at the hub average only
+  const real = x.grid === "ercot" && g.entity === REAL_FLEET.model_entity && read.ok ? realFleet(x.strat, x.dur) : null;
   const two = (v: number) => v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   const broken = (() => { const t = ys.map((r) => r.energy + r.ancillary).sort((a, b) => b - a); return t.length > 2 && t[0] > 2.5 * t[1] ? ys.find((r) => r.energy + r.ancillary === t[0])! : null; })();
   const before2024 = ys.some((r) => r.y < "2024");
@@ -212,7 +218,7 @@ export default async function Battery({ searchParams }: { searchParams: Promise<
       <ToolHeader
         title="What a battery earns"
         crumb={<CostTabs active="battery" />}
-        lead={<>What a grid battery earned from energy and from ancillary services together, by year and by stream, whether that covers its debt, and whether it is worth building. The battery is split hour by hour between the two, so nothing is counted twice. <Link href={METHOD}>Method</Link>. <Link href={ALGORITHM}>Every number, step by step</Link>.</>}
+        lead={<>What a grid battery would have earned from energy and from ancillary services together, by year and by stream, whether that covers its debt, and whether it is worth building. The battery is split hour by hour between the two, so nothing is counted twice. <Link href={METHOD}>Method</Link>. <Link href={ALGORITHM}>Every number, step by step</Link>.</>}
       />
       {/* session 92: drawn only in the internal view while /ask/ercot is in review (components/AskErcotLink.tsx) */}
       {x.grid === "ercot" ? <AskErcotLink context={{ view: "/cost-of-power/battery", title: "What a battery earns", settings: { grid: "ERCOT", duration: `${x.dur} hours`, strategy: `${STRATEGIES[x.strat]} (${x.strat})`, size: `${x.mw} MW` } }} /> : null}
@@ -243,6 +249,8 @@ export default async function Battery({ searchParams }: { searchParams: Promise<
                 <ToolSection title="What did it earn?" id="earned">
                   {/* session 195: the summary sentence and the headline numbers are scenario A's (Scenarios.tsx) */}
                   <BatteryHeadline ms={ms} x={x} gridName={g.name} gridFrom={g.from} />
+                  {/* chain 1010, BAT-01: real batteries beside the model's, over the months the fleet's table holds whole */}
+                  {real ? <RealFleet pair={real} more={<Link href={REAL_FLEET_NOTE}>How the fleet is counted</Link>} /> : null}
 
                   {/* session 296: the charts the reader picked; by default the year chart alone, as before */}
                   <BatteryCharts ms={ms} x={x} ys={ys} upper={upper} strategyLine={strategyLine}
@@ -272,7 +280,7 @@ export default async function Battery({ searchParams }: { searchParams: Promise<
                       Session 296: kept in view, not a hover tip, for its checked number and its link */}
                   <p className="mt-2 max-w-3xl text-xs text-muted" data-income-note="1">
                     Energy is priced at {g.name}&apos;s {g.at ?? `${g.hub} hub`}, not the battery&apos;s own node; reserves are paid for being held and are assumed never called.
-                    {top ? <> {topName} alone is <V pre={key} s="top_share" v={st("top_share")} /> percent of everything this battery earned in the {held.length} months held; leave it out of your window to see the average without it.</> : null}
+                    {top ? <> {topName} alone is <V pre={key} s="top_share" v={st("top_share")} /> percent of everything this battery would have earned in the {held.length} months held; leave it out of your window to see the average without it.</> : null}
                     {" "}<Link href={`${ALGORITHM}#cannot-see`}>What else the model cannot see</Link>.
                     {/* session 7519 (the read, row 2): where the site holds a settlement point by its name, and two side by side */}
                     {x.grid === "ercot" ? <span data-node-list="1"> A settlement point by ERCOT&apos;s own name, and two of them side by side (day-ahead prices against the hub average, not a battery&apos;s income): <Link href={NODE_LIST}>the ERCOT node list</Link>.</span> : null}

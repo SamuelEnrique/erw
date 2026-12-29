@@ -22,7 +22,7 @@ export type View = {
 };
 export const HEADS: { key: HeadKey; label: string; words: string }[] = [
   { key: "l12", label: "Last twelve months, all streams", words: "the last twelve months' revenue, USD per kW" },
-  { key: "bad", label: "A bad month: the 10th percentile, last 36 months", words: "one month in ten of the last 36 earned this or less" },
+  { key: "bad", label: "A bad month: the 10th percentile, last 36 months", words: "one month in ten of the last 36 would have earned this or less" },
   { key: "cover", label: "Debt coverage, last twelve months", words: "revenue less fixed O&M over the debt payments, scenario A" },
   { key: "npv", label: "NPV at the hurdle rate", words: "to equity, after federal income tax, scenario A" },
   { key: "irr", label: "IRR", words: "to equity, after federal income tax, scenario A" },
