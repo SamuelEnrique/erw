@@ -168,6 +168,15 @@ export function billTOU(rules: Rules, key: string, x: TOUInput): Bill {
   return { lines, total: lines.reduce((a, l) => a + l.amount, 0), kwh: x.kwh };
 }
 
+/** Chain 1010 (BIL-07): the groups of a bill's lines that are the charge for power itself: PG&E's generation lines, SCE's
+ * generation line, a Texas retailer's energy charge. SDG&E's table gives one total rate for delivery and power (its
+ * group is "Energy and delivery"), so its bill has none and powerCharge is null. */
+export const POWER_GROUPS = ["Generation", "Energy"];
+export function powerCharge(bill: Bill): number | null {
+  const ls = bill.lines.filter((l) => POWER_GROUPS.includes(l.group ?? ""));
+  return ls.length ? ls.reduce((a, l) => a + l.amount, 0) : null;
+}
+
 export function defaultsTOU(rules: Rules, key: string): TOUInput {
   const d = rules.bills[key].defaults;
   return { kwh: d.kwh, peakShare: d.peak_share, superShare: d.super_share, weekdayShare: d.weekday_share ?? 5 / 7, season: d.season, days: d.days, region: d.region, baselineKwh: d.baseline_kwh, climateCredit: d.climate_credit ?? false };

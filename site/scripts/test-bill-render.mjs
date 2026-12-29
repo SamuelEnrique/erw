@@ -94,6 +94,20 @@ check(draw(rules, "TXC").includes("Delivery (CenterPoint)"), "first=TXC opens on
     check(any, `the field "${field}" the fold names is on the calculator`);
   }
 }
+// chain 1010 (BIL-07): "Everything else" in two parts where the bill has its own lines for power (wholesale at 40 here:
+// 600 kWh x 0.0907 = 54.42, less 24.00 of wholesale energy = 30.42; the total 95.27 less 54.42 = 40.85)
+{
+  const html = draw(clone(rules), "TX");
+  const i = html.indexOf("the charge for power above the wholesale price"), before = html.slice(0, Math.max(0, i));
+  check(i > 0 && before.lastIndexOf("<details") < before.lastIndexOf("</details>") && html.includes('data-bill-power-above="1">$30.42<') && html.includes('data-bill-rest="1">$40.85<'),
+    "Oncor: the charge for power above the wholesale price and the rest, outside a fold");
+  const usdOf = (re) => Number((html.match(re) ?? [0, "NaN"])[1]);
+  const a = usdOf(/data-bill-power-above="1">\$([\d.]+)</), r = usdOf(/data-bill-rest="1">\$([\d.]+)</), e = usdOf(/Everything else, \$([\d.]+):/);
+  check(Math.abs(a + r - e) < 0.011, `Oncor: the two parts sum to everything else (${a} + ${r} = ${e})`);
+  const s = draw(clone(rules), "SDGE");
+  check(!s.includes("data-bill-split") && s.includes('data-bill-no-split="1"') && s.includes("Everything else, $"), "SDG&E: one total rate, so no split, and the page says so");
+}
+
 // chain 1010 (BIL-04): SDG&E opens on the coastal zone's allowance and the hours in force since 1 April 2026
 {
   const html = draw(clone(rules), "SDGE");

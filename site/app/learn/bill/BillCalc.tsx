@@ -7,7 +7,7 @@
 // under the super off-peak share: SCE's summer has no super off-peak hours, so the share is billed in winter only.
 import { Fragment, useMemo, useState } from "react";
 import {
-  BILL_KEYS, billCA, billTDSP, billTOU, billTX, clampShares, defaultsCA, defaultsTDSP, defaultsTOU, defaultsTX, kwhs, touAllowanceKwh, type BillKey, type CAInput, type Line, type TOUInput, type TXInput,
+  BILL_KEYS, billCA, billTDSP, billTOU, billTX, clampShares, defaultsCA, defaultsTDSP, defaultsTOU, defaultsTX, kwhs, POWER_GROUPS, powerCharge, touAllowanceKwh, type BillKey, type CAInput, type Line, type TOUInput, type TXInput,
 } from "@/lib/bill";
 
 const usd = (v: number) => `${v < 0 ? "-" : ""}$${Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
@@ -29,6 +29,11 @@ export function BillCalc({ rules, wholesale, first = "CA" }: { rules: any; whole
   const groups: Record<string, Line[]> = {};
   for (const l of bill.lines) (groups[l.group ?? "Other"] ??= []).push(l);
   const share = wholesaleUsd !== null && bill.total > 0 ? Math.max(0, Math.min(1, wholesaleUsd / bill.total)) : null;
+  // chain 1010 (BIL-07): the bill's own lines for power (a Texas retailer's energy charge, PG&E's and SCE's generation
+  // lines), so "Everything else" is given in two parts: the charge for power above the wholesale price, and the rest
+  const power = powerCharge(bill);
+  const powerGroups = [...new Set(bill.lines.filter((l) => POWER_GROUPS.includes(l.group ?? "")).map((l) => l.group))].join(" and ");
+  const aboveShare = share !== null && power !== null && wholesaleUsd !== null && bill.total > 0 ? Math.max(0, Math.min(1 - share, (power - wholesaleUsd) / bill.total)) : null;
   const kwh = key === "CA" ? ca.kwh : key === "SCE" || key === "SDGE" ? tou[key].kwh : tx[key].kwh;
   const setKwh = (v: number) => {
     if (key === "CA") setCa({ ...ca, kwh: v });
@@ -167,12 +172,13 @@ export function BillCalc({ rules, wholesale, first = "CA" }: { rules: any; whole
           </div>
           {share !== null && wholesaleUsd !== null && w ? (
             <div className="mt-4">
-              <div className="mb-1 flex h-5 w-full overflow-hidden border border-rule" role="img" aria-label={`Wholesale energy ${Math.round(share * 100)} percent of the bill`}>
+              <div className="mb-1 flex h-5 w-full overflow-hidden border border-rule" role="img" aria-label={`Wholesale energy ${Math.round(share * 100)} percent of the bill${aboveShare !== null ? `, the charge for power above the wholesale price ${Math.round(aboveShare * 100)} percent` : ""}`}>
                 <div style={{ width: `${share * 100}%`, background: "var(--color-accent)" }} />
-                <div style={{ width: `${(1 - share) * 100}%`, background: "var(--color-rule)" }} />
+                {aboveShare !== null ? <div data-bar-power-above="1" style={{ width: `${aboveShare * 100}%`, background: "var(--color-accent)", opacity: 0.4 }} /> : null}
+                <div style={{ width: `${(1 - share - (aboveShare ?? 0)) * 100}%`, background: "var(--color-rule)" }} />
               </div>
               <p className="text-xs">
-                <span className="text-accent">Wholesale energy {usd(wholesaleUsd)}, {Math.round(share * 100)} percent</span>: {bill.kwh} kWh at the load-weighted real-time price of {b.wholesale_label ?? (b.iso === "ercot" ? "ERCOT's hub average" : "the ISO's zone")}, ${w.price.toFixed(2)} per MWh in {w.month}{w.partial ? " (a partial month, the latest held)" : ""}. <span className="text-muted">Everything else, {usd(bill.total - wholesaleUsd)}: the wires and poles that carry power to the home, the high-voltage grid, fixed charges, state programs and credits.</span>
+                <span className="text-accent">Wholesale energy {usd(wholesaleUsd)}, {Math.round(share * 100)} percent</span>: {bill.kwh} kWh at the load-weighted real-time price of {b.wholesale_label ?? (b.iso === "ercot" ? "ERCOT's hub average" : "the ISO's zone")}, ${w.price.toFixed(2)} per MWh in {w.month}{w.partial ? " (a partial month, the latest held)" : ""}. <span className="text-muted">Everything else, {usd(bill.total - wholesaleUsd)}: {power !== null ? <span data-bill-split="1">the charge for power above the wholesale price, <span data-bill-power-above="1">{usd(power - wholesaleUsd)}</span> (what the power costs the utility or the retailer above the wholesale price: its contracts and hedges, the grid&apos;s reserves, the energy lost on the wires, its margin; here the lines under &quot;{powerGroups}&quot; above, {usd(power)}, less the wholesale energy), and the rest, <span data-bill-rest="1">{usd(bill.total - power)}</span>: </span> : null}the wires and poles that carry power to the home, the high-voltage grid, fixed charges, state programs and credits.{power === null ? <span data-bill-no-split="1"> This tariff gives one total rate for delivery and power together, so the charge for power above the wholesale price cannot be set apart on this bill.</span> : null}</span>
               </p>
             </div>
           ) : null}

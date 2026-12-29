@@ -55,7 +55,8 @@ figures and the tariffs as posted on 16 November 2026, a decisions fold on the p
    the bill line by line in groups (each line's name opens its words: what it is, why, the kWh and rates it is made of,
    its effective date and the tariff passage, linked); the total; "Per kWh, all in"; a bar and its sentence: the
    wholesale energy in USD and its share in whole percent, the kWh, the price and its month, and "Everything else" in
-   USD.
+   USD, in two parts where the bill has its own lines for power: the charge for power above the wholesale price, and
+   the rest.
 3. **Ten terms**: written for the site, each with its source named, no number but "4 to 9 p.m.".
 4. **Decisions on this page** (session 7533): a fold, closed to start, 14 lines, each with its default and source on
    hover or focus (`site/app/learn/bill/Decisions.tsx`).
@@ -104,7 +105,13 @@ summer has none, so the share moves nothing until the season is winter.
   `rt_load_weighted`, in the latest month whose `rt_hours` equal its `hours_in_month`, else the latest month held,
   marked partial. The wholesale energy is kWh x price / 1000. On a card the share is that over the default bill's total,
   times 100, printed to two decimals; on the bar it is held between 0 and 100 percent and printed as a whole percent;
-  "Everything else" is the total less the wholesale energy.
+  "Everything else" is the total less the wholesale energy. Since chain 1010 (29 December 2026) it is given in two
+  parts. The charge for power above the wholesale price is the bill's own lines for power (a Texas retailer's energy
+  charge; PG&E's generation line with its indifference adjustment; SCE's generation line) less the wholesale energy:
+  what the power costs the utility or the retailer above the wholesale price (its contracts and hedges, the grid's
+  reserves, the energy lost on the wires, its margin). The rest is the total less those lines: wires, fixed charges,
+  programs and credits. SDG&E's table gives one total rate for delivery and power together, so its bill has no such
+  split, and says so. The bar draws the part above wholesale in a lighter shade of the wholesale colour.
 
 ### The choices that move a figure
 
@@ -149,7 +156,7 @@ reads another copy of the table) and recomputes every figure the page prints: th
 the calculator on PG&E, the option lists) and the calculator for 19 cases (`cases.json`: the five defaults, EIA's 2024
 average month in California and Texas, and cases that move each field). The page's figures are read off the page drawn
 to HTML (`site/scripts/bill-figures.mjs`, into `page_figures.json` and `.csv`). Since 29 December 2026 (chain 1010) the
-cases are 20, with SDG&E's inland zone, and 683 of 683 figures are inside. On 16 November 2026: **669 of 669** figures inside half the
+cases are 20, with SDG&E's inland zone, and 717 of 717 figures are inside (the two parts of "Everything else" among them). On 16 November 2026: **669 of 669** figures inside half the
 page's last shown digit, the numbers inside each line's words included, and the PG&E lines equal Sheet 2's totals in
 every PG&E case. On the page as origin/main drew it the same morning, 652 of 669: the 15 card figures printed "license
 needed" and two lines printed floating-point kWh (`replicate_on_origin_main.txt`). `replicate.do` rebuilds the five

@@ -104,6 +104,12 @@ function calcFigures(html) {
     out.push(fig("bar|price", "The bar: the wholesale price (USD/MWh)", bar[4]));
     out.push({ key: "bar|month", name: "The bar: the wholesale price's month", shown: bar[5], value: bar[5], tolerance: null });
     out.push(fig("bar|rest_usd", "The bar: everything else (USD)", bar[6]));
+    // chain 1010 (BIL-07): its two parts, where the bill has its own lines for power
+    const above = html.match(/data-bill-power-above="1">(-?\$[\d,.]+)</), other = html.match(/data-bill-rest="1">(-?\$[\d,.]+)</);
+    if (above && other) {
+      out.push(fig("bar|power_above_usd", "The bar: the charge for power above the wholesale price (USD)", above[1]));
+      out.push(fig("bar|other_usd", "The bar: the rest, after the bill's lines for power (USD)", other[1]));
+    }
   }
   return out;
 }

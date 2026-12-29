@@ -32,6 +32,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 RULES = os.path.join(ROOT, "site", "data", "bill_rules.json")
 KEYS = ["CA", "SCE", "SDGE", "TX", "TXC"]
+# chain 1010 (BIL-07): each bill's lines that are the charge for power itself, by name (SDG&E's table gives one total
+# rate for delivery and power, so it has none and its bar keeps one "Everything else")
+POWER_LINES = {"CA": ("Generation", "Bundled Power Charge Indifference Adjustment"), "SCE": ("Generation",),
+               "TX": ("Energy charge (your retail electric provider)",), "TXC": ("Energy charge (your retail electric provider)",)}
 
 
 def load_json(path):
@@ -201,6 +205,10 @@ def expected(rules, key, typed, w):
         out["bar|price"] = w["price"]
         out["bar|month"] = w["month"]
         out["bar|rest_usd"] = total - wusd
+        power = [a for name, a, _ in lines if name in POWER_LINES.get(key, ())]
+        if power:  # the charge for power above the wholesale price, and the rest
+            out["bar|power_above_usd"] = sum(power) - wusd
+            out["bar|other_usd"] = total - sum(power)
     return out, nums, x
 
 

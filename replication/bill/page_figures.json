@@ -33,7 +33,7 @@
    "entity": "ercot:HB_HUBAVG"
   }
  },
- "figures": 450,
+ "figures": 484,
  "cases": [
   {
    "id": "page",
@@ -458,6 +458,20 @@
      "tolerance": 0.005
     },
     {
+     "key": "opens|bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$36.48",
+     "value": 36.48,
+     "tolerance": 0.005
+    },
+    {
+     "key": "opens|bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
+     "shown": "$166.24",
+     "value": 166.24,
+     "tolerance": 0.005
+    },
+    {
      "key": "opens|territory|P|summer",
      "name": "Territory P: kWh a day in summer",
      "shown": "13.5",
@@ -817,6 +831,20 @@
      "shown": "$202.72",
      "value": 202.72,
      "tolerance": 0.005
+    },
+    {
+     "key": "bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$36.48",
+     "value": 36.48,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
+     "shown": "$166.24",
+     "value": 166.24,
+     "tolerance": 0.005
     }
    ]
   },
@@ -920,6 +948,20 @@
      "name": "The bar: everything else (USD)",
      "shown": "$201.65",
      "value": 201.65,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$44.03",
+     "value": 44.03,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
+     "shown": "$157.63",
+     "value": 157.63,
      "tolerance": 0.005
     }
    ]
@@ -1161,6 +1203,20 @@
      "shown": "$71.57",
      "value": 71.57,
      "tolerance": 0.005
+    },
+    {
+     "key": "bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$30.72",
+     "value": 30.72,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
+     "shown": "$40.85",
+     "value": 40.85,
+     "tolerance": 0.005
     }
    ]
   },
@@ -1352,6 +1408,20 @@
      "name": "The bar: everything else (USD)",
      "shown": "$71.58",
      "value": 71.58,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$27.48",
+     "value": 27.48,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
+     "shown": "$44.10",
+     "value": 44.1,
      "tolerance": 0.005
     }
    ]
@@ -1555,6 +1625,20 @@
      "shown": "$170.84",
      "value": 170.84,
      "tolerance": 0.005
+    },
+    {
+     "key": "bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$30.58",
+     "value": 30.58,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
+     "shown": "$140.25",
+     "value": 140.25,
+     "tolerance": 0.005
     }
    ]
   },
@@ -1708,6 +1792,20 @@
      "name": "The bar: everything else (USD)",
      "shown": "$127.38",
      "value": 127.38,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$56.11",
+     "value": 56.11,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
+     "shown": "$71.27",
+     "value": 71.27,
      "tolerance": 0.005
     }
    ]
@@ -1924,6 +2022,20 @@
      "shown": "$254.02",
      "value": 254.02,
      "tolerance": 0.005
+    },
+    {
+     "key": "bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$64.27",
+     "value": 64.27,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
+     "shown": "$189.75",
+     "value": 189.75,
+     "tolerance": 0.005
     }
    ]
   },
@@ -2125,6 +2237,20 @@
      "name": "The bar: everything else (USD)",
      "shown": "$73.27",
      "value": 73.27,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$12.16",
+     "value": 12.16,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
+     "shown": "$61.11",
+     "value": 61.11,
      "tolerance": 0.005
     }
    ]
@@ -2331,6 +2457,20 @@
      "shown": "$321.44",
      "value": 321.44,
      "tolerance": 0.005
+    },
+    {
+     "key": "bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$64.80",
+     "value": 64.8,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
+     "shown": "$256.64",
+     "value": 256.64,
+     "tolerance": 0.005
     }
    ]
   },
@@ -2436,6 +2576,20 @@
      "name": "The bar: everything else (USD)",
      "shown": "$185.68",
      "value": 185.68,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$38.66",
+     "value": 38.66,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
+     "shown": "$147.02",
+     "value": 147.02,
      "tolerance": 0.005
     }
    ]
@@ -2555,6 +2709,20 @@
      "shown": "$371.14",
      "value": 371.14,
      "tolerance": 0.005
+    },
+    {
+     "key": "bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$94.72",
+     "value": 94.72,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
+     "shown": "$276.42",
+     "value": 276.42,
+     "tolerance": 0.005
     }
    ]
   },
@@ -2663,6 +2831,20 @@
      "name": "The bar: everything else (USD)",
      "shown": "$159.60",
      "value": 159.6,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$37.56",
+     "value": 37.56,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
+     "shown": "$122.03",
+     "value": 122.03,
      "tolerance": 0.005
     }
    ]
@@ -3093,6 +3275,20 @@
      "shown": "$165.78",
      "value": 165.78,
      "tolerance": 0.005
+    },
+    {
+     "key": "bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$100.40",
+     "value": 100.4,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
+     "shown": "$65.38",
+     "value": 65.38,
+     "tolerance": 0.005
     }
    ]
   },
@@ -3246,6 +3442,20 @@
      "name": "The bar: everything else (USD)",
      "shown": "$229.10",
      "value": 229.1,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$102.39",
+     "value": 102.39,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
+     "shown": "$126.70",
+     "value": 126.7,
      "tolerance": 0.005
     }
    ]
@@ -3442,6 +3652,20 @@
      "shown": "$155.73",
      "value": 155.73,
      "tolerance": 0.005
+    },
+    {
+     "key": "bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$85.50",
+     "value": 85.5,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
+     "shown": "$70.23",
+     "value": 70.23,
+     "tolerance": 0.005
     }
    ]
   },
@@ -3626,6 +3850,20 @@
     {
      "key": "bar|rest_usd",
      "name": "The bar: everything else (USD)",
+     "shown": "$4.90",
+     "value": 4.9,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|power_above_usd",
+     "name": "The bar: the charge for power above the wholesale price (USD)",
+     "shown": "$0.00",
+     "value": 0,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|other_usd",
+     "name": "The bar: the rest, after the bill's lines for power (USD)",
      "shown": "$4.90",
      "value": 4.9,
      "tolerance": 0.005
