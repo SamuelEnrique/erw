@@ -15,6 +15,7 @@ A row that is not "ok" is left out, and so is every row of a grid whose prices a
 import json
 import pathlib
 import re
+import sys
 from datetime import date, timedelta
 
 ROOT = pathlib.Path(__file__).resolve().parents[4]
@@ -39,7 +40,9 @@ def moved(pts, t, days):
 
 
 def main():
-    b = json.loads((ROOT / "runs/c1001/main/board.json").read_text(encoding="utf-8"))
+    # session 43708: python board_all.py <a copy of main's board.json> <main's commit> reads that copy, so that the copy of 25 December (which the front page was built from) stays
+    src = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "runs/c1001/main/board.json"
+    b = json.loads(src.read_text(encoding="utf-8"))
     out, gone, bases, years, hubs, five = [], {}, [], {}, {}, None
     for r in b["rows"]:
         if h := held(r):
@@ -111,7 +114,7 @@ def main():
     titles = {g["id"]: g["title"] for g in b["groups"]}
     if any(re.search(r"nyiso|iso-ne|isone|pjm|miso(?!n)", json.dumps(x), re.I) for x in out):
         raise SystemExit("a held grid's name is still in a row")
-    doc = {"_about": f"Written by docs/state/c1001/tools/board_all.py from site/data/board.json of main at {(ROOT / 'runs/c1001/main/commit').read_text().strip()}.", "built": b["built"], "sources": [b["sources"][i] for i in used],
+    doc = {"_about": f"Written by docs/state/c1001/tools/board_all.py from site/data/board.json of main at {sys.argv[2] if len(sys.argv) > 2 else (ROOT / 'runs/c1001/main/commit').read_text().strip()}.", "built": b["built"], "sources": [b["sources"][i] for i in used],
            "grids": gone, "groups": [[g, titles.get(g, g), sum(x["g"] == g for x in out)] for g in dict.fromkeys(x["g"] for x in out)], "watch": WATCH, "five": five, "store": line, "years": years, "autumn": autumn, "rows": [{k: v for k, v in x.items() if k != "nw"} for x in out]}
     if missing := set(WATCH) - set(years):
         raise SystemExit(f"not on the board: {missing}")

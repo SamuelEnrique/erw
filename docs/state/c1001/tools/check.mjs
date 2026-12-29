@@ -27,7 +27,9 @@ await withBrowser(async (h) => {
   const click = async (q) => { const [x, y] = await mid(q); await mouse(x, y); for (const type of ["mousePressed", "mouseReleased"]) await h.send("Input.dispatchMouseEvent", { type, x, y, button: "left", clickCount: 1 }); await sleep(450); };
   const key = async (k) => { await h.send("Input.dispatchKeyEvent", { type: "keyDown", key: k, code: k }); await h.send("Input.dispatchKeyEvent", { type: "keyUp", key: k, code: k }); await sleep(120); };
   const tap = async (q, dx = 0) => { const [x, y] = await mid(q); await h.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: x + dx, y }] }); await sleep(60); await h.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] }); await sleep(600); };
-  const shot = async (n) => fs.writeFileSync(path.join(out, n), Buffer.from((await h.send("Page.captureScreenshot", { format: "png" })).data, "base64"));
+  // session 43708: the dev server's own badge ("1 Issue": its note that eval is not supported, which the console check above sets aside) is no part of the page and is kept out of the pictures
+  const shot = async (n) => { await h.evaluate("document.querySelectorAll('nextjs-portal').forEach((e) => { e.style.display = 'none'; })"); return shot0(n); };
+  const shot0 = async (n) => fs.writeFileSync(path.join(out, n), Buffer.from((await h.send("Page.captureScreenshot", { format: "png" })).data, "base64"));
   for (const w of [1440, 1280, 820, 390]) { await load(w, 900); const r = await h.evaluate(FIND(w)); say(`${w}: words over words, of ${r.lines} lines`, r.out.length === 0 && r.lines > 150, r.out.slice(0, 6).join(" ; ") || "none"); say(`${w}: sideways`, r.side <= 0 && r.off.length === 0, `${r.side} ${r.off.join(" ; ")}`);
     const e = (await h.evaluate("window.__e")).filter((x) => !x.startsWith("eval() is not supported")); say(`${w}: console errors`, e.length === 0, e[0] ?? "none"); }
   await load(1440, 900);
