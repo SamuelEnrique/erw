@@ -21,9 +21,9 @@ A question about "the last 7 days" is read as the seven complete operating days 
 
 ## How an answer is checked
 
-Every number in the answer must appear in the results of the queries made for it, at the precision written or a coarser one. A figure written in USD per MWh must match a result in USD per MWh. A draft that fails is sent back once. If it fails again, no figure is shown: the answer says the warehouse does not hold that figure.
+A draft with a number that stands neither in the queries made for it, nor in their results, nor in your question is sent back. A number counts as found at the precision written or a coarser one. A figure written in USD per MWh must match a result in USD per MWh. A draft that fails is sent back once. If it fails again, no figure is shown: the answer says the warehouse does not hold that figure.
 
-The check proves that a figure came from a query result. It does not prove that the query was the right one for the question. The tables read, the publishers of the rows read and the day each table was last read are shown under every answer, so a reader can repeat the query.
+The check matches digits. It does not prove that the figure belongs to the place, the day or the unit the sentence names, so read the table beside it. Nor does it prove that the query was the right one for the question. The tables read, the publishers of the rows read and the day each table was last read are shown under every answer, so a reader can repeat the query.
 
 ## Limits
 

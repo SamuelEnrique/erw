@@ -61,7 +61,8 @@ export default async function AskPage({ searchParams }: { searchParams: Promise<
             <>
             <p className="m-0 max-w-[68ch] text-base leading-relaxed" data-ask-intro="1">
               {g ? `A question about ${g.label}, answered from the warehouse's tables for it.` :"A question about ERCOT, CAISO and SPP prices, US demand and generation, or fuel spot prices, answered from the warehouse's own tables."}
-              {" "}Every figure is checked against the results of the queries made for it.
+              {/* chain 1010, AIE-02: what the check sends back, and what it does not prove */}
+              {" "}A draft with a number that stands neither in the queries made for it, nor in their results, nor in your question is sent back. The check matches digits. It does not prove that the figure belongs to the place, the day or the unit the sentence names, so read the table beside it.
             </p>
             {/* chain 1010, AIE-15: the one time Ask was measured on questions it had not seen, from the counts file */}
             <p className="mt-3 mb-0 max-w-[68ch] text-sm leading-relaxed" data-ask-measured="1">

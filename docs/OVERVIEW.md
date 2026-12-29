@@ -43,7 +43,7 @@ https://erw-flame.vercel.app: Next.js on Vercel, reading Supabase with the anony
 | News | `/subscribe` | The digest and the Energy Roundup by email: what it is and how to sign up. |
 | Data | `/data` | Every public table with its dates, rows, source and license; the data standard and the methods. |
 | Data | `/analysis` | Ten chart templates run on the warehouse every week, the chart of the week picked by rule, and a gallery to run each template with its parameters. |
-| Data | `/ask` | Ask the warehouse a question; every number in the answer comes from a table it read. |
+| Data | `/ask` | Ask the warehouse a question. A draft with a number that stands neither in the queries made for it, nor in their results, nor in your question is sent back. |
 | About | `/about` | What the ERW is, how the digest is made, the glossary, and where the code and session logs are. |
 | About | `/terms` | Data licensing per source, what the site stores about subscribers and questions, and what it is not. |
 
