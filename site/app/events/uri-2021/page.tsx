@@ -15,6 +15,7 @@ import { shown } from "@/lib/format";
 import { attempt } from "@/lib/supabase";
 import { Tip } from "@/components/tool/ToolPage";
 import { URI_NEAR_CAP } from "@/lib/eventstudy";
+import { uriOrderWords } from "@/lib/uristorm";
 import { TIER_LABEL, TIER_TITLE } from "@/lib/tiers";
 
 // Session 36B: Historical Event Analyzer v0, Winter Storm Uri in ERCOT. Every number is a row of event_window_daily
@@ -96,7 +97,9 @@ export default async function Uri({ searchParams }: PageProps = {}) {
         <p className="text-muted">
           Demand here is demand served. During the rotating outages, customers whose power was cut used nothing, so demand served is less than what
           Texans would have used. Days are ERCOT operating days (Central time).{" "}
-          <span data-uri-ceiling="1">{CEILING_WORDS}</span> <Link href={METHOD}>Method</Link>.
+          <span data-uri-ceiling="1">{CEILING_WORDS}</span>{" "}
+          {/* chain 1010, TEA-04: why it was held there, from the hub's own hours (lib/uristorm.ts) */}
+          <span data-uri-order="1">{uriOrderWords()}</span> <Link href={METHOD}>Method</Link>.
         </p>
       </div>
       {!got.ok || !rows.length ? (

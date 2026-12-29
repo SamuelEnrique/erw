@@ -15,6 +15,7 @@ import { fetchHourly, netExports, pickSnapshot, tiesAt, topExporter } from "@/li
 import { EVENTS, ISO_NAMES, inputsKey, inputsOf, months, stat, stress, summary, type Inputs, type Snapshot as MerchantSnapshot } from "@/lib/merchant";
 import { dayKey, KNOW_YOUR_GRID, newestCommonFullDay } from "@/lib/gridday";
 import { GUIDE, addGuide, inOrder } from "@/lib/problemkit";
+import { uriAfterShedWords, uriOrderWords } from "@/lib/uristorm";   // chain 1010, TEA-04
 // session 8901 (chain 507, part C): the four sets of the whole country, each in its own module, every figure a pf| key into
 // a committed page file (lib/pagefile.ts); registered after the five below (SETS, problemSet, and the guide)
 import * as TRADE from "@/lib/problemsets/who-trades-with-whom";
@@ -330,7 +331,8 @@ async function setC(): Promise<Built> {
     answer: [`${day(u21.ts_utc)}: `, U, ", against ", UB, ` (${day(ubase.ts_utc)}): `, calc("ratio", U, UB, "times"), "."],
     line: [U, " / ", UB, " = ", calc("ratio", U, UB, "times")],
     steps: [["Read rt_max (event uri_2021, ercot:HB_HUBAVG) for every day; the highest in 2021 is ", U, "."], ["The highest on the 2019 and 2020 days is ", UB, "."], ["Divide: ", calc("ratio", U, UB, "times"), "."]],
-    why: "Scarcity pricing lets the price rise to the cap when supply fails, which is the market's signal and the customer's risk.",
+    // chain 1010, TEA-04: why the price stood at the cap, from the hub's own hours (lib/uristorm.ts)
+    why: `Scarcity pricing lets the price rise to the cap when supply fails, which is the market's signal and the customer's risk. ${uriOrderWords()}`,
   };
   const cai = await ev("caiso_heat_2020", "eia930:CISO", "demand_max_pct_vs_baseline");
   const chi = pick(cai, "max"), c14 = cai.find((x) => day(x.ts_utc) === "2020-08-14")!;
@@ -620,7 +622,7 @@ async function setE(): Promise<Built> {
       ["Add the ", nDays, " of the event window: ", tot, "."],
       ["A normal day: the mean of the baseline days of the same event (the same dates of earlier years): ", baseDay, ". A normal week is seven of them, ", week, "."],
       ["As many normal days as the storm lasted: ", baseDay, " x ", nDays, " = ", normal, "."], ["The ratio: ", tot, " / ", normal, " = ", calc("ratio", tot, normal, "times"), "."]],
-    why: "Scarcity pays whoever can deliver in it. Uri's prices sat at the cap for days, so even a plant whose output fell with the snow and the short days could earn more in the storm than on as many normal days.",
+    why: "Scarcity pays whoever can deliver in it. Uri's prices sat at the cap for days, so even a plant whose output fell with the snow and the short days could earn more in the storm than on as many normal days. " + uriAfterShedWords(),   // chain 1010, TEA-04
   };
   // session 3650: the worked example, question 3's method on the held month before
   const mx = months(M, sol).filter((r) => r.held).at(-2)?.m;
