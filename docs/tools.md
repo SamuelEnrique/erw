@@ -107,7 +107,7 @@ The plan of record is `docs/platform-tools.md` (31 tools, some planned). This li
 |---|---|---|---|---|
 | Data and methods | `/data`, `/data/methods/<slug>`, `/data/standard` | What tables does the ERW hold, how is each built, and how do I read them in Python or on Redivis? | researchers | `catalogue`; `docs/methods/`; `docs/datastandard.md` |
 | The event study notebook | `notebooks/event_study.ipynb` (GitHub), linked from `/data/methods/event_study` | Reproduce every event-study estimate from the `erw` package | researchers | `event_window_daily` |
-| Ask the ERW | `/ask` | Ask the warehouse a question; every number in the answer comes from a table it read | researchers; everyone | the live set, four read-only tools |
+| Ask the ERW | `/ask` | Ask the warehouse a question. A draft with a number that stands neither in the queries made for it, nor in their results, nor in your question is sent back | researchers; everyone | the live set, four read-only tools |
 | About, Terms | `/about`, `/terms` | What the ERW is, and what each source's license allows | everyone | `sources.csv` |
 | Privacy | `/privacy` (session 177; in the footer, not in the menu) | What does the site record about a visit, and what does it not? | everyone | none (`docs/methods/usage_counts.md`) |
 

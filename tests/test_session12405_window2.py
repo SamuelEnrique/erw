@@ -204,7 +204,8 @@ class AskPage(unittest.TestCase):
         """Session 12410, hostile read A6, A9, A10, A11, A15 and A14."""
         page = src("site", "app", "ask", "page.tsx")
         for words in ("A question about ERCOT, CAISO and SPP prices, US demand and generation, or fuel spot prices",
-                      "Every figure is checked against the results of the queries made for it.", "cover about the",
+                      # chain 1010, AIE-02: the page now says what is sent back and that the check matches digits
+                      "A draft with a number that stands neither in the queries made for it, nor in their results, nor in your question is sent back.", "cover about the",
                       "and {perDay} a day."):   # session 14000: the day's count the server binds at (lib/start.ts askReviewDay)
             self.assertIn(words, page)
         self.assertNotIn("Every figure is shown beside the table it came from", page)

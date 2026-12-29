@@ -86,7 +86,7 @@ function Answer({ t, n }: { t: Turn; n: number }) {
       <h2 className="font-serif text-xl leading-snug text-ink">{t.question}</h2>
       <p className="mt-1 text-xs font-semibold text-accent">
         {STATUS[r.status] ?? r.status}
-        <Tip label="how this answer was made" id={`how-${n}`}>{how} Every number in an answer is checked against the results of the queries made for it; a number that is not found there is not shown.</Tip>
+        <Tip label="how this answer was made" id={`how-${n}`}>{how} A draft with a number that stands neither in the queries made for it, nor in their results, nor in your question is sent back. If the next draft fails too, no figure is shown. The check matches digits. It does not prove that the figure belongs to the place, the day or the unit the sentence names, so read the table beside it.</Tip>
       </p>
       <p className="mt-2 max-w-[68ch] whitespace-pre-wrap leading-relaxed">{r.answer}</p>
       {(r.nearest ?? []).length ? (

@@ -1534,7 +1534,7 @@ The periodicals:
 - /subscribe (Email): The digest and the Energy Roundup by email: what it is and how to sign up.
 
 Ask:
-- /ask (Ask): Ask the warehouse a question; every number in the answer comes from a table it read.
+- /ask (Ask): Ask the warehouse a question. A draft with a number that stands neither in the queries made for it, nor in their results, nor in your question is sent back.
 
 The tools' pages, Economics:
 - /board (Price board): Every price held on one dense screen: power by hub and zone, gas, crude, products, retail fuel and electricity, coal, metals, rates and credits, each with its moves, trend and one-year range, the spreads, and a workbench to compare any two series.
