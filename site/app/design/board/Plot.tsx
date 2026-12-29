@@ -59,7 +59,7 @@ export function Plot({ lines, f = "D", pct = false, band, label, zero, rest, end
           {p.path.map((s, k) => [s, k] as const).sort((a, b) => (solo ? b[1] - a[1] : 0)).map(([s, k]) => <path key={k} d={s} className={solo && k ? "q-back" : undefined} style={{ stroke: lines[k].fill, strokeDasharray: lines[k].dash ? "5 4" : undefined }} />)}
           {on !== null && <line x1={p.X(d)} x2={p.X(d)} y1="0" y2={H} className="q-at" />}
         </svg>
-        {p.grid.map((v, k) => <i key={v} style={{ top: `${p.Y(v) / 3}%` }}>{pct ? (v === 0 ? "0" : `${v > 0 ? "+" : "\u2212"}${Math.abs(v)}${k === p.grid.length - 1 ? "%" : ""}`) : say(v, lines[0].u).replace(/\.00$/, "")}</i>)}
+        {p.grid.map((v, k) => <i key={v} style={{ top: `${p.Y(v) / 3}%` }}>{pct ? (v === 0 ? "0" : `${v > 0 ? "+" : "\u2212"}${Math.abs(v)}${k === p.grid.length - 1 ? "%" : ""}`) : p.grid.every((g) => Number.isInteger(g)) ? say(v, lines[0].u).replace(/\.00$/, "") : say(v, lines[0].u)}</i>)}
         {(marks ? marks.map((x) => [x, words(x, "D").replace(/ \d{4}$/, "")] as [number, string]) : p.ticks).map(([x, w]) => <span key={x} style={{ left: `${p.X(x) / 10}%` }}>{w}</span>)}
         {on !== null && (pct || ends) && <em style={{ left: `${Math.max(8, Math.min(92, p.X(d) / 10))}%` }}>{words(d, f)}</em>}
         {pins?.map(([k, x, w]) => { const j = near(x, lines[k].pts), q = p.val[k][j]; return <s key={w} style={{ left: `${p.X(q[0]) / 10}%`, top: `${p.Y(q[1]) / 3}%`, color: lines[k].fill }}><q>{w}</q></s>; })}

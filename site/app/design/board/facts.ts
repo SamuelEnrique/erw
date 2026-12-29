@@ -47,6 +47,7 @@ const onDay = (r: Row | undefined, t: string) => { if (!r?.sp) return undefined;
 export type Cell = { r: Row; v: number; t: string };
 /** The four hours of a Texas summer that share out the cost of its wires: each month's, for the last summer the board holds. */
 const peaksOf = (load: Row, price: Row) => { const y = load.t.slice(0, 4), t0 = dayOf(load.sp![0]), rows = load.sp![1].map((d, i) => ({ t: new Date((t0 + d) * DAY).toISOString().slice(0, 10), mw: load.sp![2][i] })).filter((x) => x.t.startsWith(y)).map((x) => ({ ...x, usd: onDay(price, x.t) })); return { y, load, price, rows, stale: y < built.slice(0, 4) }; };
+const r2 = (v: number) => Math.round(v * 100) / 100;
 const cell = (r: Row | undefined, t: string): Cell | undefined => { const v = t ? onDay(r, t) : undefined; return r && v !== undefined ? { r, v, t } : undefined; };
 /** Power: the hubs of the three grids whose prices may be shown, and everything the board holds of each. */
 const GRID = /^(ERCOT|CAISO|SPP) /;
@@ -60,6 +61,8 @@ const hub = (key: string, at?: string) => {
   const t = day;
   const h = { key, name: da.l.replace(GRID, "").replace(/ load zone$/, "").replace(/ hub$/, "").replace(/ern California|(?<=Central) California/, ""), da, day, t, real, newer: da.t > day ? da : undefined, ahead: { v: da.on![1], w: da.on![2], y: da.on![3], battery: cell(id(`${key}-da-battery`), day), gas: cell(id(`${key}-spark`), day) }, then: { da: cell(da, real), rt: cell(rt, real), gap: cell(id(`${key}-da-minus-rt`), real), battery: cell(id(`${key}-rt-battery`), real) } };
   if (h.then.da && h.then.rt && h.then.gap && Math.abs(h.then.da.v - h.then.rt.v - h.then.gap.v) > 0.02) throw new Error(`${key}: day-ahead less real time does not subtract on ${real}`);
+  // pass 10: a difference printed beside its two prices is those two as printed, subtracted, so a reader's own sum agrees to the cent ($27.88 less $23.42 is $4.46; the series, taken before rounding, gives $4.47)
+  if (h.then.da && h.then.rt && h.then.gap) h.then.gap = { ...h.then.gap, v: r2(r2(h.then.da.v) - r2(h.then.rt.v)) };
   return h;
 };
 export const power = (() => {
@@ -80,11 +83,16 @@ export const power = (() => {
   const close: { title: string; plant?: boolean; days?: string[]; monthly?: boolean; rows: { name: string; cells: (Cell | undefined)[] }[] }[] = [
     // pass 8: each hub's last day with on-peak hours (a holiday has none: 25 December had no on-peak price), so the three columns may be of different days, each printed
     { title: `Day-ahead, ${when(dOn, "D", built)}`, rows: [["On-peak hours", "-da-peak"], ["Off-peak hours", "-da-offpeak"], ["On-peak less off-peak", "-da-peak-less-off"]].map(([name, k]) => ({ name, cells: some(k, () => dOn) })) },
-    { plant: true, title: `Heat rate: the day-ahead price of ${when(day, "D", built)} over Henry Hub\u2019s gas of ${when(lead.gas.r.t, "D", built)}`, rows: [{ name: "Million Btu a megawatt-hour", cells: some("-heat", () => day) }] },
+    { plant: true, title: `Heat rate, indicative: the day-ahead price of ${when(day,"D", built)} over Henry Hub\u2019s gas of ${when(lead.gas.r.t, "D", built)}`, rows: [{ name: "Million Btu a megawatt-hour", cells: some("-heat", () => day) }] },
     { title: `Real time, ${when(rOn, "D", built)}`, rows: [["On-peak hours", "-rt-peak"], ["Off-peak hours", "-rt-offpeak"], ["On-peak less off-peak", "-rt-peak-less-off"]].map(([name, k]) => ({ name, cells: some(k, () => rOn) })) },
     { plant: true, title: "Coal plant margin", days: coal.map((r) => r.t), monthly: true, rows: [{ name: "A month\u2019s average", cells: coal.map((r) => ({ r, v: r.v, t: r.t }) as Cell | undefined) }] },
   ];
-  const apart = [...new Set(R.filter((r) => r.g === "hubspread").map((r) => r.id.replace(/-(da|rt)$/, "")))].map((k) => { const da = id(`${k}-da`), rt = id(`${k}-rt`); return { name: (da ?? rt)!.l, da: cell(da, day), rt: rt && cell(rt, rt.t) }; });
+  // pass 10: differences as printed. On-peak less off-peak is the two rows above it, subtracted; a hub over another is the two hubs' prices of that day as printed, subtracted, wherever the page
+  // holds both and the result is within a cent of the series (if it is not, the pair was read wrongly and the series' own figure stays)
+  for (const g of close) if (!g.plant && g.rows.length === 3) g.rows[2].cells = g.rows[2].cells.map((c, i) => { const a = g.rows[0].cells[i], b = g.rows[1].cells[i]; return c && a && b ? { ...c, v: r2(r2(a.v) - r2(b.v)) } : c; });
+  const keys = [...hubs.flatMap((g) => g.hubs), wide].map((x) => x.key), two = (k: string) => { for (const a of keys) for (const b of keys) if (k === `${a}-${b}`) return [a, b] as const; return null; };
+  const printed = (c: Cell | undefined, k: string, s: string) => { const p = two(k); if (!c || !p) return c; const a = onDay(id(`${p[0]}-${s}`), c.t), b = onDay(id(`${p[1]}-${s}`), c.t); if (a === undefined || b === undefined) return c; const v = r2(r2(a) - r2(b)); return Math.abs(v - c.v) < 0.011 ? { ...c, v } : c; };
+  const apart = [...new Set(R.filter((r) => r.g === "hubspread").map((r) => r.id.replace(/-(da|rt)$/, "")))].map((k) => { const da = id(`${k}-da`), rt = id(`${k}-rt`); return { name: (da ?? rt)!.l, da: printed(cell(da, day), k, "da"), rt: rt && printed(cell(rt, rt.t), k, "rt") }; });
   const SYS: [string, (r: Row) => boolean][] = [["With its interties", (r) => r.a === "CAISO expanded system"], ["Inside, on top", (r) => r.a === "CAISO system"], ["ERCOT", (r) => r.id.startsWith("ercot")], ["SPP", (r) => r.a === "SPP system"], ["SPP West", (r) => r.a === "SPP West"]];
   const kinds = [...new Set(of("as").map((r) => r.l.replace(GRID, "")))], order = ["Regulation up", "Regulation down", "Responsive reserve", "Spinning reserve", "Non-spinning reserve", "Supplemental reserve"], rank = (k: string) => (order.indexOf(k) + 1 || 99);
   const pack = (from: number, to: number) => { const s = SYS.slice(from, to); return { systems: s.map(([name, ok]) => ({ name, t: R.find((r) => r.g === "as" && ok(r))! })), rows: kinds.sort((a, b) => rank(a) - rank(b) || (a < b ? -1 : 1)).map((k) => ({ name: k, cells: s.map(([, ok]) => R.find((r) => r.g === "as" && ok(r) && r.l.replace(GRID, "") === k)) })).filter((x) => x.cells.some(Boolean)) }; }, reserves = [pack(0, 2), pack(2, 5)];
@@ -95,8 +103,10 @@ export const power = (() => {
   // pass 7: the headline ranks three grids, so the chart draws three: the dearest place, the cheapest, and the dearest place of each grid neither of them stands in, dashed
   const gridOf = (x: (typeof on)[number]) => x.r.id.split("-")[0], ends = [on[0], on[on.length - 1]], rest = on.filter((x) => !ends.some((e) => gridOf(e) === gridOf(x))), others = [...new Set(rest.map(gridOf))].map((g) => rest.find((x) => gridOf(x) === g)!);
   // pass 8: three lines on one chart could not be told apart, so each grid has a small chart of its own on one scale, the other two faint behind it
-  const three = [on[0], ...others, on[on.length - 1]].filter((x, i, a) => a.indexOf(x) === i).sort((a, b) => b.v - a.v), mk = (x: (typeof on)[number], fill: string) => { const l = lineOf(x.r, x.name.replace(/^the /, "The "), fill); return { ...l, pts: l.pts.filter((p) => p[0] <= dayOf(day)) }; };
-  const trio = three.map((x) => ({ name: x.name.replace(/^the /, "The ").replace(/^(n|s)/, (c) => c.toUpperCase()), v: x.v, r: x.r, lines: [mk(x, INK), ...three.filter((y) => y !== x).map((y) => mk(y, "#D3CDBF"))] }));
+  // pass 10: the daily lines tangled in small frames, so each is drawn as the mean of the seven days to each day (the same figure as the table's "Past 7 days": checked against the file by runs/c1001/mean7.py)
+  const mean7 = (pts: [number, number][]) => pts.map(([d], i) => { let s = 0, n = 0; for (let j = i; j >= 0 && pts[j][0] > d - 7; j -= 1) { s += pts[j][1]; n += 1; } return [d, s / n] as [number, number]; }).slice(6);
+  const three = [on[0], ...others, on[on.length - 1]].filter((x, i, a) => a.indexOf(x) === i).sort((a, b) => b.v - a.v), mk = (x: (typeof on)[number], fill: string) => { const l = lineOf(x.r, x.name.replace(/^the /, "The "), fill); return { ...l, pts: mean7(l.pts.filter((p) => p[0] <= dayOf(day))) }; };
+  const trio = three.map((x) => { const lines = [mk(x, INK), ...three.filter((y) => y !== x).map((y) => mk(y, "#B9B2A3"))]; return { name: x.name.replace(/^the /, "The ").replace(/^(n|s)/, (c) => c.toUpperCase()), v: lines[0].pts[lines[0].pts.length - 1][1], r: x.r, lines }; });
   return { newest: usual(hubs.flatMap((g) => g.hubs.map((x) => x.da))), zoneNewest: usual(zones.map((x) => x.da)), trio, wide, hubs, zones, near, close: close.filter((g) => !g.plant), plant: close.filter((g) => g.plant), others, apart, reserves, nodes: more.filter((r) => /nodes/.test(r.id)), adder: by["ercot-system-rtrdpa"], peaks: peaksOf(by["ercot-system-cp4-load-mw"], by["ercot-hb-hubavg-cp4-rt"]), lines: [[on[0], INK, false] as const, [on[on.length - 1], BLUE, false] as const, ...others.map((x) => [x, BLUE, true] as const)].map(([x, fill, dash]) => { const l = lineOf(x.r, x.name.replace(/^the /, "").replace(/^(North|South|West|East)ern /i, (w) => `${w[0].toUpperCase()}. `).replace("Central ", "C. "), fill, dash); return { ...l, pts: l.pts.filter((p) => p[0] <= dayOf(day)) }; }), t: day, dear: on[0], cheap: on[on.length - 1], ratio: times(on[0].v / on[on.length - 1].v) };
 })();
 

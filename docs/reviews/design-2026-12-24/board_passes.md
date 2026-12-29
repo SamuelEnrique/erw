@@ -254,3 +254,44 @@ Trials: 0 faults (see 0, check 0, lint 0, types 0), on the first look.
 Not mended, for pass 10 or after: holes under "What refining adds" and "What refiners paid for crude"; the hub's name far from its price in the wide table; one table mould for twenty tables, and every section opening in one mould; the small lines of neighbouring rows near alike; "How much more gas costs abroad" and the world section's "Natural gas" both name Europe and Japan (one gives gaps, the other prices); pump figures without a dollar sign under "Dollars a gallon"; a tie left out of "Highest" (Louisiana's 13.5 cents with Missouri's); the masthead's nine links in three rows on the phone (the head is the front page's own); the state map wider than the phone's margins; the search list's "19 Oct old" and a cut option in the phone's list of state prices.
 
 For the review page, not for a pass (the warehouse, not the page): Treasury yields and EIA's spot prices stop at 22 December; world prices at September; state gas at July; heating at 19 October; Texas's peaks are of 2025; a day-ahead lead of Christmas Day, because that is the newest day every hub holds.
+
+## Pass 10
+
+Session 43710, 29 December. The board's last pass. Before: `stills/board_p9_1440.jpg`, `stills/board_p9_390.jpg`. After: `stills/board_p10_1440.jpg`, `stills/board_p10_390.jpg`.
+
+Three fresh readers read pass 9.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | The freshest power prices (28 December) stand in the fine print while the table leads with 25 December | Yes, once its first three faults are fixed |
+| Trader | The same, and that the day leading is Christmas Day | Would send it on as a dated, sourced reference and open it weekly; would not keep it open on a desk |
+| Designer | Columns of near-identical small lines; one mould for five sections | (not asked) |
+
+The editor and the trader both checked the sums and found them to agree but for the cent in the differences. Both asked for each hub's newest day in the table, which is what pass 8 did and what its readers asked to be undone: that is left for Samuel's ruling (the review page's ruling 5) and not changed again.
+
+Mended, in the readers' order:
+
+1. **The holiday is named.** The power story reads "Day-ahead for 25 December, Christmas Day". The three later prices stay in the line under the table.
+2. **"same day" where a price only repeated.** A grid whose last day run is the newest day no longer prints its day-ahead price twice in grey: the second cell says "same day", and the sentence that explained the grey is gone. The phone's trial reads the pair from the price that is printed.
+3. **The count of old prices is at the top.** The line under the title reads "1,114 prices, spreads and volumes, read on 28 December; 238 are old for their kind and say so."
+4. **Differences are the printed prices, subtracted.** Day-ahead less real time ($27.88, $23.42, now $4.46), on-peak less off-peak, one hub over another (where the page holds both hubs' prices of that day, and only if the result is within a cent of the series) and the margin after carbon ($26.03 less $12.21 is $13.82). The history a difference opens is the series, taken before rounding, and can stand a cent from it; the line under the hub table says so. This reverses pass 9's choice: two passes of readers who checked the sums named the cent.
+5. **The small power charts draw the mean of the seven days to each day**, where daily lines tangled in small frames. Each chart's figure is its last mean ($48.20, $18.01, $8.06), the same as the table's "Past 7 days" and the story's second sentence (checked against the file: `runs/c1001/mean7.py`, five hubs, each equal to four decimals). The faint lines are a shade darker.
+6. **The heat rate is headed "indicative"**: a holiday's power over gas of three days before.
+7. **The phone keeps "day-ahead less real time"**, headed "Less": its hub table has five columns of figures at 12.5 px and fits 390.
+8. **The phone's history gives its source whole**; the panel may take 66% of the window and scrolls inside.
+9. **Pump prices carry their dollar sign**, and a chart's axis keeps its cents on every tick or on none ("$3.50" above "$3.00").
+10. **Small things.** The dashed key of "The country" and "Japan" is longer on the desk, so it reads as a line and not as two hyphens. The phone's list of state prices is drawn (no browser arrow). "old" in the find list is a boxed tag beside the date.
+
+Trials: 0 faults (see 0, check 0, lint 0, types 0). The first look had one (the longer dashed key pushed "The country" 3 px off the phone: the key is longer on the desk only), and the pictures showed two lost spaces ("Christmas Day:$44.93", "price of25 December"), mended before the last look.
+
+Changed outside the page's own files: `docs/state/c1001/tools/board_trials.mjs` (the phone's same-day trial reads the newest day's price where the cell says "same day").
+
+Not mended; the board has its ten passes:
+
+- Each hub's newest day in the table, or one day a table (ruling 5). Real time for California and the Plains is of 25 December though two differences of 27 December are held (ruling 7: the day-ahead rows of two hubs stop at 25 December).
+- A dotted line under every price on the phone and none on the desk (ruling 6): the editor asked for it at both widths, the designer for none.
+- The age in days beside the kicker (the editor asked that the kicker not change).
+- Old blocks at full weight: "Texas at its peaks, 2025", the world's September, home gas of July, heating of 19 October. They are dated and marked old; none is folded away.
+- "Average of three $102.30" beside Brent $116.80, Dubai $93.30 and WTI $96.90, whose mean is $102.33: the figure is the publisher's own.
+- Holes under "The week's moves", "What refining adds" and "Texas at its peaks"; the one-row table of the country's electricity price; one mould for five sections and twenty tables; small lines near alike in a column.
+- The masthead's nine links in three rows on the phone (the head is the front page's); Brent's and WTI's end dots touching on the phone.
