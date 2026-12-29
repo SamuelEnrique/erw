@@ -18,6 +18,7 @@ import { GUIDE, addGuide, inOrder } from "@/lib/problemkit";
 import { uriAfterShedWords, uriOrderWords } from "@/lib/uristorm";   // chain 1010, TEA-04
 import { august2020Words } from "@/lib/caisoaugust";
 import { dayCount, latestCommonDays, latestDays, latestRun } from "@/lib/problemdays";   // chain 1010, TEA-01
+import { readPageFile } from "@/lib/pagefile";   // chain 1010, TEA-24
 // session 8901 (chain 507, part C): the four sets of the whole country, each in its own module, every figure a pf| key into
 // a committed page file (lib/pagefile.ts); registered after the five below (SETS, problemSet, and the guide)
 import * as TRADE from "@/lib/problemsets/who-trades-with-whom";
@@ -615,6 +616,21 @@ async function setE(): Promise<Built> {
     why: "ERCOT is almost an island: its grid is an interconnection of its own, joined to its neighbors only through a few direct-current ties (each neighbor here may be several of them), so it cannot lean on them much in an emergency.",
   };
   const top = topExporter(net, H)!;
+  // chain 1010 (TEA-24): when the largest net exporter is Salt River Project, the reader is told what stands behind it.
+  // The plant and its capacity are read from the area's page file (site/data/regions/authority/srp.json, the largest
+  // plants EIA places in the balancing authority). Its owners are EIA's: Salt River Project holds 17.49 percent of each
+  // of the three units (Form EIA-860, data year 2025, the owners' schedule), so most of the output belongs to others.
+  // "About the output" is said only while the net export is within a quarter of the plant's capacity
+  const paloVerde = (() => {
+    try {
+      const f = readPageFile("regions/authority/srp.json") as { owns?: { largest_plants?: { plant_id: string; name: string; mw: number; technology_group: string }[] } };
+      return f.owns?.largest_plants?.find((p) => p.plant_id === "6008" && p.technology_group === "nuclear") ?? null;
+    } catch { return null; }
+  })();
+  const srpWords = top.id !== "SRP" || !paloVerde ? ""
+    : Math.abs(top.mw / paloVerde.mw - 1) <= 0.25
+      ? ` Its exports are about the output of the ${paloVerde.name} nuclear plant, which stands in its area and belongs mostly to other utilities.`
+      : ` The ${paloVerde.name} nuclear plant stands in its area and belongs mostly to other utilities.`;
   const ex = netExports(net, H);
   const second = [...ex].filter(([id]) => id !== top.id).sort((a, b) => b[1] - a[1])[0];
   const topV: V = { v: top.mw, k: `net|topexport|${H}`, u: "MW" };
@@ -626,7 +642,7 @@ async function setE(): Promise<Built> {
     steps: [["For each balancing authority, add the flows on all its ties in that hour, exports positive and imports negative."],
       ["The largest sum: ", `${name(top.id)} (${top.id}), `, topV, `; the next, ${name(second[0])} (${second[0]}), about ${Math.round(second[1]).toLocaleString("en-US")} MW.`],
       ["The sum covers the ties between balancing authorities in the snapshot; EIA's regions and its country totals are left out, since they repeat the same flows."]],
-    why: "A net exporter has more generation than load in that hour, often cheap hydro, wind or solar, and its ties carry the surplus to where it is worth more.",
+    why: "A net exporter has more generation than load in that hour, often cheap hydro, wind or solar, and its ties carry the surplus to where it is worth more." + srpWords,
   };
   // the money: the seller's tab (lib/merchant.ts on data/merchant_snapshot.json), at its defaults
   const M = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "merchant_snapshot.json"), "utf8")) as MerchantSnapshot;
