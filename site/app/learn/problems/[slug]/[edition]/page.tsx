@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { Brand } from "@/components/Brand";
 import { SiteLink as Link } from "@/components/SiteLink";  // session 67: every link passes the release gate
 import { Section } from "@/components/Section";
-import { edition, editionHolds, editions, longDate, teacherPath } from "@/lib/problemEditions";
+import { edition, editionHolds, editionPath, editions, longDate, replacedOn, teacherPath } from "@/lib/problemEditions";
 import { SETS } from "@/lib/problems";
 
 // Session 293 (Samuel's ruling 8a of 14 October 2026): a dated edition of a problem set, the students' copy. The
@@ -31,6 +31,12 @@ export default async function EditionPage({ params }: { params: Promise<{ slug: 
       <p className="mb-1 text-xs text-muted"><Link href="/learn/problems">Problem sets</Link> / <Link href={`/learn/problems/${slug}`}>{set.title}</Link> / the edition of {d}</p>
       <h1 className="mb-1 text-3xl">{set.title}</h1>
       <p className="mb-3 max-w-3xl text-base">The edition of {longDate(d)}: the questions as the warehouse&apos;s tables stood that day. Its numbers do not move, so a class answers what its teacher prepared.</p>
+      {replacedOn(d) ? (
+        <p className="mb-3 max-w-3xl border border-rule bg-paper p-3 text-sm" data-replaced={replacedOn(d)}>
+          <strong>Replaced on {longDate(replacedOn(d)!)}.</strong> A newer edition carries the corrections made since this one was built{editionHolds(slug, editions()[0]) ? <>:{" "}
+          <Link href={editionPath(slug, editions()[0])}>the edition of {longDate(editions()[0])}</Link></> : null}. This one is kept as it was built, so a class that used it still finds its numbers.
+        </p>
+      ) : null}
       <div className="mb-6 max-w-3xl border border-rule bg-paper p-4 text-sm">
         <p className="max-w-3xl"><strong>For teachers.</strong> {set.teacher}</p>
         <p className="mt-1 max-w-3xl">The answers and worked solutions are in <Link href={teacherPath(slug, d)}>the teacher&apos;s copy</Link>. <Link href={`/learn/problems/${slug}`}>The live set</Link> asks the same questions of the newest data.</p>

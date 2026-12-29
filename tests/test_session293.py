@@ -81,7 +81,12 @@ class TheEdition(unittest.TestCase):
         with open(os.path.join(SITE, "public", *q["csv"].strip("/").split("/")), encoding="utf-8") as f:
             rows = list(csv.DictReader(io.StringIO("\n".join(ln for ln in f.read().splitlines() if not ln.startswith("#")))))
         peaks = [p["v"] for p in q["answer"] if isinstance(p, dict)][:2]
-        for ent, peak in zip(("eia930:ERCO", "eia930:CISO"), peaks):
+        # chain 1010 (TEA-18): the two grids are read from the question's own keys. Set A has asked ERCOT beside SPP since
+        # before this chain; the editions to 21 November froze ERCOT beside CAISO, the edition of 29 December SPP
+        ents = [p["k"].split("|")[-1] for p in q["answer"] if isinstance(p, dict)][:2]
+        self.assertEqual(ents[0], "eia930:ERCO")
+        self.assertIn(ents[1], ("eia930:CISO", "eia930:SWPP"))
+        for ent, peak in zip(ents, peaks):
             vals = [float(r["value"]) for r in rows if r["entity"] == ent]
             self.assertEqual(len(vals), 24)
             self.assertEqual(max(vals), peak)

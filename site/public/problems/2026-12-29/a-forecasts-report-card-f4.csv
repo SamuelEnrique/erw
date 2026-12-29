@@ -1,0 +1,7 @@
+# ERW problem sets, the edition of 2026-12-29: "A forecast's report card: the ERW forecast against the operator's and two simple rules", question 5 (f4): the rows it needs.
+# Read from the ERW live set (Supabase table series) on 2026-12-29T11:39:20Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
+# Question: On Texas's ten highest-demand days of the backtest, what was the ERW forecast's mean absolute percent error, what was the operator's, and how many percentage points apart are they? Compare the ERW forecast's with its error over every hour.
+source,entity,variable,ts_utc,value,unit,event,note
+site/data/predict/scores.json,,pf|predict/scores.json|rows/10002/7,,4.039,%,,page file
+site/data/predict/scores.json,,pf|predict/scores.json|rows/10003/7,,1.189,%,,page file
+site/data/predict/scores.json,,pf|predict/scores.json|rows/9306/7,,5.49,%,,page file

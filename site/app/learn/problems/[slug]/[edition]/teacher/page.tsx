@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { Brand } from "@/components/Brand";
 import { SiteLink as Link } from "@/components/SiteLink";  // session 67: every link passes the release gate
 import { Section } from "@/components/Section";
-import { edition, editionHolds, editionPath, editions, longDate } from "@/lib/problemEditions";
+import { edition, editionHolds, editionPath, editions, longDate, replacedOn, teacherPath } from "@/lib/problemEditions";
 import { SETS } from "@/lib/problems";
 import { FrozenParts } from "../../../Frozen";
 import { PrintButton } from "../../../PrintButton";
@@ -32,6 +32,12 @@ export default async function TeacherCopy({ params }: { params: Promise<{ slug: 
       <p className="mb-1 text-xs text-muted print:hidden"><Link href="/learn/problems">Problem sets</Link> / <Link href={editionPath(slug, d)}>{set.title}, the edition of {d}</Link> / the teacher&apos;s copy</p>
       <h1 className="mb-1 text-3xl">{set.title}: the teacher&apos;s copy</h1>
       <p className="mb-3 max-w-3xl text-base">The edition of {longDate(d)}, with every answer. The students&apos; copy, without them: <Link href={editionPath(slug, d)}>{editionPath(slug, d)}</Link>.</p>
+      {replacedOn(d) ? (
+        <p className="mb-3 max-w-3xl border border-rule bg-paper p-3 text-sm" data-replaced={replacedOn(d)}>
+          <strong>Replaced on {longDate(replacedOn(d)!)}.</strong> A newer edition carries the corrections made since this one was built{editionHolds(slug, editions()[0]) ? <>:{" "}
+          <Link href={teacherPath(slug, editions()[0])}>the teacher&apos;s copy of {longDate(editions()[0])}</Link></> : null}. This one is kept as it was built, so a class that used it still finds its numbers.
+        </p>
+      ) : null}
       <div className="mb-6 flex flex-wrap items-center gap-3"><PrintButton label="Print the teacher's copy" /></div>
       <div className="mb-6 max-w-3xl border border-rule bg-paper p-4 text-sm">
         <p className="max-w-3xl"><strong>For teachers.</strong> {set.teacher}</p>

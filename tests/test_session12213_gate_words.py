@@ -57,7 +57,10 @@ def node():
 
 
 def run_js(code):
-    r = subprocess.run([node(), "--no-warnings", "--import", "./scripts/alias-register.mjs", "--input-type=module", "-e", code],
+    # chain 1010 (TEA-18): the script goes to node on its standard input, not as an argument. The list of every file of
+    # site/public/problems grew by the 65 of the edition of 29 December 2026 and the argument passed Windows's limit for a
+    # command line (WinError 206); what is run is the same
+    r = subprocess.run([node(), "--no-warnings", "--import", "./scripts/alias-register.mjs", "--input-type=module"], input=code,
                        cwd=SITE, capture_output=True, text=True, timeout=120)
     if r.returncode != 0:
         raise AssertionError(r.stderr[-3000:])

@@ -1,0 +1,8 @@
+# ERW problem sets, the edition of 2026-12-29: "Where energy goes: industry, by fuel and by state", question 1 (i1): the rows it needs.
+# Read from the ERW live set (Supabase table series) on 2026-12-29T11:39:20Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
+# Question: In September 2026, the newest month of the file, how much energy did the industrial sector consume in all, how much was end use, and how far apart are they? Compare with the sector's share of electrical system losses, and with the electricity delivered to the sector in the same month.
+source,entity,variable,ts_utc,value,unit,event,note
+site/data/industry.json,,pf|industry.json|monthly/by_source/total/644,,2665.341,TBtu,,page file
+site/data/industry.json,,pf|industry.json|monthly/by_source/end_use_total/644,,2245.743,TBtu,,page file
+site/data/industry.json,,pf|industry.json|monthly/by_source/electrical_system_losses/644,,419.598,TBtu,,page file
+site/data/industry.json,,pf|industry.json|monthly/by_source/electricity_retail_sales/644,,309.482,TBtu,,page file

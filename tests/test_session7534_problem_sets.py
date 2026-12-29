@@ -45,7 +45,18 @@ class TheReplication(unittest.TestCase):
         n_ed = len(json.loads(src("site", "data", "problem_editions", "index.json"))["editions"])
         figures, passed, named, differ = (int(x) for x in m.groups())
         self.assertEqual(differ, 0, r.stdout)
-        self.assertEqual(named, 3 * n_ed, r.stdout)
+        # chain 1010 (TEA-18): the edition of 29 December 2026 was built in the hour of the kept reads, so its three
+        # network figures are worked out again from the kept network hour and pass; an edition of any other hour
+        # still has its three named
+        kept_hour = json.loads(src("replication", "problem_sets", "page_figures.json"))["sets"]["networks-and-money"]["questions"]
+        kept_hour = next(p["k"] for q in kept_hour if q["id"] == "e2" for p in q["figures"] if p["where"] == "answer").split("|")[-1]
+        other = 0
+        for d in json.loads(src("site", "data", "problem_editions", "index.json"))["editions"]:
+            e = next(s for s in json.loads(src("site", "data", "problem_editions", d + ".json"))["sets"] if s["slug"] == "networks-and-money")
+            hour = next(p["k"] for q in e["questions"] if q["id"] == "e2" for p in q["answer"] if isinstance(p, dict)).split("|")[-1]
+            other += hour != kept_hour
+        self.assertEqual(other, n_ed - 1)
+        self.assertEqual(named, 3 * other, r.stdout)
         self.assertEqual(passed + named, figures)
         self.assertGreaterEqual(passed, 89)
 

@@ -1,0 +1,27 @@
+# ERW problem sets, the edition of 2026-12-29: "Storage and taxes", question 3 (d4): the rows it needs.
+# Read from the ERW live set (Supabase table series) on 2026-12-29T11:39:20Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
+# Question: A well produces 1,000 barrels of oil in 2026-11, valued at that month's WTI Cushing mean. What state production tax does it owe in Texas, in Louisiana (a well completed before July 2025, no transport deducted) and in New Mexico (no royalty, trucking or district ad valorem)?
+source,entity,variable,ts_utc,value,unit,event,note
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-02T00:00:00+00:00,100.06,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-03T00:00:00+00:00,99.64,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-04T00:00:00+00:00,91.73,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-05T00:00:00+00:00,94.05,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-06T00:00:00+00:00,94.37,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-09T00:00:00+00:00,90.4,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-10T00:00:00+00:00,89.62,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-11T00:00:00+00:00,89.62,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-12T00:00:00+00:00,92.3,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-13T00:00:00+00:00,91.96,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-16T00:00:00+00:00,89.24,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-17T00:00:00+00:00,89.53,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-18T00:00:00+00:00,86.81,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-19T00:00:00+00:00,86.78,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-20T00:00:00+00:00,87.59,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-23T00:00:00+00:00,81.42,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-24T00:00:00+00:00,82.24,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-25T00:00:00+00:00,84.02,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-27T00:00:00+00:00,83.44,USD/bbl,,
+eia_fuel_spot_prices,eia:wti_cushing,spot_price,2026-11-30T00:00:00+00:00,82.77,USD/bbl,,
+site/data/severance_rules.json,,sev|TX|oil|1000|2026-11|base,,4111.457,USD,,computed
+site/data/severance_rules.json,,sev|LA|oil|1000|2026-11|base,,11172.4375,USD,,computed
+site/data/severance_rules.json,,sev|NM|oil|1000|2026-11|base,,6381.6963,USD,,computed

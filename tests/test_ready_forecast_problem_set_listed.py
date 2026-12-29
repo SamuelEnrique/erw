@@ -44,8 +44,9 @@ class TheReportCardIsListed(unittest.TestCase):
         self.assertIn("(Problem sets): Eleven sets of questions for a class:", src("package", "llms.txt"))
 
     def test_no_edition_holds_it_yet(self):
-        d = os.path.join(ROOT, "site", "data", "problem_editions")
-        for name in os.listdir(d):
+        # chain 1010 (TEA-18): "yet" ended on 29 December 2026, when one new edition was built from every listed set.
+        # The three editions built before the set was listed still do not hold it
+        for name in ("2026-10-15.json", "2026-11-20.json", "2026-11-21.json"):
             self.assertNotIn("a-forecasts-report-card", src("site", "data", "problem_editions", name), name)
         self.assertIsNone(re.search(r"a-forecasts-report-card", src("site", "lib", "release.ts")))
 

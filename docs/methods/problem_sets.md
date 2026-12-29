@@ -220,6 +220,14 @@ none, so its figures name no table.
   Since the editions of 20 and 21 November 2026 (`site/data/problem_editions/2026-11-20.json` and `2026-11-21.json`,
   built by the data machine) the sets of the whole country are in the dated editions too, and each set's page links the
   newest (the problems audit of 26 November 2026, finding 5).
+- **A replaced edition stays (chain 1010, 29 December 2026).** The edition of 29 December 2026 was built after that
+  chain's corrections to the sets, from every set listed (eleven, the forecast's report card among them), and is the
+  newest. An older edition is marked with the day it was replaced, the day of the next edition (`replaced` in
+  `site/data/problem_editions/index.json`, written by the builder): 15 October by 20 November, 20 November by
+  21 November, 21 November by 29 December 2026. A replaced edition stays listed, its pages and files are not changed,
+  and its students' and teacher's copies say "Replaced on" that day with a link to the newest. The replication
+  compares each edition with the seller's snapshot of its own day (`merchant_snapshot_2026-10-04.json` and
+  `merchant_snapshot_2026-11-30.json` beside it): 797 figures in the four editions, 788 pass, 9 named, 0 differ.
 - The industry page (`/industry`) is another branch's work and not on main; the set names the file's fields and links the
   method note only.
 

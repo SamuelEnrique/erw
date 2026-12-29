@@ -117,6 +117,12 @@ const dir = path.join(site, "data", "problem_editions");
 fs.mkdirSync(dir, { recursive: true });
 fs.writeFileSync(path.join(dir, `${date}.json`), JSON.stringify(out, null, 1) + "\n");
 const idx = path.join(dir, "index.json");
-const held = fs.existsSync(idx) ? JSON.parse(fs.readFileSync(idx, "utf-8")).editions : [];
-fs.writeFileSync(idx, JSON.stringify({ editions: [...new Set([date, ...held])].sort().reverse() }, null, 1) + "\n");
+const before = fs.existsSync(idx) ? JSON.parse(fs.readFileSync(idx, "utf-8")) : { editions: [] };
+const held = before.editions;
+// chain 1010 (TEA-18): an edition that is no longer the newest is marked with the day it was replaced, the day of
+// the next edition, and stays listed: its pages say so (lib/problemEditions.ts, replacedOn). A mark, once made, stays
+const all = [...new Set([date, ...held])].sort().reverse();
+const replaced = { ...(before.replaced ?? {}) };
+all.forEach((d, i) => { if (i > 0 && !replaced[d]) replaced[d] = all[i - 1]; });
+fs.writeFileSync(idx, JSON.stringify({ editions: all, replaced }, null, 1) + "\n");
 console.log(`the edition of ${date}: ${out.sets.length} sets, ${out.sets.reduce((a, s) => a + s.questions.length, 0)} questions`);

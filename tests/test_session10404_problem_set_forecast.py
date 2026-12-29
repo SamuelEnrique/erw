@@ -39,10 +39,12 @@ class TheSetWaits(unittest.TestCase):
     def test_nothing_freezes_or_opens_it(self):
         self.assertIn("for (const meta of SETS)", src("site", "scripts", "build-problem-edition.mjs"))
         self.assertNotIn(SLUG, src("site", "lib", "release.ts"))
-        editions = os.path.join(SITE, "data", "problem_editions")
-        for name in os.listdir(editions):
-            self.assertNotIn(SLUG, src("site", "data", "problem_editions", name), name)
-        self.assertFalse(any(SLUG in d for d in os.listdir(os.path.join(SITE, "public", "problems"))))
+        # chain 1010 (TEA-18): the edition of 29 December 2026 was built from every listed set, this one among them (the
+        # builder still freezes SETS alone, the line above). The three editions built before the set was listed do not
+        # hold it, and nothing opens it
+        for name in ("2026-10-15", "2026-11-20", "2026-11-21"):
+            self.assertNotIn(SLUG, src("site", "data", "problem_editions", name + ".json"), name)
+            self.assertFalse(any(SLUG in f for f in os.listdir(os.path.join(SITE, "public", "problems", name))), name)
 
     def test_the_value_check_reads_its_page(self):
         self.assertIn(f'"/learn/problems/{SLUG}"', src("site", "scripts", "check-values.mjs"))

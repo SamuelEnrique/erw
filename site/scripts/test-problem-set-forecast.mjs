@@ -78,11 +78,17 @@ check(instructorNote().includes(SLUG) || instructorNote().includes(mod.META.titl
 const index = renderToStaticMarkup(Index());
 check(index.includes(SLUG) && index.includes(attr(mod.META.title).replaceAll("'", "&#x27;")), "the index does not list the set");
 const editionParams = [...editionPage.generateStaticParams(), ...teacherPage.generateStaticParams()];
-check(!editionParams.some((p) => p.slug === SLUG), "an edition address before an edition holds the set");
+// chain 1010 (TEA-18): the edition of 29 December 2026 was built from every listed set, this one among them. The three
+// checks that held while no edition had the set now follow the editions: an address, a file and a link only where
+// an edition holds it, and none of the three editions built before the set was listed does
+const { editions, editionHolds } = await import("../lib/problemEditions.ts");
+const heldBy = editions().filter((d) => editionHolds(SLUG, d));
+check(editionParams.filter((p) => p.slug === SLUG).length === 2 * heldBy.length, "the set's edition addresses are not two for each edition that holds it");
 check(livePage.generateStaticParams().some((p) => p.slug === SLUG), "the set's page is not among the pages built");
 check(/for \(const meta of SETS\)/.test(read("scripts", "build-problem-edition.mjs")), "the edition builder no longer freezes SETS alone");
 check(read("app", "learn", "problems", "[slug]", "data.csv", "route.ts").includes("const meta = SETS.find((s) => s.slug === slug);"), "the data.csv route no longer reads SETS alone");
-for (const f of fs.readdirSync(path.join(site, "data", "problem_editions"))) check(!read("data", "problem_editions", f).includes(SLUG), `the dated edition file ${f} names the waiting set`);
+for (const f of ["2026-10-15.json", "2026-11-20.json", "2026-11-21.json"]) check(!read("data", "problem_editions", f).includes(SLUG), `the dated edition file ${f}, built before the set was listed, names it`);
+check(!read("data", "problem_editions", "index.json").includes(SLUG), "the editions' index names the set");
 check(!read("lib", "release.ts").includes(SLUG), "lib/release.ts names the set: it opens nothing");
 // session 10412: a second waiting set has its own decisions in the list; this set's are the three that name it
 const MINE = PROBLEM_DECISIONS.filter((d) => d.sets.includes(SLUG));
@@ -149,7 +155,7 @@ check(html.includes(`data-decisions="${SLUG}"`) && html.includes('data-decision-
 for (const d of MINE) check(html.includes(`data-decision="${d.key}"`), `the decision ${d.key} not drawn`);
 for (const d of WAITING_DECISIONS.filter((x) => !MINE.includes(x))) check(!html.includes(`data-decision="${d.key}"`), `another waiting set's decision ${d.key} drawn`);
 check(html.includes("data-page-files") && html.includes("site/data/predict/scores.json"), "the page file named");
-check(!html.includes("data-editions"), "a link to an edition, which does not hold it");
+check(html.includes("data-editions") === (editions().length > 0 && editionHolds(SLUG, editions()[0])), "a link to the newest edition exactly when it holds the set");
 check(html.includes("data-example") && html.includes("Worked solution") && html.includes("Why it matters"), "the worked example, the solutions and why it matters");
 check((html.match(/data-can/g) ?? []).length === 1 && html.includes(attr(mod.GUIDE_ENTRY.can).replaceAll("'", "&#x27;")), "the line of what a student can do, once");
 check(html.includes('href="/forecast"') || html.includes("/forecast"), "the page the set is of is linked");

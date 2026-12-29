@@ -657,6 +657,7 @@ def compare_edition(o_template, detail):
     bills = bill_totals()
     for date in json.load(open(os.path.join(EDITIONS, "index.json"), encoding="utf-8"))["editions"]:
         e = json.load(open(os.path.join(EDITIONS, f"{date}.json"), encoding="utf-8"))
+        template = o_template(date) if callable(o_template) else o_template   # chain 1010 (TEA-18): the snapshot of the edition's day
         for s in e["sets"]:
             for q in s["questions"]:
                 rows = edition_rows(date, s["slug"], q["id"])
@@ -668,8 +669,8 @@ def compare_edition(o_template, detail):
                         seen.add(f["k"])
                         k = f["k"]
                         ours = edition_value(k, rows, None, rules, None, bills)
-                        if ours is None and k in o_template.fig:
-                            ours = o_template.fig[k]     # a seller's-model figure: the committed snapshot, as part 1
+                        if ours is None and k in template.fig:
+                            ours = template.fig[k]     # a seller's-model figure: the committed snapshot, as part 1
                         ok = ours is not None and abs(ours - f["v"]) <= tol(f["v"]) + 1e-9
                         why = NAMED.get(f"edition:{k.split('|')[0]}")
                         tag = "pass" if ok else ("named" if why else "FAIL")
@@ -708,7 +709,12 @@ def main(argv):
     # again (session 11808, 30 November 2026)
     oe = Out()
     set_e(reads["network"], oe, os.path.join(HERE, "merchant_snapshot_2026-10-04.json"))
-    p2, f2, n2, l2, x2 = compare_edition(oe, a.detail)
+    # chain 1010 (TEA-18): the edition of 29 December 2026 was built on the page's snapshot of 30 November 2026, kept
+    # here with it as the first was; an edition is compared with the snapshot of its own day. That edition was built
+    # in the hour of the kept reads, so its three network figures are worked out again from the kept network hour
+    oe2 = Out()
+    set_e(reads["network"], oe2, os.path.join(HERE, "merchant_snapshot_2026-11-30.json"))
+    p2, f2, n2, l2, x2 = compare_edition(lambda date: oe2 if date >= "2026-11-30" else oe, a.detail)
     print(f"Problem sets, live (read {reads['now']}): {p1 + f1 + n1} checks (figures by check key, and answers in words): {p1} pass, {n1} named, {f1} differ")
     print(f"Problem sets, the dated edition: {p2 + f2 + n2} figures: {p2} pass, {n2} named, {f2} differ")
     for line in x1 + x2:

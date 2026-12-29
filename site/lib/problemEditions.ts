@@ -17,6 +17,14 @@ const DIR = () => path.join(process.cwd(), "data", "problem_editions");
 export function editions(): string[] {
   return (JSON.parse(fs.readFileSync(path.join(DIR(), "index.json"), "utf-8")) as { editions: string[] }).editions;
 }
+/** Chain 1010 (TEA-18): the day an edition was replaced by a newer one (the day of the next edition), or null for the
+ *  newest. The marks are in index.json beside the list (scripts/build-problem-edition.mjs writes them); a replaced
+ *  edition stays listed and its pages stay, each saying so. */
+export function replacedOn(date: string): string | null {
+  const marks = (JSON.parse(fs.readFileSync(path.join(DIR(), "index.json"), "utf-8")) as { replaced?: Record<string, string> }).replaced ?? {};
+  const d = marks[date];
+  return typeof d === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : null;
+}
 /** Session 30083: a figure of a held grid's own market (isone:, miso:, nyiso:, pjm:) that an edition froze before the hold is
  *  drawn as the words, never the number; the file keeps what was built. EIA's figures of those grids (eia930:) are public and stay. */
 const HELD_FIGURE = /\|(?:isone|miso|nyiso|pjm):/i;
