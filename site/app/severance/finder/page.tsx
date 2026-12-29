@@ -183,7 +183,9 @@ export default async function Finder({ searchParams }: { searchParams: Promise<R
           <p><strong>The tests</strong>, each the lease tool&apos;s, with the rules and citations of the rules file:</p>
           <ul className="list-disc pl-6">
             <li><strong>Low-producing oil lease:</strong> the lease&apos;s oil averages under 15 barrels per well per day over the months of the 90 days ending with the month,
-              divided by the wells listed and not shut in. The credit is set by the Comptroller&apos;s certified price for the month: every certified price held for
+              divided by the wells listed and not shut in. That is the test of the table shown here. Since 29 December 2026 the lease tool, and this
+              finder when its table is next built, take the three months before the month, as the Comptroller does (each flag&apos;s own line says which
+              months it was tested on). The credit is set by the Comptroller&apos;s certified price for the month: every certified price held for
               this window is over $30 (2005 dollars), so no credit, and months with no certified price in the rules file get none either.</li>
             <li><strong>Low-producing gas well:</strong> a gas well averaging 90 Mcf a day or less over the three months before (the months with a filed report); the
               certified price sets the credit (100 percent for every month the rules file holds in this window; none where it holds no price).</li>

@@ -110,7 +110,10 @@ const ow = words(oil);
 const oilPast = words(lease(file([1, 2, 3].map((k) => ({ state: "TX", well_id: `OIL-${k}`, month: "2026-12", oil_bbl: 8 * days("2026-12"), oil_price: 83.9, well_type: "oil" })))));
 ok(ow.includes("certified price for 2026-08: $53.55 (2005 dollars), a 0 percent credit") && (ow.match(/certified price for 2026-10: \$50\.29 \(2005 dollars\), a 0 percent credit/g) ?? []).length === 3
   && (oilPast.match(/no certified price for 2026-12 is held in the rules file \(its latest is 2026-11\)/g) ?? []).length === 3, "row 2: the oil lease's flags say the same of a month past the file");
-ok(ow.includes("$9,580.59") && ow.includes("the lease averages 8 bbl per well per day over 2026-08, 2026-09, 2026-10 (3 wells), under 15"), "case 2: three months' base tax $9,580.59; the lease is under 15 barrels a well a day");
+// chain 1010, TAX-14 (29 December 2026): the test is on the three months before the month, over well days; this file holds
+// three months, so each is tested on itself and says so. The line held "over 2026-08, 2026-09, 2026-10 (3 wells), under 15",
+// the month and the two before it. October: 3 wells x 248 bbl = 744 bbl over 93 well days, 8 a day
+ok(ow.includes("$9,580.59") && ow.includes("the lease averages 8 bbl per well per day over 2026-10 (3 wells; 744 bbl over 93 well days) (the file does not hold oil in each of the three months before, so this month is the one tested), under 15"), "case 2: three months' base tax $9,580.59; the lease is under 15 barrels a well a day");
 ok(/data-fees-held="1"/.test(oil) && ow.includes("$13.80") && !oil.includes("lease-fees-not-held"), "row 8: a Texas file keeps its fees figure, $13.80, and no tip");
 
 // ---- case 3: Lea County, Jal, 3,000 bbl, a one-eighth federal royalty

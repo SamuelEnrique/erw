@@ -32,7 +32,7 @@ export const COLUMN_HELP: Record<(typeof COLUMNS)[number], string> = {
   completion_date: "YYYY-MM-DD; Louisiana's oil and condensate rate, and the windows of the horizontal, deep and high-cost gas rules",
   depth_ft: "true vertical depth, feet (Louisiana deep wells)",
   horizontal: "yes or no (Louisiana horizontal wells)",
-  days_produced: "producing days in the month (Louisiana stripper and incapable oil wells); blank: the calendar days",
+  days_produced: "producing days in the month (Louisiana stripper and incapable oil wells; the Texas low-producing lease and well tests); blank: the calendar days",
   water_cut_pct: "produced water as a percent of oil and water (TX low-producing oil lease, LA incapable oil well)",
   well_type: "oil or gas, as the state designates the well (TX low-producing and high-cost gas, LA incapable gas)",
   inactive_months: "months without production before the well's production resumed (two-year inactive wells)",
@@ -297,39 +297,51 @@ function savingsOf(c: Ctx, x: Input, o: Option, r: WellMonth, base: number): num
 }
 
 /** The TX low-producing oil lease test for a month: the lease's barrels per well per day, and its oil per barrel of
- * water, over the months of the 90 days ending with it that the file holds (session 45). */
-export function txOilLease(rows: WellMonth[], month: string): { perWellDay: number; months: string[]; wells: number; oilPerWater: number | null } | null {
-  const months = [shift(month, -2), shift(month, -1), month];
+ * water (session 45).
+ * Chain 1010, TAX-14 (29 December 2026): over the three months before the month, and over well days. The Comptroller
+ * measures "by dividing the sum of lease production during the three-month period by the sum of the number of
+ * well-days, where a well-day is one well producing for one day", and its three months are those before the report
+ * month (its example: December, January and February, 2,250 barrels over 198 well days, 11.36 a day). Until then the
+ * month itself and the two before it were taken, over calendar days. A well's days are its days_produced, or the
+ * calendar days of the month where the file leaves them blank; a well with no oil in a month counts the days the file
+ * gives it, none where blank. When the file does not hold oil in each of the three months before, the month itself is
+ * tested (`prior` false), as txGasAverage does, so a file's first months are still tested. */
+export function txOilLease(rows: WellMonth[], month: string): { perWellDay: number; months: string[]; wells: number; oilPerWater: number | null; prior: boolean; barrels: number; wellDays: number } | null {
+  const oilIn = (m: string) => rows.some((r) => r.state === "TX" && r.month === m && (r.vol.oil ?? 0) > 0);
+  if (!oilIn(month)) return null;
+  const before = [shift(month, -3), shift(month, -2), shift(month, -1)];
+  const prior = before.every(oilIn);
+  const months = prior ? before : [month];
   let oil = 0, wellDays = 0, water = 0, waterKnown = true;
-  const wells = new Set<string>(), held: string[] = [];
+  const wells = new Set<string>();
   for (const m of months) {
-    // the lease's oil wells: the Texas wells with oil in that month
-    const rs = rows.filter((r) => r.state === "TX" && r.month === m && (r.vol.oil ?? 0) > 0);
-    if (!rs.length) continue;
-    held.push(m);
-    for (const r of rs) {
+    // the lease's oil wells: the Texas wells of the file in that month
+    for (const r of rows.filter((q) => q.state === "TX" && q.month === m)) {
       const o = r.vol.oil ?? 0;
-      oil += o; wellDays += daysIn(m); wells.add(r.key);
+      if (o <= 0) { wellDays += r.vol.oil === undefined ? 0 : r.facts.days ?? 0; continue; }
+      oil += o; wellDays += r.facts.days ?? daysIn(m); wells.add(r.key);
       const wc = r.facts.waterCut;
       if (wc === undefined) waterKnown = false;
       else if (wc >= 100) water = Infinity;
       else water += (o * wc) / (100 - wc);
     }
   }
-  if (!wellDays || !held.includes(month)) return null;
-  return { perWellDay: oil / wellDays, months: held, wells: wells.size, oilPerWater: waterKnown && water > 0 ? oil / water : null };
+  if (!wellDays) return null;
+  return { perWellDay: oil / wellDays, months, wells: wells.size, oilPerWater: waterKnown && water > 0 ? oil / water : null, prior, barrels: oil, wellDays };
 }
 
 /** The TX low-producing gas test: the well's average Mcf per day over the three months before (or the month itself).
  * Session 57: the three months count only when the well produced gas in each of them, a full three-month history;
  * otherwise the month itself is tested. A new well's filed zeros, or its short first month, before it ramps up do not
- * make it a low-producing well (the refund finder flagged new Haynesville and Eagle Ford wells that way). */
-export function txGasAverage(byMonth: Map<string, WellMonth>, month: string): { perDay: number; months: string[]; prior: boolean } {
+ * make it a low-producing well (the refund finder flagged new Haynesville and Eagle Ford wells that way).
+ * Chain 1010, TAX-14: the days are the well's days_produced, the calendar days where the file leaves them blank (they
+ * were always the calendar days). */
+export function txGasAverage(byMonth: Map<string, WellMonth>, month: string): { perDay: number; months: string[]; prior: boolean; days: number } {
   const prior = [shift(month, -3), shift(month, -2), shift(month, -1)].filter((m) => (byMonth.get(m)?.vol.gas ?? 0) > 0);
   const ms = prior.length === 3 ? prior : [month];
   const gas = ms.reduce((a, m) => a + (byMonth.get(m)?.vol.gas ?? 0), 0);
-  const days = ms.reduce((a, m) => a + daysIn(m), 0);
-  return { perDay: gas / days, months: ms, prior: prior.length === 3 };
+  const days = ms.reduce((a, m) => a + (byMonth.get(m)?.facts.days ?? daysIn(m)), 0);
+  return { perDay: gas / days, months: ms, prior: prior.length === 3, days };
 }
 
 /** Months without production before a month: the reader's inactive_months, else the file's run of zero months. */
@@ -375,7 +387,7 @@ function flagsFor(c: Ctx, r: WellMonth, product: Product, x: Input, base: number
             ? `certified price for ${r.month}: $${cp.price.toFixed(2)} (2005 dollars), a ${cp.pct} percent credit`
             : notHeld(o, r.month)];
           const parts = [];
-          if (byRate) parts.push(`the lease averages ${n2(t.perWellDay)} bbl per well per day over ${t.months.join(", ")} (${t.wells} wells), under 15`);
+          if (byRate) parts.push(`the lease averages ${n2(t.perWellDay)} bbl per well per day over ${t.months.join(", ")} (${t.wells} wells; ${n2(t.barrels)} bbl over ${n2(t.wellDays)} well days)${t.prior ? "" : " (the file does not hold oil in each of the three months before, so this month is the one tested)"}, under 15`);
           if (byWater) parts.push(`${n2(t.oilPerWater! * 100)}% oil per barrel of produced water, under 5%`);
           add("tx_lp_oil", parts.join("; "), extra);
         }

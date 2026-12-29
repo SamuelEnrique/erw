@@ -8,9 +8,14 @@ warehouse/connectors/rrc_statewide.py), it tests, month by month over the latest
 with the rules and their citations from site/data/severance_rules.json:
 
     tx_lp_oil    low-producing oil lease credit (Exempt Type 11): the lease's oil averages less than 15 barrels per
-                 well per day over the months of the 90 days ending with the month (the months it produced oil), with
-                 the wells the RRC lists on the lease and no shut-in date (OG_WELL_COMPLETION, at the extract); the
-                 credit is set by the Comptroller's certified price for the month
+                 well per day over the three months before the month, when it filed and produced oil in each of them
+                 (else the month itself), with the wells the RRC lists on the lease and no shut-in date
+                 (OG_WELL_COMPLETION, at the extract); the credit is set by the Comptroller's certified price for the
+                 month. Chain 1010, TAX-14 (29 December 2026): the Comptroller divides the three months' production
+                 by the well days of the three months before the report month (its example: 2,250 barrels over 198
+                 well days, 11.36 a day). The RRC files no days produced, so a well day here is a calendar day of
+                 each listed well. Until then the test took the month and the two before it (the months with oil).
+                 The table is as it was built until this file is run again.
     tx_lp_gas    low-producing gas well credit: a gas lease (one gas well) averaging 90 Mcf a day or less over the three
                  months before, when it produced gas in each of them (a full three-month history; else the month itself,
                  so a new well's zeros or short first month before it ramps up do not count); certified price tier
@@ -205,7 +210,10 @@ def screen(facts, a, months, wells, R, wti, hh, firsts=None):
             for t in range(first, T):
                 if oil[t] <= 0 or not filed[t]:
                     continue
-                held = [k for k in (t - 2, t - 1, t) if k >= 0 and oil[k] > 0]
+                # chain 1010, TAX-14: the three months before, when the lease filed and produced oil in each (a full
+                # three-month history, as lib/lease.ts txOilLease); else the month itself. It was (t - 2, t - 1, t).
+                prior = [k for k in (t - 3, t - 2, t - 1) if k >= 0 and filed[k] and oil[k] > 0]
+                held = prior if len(prior) == 3 else [t]
                 pwd = oil[held].sum() / (days[held].sum() * wn)
                 if pwd < 15:
                     pct, cp = lp_oil_pct[t]
@@ -217,7 +225,7 @@ def screen(facts, a, months, wells, R, wti, hh, firsts=None):
                     notes.add(f"no certified price in the rules file for {months[t]}: no credit" if pct is None else f"certified ${cp} for {months[t]}: {pct} percent")
             if ms:
                 out.append(dict(common, rule="tx_lp_oil", months=len(ms), first=ms[0], last=ms[-1], month_list=";".join(ms),
-                                test=f"{min(tests):.2f} to {max(tests):.2f} bbl per well per day over the months of the 90 days ending with each month ({wn} well{'s' if wn > 1 else ''} listed and not shut in{'; none listed, read as one' if n_open[i] == 0 else ''}), under 15",
+                                test=f"{min(tests):.2f} to {max(tests):.2f} bbl per well per day over the three months before each month when it produced oil in each of them (else the month itself), at calendar days ({wn} well{'s' if wn > 1 else ''} listed and not shut in{'; none listed, read as one' if n_open[i] == 0 else ''}), under 15",
                                 base_tax=round(base, 2), tax_with=round(withc, 2), savings=round(base - withc, 2), price_note=compress(notes)))
         # low-producing gas well
         if f.code == "G":
