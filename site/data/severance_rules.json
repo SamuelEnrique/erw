@@ -6,6 +6,7 @@
     "The same day (TAX-10): Louisiana's gas rate, its horizontal well shares and its inactive and orphan well rates are held by period from July 2022 (\"periods\"), from the Department's rate page and the instructions of its two returns; the lease tool takes the row that covers the month.",
     "The same day (TAX-11): the Texas certified prices of September, October and November 2026 are added from the Comptroller's two pages (gas 1.23, 1.24, 1.36 per Mcf, a 100 percent credit; oil 48.59, 50.29, 53.83 per barrel, no credit); the lists ended at August 2026.",
     "The same day (TAX-12, TAX-22): New Mexico's 35 district rates are those of TRD's table for 1 September 2026 to 31 August 2027 (11 differ from the table for April to August 2026; the range is 0.006855 to 0.017247), and the district note no longer calls the table's AD VAL column the equipment tax.",
+    "The same day (TAX-15): Louisiana's Oilfield Site Restoration Fee is held for 1 July 2026 to 30 June 2027, 0.04 a barrel of oil and condensate and 0.004 per Mcf of gas (RIB No. 26-016); a month outside that year has no fee here. No Louisiana fee was held before.",
     "The same day (TAX-09): Texas oil and condensate hold the restimulation exemption the gas product held (tx_oil_restim, tx_cond_restim), by Sec. 202.062(c)."
   ],
   "sources": {
@@ -99,6 +100,12 @@
       "title": "What is the severance tax rate for natural gas? (the full, inactive, orphan and horizontal rates per Mcf of the last five fiscal years)",
       "url": "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/severance-taxes/what-is-the-severance-tax-rate-for-natural-gas/",
       "read_on": "2026-11-26"
+    },
+    "la_rib_26_016": {
+      "publisher": "Louisiana Department of Revenue",
+      "title": "Revenue Information Bulletin No. 26-016 (August 4, 2026): Oilfield Site Restoration Fee Rate, July 1, 2026 - June 30, 2027",
+      "url": "https://dam.ldr.la.gov/lawspolicies/Oilfield%20Restoration%20Fee%20RIB.vF%208.4.26_1.pdf",
+      "read_on": "2026-12-29"
     },
     "la_r9036i_2026": {
       "publisher": "Louisiana Department of Revenue",
@@ -781,7 +788,20 @@
               "quote": "On oil produced from a well completed before July 1, 2025, the rate of tax shall be twelve and one-half percent of its value at the time and place of severance. On oil produced from a well completed on or after July 1, 2025, the rate of tax shall be six and one-half percent"
             }
           ],
-          "fees": [],
+          "fees": [
+            {
+              "id": "la_oil_osr",
+              "name": "Oilfield Site Restoration Fee",
+              "per_unit": 0.04,
+              "effective": "2026-07-01 to 2027-06-30",
+              "cite": "la_rib_26_016",
+              "quote": "Because the price is above $60 but below $90 per barrel, the Oilfield Site Restoration Fee is $0.04 per barrel of crude oil and condensate.",
+              "periods": [
+                { "from": "2026-07", "to": "2027-06", "rate": 0.04 }
+              ],
+              "note": "Chain 1010, TAX-15 (29 December 2026). The fee is set each July 1 on the prices of the year before (La. R.S. 30:87(F)), so only the year the bulletin covers is held: a production month outside it has no fee here and says so. This is the full rate. Since 1 July 2026 the fee of reduced-rate production is a share of it, which is not computed: incapable oil wells 50 percent, stripper oil wells 25 percent, low pressure oil wells 40 percent of the gas fee, incapable gas wells 17.5 percent of the gas fee."
+            }
+          ],
           "options": [
             {
               "id": "la_incapable",
@@ -921,7 +941,20 @@
               "periods_note": "Chain 1010, TAX-10 (29 December 2026): the rate by production month, each row typed from the Department's page, which the gas return's instructions of 7/26 (la_r9036i_2026) repeat in cents. The lease tool takes the row that covers the month and shows no dollars for a month no row covers; the calculator, which asks for no month, uses the last row."
             }
           ],
-          "fees": [],
+          "fees": [
+            {
+              "id": "la_gas_osr",
+              "name": "Oilfield Site Restoration Fee",
+              "per_unit": 0.004,
+              "effective": "2026-07-01 to 2027-06-30",
+              "cite": "la_rib_26_016",
+              "quote": "Incapable gas wells 17.5% of natural gas/casing head gas fee $0.0007 per MCF",
+              "periods": [
+                { "from": "2026-07", "to": "2027-06", "rate": 0.004 }
+              ],
+              "note": "Chain 1010, TAX-15 (29 December 2026). The fee is set each July 1 on the prices of the year before (La. R.S. 30:87(F)), so only the year the bulletin covers is held: a production month outside it has no fee here and says so. This is the full rate. Since 1 July 2026 the fee of reduced-rate production is a share of it, which is not computed: incapable oil wells 50 percent, stripper oil wells 25 percent, low pressure oil wells 40 percent of the gas fee, incapable gas wells 17.5 percent of the gas fee. The bulletin's sentence that states USD 0.004 per MCF of natural gas and casing head gas is overprinted by a heading in the file's text layer, so the passage kept is its reduced-rate line, which gives the same fee: 17.5 percent of it is $0.0007."
+            }
+          ],
           "options": [
             {
               "id": "la_gas_lowpress",
@@ -1060,7 +1093,20 @@
           ],
           "variant_note": "Condensate from a well first completed on or after 1 July 2025 is taxed here at 6.5 percent, the rate on the Department of Revenue's return (code 1N). Paragraph (A)(4) of the statute still reads 12.5 percent.",
           "variant_note_cite": "la_r9015i_2026",
-          "fees": [],
+          "fees": [
+            {
+              "id": "la_cond_osr",
+              "name": "Oilfield Site Restoration Fee",
+              "per_unit": 0.04,
+              "effective": "2026-07-01 to 2027-06-30",
+              "cite": "la_rib_26_016",
+              "quote": "Because the price is above $60 but below $90 per barrel, the Oilfield Site Restoration Fee is $0.04 per barrel of crude oil and condensate.",
+              "periods": [
+                { "from": "2026-07", "to": "2027-06", "rate": 0.04 }
+              ],
+              "note": "Chain 1010, TAX-15 (29 December 2026). The fee is set each July 1 on the prices of the year before (La. R.S. 30:87(F)), so only the year the bulletin covers is held: a production month outside it has no fee here and says so. This is the full rate. Since 1 July 2026 the fee of reduced-rate production is a share of it, which is not computed: incapable oil wells 50 percent, stripper oil wells 25 percent, low pressure oil wells 40 percent of the gas fee, incapable gas wells 17.5 percent of the gas fee."
+            }
+          ],
           "options": [
             {
               "id": "la_cond_deep",

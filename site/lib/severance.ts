@@ -43,7 +43,9 @@ export type Option = {
   who: string; what: string; how_long: string | null; cite: string; quote: string; cite2?: string; quote2?: string;
 };
 export type Product = {
-  unit: string; base: Base[]; fees: { id: string; name: string; per_unit: number; effective: string | null; cite: string; quote: string }[];
+  // chain 1010, TAX-15: a fee may be held by period (Louisiana's oilfield site restoration fee, reset each July 1): the
+  // row's rate is its amount per unit
+  unit: string; base: Base[]; fees: { id: string; name: string; per_unit: number; effective: string | null; cite: string; quote: string; periods?: Period[] }[];
   options: Option[]; variants?: { id: string; label: string; rate: number }[];
   // chain 1010, TAX-01: a sentence the page draws under the completion list, and the source it links (Louisiana condensate)
   variant_note?: string; variant_note_cite?: string;
@@ -71,7 +73,8 @@ export type Result = {
   gross: number; taxable: number; perUnitValue: number;
   base: Line[]; baseTotal: number; withTotal: number; savings: number;
   applied: { id: string; name: string; effect: string; cite: string }[];
-  fees: { id: string; name: string; amount: number; cite: string }[];
+  // notHeld (chain 1010, TAX-15): the fee has no row for the production month; its amount is then 0 and is not a figure
+  fees: { id: string; name: string; amount: number; cite: string; notHeld?: string }[];
 };
 
 /** The price the calculator taxes and the box shows (decided by chain 795 on 29 November 2026): a price the reader typed (the
@@ -186,6 +189,15 @@ export function compute(rules: Rules, x: Input): Result {
     withTotal = withTotal * (1 - c.pct / 100);
     applied.push({ id: cr.id, name: cr.name, effect: `a ${c.pct} percent credit${c.price !== undefined ? ` (certified price $${c.price.toFixed(2)} for ${c.period}, 2005 dollars)` : ""}`, cite: cr.cite });
   }
-  const fees = p.fees.map((f) => ({ id: f.id, name: f.name, amount: x.volume * f.per_unit, cite: f.cite }));
+  // chain 1010, TAX-15: a fee held by period takes the row that covers the month; a month no row covers has no fee
+  // figure (the tax is still computed), and with no month (the calculator) the fee in force is used
+  const fees = p.fees.map((f) => {
+    if (f.periods?.length && x.month) {
+      const row = periodOf(f.periods, x.month);
+      if (!row || row.rate === undefined) return { id: f.id, name: f.name, amount: 0, cite: f.cite, notHeld: noRow(f.name, x.month, f.periods).message.slice(NOT_HELD.length) };
+      return { id: f.id, name: f.name, amount: x.volume * row.rate, cite: f.cite };
+    }
+    return { id: f.id, name: f.name, amount: x.volume * f.per_unit, cite: f.cite };
+  });
   return { gross, taxable, perUnitValue, base, baseTotal, withTotal, savings: baseTotal - withTotal, applied, fees };
 }

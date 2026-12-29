@@ -165,6 +165,18 @@ def period_row(item, month):
     return row
 
 
+def fee_rate(fee, month):
+    """A fee's amount per unit in a production month. A fee held by period (Louisiana's oilfield site restoration fee,
+    set again each July 1: chain 1010, TAX-15) takes the row that covers the month, and is 0 in a month no row covers:
+    the page says "not held" there and leaves the fee out of its figure. With no month, the fee in force."""
+    if not fee.get("periods") or month is None:
+        return fee["per_unit"]
+    try:
+        return period_row(fee, month)["rate"]
+    except NotHeld:
+        return 0.0
+
+
 def tax(rules, state, product, volume, price, variant=None, district_rate=0.0, royalty_pct=0.0, trucking=0.0, transport=0.0,
         option=None, param=None, period=None, credit=None, credit_period=None, month=None):
     """One month of one product: the value, each base tax, the tax at the base rate, the tax with one reduced rate and
@@ -237,7 +249,7 @@ def tax(rules, state, product, volume, price, variant=None, district_rate=0.0, r
         with_total *= 1 - credit_percent(c, credit_period) / 100
         effects.append((c["id"], credit_percent(c, credit_period)))
     return {"gross": gross, "taxable": taxable, "lines": lines, "base": base_total, "with": with_total, "savings": base_total - with_total,
-            "fees": [(f["id"], volume * f["per_unit"]) for f in p["fees"]], "effects": effects}
+            "fees": [(f["id"], volume * fee_rate(f, month)) for f in p["fees"]], "effects": effects}
 
 
 def latest_period(option):

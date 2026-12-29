@@ -60,7 +60,12 @@ export function LeaseTool({ rules, prices, initial }: { rules: Rules; prices: Pr
   // session 7511 (docs/reviews/severance-read-2026-11-16.md, row 8): the rules file holds regulatory fees for Texas
   // alone. A file with no Texas well drew "Regulatory fees $0.00", as if Louisiana or New Mexico charged none: the card
   // now says the fees are not held, and why on hover
-  const feesHeld = a ? a.wells.some((w) => Object.values(rules.states[w.state]?.products ?? {}).some((p) => p.fees.length > 0)) : true;
+  // Chain 1010, TAX-15 (29 December 2026): Louisiana's oilfield site restoration fee is held too, for the one fiscal year
+  // the Department's bulletin sets it for. A file whose only fees have no rate for their months (Louisiana months before
+  // July 2026) says "not held"; a file with some such months shows the fees it can compute and names the months left out.
+  const stateHasFees = a ? a.wells.some((w) => Object.values(rules.states[w.state]?.products ?? {}).some((p) => p.fees.length > 0)) : true;
+  const feesHeld = a ? stateHasFees && (a.feeLines > 0 || a.feeGaps.length === 0) : true;
+  const laFee = rules.states.LA?.products.oil?.fees[0];
   const src = (id: string) => rules.sources[id];
   const CiteLink = ({ id }: { id: string }) => <a href={src(id)?.url} className="text-xs">{src(id)?.title ?? id}</a>;
 
@@ -125,8 +130,15 @@ export function LeaseTool({ rules, prices, initial }: { rules: Rules; prices: Pr
                 <div className="text-xl">{v}
                   {i === 3 && !feesHeld ? (
                     <Tip id="lease-fees-not-held" label="the regulatory fees">
-                      <span className="block">The rules file holds regulatory fees for Texas only: its two cleanup fees, on oil and on gas. This file has no Texas well, so no fee is computed.</span>
-                      <span className="block">No fee of Louisiana or New Mexico is held. Louisiana&apos;s oilfield site restoration fee (La. R.S. 30:87) is listed in the method note as left out.</span>
+                      <span className="block">The rules file holds Texas&apos;s two cleanup fees, on oil and on gas, and Louisiana&apos;s oilfield site restoration fee (La. R.S. 30:87){laFee?.effective ? ` for ${laFee.effective}` : ""}, which the state sets again each July 1. This file has no Texas well and no Louisiana month of that year, so no fee is computed.</span>
+                      {a.feeGaps.slice(0, 6).map((g) => <span key={g} className="block">{g}.</span>)}
+                      <span className="block">No fee of New Mexico is held.</span>
+                    </Tip>
+                  ) : null}
+                  {i === 3 && feesHeld && a.feeGaps.length ? (
+                    <Tip id="lease-fees-some-not-held" label="the months whose fee is not held">
+                      <span className="block">This figure leaves out the fee of the months the rules file holds no rate for{laFee?.effective ? ` (Louisiana's fee is held for ${laFee.effective})` : ""}:</span>
+                      {a.feeGaps.slice(0, 6).map((g) => <span key={g} className="block">{g}.</span>)}
                     </Tip>
                   ) : null}
                 </div>
