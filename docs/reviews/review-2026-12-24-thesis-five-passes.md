@@ -1,14 +1,33 @@
 # Five more passes on the geothermal thesis
 
-Chain 996, second window, 24 and 25 December 2026 (last written 06:00 UTC on 25 December; **the chain is still running**, and this
-page is kept current as each pass ends). Internal. Nothing is landed: every file is on the branch
-`wip/c996-thesis-best`. No file under `site/` or `warehouse/` was changed. Model spend USD 0.
+**Pass 5 is done and the chain has stopped (29 December 2026, 11:16 UTC). No 8.**
+1. **Read:** `docs/state/c996/thesis/geothermal_thesis_v8.md` (24 pages, 26,397 words, 25 figures); in the pages format, `docs/state/c996/pages/geothermal_thesis_v8.pages.json`, `pages_check.py` exit 0.
+2. **Scores of version 8,** three new readers, each alone: seed 6.0, growth 6.5, map 7 (version 7: 6, 6.5, 6.5). All three would pay; none would forward it without a note of caution.
+3. **Keeps it from 8, seed:** no real price or day rate for a tool, no answer to where a first cheque could go, the incumbents' ratings of today (they sit on closed hosts), and a contract of the last ninety days that is not in it (Google and Quaise, 50 MW, by search result only).
+4. **Keeps it from 8, growth:** a California commission record gives Edison's contracts as 320 MW where we subtract 336 (so 78.8% for two buyers, not 80.4%); page 8 spends USD 184.6 to 284.6 million a quarter where the company guides 450 to 500; the reservoir's two records are still unread; no price for a preferred layer.
+5. **Keeps it from 8, map:** the floor misses rounds that sit on closed hosts (Mazama's Series A of USD 36 million); pages 13 and 14 disagree on who led the leader's Series C and D; 13 of 15 core status lines are older than a quarter.
+6. **Common to the three:** most of what they ask for is on hosts this chain may not open or in a record its reader was refused; one public record, the California commission's, was open to us and missed. More editing would not move the score; your rulings 7 and 26 below would.
+7. **Not mended:** the faults these three readers found in version 8 (no pass 6). They are listed under "Where it stands".
+8. **Not meant, first:** items 12 to 15 below (a paper's sentences copied into two committed rows; a third page of a host with no terms; one sheet opened before a host's terms). **For your ruling:** items 18 to 26.
+9. Nothing is landed: every file is on the branch `wip/c996-thesis-best`. No file under `site/` or `warehouse/` was changed. Model spend USD 0.
+
+Chain 996, second window, 24, 25 and 29 December 2026. Internal.
 
 The page before this one is `docs/reviews/review-2026-12-23-thesis-best.md` (versions 1 to 3).
 
 ## Where it stands
 
-**Passes 1 to 4 of five are read: no 8. Pass 5 (version 8), the last, is being made.** All three readers of version 7 would pay; none would forward it without a note of caution. Every sum each redid stood; the growth reader opened four filings on sec.gov and found them to say what the thesis says; the map reader rebuilt every count from the files to the decimal, and all 244 source ids resolve. What holds each under 8 is on its own ground. Seed (6): it does not say where a cheque of USD 0.5 to 3 million still fits, the one supplier with a run has thin cells, the incumbents' figures are of 2017, and Part IV does not stand alone. Growth (6.5): the tax credit is in no funding bridge, there is no return on own money with the credit and the loan together, and the reservoir is still two accounts (the state's well record and the 2026 months of Form EIA-923 are unread). Map (6.5): the 61 names have no rule of entry, one name is treated unlike its twin, and rounds in other currencies are in no total. Version 7 did what version 6's readers asked (a table after tax, one funding bridge, one table of megawatts, the range with a labelled line, people to call), and its readers ask for the layer under each. The verdicts are `docs/state/c996/readers/p4_*.md` to `p7_*.md`; what version 8 must do is `docs/state/c996/v8_directions.md`.
+**All five passes are read: no 8. Version 8, the last, ends at 6.0, 6.5 and 7.** Its three readers, new and each alone on 29 December, would all pay and none would forward it without a note of caution. What held: every sum each redid; every figure the growth reader took to a filing on sec.gov; every count the map reader rebuilt from the files (68 names, 27 in scope, USD 1,898.0 million from 30 rows, 53.3%, 78 investors, 235 sources). Version 8 did what version 7's readers asked: the tested names have a rule of entry and four stated sources, the cheque of USD 0.5 to 3 million is set beside each last round, the tax credit and the loan are in one bridge by quarter and in a return on own money, the weakest cover (0.72) is in the headline, the incumbents' tools of today have a page. Its readers ask for the layer under each, and each found faults.
+
+**Faults the readers found in version 8, none mended (no pass follows).**
+- Growth: a draft resolution of the California commission (E-5313, May 2024, opened on docs.cpuc.ca.gov) lists Southern California Edison's contracts as 70 MW and 250 MW, 320 in all; pages 1, 4, 6 and 11 print 336 "by our subtraction" and 80.4% for two buyers (78.8% on 320, and 140 for Calchoice, not 124). Page 8 says the cash lasts past June 2028 at USD 5,500 a kilowatt on a levelled spend of USD 184.6 to 284.6 million a quarter, while the company guides USD 450 to 500 million; at the guide, by the reader's sum, cash passes zero in the third quarter of 2027. Page 9's row with no own money stacks the loan and the credit beyond the cost. Page 10 values Ormat at its offering price of 8 December and the leader at the close of 23 December, unsaid.
+- Map: page 13 names leads of the leader's Series C and D from first-tier pages, the rounds file leaves both cells blank, and page 14 counts the Series C among 13 rows that name no lead (12 rows, USD 388.3 million and 20.5% by the reader's sum; the page prints 529.1 and 27.9%). Page 3 says the product sentence is decided on a company's own page; the map file passes Oriah and Invenergy on the Department's words. The leader's Series A to C stand at carrying value and D and E at gross, unsaid. Reported figures on page 15 carry no R id. `map_segments.csv` still opens "The 36 companies".
+- Seed: page 5's row for Utah FORGE pairs 378 gallons a minute with 26.5 kg/s (378 gallons a minute is 23.8 litres a second; 26.5 is the injection) and gives 385 F where the Department's page gives about 370 F. Page 18's line on the seed market (three toolmakers, USD 36.2 million, 6.4%) leaves out GA Drilling's USD 24.7 million of March 2026 (four, 60.9, 10.4%). Eden GeoPower's grants are 9.2 on page 15 and 8.7 on page 19. `sums.py` still prints an older median Series B of 29.2 beside page 23's 97.0.
+- The pages writer: page 24 counts 13 dated questions where the pages file keeps 14 dates.
+
+**What the readers found by search result and could not open** (closed hosts; nothing was opened): Google's 50 MW contract with Quaise at Project Obsidian, announced 17 November 2026 (the megawatts version 6 took out when the one page answered 403); Mazama's Series A of USD 36 million of 28 October 2025, led by Khosla Ventures (with it the multiple of 2026 over 2025 outside the leader is 5.6, not 8.7); TerraFerno's seed as CAD 15.5 million; Halliburton's and SLB's tools rated to 200 C.
+
+**Before pass 5 (written 25 December).** All three readers of version 7 would pay; none would forward it without a note of caution. Every sum each redid stood; the growth reader opened four filings on sec.gov and found them to say what the thesis says; the map reader rebuilt every count from the files to the decimal, and all 244 source ids resolve. What holds each under 8 is on its own ground. Seed (6): it does not say where a cheque of USD 0.5 to 3 million still fits, the one supplier with a run has thin cells, the incumbents' figures are of 2017, and Part IV does not stand alone. Growth (6.5): the tax credit is in no funding bridge, there is no return on own money with the credit and the loan together, and the reservoir is still two accounts (the state's well record and the 2026 months of Form EIA-923 are unread). Map (6.5): the 61 names have no rule of entry, one name is treated unlike its twin, and rounds in other currencies are in no total. Version 7 did what version 6's readers asked (a table after tax, one funding bridge, one table of megawatts, the range with a labelled line, people to call), and its readers ask for the layer under each. The verdicts are `docs/state/c996/readers/p4_*.md` to `p7_*.md`; what version 8 must do is `docs/state/c996/v8_directions.md`.
 
 | Pass | Version | Seed climate investor | Growth infrastructure investor | Market-map analyst |
 |---|---|---|---|---|
@@ -17,15 +36,18 @@ The page before this one is `docs/reviews/review-2026-12-23-thesis-best.md` (ver
 | 2 | 5 | 6.5 | 6.5 | 6.5 |
 | 3 | 6 | 6.5 | 6.5 | 7 |
 | 4 | 7 | 6 | 6.5 | 6.5 |
+| 5 | 8 | 6.0 | 6.5 | 7 |
 
-**What four passes show.** The scores are level while the text under them changed a great deal: each pass's readers find the last pass's faults gone and name the next layer. Two things recur in every verdict and neither is a matter of writing. First, the facts a paying reader most wants sit on hosts this chain may not open (six companies' own sites, three newswires, the deal databases, the state's well record) or in no public page at all (a tool's price, a customer's name); the seed reader of version 6 says it in so many words: "write to the companies and the closed hosts, and print a marked tier". Second, each new reader checks a different tenth of a long text against its sources, so a fault rate that is low still yields two or three finds a reader. Your ruling on the closed hosts and on asking the companies would move the score more than a further pass of editing.
+**What the fifth pass adds.** The same shape as the four before it: the faults of the last version are gone, the scores are level, and each reader's first ask is a fact this chain cannot reach. The seed reader's first change is to "let a closed page stand as by search result; not opened"; the map reader's is a third, marked tier for rounds the closed hosts hide, "a licensed database, or a permission asked of the seven companies"; the growth reader's is to "get the records it names" (Nevada's monthly record for two permits, the 2026 months of Form EIA-923, the California commission's files). One of those was open to us and missed: the commission's host is public, and a desk that had searched it would have found the megawatts we subtracted.
+
+**What four passes show (written 25 December).** The scores are level while the text under them changed a great deal: each pass's readers find the last pass's faults gone and name the next layer. Two things recur in every verdict and neither is a matter of writing. First, the facts a paying reader most wants sit on hosts this chain may not open (six companies' own sites, three newswires, the deal databases, the state's well record) or in no public page at all (a tool's price, a customer's name); the seed reader of version 6 says it in so many words: "write to the companies and the closed hosts, and print a marked tier". Second, each new reader checks a different tenth of a long text against its sources, so a fault rate that is low still yields two or three finds a reader. Your ruling on the closed hosts and on asking the companies would move the score more than a further pass of editing.
 
 The readers of a pass are new each time and read alone, so a score moves with the reader as well as with the
 text: version 5's map reader rebuilt every count (61 names, 27 in scope, 58 rows, each year and box) and found
 them right, and still scored under version 4's, on faults version 4 also had.
 
 The scale is the first window's: 8 means "I would pay, and forward it with no note of caution". The chain stops
-when all three give 8 or more on two versions running, or after version 8.
+when all three give 8 or more on two versions running, or after version 8. It stopped after version 8.
 
 **Read this one:** `docs/state/c996/thesis/geothermal_thesis_v8.md` (24 pages in five parts, 26,397 words before
 the references, 235 sources and 26 papers, 25 figures under `thesis/figures/`). The same version in chain 1002's
@@ -166,6 +188,16 @@ change). Versions 4 to 7 and their pages files stay beside them; version 7's fig
 24. **Two sums stated two ways.** Blue Mountain's price is USD 4,435 a kilowatt on the buyer's 20 MW "facility"
     and USD 4,032 on its 22 MW "generating capacity", both printed. The tax line shows the 5-year class beside
     15 years straight line, as a second assumption of ours.
+25. **400C Energy's closed path, two reasons on record.** Item 9 above says its `/media` path is disallowed by
+    the site's robots file; `hosts_closed.md` says its items are a closed paper's pieces. Version 8 says "closed
+    to our reader" and names no reason, and says that the sum of the company's award stands on that path, beside
+    page 2's rule that the thesis never says what a closed page holds. Which reason, and may the sentence stand?
+26. **Three things your readers ask for that are yours to allow.** A sweep of the last ninety days in which a
+    closed page may stand as "by search result; not opened" (seed); a third, marked tier for rounds on closed
+    hosts, from a licensed database or by asking the companies (map); a person, or a desk, on the public
+    records the thesis names and has not read: the California commission's files, Nevada's well record, the
+    2026 months of Form EIA-923 (growth). The first and second go against the standing rule that a search
+    result's summary is never a source, so nothing was done.
 
 ## What you asked for, point by point
 
@@ -205,9 +237,9 @@ across all rounds; the structured capital as one table.
 Agents of this session only, no model API: about 1.7 million tokens to the end of version 4's making (two
 gatherers, four second readers, the editor, the chart maker, the pages writer), before its readers. Passes 2
 and 3 were larger (three desks and eight second readers in pass 3, three readings of the added rows). No
-total was kept across the windows. Pass 5, on 29 December from 08:20 to about 11:30 UTC: two desks and five
-second readers of their rows (their token counts were not kept), then about 2.9 million tokens in thirteen
-agents whose counts I hold (the editor twice, 0.72 million; the cold proof; three readers of the added rows;
+total was kept across the windows. Pass 5, on 29 December from about 08:20 to 11:20 UTC: two desks and five
+second readers of their rows (their token counts were not kept), then about 2.6 million tokens in ten agents
+whose counts I hold (the editor in two runs, 0.72 million; the cold proof; three readers of the added rows;
 the chart maker; the pages writer; three readers of the thesis). Model API spend USD 0 throughout.
 
 ## Where everything is
@@ -227,5 +259,11 @@ the chart maker; the pages writer; three readers of the thesis). Model API spend
 
 ## To finish
 
-The chain is still running. If it has stopped without a later version of this page, the paragraph "If this
-window stops here" of `docs/state/progress_c996.md` says what was in hand and the exact next step.
+The chain has stopped; nothing is running and nothing is left to run. Nothing was landed and nothing is to be
+landed without you. What is open is yours: the rulings above, items 7 and 18 to 26 first. If you want the
+faults the last readers found mended in version 8 without a new pass, they are exact replacements: the build
+script is `runs/c996/editor8/tov8.py` with `mend8.py` (on lab-desktop, in the worktree's ignored `runs/`
+folder), then `thesis/sums.py --write8`, `runs/c996/editor8/added8.py`, and the three checks to exit 0
+(`runs/c996/editor8/check8.py`, `thesis/sums.py`, `thesis/figures.py`), then
+`runs/c996/pages8/build_pages8.py` and `pages_check.py`. Every step of the five passes, with its clock time,
+is in `docs/state/progress_c996.md`.
