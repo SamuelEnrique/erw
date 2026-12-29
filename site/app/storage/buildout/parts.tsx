@@ -24,6 +24,22 @@ export function V({ row, className }: { row: Row | undefined; className?: string
   return <Num check={checkKey(row)} raw={row.value} className={className}>{written(row.variable, row.value)}</Num>;
 }
 
+/** Chain 1010, item BAT-20: a market monitor's count of the grid's batteries at a year's end beside EIA's for the same
+ * December, and why the two differ. The monitor's figures are typed once with its report (lib/buildout.ts,
+ * MONITOR_FLEET); EIA's are two rows of the table with their check keys. Nothing for a grid with no count held, or
+ * where the table lacks either row. */
+export function MonitorFleet({ v }: { v: View }) {
+  const m = v.monitor;
+  if (!m || !m.mw || !m.mwh) return null;
+  return (
+    <p className="mb-6 max-w-3xl text-sm" data-monitor-fleet={v.grid.slug}>
+      {m.pub.who} puts {m.pub.place} above {whole(m.pub.mw)} MW and {whole(m.pub.mwh)} MWh at the end of {m.pub.year}, where EIA lists <V row={m.mw} /> MW and <V row={m.mwh} /> MWh.
+      {" "}ERCOT counts a battery once it can be dispatched, EIA once its owner reports it operating.
+      {" "}<span className="text-xs text-muted"><a className="underline" href={m.pub.url} rel="noopener">{m.pub.source}</a>.</span>
+    </p>
+  );
+}
+
 /** The left panel: the grid and the measure, each choice a link, so it works without a script. */
 export function Panel({ grid, measure }: { grid: Grid; measure: Measure }) {
   const href = (g: string, m: string) => `/storage?tab=buildout&grid=${g}&measure=${m}`;  // session 239: the build-out is a tab of /storage
