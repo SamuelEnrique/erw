@@ -23,6 +23,11 @@ export const metadata: Metadata = untilLive("/ai-energy", { title: "Energy per A
 export const dynamic = "force-dynamic";
 
 const F = readAiFile(raw) as AiFile;
+// Chain 1010, Part 2 (QRY-05): the one publication of the page that gives AI's share of a fleet. The share is the
+// publication's, typed from its page 7 as the ERW's saved copy holds it ("one week of April in 2019, 2020, and 2021.
+// Each time the ML portion was 10% to 15% of Google's total energy consumption for that week"), and drawn only while a
+// row of that publication is in the page's file, whose address the link takes. No row of the file is a share.
+const FLEET_SHARE = F.rows.find((r) => r.event_id.startsWith("ai_energy:patterson_2022_")) ?? null;
 
 type Query = Record<string, string | string[] | undefined>;
 const one = (q: Query, k: string) => (typeof q[k] === "string" ? (q[k] as string) : undefined);
@@ -59,7 +64,9 @@ export default async function AiEnergyPage({ searchParams }: { searchParams: Pro
       </HeadlineRow>
 
       <ToolSection title="Every figure, as printed" id="figures">
-        <p className="mb-3 max-w-3xl text-sm" data-ai-fleet-note="1">A fleet&apos;s figure is a company&apos;s whole consumption in a year, as the company reports it (its data centers, or its data centers and offices together): AI and every other use in it, wherever the company runs them, not the United States alone. No figure here gives AI&apos;s share of a fleet.</p>
+        <p className="mb-3 max-w-3xl text-sm" data-ai-fleet-note="1">A fleet&apos;s figure is a company&apos;s whole consumption in a year, as the company reports it (its data centers, or its data centers and offices together): AI and every other use in it, wherever the company runs them, not the United States alone.{" "}
+          {/* chain 1010, Part 2 (QRY-05): one publication of the page does give AI's share of a fleet, in its text and not as a row */}
+          {FLEET_SHARE ? <span data-ai-fleet-share={FLEET_SHARE.event_id}>Only one publication here gives AI&apos;s share of a fleet: <a href={FLEET_SHARE.source_url} rel="noopener noreferrer">Google&apos;s authors</a> put machine learning at 10 to 15 percent of the company&apos;s energy in one week of April in each of 2019, 2020 and 2021.</span> : <>No figure here gives AI&apos;s share of a fleet.</>}</p>
         <form method="get" action="/ai-energy#figures" className="mb-3 flex flex-wrap items-end gap-3 text-sm [&_label]:max-w-full [&_select]:max-w-full" data-ai-form="1">
           <AutoSubmitSelect name="sort" value={order} options={ORDERS.map((o) => ({ value: o.value, label: o.label }))} label="Order" />
           <AutoSubmitSelect name="m" value={measure} options={[{ value: "all", label: "Every measure" }, ...all.map((x) => ({ value: x, label: x }))]} label="What is measured" />

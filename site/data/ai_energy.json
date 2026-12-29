@@ -250,7 +250,7 @@
    "x_measures": "energy of a training run",
    "x_subject": "BLOOM (176 billion parameters)",
    "x_period": "the training, 118 days",
-   "x_basis": "the paper's Table 1",
+   "x_basis": "the paper's Table 1: GPU hours at the chip's rated 400 W; no processors, network, cooling or idle nodes. The paper adds 256,646 kWh for those",
    "x_sha256": "cd8c3732e179f9a71a8dd42efabf7ffe7ee2bfc6c4ce4d63cfe799609b58dd12",
    "x_retrieved_at": "2026-11-19T12:25:37Z"
   },
@@ -310,7 +310,7 @@
    "x_measures": "energy per 1,000 inferences (the mean of the text generation task)",
    "x_subject": "text generation (the models of the study)",
    "x_period": "the study's experiments",
-   "x_basis": "the mean over the study's models for the task, on its hardware",
+   "x_basis": "the mean over the study's models for the task, on its hardware; 10 new tokens an answer, one request at a time",
    "x_sha256": "997025051680fd262e80da571ddb74d2af4e8f023baea9b6d4bd7539d163ab33",
    "x_retrieved_at": "2026-11-19T12:25:20Z"
   },
@@ -350,7 +350,7 @@
    "x_measures": "energy per inference",
    "x_subject": "BLOOMz-7B",
    "x_period": "the study's experiments",
-   "x_basis": "the study's measurement",
+   "x_basis": "the study's measurement; answers of 1 to 12 tokens",
    "x_sha256": "997025051680fd262e80da571ddb74d2af4e8f023baea9b6d4bd7539d163ab33",
    "x_retrieved_at": "2026-11-19T12:25:20Z"
   },
