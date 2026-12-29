@@ -2,7 +2,7 @@
 //
 // The same loop as warehouse/chat/ask.py: the system prompt, tools, answer schema, limits,
 // retry message and prices all come from lib/chat/spec.json, which ask.py --export-spec
-// writes. The model is the newest Sonnet-class model in the API's models list. At most
+// writes. The model is the one the spec names (chain 1010; before, the newest of its class in the API's list). At most
 // 8 tool calls; then a post-check that every number in the answer appears in a tool result
 // (or the question, or a tool argument) at the precision the answer states, and that every
 // cited table was read. One retry with the violations named, then refusal.
@@ -299,13 +299,16 @@ export function whyRefused(c: { bad: string[]; units: string[]; uncited: string[
 
 // ------------------------------------------------------------------ the loop
 
+// Chain 1010, AIE-13: one named model, from the spec (warehouse/chat/ask.py ASK_MODEL). The API's list is read only
+// to see that the named model is still served: a model listed later changes nothing until the spec does.
+const NAMED_MODEL = spec.model as string;
 let modelCache: string | null = null;
 async function pickModel(client: Anthropic): Promise<string> {
   if (modelCache) return modelCache;
-  const sonnets: { id: string; created_at: string }[] = [];
-  for await (const m of client.models.list()) if (m.id.toLowerCase().includes("sonnet")) sonnets.push(m);
-  if (!sonnets.length) throw new Error("the models list has no Sonnet-class model");
-  modelCache = sonnets.reduce((a, b) => (new Date(b.created_at) > new Date(a.created_at) ? b : a)).id;
+  let held = false;
+  for await (const m of client.models.list()) if (m.id === NAMED_MODEL) held = true;
+  if (!held) throw new Error(`the models list does not hold ${NAMED_MODEL}: name the model to use in ASK_MODEL (warehouse/chat/ask.py) and export the spec`);
+  modelCache = NAMED_MODEL;
   return modelCache;
 }
 
