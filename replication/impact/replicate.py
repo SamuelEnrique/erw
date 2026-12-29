@@ -74,6 +74,14 @@ def solar_om_pct():
     return math.floor(100 * eia / jedi + 0.5)
 
 
+def wage_share(given=None):
+    """Chain 1010, IMP-09: the share of each job's average earnings the state income tax is worked on. JEDI's earnings
+    are wages, salaries and benefits; a state taxes the wages. The share typed in earnings_wages.json, or 1 (the whole
+    of the earnings) where that file holds none. `given` stands in for the file's value (a test's)."""
+    s = load("earnings_wages.json")["wages_share_of_earnings"] if given is None else given
+    return s if isinstance(s, (int, float)) and 0 < s <= 1 else 1.0
+
+
 class Params:
     def __init__(self):
         self.eia = load("eia_capex.json")["technologies"]
@@ -362,6 +370,7 @@ def run(P, jedi, x):
         per_mcf = P.gas["btu_per_cf"] / 1000
         sev_year = severance(P, state, mmbtu / per_mcf * (x["instate"] / 100), x["gasprice"] * per_mcf)
     inc = P.income.get(state)
+    ws = wage_share()   # chain 1010, IMP-09: the wages' share of each job's earnings, 1 where none is typed
     years = []
     for i in range(int(x["build"])):
         f = 1 / x["build"]
@@ -369,7 +378,7 @@ def run(P, jedi, x):
         years.append({"year": x["start"] + i, "phase": "construction", "jobs": jobs, "earnings": earn,
                       "effects": {e: c[("jobs", e)] * f for e in EFFECTS}, "property": None,
                       "sales": None if sales_total is None else sales_total * f,
-                      "income": jobs * income_tax(inc, earn / jobs) if jobs > 0 else 0.0, "severance": None, "mwh": None, "value": None})
+                      "income": jobs * income_tax(inc, ws * earn / jobs) if jobs > 0 else 0.0, "severance": None, "mwh": None, "value": None})
     held_any, gap, production = False, False, False
     for i in range(int(x["life"])):
         tax, value, used = property_tax(P, x, i)
@@ -381,7 +390,7 @@ def run(P, jedi, x):
         jobs, earn = o[("jobs", "total")], o[("earnings", "total")]
         years.append({"year": x["start"] + x["build"] + i, "phase": "operations", "jobs": jobs, "earnings": earn,
                       "effects": {e: o[("jobs", e)] for e in EFFECTS}, "property": tax, "sales": None,
-                      "income": jobs * income_tax(inc, earn / jobs) if jobs > 0 else 0.0,
+                      "income": jobs * income_tax(inc, ws * earn / jobs) if jobs > 0 else 0.0,
                       "severance": sev_year if tech == "natural_gas" else None,
                       "mwh": None if x["cf"] is None else x["mw"] * 8760 * x["cf"], "value": value})
 

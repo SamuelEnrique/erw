@@ -1,0 +1,8 @@
+{
+ "about": "The share of a job's earnings that is wages and salaries, for /impact's state income tax on a plant's jobs (chain 1010, item IMP-09). JEDI's earnings are wages, salaries and benefits, and a state taxes the wages. Where wages_share_of_earnings is a number between 0 and 1, the page, its downloads and the replication tax that share of each job's average earnings; where it is null they tax the whole, as before, and the page says that is an upper reading.",
+ "written_by": "chain 1010, lane sit, 29 December 2026",
+ "wages_share_of_earnings": null,
+ "source": null,
+ "url": null,
+ "not_read": "The owner's list names the Bureau of Labor Statistics, wages as a share of compensation, 70 percent. No document the ERW holds gives that share, and the Bureau's site was not read on 29 December 2026: it answers an automated reader with HTTP 403 and its policy on automated retrieval, and the robots file of its data interface disallows every path. So no figure is typed here. A person who reads the Bureau's release types the share, the release's name (source) and its address (url) in this file; nothing else has to change."
+}
