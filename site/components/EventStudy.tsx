@@ -13,6 +13,7 @@ import { Tip } from "@/components/tool/ToolPage";
 import { ENTITY_BA, gridWeather, outsideBaseline, STATION_BA, studyOf, type Outside, type Study } from "@/lib/eventstudy";
 import { shown } from "@/lib/format";
 import { attempt } from "@/lib/supabase";
+import { DayVerdict, IntervalVerdict } from "@/components/IntervalVerdict";   // chain 1010 (ECO-03)
 
 const T = "event_window_daily";
 export const GRID_LABEL: Record<string, string> = {
@@ -110,7 +111,10 @@ export async function EventStudy({ event, grids, primary, price }: { event: stri
         its baseline days predict (95 percent interval <E ev={event} r={lead} term="pooled" field="lo" v={p.lo} /> to{" "}
         <E ev={event} r={lead} term="pooled" field="hi" v={p.hi} />), <E ev={event} r={lead} term="pooled" field="pct" v={pct} u=" percent" /> of the{" "}
         <E ev={event} r={lead} term="pooled" field="cf" v={lead.s.counterfactualMean} u=" MWh a day" /> expected.{" "}
-        {clear ? "The interval excludes zero." : "The interval includes zero: the effect cannot be told apart from the baseline days' own variation."}
+        {/* chain 1010 (ECO-03): the verdict that stood here where the interval kept clear of zero is replaced: the
+            interval treats days as independent, and on ordinary stretches of days it keeps clear of zero more than half
+            the time (components/IntervalVerdict.tsx, from the test's file) */}
+        <IntervalVerdict clear={clear} />
       </p>
       {lead.t ? (
         <p className="mb-2 max-w-3xl text-sm">
@@ -137,7 +141,7 @@ export async function EventStudy({ event, grids, primary, price }: { event: stri
       </p>
       <h3 className="mb-1 text-sm">{name}: the effect of each event day on daily demand served, MWh, with its 95 percent interval</h3>
       <Plot r={lead} label={name} />
-      <p className="mb-3 text-xs text-muted">Filled: the day&apos;s interval excludes zero. Open: it includes zero.</p>
+      <p className="mb-3 text-xs text-muted">Filled: the day&apos;s interval excludes zero. Open: it includes zero. <DayVerdict /></p>
       <div className="overflow-x-auto">
       <table className="mb-2 w-full text-left text-sm">
         <thead><tr className="border-b border-rule text-xs text-muted"><th className="py-1">Grid</th><th>Outcome</th><th className="text-right">Pooled effect</th><th className="text-right">95 percent interval</th><th className="text-right">Percent of expected</th><th className="text-right">Days</th><th className="text-right">Controlling for temperature</th></tr></thead>
