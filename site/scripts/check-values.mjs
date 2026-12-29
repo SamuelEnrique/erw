@@ -543,6 +543,16 @@ async function truth(check) {
       total = kwh * t.energy_default.rate + t.fixed.reduce((a, f) => a + f.rate, 0) + kwh * t.per_kwh.reduce((a, f) => a + f.rate, 0);
     }
     if (what === "total") return total;
+    // chain 1010 (BIL-14): the same bill's share in each of the twelve months that end with the card's month: the lowest,
+    // the highest and the mean of the twelve
+    if (what.startsWith("year_")) {
+      const end = new Date(ts);
+      const first = new Date(Date.UTC(end.getUTCFullYear(), end.getUTCMonth() - 11, 1)).toISOString().slice(0, 10);
+      const rows = await q("series", { select: "value,ts_utc", table_name: "eq.cost_of_power_monthly", entity: `eq.${R[st].wholesale_entity}`, variable: "eq.rt_load_weighted", and: `(ts_utc.gte.${first},ts_utc.lte.${ts.slice(0, 10)})` });
+      if (rows.length !== 12) return undefined;
+      const s = rows.map((r) => ((kwh * Number(r.value)) / 1000 / total) * 100);
+      return what === "year_low" ? Math.min(...s) : what === "year_high" ? Math.max(...s) : s.reduce((a, b) => a + b, 0) / 12;
+    }
     const row = (await q("series", { select: "value", table_name: "eq.cost_of_power_monthly", entity: `eq.${R[st].wholesale_entity}`, variable: "eq.rt_load_weighted", ts_utc: `eq.${ts}` }))[0];
     if (!row) return undefined;
     const w = (kwh * Number(row.value)) / 1000;

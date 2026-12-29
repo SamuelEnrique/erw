@@ -54,6 +54,9 @@ scalar cnp = kwh * 0.0853 + 2.11 + 2.79 + kwh * (0.023240 + 0.030812 + 0.006137 
     + 0.000636 - 0.000023 + 0.002848 - 0.000418 - 0.000278)
 display "CenterPoint, the default bill (USD): " %9.2f cnp
 
+* Chain 1010 (BIL-14): under each share the page also gives the same bill's share over the twelve months that end
+* with the card's month (lowest, highest, mean). replicate.py recomputes the three from source_rows.csv; this file
+* keeps to the cards' own month.
 * The wholesale share of each (the page's cards): kWh x the price of September 2026 in cost_of_power_monthly (NP15 44.8469,
 * SP15 38.5194, ERCOT's hub average 39.5037 USD/MWh) / 1000, over the bill. Expected: 11.72, 10.28, 8.03, 24.88, 24.88.
 display "shares (percent): " %6.2f (kwh * 44.8469 / 1000 / pge * 100) " " %6.2f (kwh * 38.5194 / 1000 / sce * 100) " " ///

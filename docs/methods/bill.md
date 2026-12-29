@@ -200,6 +200,27 @@ session 52: the figures of tariffs filed with the state commission, each with a 
 quoted passages stay is put to the owner in the chain's report. Two requests to `www.cpuc.ca.gov`: its robots file
 (the answer was 404, so it sets no rule) and the one document.
 
+### Three tariffs and two average bills; the share over a year (chain 1010, 29 December 2026)
+
+The page's first paragraph said it builds "five real bills line by line from the utilities' own tariffs". Three are:
+PG&E's, SCE's and SDG&E's. The two Texas bills are not a real home's bill: their delivery lines are Oncor's and
+CenterPoint's tariffs, but no tariff sets the energy charge, because a Texas home buys its power from a retailer it
+chooses, and the default is the charge at which the bill equals the average price Texas homes paid (above). The
+paragraph now says "five bills line by line, three from the utilities' own tariffs and two on Texas's average price",
+and each Texas card says the same of its energy charge.
+
+Under each card's share stands a second sentence: "Over the last twelve months the same bill's share ran from a to b
+percent, c on average." It is the same default bill, at today's rates, against the load-weighted real-time price of
+each of the twelve months that end with the card's month (`cost_of_power_monthly`, the card's entity): the
+lowest and the highest of the twelve shares, and their plain mean. The rates are not the rates of those months, so
+it is how far the wholesale price alone moves the share, not what the share was. A month of the twelve need not be
+complete to the hour: it must hold a price for at least nine tenths of its hours, and the card says how many of the
+twelve lack hours and the most hours one lacks (on the kept rows, six of California's twelve lack up to 48 hours,
+and one of Texas's lacks 48). The sentence is left out when the card's own month is partial or one of the twelve
+holds less than that. `replication/bill/replicate.py` recomputes the
+three numbers of each card from `source_rows.csv`, and `site/scripts/check-values.mjs` from the live set (keys
+`bill|<bill>|year_low`, `year_high`, `year_mean`). The calculator's own bar does not carry the sentence.
+
 ### Edison's links (chain 1010, 29 December 2026)
 
 The two Edison sources, Schedule TOU-D and Preliminary Statement Part H, were linked at the sheets' own files on SCE's

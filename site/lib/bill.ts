@@ -200,6 +200,25 @@ export function defaultsTDSP(rules: Rules, key: string): TXInput {
   return { kwh: rules.bills[key].defaults.kwh, energyRate: rules.bills[key].energy_default.rate };
 }
 
+/** Chain 1010 (BIL-14): the share of a month's hours a month must hold a price for, to stand among the twelve. */
+export const YEAR_MIN_HOURS = 0.9;
+
+/** Chain 1010 (BIL-14): the twelve months that end with `last` ("YYYY-MM"), oldest first, with each month's price, when
+ *  every one of the twelve is in `prices` (the months held with at least YEAR_MIN_HOURS of their hours); else null. */
+export function twelveMonths(prices: Record<string, number>, last: string): { months: string[]; prices: number[] } | null {
+  const [y, m] = last.split("-").map(Number);
+  const months = Array.from({ length: 12 }, (_, i) => new Date(Date.UTC(y, m - 12 + i, 1)).toISOString().slice(0, 7));
+  return months.every((k) => Number.isFinite(prices[k])) ? { months, prices: months.map((k) => prices[k]) } : null;
+}
+
+/** Chain 1010 (BIL-14): one bill (its kWh and its total, at today's rates) against each of those prices (USD/MWh): the
+ *  wholesale share of the bill in percent, the lowest, the highest and the mean of the months. */
+export function shareYear(prices: number[], kwh: number, total: number): { low: number; high: number; mean: number } | null {
+  if (!prices.length || !(total > 0)) return null;
+  const s = prices.map((p) => ((kwh * p) / 1000 / total) * 100);
+  return { low: Math.min(...s), high: Math.max(...s), mean: s.reduce((a, b) => a + b, 0) / s.length };
+}
+
 /** Every bill's default, by key: the page's five. */
 export const BILL_KEYS = ["CA", "SCE", "SDGE", "TX", "TXC"] as const;
 export type BillKey = (typeof BILL_KEYS)[number];

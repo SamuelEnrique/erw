@@ -33,7 +33,7 @@
    "entity": "ercot:HB_HUBAVG"
   }
  },
- "figures": 476,
+ "figures": 506,
  "cases": [
   {
    "id": "page",
@@ -84,6 +84,48 @@
      "tolerance": null
     },
     {
+     "key": "card|CA|year_low",
+     "name": "CA card: the lowest share of the twelve months (percent)",
+     "shown": "3.27",
+     "value": 3.27,
+     "tolerance": 0.005
+    },
+    {
+     "key": "card|CA|year_high",
+     "name": "CA card: the highest share of the twelve months (percent)",
+     "shown": "13.20",
+     "value": 13.2,
+     "tolerance": 0.005
+    },
+    {
+     "key": "card|CA|year_mean",
+     "name": "CA card: the mean share of the twelve months (percent)",
+     "shown": "8.67",
+     "value": 8.67,
+     "tolerance": 0.005
+    },
+    {
+     "key": "card|CA|year_months",
+     "name": "CA card: the twelve months",
+     "shown": "October 2025 to September 2026",
+     "value": "October 2025 to September 2026",
+     "tolerance": null
+    },
+    {
+     "key": "card|CA|year_short",
+     "name": "CA card: months of the twelve that lack hours of prices",
+     "shown": "6",
+     "value": 6,
+     "tolerance": 0.5
+    },
+    {
+     "key": "card|CA|year_most",
+     "name": "CA card: the most hours one of them lacks",
+     "shown": "48",
+     "value": 48,
+     "tolerance": 0.5
+    },
+    {
      "key": "card|SCE|total",
      "name": "SCE card: total (USD)",
      "shown": "224.76",
@@ -124,6 +166,48 @@
      "shown": "2026-09",
      "value": "2026-09",
      "tolerance": null
+    },
+    {
+     "key": "card|SCE|year_low",
+     "name": "SCE card: the lowest share of the twelve months (percent)",
+     "shown": "1.62",
+     "value": 1.62,
+     "tolerance": 0.005
+    },
+    {
+     "key": "card|SCE|year_high",
+     "name": "SCE card: the highest share of the twelve months (percent)",
+     "shown": "15.20",
+     "value": 15.2,
+     "tolerance": 0.005
+    },
+    {
+     "key": "card|SCE|year_mean",
+     "name": "SCE card: the mean share of the twelve months (percent)",
+     "shown": "7.69",
+     "value": 7.69,
+     "tolerance": 0.005
+    },
+    {
+     "key": "card|SCE|year_months",
+     "name": "SCE card: the twelve months",
+     "shown": "October 2025 to September 2026",
+     "value": "October 2025 to September 2026",
+     "tolerance": null
+    },
+    {
+     "key": "card|SCE|year_short",
+     "name": "SCE card: months of the twelve that lack hours of prices",
+     "shown": "6",
+     "value": 6,
+     "tolerance": 0.5
+    },
+    {
+     "key": "card|SCE|year_most",
+     "name": "SCE card: the most hours one of them lacks",
+     "shown": "48",
+     "value": 48,
+     "tolerance": 0.5
     },
     {
      "key": "card|SDGE|total",
@@ -168,6 +252,48 @@
      "tolerance": null
     },
     {
+     "key": "card|SDGE|year_low",
+     "name": "SDGE card: the lowest share of the twelve months (percent)",
+     "shown": "1.26",
+     "value": 1.26,
+     "tolerance": 0.005
+    },
+    {
+     "key": "card|SDGE|year_high",
+     "name": "SDGE card: the highest share of the twelve months (percent)",
+     "shown": "11.87",
+     "value": 11.87,
+     "tolerance": 0.005
+    },
+    {
+     "key": "card|SDGE|year_mean",
+     "name": "SDGE card: the mean share of the twelve months (percent)",
+     "shown": "6.00",
+     "value": 6,
+     "tolerance": 0.005
+    },
+    {
+     "key": "card|SDGE|year_months",
+     "name": "SDGE card: the twelve months",
+     "shown": "October 2025 to September 2026",
+     "value": "October 2025 to September 2026",
+     "tolerance": null
+    },
+    {
+     "key": "card|SDGE|year_short",
+     "name": "SDGE card: months of the twelve that lack hours of prices",
+     "shown": "6",
+     "value": 6,
+     "tolerance": 0.5
+    },
+    {
+     "key": "card|SDGE|year_most",
+     "name": "SDGE card: the most hours one of them lacks",
+     "shown": "48",
+     "value": 48,
+     "tolerance": 0.5
+    },
+    {
      "key": "card|TX|total",
      "name": "TX card: total (USD)",
      "shown": "95.28",
@@ -210,11 +336,53 @@
      "tolerance": null
     },
     {
+     "key": "card|TX|year_low",
+     "name": "TX card: the lowest share of the twelve months (percent)",
+     "shown": "12.92",
+     "value": 12.92,
+     "tolerance": 0.005
+    },
+    {
+     "key": "card|TX|year_high",
+     "name": "TX card: the highest share of the twelve months (percent)",
+     "shown": "34.31",
+     "value": 34.31,
+     "tolerance": 0.005
+    },
+    {
+     "key": "card|TX|year_mean",
+     "name": "TX card: the mean share of the twelve months (percent)",
+     "shown": "20.99",
+     "value": 20.99,
+     "tolerance": 0.005
+    },
+    {
+     "key": "card|TX|year_months",
+     "name": "TX card: the twelve months",
+     "shown": "October 2025 to September 2026",
+     "value": "October 2025 to September 2026",
+     "tolerance": null
+    },
+    {
+     "key": "card|TX|year_short",
+     "name": "TX card: months of the twelve that lack hours of prices",
+     "shown": "1",
+     "value": 1,
+     "tolerance": 0.5
+    },
+    {
+     "key": "card|TX|year_most",
+     "name": "TX card: the most hours one of them lacks",
+     "shown": "48",
+     "value": 48,
+     "tolerance": 0.5
+    },
+    {
      "key": "card|TX|energy_rate",
      "name": "TX card: the energy charge of the default (USD per kWh)",
-     "shown": "0.087",
+     "shown": "0.0870",
      "value": 0.087,
-     "tolerance": 0.0005
+     "tolerance": 0.00005
     },
     {
      "key": "card|TXC|total",
@@ -257,6 +425,48 @@
      "shown": "2026-09",
      "value": "2026-09",
      "tolerance": null
+    },
+    {
+     "key": "card|TXC|year_low",
+     "name": "TXC card: the lowest share of the twelve months (percent)",
+     "shown": "12.92",
+     "value": 12.92,
+     "tolerance": 0.005
+    },
+    {
+     "key": "card|TXC|year_high",
+     "name": "TXC card: the highest share of the twelve months (percent)",
+     "shown": "34.31",
+     "value": 34.31,
+     "tolerance": 0.005
+    },
+    {
+     "key": "card|TXC|year_mean",
+     "name": "TXC card: the mean share of the twelve months (percent)",
+     "shown": "20.99",
+     "value": 20.99,
+     "tolerance": 0.005
+    },
+    {
+     "key": "card|TXC|year_months",
+     "name": "TXC card: the twelve months",
+     "shown": "October 2025 to September 2026",
+     "value": "October 2025 to September 2026",
+     "tolerance": null
+    },
+    {
+     "key": "card|TXC|year_short",
+     "name": "TXC card: months of the twelve that lack hours of prices",
+     "shown": "1",
+     "value": 1,
+     "tolerance": 0.5
+    },
+    {
+     "key": "card|TXC|year_most",
+     "name": "TXC card: the most hours one of them lacks",
+     "shown": "48",
+     "value": 48,
+     "tolerance": 0.5
     },
     {
      "key": "card|TXC|energy_rate",

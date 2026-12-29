@@ -6,7 +6,7 @@ import { Num } from "@/components/Num";
 import { Section } from "@/components/Section";
 import { TableDownloads } from "@/components/tool/TableDownloads";
 import rules from "@/data/bill_rules.json";
-import { BILL_KEYS, defaultBill, type BillKey } from "@/lib/bill";
+import { BILL_KEYS, YEAR_MIN_HOURS, defaultBill, shareYear, twelveMonths, type BillKey } from "@/lib/bill";
 import { series, type SeriesRow } from "@/lib/data";
 import { shown } from "@/lib/format";
 import { attempt } from "@/lib/supabase";
@@ -31,7 +31,7 @@ function Chip() {
 }
 
 /** The load-weighted real-time price of the latest complete month, else the latest month held (partial). */
-async function wholesaleOf(entity: string): Promise<{ row: SeriesRow; partial: boolean } | null> {
+async function wholesaleOf(entity: string): Promise<{ row: SeriesRow; partial: boolean; year: { months: string[]; prices: number[]; short: number; most: number } | null } | null> {
   const rows = await series(M, { entity });
   const by = new Map<string, Record<string, SeriesRow>>();
   for (const r of rows) (by.get(r.ts_utc.slice(0, 7)) ?? by.set(r.ts_utc.slice(0, 7), {}).get(r.ts_utc.slice(0, 7))!)[r.variable] = r;
@@ -39,8 +39,19 @@ async function wholesaleOf(entity: string): Promise<{ row: SeriesRow; partial: b
   // row D-A3 (4 December 2026): the load-weighted price's hours are rt_load_hours (rt_hours, every price hour, in a table built before)
   const full = months.filter((m) => (by.get(m)!.rt_load_hours ?? by.get(m)!.rt_hours)?.value === by.get(m)!.hours_in_month?.value);
   const m = full.at(-1) ?? months.at(-1);
-  return m ? { row: by.get(m)!.rt_load_weighted, partial: !full.includes(m) } : null;
+  // chain 1010 (BIL-14): the twelve months that end with the card's month, when the card's month is complete and each of
+  // the twelve holds a price for at least nine tenths of its hours; `short` counts those of the twelve that lack hours,
+  // `most` is the largest number of hours one lacks
+  const lacks = (k: string) => (by.get(k)!.hours_in_month?.value ?? NaN) - ((by.get(k)!.rt_load_hours ?? by.get(k)!.rt_hours)?.value ?? NaN);
+  const near = months.filter((k) => lacks(k) <= (1 - YEAR_MIN_HOURS) * by.get(k)!.hours_in_month!.value);
+  const twelve = m && full.includes(m) ? twelveMonths(Object.fromEntries(near.map((k) => [k, by.get(k)!.rt_load_weighted.value])), m) : null;
+  const gaps = twelve ? twelve.months.map(lacks).filter((h) => h > 0) : [];
+  const year = twelve ? { ...twelve, short: gaps.length, most: Math.max(0, ...gaps) } : null;
+  return m ? { row: by.get(m)!.rt_load_weighted, partial: !full.includes(m), year } : null;
 }
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const monthWords = (m: string) => `${MONTHS[Number(m.slice(5, 7)) - 1]} ${m.slice(0, 4)}`;
 
 const GLOSSARY: [string, string, string][] = [
   ["Kilowatt-hour (kWh)", "The unit a bill counts: a thousand watts used for an hour. All five tariffs charge by it.", "PG&E E-TOU-C; Oncor Tariff for Retail Delivery Service"],
@@ -68,8 +79,9 @@ export default async function LearnBill() {
     SCE: "Winter (the season on 2026-10-01), 20 percent from 4 to 9 p.m., a third in 8 a.m. to 4 p.m., Baseline Region 9, 30 days.",
     // chain 1010 (BIL-04): the share and the allowance are the rules file's (the hours in force since 1 April 2026; SDG&E's allowance by climate zone)
     SDGE: `Winter (the season on 2026-10-01, as the other two), 20 percent from 4 to 9 p.m., ${Math.round(rules.bills.SDGE.defaults.super_share * 1000) / 10} percent in super off-peak hours (the hours in force since 1 April 2026), 30 days; the baseline credit on the ${rules.bills.SDGE.defaults.region} zone's allowance, ${(rules.bills.SDGE.baseline_quantities.basic as Record<string, number[]>)[rules.bills.SDGE.defaults.region][1]} kWh a day in winter, until you pick your zone or enter your own.`,
-    TX: `Energy charge $${rules.bills.TX.energy_default.rate} per kWh (the labelled default).`,
-    TXC: `Energy charge $${rules.bills.TXC.energy_default.rate} per kWh (the labelled default).`,
+    // chain 1010 (BIL-13): no tariff sets a Texas home's energy charge; the default is the charge at which the bill equals Texas's average price
+    TX: `Energy charge $${rules.bills.TX.energy_default.rate.toFixed(4)} per kWh (the labelled default): no tariff sets it, because the home buys its power from a retailer it chooses. It is the charge at which this bill equals the average price Texas homes paid (EIA, ${monthWords(rules.bills.TX.energy_default.eia_row.ts_utc.slice(0, 7))}); the delivery lines are Oncor's own tariff.`,
+    TXC: `Energy charge $${rules.bills.TXC.energy_default.rate.toFixed(4)} per kWh (the labelled default): no tariff sets it, because the home buys its power from a retailer it chooses. It is the charge at which this bill equals the average price Texas homes paid (EIA, ${monthWords(rules.bills.TXC.energy_default.eia_row.ts_utc.slice(0, 7))}); the delivery lines are CenterPoint's own tariff.`,
   };
   return (
     <Brand>
@@ -78,8 +90,10 @@ export default async function LearnBill() {
       <div className="mb-5 max-w-3xl text-sm">
         <p className="mb-2">
           A home&apos;s electricity bill pays for much more than the power itself: the wires and poles on the street, the high-voltage grid, meters,
-          state programs and credits. This page builds five real bills line by line from the utilities&apos; own tariffs, a PG&amp;E, an SCE and an SDG&amp;E
-          home in California and a home in Oncor&apos;s and in CenterPoint&apos;s area of Texas, then shows how much of each is the wholesale price of energy. <Chip />
+          state programs and credits. This page builds <span data-bill-intro>five bills line by line, three from the utilities&apos; own tariffs and two on Texas&apos;s average price</span>:
+          a PG&amp;E, an SCE and an SDG&amp;E home in California, and a home in Oncor&apos;s and in CenterPoint&apos;s area of Texas, where the delivery lines are the wires
+          company&apos;s tariff and the energy charge, which no tariff sets, is the one at which the bill equals the average price Texas homes paid. It then shows how much of
+          each is the wholesale price of energy. <Chip />
         </p>
         <p className="text-muted">
           For learning, not a bill: the rates are the tariffs&apos; as read on 2026-09-30 (PG&amp;E), 2026-10-01 (SCE, SDG&amp;E, CenterPoint) and 2026-12-29 (Oncor, and SDG&amp;E&apos;s allowance and hours), taxes and local fees are not included, and your usage and plan
@@ -92,6 +106,8 @@ export default async function LearnBill() {
           {BILL_KEYS.map((s) => {
             const w = W[s];
             const wUsd = w ? (bills[s].kwh * w.row.value) / 1000 : null;
+            // chain 1010 (BIL-14): the same default bill against each of the twelve complete months that end with the card's month
+            const yr = w?.year ? shareYear(w.year.prices, bills[s].kwh, bills[s].total) : null;
             return (
               <div key={s} className="border border-rule bg-panel p-3 text-sm">
                 <p className="font-semibold">{rules.bills[s].name}</p>
@@ -102,6 +118,12 @@ export default async function LearnBill() {
                     of the bill, at <Num check={`series|${M}|${w.row.entity}|${w.row.variable}|${w.row.ts_utc}`} raw={w.row.value}>{shown(w.row.value)}</Num> USD/MWh ({w.row.ts_utc.slice(0, 7)}{w.partial ? ", a partial month" : ""}).
                   </p>
                 ) : <p className="text-muted">The wholesale price is not held.</p>}
+                {w?.year && yr ? (
+                  <p data-bill-year={s}>
+                    Over the last twelve months the same bill&apos;s share ran from <Num check={`bill|${s}|year_low|${w.row.ts_utc}`} raw={yr.low}>{shown(yr.low)}</Num> to <Num check={`bill|${s}|year_high|${w.row.ts_utc}`} raw={yr.high}>{shown(yr.high)}</Num> percent, <Num check={`bill|${s}|year_mean|${w.row.ts_utc}`} raw={yr.mean}>{shown(yr.mean)}</Num> on average.{" "}
+                    <span className="text-xs text-muted">({monthWords(w.year.months[0])} to {monthWords(w.year.months[11])}: this bill at today&apos;s rates, against each month&apos;s wholesale price{w.year.short === 1 ? `; 1 of the twelve months lacks ${w.year.most} of its hours of prices` : w.year.short > 1 ? `; ${w.year.short} of the twelve months lack up to ${w.year.most} of their hours of prices` : ""}.)</span>
+                  </p>
+                ) : null}
                 <p className="text-xs text-muted">{note[s]}</p>
               </div>
             );

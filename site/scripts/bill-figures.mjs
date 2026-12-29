@@ -134,6 +134,13 @@ cards.forEach((c, i) => {
     const raw = c.match(/data-check="series\|cost_of_power_monthly\|([^|]+)\|rt_load_weighted\|([^"]+)" data-raw="([^"]+)"/);
     wholesale[k] = { price: Number(raw[3]), month: raw[2].slice(0, 7), partial: !!w[5], entity: raw[1] };
   } else wholesale[k] = null;
+  // chain 1010 (BIL-14): under the share, the same bill's share over the twelve months that end with the card's month
+  const y = t.match(/Over the last twelve months the same bill's share ran from ([\d,.]+) to ([\d,.]+) percent, ([\d,.]+) on average\. \(\s?([A-Z][a-z]+ \d{4}) to ([A-Z][a-z]+ \d{4})\s?:/);
+  if (y) page.push(fig(`card|${k}|year_low`, `${k} card: the lowest share of the twelve months (percent)`, y[1]), fig(`card|${k}|year_high`, `${k} card: the highest share of the twelve months (percent)`, y[2]),
+    fig(`card|${k}|year_mean`, `${k} card: the mean share of the twelve months (percent)`, y[3]),
+    { key: `card|${k}|year_months`, name: `${k} card: the twelve months`, shown: `${y[4]} to ${y[5]}`, value: `${y[4]} to ${y[5]}`, tolerance: null });
+  const lack = t.match(/; (\d+) of the twelve months lacks? (?:up to )?(\d+) of (?:its|their) hours of prices/);
+  if (y && lack) page.push(fig(`card|${k}|year_short`, `${k} card: months of the twelve that lack hours of prices`, lack[1]), fig(`card|${k}|year_most`, `${k} card: the most hours one of them lacks`, lack[2]));
   const e = t.match(/Energy charge \$([\d.]+) per kWh/);
   if (e) page.push(fig(`card|${k}|energy_rate`, `${k} card: the energy charge of the default (USD per kWh)`, e[1]));
 });

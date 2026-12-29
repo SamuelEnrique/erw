@@ -62,7 +62,30 @@ def wholesale(rows, entity):
     if not months:
         return None
     m = full[-1] if full else months[-1]
-    return {"price": by[m]["rt_load_weighted"], "month": m, "partial": m not in full}
+    # chain 1010 (BIL-14): the twelve months that end with the card's month, when that month is complete and each of the
+    # twelve holds a price for at least nine tenths of its hours: their prices, oldest first, how many of them lack
+    # hours, and the most hours one lacks
+    year = None
+    if m in full:
+        y0, m0 = int(m[:4]), int(m[5:7])
+        twelve = [f"{(y0 * 12 + m0 - 1 - i) // 12:04d}-{(y0 * 12 + m0 - 1 - i) % 12 + 1:02d}" for i in range(11, -1, -1)]
+
+        def lacks(k):
+            v = by.get(k, {})
+            held = v.get("rt_load_hours", v.get("rt_hours"))
+            return None if held is None or "hours_in_month" not in v or "rt_load_weighted" not in v else v["hours_in_month"] - held
+
+        if all(lacks(k) is not None and lacks(k) <= 0.1 * by[k]["hours_in_month"] for k in twelve):
+            gaps = [lacks(k) for k in twelve if lacks(k) > 0]
+            year = {"months": twelve, "prices": [by[k]["rt_load_weighted"] for k in twelve], "short": len(gaps), "most": max(gaps, default=0)}
+    return {"price": by[m]["rt_load_weighted"], "month": m, "partial": m not in full, "year": year}
+
+
+MONTH_WORDS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
+
+
+def month_words(m):
+    return f"{MONTH_WORDS[int(m[5:7]) - 1]} {m[:4]}"
 
 
 # --- the arithmetic, line by line (the note) ----------------------------------------------------------------------
@@ -225,6 +248,12 @@ def expected_page(rules, ws):
             out[f"card|{k}|share_pct"] = wusd / e["total"] * 100
             out[f"card|{k}|price"] = w["price"]
             out[f"card|{k}|month"] = w["month"] + (", a partial month" if w["partial"] else "")
+            if w.get("year"):   # chain 1010 (BIL-14): the same bill against each of the twelve months
+                s = [x["kwh"] * p / 1000 / e["total"] * 100 for p in w["year"]["prices"]]
+                out[f"card|{k}|year_low"], out[f"card|{k}|year_high"], out[f"card|{k}|year_mean"] = min(s), max(s), sum(s) / len(s)
+                out[f"card|{k}|year_months"] = f"{month_words(w['year']['months'][0])} to {month_words(w['year']['months'][-1])}"
+                if w["year"]["short"]:
+                    out[f"card|{k}|year_short"], out[f"card|{k}|year_most"] = w["year"]["short"], w["year"]["most"]
         if k in ("TX", "TXC"):
             out[f"card|{k}|energy_rate"] = rules["bills"][k]["energy_default"]["rate"]
     e, n, _ = expected(rules, "CA", {}, ws["CA"])
