@@ -57,6 +57,26 @@ SUSPECT_RULE = ("below 30% of the ISO's median hour in 2019 to 2025, or a single
                 "hour after, or more than 20% below both (a grid's demand does not jump and fall back within an hour)")
 
 
+# Chain 1010, LIB-05: the README's section on California's stamps. The table holds EIA's stamps as published; these
+# lines say which hours stand an hour late and how that was checked. The counts are of the check of 29 December 2026
+# (the starter table beside caiso_area_load_hourly, day by day); this script does not read CAISO's load.
+CISO_HOURS = [
+    "## California's hours",
+    "",
+    "California (ba = CISO): demand from 16 June 2022 to 2 December 2025 Pacific, and on 14 June 2022, belongs to the hour before "
+    "utc_hour_start. The values are EIA's and the stamps are as EIA published them: nothing is moved in the file. To put those rows on "
+    "their hour, subtract one hour from `utc_hour_start` and `local_hour_start` in the CISO rows of those Pacific days.",
+    "",
+    "How it was checked, on 29 December 2026: each Pacific day's hours were set beside the California ISO's own hourly load (OASIS, Total "
+    "Actual Hourly Integrated Load, which the ERW holds from 17 September 2021) at no shift, one hour early, one hour late and two hours "
+    "late, and the shift with the smallest mean absolute difference was taken. One hour late won on 14 June 2022 and on 1,262 of the 1,265 days "
+    "scored from 16 June 2022 to 2 December 2025 (not on 1 November 2024, 8 March 2025 and 1 November 2025, each within two days of a "
+    "clock change). No shift won on 28 of the 28 days scored after 2 December 2025, and on 269 of the 270 days scored before 14 June 2022 "
+    "(not on 23 March 2022). Days before 17 September 2021 were not compared. The other six ISOs were not checked this way.",
+    "",
+]
+
+
 def suspect(start, mw):
     """True where an hour's demand is implausible by SUSPECT_RULE. start: the hours' starts (UTC); mw: demand, same index."""
     s = pd.Series(mw.to_numpy(), index=pd.DatetimeIndex(start)).sort_index()
@@ -172,6 +192,7 @@ def main():
         "the hour's mean MW. EIA revises recent data; 2019 to 2025 is past its usual revision window, but values can still change in a "
         "later workbook.",
         "",
+        *CISO_HOURS,
         "## License",
         "",
         "Public domain. EIA's Copyrights and Reuse page (https://www.eia.gov/about/copyrights_reuse.php): \"U.S. government publications are "

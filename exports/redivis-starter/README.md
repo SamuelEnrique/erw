@@ -49,6 +49,12 @@ U.S. Energy Information Administration, Form EIA-930, Hourly Electric Grid Monit
 
 Notes: EIA labels each hour by its end; `utc_hour_start` is that label less one hour. EIA's demand is in MWh for the hour, which is the hour's mean MW. EIA revises recent data; 2019 to 2025 is past its usual revision window, but values can still change in a later workbook.
 
+## California's hours
+
+California (ba = CISO): demand from 16 June 2022 to 2 December 2025 Pacific, and on 14 June 2022, belongs to the hour before utc_hour_start. The values are EIA's and the stamps are as EIA published them: nothing is moved in the file. To put those rows on their hour, subtract one hour from `utc_hour_start` and `local_hour_start` in the CISO rows of those Pacific days.
+
+How it was checked, on 29 December 2026: each Pacific day's hours were set beside the California ISO's own hourly load (OASIS, Total Actual Hourly Integrated Load, which the ERW holds from 17 September 2021) at no shift, one hour early, one hour late and two hours late, and the shift with the smallest mean absolute difference was taken. One hour late won on 14 June 2022 and on 1,262 of the 1,265 days scored from 16 June 2022 to 2 December 2025 (not on 1 November 2024, 8 March 2025 and 1 November 2025, each within two days of a clock change). No shift won on 28 of the 28 days scored after 2 December 2025, and on 269 of the 270 days scored before 14 June 2022 (not on 23 March 2022). Days before 17 September 2021 were not compared. The other six ISOs were not checked this way.
+
 ## License
 
 Public domain. EIA's Copyrights and Reuse page (https://www.eia.gov/about/copyrights_reuse.php): "U.S. government publications are in the public domain and are not subject to copyright protection. You may use and/or distribute any of our data, files, databases, reports, graphs, charts, and other information products ... if you use or reproduce any of our information products, you should use an acknowledgment, which includes the publication date".
