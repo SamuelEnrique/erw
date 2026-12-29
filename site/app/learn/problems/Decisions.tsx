@@ -63,7 +63,7 @@ export const PROBLEM_DECISIONS: ProblemDecision[] = [
     def: "13.5 kWh, 90 percent round trip (the square root of 0.9 each way), 10,000 homes.",
     source: "docs/methods/battery_game.md (ruling 3a for the fleet).", session: "session 46" },
   { key: "tax", sets: [D],
-    text: "A tax is the state's production tax at its base rate on the month's mean of EIA's daily spot price; fees are left out. Louisiana's well was completed before July 2025; New Mexico's well has no district ad valorem; a gas price per MMBtu is applied per Mcf.",
+    text: "A tax is the state's production tax at its base rate on the month's mean of EIA's daily spot price; fees are left out. Louisiana's well was completed before July 2025; New Mexico's well has no district ad valorem. Gas is taxed by the Mcf: Henry Hub's monthly mean, a price per MMBtu, is rounded to the cent and taken times 1.034 MMBtu per Mcf (EIA's heat content of natural gas, the constant /severance uses); until 29 December 2026 the per-MMBtu price was applied per Mcf, and the dated editions built before keep that.",
     def: "The rates of site/data/severance_rules.json, each quoted from its statute or agency page; New Mexico's rates are those the file states for 1 April to 31 August 2026, the newest it holds.",
     source: "site/data/severance_rules.json; docs/methods/severance.md; EIA, spot prices (eia_fuel_spot_prices).", session: "sessions 46 and 7534" },
   { key: "credit", sets: [D],

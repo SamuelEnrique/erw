@@ -2553,28 +2553,29 @@
     },
     {
      "id": "d5",
-     "q": "A Texas gas well produced 2,400 Mcf in 2026-11 (80 Mcf a day over its 30 days), valued at that month's Henry Hub mean. What is its tax, and what does it owe with the low-producing well credit?",
+     "q": "A Texas gas well produced 2,400 Mcf in 2026-11 (80 Mcf a day over its 30 days), valued at that month's Henry Hub mean, turned from a price per MMBtu into a price per Mcf. What is its tax, and what does it owe with the low-producing well credit?",
      "tables": [
       "eia_fuel_spot_prices"
      ],
      "day": null,
-     "answer": "Tax 545.04 USD; the Comptroller certified 1.36 USD/Mcf (2005 dollars) for the month, a 100 % credit, so it owes 0 USD.",
-     "line": "2,400 Mcf x 3.03 USD/MMBtu x Texas's gas rate = 545.04 USD; less the 100 % credit = 0 USD",
+     "answer": "Tax 563.94 USD; the Comptroller certified 1.36 USD/Mcf (2005 dollars) for the month, a 100 % credit, so it owes 0 USD.",
+     "line": "2,400 Mcf x $3.13302 per Mcf (3.03 USD/MMBtu to the cent, x 1.034 MMBtu per Mcf) x Texas's gas rate = 563.94 USD; less the 100 % credit = 0 USD",
      "steps": [
-      "The mean of 2026-11's daily Henry Hub spot prices, applied per Mcf: 3.03 USD/MMBtu.",
-      "7.5 percent of value: 545.04 USD.",
+      "The mean of 2026-11's daily Henry Hub spot prices: 3.03 USD/MMBtu.",
+      "Gas is taxed by the Mcf, and Henry Hub is quoted per MMBtu. The mean to the cent, $3.03 per MMBtu, times 1.034 MMBtu per Mcf (EIA's heat content of natural gas, 1,034 Btu a cubic foot, 2024): $3.13302 per Mcf.",
+      "7.5 percent of the value of 2,400 Mcf at that price: 563.94 USD.",
       "The well averages 90 Mcf a day or less, so it may claim the credit, set by the Comptroller's certified price for the month in 2005 dollars: 1.36 USD/Mcf (2005 dollars), which gives 100 %.",
       "With the credit: 0 USD."
      ],
-     "words": "A Texas gas well produced 2,400 Mcf in 2026-11 (80 Mcf a day over its 30 days), valued at that month's Henry Hub mean. What is its tax, and what does it owe with the low-producing well credit? | Tax  | ; the Comptroller certified  |  for the month, a  |  credit, so it owes  | . | 2,400 Mcf x  |  x Texas's gas rate =  | ; less the  |  credit =  | The mean of 2026-11's daily Henry Hub spot prices, applied per Mcf:  | . | 7.5 percent of value:  | . | The well averages 90 Mcf a day or less, so it may claim the credit, set by the Comptroller's certified price for the month in 2005 dollars:  | , which gives  | . | With the credit:  | .",
+     "words": "A Texas gas well produced 2,400 Mcf in 2026-11 (80 Mcf a day over its 30 days), valued at that month's Henry Hub mean, turned from a price per MMBtu into a price per Mcf. What is its tax, and what does it owe with the low-producing well credit? | Tax  | ; the Comptroller certified  |  for the month, a  |  credit, so it owes  | . | 2,400 Mcf x $3.13302 per Mcf ( |  to the cent, x 1.034 MMBtu per Mcf) x Texas's gas rate =  | ; less the  |  credit =  | The mean of 2026-11's daily Henry Hub spot prices:  | . | Gas is taxed by the Mcf, and Henry Hub is quoted per MMBtu. The mean to the cent, $3.03 per MMBtu, times 1.034 MMBtu per Mcf (EIA's heat content of natural gas, 1,034 Btu a cubic foot, 2024): $3.13302 per Mcf. | 7.5 percent of the value of 2,400 Mcf at that price:  | . | The well averages 90 Mcf a day or less, so it may claim the credit, set by the Comptroller's certified price for the month in 2005 dollars:  | , which gives  | . | With the credit:  | .",
      "figures": [
       {
        "where": "answer",
        "i": 1,
        "k": "sev|TX|gas|2400|2026-11|base",
-       "v": 545.0399999999998,
+       "v": 563.9436000000001,
        "u": "USD",
-       "shown": "545.04"
+       "shown": "563.94"
       },
       {
        "where": "answer",
@@ -2612,9 +2613,9 @@
        "where": "line",
        "i": 3,
        "k": "sev|TX|gas|2400|2026-11|base",
-       "v": 545.0399999999998,
+       "v": 563.9436000000001,
        "u": "USD",
-       "shown": "545.04"
+       "shown": "563.94"
       },
       {
        "where": "line",
@@ -2641,15 +2642,15 @@
        "shown": "3.03"
       },
       {
-       "where": "step2",
+       "where": "step3",
        "i": 1,
        "k": "sev|TX|gas|2400|2026-11|base",
-       "v": 545.0399999999998,
+       "v": 563.9436000000001,
        "u": "USD",
-       "shown": "545.04"
+       "shown": "563.94"
       },
       {
-       "where": "step3",
+       "where": "step4",
        "i": 1,
        "k": "sevcert|tx_lp_gas|2026-11",
        "v": 1.36,
@@ -2657,7 +2658,7 @@
        "shown": "1.36"
       },
       {
-       "where": "step3",
+       "where": "step4",
        "i": 3,
        "k": "sevcredit|tx_lp_gas|2026-11",
        "v": 100,
@@ -2665,7 +2666,7 @@
        "shown": "100"
       },
       {
-       "where": "step4",
+       "where": "step5",
        "i": 1,
        "k": "sev|TX|gas|2400|2026-11|tx_lp_gas",
        "v": 0,

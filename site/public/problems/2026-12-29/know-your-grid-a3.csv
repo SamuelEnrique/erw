@@ -1,5 +1,5 @@
 # ERW problem sets, the edition of 2026-12-29: "Know your grid: ERCOT and CAISO side by side", question 2 (a3): the rows it needs.
-# Read from the ERW live set (Supabase table series) on 2026-12-29T12:21:42Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
+# Read from the ERW live set (Supabase table series) on 2026-12-29T12:49:13Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
 # Question: Over the thirty latest days both are held (2026-11-25 to 2026-12-24), how many MWh did batteries discharge in ERCOT and in CAISO? CAISO's discharge was how many times ERCOT's?
 source,entity,variable,ts_utc,value,unit,event,note
 storage_daily_cycle,eia930:ERCO,mwh_discharged,2026-11-25T00:00:00+00:00,30206,MWh,,

@@ -7,6 +7,7 @@ import { series, type SeriesRow } from "@/lib/data";
 import severance from "@/data/severance_rules.json";
 import { BATTERY, FLEET, fullCycle } from "@/lib/battery";
 import { compute, creditPct, type Rules } from "@/lib/severance";
+import { MMBTU_PER_MCF, perMcf, perMcfWords } from "@/lib/leaseprices";   // chain 1010, TAX-13
 import fs from "node:fs";
 import path from "node:path";
 import netJson from "@/data/grid_network.json";
@@ -555,14 +556,21 @@ async function setD(): Promise<Built> {
   const gmDays = new Date(Date.UTC(Number(gm.slice(0, 4)), Number(gm.slice(5, 7)), 0)).getUTCDate();
   const cp = creditPct(lp, { period: gm });
   const cert: V = { v: cp.price!, k: `sevcert|tx_lp_gas|${gm}`, u: "USD/Mcf (2005 dollars)" }, pct: V = { v: cp.pct, k: `sevcredit|tx_lp_gas|${gm}`, u: "%" };
-  const g0 = sev("TX", "gas", 2400, gm, hh), g1 = sev("TX", "gas", 2400, gm, hh, "tx_lp_gas");
+  // chain 1010 (TAX-13): gas is taxed by the Mcf and Henry Hub is quoted per MMBtu. The month's mean, rounded to the cent
+  // as /severance rounds it (lib/leaseprices.ts monthMeans), becomes a price per Mcf at EIA's heat content (perMcf, the
+  // one constant of the calculator and the Lease tab). Until then the per-MMBtu mean was applied per Mcf.
+  const hhCent = Math.round(hh.v * 100) / 100;
+  const hhMcf: V = { ...hh, v: perMcf(Math.round(hh.v * 100) / 100) };
+  const g0 = sev("TX", "gas", 2400, gm, hhMcf), g1 = sev("TX", "gas", 2400, gm, hhMcf, "tx_lp_gas");
   const q5: Question = {
     id: "d5", tables: [SPOT],
     // session 7534 (chain 304): the month's own days; until then "80 Mcf a day over 30 days" whatever the month (August 2026, 31 days)
-    q: `A Texas gas well produced 2,400 Mcf in ${gm} (${Math.round((2400 / gmDays) * 10) / 10} Mcf a day over its ${gmDays} days), valued at that month's Henry Hub mean. What is its tax, and what does it owe with the low-producing well credit?`,
+    q: `A Texas gas well produced 2,400 Mcf in ${gm} (${Math.round((2400 / gmDays) * 10) / 10} Mcf a day over its ${gmDays} days), valued at that month's Henry Hub mean, turned from a price per MMBtu into a price per Mcf. What is its tax, and what does it owe with the low-producing well credit?`,
     answer: ["Tax ", g0, "; the Comptroller certified ", cert, " for the month, a ", pct, " credit, so it owes ", g1, "."],
-    line: ["2,400 Mcf x ", hh, " x Texas's gas rate = ", g0, "; less the ", pct, " credit = ", g1],
-    steps: [[`The mean of ${gm}'s daily Henry Hub spot prices, applied per Mcf: `, hh, "."], ["7.5 percent of value: ", g0, "."],
+    line: [`2,400 Mcf x $${hhMcf.v} per Mcf (`, hh, ` to the cent, x ${MMBTU_PER_MCF} MMBtu per Mcf) x Texas's gas rate = `, g0, "; less the ", pct, " credit = ", g1],
+    steps: [[`The mean of ${gm}'s daily Henry Hub spot prices: `, hh, "."],
+      [`Gas is taxed by the Mcf, and Henry Hub is quoted per MMBtu. The mean to the cent, $${hhCent.toFixed(2)} per MMBtu${perMcfWords(hhCent)}.`],
+      ["7.5 percent of the value of 2,400 Mcf at that price: ", g0, "."],
       ["The well averages 90 Mcf a day or less, so it may claim the credit, set by the Comptroller's certified price for the month in 2005 dollars: ", cert, ", which gives ", pct, "."],
       ["With the credit: ", g1, "."]],
     why: "Low-producing wells get tax relief when prices are low, so they are not plugged for good; the test uses a certified price, not the well's own.",

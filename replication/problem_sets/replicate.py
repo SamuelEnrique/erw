@@ -277,7 +277,7 @@ def bill_totals(date=None):
         energy, per_kwh = ONCOR_BEFORE["energy"], ONCOR_BEFORE["per_kwh"]
     total_tx = (kwh_tx * energy + sum(l["rate"] for l in tx["fixed"] if l["basis"] == "per_month")
                 + kwh_tx * sum(per_kwh))
-    return {"CA": (total_ca, x["kwh"], ca["wholesale_entity"]), "TX": (total_tx, kwh_tx, tx["wholesale_entity"])}
+    return {"CA": (total_ca, x["kwh"], ca["wholesale_entity"]), "TX": (total_tx, kwh_tx, tx["wholesale_entity"]), "date": date or ""}
 
 
 def set_b(rows, o: Out):
@@ -381,6 +381,19 @@ def sev_rules():
     return json.load(open(os.path.join(DATA, "severance_rules.json"), encoding="utf-8"))
 
 
+# Chain 1010 (TAX-13): gas is taxed by the Mcf and Henry Hub is quoted per MMBtu. The month's mean, rounded to the cent,
+# times EIA's heat content of natural gas (site/data/forecast/gas.json, btu_per_cf: 1,034 Btu a cubic foot, so 1.034
+# MMBtu per Mcf), with the page's own rounding (site/lib/leaseprices.ts perMcf). The live page does so since the day
+# below; an edition built before it applied the per-MMBtu mean per Mcf and is recomputed by that rule.
+GAS_PER_MCF_FROM = "2026-12-29"
+
+
+def per_mcf(per_mmbtu):
+    btu = json.load(open(os.path.join(DATA, "forecast", "gas.json"), encoding="utf-8"))["btu_per_cf"]
+    cent = math.floor(per_mmbtu * 100 + 0.5) / 100
+    return math.floor(cent * btu * 100 + 0.5) / 1e5
+
+
 def tax(rules, state, product, volume, price):
     """The base production tax (no fee) by the rules file's rates: Texas oil 4.6 percent of value or 4.6 cents a barrel,
     whichever is more; Louisiana oil 12.5 percent (a well completed before July 2025); New Mexico oil its three
@@ -456,7 +469,7 @@ def set_d(rows, o: Out, profile):
     o.put(f"sevcert|tx_lp_gas|{gm}", cert[gm])
     pct = next(b["pct"] for b in lp["bounds"] if b["above"] is None or cert[gm] > b["above"])
     o.put(f"sevcredit|tx_lp_gas|{gm}", pct)
-    g0 = tax(rules, "TX", "gas", 2400, H[1])
+    g0 = tax(rules, "TX", "gas", 2400, per_mcf(H[1]))   # chain 1010 (TAX-13): the price per Mcf
     o.put(f"sev|TX|gas|2400|{gm}|base", g0)
     o.put(f"sev|TX|gas|2400|{gm}|tx_lp_gas", g0 * (1 - pct / 100))
     o.words["d5"] += [gm]
@@ -648,7 +661,10 @@ def edition_value(k, rows, figs, rules, snap_ercot, bills):
         vals = [num(r) for r in rows if r["entity"] == ent and r["ts_utc"].startswith(month)]
         if not vals:
             return None
-        base = tax(rules, state, product, float(vol), sum(vals) / len(vals))
+        price = sum(vals) / len(vals)
+        if product == "gas" and bills.get("date", "") >= GAS_PER_MCF_FROM:   # chain 1010 (TAX-13): an edition built since
+            price = per_mcf(price)
+        base = tax(rules, state, product, float(vol), price)
         if opt == "base":
             return base
         pct = edition_value(f"sevcredit|{opt}|{month}", rows, figs, rules, snap_ercot, bills)

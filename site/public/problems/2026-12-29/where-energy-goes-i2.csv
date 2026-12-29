@@ -1,5 +1,5 @@
 # ERW problem sets, the edition of 2026-12-29: "Where energy goes: industry, by fuel and by state", question 2 (i2): the rows it needs.
-# Read from the ERW live set (Supabase table series) on 2026-12-29T12:21:42Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
+# Read from the ERW live set (Supabase table series) on 2026-12-29T12:49:13Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
 # Question: How much energy did the industrial sector consume in September 2026 and in September 2025, a year before, and the first is how many times the second?
 source,entity,variable,ts_utc,value,unit,event,note
 site/data/industry.json,,pf|industry.json|monthly/by_source/total/644,,2665.341,TBtu,,page file

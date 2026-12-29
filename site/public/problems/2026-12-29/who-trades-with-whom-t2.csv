@@ -1,5 +1,5 @@
 # ERW problem sets, the edition of 2026-12-29: "Who trades with whom: power between regions", question 3 (t2): the rows it needs.
-# Read from the ERW live set (Supabase table series) on 2026-12-29T12:21:42Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
+# Read from the ERW live set (Supabase table series) on 2026-12-29T12:49:13Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
 # Question: In November 2026, Tennessee's largest flow, in size, was with the Midwest. What did Tennessee report, what did the Midwest report for the same flow, and Tennessee's report was how many times the Midwest's?
 source,entity,variable,ts_utc,value,unit,event,note
 site/data/regions/trade/ten.json,,pf|regions/trade/ten.json|neighbors/MIDW/net_imports_mwh/100,,1703072,MWh,,page file

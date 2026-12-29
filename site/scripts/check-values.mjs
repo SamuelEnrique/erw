@@ -1209,8 +1209,14 @@ async function truth(check) {
       return c ? (p[0] === "sevcert" ? c.price : c.pct) : undefined;
     }
     const [, state, product, volume, month, option] = p;
-    const price = await spotMean(product === "gas" ? "eia:henry_hub" : "eia:wti_cushing", month);
+    let price = await spotMean(product === "gas" ? "eia:henry_hub" : "eia:wti_cushing", month);
     if (price === undefined) return undefined;
+    // chain 1010 (TAX-13): gas is taxed by the Mcf. Henry Hub's mean, to the cent, times EIA's heat content, as
+    // lib/leaseprices.ts perMcf (data/forecast/gas.json, btu_per_cf); the per-MMBtu mean was applied per Mcf until then
+    if (product === "gas") {
+      const btu = JSON.parse(fs.readFileSync(path.join(here, "..", "data", "forecast", "gas.json"), "utf-8")).btu_per_cf;
+      price = Math.round((Math.round(price * 100) / 100) * btu * 100) / 1e5;
+    }
     const x = { state, product, volume: Number(volume), price, ...(state === "LA" && product === "oil" ? { variant: "la_oil_pre2025" } : {}) };
     const o = R.states[state].products[product].options.find((y) => y.id === option);
     const r = S.compute(R, o ? { ...x, [o.group === "credit" ? "credit" : "option"]: { id: option, period: month } } : x);
