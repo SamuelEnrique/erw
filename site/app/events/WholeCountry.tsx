@@ -10,6 +10,7 @@ import {
   type Against, type EventRegionsFile, type RegionSummary,
 } from "@/lib/countryfiles";
 import { LICENSE_NEEDED, licenseNeeded, licenseTitle } from "@/lib/license";
+import { ordinaryShareAtLeast, ordinaryStretches } from "@/lib/ordinaryweeks";
 
 // Session 8410 (chain 503, part B): "The whole country" on each event page, and the line of regions on the index.
 // The older sections of an event page draw up to seven grids; this one draws EIA's thirteen regions of the lower 48
@@ -72,9 +73,23 @@ export function RegionsReached({ event }: { event: string }) {
     const few = rows.filter((r) => r.short && r.demand && r.demand.pct !== null);  // session 30047: too few hours for a percent
     const leftWords = (left.length ? ` Not counted, the file holding no hour of their demand with its baseline in the window: ${left.map((r) => r.name).join(", ")}.` : "")
       + (few.length ? ` Not counted, the file holding fewer than nine tenths of the window's hours of their demand: ${few.map((r) => `${r.name} (${whole(r.hoursHeld)} of ${whole(n)})`).join(", ")}.` : "");
+    // chain 1010 (ECO-09): the line read "Reached N of M regions", and N alone says little: demand stands 5 percent or
+    // more from the two years before in ordinary weeks too. The count for an ordinary two weeks stands beside it,
+    // worked out from the regions' own files of daily demand (lib/ordinaryweeks.ts), never typed.
+    const o = ordinaryStretches();
+    const windowDays = Math.round((Date.parse(file.end) - Date.parse(file.start)) / 86_400_000) + 1;
+    const dayWords = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+    const m = o ? (Number.isInteger(o.median) ? String(o.median) : o.median.toFixed(1)) : null;
     body = (
       <>
-        Reached <strong><N k={`reached|${event}|n`}>{String(hit.length)}</N></strong> of <N k={`reached|${event}|of`}>{String(withDemand.length)}</N> regions:{" "}
+        Demand stood {REACHED_PCT} percent or more from the two years before in <strong><N k={`reached|${event}|n`}>{String(hit.length)}</N></strong> of {REGION_CODES.length} regions.{" "}
+        {o && m ? (
+          <span data-ordinary-two-weeks={m} title={`Of ${whole(o.stretches)} ordinary stretches of ${o.days} days, the middle one has ${m} of the ${o.regions} regions that far from the two years before; the mean is ${o.mean.toFixed(1)}. ${hit.length} or more regions: ${ordinaryShareAtLeast(o, hit.length).toFixed(1)} percent of them. A stretch is ordinary when neither its days nor the days it is set against touch one of the nine event windows. Every run of ${o.days} days that starts from ${dayWords(o.first)} to ${dayWords(o.last)} is one, so they overlap. A region's day is set against the same weekday ${o.offsets.join(" and ")} days earlier, and a region is measured when nine tenths of the stretch's days are held with both. This event's window is ${windowDays} days long. Source: EIA Form EIA-930, daily demand by region.`}
+            className="cursor-help border-b border-dotted border-muted">An ordinary two weeks: {m}.</span>
+        ) : (
+          <>An ordinary two weeks: <Hint words="not built yet" why="The regions' files of daily demand (site/data/regions/demand/) are not all on the site yet, so the count for an ordinary two weeks is not worked out." />.</>
+        )}{" "}
+        Of <N k={`reached|${event}|of`}>{String(withDemand.length)}</N> measured:{" "}
         <Hint words={hit.length ? hit.map((r) => r.name).join(", ") : "none"}
           why={`A region is counted when its demand over the window (${file.start} to ${file.end}) stood ${REACHED_PCT} percent or more from the baseline, above or below. Default: ${REACHED_PCT} percent, this page's own choice; no publisher's threshold stands behind it. Demand over the window against the baseline, percent: ${list}.${leftWords} Source: EIA Form EIA-930, by region.`} />.{" "}
         {/* session 11000: the line is a span set as a block, which the brand's rule for links in running text (p, li,

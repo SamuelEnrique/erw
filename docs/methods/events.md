@@ -395,6 +395,19 @@ with the hold stood aside).
 - **"Reached N of 13 regions" on `/events`.** A region is counted when its demand over the window stood 5 percent or
   more from the baseline, above or below. The 5 percent is this page's own default (session 8410); no publisher's
   threshold stands behind it, and the hover says so and gives every region's percent.
+- **"Demand stood 5 percent or more from the two years before in N of 13 regions. An ordinary two weeks: M." on
+  `/events`** (chain 1010, 29 December 2026). The line read "Reached N of M regions", and N alone says little: demand
+  stands that far from the two years before in ordinary weeks too. M is the same count for an ordinary stretch of 14
+  days, worked out by the page from the regions' files of daily demand (Form EIA-930, from July 2018) and never typed.
+  A region's day is set against the mean of the same weekday 364 and 728 days earlier; a region is measured in a
+  stretch when nine tenths of its days are held with both (the rule above for a region with few hours); a stretch is
+  ordinary when neither its days nor the days it is set against touch one of the nine event windows; every run of 14
+  days is a stretch, so they overlap. On the files built on 25 December 2026 that is 1,641 stretches: the middle one
+  has 5 regions (the mean is 4.9), and M is 5. The rule moves it a little: with every day of the stretch required the
+  middle is 4 (mean 4.6), and over the 115 stretches that do not overlap the middle is 4 (mean 4.8). The hover gives
+  the number of stretches, the mean, and the share of them with as many regions as this event or more. N is counted
+  over the event's own window, 9 to 92 days long, and M over 14 days; the line now says "of 13" and then how many of
+  the 13 the file measures.
 - **What it does not do.** No estimate of a share of a shock covered by imports, no ledger of regions that gave and
   took: the pair table gives each pair's own flow and nothing is summed across pairs. No carbon intensity and no
   price by region (the file holds neither).
