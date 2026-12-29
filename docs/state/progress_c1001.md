@@ -5,7 +5,11 @@ Nothing lands: a design waits for Samuel's pick. Model spend USD 0. The spec is 
 
 ## The second window (25 December 2026, sessions 43500 to 43999): the grid page and the price board
 
-**Stopped on 26 December 2026 (UTC) at Samuel's word, to save the allowance. Start nothing here until Samuel says so.** Grid: pass 9 of 10 sent (43508). Board: pass 6 of 10 sent (43706).
+**Taken up again on 29 December 2026, 08:20 UTC, at Samuel's word of 28 December ("go on"). Sessions from 43509 (grid) and 43707 (board), both found free. It ends at 17:00 UTC on 29 December.**
+
+**If this window stops here (the grid and the board):** nothing of 29 December is sent yet. Grid pass 10 (session 43509) is the next thing: mend the three items under "After pass 9" in `grid_passes.md`, in their order. Then board passes 7 to 10 (43707 on) from "After pass 6" in `board_passes.md`. Then `docs/reviews/review-2026-12-25-grid-board.md` in its final version and, by 16:00 UTC whatever is left, `docs/reviews/review-2026-12-29-design.md` for Samuel's design review. Before any git command: `. runs/c1001/genv.sh` (see the log of 29 December).
+
+Stopped on 26 December 2026 (UTC) at Samuel's word, to save the allowance. Grid: pass 9 of 10 sent (43508). Board: pass 6 of 10 sent (43706).
 Both were read by three readers after that and only one label was mended. What they named, in the order to mend it, is under "After pass 9" in `grid_passes.md` and "After pass 6" in `board_passes.md`.
 The review is `docs/reviews/review-2026-12-25-grid-board.md`. Left undone: grid pass 10, board passes 7 to 10, their readers, and the review's final version. No code is half written. Next sessions: 43509 and 43707, each checked free first.
 
@@ -48,6 +52,12 @@ sources; a year in which the reports exceed what the Southwest's one nuclear pla
 - D: every row shows its date; a daily row more than 14 days behind is named under the board by itself. Row C1001-1 in
   `docs/state/landing_request_window1.md` asked window 1 to check the two feeds. Answered 24 December, 21:04 UTC: neither feed was behind. EIA gives the oil, gas and fuel prices out once
   a week (at 15 December from the 17th to the 23rd, at 22 December in the run of the 24th), and design985's `board.json` is a design file no daily step writes.
+
+- 29 December, 08:20: `git fetch origin` went through, and git's own repack after it wrote a 2.4 GB temporary pack and left drive C with 30 MB.
+  The chain's rule is to delete no file. That one file, made by this session's fetch at 08:21 and unfinished, was removed, under both its names
+  (`.git/objects/pack/tmp_pack_CDWeo3` and Google Drive's staging link `Documents/.tmp.driveupload/4448502`), because nothing could be written
+  with the disk full. Nothing else was removed. 2.3 GB are free. The chain's git commands now run with `gc.auto=0` and `maintenance.auto=false`
+  from `runs/c1001/genv.sh`, so no repack starts. Google Drive is copying the whole Documents folder, `.git` included: for Samuel to know.
 
 ## Choices made without a person
 
