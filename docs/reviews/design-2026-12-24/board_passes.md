@@ -170,3 +170,58 @@ Mended, in the readers' order:
 4. With three names at a chart's right edge the names no longer print over each other (seen by eye on the power chart, and mended in the chart itself).
 
 Not changed: a column for 25 December. Pass 6's trader wants it back; pass 5's three readers objected to the one it had. The three prices held for that day stay in the note under the table.
+
+## After pass 7: the readers
+
+Three fresh readers read pass 7 on 29 December.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | The page is stale and does not say so: a masthead of 29 December over "The week to 22 December", the read date in a note | No |
+| Trader | The same: the read date belongs beside the masthead, and gas storage is of 11 December | No to keeping it open; yes to sending it on weekly |
+| Designer | Six section openers of one mould: kicker, a headline of two figures, a standfirst, a chart at the right | (not asked) |
+
+To mend first, in this order:
+
+1. **Dates.** Print the day the board was read by the title, or read it again. Give each hub its newest day: the table stopped at 24 December though three hubs held the 25th.
+2. **Gas at home and abroad.** "September average" stood over Henry Hub's $2.70 of 22 December, and "Europe $22.47" under "Price" is a gap, taken over September's $2.95, which the table did not print.
+3. **The lead's "peak of 2 October, $135.51"** against the oil chart's "$138.21, 7 April".
+4. **The power table repeats a day-ahead price** ($53.85 twice for California and the Plains).
+5. **The power chart**: three tangled lines, two of one taupe; its key typed as "- -".
+6. **Which figures open**: a dotted underline under every figure and one grey sentence. Say it once by the title; underline on pointing.
+7. **Six identical section openers**: one story at the top, plain labels for sections.
+8. **The phone**: seventeen choices stacked above the state map; the world chart's "2024May Sep 2025May"; nine nav links in three rows; "The country" touching the edge.
+9. **Type and words**: "kilowatt-" broken from "hour" in a headline; "+9.0%" beside "+21%"; "+0.00"; "238 of the 1,114 are marked old: no newer figure is held", "permission is not yet recorded", "2026's are not held here yet"; unstyled disclosure triangles.
+10. **The red "1 Issue" badge** over the source line in the panel pictures.
+
+Also named: on and off the peak, Texas's day-ahead on-peak under its off-peak while real time is level (which hours count as peak, local or UTC); the battery spread of NP15 ($11.81) beside ZP26's ($46.46); "From one hub to another" sets day-ahead and real time of different days in one row; the heat rate labelled one day and using power of another; California's margins before its carbon; small lines near identical on scales of their own; holes (beside "Brent since June", right of "Texas at its peaks", under "What refiners paid", below "By region"); the history panel covers its row; nothing shows that the charts can be read by pointing; old figures (Texas's peaks of 2025, reserves of October, gas at home of July).
+
+Must not change, by the readers: headlines that state a figure; the shaded week; "The week's moves" with its bars; lines named at their ends; date and unit under a table's title; the state grid; the panel's date, CSV and source; plain admissions.
+
+## Pass 8
+
+Session 43708, 29 December. Before: `stills/board_p7_1440.jpg`, `stills/board_p7_390.jpg`. After: `stills/board_p8_1440.jpg`, `stills/board_p8_390.jpg`. The readers' table is under "After pass 7" above.
+
+Mended, in the readers' order:
+
+1. **Dates.** The board was read again: the page is now built from main's `site/data/board.json` of 28 December (commit 40f3cdc72a; passes 1 to 7 used the file of 25 December, kept beside it). The line under the title says "read on 28 December". Each hub's first figure is its own newest day-ahead price: 25 December for most, and 28 December, printed under the price, for three (Northern and Southern California, the northern Plains). Gas storage is of 18 December.
+2. **Gas at home and abroad** is two tables. "Natural gas in the United States" has Henry Hub's daily price. "How much more gas costs abroad" is headed by month, its column is "Gap", and its first group names the price the gaps are taken over ("Over the United States' $2.95").
+3. **The lead** says "its high of October, $135.51 on 2 October; the year's high was $138.21 on 7 April", so it agrees with the oil chart's two marks.
+4. **A day-ahead price that only repeats the one at its left is grey**, and the note under the table says so.
+5. **The power chart is three small charts on one scale**, one a grid, the other two grids faint behind it. No key is needed, so none is typed.
+6. **Which figures open** is said once, under the title: "Press any price for its history, its date and its source". A price is underlined when it is pointed at or reached with the keys, and no longer at rest. Under the lead's charts: "Point at a chart, or use the arrow keys on it, to read a day."
+7. **One story at the top.** A section now opens with its plain name ("Power", "Oil") and one paragraph whose first sentence is its finding, where each had a kicker, a headline of two figures and a standfirst. The strip of Brent since June runs the page's width under the lead and the week's moves, which closes the hole beside it.
+8. **The phone.** The state map's seventeen prices are one list to choose from. A chart of two years and more is marked by years alone. The section links are one row that slides.
+9. **Type and words.** A non-breaking hyphen in "kilowatt-hour"; every percent has one decimal; a pump difference is taken from the two prices as printed, and "0.00" has no sign; "their publishers ask for a permission this site does not yet have"; "2026's are not in yet"; the count of old prices is in note 1. What opens and shuts has a drawn mark.
+10. **The dev server's badge** is kept out of the trial pictures (`check.mjs`); it was never the page's.
+
+Also mended, from "Also named": the heat rate's title names both its days; California's gas margins have a second figure with the state's carbon taken off; the small lines of one grid share a scale; "From one hub to another" says that real time is of the last day held for the pair.
+
+Found in the newer file, and mended:
+
+- **25 December has no on-peak price** (a holiday), so "On and off the peak" gave six prices no place and the page stopped. Each hub's column is now of its last day with on-peak hours (24 December for Texas, 28 December for the other two), the day printed.
+- **Two hubs hold a real-time price and a difference for days their day-ahead rows do not reach.** In main's file of 28 December, California's ZP26 and the Plains' South hub end day-ahead at 25 December, while their real time and "day-ahead less real time" run to 27 December. The page shows each hub's last day with both prices (25 December for these two, printed under the figure), so a row still subtracts. The fault is main's and is named in the review page.
+
+Trials: 0 faults (see 0, check 0, lint 0, types 0). Two looks before this one failed: the first on the two findings above and on percents printed over each other on the phone (the week's columns are wider now); the second because the browser did not start (memory was at 0.7 GB), and it ran when started again.
+
+Not mended, for pass 9: the dates under a price are 11 px; holes right of "Texas at its peaks", under "What refiners paid" and below "By region"; the history panel covers its row; which hours count as peak (Texas's off-peak is dearer than its on-peak on 24 December in real time too, $30.27 against $19.99, so the day-ahead figure is not alone); NP15's battery spread beside ZP26's; old figures (Texas's peaks of 2025, reserves of October).

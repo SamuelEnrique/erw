@@ -245,3 +245,31 @@ Two new trials: storage gives no more than it takes in the country's table and i
 Not changed: the Lower 48's hours were read again from the live set, where EIA had revised a few (made 495.4 GW, was 495.3; no share moved). The average day of a month (2019 beside 2026) still draws batteries and other as one band.
 
 Not done, from "Also named": the opening chart's ordinary week against the yearly fall; which year held each record before; peak hours and steepest rises side by side; a mark on the Northwest's gap; folding the table of larger borders; "Press a region's name" under its heading.
+
+## After pass 10: read, not mended
+
+Three readers read pass 10 on 29 December. The grid page has had its ten passes, so nothing below is mended: it is what a pass 11 would take up, in this order.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | California's use line dives inside the stack at midday, under a key that says "inside it, power sent out" | No, not yet |
+| Trader | "The last whole week, 13 to 19 December" on a page dated 29 December | Keep it open, yes; send it on, not yet |
+| Designer | Headlines and decks are filled templates: the standfirst is subtraction in prose | (not asked) |
+
+To mend first, in this order:
+
+1. **The week.** The page is dated 29 December and its week is 13 to 19 December; 20 to 26 December is the last whole week. Load it, or say "the latest week held" and why. All three readers named it.
+2. **California's use, one meaning.** The table and the map card use 31.0 (the 5.9 taken in is "19% of its use"); the panel's "highest use 33.9" leaves charging out; dragging to Wednesday noon shows 36.1 used, above that highest; "Its use each year" still draws 30.3 to 32.9 (9%) beside words that say 2%. In the week chart the solid use line runs inside the stack at midday, which the key reads as power sent out while the bars beneath show power taken in. One definition everywhere, or both labelled everywhere, and charging hatched in the stack.
+3. **What is estimated is said to be.** Batteries give exactly what they take (2.2 and 2.2 in California, 5.6 and 5.6 in the country), so no losses; the "8.4 gigawatts, 25%" of the headline is the "other" band less a level 1.0 GW. Mark both as estimates where they stand, not only in note 4.
+4. **Regions against the Lower 48.** The regions sum to 498.9 made and 504.2 used against 495.4 and 501.3. Note 3 blames the Carolinas' missing hours, but at Wednesday noon, with every region reporting, they still sum to 517.0 and 526.1 against 514.1 and 522.8: about 3 GW to be explained.
+5. **Averages said to be averages.** "The country made 495 gigawatts and used 501" and "took in 5.9 gigawatts" are weekly averages (the hourly intake reached 9.2): add "on average". "Set their record" means since July 2018: say "highest since 2018".
+6. **The map's east.** The dotted arcs tangle; "1.6 GW" and "1.7 GW" hang over the Atlantic naming no pair; "0.8 or 1.9" reads as New York's figure; the 1, 3 and 5 line widths look alike. Label by pair, as the phone's list does.
+7. **Marks on the table's rows.** The Northwest's "+10%" stands bare while note 1 says to read it with care (gap 2.1 GW, 4% of use); the Southeast's "n/a" names no missing hours; "-11%" for New York and New England is unexplained.
+
+Also named: the top-right bars print "4.8" for the week beside "from 4.8 in 2019 to 2.8 so far in 2026", two 4.8s of different meaning over bars that barely move; on the phone a dragged hour draws a red line with no figure for that hour in sight, the "batteries" label is dropped so that "taken in" sits on the battery band, the region tabs wrap into four ragged rows and "Average" does not say what it returns to; thirteen region panels have equal weight and only two captions, both the same sentence; one chart form (grey bars, the last one red) is used four times; superscripts and daggers stand in display type; labels read as sums ("Use, less charging, wind and sun, up to 32.7"); flow panels with daggers where bars should be, their first labels drifting; the Carolinas' "not reported" slab fills half its panel under a header that reads as a whole week; three styles of control ("Play the week" boxed on the map and underlined elsewhere).
+
+Mended since: the red "1 Issue" badge in the pressed-state pictures was the dev server's own (its note that eval is not supported, which the console check sets aside), not the page's. The trial pictures now leave it out (`check.mjs`, session 43708), so a later pass's readers will not see it.
+
+Must not change, by the readers: the headline that states a finding and the plain admission that the reports "seem to count" charging as use; one colour a source; "made / used" on every small panel; the Carolinas' "not reported" block; "0.8 or 1.9" where two sides disagree; the phone's list of largest flows and its tap card; the numbered notes; the Gap column; California's use dashed as reported and solid with charging left out; the Southwest-to-California bars; the sums that close (net sent -2.4 against -2.3; sources 23.2 and 495.3, shares 100; 28.8 less 2.4 less 5.3 is 21.1; Canada's borders sum to each yearly bar; regional gaps within 0.1).
+
+To check in the data: one reader recalls a higher all-time peak for the Mid-Atlantic grid than the 162.6 shown, which is the highest in these reports since July 2018.

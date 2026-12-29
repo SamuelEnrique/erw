@@ -31,7 +31,7 @@ export function move(m: Move | undefined, u: string) {
   if (!m) return "";
   if (u === "percent") return `${m[1] < 0 ? "\u2212" : "+"}${Math.abs(m[1]).toFixed(2)}`;
   if (m[0] === null) return "";
-  const p = Math.abs(m[0]), s = p >= 9.95 ? Math.round(p).toLocaleString("en-US") : p.toFixed(1);
+  const p = Math.abs(m[0]), s = p >= 99.95 ? Math.round(p).toLocaleString("en-US") : p.toFixed(1);   // pass 8: one rule, a tenth of a percent, so that +9.0% does not stand beside +21%
   return `${p < 0.05 ? "" : m[0] < 0 ? "\u2212" : "+"}${s}%`;
 }
 /** A price that is itself a difference (a spread, a margin, a gap): percent of a figure near zero says nothing, so its change is told in dollars. */

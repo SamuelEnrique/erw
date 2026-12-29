@@ -15,6 +15,7 @@ export function States({ list, names, children }: { list: Measure[]; names: Reco
   const unit = (c: number) => (m.u === "cents" ? `${c}\u00a2` : `$${c}`), short = (v: number) => say(v, m.u).replace(/[$\u00a2]/g, "");
   return (
     <div className="t-all"><header className="b-head"><p className="f-kicker">State by state</p><h2 id="states" className="f-head2">{m.head}</h2><p className="f-text">{/^[A-Z][a-z]+( \d{4})?$/.test(m.t) ? `Averages for ${m.t}` : `Prices of ${m.t}`}{m.old && (m.group === "Heating" ? ", the newest held. EIA\u2019s survey runs from October to March; its later weeks are not in yet" : ", the newest held")}.</p>{children}</header>
+      <label className="t-choose"><span>Show the price of</span><select value={key} onChange={(e) => setKey(e.target.value)}>{groups.map((g) => <optgroup key={g} label={g}>{list.filter((x) => x.group === g).map((x) => <option key={x.key} value={x.key}>{x.name}</option>)}</optgroup>)}</select></label>
       <div className="t-pick">{groups.map((g) => <div key={g}><h3>{g}</h3><ul>{list.filter((x) => x.group === g).map((x) => <li key={x.key}><button type="button" aria-pressed={x.key === key} onClick={() => setKey(x.key)}>{x.name}</button></li>)}</ul></div>)}</div>
       <figure className="t-map">
         <figcaption><b>The price of {m.long}</b><span>{unitWords(m.u).replace(/^a\s/, m.u === "cents" ? "cents a " : "dollars a ")}, {m.t}</span></figcaption>
