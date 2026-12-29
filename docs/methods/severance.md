@@ -27,6 +27,7 @@ Built in session 40 for the severance tax engine v0 (`/severance`): Texas, Louis
 | `tx_code_201`, `tx_code_202` | Texas Tax Code chapters 201 (gas) and 202 (oil), https://statutes.capitol.texas.gov/Docs/TX/htm/TX.201.htm and TX.202.htm (session 41). The site's pages are a script viewer; the text is the file it loads, https://tcss.legis.texas.gov/resources/TX/htm/TX.201.htm and TX.202.htm |
 | `nm_trd_rates_2026` | TRD, New Mexico Oil and Gas Production tax rates for 09/01/2026 through 08/31/2027 by county and suffix (spreadsheet, https://www.tax.newmexico.gov/businesses/wp-content/uploads/sites/4/2026/10/2026-2027-OG-Ad-ValoremTRT-Effective-09-01-2026-08-31-2027.xlsx, kept on 26 November 2026; chain 1010). Until 29 December 2026 this was the table for 04/01/2026 through 08/31/2026 (session 41) |
 | `la_faq_gas_rate`, `la_r9036i_2026` | Louisiana Department of Revenue, "What is the severance tax rate for natural gas?" (https://revenue.louisiana.gov/tax-education-and-faqs/faqs/severance-taxes/what-is-the-severance-tax-rate-for-natural-gas/, kept on 26 November 2026), and Form R-9036i (7/26), the instructions for its gas severance return, https://dam.ldr.la.gov/taxforms/9036i-7-26.pdf (read 29 December 2026): the gas rates by period (chain 1010) |
+| `la_rib_26_016` | Louisiana Department of Revenue, Revenue Information Bulletin No. 26-016 (4 August 2026), Oilfield Site Restoration Fee Rate, July 1, 2026 to June 30, 2027, https://dam.ldr.la.gov/lawspolicies/Oilfield%20Restoration%20Fee%20RIB.vF%208.4.26_1.pdf (read 29 December 2026, chain 1010) |
 | `la_r9015i_2026` | Louisiana Department of Revenue, Form R-9015i (7/26), the instructions for its oil and condensate severance return, https://dam.ldr.la.gov/taxforms/9015i-7-26.pdf (read 29 December 2026, chain 1010) |
 
 **The Texas Tax Code itself** (chapters 201 and 202) could not be read in session 40, because the statute site is a script viewer. Session 41 read the files it loads. Each Texas rule now cites its section beside the Comptroller's page (`code` in the JSON).
@@ -125,6 +126,13 @@ Built in session 40 for the severance tax engine v0 (`/severance`): Texas, Louis
 - The horizontal shares are worked from the Department's horizontal rate against its full rate: 3.54 cents of 17.7 and 5.02 of 25.1 are each a fifth, and 5.0 percent of value against 12.5 leaves 60 percent exempt. For a well completed on or after 1 July 2025 the oil return gives 1.3 percent of value, 80 percent off the 6.5 percent rate, which the share gives too.
 - A Louisiana gas month outside July 2022 to June 2027 shows no dollars in the lease tool, and the rows to check name it. An oil month outside those years is taxed at the base rate; a rule above that has no row for the month is not flagged and, if ticked, is not applied.
 - The check: 10,000 Mcf owe $1,770.00 in March 2023, $2,510.00 in January 2024, $980.00 in January 2025, $1,052.00 in January 2026 and $1,514.00 in August 2026.
+
+**Fee, shown apart from the tax and the savings (chain 1010, 29 December 2026):** the Oilfield Site Restoration Fee (La. R.S. 30:87), $0.04 per barrel of crude oil and of condensate and $0.004 per Mcf of natural gas and casing head gas for July 1, 2026 to June 30, 2027 (`la_rib_26_016`).
+
+- The state sets the fee again each July 1, on the prices of the year before, so the rules file holds only the year the bulletin covers. A Louisiana month outside it is taxed as before and its fee says "not held": the lease tool's fee figure leaves that month out and names it, and a file with no other fee shows "not held" in place of a figure.
+- This is the full rate. Since 1 July 2026 the fee of reduced-rate production is a share of it (incapable oil wells 50 percent, stripper oil wells 25 percent, low pressure oil wells 40 percent of the gas fee, incapable gas wells 17.5 percent of the gas fee); those shares are not computed.
+- Until that day no Louisiana fee was held, and the tool's note said so.
+- The check: the sample lease's fees are $405.24, of which $331.44 are Louisiana's (6,520 barrels of oil and 78 of condensate at $0.04, and 16,880 Mcf at $0.004) and $73.80 Texas's.
 
 **Oil:**
 
@@ -282,13 +290,13 @@ A flag means a lease **may** qualify, never that it qualifies. Not tax advice.
 
 **Louisiana:**
 
-- the oilfield site restoration fee (R.S. 30:87, amended by Act 662 of 2026), which is a fee, not severance tax;
+- the oilfield site restoration fee of any year but July 2026 to June 2027, and its reduced shares for stripper, incapable and low pressure wells (the full fee of that year is computed since chain 1010: see Louisiana above);
 - the posted field price comparison;
 - the natural gas liquids rules beyond the gas rate.
 
 **New Mexico:**
 
-- rates from September 2026: TRD's table for 2026-27 was not yet published;
+- the district rates of a month before September 2026: the file holds one table, TRD's for September 2026 to August 2027 (chain 1010; this line said the 2026-27 table was not yet published);
 - the rule that sets the conservation tax at 0.19 or 0.24 percent (the table shows 0.24 for oil from April 2026);
 - any price-based change in the emergency school or severance tax;
 - New Mexico's reduced rates for stripper wells, enhanced recovery or well workovers (the NMSA text, on NMOneSource, could not be read as text);
@@ -327,7 +335,7 @@ Both tabs end with the downloads of `eia_fuel_spot_prices` and, since session 75
 
 - `unit`: bbl or Mcf.
 - `base`: the taxes at the base rate, in the order the page lists them. Each has a `basis` (`pct_value`: a share of the taxable value; `per_unit`: dollars a unit of volume) and a `rate`: a number; `variant` (Louisiana oil: the rate of the well's completion, from `variants`, the first when none is chosen); or `district` (New Mexico's ad valorem production rate, from the district chosen, 0 when none is). `min_per_unit` (Texas oil, 0.046) is a floor in dollars a unit.
-- `fees`: dollars a unit, shown apart.
+- `fees`: dollars a unit, shown apart. A fee with `periods` (Louisiana's, chain 1010) takes the row that covers the production month, as a rate held by period does; with no month, `per_unit`.
 - `options`: the reduced rates and exemptions (`group` `rate`, one at a time) and the credit that stacks (`group` `credit`, Texas oil only). The `kind` says how each changes the tax (below).
 - `value_deduction` (a state's): the products whose value takes a deduction, and `royalty` true for New Mexico.
 
@@ -346,7 +354,7 @@ Both tabs end with the downloads of `eia_fuel_spot_prices` and, since session 75
    - `credit_tier`: the first base tax x (1 less the credit percent).
 6. **The credit percent** of a Texas low-producing credit is read from the certified price of the report period in `certified.prices`: the first of `bounds` whose `above` the price is over sets the percent, and the last bound has no floor. A period the file does not hold earns no credit. The calculator's default period is the first the file lists, its latest.
 7. **The credit** (Texas low-producing oil lease) multiplies the tax after the reduced rate by (1 less its percent).
-8. **Savings** = tax at the base rate less tax with the exemptions chosen. **Fees** = volume x each fee, apart.
+8. **Savings** = tax at the base rate less tax with the exemptions chosen. **Fees** = volume x each fee, apart; a fee held by period is that of the production month, and a month no row covers has no fee figure ("not held").
 
 Nothing is rounded before display. A dollar figure is shown to the cent, a rate to four decimals of a percent or of a cent.
 
@@ -394,7 +402,7 @@ The page's fold "Decisions on this page" lists these 14, each with its default a
 | Deductions only where the rule states them (Louisiana's on oil and, since chain 1010, on condensate) | 0 | La. R.S. 47:633(A)(3)(a) and (A)(4); TRD | the deduction boxes |
 | New Mexico's ad valorem rate by district | not chosen: left out | TRD's table, September 2026 to August 2027 | the district list; `nm_district` |
 | No tax rounded on its own | none | TRD's calculation note says New Mexico rounds each | not a setting |
-| Texas's two fees apart | apart | the Comptroller's pages | not a setting |
+| Texas's two fees apart, and since chain 1010 Louisiana's oilfield site restoration fee of July 2026 to June 2027 | apart | the Comptroller's pages; Louisiana's RIB No. 26-016 | not a setting |
 | A flag is the file's numbers meeting a threshold; the best one a line | nothing ticked | each rule's cited page | the ticks under a well |
 | A gas well's three months before, when it produced in each | three months | the Comptroller's page; session 57 | not a setting |
 

@@ -57,9 +57,10 @@ export const SEVERANCE_DECISIONS: SeveranceDecision[] = [
     def: "No rounding of a single tax.",
     source: "New Mexico Taxation and Revenue Department, OGT Return Tax Due Calculation Method (Rev. 1, 2017)." },
   { key: "fees-apart",
-    text: "Texas's two regulatory fees (USD 0.00625 a barrel of oil, USD 0.000667 per Mcf of gas) are shown on their own line and are in neither the tax nor the savings.",
+    // chain 1010, TAX-15 (29 December 2026): Louisiana's fee is held too, for the one year its bulletin covers
+    text: "Texas's two regulatory fees (USD 0.00625 a barrel of oil, USD 0.000667 per Mcf of gas) and Louisiana's oilfield site restoration fee (USD 0.04 a barrel of oil and condensate, USD 0.004 per Mcf of gas, for July 2026 to June 2027) are shown on their own line and are in neither the tax nor the savings. A Louisiana month of a lease file outside that year shows no fee and says \"not held\". No fee of New Mexico is held.",
     def: "Shown apart.",
-    source: "Texas Comptroller, Crude Oil Production Tax and Natural Gas Production Tax pages." },
+    source: "Texas Comptroller, Crude Oil Production Tax and Natural Gas Production Tax pages; Louisiana Department of Revenue, Revenue Information Bulletin No. 26-016 (August 4, 2026), read 29 December 2026." },
   { key: "may-qualify",
     text: "In the lease tool a rule is flagged when the file's own numbers meet its thresholds, and a well's potential savings take, for each month and product, the one flagged rule that saves the most. The state still certifies or designates the well. Tick or untick each rule under the well.",
     def: "Nothing ticked unless the file's exemptions column claims it.",

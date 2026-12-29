@@ -141,8 +141,19 @@ const la = lease(file([
   { state: "LA", well_id: "HORIZONTAL", month: "2026-10", gas_mcf: 300000, completion_date: "2026-03-15", depth_ft: 12000, horizontal: "yes", well_type: "gas" },
 ]));
 const lw = words(la);
-const tip8 = tipOf(la, "lease-fees-not-held");
-ok(/data-fees-held="0"/.test(la) && tip8 && tip8.includes("The rules file holds regulatory fees for Texas only") && tip8.includes("La. R.S. 30:87"), "row 8: a Louisiana file's fees card reads not held, and its tip says which fees the rules file holds");
+// chain 1010, TAX-15 (29 December 2026): Louisiana's oilfield site restoration fee is held for July 2026 to June 2027, so
+// this October 2026 file has a fee: 155 bbl x 0.04 + 300,000 Mcf x 0.004 = $1,206.20. The check held "not held" for
+// every Louisiana file, with a tip that began "The rules file holds regulatory fees for Texas only"; "not held" and its
+// tip are now checked on the same two wells in June 2026, a month the bulletin does not cover.
+const card3 = (html) => words((html.match(/<div[^>]*data-lease-card="3"[^>]*>([\s\S]*?)<\/div><\/div>/) ?? ["", ""])[1]);
+ok(/data-fees-held="1"/.test(la) && card3(la).includes("$1,206.20") && !tipOf(la, "lease-fees-not-held"), "row 8: a Louisiana file of October 2026 draws its fee, $1,206.20 (chain 1010, TAX-15)");
+const laJune = lease(file([
+  { state: "LA", well_id: "STRIPPER", month: "2026-06", oil_bbl: 155, oil_price: 70, completion_date: "1985-06-01", days_produced: 30, well_type: "oil" },
+  { state: "LA", well_id: "HORIZONTAL", month: "2026-06", gas_mcf: 300000, gas_price: 3, completion_date: "2026-03-15", depth_ft: 12000, horizontal: "yes", well_type: "gas" },
+]));
+const tip8 = tipOf(laJune, "lease-fees-not-held");
+ok(/data-fees-held="0"/.test(laJune) && card3(laJune).includes("not held") && tip8 && tip8.includes("Texas's two cleanup fees") && tip8.includes("La. R.S. 30:87") && tip8.includes("2026-07-01 to 2027-06-30") && tip8.includes("no rate for 2026-06 is held") && tip8.includes("No fee of New Mexico is held."), "row 8: a Louisiana file of June 2026 reads not held, and its tip says which fees the rules file holds and for which year");
+ok(!/Regulatory fees \(not in the tax\) \$0\.00/.test(words(laJune)), "row 8: no fee of $0.00 is drawn for a month whose fee is not held");
 ok(!/Regulatory fees \(not in the tax\) \$0\.00/.test(lw), "row 8: no fee of $0.00 is drawn for a state whose fees are not held");
 ok(lw.includes("$47,397.61") && lw.includes("$46,903.20") && lw.includes("month 8 of 18 from completion"), "case 4: base tax $47,397.61, potential savings $46,903.20, the horizontal well in month 8 of 18");
 const strip = calc({ state: "LA", product: "oil", volume: 155, price: 102.07, option: "la_stripper" });

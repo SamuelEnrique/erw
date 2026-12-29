@@ -233,12 +233,16 @@ export type Line = {
   line: number; state: string; well: string; key: string; month: string; product: Product; unit: string;
   volume: number; price: number | null; priceSource: string; base: number | null; withTicked: number | null;
   ticked: string[]; fees: number; flags: Flag[]; best: number; notes: string[];
+  feeGap?: boolean;   // chain 1010, TAX-15: a fee of this line has no row for the month, so `fees` is not the whole of it
 };
 export type WellSum = { key: string; state: string; well: string; months: number; base: number; withTicked: number; fees: number; potential: number };
 export type Opportunity = { key: string; state: string; well: string; id: string; name: string; cite: string; months: string[]; savings: number };
 export type Analysis = {
   lines: Line[]; wells: WellSum[]; lease: { base: number; withTicked: number; fees: number; potential: number };
   opportunities: Opportunity[]; issues: Issue[];
+  // chain 1010, TAX-15: the fees the rules file has no row for (one line a rule and month), and how many lines had a
+  // fee computed. Louisiana's fee is held for July 2026 to June 2027 only
+  feeGaps: string[]; feeLines: number;
 };
 
 type Ctx = { rules: Rules; engine: Engine; byWell: Map<string, Map<string, WellMonth>>; rows: WellMonth[] };
@@ -485,6 +489,8 @@ export function analyzeLease(rules: Rules, engine: Engine, rows: WellMonth[], op
   const c: Ctx = { rules, engine, byWell, rows };
   const lines: Line[] = [];
   const issues: Issue[] = [];
+  const feeGaps = new Set<string>();   // chain 1010, TAX-15
+  let feeLines = 0;
   for (const r of [...rows].sort((a, b) => a.key.localeCompare(b.key) || a.month.localeCompare(b.month))) {
     const ticks = opts.ticks[r.key] ?? [];
     for (const product of PRODUCTS) {
@@ -518,6 +524,10 @@ export function analyzeLease(rules: Rules, engine: Engine, rows: WellMonth[], op
       }
       line.base = res.baseTotal;
       line.fees = res.fees.reduce((a, f) => a + f.amount, 0);
+      for (const f of res.fees) {
+        if (f.notHeld) { feeGaps.add(f.notHeld); line.feeGap = true; line.notes.push(`fee not held: ${f.notHeld}`); }
+        else feeLines++;
+      }
       if (r.state === "LA" && prod.variants?.length) line.notes.push(r.facts.completion ? `completed ${r.facts.completion}: ${pctTxt(res.base[0].rate)}` : `completion_date not given: ${pctTxt(res.base[0].rate)}, the rate for wells completed before July 1, 2025`);
       // the reader's ticks: one rate-group option per product, and the credit (Texas oil)
       const own = ticks.map((id) => optionOf(rules, r.state, product, id)).filter((o): o is Option => !!o);
@@ -566,6 +576,7 @@ export function analyzeLease(rules: Rules, engine: Engine, rows: WellMonth[], op
   return {
     lines, wells: ws, lease: { base: sum("base"), withTicked: sum("withTicked"), fees: sum("fees"), potential: sum("potential") },
     opportunities: [...opp.values()].sort((a, b) => b.savings - a.savings || a.key.localeCompare(b.key)), issues,
+    feeGaps: [...feeGaps].sort(), feeLines,
   };
 }
 
@@ -626,7 +637,7 @@ export function toCsv(a: Analysis, rulesVersion: string): string {
   ];
   for (const l of a.lines) {
     out.push([l.state, l.well, l.month, l.product, l.volume, l.unit, l.price ?? "", l.priceSource, r4(l.base), r4(l.withTicked),
-      l.ticked.join(";"), r4(l.fees),
+      l.ticked.join(";"), l.feeGap ? "" : r4(l.fees),
       l.flags.map((f) => (f.info ? `${f.id}: ${f.test}` : `${f.id} (saves ${r4(f.savings)}): ${f.test}`)).join(" | "),
       r4(l.best), l.notes.join(" | ")].map(q).join(","));
   }

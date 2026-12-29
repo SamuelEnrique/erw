@@ -67,7 +67,7 @@ for (const [name, text] of Object.entries(spec.analyze ?? {})) {
     const parsed = L.parseLease(text === "SAMPLE" ? L.SAMPLE_CSV : text, rules);
     const file = L.ticksFromFile(rules, parsed.rows);
     const a = L.analyzeLease(rules, { compute: S.compute, creditPct: S.creditPct }, parsed.rows, { prices: book, ticks: spec.ticks === "file" ? file.ticks : {} });
-    out.analyze[name] = { errors: parsed.errors, lines: a.lines, wells: a.wells, lease: a.lease, issues: a.issues, csv: L.toCsv(a, rules.version) };
+    out.analyze[name] = { errors: parsed.errors, lines: a.lines, wells: a.wells, lease: a.lease, issues: a.issues, feeGaps: a.feeGaps, feeLines: a.feeLines, csv: L.toCsv(a, rules.version) };
   } catch (e) { out.errors[`analyze ${name}`] = String(e?.message ?? e); }
 }
 if (spec.decisions) {
