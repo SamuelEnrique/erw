@@ -1,14 +1,14 @@
 # The Grid and the price board: for Samuel
 
-Final version, 29 December 2026 (the first was of 26 December, with the grid at nine passes and the board at six). The grid has its ten passes. The board has nine, and its tenth is under way as this is written; the last line says when this page was last true. Both pages work, pass their checks and are pushed to `wip/c1001-front`. Nothing has landed and no visitor sees them. What you decide is on one page: [review-2026-12-29-design.md](review-2026-12-29-design.md).
+Final version, 29 December 2026 (the first was of 26 December, with the grid at nine passes and the board at six). Each page has its ten passes; the last line says when this page was last true. Both pages work, pass their checks and are pushed to `wip/c1001-front`. Nothing has landed and no visitor sees them. What you decide is on one page: [review-2026-12-29-design.md](review-2026-12-29-design.md).
 
 | | The Grid | The price board |
 |---|---|---|
 | Address, on a local server | `/design/grid` | `/design/board` |
-| Passes done | 10 of 10 | 9 of 10 |
-| Last graphics editor: would you run it? | No, not yet (pass 10) | Yes, after fixes (pass 8; pass 9's reader is reading) |
-| Last trader: would you keep it? | Keep it open, yes; send it on, not yet (pass 10) | Keeps the fuels half open; would not send it to a power desk yet (pass 8) |
-| Stills | `design-2026-12-24/stills/grid_p10_1440.jpg`, `grid_p10_390.jpg` | `design-2026-12-24/stills/board_p9_1440.jpg`, `board_p9_390.jpg` |
+| Passes done | 10 of 10 | 10 of 10 |
+| Last graphics editor: would you run it? | No, not yet (pass 10) | Yes, once three faults are fixed (pass 9; pass 10 mended them, and its reader is reading) |
+| Last trader: would you keep it? | Keep it open, yes; send it on, not yet (pass 10) | Would send it on as a dated, sourced reference and open it weekly; not keep it open on a desk (pass 9) |
+| Stills | `design-2026-12-24/stills/grid_p10_1440.jpg`, `grid_p10_390.jpg` | `design-2026-12-24/stills/board_p10_1440.jpg`, `board_p10_390.jpg` |
 | Every pass, with what is left to mend | `design-2026-12-24/grid_passes.md` | `design-2026-12-24/board_passes.md` |
 
 The readers are Claude agents in those roles, given only pictures. Nobody outside has seen these pages.
@@ -32,9 +32,10 @@ The grid, none of it mended (it has its ten passes):
 
 The board:
 
-6. **Its power story is of Christmas Day.** 25 December is the newest day every hub holds, so the lead compares grids on a holiday. For 28 December the file has three hubs only.
-7. **Differences can stand a cent from the two prices beside them** ($27.88, $23.42 and $4.47). Each difference is a price of its own with a history, taken before rounding. The line under the table says so.
-8. **What its last readers named and no pass has mended** is listed under "Not mended" at the end of pass 9 in the pass log: chiefly holes under two oil tables, one table mould for twenty tables, and old months (September, July) beside daily prices.
+6. **Its power story is of Christmas Day.** 25 December is the newest day every hub holds, so the lead compares grids on a holiday (since pass 10 it names the day). For 28 December the file has three hubs only.
+7. **A difference's history can stand a cent from the difference printed.** Since pass 10 a difference in a table is the two printed prices subtracted ($27.88 less $23.42 is $4.46); the history it opens is the series, taken before rounding ($4.47). The line under the hub table says so.
+8. **"Average of three $102.30"** stands beside Brent $116.80, Dubai $93.30 and WTI $96.90, whose mean is $102.33. The figure is the publisher's own.
+9. **What its last readers named and no pass has mended** is listed under "Not mended" at the end of pass 10 in the pass log: chiefly holes under three tables, one mould for five sections and twenty tables, and old months (September, July) and a summer of 2025 beside daily prices.
 
 ## For Samuel's ruling
 
@@ -69,4 +70,4 @@ Read again in main's board file of 28 December unless a line says otherwise.
 - Each page's data file is built by hand from main's files (`docs/state/c1001/tools/grid_data.py`, `board_all.py`). A landing needs a step in the daily run that builds them.
 - A red "1 Issue" badge in earlier pictures was the dev server's own, not the pages'. The pictures now leave it out.
 
-Last true: 29 December 2026, 09:50 UTC.
+Last true: 29 December 2026, 09:57 UTC.

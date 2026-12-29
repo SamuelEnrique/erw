@@ -8,7 +8,7 @@ Energy Research Warehouse (ERW), chain 1001. Everything is on the branch `wip/c1
 |---|---|---|
 | 1 | The front page (`/design/front`, 48 passes, finished) | **land**, **change**, or **drop** |
 | 2 | The Grid (`/design/grid`, 10 passes) | **land**, **change**, or **drop** |
-| 3 | The price board (`/design/board`, 9 passes so far) | **land**, **change**, or **drop** |
+| 3 | The price board (`/design/board`, 10 passes, its last) | **land**, **change**, or **drop** |
 | 4 | If the front page lands before the other two: its "Continued: The grid" and its price links go to main's `/grid` and `/board` until those land | **yes** or **no** |
 | 5 | The three pages follow your spec of 24 December (`docs/design/front_spec.md`), not `docs/brand.md` of 12 October. If any lands, does the spec become the site's design document? | **yes**, or **these pages only** |
 | 6 | The new head and its nine links (Prices, The grid, Datacenters, Storage, Policy, Research, Forecast, Data, About) replace main's six menus on every page | **yes**, **these pages only**, or **no** |
@@ -59,12 +59,12 @@ Its last readers (pass 10): the graphics editor would not run it yet; the trader
 
 ## 3. The price board
 
-| | Main today (`/board`) | The design, pass 9 |
+| | Main today (`/board`) | The design, pass 10 |
 |---|---|---|
-| 1440 | <a href="design-2026-12-24/stills/main_board_1440_top.jpg"><img src="design-2026-12-24/stills/main_board_1440_top.jpg" width="430" alt="Main's price board at 1440: twelve tiles of prices, a strip of eight more and a list of links to closed groups"></a> | <a href="design-2026-12-24/stills/board_p9_1440_top.jpg"><img src="design-2026-12-24/stills/board_p9_1440_top.jpg" width="430" alt="The design at 1440: a headline on oil and gas, two charts and the week's moves ranked"></a> |
-| 390 | <a href="design-2026-12-24/stills/main_board_390_top.jpg"><img src="design-2026-12-24/stills/main_board_390_top.jpg" width="220" alt="Main's price board on a phone"></a> | <a href="design-2026-12-24/stills/board_p9_390_top.jpg"><img src="design-2026-12-24/stills/board_p9_390_top.jpg" width="220" alt="The design on a phone"></a> |
+| 1440 | <a href="design-2026-12-24/stills/main_board_1440_top.jpg"><img src="design-2026-12-24/stills/main_board_1440_top.jpg" width="430" alt="Main's price board at 1440: twelve tiles of prices, a strip of eight more and a list of links to closed groups"></a> | <a href="design-2026-12-24/stills/board_p10_1440_top.jpg"><img src="design-2026-12-24/stills/board_p10_1440_top.jpg" width="430" alt="The design at 1440: a headline on oil and gas, two charts and the week's moves ranked"></a> |
+| 390 | <a href="design-2026-12-24/stills/main_board_390_top.jpg"><img src="design-2026-12-24/stills/main_board_390_top.jpg" width="220" alt="Main's price board on a phone"></a> | <a href="design-2026-12-24/stills/board_p10_390_top.jpg"><img src="design-2026-12-24/stills/board_p10_390_top.jpg" width="220" alt="The design on a phone"></a> |
 
-The whole page: main at [1440](design-2026-12-24/stills/main_board_1440.jpg) and [390](design-2026-12-24/stills/main_board_390.jpg); the design at [1440](design-2026-12-24/stills/board_p9_1440.jpg) and [390](design-2026-12-24/stills/board_p9_390.jpg). Every pass: [`board_passes.md`](design-2026-12-24/board_passes.md).
+The whole page: main at [1440](design-2026-12-24/stills/main_board_1440.jpg) and [390](design-2026-12-24/stills/main_board_390.jpg); the design at [1440](design-2026-12-24/stills/board_p10_1440.jpg) and [390](design-2026-12-24/stills/board_p10_390.jpg). Every pass: [`board_passes.md`](design-2026-12-24/board_passes.md).
 
 What changed, and why:
 
@@ -72,7 +72,7 @@ What changed, and why:
 2. **All 1,114 prices are on the page in ruled tables by subject.** Power, oil, gas, the pump, state by state, and the world. Main keeps most rows in closed groups behind a list of links. In the design any price is a button that opens its history, its date and its source at the foot of the window.
 3. **The states are a map.** Seventeen prices by state (electricity, gas, heating, plant fuel) are one grid of squares, darker the more a state pays, where main has long monthly tables.
 
-Its last readers (pass 8): the graphics editor would run it after fixes; the trader would keep its fuels half open and not yet send it to a power desk. Both named the same first fault, a power story whose figures were in no row of its table, and pass 9 mended it (one day a table). Pass 9's readers are reading now; pass 10, the board's last, follows if the time allows, and the stills above are replaced when it does.
+Its last readers whose answers are in (pass 9): the graphics editor would run it once three faults were fixed; the trader would send it on as a dated, sourced reference and open it weekly, not keep it open on a desk. Both checked the sums and found them to agree but for a cent in the differences. Pass 10, the board's last, mended what they named (the holiday named, "same day" for a repeated price, the count of old prices at the top, differences as the printed prices subtracted, the small power charts as seven-day means). Pass 10's readers are reading now; their answers go under "After pass 10: read, not mended" in the pass log and nothing more is mended.
 
 **The question: land it, change what, or drop it?**
 
@@ -87,4 +87,4 @@ Its review page is on another branch, `wip/c1002-thesis-look`: [review-2026-12-2
 - The front page's stills are of 24 December, when it was finished; its figures are of that week. The Grid's are of 13 to 19 December. The board's are of 28 December.
 - The readers named throughout are Claude agents given only pictures. Nobody outside has seen these pages.
 
-Last true: 29 December 2026, 09:40 UTC.
+Last true: 29 December 2026, 09:57 UTC.
