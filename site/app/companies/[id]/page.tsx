@@ -17,6 +17,10 @@ import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag 
 
 export const dynamic = "force-dynamic";
 const SHOWN = 50;   // rows a table shows on the page, folded (session 3308: the page ran to 14,000 px open); every public row is in the download
+// chain 1010, AST-07: the "Year of Update" of the NRC's dataset of operating reactors, whose parent company column is where
+// most parents here come from (nrc_power_reactors, x_dataset_year: 2022 on every row that names a parent). A plant sold
+// since then still shows the parent of that year. tests/test_c1010_ast07.py reads the table and fails when the year moves.
+const NRC_PARENT_YEAR = 2022;
 const FUEL_ORDER = ["solar", "wind", "gas", "coal", "nuclear", "hydro", "storage", "oil", "geothermal", "other"];
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
@@ -153,7 +157,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ id: st
             <dl>
               <Fact label="Kind" tip={<Tip id="c-kind" label="How the kind was set">{`Set by: ${c.kind_basis}. The first of regulator, lab or hyperscaler, OEM, utility, IPP, lender or investor, developer, operator, power marketer, other that its rows show; other where no rule applies.`}</Tip>}>{c.kind}</Fact>
               {c.segment ? <Fact label="Segment" tip={<Tip id="c-seg" label="How the segment was set">{`By ${c.segment_basis || "kind"}: the fuel or line with the most MW across its plants, plans and queue positions.`}</Tip>}>{c.segment}</Fact> : null}
-              {c.parent ?<Fact label="Parent" tip={<Tip id="c-parent" label="Where the parent is stated">{`Stated by ${c.parent_basis}. A parent is a second field, never in place of the name: its figures are not summed with this company's, and its other companies are rows of their own.`}</Tip>}>{c.parent_id ? <Link href={`/companies/${c.parent_id}`}>{c.parent}</Link> : c.parent}</Fact> : null}
+              {c.parent ?<Fact label={c.parent_basis.startsWith("nrc_power_reactors") ? `Parent, as the NRC listed it in ${NRC_PARENT_YEAR}` : "Parent"} tip={<Tip id="c-parent" label="Where the parent is stated">{`Stated by ${c.parent_basis}.${c.parent_basis.startsWith("nrc_power_reactors") ? ` The NRC's dataset of operating reactors gives its own "Year of Update" as ${NRC_PARENT_YEAR}: a plant sold or a company renamed since then still shows the parent of that year.` : ""} A parent is a second field, never in place of the name: its figures are not summed with this company's, and its other companies are rows of their own.`}</Tip>}>{c.parent_id ? <Link href={`/companies/${c.parent_id}`}>{c.parent}</Link> : c.parent}</Fact> : null}
               {c.eia_utility_id ? <Fact label="EIA utility id" tip={<Tip id="c-eia" label="The EIA id">Every row carrying this id in EIA-860, EIA-860M and EIA-861 is this company, whatever name the row gives it. Another id is another company, even of the same group: a holding company&apos;s operating utilities and project companies are listed apart and not summed here.</Tip>}><span className="font-mono">{c.eia_utility_id}</span></Fact> : null}
               {c.hq_state ? <Fact label="Owner&apos;s address state" tip={<Tip id="c-hq" label="Where the state is stated">{c.hq_basis}: the state of the owner&apos;s address in EIA-860&apos;s owner schedule, an address on a form, not a stated headquarters; it is often none of the states the company&apos;s rows name.</Tip>}>{c.hq_state}</Fact> : null}
               {c.grids.length ? <Fact label="Grids">{c.grids.join(", ")}</Fact> : null}
