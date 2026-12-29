@@ -26,7 +26,7 @@ import { attempt } from "@/lib/supabase";
 import { doorsFor, ERW_SENTENCE, REVIEW_LIMITS, type Door } from "@/lib/start";
 import { counts } from "@/lib/about";  // session 12410 (hostile read S1): one count for /start, /about and /data
 import { INDEX } from "@/lib/datacenterdata";
-import { DEFAULTS, gpuHour, hrefOf, loadWords, two, usdShort } from "@/lib/datacenter";
+import { DEFAULTS, RATED_MAX_WORDS, gpuHour, hrefOf, loadWords, two, usdShort } from "@/lib/datacenter";
 import { inputsFrom, loadModel } from "@/app/cost-of-power/model";
 import { approvedFindings } from "@/lib/daily";
 import { todayPacific } from "@/lib/dailyrules";
@@ -144,7 +144,7 @@ export default async function Start({ searchParams }: { searchParams: Promise<Re
                     { value: <span data-stat="gpu_hour">{gpuHour(s12.per!, DEFAULTS.gpu, DEFAULTS.pue).toFixed(4)}</span>, unit: "USD", label: "Per GPU-hour, power alone" },
                   ]}
                   sentence={<span data-summary="1">{loadWords(x)} at {placeWords}, buying {m.market}, {m.l12Span ?? "the last twelve months"}. Wholesale energy only, before delivery and fees.</span>}
-                  source={m.side ? <>Source: {gridName}&apos;s own {m.market} prices at {x.region}, {m.side.tables.join(" and ")}; computed by the ERW as the Datacenters page computes them, at {DEFAULTS.gpu} kW per GPU and an overhead ratio of {DEFAULTS.pue}. <Link href={DC_METHOD}>Method note</Link>.</> : null} />
+                  source={m.side ? <>Source: {gridName}&apos;s own {m.market} prices at {x.region}, {m.side.tables.join(" and ")}; computed by the ERW as the Datacenters page computes them, at {DEFAULTS.gpu} kW per GPU, <span data-rated-max="1">{RATED_MAX_WORDS}</span>, and an overhead ratio of {DEFAULTS.pue}. <Link href={DC_METHOD}>Method note</Link>.</> : null} />
               ) : (
                 <p className="m-0 text-base" data-summary="1">
                   {M.ok ? (m?.failed ? `The price files could not be read, so no figure is shown: ${m.failed}` : `No price is held for ${x.region} in ${gridName} for the last twelve months.`) : `The prices were not read just now, so no figure is shown: ${M.reason}`}
