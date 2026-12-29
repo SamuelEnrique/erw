@@ -33,8 +33,8 @@ LIVE = ["know-your-grid", "prices-and-your-bill", "when-the-grid-broke", "storag
 # page file -> the sentences of chain 1010 it must draw (the item in brackets)
 DRAWN = {
     "when-the-grid-broke": [
-        "The two baseline days are 24 December 2021 and 25 December 2020, when offices and factories were shut.",      # TEA-13
-        "Each reached the cap of its day: 9,000 dollars in 2021, and 5,000 since 1 January 2022.",                      # TEA-14
+        "The two baseline days are 24 December 2021 and 25 December 2020, when offices and factories were shut.",      # TEA-14
+        "Each reached the cap of its day: 9,000 dollars in 2021, and 5,000 since 1 January 2022.",                      # TEA-13
     ],
     "networks-and-money": [
         "Its exports are about the output of the Palo Verde nuclear plant, which stands in its area and belongs mostly to other utilities.",   # TEA-24
