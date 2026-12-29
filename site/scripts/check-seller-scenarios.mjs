@@ -266,7 +266,7 @@ try {
   check(near(s.cells["a|npv"].raw, r0.npv) && (r0.irr === null ? s.cells["a|irr"].raw === null : near(s.cells["a|irr"].raw, r0.irr)) && near(s.cells["a|contract"].raw, F.contractPrice(d, tw.energyKw)),
     "NPV, IRR and the contract price are the library's on the page's revenue and energy", `${s.cells["a|npv"].text} | ${s.cells["a|irr"].text} | ${s.cells["a|contract"].text}`);
   check(near((s.cells["a|contract"].raw * tw.energyKw - d.fom) / F.debtService(d), 1.25, 1e-9), "at the contract price, coverage is 1.25", s.cells["a|contract"].text);
-  check(/^Scenario A, 100 MW of solar: at a hurdle rate of 12 percent and after federal income tax at 21 percent, NPV is USD -?[\d,.]+( million| billion)?\.$/.test(s.sentence ?? ""), "the sentence states the number (session 208: at a hurdle rate of 12)", s.sentence ?? "");
+  check(/^Scenario A, 100 MW of solar: at a hurdle rate of 12 percent and after federal income tax at 21 percent, NPV is USD -?[\d,.]+( million| billion)?\. This repeats the last twelve months' revenue for the whole life, less the fade, with no growth in prices\./.test(s.sentence ?? ""), "the sentence states the number (session 208: at a hurdle rate of 12), and what it repeats (chain 1010, GEN-16: it ended at the number)", s.sentence ?? "");
   check(JSON.stringify(s.before) === JSON.stringify(["Your plant", "What did it earn?", "Is it worth building?", "What matters most"]), "the page asks three questions, in the battery page's order, after the panel (session 212)", s.before.join(" | "));
   check(/^Each row moves one assumption of scenario A down and up by the step named, holds the others/.test(s.howToRead), "one line says how to read the chart", s.howToRead);
   await shot("seller-scenarios-default-desktop", 1280);
@@ -294,7 +294,7 @@ try {
     "B's coverage, NPV, IRR and contract price follow", `${s.cells["b|coverage"].text} | ${s.cells["b|npv"].text} | ${s.cells["b|irr"].text} | ${s.cells["b|contract"].text}`);
   check(s.headA.length === 4 && s.headB.length === 4 && s.words === "B: capex USD 1,375 per kW against 1,500; term 10 years against 35; degradation 0.5 percent a year against 0.7; hurdle rate 10 percent against 12.", "four differences, in the headers and in words", s.words);
   check(s.chartView === "b" && /scenario B/.test(s.legend), "the chart follows the scenario in view");
-  check(/^Scenario A, 100 MW of solar: at a hurdle rate of 12 percent and after federal income tax at 21 percent, NPV is USD /.test(s.sentence ?? "") && (s.sentence ?? "").endsWith(`NPV is ${s.cells["a|npv"].text.match(/^USD -?[\d.,]+( million| billion)?/)[0]}.`),
+  check(/^Scenario A, 100 MW of solar: at a hurdle rate of 12 percent and after federal income tax at 21 percent, NPV is USD /.test(s.sentence ?? "") && (s.sentence ?? "").includes(`NPV is ${s.cells["a|npv"].text.match(/^USD -?[\d.,]+( million| billion)?/)[0]}. This repeats`),   // chain 1010, GEN-16: the paragraph goes on after the number
     "the sentence under the table states scenario A, the headline's scenario, with B in view (session 195)", s.sentence ?? "");
 
   // 6: the sensitivity chart
