@@ -381,6 +381,56 @@ def spark(da, gas, heat_rate=HEAT_RATE):
     return {d: v - heat_rate * g for d, v in da.items() if (g := gas_on(d, gas, gas_days)) is not None}
 
 
+# Chain 1010, item PRI-02 (the words part). A gas plant in California also buys a carbon allowance for the CO2 it emits,
+# and the spark spread above takes nothing off for it. California's rows are labelled "before the carbon allowance" and
+# their hover says what the allowance comes to at the stated heat rate, worked out from the newest current auction held
+# (carb_auction_allowance_prices): the price x 0.05306 tCO2 per MMBtu x the heat rate. The list's second row, the spread
+# after the allowance day by day, is the builder part and is not built yet: spark_after_allowance is its arithmetic.
+CO2_PER_MMBTU = 0.05306          # tonnes of CO2 per MMBtu of natural gas (EPA, 40 CFR part 98, Table C-1; merchant_revenue.py holds the same)
+ALLOWANCE_GRIDS = ("caiso",)     # the grids whose gas plants buy an allowance that the spark spread does not take off
+AUCTION_TABLE = "carb_auction_allowance_prices"
+AUCTION_KEY = ("carb:current_auction", "settlement_price")
+MONTH_NAMES = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
+
+
+def allowance_per_mwh(price, heat_rate=HEAT_RATE):
+    """What a gas plant pays for allowances, USD per MWh: the allowance price (USD per tonne of CO2) x the tonnes of CO2
+    in a MMBtu of gas x the heat rate."""
+    return price * CO2_PER_MMBTU * heat_rate
+
+
+def allowance_on(day, auctions):
+    """(the auction's day, its price) of the newest auction at or before a day, or None. auctions: {date: USD per tonne}."""
+    days = [d for d in auctions if d <= day]
+    return (max(days), auctions[max(days)]) if days else None
+
+
+def spark_after_allowance(hub, gas_price, allowance, heat_rate=HEAT_RATE):
+    """A day's spark spread after the carbon allowance: the hub's day-ahead mean less the heat rate times the gas price,
+    less the allowance's cost inside the same heat rate."""
+    return hub - heat_rate * gas_price - allowance_per_mwh(allowance, heat_rate)
+
+
+def spark_at(iso):
+    """The label of a grid's spark spread rows."""
+    return "spark spread before the carbon allowance, indicative" if iso in ALLOWANCE_GRIDS else "spark spread, indicative"
+
+
+def spark_formula(iso, auctions):
+    """The hover of a grid's spark spread rows. California's adds what the allowance comes to, from the newest auction held;
+    with no auction held it says only that the row does not take the allowance off."""
+    if iso not in ALLOWANCE_GRIDS:
+        return FORMULAS["spark"]
+    said = "Before the carbon allowance: a gas plant in California also buys an allowance for the CO2 it emits"
+    newest = allowance_on(max(auctions), auctions) if auctions else None
+    if newest:
+        day, price = newest
+        said += (f", about {allowance_per_mwh(price):.0f} USD per MWh at this heat rate ({price:g} USD per tonne at the California Air "
+                 f"Resources Board's current auction of {MONTH_NAMES[day.month - 1]} {day.year}, x {CO2_PER_MMBTU:g} tonnes of CO2 per "
+                 f"MMBtu x {HEAT_RATE:g} MMBtu/MWh)")
+    return f"{FORMULAS['spark']}. {said}. This row does not take it off."
+
+
 def implied_heat_rate(da, gas):
     gas_days = sorted(gas)
     return {d: v / g for d, v in da.items() if (g := gas_on(d, gas, gas_days)) is not None and g > 0}
@@ -1169,6 +1219,7 @@ def build_fuel_spreads(b, fuels, log):
 
 def build_spreads(b, daily, fuels, us_coal):
     gas = fuels.get("eia:henry_hub", {})
+    auctions = table_daily(AUCTION_TABLE)[0].get(AUCTION_KEY, {})   # chain 1010, PRI-02: California's allowance, for its rows' words
     held = ls.held_grids()   # session 1606 (test_session207 counts four since session 3008)
     for iso, (grid, tz) in ISO.items():
         if grid in held:
@@ -1180,7 +1231,7 @@ def build_spreads(b, daily, fuels, us_coal):
         d = daily.get((entity, "da"))
         da = col(d, "mean") if d is not None else {}
         si, di = spark_inputs(da, gas), dark_inputs(da, us_coal)   # session 1118: the newest value's inputs, for its hover
-        b.add("spark", f"{entity}|spark", f"{grid} {words}", "USD/MWh", "D", spark(da, gas), at="spark spread, indicative", code=MAIN[iso], tags=dict(grid=grid), formula=FORMULAS["spark"], source="the hub's day-ahead row and Henry Hub",
+        b.add("spark", f"{entity}|spark", f"{grid} {words}", "USD/MWh", "D", spark(da, gas), at=spark_at(iso), code=MAIN[iso], tags=dict(grid=grid), formula=spark_formula(iso, auctions), source="the hub's day-ahead row and Henry Hub",
               extra=dict(inputs=si) if si else None)
         b.add("spark", f"{entity}|heat", f"{grid} {words}", "MMBtu/MWh", "D", implied_heat_rate(da, gas), at="implied heat rate", code=MAIN[iso], tags=dict(grid=grid), formula=FORMULAS["heat"], source="the hub's day-ahead row and Henry Hub",
               extra=dict(basis=HEAT_BASIS, **({"inputs": {k: v for k, v in si.items() if k != "heat_rate"}} if si else {})))   # session 11411: HEAT_BASIS
@@ -1205,8 +1256,8 @@ def build_spreads(b, daily, fuels, us_coal):
         grid = ISO[iso][0]
         da = col(d, "mean")
         si = spark_inputs(da, gas)
-        b.add("spark", f"{entity}|spark", f"{grid} {HUB_WORDS.get(node, node)}", "USD/MWh", "D", spark(da, gas), at="spark spread, indicative", code=node,
-              tags=dict(grid=grid, scope="all"), formula=FORMULAS["spark"], source="the hub's day-ahead row and Henry Hub",
+        b.add("spark", f"{entity}|spark", f"{grid} {HUB_WORDS.get(node, node)}", "USD/MWh", "D", spark(da, gas), at=spark_at(iso), code=node,
+              tags=dict(grid=grid, scope="all"), formula=spark_formula(iso, auctions), source="the hub's day-ahead row and Henry Hub",
               extra=dict(dict(inputs=si) if si else {}, basis=heat_basis("spark", ref), **({"heat_ref": ref["natural_gas"]} if ref else {})))
     for grid, status, note in (("MISO", "paused", MISO_NOTE), ("PJM", "licensed", PJM_NOTE)):
         b.grey("spark", f"{grid}|spark", f"{grid} spark and dark spreads", status, note, tags=dict(grid=grid), unit="USD/MWh")
