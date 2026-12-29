@@ -9,6 +9,8 @@ pg=$1; n=$2; d=runs/c1001/$pg$n; main=$(cygpath -m "$(git rev-parse --path-forma
 for k in see check eslint tsc; do c=$(cat "$d/$k.code" 2>/dev/null); [ "$c" = 0 ] || { echo "$k=${c:-not run}: not sent"; exit 1; }; done
 git checkout -- site/AGENTS.md
 paths="docs/reviews/design-2026-12-24 docs/design docs/state/c1001 docs/state/progress_c1001.md site/app/design site/data/design1001"
+# session 43707: with ONE=1 only the page's own files are sent, because another worker may be mending the other page in the same folder
+if [ "$ONE" = 1 ]; then p2=""; for x in docs/reviews/design-2026-12-24/${pg}_passes.md docs/reviews/design-2026-12-24/stills/${pg}_p${n}_1440.jpg docs/reviews/design-2026-12-24/stills/${pg}_p${n}_390.jpg docs/state/progress_c1001.md docs/state/c1001/tools/send.sh docs/state/c1001/tools/${pg}_trials.mjs site/app/design/$pg; do [ -e "$x" ] && p2="$p2 $x"; done; paths=$p2; fi
 if grep -rlI $'\xe2\x80\x94' $paths docs/reviews/review-2026-12-25-grid-board.md 2>/dev/null; then echo "em dash above: not committed"; exit 1; fi
 git add $paths 2>/dev/null; [ -f docs/reviews/review-2026-12-25-grid-board.md ] && git add docs/reviews/review-2026-12-25-grid-board.md 2>/dev/null
 git commit -q -m "Session $3 (chain 1001), $pg pass $n: $4

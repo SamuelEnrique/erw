@@ -151,3 +151,22 @@ Also named: California's gas margin after its carbon; Texas over the northern Pl
 To check in the data: Mont Belvieu propane near $0.97 in late October; Los Angeles diesel up 24% against 7% to 8% elsewhere; lithium's grade.
 
 Two readers disagree: this trader wants a 25 December column back, and pass 5's trader, editor and designer objected to the one it had.
+
+## Pass 7
+
+Session 43707, 29 December. Before: `stills/board_p6_1440.jpg`, `stills/board_p6_390.jpg`. After: `stills/board_p7_1440.jpg`, `stills/board_p7_390.jpg`.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | Two rows named "Japan LNG", one of them Japan less Europe | No |
+| Trader | 25 December's prices are in a footnote | No |
+| Designer | Treasury yields headed "Price" | (not asked) |
+
+Mended, in the readers' order:
+
+1. **The phone's hub table shows one day's pair.** Under "The last day run" each hub has that day's own day-ahead price beside its real time: Texas's hub average is $14.52 and $17.41, both of 23 December, where pass 6 set $27.88 of the 24th beside $17.41 of the 23rd. The newest day and its seven-day mean keep their two columns. A new trial fails the page if any hub's pair on the phone is of two days.
+2. **Charts against their headlines.** (a) The lead says "lowest since July", and a strip under its two charts now draws Brent since June, marks 16 July at $81.23 and shades the five weeks the charts above show. (b) The country's pump price is a dashed line, so it is told from Cleveland's where they cross; Japan's gas is dashed the same way. (c) The power chart draws all three grids: Texas, the third, is the dashed line, and the text gives its $27.88. (d) One yardstick for oil: the lead now measures from the peak of 2 October ($135.51, 31% below), as the oil section does, not from April's.
+3. **Labels.** Treasuries are headed "Yield". Liquefied gas is "Dollars a thousand cubic feet". The hubs' last column is "Day-ahead less real time". Heat rate and coal margin have a table of their own, "What the price implies for a plant". "Japan LNG, over Europe" stands under "One market abroad over another". "Each small line has a scale of its own" is under the hub table and the oil tables, which have small lines, and no longer under the lead, which has none. The monthly world tables carry their month in the heading ("Crude oil, September").
+4. With three names at a chart's right edge the names no longer print over each other (seen by eye on the power chart, and mended in the chart itself).
+
+Not changed: a column for 25 December. Pass 6's trader wants it back; pass 5's three readers objected to the one it had. The three prices held for that day stay in the note under the table.

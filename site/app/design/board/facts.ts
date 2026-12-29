@@ -34,11 +34,14 @@ export const lead = (() => {
   const most = R.filter((x) => ["crude", "products", "gas"].includes(x.g) && x.f === "D" && x.w?.[0] != null && !/ minus /.test(x.l) && x.t === oil.r.t).sort((a, b) => Math.abs(b.w![0]!) - Math.abs(a.w![0]!))[0];
   // each chart marks the price its week began from
   const pair = [line(oil, "#2E2D29"), line(gas, "#2E2D29")].map((l, i) => { const q = [oil, gas][i], t = q.r.w![2], v = q.year.find((p) => p[0] === t)![1]; return { line: l, pin: [0, dayOf(t), say(v, q.r.u)] as [number, number, string], low: i === 0 && low && lower && o > 0 ? `; its lowest since ${when(lower[0], "D", built)} is marked` : "" }; });
-  return { most: ranked.some((q) => q.r.id === most.id) ? null : most, low: low && lower ? lower : null, cheaper: cheaper && dayOf(gas.r.t) - dayOf(cheaper[0]) < 45 ? cheaper : null, ranked, pct, far: Math.max(...ranked.map((q) => Math.abs(pct(q)))), oil, gas, oilHigh: high(oil), gasWas: gas.year.find((p) => p[0] === gas.r.w![2])?.[1], was, head, pair, band: [dayOf(oil.r.w![2]), dayOf(oil.r.t)] as [number, number] };
+  // pass 7: the headline's "lowest since" is drawn. A strip under the two charts runs from a month before that day, marks it, and shades the weeks the charts above show.
+  const far0 = low && lower && o > 0 ? oil.year.filter(([t]) => dayOf(t) >= dayOf(lower[0]) - 30) : [];
+  const since = low && lower && far0.length ? { from: far0[0][0], line: { name: "Brent crude", fill: "#2E2D29", u: oil.r.u, pts: far0.map(([t, v]) => [dayOf(t), v] as [number, number]) }, pin: [0, dayOf(lower[0]), `${say(lower[1], oil.r.u)}, ${when(lower[0], "D", built, true)}`] as [number, number, string], band: [from(), dayOf(oil.r.t)] as [number, number] } : null;
+  return { since, most: ranked.some((q) => q.r.id === most.id) ? null : most, low: low && lower ? lower : null, cheaper: cheaper && dayOf(gas.r.t) - dayOf(cheaper[0]) < 45 ? cheaper : null, ranked, pct, far: Math.max(...ranked.map((q) => Math.abs(pct(q)))), oil, gas, oilHigh: high(oil), gasWas: gas.year.find((p) => p[0] === gas.r.w![2])?.[1], was, head, pair, band: [dayOf(oil.r.w![2]), dayOf(oil.r.t)] as [number, number] };
 })();
 
 const INK = "#2E2D29", BLUE = "#77725F", CLAY = BLUE;   // the subject, and what it is set against
-const lineOf = (r: Row, name: string, fill: string) => ({ name, fill, u: unitOf(r), pts: r.sp![1].map((d, i) => [dayOf(r.sp![0]) + d, r.sp![2][i]] as [number, number]) });
+const lineOf = (r: Row, name: string, fill: string, dash = false) => ({ name, fill, dash, u: unitOf(r), pts: r.sp![1].map((d, i) => [dayOf(r.sp![0]) + d, r.sp![2][i]] as [number, number]) });
 /** A price's value on one of the last days its line holds. */
 const onDay = (r: Row | undefined, t: string) => { if (!r?.sp) return undefined; const i = r.sp[1].indexOf(dayOf(t) - dayOf(r.sp[0])); return i < 0 ? undefined : r.sp[2][i]; };
 export type Cell = { r: Row; v: number; t: string };
@@ -64,11 +67,11 @@ export const power = (() => {
   const wide = hub("ercot-hb-busavg");
   const near = [["ercot-hb-hubavg", "Texas", "ERCOT hub average"], ["caiso-th-sp15-gen-apnd", "Southern California", "CAISO SP15"], ["spp-sppnorth-hub", "The northern Plains", "SPP North hub"]] as const;
   const day = hubs[0].hubs[0].day, real = near.map(([h]) => id(`${h}-rt-peak`)!.t), coal = near.map(([h]) => id(`${h}-dark`)!), some = (k: string, at: (i: number) => string) => near.map(([h], i) => cell(id(h + k), at(i)));
-  const close = [
+  const close: { title: string; plant?: boolean; days?: string[]; monthly?: boolean; rows: { name: string; cells: (Cell | undefined)[] }[] }[] = [
     { title: `Day-ahead, ${when(day, "D", built)}`, rows: [["On-peak hours", "-da-peak"], ["Off-peak hours", "-da-offpeak"], ["On-peak less off-peak", "-da-peak-less-off"]].map(([name, k]) => ({ name, cells: some(k, () => day) })) },
-    { title: `Heat rate implied by Henry Hub\u2019s gas, ${when(lead.gas.r.t, "D", built)}`, rows: [{ name: "Million Btu a megawatt-hour", cells: some("-heat", () => day) }] },
+    { plant: true, title: `Heat rate implied by Henry Hub\u2019s gas, ${when(lead.gas.r.t, "D", built)}`, rows: [{ name: "Million Btu a megawatt-hour", cells: some("-heat", () => day) }] },
     { title: "Real time", days: real, rows: [["On-peak hours", "-rt-peak"], ["Off-peak hours", "-rt-offpeak"], ["On-peak less off-peak", "-rt-peak-less-off"]].map(([name, k]) => ({ name, cells: some(k, (i) => real[i]) })) },
-    { title: "Coal plant margin", days: coal.map((r) => r.t), monthly: true, rows: [{ name: "A month\u2019s average", cells: coal.map((r) => ({ r, v: r.v, t: r.t }) as Cell | undefined) }] },
+    { plant: true, title: "Coal plant margin", days: coal.map((r) => r.t), monthly: true, rows: [{ name: "A month\u2019s average", cells: coal.map((r) => ({ r, v: r.v, t: r.t }) as Cell | undefined) }] },
   ];
   const apart = [...new Set(R.filter((r) => r.g === "hubspread").map((r) => r.id.replace(/-(da|rt)$/, "")))].map((k) => { const da = id(`${k}-da`), rt = id(`${k}-rt`); return { name: (da ?? rt)!.l, da: cell(da, day), rt: rt && cell(rt, rt.t) }; });
   const SYS: [string, (r: Row) => boolean][] = [["With its interties", (r) => r.a === "CAISO expanded system"], ["Inside, on top", (r) => r.a === "CAISO system"], ["ERCOT", (r) => r.id.startsWith("ercot")], ["SPP", (r) => r.a === "SPP system"], ["SPP West", (r) => r.a === "SPP West"]];
@@ -78,7 +81,9 @@ export const power = (() => {
   // the finding: the dearest and the cheapest of the five places on the newest day all five hold
   const FIVE: [string, string][] = [["ercot-hb-hubavg-da", "Texas"], ["caiso-th-np15-gen-apnd-da", "Northern California"], ["caiso-th-sp15-gen-apnd-da", "Southern California"], ["spp-sppnorth-hub-da", "the northern Plains"], ["spp-sppsouth-hub-da", "the southern Plains"]];
   const on = FIVE.map(([k, name]) => ({ name, v: by[k].on![1], w: by[k].on![2], r: by[k] })).sort((a, b) => b.v - a.v);
-  return { wide, hubs, zones, near, close, apart, reserves, nodes: more.filter((r) => /nodes/.test(r.id)), adder: by["ercot-system-rtrdpa"], peaks: peaksOf(by["ercot-system-cp4-load-mw"], by["ercot-hb-hubavg-cp4-rt"]), lines: [[on[0], INK] as const, [on[on.length - 1], BLUE] as const].map(([x, fill]) => { const l = lineOf(x.r, x.name.replace(/^the /, "").replace(/^(North|South|West|East)ern /i, (w) => `${w[0].toUpperCase()}. `).replace("Central ", "C. "), fill); return { ...l, pts: l.pts.filter((p) => p[0] <= dayOf(day)) }; }), t: day, dear: on[0], cheap: on[on.length - 1], ratio: times(on[0].v / on[on.length - 1].v) };
+  // pass 7: the headline ranks three grids, so the chart draws three: the dearest place, the cheapest, and the dearest place of each grid neither of them stands in, dashed
+  const gridOf = (x: (typeof on)[number]) => x.r.id.split("-")[0], ends = [on[0], on[on.length - 1]], rest = on.filter((x) => !ends.some((e) => gridOf(e) === gridOf(x))), others = [...new Set(rest.map(gridOf))].map((g) => rest.find((x) => gridOf(x) === g)!);
+  return { wide, hubs, zones, near, close: close.filter((g) => !g.plant), plant: close.filter((g) => g.plant), others, apart, reserves, nodes: more.filter((r) => /nodes/.test(r.id)), adder: by["ercot-system-rtrdpa"], peaks: peaksOf(by["ercot-system-cp4-load-mw"], by["ercot-hb-hubavg-cp4-rt"]), lines: [[on[0], INK, false] as const, [on[on.length - 1], BLUE, false] as const, ...others.map((x) => [x, BLUE, true] as const)].map(([x, fill, dash]) => { const l = lineOf(x.r, x.name.replace(/^the /, "").replace(/^(North|South|West|East)ern /i, (w) => `${w[0].toUpperCase()}. `).replace("Central ", "C. "), fill, dash); return { ...l, pts: l.pts.filter((p) => p[0] <= dayOf(day)) }; }), t: day, dear: on[0], cheap: on[on.length - 1], ratio: times(on[0].v / on[on.length - 1].v) };
 })();
 
 /** Oil. */
@@ -91,7 +96,7 @@ export const oil = (() => {
   // a second peak of the past hundred days that came within a tenth of the year's is the one the fall is told from
   const b = lead.oil.r, first = lead.oilHigh, late = lead.oil.year.filter((p) => dayOf(p[0]) > dayOf(b.t) - 100 && dayOf(p[0]) - dayOf(first[0]) > 60).reduce((a, p) => (p[1] > a[1] ? p : a), ["", 0] as [string, number]), h = late[1] > 0.9 * first[1] ? late : first, below = 100 * (1 - b.v / h[1]);
   const yr = (x: string, name: string, fill: string) => ({ name, fill, u: "USD/bbl", pts: (data.years as unknown as Record<string, [string, number][]>)[x].map(([t, v]) => [dayOf(t), v] as [number, number]) });
-  return { pins: [...new Set([first, h])].map((p) => [0, dayOf(p[0]), `${say(p[1], b.u)}, ${when(p[0], "D", built, true)}`] as [number, number, string]), lines: [yr("eia-brent-spot", "Brent", INK), yr("eia-wti-cushing-spot", "WTI", BLUE)], daily, products, spreads, wells: kind("first purchase"), landed: kind("landed"), fob: kind("F.O.B."), refiners: paid, month, head: below >= 5 ? `Crude oil is ${n0(below)}% below its high of ${when(h[0], "M", built)}, and ${n0(Math.abs(b.y![0]!))}% ${b.y![0]! > 0 ? "above" : "below"} a year ago` : `Crude oil is near its high of the year, ${say(h[1], b.u)}` };
+  return { peak: h, first, below, pins: [...new Set([first, h])].map((p) => [0, dayOf(p[0]), `${say(p[1], b.u)}, ${when(p[0], "D", built, true)}`] as [number, number, string]), lines: [yr("eia-brent-spot", "Brent", INK), yr("eia-wti-cushing-spot", "WTI", BLUE)], daily, products, spreads, wells: kind("first purchase"), landed: kind("landed"), fob: kind("F.O.B."), refiners: paid, month, head: below >= 5 ? `Crude oil is ${n0(below)}% below its high of ${when(h[0], "M", built)}, and ${n0(Math.abs(b.y![0]!))}% ${b.y![0]! > 0 ? "above" : "below"} a year ago` : `Crude oil is near its high of the year, ${say(h[1], b.u)}` };
 })();
 
 /** Gas. */
@@ -109,7 +114,7 @@ export const pump = (() => {
   const names = [...new Set([...regular, ...diesel].map((r) => r.a))].map((a) => ({ name: place({ a } as Row), kind: kind((regular.find((r) => r.a === a) ?? diesel.find((r) => r.a === a))!), gas: regular.find((r) => r.a === a), diesel: diesel.find((r) => r.a === a) }));
   const us = names.find((n) => n.name === "United States")!, some = names.filter((n) => n !== us && n.gas).sort((a, b) => b.gas!.v - a.gas!.v), towns = some.filter((n) => n.kind === "city"), top = towns[0], low = towns[towns.length - 1];
   const the = (s: string) => (/Coast|Atlantic|Mountain|Midwest/.test(s) ? `the ${s.replace("Rocky Mountain", "Rockies")}` : s);
-  return { us, groups: [["Regions", "region"], ["States", "state"], ["Cities", "city"]].map(([title, k]) => ({ title, rows: some.filter((n) => n.kind === k) })), grades: all.filter((r) => r.l === "Gasoline, all grades"), top, low, lines: [lineOf(top.gas!, top.name, INK), lineOf(us.gas!, "The country", CLAY), lineOf(low.gas!, low.name, BLUE)], head: `Gasoline costs ${say(top.gas!.v, "USD/gal")} in ${the(top.name)} and ${say(low.gas!.v, "USD/gal")} ${/Coast/.test(low.name) ? "on" : "in"} ${the(low.name)}` };
+  return { us, groups: [["Regions", "region"], ["States", "state"], ["Cities", "city"]].map(([title, k]) => ({ title, rows: some.filter((n) => n.kind === k) })), grades: all.filter((r) => r.l === "Gasoline, all grades"), top, low, lines: [lineOf(top.gas!, top.name, INK), lineOf(us.gas!, "The country", CLAY, true), lineOf(low.gas!, low.name, BLUE)], head: `Gasoline costs ${say(top.gas!.v, "USD/gal")} in ${the(top.name)} and ${say(low.gas!.v, "USD/gal")} ${/Coast/.test(low.name) ? "on" : "in"} ${the(low.name)}` };
 })();
 
 /** What each state pays: one price at a time over the fifty states and Washington. */
@@ -141,7 +146,7 @@ export const states = (() => {
 export const world = (() => {
   const w = of("world"), us = w.find((r) => r.id === "wb-pink-natural-gas-us")!, eu = w.find((r) => r.id === "wb-pink-natural-gas-europe")!;
   const jp = w.find((r) => r.id === "wb-pink-liquefied-natural-gas-japan")!;
-  return { lines: [lineOf(eu, "Europe", INK), lineOf(jp, "Japan", CLAY), lineOf(us, "United States", BLUE)], rows: w, metals: of("metals"), rates: of("rates"), carbon: of("carbon"), head: `Europe paid ${times(eu.v / us.v)} the American price for natural gas in ${day(eu)}`, us, eu };
+  return { lines: [lineOf(eu, "Europe", INK), lineOf(jp, "Japan", CLAY, true), lineOf(us, "United States", BLUE)], rows: w, metals: of("metals"), rates: of("rates"), carbon: of("carbon"), head: `Europe paid ${times(eu.v / us.v)} the American price for natural gas in ${day(eu)}`, us, eu };
 })();
 
 const left = R.filter((r) => !placed.has(r.id));

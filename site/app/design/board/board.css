@@ -114,3 +114,9 @@
 @media (max-width: 900px) { .b-hubs .h-two { display: none; } .b-hubs .c-year, .b-hubs .c-then, .b-hubs .c-gap { display: none; } .b-hubs .c-mean { display: table-cell !important; } .b-hubs .h-grid td { display: table-cell; } }
 @media (max-width: 640px) { .b-pair .q-ends { width: 60px; } }
 .b-pair figure:last-child .q-pic q { left: auto; right: 10px; top: -8px; }
+
+/* pass 7 */
+.b-since { --tall: 112px; margin-top: 22px; } .b-since figcaption span { display: block; font-weight: 400; color: var(--quiet); font-size: 13px; } .b-since .q-pic { margin-bottom: 26px; } .b-since .q-pic q { left: 9px; top: 6px; } .b-since .q-pic s { background: currentColor; width: 6px; height: 6px; margin: -3px 0 0 -3px; border: 0; }
+.q-ends li.is-dash b::before { content: ""; display: inline-block; width: 14px; margin-right: 5px; vertical-align: middle; border-top: 2px dashed currentColor; }
+.b-near + .b-near { margin-top: 22px; }
+@media (max-width: 900px) { .x-desk { display: none; } .front .b-hubs .c-then { display: table-cell; padding-left: 6px; } .front .b-hubs .h-two.h-phone th { font-size: 12px; padding: 0 0 2px 6px; } .front .b-hubs .h-two.h-phone td { border: 0; } .front .b-hubs tr:not(.h-grid) td:not(.c-line) { font-size: 13px; width: auto; } .front .b-hubs tr:not(.h-grid) th:first-child { width: auto; font-size: 13px; } }

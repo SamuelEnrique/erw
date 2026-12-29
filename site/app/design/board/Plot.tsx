@@ -4,7 +4,7 @@ import { useMemo, useState, type KeyboardEvent, type PointerEvent } from "react"
 import { DAY, say } from "./words";
 
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], W = 1000, H = 300;
-export type Line = { name: string; fill: string; u: string; pts: [day: number, v: number][] };
+export type Line = { name: string; fill: string; u: string; pts: [day: number, v: number][]; dash?: boolean };   // dash (pass 7): a second line set against the subject, told from the first by its stroke
 const at = (d: number) => new Date(d * DAY);
 const words = (d: number, f: string) => { const x = at(d); return f === "M" || f === "Q" ? `${MON[x.getUTCMonth()]} ${x.getUTCFullYear()}` : `${x.getUTCDate()} ${MON[x.getUTCMonth()]} ${x.getUTCFullYear()}`; };
 /** Whole, round steps: about four of them between the lowest and the highest. */
@@ -43,6 +43,9 @@ export function Plot({ lines, f = "D", pct = false, band, label, zero, rest, end
   const tag = lines.map((l, k) => { const j = k ? near(d, l.pts) : i; return { l, v: l.pts[j][1], c: p.val[k][j][1], y: p.Y(p.val[k][j][1]) }; });
   // names at the lines' ends are pushed apart until each has room
   const room = [...tag].sort((a, b) => a.y - b.y).map((q) => ({ q, y: q.y })); for (let k = 1; k < room.length; k += 1) if (room[k].y - room[k - 1].y < 76) { const m = (room[k].y + room[k - 1].y) / 2; room[k - 1].y = Math.max(18, m - 38); room[k].y = room[k - 1].y + 76; }
+  // pass 7: with three names the pairs above can undo each other, so every name is then held 76 below the one over it, and the column is lifted if it runs off the foot
+  for (let k = 1; k < room.length; k += 1) room[k].y = Math.max(room[k].y, room[k - 1].y + 76);
+  for (let k = room.length - 1, foot = H - 22; k >= 0 && room.length > 2; k -= 1, foot -= 76) room[k].y = Math.min(room[k].y, foot);
   const pc = (v: number) => `${v <= -0.5 ? "\u2212" : v >= 0.5 ? "+" : ""}${Math.abs(Math.round(v))}%`;
   return (
     <div className="q-plot" data-pct={pct || ends || undefined}>
@@ -51,7 +54,7 @@ export function Plot({ lines, f = "D", pct = false, band, label, zero, rest, end
         <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" aria-hidden="true">
           {band && <rect x={p.X(band[0])} width={p.X(band[1]) - p.X(band[0])} y="0" height={H} className="q-band" />}
           {p.grid.map((v) => <line key={v} x1="0" x2={W} y1={p.Y(v)} y2={p.Y(v)} className={v === 0 && p.zero ? "q-zero" : "q-grid"} />)}
-          {p.path.map((s, k) => <path key={k} d={s} style={{ stroke: lines[k].fill }} />)}
+          {p.path.map((s, k) => <path key={k} d={s} style={{ stroke: lines[k].fill, strokeDasharray: lines[k].dash ? "5 4" : undefined }} />)}
           {on !== null && <line x1={p.X(d)} x2={p.X(d)} y1="0" y2={H} className="q-at" />}
         </svg>
         {p.grid.map((v, k) => <i key={v} style={{ top: `${p.Y(v) / 3}%` }}>{pct ? (v === 0 ? "0" : `${v > 0 ? "+" : "\u2212"}${Math.abs(v)}${k === p.grid.length - 1 ? "%" : ""}`) : say(v, lines[0].u).replace(/\.00$/, "")}</i>)}
@@ -60,7 +63,7 @@ export function Plot({ lines, f = "D", pct = false, band, label, zero, rest, end
         {pins?.map(([k, x, w]) => { const j = near(x, lines[k].pts), q = p.val[k][j]; return <s key={w} style={{ left: `${p.X(q[0]) / 10}%`, top: `${p.Y(q[1]) / 3}%`, color: lines[k].fill }}><q>{w}</q></s>; })}
         {tag.map((q) => <u key={q.l.name} style={{ left: `${p.X(d) / 10}%`, top: `${q.y / 3}%`, background: q.l.fill }} />)}
       </div>
-      {(pct || ends) && <ul className="q-ends" aria-hidden="true">{room.map(({ q, y }) => <li key={q.l.name} style={{ top: `${y / 3}%`, color: q.l.fill }}><b>{q.l.name}</b><span>{say(q.v, q.l.u)}</span>{pct && <small>{pc(q.c)}</small>}</li>)}</ul>}
+      {(pct || ends) && <ul className="q-ends" aria-hidden="true">{room.map(({ q, y }) => <li key={q.l.name} className={q.l.dash ? "is-dash" : undefined} style={{ top: `${y / 3}%`, color: q.l.fill }}><b>{q.l.name}</b><span>{say(q.v, q.l.u)}</span>{pct && <small>{pc(q.c)}</small>}</li>)}</ul>}
       <p className="q-say" aria-hidden="true"><b>{words(d, f)}</b>{!pct && <span>{say(tag[0].v, lines[0].u)}</span>}</p>
     </div>
   );
