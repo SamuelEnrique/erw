@@ -50,7 +50,7 @@ import { predictDir } from "@/lib/predictfiles";
 // chain 1010 (FOR-12): a price whose own method is the day before's price says so, and its line is named so
 import { DAY_BEFORE_LINE, DAY_BEFORE_WORDS, dayBeforeDrawn, dayBeforeWhy, methodOn } from "@/lib/predict";
 // chain 1010 (FOR-04): the days of the last 30 on which a forecast was issued, counted from the rows' kind
-import { issuedDays, issuedWords } from "@/lib/predict";
+import { issuedDays, issuedWords, spanLead } from "@/lib/predict";
 // chain 1010 (FOR-14): a filed forecast stamped an hour early has no score of its peak's hour
 import { stampedEarly, stampedEarlyWords } from "@/lib/predictlines";
 import { MoreHubsSection } from "./realtime";
@@ -369,7 +369,8 @@ function Verdict({ slots, s, metric }: { slots: Slot[]; s: SeriesKey; metric: Me
     // chain 1010 (FOR-04): the 30 days are scored on forecasts the backtest made afterwards wherever none was issued on
     // the day; the sentence says so, and counts the days a forecast was issued on from the rows' kind
     const made = issuedDays(ser);
-    const lead = made?.backtest ? "In a backtest of the last 30 days" : "Over the last 30 days";
+    // chain 1010 (FOR-16): under 600 scored hours the span is named by its own hours and days, not "the last 30 days"
+    const lead = spanLead(ser.summary?.last_30_days, made?.backtest === true);
     // chain 1010 (FOR-12): a price whose own method is the day before's price is not a forecast set beside itself
     // ("The two did equally well."): the paragraph says what the line is, then how far it and the week before missed
     if (s === "price" && dayBeforeDrawn(ser)) {

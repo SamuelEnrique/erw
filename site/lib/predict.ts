@@ -353,6 +353,22 @@ export function issuedDays(s: PlaceSeries): { issued: number; days: number; back
   if (!rows.length) return null;
   return { issued: new Set(rows.filter((h) => h.kind === "live").map((h) => h.day)).size, days: Math.round((b - a) / 86_400_000) + 1, backtest: rows.some((h) => h.kind === "backtest") };
 }
+/** Chain 1010 (FOR-16): how the sentence above the charts names the span its two figures are scored on. The file calls
+ *  it the last 30 days, but where a place's demand stops or has gaps it holds far fewer hours than 30 days have (the
+ *  Carolinas: 120 hours over five days on the files of 25 December 2026). Under SHORT_SPAN_HOURS scored hours the
+ *  sentence gives the file's own count and its first and last day instead. `backtest`: a row of the span was made by
+ *  the backtest (FOR-04), which the lead says either way. */
+export const SHORT_SPAN_HOURS = 600;
+const SPAN_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const spanDay = (day: string): string => (/^\d{4}-\d{2}-\d{2}$/.test(day) ? `${Number(day.slice(8, 10))} ${SPAN_MONTHS[Number(day.slice(5, 7)) - 1]} ${day.slice(0, 4)}` : day);
+export function spanLead(part: SummaryPart | null | undefined, backtest: boolean): string {
+  const hours = part?.hours;
+  if (typeof hours === "number" && hours < SHORT_SPAN_HOURS && part?.first_day && part?.last_day) {
+    const span = `over the ${hours.toLocaleString("en-US")} hours scored from ${spanDay(part.first_day)} to ${spanDay(part.last_day)}`;
+    return backtest ? `In a backtest, ${span},` : `O${span.slice(1)}`;
+  }
+  return backtest ? "In a backtest of the last 30 days" : "Over the last 30 days";
+}
 /** The sentence that says it: "ERW issued a forecast on 10 of those 30 days." */
 export const issuedWords = (x: { issued: number; days: number }): string =>
   `ERW issued a forecast on ${x.issued === x.days ? "each" : x.issued.toLocaleString("en-US")} of those ${x.days.toLocaleString("en-US")} days.`;
