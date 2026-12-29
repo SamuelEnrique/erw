@@ -316,7 +316,13 @@ They are held out of the live set and are not on Redivis. The scores (`predict_s
 ## 18. The operator's forecast as filed: a check of the comparator (session 10602)
 
 The operator column is the day-ahead forecast each authority files on Form EIA-930, as `eia930_forecast_error_hourly`
-holds it. In several places it is not the operator's own forecast. Sought as the cross-check's second place, a vendor's
+holds it. In several places the filing and the demand do not measure the same demand in some months, or demand was
+cut. (Chain 1010, 29 December 2026: this sentence said the filing "is not the operator's own forecast" there, and the
+page said so of every flagged month. The check below cannot show whose forecast a filing is. Texas's one flagged month
+is February 2021: the filing was ERCOT's own forecast, and demand fell short of it because ERCOT cut up to 20,000 MW of
+load, [its board deck of 24 February 2021](https://www.ercot.com/files/docs/2021/02/24/2.2_REVISED_ERCOT_Presentation.pdf),
+page 16, as chain 701 read it on 26 November 2026. The page now says "In those months the two do not measure the same
+demand, or demand was cut.") Sought as the cross-check's second place, a vendor's
 figure (Enverus, found by web search, not fetched) puts SPP's own day-ahead error at 2.16 percent in January 2025 and
 2.20 in September 2025; the filing scores 1.98 and 9.53 in those months. Read month by month (`runs/c730/opbias.py`,
 the filed forecast's sum as a percent of the demand's over the hours both hold), the filing breaks in level:

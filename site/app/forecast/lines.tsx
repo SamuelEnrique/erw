@@ -273,8 +273,15 @@ function BesideDay({ slot, ws, entry, day: placeDay }: { slot: Slot; ws: WindSol
 
 // ---- The operator's filed forecast, checked by month ----------------------------------------------------------------
 
+/** Chain 1010 (FOR-07): the two places whose demand is ERCOT's, and ERCOT's own figure of the load it cut in February
+ *  2021: the line "peak load shed" on page 16 of its board deck of 24 February 2021 (marked preliminary on page 2),
+ *  as chain 701 read it on 26 November 2026 (docs/reviews/answers-c701-2026-11-26/shed/shed_c701.json). */
+const TEXAS_PLACES = ["region-tex", "ba-erco"];
+const ERCOT_FEBRUARY_2021 = "https://www.ercot.com/files/docs/2021/02/24/2.2_REVISED_ERCOT_Presentation.pdf";
+
 /** The check of the comparator: by month, the forecast the operator filed on Form EIA-930 as a percent of the demand it
- *  forecasts. Where months are flagged the page says the filed forecast is not the operator's own in those months, and
+ *  forecasts. Where months are flagged the page says that in those months the two do not measure the same demand, or
+ *  demand was cut (until chain 1010 it said the filing was not the operator's own, which the check cannot show), and
  *  sets the scores on the months that pass beside those on every month. Every month is in a fold. */
 export function FilingCheck({ slot, scores, metric }: { slot: Slot; scores: ScoresFile | null; metric: Metric }) {
   const ser = demandOf(slot);
@@ -302,13 +309,16 @@ export function FilingCheck({ slot, scores, metric }: { slot: Slot; scores: Scor
       : <Num key={m} check={pfKey(file, [...path, "sound_last_2_years", metric, m])} raw={v} source={`${methodWords(m)}, ${placeWords(slot.place)}, the last two years (${spanWords(p)}), on the months whose filing passes the check: ${METRIC_WORDS[metric].toLowerCase()}, ${mu}. site/data/${file}.`}>{scoreWords(v, metric, unit)}</Num>;
   };
   const everyHours = g ? Math.max(...FOUR.map((m) => g.cells.get(`|${m}`)?.hours ?? 0)) : 0;
+  // chain 1010 (FOR-07): Texas's flagged month is February 2021, when the filing was ERCOT's own forecast and demand
+  // fell short of it because ERCOT cut load; the sentence is drawn only while that month is among the flagged
+  const loadCut = TEXAS_PLACES.includes(slot.place.place) && months.some((m) => m.flagged && m.month === "2021-02");
   return (
     <div className="mb-5 min-w-0" data-fc-filing={k} data-fc-filing-months={months.length} data-fc-filing-flagged={flagged ?? "none"}>
       <h4 className="mb-1 text-sm font-semibold"><span className={f.what ? "cursor-help" : undefined} title={f.what ? `The file's words: ${f.what}.` : undefined}>{placeWords(slot.place)}: the operator&apos;s filed forecast, checked by month</span>
         {shift !== null ? <span className="font-normal">, <Hint words={`its hours fit best moved by ${shift}`} why={`The filed forecast's percent error over the last two years with its hours moved by -1, 0 and 1 hour: ${["-1", "0", "1"].map((s) => (typeof f.shift_mape_last_2_years?.[s] === "number" ? `${shareWords(f.shift_mape_last_2_years[s] as number)}%` : "not held")).join(", ")}. Moved by 1, the forecast stamped an hour earlier is set against each hour's demand. The scores on this page set the filing against demand as filed, not moved.`} /></span> : null}</h4>
       {flagged !== null && flagged > 0 ? (
         <>
-          <p className="mb-2 text-sm" data-fc-filing-says={k}>In {count(flagged, pfKey(file, [...path, "months_flagged"]), "The months flagged by the check, of the months held.")} of {held.toLocaleString("en-US")} months the forecast filed on Form EIA-930 is more than {tol ?? 5} percent from the demand it forecasts over the whole month. In those months the filed forecast is not the operator&apos;s own forecast.</p>
+          <p className="mb-2 text-sm" data-fc-filing-says={k}>In {count(flagged, pfKey(file, [...path, "months_flagged"]), "The months flagged by the check, of the months held.")} of {held.toLocaleString("en-US")} months the forecast filed on Form EIA-930 is more than {tol ?? 5} percent from the demand it forecasts over the whole month. In those months the two do not measure the same demand, or demand was cut.{loadCut ? <> <span data-fc-filing-cut={k}>In February 2021 ERCOT cut up to <a href={ERCOT_FEBRUARY_2021}>20,000 MW</a> of load.</span></> : null}</p>
           <ToolTable minWidth={460} caption={`${placeWords(slot.place)}: ${METRIC_WORDS[metric].toLowerCase()} of each method over the last two years, on every month and on the months whose operator filing passes the check, ${mu}`}
             head={[`The last two years, ${mu}`, "Hours", ...FOUR.map((m) => <Head key={m} m={m} what={methodWhat(scores, m)} />)]}
             rows={[

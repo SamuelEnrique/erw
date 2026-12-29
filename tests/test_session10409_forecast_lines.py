@@ -57,7 +57,11 @@ class TheSeparateLineIsNeverTheForecast(unittest.TestCase):
 class TheFilingCheckSaysWhatTheContractAsks(unittest.TestCase):
     def test_flagged_months_are_said_not_to_be_the_operators_own(self):
         lines = src("site", "app", "forecast", "lines.tsx")
-        self.assertIn("In those months the filed forecast is not the operator&apos;s own forecast.", lines)
+        # chain 1010 (FOR-07): the sentence was "In those months the filed forecast is not the operator's own forecast.",
+        # which the check cannot show (Texas's flagged month is February 2021, when ERCOT cut load); the contract's line
+        # in docs/state/page_files_predict.md moved with it
+        self.assertIn("In those months the two do not measure the same demand, or demand was cut.", lines)
+        self.assertNotIn("is not the operator&apos;s own forecast", lines)
         self.assertIn('pfKey(file, [...path, "sound_last_2_years", metric, m])', lines)
         # the sentence and the two rows are drawn only where a month is flagged
         self.assertIn("{flagged !== null && flagged > 0 ? (", lines)
