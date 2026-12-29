@@ -14,6 +14,10 @@ show (West's count peaked in 2022; North and South grew faster from the first ye
 (wind or solar paid to run behind a line that cannot carry it east) with no generation or congestion data on the card.
 The title now names what is counted, each ERCOT hub's growth from the first year to the last full year is printed, the
 subtitle is written from those counts, and the cause is cut.
+
+Chain 1010 (PRI-06): the subtitle said "ERCOT's West hub still had the most hours below zero in 2025" on a card whose
+own rows give SPP's North hub more that year (1,044 against 638). It now begins "Of ERCOT's hubs" and gives SPP
+North's count of the same year, read from the rows.
 """
 
 import os
@@ -144,15 +148,19 @@ def card(rows, params, meta):
     faster = [w for k, w in ercot if k != "ercot_west" and wg is not None and n.get(f"{k}_growth") is not None and n[f"{k}_growth"] > wg]
     def joined(ws):
         return ws[0] if len(ws) == 1 else ", ".join(ws[:-1]) + " and " + ws[-1]
+    # chain 1010 (PRI-06): "the most" is of ERCOT's four hubs only. The card also draws SPP's North hub, whose count in
+    # the same year can be the larger one, so every form begins "Of ERCOT's hubs" and SPP North's count stands beside it
     if most and most[0] == "ercot_west" and faster:
-        sub = (f"ERCOT's West hub still had the most hours below zero in {y1}, but {joined([f.replace('ERCOT ', '') for f in faster])} "
+        sub = (f"Of ERCOT's hubs, West still had the most hours below zero in {y1}, but {joined([f.replace('ERCOT ', '') for f in faster])} "
                f"grew faster from {y0}")
     elif most and most[0] == "ercot_west":
-        sub = f"ERCOT's West hub had the most hours below zero in {y1} and grew fastest from {y0}"
+        sub = f"Of ERCOT's hubs, West had the most hours below zero in {y1} and grew fastest from {y0}"
     elif most:
-        sub = f"{most[1]} had the most hours below zero of ERCOT's hubs in {y1}"
+        sub = f"Of ERCOT's hubs, {most[1].replace('ERCOT ', '')} had the most hours below zero in {y1}"
     else:
         sub = "Hours below zero by hub and year"
+    if most and n["spp_north_last"] is not None:
+        sub += f"; SPP's North hub had {fmt(n['spp_north_last'], 0)} that year"
     spp_words = ""
     if n["spp_north_last"] is not None:
         spp_words = (f" SPP's North hub, held from {meta['spans'].get('spp_north', {}).get('first', 'not held')}, had {fmt(n['spp_north_last'], 0)} negative hours in {y1} "
