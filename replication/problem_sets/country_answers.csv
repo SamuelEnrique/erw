@@ -65,9 +65,10 @@ storm-across-the-country,s4,gas_ratio,calc,ratio,natural_gas,natural_gas_base,2.
 storm-across-the-country,s5,imports,read,,,,5807
 storm-across-the-country,s5,imports_base,read,,,,392
 storm-across-the-country,s5,CAR-TEN,read,,,,57
-storm-across-the-country,s5,MIDA-TEN,read,,,,2561
-storm-across-the-country,s5,MIDW-TEN,read,,,,4827
+storm-across-the-country,s5,MIDA-TEN,read,,,,732
+storm-across-the-country,s5,MIDW-TEN,read,,,,5070
 storm-across-the-country,s5,SE-TEN,read,,,,-52
+storm-across-the-country,s5,MIDA-TEN_own,read,,,,2561
 storm-across-the-country,s6,tex_imports,read,,,,1194
 storm-across-the-country,s6,ten_imports,read,,,,5807
 storm-across-the-country,s6,tex_demand,read,,,,69215

@@ -166,8 +166,17 @@ def storm(sh):
         at("s4", src, U, ur, "TEX", ["gen", src, tx]); at("s4", f"{src}_base", U, ur, "TEX", ["baseline", "gen", src, tx])
     sh.calc(S, "s4", "wind_diff", "diff", "wind", "wind_base"); sh.calc(S, "s4", "gas_ratio", "ratio", "natural_gas", "natural_gas_base")
     at("s5", "imports", E, el, "TEN", ["net_imports_mw", tn]); at("s5", "imports_base", E, el, "TEN", ["baseline", "net_imports_mw", tn])
-    for k in sorted(p for p in el["pairs"] if p.endswith("-TEN")):
-        sh.read(S, "s5", k, E, f"pairs/{k}/flow_mw/{tn}", el["pairs"][k]["flow_mw"][tn])
+    # chain 1010 (TEA-15): flow_mw_b, Tennessee's own report, so the four add to its net imports (within 1 MW, or this stops);
+    # and flow_mw_a, the first region's own report, for the neighbour whose report stands furthest from Tennessee's
+    ten = sorted(p for p in el["pairs"] if p.endswith("-TEN"))
+    for k in ten:
+        sh.read(S, "s5", k, E, f"pairs/{k}/flow_mw_b/{tn}", el["pairs"][k]["flow_mw_b"][tn])
+    total = sum(el["pairs"][k]["flow_mw_b"][tn] for k in ten)
+    if abs(total - el["regions"]["TEN"]["net_imports_mw"][tn]) > 1:
+        raise SystemExit(f"storm s5: Tennessee's four flows add to {total}, not to its net imports")
+    far = max(ten, key=lambda k: abs(el["pairs"][k]["flow_mw_a"][tn] - el["pairs"][k]["flow_mw_b"][tn]))
+    if abs(el["pairs"][far]["flow_mw_a"][tn] - el["pairs"][far]["flow_mw_b"][tn]) > 1:
+        sh.read(S, "s5", f"{far}_own", E, f"pairs/{far}/flow_mw_a/{tn}", el["pairs"][far]["flow_mw_a"][tn])
     at("s6", "tex_imports", U, ur, "TEX", ["net_imports_mw", tx]); at("s6", "ten_imports", E, el, "TEN", ["net_imports_mw", tn])
     at("s6", "tex_demand", U, ur, "TEX", ["demand_mw", tx]); at("s6", "ten_demand", E, el, "TEN", ["demand_mw", tn])
     sh.calc(S, "s6", "ratio", "ratio", "ten_imports", "tex_imports")

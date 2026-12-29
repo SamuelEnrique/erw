@@ -115,19 +115,32 @@ export async function build(): Promise<Built> {
 
   // ---------------------------------------------------------------- s5: what moved into Tennessee at its peak
   const nbs = Object.keys(el.pairs).filter((k) => k.endsWith("-TEN")).sort();
-  const flows = nbs.map((k) => ({ from: k.split("-")[0], v: fig(E, ["pairs", k, "flow_mw", tn.i], "MW") }));
+  // chain 1010 (TEA-15): each flow is read from flow_mw_b, Tennessee's own report turned to the pair's direction, so the
+  // four add to Tennessee's net imports. Until then flow_mw, the first region's report, was read, and the four stood well
+  // above the net beside them: one neighbour reported far more for its flow than Tennessee did
+  const flows = nbs.map((k) => ({ from: k.split("-")[0], k, v: fig(E, ["pairs", k, "flow_mw_b", tn.i], "MW") }));
   const top = flows.reduce((a, b) => (b.v.v > a.v.v ? b : a));
   const ti = at(E, "TEN", ["net_imports_mw", tn.i]), tib = at(E, "TEN", ["baseline", "net_imports_mw", tn.i]);
   const outWords = flows.filter((f) => f.v.v < 0).map((f) => name(f.from));
+  const adds = Math.abs(flows.reduce((a, f) => a + f.v.v, 0) - ti.v) <= 1;
+  // the neighbour whose own report (flow_mw_a) stands furthest from Tennessee's, found in the file and not typed
+  const own = (k: string) => el.pairs[k].flow_mw_a?.[tn.i];
+  const gapOf = (f: { k: string; v: { v: number } }) => { const a = own(f.k); return typeof a === "number" ? Math.abs(a - f.v.v) : 0; };
+  const far = flows.reduce((a, b) => (gapOf(b) > gapOf(a) ? b : a));
+  const farOwn = gapOf(far) > 1 ? fig(E, ["pairs", far.k, "flow_mw_a", tn.i], "MW") : null;
   const q5: Question = {
     id: "s5", tables: [REG, PAIR],
-    q: `In the same hour (${tn.at}), what were Tennessee's net imports, and its baseline's? How much flowed between Tennessee and each of its ${flows.length} neighbours, and which sent the most into Tennessee?`,
-    answer: ["Net imports ", ti, " against ", tib, " in the baseline. ", ...flows.flatMap((f, j) => [`${j ? "; " : ""}${name(f.from)} to Tennessee `, f.v]), `. The most from ${name(top.from)}${outWords.length ? `; below zero, Tennessee sent power to ${outWords.join(", ")}` : ""}.`],
+    q: `In the same hour (${tn.at}), what were Tennessee's net imports, and its baseline's? How much flowed between Tennessee and each of its ${flows.length} neighbours, by Tennessee's own report, and which sent the most into Tennessee?`,
+    answer: ["Net imports ", ti, " against ", tib, " in the baseline. By Tennessee's own report: ", ...flows.flatMap((f, j) => [`${j ? "; " : ""}${name(f.from)} to Tennessee `, f.v]), `. The most from ${name(top.from)}${outWords.length ? `; below zero, Tennessee sent power to ${outWords.join(", ")}` : ""}.`,
+      ...(farOwn ? [` The ${name(far.from)} reported `, farOwn, " for the flow Tennessee put at ", far.v, "."] : [])],
     line: [`the largest flow into Tennessee = `, top.v, ` (${name(top.from)}); net imports `, ti, " against ", tib],
     steps: [["Tennessee's net_imports_mw at that hour (above zero it imports): ", ti, "; the baseline's: ", tib, "."],
-      [`Under pairs, each pair ending in TEN (power from the first region to Tennessee, above zero), flow_mw at position ${tn.i}: `, ...flows.flatMap((f, j) => [`${j ? "; " : ""}${f.from}-TEN `, f.v]), "."],
+      [`Under pairs, each pair ending in TEN (power from the first region to Tennessee, above zero), flow_mw_b, Tennessee's own report turned to that direction, at position ${tn.i}: `, ...flows.flatMap((f, j) => [`${j ? "; " : ""}${f.from}-TEN `, f.v]), "."],
+      adds ? ["The four add to Tennessee's net imports: ", ...flows.flatMap((f, j) => [j ? " + " : "", f.v]), " = ", ti, "."] : ["In this hour the four do not add to Tennessee's net imports."],
+      ...(farOwn ? [[`flow_mw_a is the first region's own report of the same flow. For ${far.k} it is `, farOwn, `: the ${name(far.from)} reported `, farOwn, " for the flow Tennessee put at ", far.v,
+        adds ? ". With that report in place of Tennessee's the four would not add to its net imports." : "."]] : []),
       ["The table Power between regions, pair by pair gives the same pairs over the whole window, in the direction of the net flow."]],
-    why: "In a storm a region leans on its neighbours: the flows show which of them had power to spare in that hour, and that it can send power out on one tie while it takes power in on another.",
+    why: "In a storm a region leans on its neighbours: the flows show which of them had power to spare in that hour, and that it can send power out on one tie while it takes power in on another. Two regions can report one flow differently, so the flows of one region are read from one side's report: only then do they add to its net imports.",
   };
 
   // ---------------------------------------------------------------- s6: two regions' imports at their peaks
