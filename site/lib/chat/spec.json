@@ -457,6 +457,7 @@
   ],
   "additionalProperties": false
  },
+ "model": "claude-sonnet-5-5",
  "max_tool_calls": 12,
  "max_tokens": 16000,
  "effort": "medium",

@@ -102,7 +102,9 @@ class TheCuts(unittest.TestCase):
         self.assertIn('export const PLANNER = "writer";', e)                           # the smaller model was tried and not kept
         self.assertNotIn("thinking:", e.split("export function ercotProfile()")[1].split("opening:")[0])
         self.assertEqual(json.loads(src("site", "lib", "chat", "spec_ercot.json"))["effort"], "medium")
-        self.assertIn('if (m.id.toLowerCase().includes("sonnet")) sonnets.push(m);', src("site", "lib", "chat", "ask.ts"))
+        # chain 1010, AIE-13: the writer is the one model the spec names (the model the session ran on), no longer the newest of its class in the API's list
+        self.assertIn("const NAMED_MODEL = spec.model as string;", src("site", "lib", "chat", "ask.ts"))
+        self.assertEqual(json.loads(src("site", "lib", "chat", "spec.json"))["model"], "claude-sonnet-5-5")
 
     def test_the_words_come_before_the_chart_and_only_once_checked(self):
         loop = src("site", "lib", "chat", "ask.ts")
