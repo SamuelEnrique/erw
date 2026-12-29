@@ -2971,7 +2971,7 @@ def build_v4():
     write("fervo_gap", head, out, _notes("fervo_gap") + ["Version 4 adds what the balance sheet says of what is already spent: the gap lies between the two bounds."])
     write("memo_currency", ["company", "sum_as_the_page_gives_it", "sum", "rate", "usd_million_memo", "what_the_rate_is", "source_of_the_rate", "in_a_total"],
           [[c, s, v, rt, round(u, 1), what, src, "no"] for c, s, v, rt, u, what, src in G["memo_fx"]],
-          ["Sums the pages give in other currencies, turned into US dollars as a memo at the Federal Reserve's rates. None is in any total of the thesis.",
+          ["Sums the pages give in other currencies, turned into US dollars as a memo at the Federal Reserve's rates. None is in the floor or in any total of the thesis; from version 8 the two sums in euros stand as one row of page 13's range, beside the floor.",
            "A yearly average is used where the page gives a year and no day, and is named so."])
     # the sources file gains the new ids
     src = read("sources_list")
@@ -4575,7 +4575,7 @@ def build_v7():
                                                     "in_scope_total_usd_million": "%.1f" % M["every"][1], "the_leader_usd_million": "1200.0", "the_leaders_share_percent": "%.1f" % M["every"][2],
                                                     "tier": "reported in part, with an inference of ours; neither a floor nor a step", "in_scope_total_unrounded_v6": "%.3f" % M["every"][1], "the_leader_unrounded_v6": "1200.000"}],
                                    "Version 7: the last row is no step. It is the sum with every step of this table taken and one labelled line, Eavor Technologies' round of 2023 at the Federal Reserve's rate of 25 October 2023, 1.3772 Canadian dollars to the US dollar; the currency is our inference. That round is in no total; it is shown once, as a labelled line of page 13's range.", "step")
-    notes = [n.replace("No step converts a currency: no page settles one.", "No step converts a currency: no page settles one, and a round whose page names no currency is in no total; one such round is shown once, as a labelled line of page 13's range.") for n in notes]
+    notes = [n.replace("No step converts a currency: no page settles one.", "Until version 8 no step converted a currency (version 8 adds one row that does, for sums a page states in euros), and a round whose page names no currency is in no total; one such round is shown once, as a labelled line of page 13's range.") for n in notes]
     write("range_steps", head, [[r[k] for k in head] for r in rows], notes)
     head, rows, notes = _addrows7("open_dates", [
         {"date": "2027-02-10", "question": "Do the papers that the staff of Hephae Energy Technology and of GA Drilling have listed for the workshop of 8 to 10 February 2027, with no day set, name a well, an operator or a run?", "source": "S389, S419, S420"},
@@ -5084,7 +5084,7 @@ def build_v8():
     write("candidates_tests", ["name", "where_the_name_came_from", "product_sentence", "product_source", "test_1_work_in_the_united_states", "test_1_source", "test_2_private_round_or_offering", "test_2_source",
                                "test_3_dated_page_within_four_years", "test_3_source", "status"], [list(x) for x in V0],
           ["The names that came from the four stated sources of candidates and had not been put to the tests, with Canopus Drilling Solutions, tested again on its own page: each with the product sentence and the three tests, pass, fail, not decided or a dash where an earlier failure ends the row.",
-           "The sources of candidates: the Department of Energy's lists and project pages, the release of Alberta's agency of 7 July 2026, the portfolio pages of the investors found in two or more companies, and the workshop's programme. The same rows stand in geothermal_2026_map_segments.csv, which holds every name.",
+           "The sources of candidates: the Department of Energy's lists and project pages, the release of Alberta's agency of 7 July 2026, the portfolio pages of the investors found in two or more companies, and the abstracts submitted for the workshop of February 2027. The same rows stand in geothermal_2026_map_segments.csv, which holds every name.",
            "Two clauses of the rule decide these rows: a federal project or an award to build a tool is not a product on offer, so the product sentence is decided on the company's own page; and an established oilfield supplier, by its own account in that trade for twenty years or more, is named beside the map and counted nowhere."])
     seg_new = []
     for n, came, prod, psrc, t1, s1, t2, s2, t3, s3, status in CAND8:
