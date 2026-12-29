@@ -61,7 +61,7 @@ The tables themselves are not in git. A clone holds the news tables, and makes t
 
 ## License rule
 
-Every table is `public` or `internal`. Internal means the source licenses it for internal use only (PJM data, CARB and RGGI auction results, IMF series via FRED, PortWatch, and the third-party text of news stories). Internal tables stay in the warehouse and are never shown on the site or redistributed. A derived table takes the most restrictive license of its inputs. Cite the organization that published the data, then the ERW table: `erw.cite(table)` writes the citation.
+Every table is `public` or `internal`. Internal means the source licenses it for internal use only (PJM data, CARB and RGGI auction results, IMF series via FRED, PortWatch, and the third-party text of news stories). Internal tables stay in the warehouse: the site does not show them and no release holds them. Seven tables that are not public are still files of this repository, under `warehouse/output`: the two news tables and five datacenter tables. They are to be taken out of the files git tracks, and its history will hold them after that. A derived table takes the most restrictive license of its inputs. Cite the organization that published the data, then the ERW table: `erw.cite(table)` writes the citation.
 
 ## Lineage
 
