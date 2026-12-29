@@ -84,7 +84,7 @@ such figures (`calc|<op>|<A>|<B>`). The rule picks the day, month or row; the wo
 | B5 | `cost_of_power_hourly_profile` | The latest profile month complete for ERCOT's hub average: the lowest and highest of `rt_mean_h00` to `rt_mean_h23`, and their difference |
 | C, example | `event_window_daily` | Uri, `eia930:ERCO`, `demand_max_mw`: the highest 2021 day over the highest baseline day |
 | C1 | `event_window_daily` | Uri, `ercot:HB_HUBAVG`, `rt_max`: the highest 2021 day over the highest of the 2019 and 2020 days |
-| C2 | `event_window_daily` | CAISO 2020, `demand_max_pct_vs_baseline`: the highest day, less 14 August |
+| C2 | `event_window_daily` | CAISO 2020, `demand_max_pct_vs_baseline`: the highest day, less 14 August. The steps also print the two days' `demand_max_mw` (46,024 MW on 14 August, 46,643 MW on 18 August). Its closing sentence (chain 1010) is composed from `site/data/caiso_aug2020_net.json`, which `warehouse/derived/caiso_aug2020_net.py` writes from California ISO's hourly demand (`eia930_ba_demand_hourly`) and its own hourly solar and wind (`caiso_fuel_supply_history`): the 18th had the higher demand, and the 14th the higher demand less wind and solar (41,499 MW in the hour from 7 p.m. Pacific, against 41,322 MW in the hour from 6 p.m. on the 18th) |
 | C3 | `event_window_daily` | Elliott, PJM: the highest `demand_max_mw` from 19 December 2022, and that day's `demand_max_pct_vs_baseline` |
 | C4 | `event_window_daily` | ERCOT 2023 from 1 August: the day of the highest `rt_max` and the day of the highest `demand_max_mw`, and whether they are one |
 | C5 | `event_window_daily` | Uri's highest `rt_max` over the 2023 heat's |
