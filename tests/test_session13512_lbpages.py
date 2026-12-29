@@ -80,7 +80,7 @@ class TermsCount(unittest.TestCase):
 class Measure(unittest.TestCase):
     def test_terms_paragraphs(self):
         ps = re.findall(r'<p className="([^"]*)"', src("site", "app", "terms", "page.tsx"))
-        self.assertEqual(len(ps), 8)
+        self.assertEqual(len(ps), 9)  # chain 1010 (LIB-14): 8 until the owner's sentence on the ERW's own code and computed tables, a paragraph of the same measure
         for c in ps:
             self.assertIn("max-w-[68ch]", c)
 

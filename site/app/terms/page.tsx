@@ -108,6 +108,11 @@ export default function Terms() {
           News: {news.length} outlets. Their titles and summaries are kept only for scoring and linking and are licensed internal: this site shows
           the ERW&apos;s own headlines and reasons, and links to each story at its outlet.
         </p>
+        {/* chain 1010 (LIB-14, the owner's sentence, for his ruling): the licenses above are the sources'; the ERW's own
+            work has none yet (the repository holds no license file; the package's metadata says it is not yet chosen) */}
+        <p className="mt-3 max-w-[68ch] text-sm" data-terms-own-license="1">
+          ERW&apos;s own code and the tables ERW computes have no license yet. You may read and check them. To reuse them, write to us.
+        </p>
       </Section>
 
       <Section title="Subscribers" id="subscribers">
