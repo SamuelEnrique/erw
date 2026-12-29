@@ -6,7 +6,11 @@
 // the warehouse's own count, so the page never contradicts it. A file not read says so; no figure is invented.
 import type { ReactNode } from "react";
 
-export type WarehouseStatus = { generated: string; all: { tables: number; rows: number }; public: { tables: number; rows: number } };
+// Chain 1010, LIB-07: "Public" is the tables whose verdict is public (STATUS.md counts it so since that item). The tables
+// flagged public that wait for a publisher are `waiting` (absent in a status file written before), and the part says how
+// many there are, counted by the status file's builder, never typed.
+export type WarehouseStatus = { generated: string; all: { tables: number; rows: number }; public: { tables: number; rows: number };
+  waiting?: { tables: number; rows: number; unread: number } };
 
 export type WarehouseCountsProps = {
   /** DOCS.warehouse_status: null or absent when STATUS.md could not be read */
@@ -43,6 +47,12 @@ export function WarehouseCounts({ status, site, more, size = "lg" }: WarehouseCo
       ) : (
         <p className="m-0 text-sm" data-warehouse-count="none">The warehouse&apos;s status file was not read for this build, so its counts are not shown.</p>
       )}
+      {status?.waiting && status.waiting.tables > 0 ? (
+        <p className="mb-0 mt-2 max-w-[68ch] text-sm text-ink" data-warehouse-count="waiting">
+          <span className="tabular-nums">{n(status.waiting.tables)}</span> more wait for a publisher&apos;s permission and are not shown{status.waiting.unread > 0
+            ? <> (<span className="tabular-nums">{n(status.waiting.unread)}</span> of them for the publisher&apos;s terms to be read)</> : null}.
+        </p>
+      ) : null}
       <p className="mb-0 mt-3 max-w-[68ch] text-sm text-ink" data-site-counts="1">
         {site ? (
           <>The site&apos;s tools read <span className="tabular-nums" data-site-count="tables">{n(site.tables)}</span> tables with public rows,{" "}

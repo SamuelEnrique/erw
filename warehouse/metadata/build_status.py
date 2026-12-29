@@ -222,6 +222,46 @@ def health_gate(rs):
     return last[:8], outside, known
 
 
+def table_verdicts():
+    """Chain 1010, LIB-07: each table's verdict (public, internal or unsettled) and its "license needed" status, as the
+    erw package builds them from the license record (docs/licenses.md "Every table", license_status.csv)."""
+    from pathlib import Path
+    src = os.path.join(ROOT, "package", "src")
+    if src not in sys.path:
+        sys.path.insert(0, src)
+    from erw import licenses
+    return {r["table"]: r for r in licenses.build(Path(ROOT))}
+
+
+def table_rows(cov, lic):
+    """Chain 1010, LIB-07: the rows of "Tables". "Public" counts the tables whose verdict is public; until this item it
+    counted every table flagged public in coverage.csv, the ones that wait for a publisher among them. A table flagged
+    public whose verdict is not public waits (for a publisher's written permission, or for the publisher's terms to be
+    read) and has a row and a sentence of its own. The site reads these rows (site/scripts/warehouse-status.mjs)."""
+    flagged = cov["license"] == "public"
+    if lic is None:   # the license record could not be read: no row is called "Public", so the site prints no count
+        return ["| | Tables | Rows |", "|---|---|---|",
+                f"| All | {len(cov)} | {cov['n_rows'].sum():,} |",
+                f"| Flagged public (the license record was not read, so the verdicts are not counted) | {int(flagged.sum())} | {cov[flagged]['n_rows'].sum():,} |",
+                f"| Internal (never shown publicly) | {int((~flagged).sum())} | {cov[~flagged]['n_rows'].sum():,} |"]
+    verdict = cov["table"].map(lambda t: lic.get(t, {}).get("verdict", ""))
+    status = cov["table"].map(lambda t: lic.get(t, {}).get("status", ""))
+    pub = cov[flagged & (verdict == "public")]
+    wait = cov[flagged & (verdict != "public")]
+    unread = int((flagged & (verdict != "public") & (status != "license needed")).sum())
+    inside = cov[~flagged]
+    L = ["| | Tables | Rows |", "|---|---|---|",
+         f"| All | {len(cov)} | {cov['n_rows'].sum():,} |",
+         f"| Public | {len(pub)} | {pub['n_rows'].sum():,} |",
+         f"| Waiting, not shown | {len(wait)} | {wait['n_rows'].sum():,} |",
+         f"| Internal (never shown publicly) | {len(inside)} | {inside['n_rows'].sum():,} |"]
+    if len(wait):
+        L += ["", f"{len(wait)} more wait for a publisher's permission and are not shown"
+              + (f" ({unread} of them for the publisher's terms to be read)" if unread else "")
+              + ". \"Public\" counts the tables whose verdict in [`docs/licenses.md`](docs/licenses.md) is public."]
+    return L
+
+
 def main():
     if "--gate" in sys.argv:  # session 28: exit 1 while the health gate is closed
         rs = pd.read_csv(RUN_STATUS, dtype=str, keep_default_na=False)
@@ -243,14 +283,15 @@ def main():
     L = ["# ERW status", "",
          f"Generated {now:%Y-%m-%d %H:%M} UTC by `warehouse/metadata/build_status.py`, which the daily run "
          "regenerates after coverage; the daily workflow commits it. Every number below is read from "
-         "`warehouse/metadata/coverage.csv`, `warehouse/metadata/run_status.csv` or Supabase.", ""]
+         "`warehouse/metadata/coverage.csv`, `warehouse/metadata/run_status.csv` or Supabase; each table's verdict is "
+         "the license record's (`docs/licenses.md`).", ""]
 
-    pub = cov[cov["license"] == "public"]
-    L += ["## Tables", "",
-          "| | Tables | Rows |", "|---|---|---|",
-          f"| All | {len(cov)} | {cov['n_rows'].sum():,} |",
-          f"| Public | {len(pub)} | {pub['n_rows'].sum():,} |",
-          f"| Internal (never shown publicly) | {len(cov) - len(pub)} | {cov['n_rows'].sum() - pub['n_rows'].sum():,} |",
+    try:
+        lic = table_verdicts()
+    except Exception as e:  # said loudly, and the status file is still written (its other sections do not need the record)
+        print(f"build_status: the license record was not read ({type(e).__name__}: {e}); 'Public' is not counted", file=sys.stderr)
+        lic = None
+    L += ["## Tables", ""] + table_rows(cov, lic) + [
           "", f"Newest table refresh: {cov['last_run'].max().replace('T', ' ').rstrip('Z')} UTC. "
           f"Validator: {int((cov['validator_status'] == 'pass').sum())} of {len(cov)} tables pass. "
           "Per-table detail: [`docs/coverage.md`](docs/coverage.md).", ""]

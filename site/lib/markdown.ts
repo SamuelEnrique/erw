@@ -39,7 +39,8 @@ export type Docs = {
   platform: { total: number; yes: number; partial: number; no: number; planned: number };
   // session 14000: the whole warehouse as STATUS.md has it (scripts/build-content.mjs warehouseStatus); null when the file
   // could not be read, absent in a bundle built before session 14000
-  warehouse_status?: { generated: string; all: { tables: number; rows: number }; public: { tables: number; rows: number } } | null;
+  warehouse_status?: { generated: string; all: { tables: number; rows: number }; public: { tables: number; rows: number };
+    waiting?: { tables: number; rows: number; unread: number } } | null;   // chain 1010, LIB-07: the tables that wait for a publisher (absent in a status file written before)
   // session 21: warehouse/metadata/sources.csv, for /terms
   sources: { source: string; publisher: string; report: string; report_url: string; license: string; tables: string }[];
   // session 35: the grid pages' config (docs/grids/grids.json) and written layer (docs/grids/<slug>.md)
