@@ -71,6 +71,11 @@ class Warehouse:
                 with open(os.path.join(ROOT, "package", "src", "erw", "data", "codebook.json"), encoding="utf-8") as f: self._book = json.load(f)["tables"]
             except (OSError, ValueError, KeyError): self._book = {}
         b = self._book.get(table) or {}; return {"a_row_is": b.get("row"), "time": b.get("time")}
+    def method(self, table):
+        """the address of the table's method note: the codebook's, else the note of the table's own name, and only a file that is there (chain 1010, AIE-09)"""
+        self.about(table)
+        for p in ((self._book.get(table) or {}).get("method"), f"docs/methods/{table}.md"):
+            if p and re.fullmatch(r"docs/[A-Za-z0-9_./-]+", p) and ".." not in p and os.path.isfile(os.path.join(ROOT, p)): return p
     def path(self, table):
         p = os.path.join(self.files, table + ".csv") if self.files else ""; return p if p and os.path.exists(p) else ""
     def head(self, table):
@@ -124,7 +129,7 @@ def _shape(c): return {"snapshot": "entities", "event": "events"}.get(c["interva
 def _num(x): return float(f"{x:.10g}")
 def _terms(w, t, rows):
     v = sorted({r["vintage"] for r in rows if r.get("vintage")}); g = sorted({r["retrieved_at"] for r in rows if r.get("retrieved_at")})
-    return {"table": t, "publishers": w.terms(t), "table_license": "public", "vintage": (v[0] if len(v) == 1 else [v[0], v[-1]]) if v else "none given by the publisher: the time of retrieval stands for it", "retrieved": {"first": g[0], "last": g[-1]} if g else None, "method": f"docs/methods/{t}.md"}
+    return {"table": t, "publishers": w.terms(t), "table_license": "public", "vintage": (v[0] if len(v) == 1 else [v[0], v[-1]]) if v else "none given by the publisher: the time of retrieval stands for it", "retrieved": {"first": g[0], "last": g[-1]} if g else None, "method": w.method(t)}
 
 def find_tables(w, words="", limit=20):
     q = words.lower().split(); out = []
