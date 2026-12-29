@@ -105,8 +105,8 @@ class Warehouse:
         t, v, n = self._lic; out = []
         for p in filter(None, (t.get(table) or "").split("; ")):
             x = v.get(p); r = n.get(x["read"]) if x else None
-            out.append({"publisher": p, "license": (x or {}).get("verdict") or "not recorded by itself", "terms_read": r["read_at"][:10] if r else None, "terms_url": r["url"] if r else None})
-        return out or [{"publisher": "not recorded", "license": "not recorded", "terms_read": None, "terms_url": None}]
+            out.append({"publisher": p, "license": (x or {}).get("verdict") or "not recorded by itself", "commercial_use": (x or {}).get("if_commercial") or "not recorded by itself", "terms_read": r["read_at"][:10] if r else None, "terms_url": r["url"] if r else None})   # chain 1010, AIE-07: commercial_use
+        return out or [{"publisher": "not recorded", "license": "not recorded", "commercial_use": "not recorded", "terms_read": None, "terms_url": None}]
     def open(self, table, entity=None):
         """the table's catalogue row, or a refusal that names the table and says why"""
         if not isinstance(table, str) or not re.fullmatch(r"[a-z0-9_]{1,80}", table): raise Refusal("Give the table's name as find_tables writes it.")
@@ -339,7 +339,7 @@ TOOLS = {
    {"table": S("the table's name; leave it out to list the tables"), "words": S("for the list: only tables whose line holds all these words"), "where": WHERE, "columns": {"type": "array", "items": {"type": "string"}, "description": "only these columns"}, "limit": {"type": "integer", "description": "at most 200, 50 by default"}, "offset": {"type": "integer", "description": "rows, tables or groups to pass over"},
     "aggregate": S("one figure of the rows that match", enum=["count", "sum", "mean", "min", "max"]), "of": S("the column it is made of, for example value"), "by": S("one figure for each value of this column, for example entity")}, []),
 }
-INSTRUCTIONS = "Figures of the US energy system from the Energy Research Warehouse. Give every figure with its table, publisher and time of retrieval, as the result writes them. When a tool refuses, say so in its words and give no figure from memory in its place. A figure that needs two tables takes two calls."
+INSTRUCTIONS = "Figures of the US energy system from the Energy Research Warehouse. Give every figure with its table, publisher and time of retrieval, as the result writes them. When a tool refuses, say so in its words and give no figure from memory in its place. A figure that needs two tables takes two calls. When commercial_use says permission is needed, say so with the figure."
 
 def handle(msg, w):
     """the answer to one message, or None for a notification"""
