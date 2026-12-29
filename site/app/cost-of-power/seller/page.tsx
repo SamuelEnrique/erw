@@ -230,7 +230,9 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
               {M.nodeOffered ? (
                 <ParamChoice name="nb" value={M.nbAsked ?? ""} dflt="" label="At a node" path="/cost-of-power/seller"
                   options={[["", "No node: the hub (default)"], ["p10", "A node at the 10th percentile of basis"], ["p50", "A node at the median basis"], ["p90", "A node at the 90th percentile of basis"]]}
-                  note={<>Default: no node, the hub&apos;s price. A plant is paid at its own node: the percentile is of ERCOT&apos;s {x.asset === "wind" ? "wind" : peaker ? "gas" : "solar"} nodes&apos; day-ahead basis to the hub average, month by month (node_basis_summary). It moves scenarios A and B only.</>} />
+                  note={<>Default: no node, the hub&apos;s price. A plant is paid at its own node: the percentile is of ERCOT&apos;s {x.asset === "wind" ? "wind" : peaker ? "gas" : "solar"} nodes&apos; day-ahead basis to the hub average, month by month (node_basis_summary). It moves scenarios A and B only.{" "}
+                    {/* chain 1010, item GEN-06: the basis is a mean over the day, and a solar plant sells at midday */}
+                    <span data-node-day="1">This is the node&apos;s average over the whole day.{x.asset === "solar" ? " A solar plant sells at midday, when nodes in the West sit lower." : ""}</span></>} />
               ) : iso === "ercot" || M.nbAsked ? <p className="mt-3 text-xs leading-snug text-muted" data-param-choice="nb-none">At a node: {M.nodeWhy}</p> : null}
               {fuel ? (
                 <ParamChoice name="ps" value={M.shape} dflt="generated" label="PPA shape" path="/cost-of-power/seller"
