@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="677.52pt" viewBox="0 0 720 677.52" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="666.36pt" viewBox="0 0 720 666.36" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -20,8 +20,8 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 677.52 
-L 720 677.52 
+   <path d="M 0 666.36 
+L 720 666.36 
 L 720 0 
 L 0 0 
 z
@@ -29,38 +29,38 @@ z
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 68.4 483.48 
-L 687.6 483.48 
-L 687.6 227.88 
-L 68.4 227.88 
-L 68.4 483.48 
+    <path d="M 68.4 472.32 
+L 687.6 472.32 
+L 687.6 216.72 
+L 68.4 216.72 
+L 68.4 472.32 
 z
 " style="fill: none"/>
    </g>
    <g id="line2d_1">
-    <path d="M 68.4 471.072233 
-L 687.6 471.072233 
-" clip-path="url(#pd8f412ca2c)" style="fill: none; stroke: #e3ded1; stroke-width: 0.8; stroke-linecap: square"/>
+    <path d="M 68.4 459.912233 
+L 687.6 459.912233 
+" clip-path="url(#p84a8500b23)" style="fill: none; stroke: #e3ded1; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
-    <path d="M 68.4 421.441165 
-L 687.6 421.441165 
-" clip-path="url(#pd8f412ca2c)" style="fill: none; stroke: #e3ded1; stroke-width: 0.8; stroke-linecap: square"/>
+    <path d="M 68.4 410.281165 
+L 687.6 410.281165 
+" clip-path="url(#p84a8500b23)" style="fill: none; stroke: #e3ded1; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
-    <path d="M 68.4 322.179029 
-L 687.6 322.179029 
-" clip-path="url(#pd8f412ca2c)" style="fill: none; stroke: #e3ded1; stroke-width: 0.8; stroke-linecap: square"/>
+    <path d="M 68.4 311.019029 
+L 687.6 311.019029 
+" clip-path="url(#p84a8500b23)" style="fill: none; stroke: #e3ded1; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
-    <path d="M 68.4 272.547961 
-L 687.6 272.547961 
-" clip-path="url(#pd8f412ca2c)" style="fill: none; stroke: #e3ded1; stroke-width: 0.8; stroke-linecap: square"/>
+    <path d="M 68.4 261.387961 
+L 687.6 261.387961 
+" clip-path="url(#p84a8500b23)" style="fill: none; stroke: #e3ded1; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_5">
-    <path d="M 68.4 371.810097 
-L 687.6 371.810097 
-" clip-path="url(#pd8f412ca2c)" style="fill: none; stroke: #2e2d29; stroke-width: 1.3; stroke-linecap: square"/>
+    <path d="M 68.4 360.650097 
+L 687.6 360.650097 
+" clip-path="url(#p84a8500b23)" style="fill: none; stroke: #2e2d29; stroke-width: 1.3; stroke-linecap: square"/>
    </g>
    <g id="matplotlib.axis_1"/>
    <g id="matplotlib.axis_2">
@@ -68,7 +68,7 @@ L 687.6 371.810097
      <g id="line2d_6"/>
      <g id="text_1">
       <!-- 1.0 -->
-      <g style="fill: #6b675f" transform="translate(50.914 475.003581) scale(0.108 -0.108)">
+      <g style="fill: #6b675f" transform="translate(50.914 463.843581) scale(0.108 -0.108)">
        <defs>
         <path id="SegoeUI-14" d="M 2263 0 
 L 1750 0 
@@ -130,7 +130,7 @@ z
      <g id="line2d_7"/>
      <g id="text_2">
       <!-- 1.2 -->
-      <g style="fill: #6b675f" transform="translate(50.914 425.372513) scale(0.108 -0.108)">
+      <g style="fill: #6b675f" transform="translate(50.914 414.212513) scale(0.108 -0.108)">
        <defs>
         <path id="SegoeUI-15" d="M 2413 3306 
 Q 2413 3513 2348 3666 
@@ -181,7 +181,7 @@ z
      <g id="line2d_8"/>
      <g id="text_3">
       <!-- 1.4 -->
-      <g style="fill: #6b675f" transform="translate(50.914 375.741445) scale(0.108 -0.108)">
+      <g style="fill: #6b675f" transform="translate(50.914 364.581445) scale(0.108 -0.108)">
        <defs>
         <path id="SegoeUI-17" d="M 2656 4481 
 L 2656 1522 
@@ -219,7 +219,7 @@ z
      <g id="line2d_9"/>
      <g id="text_4">
       <!-- 1.6 -->
-      <g style="fill: #6b675f" transform="translate(50.914 326.110377) scale(0.108 -0.108)">
+      <g style="fill: #6b675f" transform="translate(50.914 314.950377) scale(0.108 -0.108)">
        <defs>
         <path id="SegoeUI-19" d="M 3194 1422 
 Q 3194 1094 3087 819 
@@ -278,7 +278,7 @@ z
      <g id="line2d_10"/>
      <g id="text_5">
       <!-- 1.8 times -->
-      <g style="fill: #6b675f" transform="translate(22.1455 276.495024) scale(0.108 -0.108)">
+      <g style="fill: #6b675f" transform="translate(22.1455 265.335024) scale(0.108 -0.108)">
        <defs>
         <path id="SegoeUI-1b" d="M 281 1250 
 Q 281 1428 337 1608 
@@ -488,18 +488,18 @@ z
     </g>
    </g>
    <g id="line2d_11">
-    <path d="M 277.589189 386.699417 
-L 277.589189 322.179029 
-" clip-path="url(#pd8f412ca2c)" style="fill: none; stroke: #8f8a80; stroke-width: 1.5; stroke-linecap: square"/>
+    <path d="M 277.589189 375.539417 
+L 277.589189 311.019029 
+" clip-path="url(#p84a8500b23)" style="fill: none; stroke: #8f8a80; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_12">
-    <path d="M 444.940541 416.478058 
-L 444.940541 287.437282 
-" clip-path="url(#pd8f412ca2c)" style="fill: none; stroke: #8f8a80; stroke-width: 1.5; stroke-linecap: square"/>
+    <path d="M 444.940541 405.318058 
+L 444.940541 276.277282 
+" clip-path="url(#p84a8500b23)" style="fill: none; stroke: #8f8a80; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="text_6">
     <!-- 1.40: the cover at which the -->
-    <g style="fill: #2e2d29" transform="translate(553.79066 330.4796) scale(0.108 -0.108)">
+    <g style="fill: #2e2d29" transform="translate(553.79066 319.3196) scale(0.108 -0.108)">
      <defs>
       <path id="SegoeUI-1d" d="M 697 2575 
 Q 553 2575 451 2678 
@@ -689,7 +689,7 @@ z
      <use xlink:href="#SegoeUI-48" transform="translate(1155.6875 0)"/>
     </g>
     <!-- loan is sized, on a forecast of -->
-    <g style="fill: #2e2d29" transform="translate(546.841535 341.562572) scale(0.108 -0.108)">
+    <g style="fill: #2e2d29" transform="translate(546.841535 330.402572) scale(0.108 -0.108)">
      <defs>
       <path id="SegoeUI-4f" d="M 1031 0 
 L 519 0 
@@ -817,7 +817,7 @@ z
      <use xlink:href="#SegoeUI-49" transform="translate(1241.03125 0)"/>
     </g>
     <!-- generation; not a test on this -->
-    <g style="fill: #2e2d29" transform="translate(546.828035 352.586483) scale(0.108 -0.108)">
+    <g style="fill: #2e2d29" transform="translate(546.828035 341.426483) scale(0.108 -0.108)">
      <defs>
       <path id="SegoeUI-4a" d="M 3250 256 
 Q 3250 -1506 1563 -1506 
@@ -900,7 +900,7 @@ z
      <use xlink:href="#SegoeUI-56" transform="translate(1230.015625 0)"/>
     </g>
     <!-- revenue -->
-    <g style="fill: #2e2d29" transform="translate(646.155973 364.215362) scale(0.108 -0.108)">
+    <g style="fill: #2e2d29" transform="translate(646.155973 353.055362) scale(0.108 -0.108)">
      <defs>
       <path id="SegoeUI-58" d="M 3106 0 
 L 2594 0 
@@ -931,7 +931,7 @@ z
    </g>
    <g id="text_7">
     <!-- on USD 4,300 -->
-    <g style="fill: #6b675f" transform="translate(77.879182 243.082689) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(77.879182 231.922689) scale(0.108 -0.108)">
      <defs>
       <path id="SegoeUI-38" d="M 3866 1813 
 Q 3866 -75 2163 -75 
@@ -1058,7 +1058,7 @@ z
    </g>
    <g id="text_8">
     <!-- on USD 4,800 -->
-    <g style="fill: #6b675f" transform="translate(161.554857 243.082689) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(161.554857 231.922689) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-52"/>
      <use xlink:href="#SegoeUI-51" transform="translate(58.59375 0)"/>
      <use xlink:href="#SegoeUI-3" transform="translate(115.1875 0)"/>
@@ -1074,8 +1074,8 @@ z
     </g>
    </g>
    <g id="line2d_13">
-    <path d="M 110.237838 354.439223 
-" clip-path="url(#pd8f412ca2c)" style="fill: none; stroke: #2e2d29; stroke-width: 1.5; stroke-linecap: square"/>
+    <path d="M 110.237838 343.279223 
+" clip-path="url(#p84a8500b23)" style="fill: none; stroke: #2e2d29; stroke-width: 1.5; stroke-linecap: square"/>
     <defs>
      <path id="m7d514d4995" d="M 0 5 
 C 1.326016 5 2.597899 4.473168 3.535534 3.535534 
@@ -1089,13 +1089,13 @@ C -2.597899 4.473168 -1.326016 5 0 5
 z
 " style="stroke: #2e2d29"/>
     </defs>
-    <g clip-path="url(#pd8f412ca2c)">
-     <use xlink:href="#m7d514d4995" x="110.237838" y="354.439223" style="fill: #2e2d29; stroke: #2e2d29"/>
+    <g clip-path="url(#p84a8500b23)">
+     <use xlink:href="#m7d514d4995" x="110.237838" y="343.279223" style="fill: #2e2d29; stroke: #2e2d29"/>
     </g>
    </g>
    <g id="text_9">
     <!-- 1.47 on the average -->
-    <g style="fill: #2e2d29" transform="translate(121.237838 357.342973) scale(0.115 -0.115)">
+    <g style="fill: #2e2d29" transform="translate(121.237838 346.182973) scale(0.115 -0.115)">
      <defs>
       <path id="SegoeUI-1a" d="M 3156 4184 
 Q 3053 4006 2908 3740 
@@ -1140,8 +1140,8 @@ z
     </g>
    </g>
    <g id="line2d_14">
-    <path d="M 193.913514 391.662524 
-" clip-path="url(#pd8f412ca2c)" style="fill: none; stroke: #2e2d29; stroke-width: 1.5; stroke-linecap: square"/>
+    <path d="M 193.913514 380.502524 
+" clip-path="url(#p84a8500b23)" style="fill: none; stroke: #2e2d29; stroke-width: 1.5; stroke-linecap: square"/>
     <defs>
      <path id="m92c8c3cbbe" d="M 0 6.010408 
 L 6.010408 0 
@@ -1150,13 +1150,13 @@ L -6.010408 0
 z
 " style="stroke: #2e2d29; stroke-linejoin: miter"/>
     </defs>
-    <g clip-path="url(#pd8f412ca2c)">
-     <use xlink:href="#m92c8c3cbbe" x="193.913514" y="391.662524" style="fill: #2e2d29; stroke: #2e2d29; stroke-linejoin: miter"/>
+    <g clip-path="url(#p84a8500b23)">
+     <use xlink:href="#m92c8c3cbbe" x="193.913514" y="380.502524" style="fill: #2e2d29; stroke: #2e2d29; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="text_10">
     <!-- 1.32 on the average -->
-    <g style="fill: #2e2d29" transform="translate(143.804959 411.566274) scale(0.115 -0.115)">
+    <g style="fill: #2e2d29" transform="translate(143.804959 400.406274) scale(0.115 -0.115)">
      <use xlink:href="#SegoeUI-14"/>
      <use xlink:href="#SegoeUI-11" transform="translate(53.90625 0)"/>
      <use xlink:href="#SegoeUI-16" transform="translate(75.59375 0)"/>
@@ -1180,7 +1180,7 @@ z
    </g>
    <g id="text_11">
     <!-- revenue, flat: the fifteen- -->
-    <g style="fill: #2e2d29" transform="translate(89.789699 502.427808) scale(0.115 -0.115)">
+    <g style="fill: #2e2d29" transform="translate(89.789699 491.267808) scale(0.115 -0.115)">
      <defs>
       <path id="SegoeUI-10" d="M 2156 1581 
 L 450 1581 
@@ -1221,7 +1221,7 @@ z
    </g>
    <g id="text_12">
     <!-- year average in every year -->
-    <g style="fill: #2e2d29" transform="translate(86.146535 517.649844) scale(0.115 -0.115)">
+    <g style="fill: #2e2d29" transform="translate(86.146535 506.489844) scale(0.115 -0.115)">
      <defs>
       <path id="SegoeUI-5c" d="M 3066 3200 
 L 1594 -513 
@@ -1272,7 +1272,7 @@ z
    </g>
    <g id="text_13">
     <!-- on USD 4,300 the cover first -->
-    <g style="fill: #6b675f" transform="translate(85.626144 536.078637) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(85.626144 524.918637) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-52"/>
      <use xlink:href="#SegoeUI-51" transform="translate(58.59375 0)"/>
      <use xlink:href="#SegoeUI-3" transform="translate(115.1875 0)"/>
@@ -1305,7 +1305,7 @@ z
    </g>
    <g id="text_14">
     <!-- reaches 1.40 in year 1 -->
-    <g style="fill: #6b675f" transform="translate(100.804363 551.367) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(100.804363 540.207) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-55"/>
      <use xlink:href="#SegoeUI-48" transform="translate(34.765625 0)"/>
      <use xlink:href="#SegoeUI-44" transform="translate(87.0625 0)"/>
@@ -1332,7 +1332,7 @@ z
    </g>
    <g id="text_15">
     <!-- revenue a kW: USD 791.2 in year -->
-    <g style="fill: #6b675f" transform="translate(74.900394 566.847) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(74.900394 555.687) scale(0.108 -0.108)">
      <defs>
       <path id="SegoeUI-4e" d="M 3175 0 
 L 2456 0 
@@ -1457,7 +1457,7 @@ z
    </g>
    <g id="text_16">
     <!-- 1, 791.2 in year 15 -->
-    <g style="fill: #6b675f" transform="translate(109.014894 582.276375) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(109.014894 571.116375) scale(0.108 -0.108)">
      <defs>
       <path id="SegoeUI-18" d="M 3028 1369 
 Q 3028 1041 2915 775 
@@ -1514,7 +1514,7 @@ z
    </g>
    <g id="text_17">
     <!-- debt a kW that year 1 carries at -->
-    <g style="fill: #6b675f" transform="translate(77.804582 597.807) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(77.804582 586.647) scale(0.108 -0.108)">
      <defs>
       <path id="SegoeUI-45" d="M 1044 463 
 L 1031 463 
@@ -1580,7 +1580,7 @@ z
    </g>
    <g id="text_18">
     <!-- 1.40: USD 4,512 -->
-    <g style="fill: #6b675f" transform="translate(114.862082 613.354922) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(114.862082 602.194922) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-14"/>
      <use xlink:href="#SegoeUI-11" transform="translate(53.90625 0)"/>
      <use xlink:href="#SegoeUI-17" transform="translate(75.59375 0)"/>
@@ -1600,7 +1600,7 @@ z
    </g>
    <g id="text_19">
     <!-- on USD 4,300 -->
-    <g style="fill: #6b675f" transform="translate(245.230533 243.082689) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(245.230533 231.922689) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-52"/>
      <use xlink:href="#SegoeUI-51" transform="translate(58.59375 0)"/>
      <use xlink:href="#SegoeUI-3" transform="translate(115.1875 0)"/>
@@ -1617,7 +1617,7 @@ z
    </g>
    <g id="text_20">
     <!-- on USD 4,800 -->
-    <g style="fill: #6b675f" transform="translate(328.906209 243.082689) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(328.906209 231.922689) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-52"/>
      <use xlink:href="#SegoeUI-51" transform="translate(58.59375 0)"/>
      <use xlink:href="#SegoeUI-3" transform="translate(115.1875 0)"/>
@@ -1633,8 +1633,8 @@ z
     </g>
    </g>
    <g id="line2d_15">
-    <path d="M 277.589189 322.179029 
-" clip-path="url(#pd8f412ca2c)" style="fill: none; stroke: #6b675f; stroke-width: 1.5; stroke-linecap: square"/>
+    <path d="M 277.589189 311.019029 
+" clip-path="url(#p84a8500b23)" style="fill: none; stroke: #6b675f; stroke-width: 1.5; stroke-linecap: square"/>
     <defs>
      <path id="ma8c07a713e" d="M -4.25 4.25 
 L 4.25 4.25 
@@ -1643,20 +1643,20 @@ L -4.25 -4.25
 z
 " style="stroke: #6b675f; stroke-width: 1.3; stroke-linejoin: miter"/>
     </defs>
-    <g clip-path="url(#pd8f412ca2c)">
-     <use xlink:href="#ma8c07a713e" x="277.589189" y="322.179029" style="fill: #ffffff; stroke: #6b675f; stroke-width: 1.3; stroke-linejoin: miter"/>
+    <g clip-path="url(#p84a8500b23)">
+     <use xlink:href="#ma8c07a713e" x="277.589189" y="311.019029" style="fill: #ffffff; stroke: #6b675f; stroke-width: 1.3; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="line2d_16">
-    <path d="M 277.589189 386.699417 
-" clip-path="url(#pd8f412ca2c)" style="fill: none; stroke: #2e2d29; stroke-width: 1.5; stroke-linecap: square"/>
-    <g clip-path="url(#pd8f412ca2c)">
-     <use xlink:href="#m7d514d4995" x="277.589189" y="386.699417" style="fill: #2e2d29; stroke: #2e2d29"/>
+    <path d="M 277.589189 375.539417 
+" clip-path="url(#p84a8500b23)" style="fill: none; stroke: #2e2d29; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p84a8500b23)">
+     <use xlink:href="#m7d514d4995" x="277.589189" y="375.539417" style="fill: #2e2d29; stroke: #2e2d29"/>
     </g>
    </g>
    <g id="text_21">
     <!-- 1.34 in year 1 -->
-    <g style="fill: #2e2d29" transform="translate(288.589189 389.549261) scale(0.115 -0.115)">
+    <g style="fill: #2e2d29" transform="translate(288.589189 378.389261) scale(0.115 -0.115)">
      <use xlink:href="#SegoeUI-14"/>
      <use xlink:href="#SegoeUI-11" transform="translate(53.90625 0)"/>
      <use xlink:href="#SegoeUI-16" transform="translate(75.59375 0)"/>
@@ -1675,7 +1675,7 @@ z
    </g>
    <g id="text_22">
     <!-- 1.60 in year 15 -->
-    <g style="fill: #6b675f" transform="translate(288.589189 325.028873) scale(0.115 -0.115)">
+    <g style="fill: #6b675f" transform="translate(288.589189 313.868873) scale(0.115 -0.115)">
      <use xlink:href="#SegoeUI-14"/>
      <use xlink:href="#SegoeUI-11" transform="translate(53.90625 0)"/>
      <use xlink:href="#SegoeUI-19" transform="translate(75.59375 0)"/>
@@ -1694,15 +1694,15 @@ z
     </g>
    </g>
    <g id="line2d_17">
-    <path d="M 361.264865 421.441165 
-" clip-path="url(#pd8f412ca2c)" style="fill: none; stroke: #2e2d29; stroke-width: 1.5; stroke-linecap: square"/>
-    <g clip-path="url(#pd8f412ca2c)">
-     <use xlink:href="#m92c8c3cbbe" x="361.264865" y="421.441165" style="fill: #2e2d29; stroke: #2e2d29; stroke-linejoin: miter"/>
+    <path d="M 361.264865 410.281165 
+" clip-path="url(#p84a8500b23)" style="fill: none; stroke: #2e2d29; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p84a8500b23)">
+     <use xlink:href="#m92c8c3cbbe" x="361.264865" y="410.281165" style="fill: #2e2d29; stroke: #2e2d29; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="text_23">
     <!-- 1.20 in year 1 -->
-    <g style="fill: #2e2d29" transform="translate(327.533927 441.291009) scale(0.115 -0.115)">
+    <g style="fill: #2e2d29" transform="translate(327.533927 430.131009) scale(0.115 -0.115)">
      <use xlink:href="#SegoeUI-14"/>
      <use xlink:href="#SegoeUI-11" transform="translate(53.90625 0)"/>
      <use xlink:href="#SegoeUI-15" transform="translate(75.59375 0)"/>
@@ -1721,7 +1721,7 @@ z
    </g>
    <g id="text_24">
     <!-- revenue, rising 1% a year -->
-    <g style="fill: #2e2d29" transform="translate(256.287535 502.169844) scale(0.115 -0.115)">
+    <g style="fill: #2e2d29" transform="translate(256.287535 491.009844) scale(0.115 -0.115)">
      <defs>
       <path id="SegoeUI-8" d="M 1263 2234 
 Q 800 2234 525 2539 
@@ -1800,7 +1800,7 @@ z
    </g>
    <g id="text_25">
     <!-- (an assumption) with the -->
-    <g style="fill: #2e2d29" transform="translate(256.734058 517.734297) scale(0.115 -0.115)">
+    <g style="fill: #2e2d29" transform="translate(256.734058 506.574297) scale(0.115 -0.115)">
      <defs>
       <path id="SegoeUI-b" d="M 1863 -1019 
 L 1406 -1019 
@@ -1876,7 +1876,7 @@ z
    </g>
    <g id="text_26">
     <!-- same fifteen-year total -->
-    <g style="fill: #2e2d29" transform="translate(262.145347 533.244844) scale(0.115 -0.115)">
+    <g style="fill: #2e2d29" transform="translate(262.145347 522.084844) scale(0.115 -0.115)">
      <use xlink:href="#SegoeUI-56"/>
      <use xlink:href="#SegoeUI-44" transform="translate(42.4375 0)"/>
      <use xlink:href="#SegoeUI-50" transform="translate(93.3125 0)"/>
@@ -1904,7 +1904,7 @@ z
    </g>
    <g id="text_27">
     <!-- on USD 4,300 the cover first -->
-    <g style="fill: #6b675f" transform="translate(252.977496 551.558637) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(252.977496 540.398637) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-52"/>
      <use xlink:href="#SegoeUI-51" transform="translate(58.59375 0)"/>
      <use xlink:href="#SegoeUI-3" transform="translate(115.1875 0)"/>
@@ -1937,7 +1937,7 @@ z
    </g>
    <g id="text_28">
     <!-- reaches 1.40 in year 5 -->
-    <g style="fill: #6b675f" transform="translate(268.155715 566.847) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(268.155715 555.687) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-55"/>
      <use xlink:href="#SegoeUI-48" transform="translate(34.765625 0)"/>
      <use xlink:href="#SegoeUI-44" transform="translate(87.0625 0)"/>
@@ -1964,7 +1964,7 @@ z
    </g>
    <g id="text_29">
     <!-- revenue a kW: USD 737.3 in year -->
-    <g style="fill: #6b675f" transform="translate(242.251746 582.327) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(242.251746 571.167) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-55"/>
      <use xlink:href="#SegoeUI-48" transform="translate(34.765625 0)"/>
      <use xlink:href="#SegoeUI-59" transform="translate(87.0625 0)"/>
@@ -2000,7 +2000,7 @@ z
    </g>
    <g id="text_30">
     <!-- 1, 847.5 in year 15 -->
-    <g style="fill: #6b675f" transform="translate(276.366246 597.756375) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(276.366246 586.596375) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-14"/>
      <use xlink:href="#SegoeUI-f" transform="translate(53.90625 0)"/>
      <use xlink:href="#SegoeUI-3" transform="translate(75.59375 0)"/>
@@ -2024,7 +2024,7 @@ z
    </g>
    <g id="text_31">
     <!-- debt a kW that year 1 carries at -->
-    <g style="fill: #6b675f" transform="translate(245.155933 613.287) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(245.155933 602.127) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-47"/>
      <use xlink:href="#SegoeUI-48" transform="translate(58.890625 0)"/>
      <use xlink:href="#SegoeUI-45" transform="translate(111.1875 0)"/>
@@ -2061,7 +2061,7 @@ z
    </g>
    <g id="text_32">
     <!-- 1.40: USD 4,127 -->
-    <g style="fill: #6b675f" transform="translate(282.213433 628.834922) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(282.213433 617.674922) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-14"/>
      <use xlink:href="#SegoeUI-11" transform="translate(53.90625 0)"/>
      <use xlink:href="#SegoeUI-17" transform="translate(75.59375 0)"/>
@@ -2081,7 +2081,7 @@ z
    </g>
    <g id="text_33">
     <!-- on USD 4,300 -->
-    <g style="fill: #6b675f" transform="translate(412.581884 243.082689) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(412.581884 231.922689) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-52"/>
      <use xlink:href="#SegoeUI-51" transform="translate(58.59375 0)"/>
      <use xlink:href="#SegoeUI-3" transform="translate(115.1875 0)"/>
@@ -2098,7 +2098,7 @@ z
    </g>
    <g id="text_34">
     <!-- on USD 4,800 -->
-    <g style="fill: #6b675f" transform="translate(496.25756 243.082689) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(496.25756 231.922689) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-52"/>
      <use xlink:href="#SegoeUI-51" transform="translate(58.59375 0)"/>
      <use xlink:href="#SegoeUI-3" transform="translate(115.1875 0)"/>
@@ -2114,22 +2114,22 @@ z
     </g>
    </g>
    <g id="line2d_18">
-    <path d="M 444.940541 287.437282 
-" clip-path="url(#pd8f412ca2c)" style="fill: none; stroke: #6b675f; stroke-width: 1.5; stroke-linecap: square"/>
-    <g clip-path="url(#pd8f412ca2c)">
-     <use xlink:href="#ma8c07a713e" x="444.940541" y="287.437282" style="fill: #ffffff; stroke: #6b675f; stroke-width: 1.3; stroke-linejoin: miter"/>
+    <path d="M 444.940541 276.277282 
+" clip-path="url(#p84a8500b23)" style="fill: none; stroke: #6b675f; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p84a8500b23)">
+     <use xlink:href="#ma8c07a713e" x="444.940541" y="276.277282" style="fill: #ffffff; stroke: #6b675f; stroke-width: 1.3; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="line2d_19">
-    <path d="M 444.940541 416.478058 
-" clip-path="url(#pd8f412ca2c)" style="fill: none; stroke: #2e2d29; stroke-width: 1.5; stroke-linecap: square"/>
-    <g clip-path="url(#pd8f412ca2c)">
-     <use xlink:href="#m7d514d4995" x="444.940541" y="416.478058" style="fill: #2e2d29; stroke: #2e2d29"/>
+    <path d="M 444.940541 405.318058 
+" clip-path="url(#p84a8500b23)" style="fill: none; stroke: #2e2d29; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p84a8500b23)">
+     <use xlink:href="#m7d514d4995" x="444.940541" y="405.318058" style="fill: #2e2d29; stroke: #2e2d29"/>
     </g>
    </g>
    <g id="text_35">
     <!-- 1.22 in year 1 -->
-    <g style="fill: #2e2d29" transform="translate(455.940541 419.327902) scale(0.115 -0.115)">
+    <g style="fill: #2e2d29" transform="translate(455.940541 408.167902) scale(0.115 -0.115)">
      <use xlink:href="#SegoeUI-14"/>
      <use xlink:href="#SegoeUI-11" transform="translate(53.90625 0)"/>
      <use xlink:href="#SegoeUI-15" transform="translate(75.59375 0)"/>
@@ -2148,7 +2148,7 @@ z
    </g>
    <g id="text_36">
     <!-- 1.74 in year 15 -->
-    <g style="fill: #6b675f" transform="translate(455.940541 290.287125) scale(0.115 -0.115)">
+    <g style="fill: #6b675f" transform="translate(455.940541 279.127125) scale(0.115 -0.115)">
      <use xlink:href="#SegoeUI-14"/>
      <use xlink:href="#SegoeUI-11" transform="translate(53.90625 0)"/>
      <use xlink:href="#SegoeUI-1a" transform="translate(75.59375 0)"/>
@@ -2167,200 +2167,34 @@ z
     </g>
    </g>
    <g id="line2d_20">
-    <path d="M 528.616216 446.256699 
-" clip-path="url(#pd8f412ca2c)" style="fill: none; stroke: #8c1515; stroke-width: 1.5; stroke-linecap: square"/>
-    <defs>
-     <path id="mf37abec255" d="M 0 6.010408 
-L 6.010408 0 
-L 0 -6.010408 
-L -6.010408 0 
-z
-" style="stroke: #8c1515; stroke-linejoin: miter"/>
-    </defs>
-    <g clip-path="url(#pd8f412ca2c)">
-     <use xlink:href="#mf37abec255" x="528.616216" y="446.256699" style="fill: #8c1515; stroke: #8c1515; stroke-linejoin: miter"/>
+    <path d="M 528.616216 435.096699 
+" clip-path="url(#p84a8500b23)" style="fill: none; stroke: #2e2d29; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p84a8500b23)">
+     <use xlink:href="#m92c8c3cbbe" x="528.616216" y="435.096699" style="fill: #2e2d29; stroke: #2e2d29; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="text_37">
     <!-- 1.10 in year 1 -->
-    <g style="fill: #8c1515" transform="translate(492.424458 466.148769) scale(0.115 -0.115)">
-     <defs>
-      <path id="SegoeUI-Bold-14" d="M 2600 4581 
-L 2600 0 
-L 1616 0 
-L 1616 3469 
-Q 1534 3397 1423 3333 
-Q 1313 3269 1188 3217 
-Q 1063 3166 928 3130 
-Q 794 3094 663 3078 
-L 663 3909 
-Q 1047 4022 1387 4197 
-Q 1728 4372 2003 4581 
-L 2600 4581 
-z
-" transform="scale(0.015625)"/>
-      <path id="SegoeUI-Bold-11" d="M 856 -78 
-Q 613 -78 450 72 
-Q 288 222 288 441 
-Q 288 666 455 809 
-Q 622 953 872 953 
-Q 1125 953 1286 808 
-Q 1447 663 1447 441 
-Q 1447 213 1283 67 
-Q 1119 -78 856 -78 
-z
-" transform="scale(0.015625)"/>
-      <path id="SegoeUI-Bold-13" d="M 1816 -78 
-Q 216 -78 216 2169 
-Q 216 3334 648 3945 
-Q 1081 4556 1903 4556 
-Q 3466 4556 3466 2272 
-Q 3466 1134 3039 528 
-Q 2613 -78 1816 -78 
-z
-M 1859 3803 
-Q 1219 3803 1219 2194 
-Q 1219 678 1847 678 
-Q 2459 678 2459 2241 
-Q 2459 3803 1859 3803 
-z
-" transform="scale(0.015625)"/>
-      <path id="SegoeUI-Bold-3" transform="scale(0.015625)"/>
-      <path id="SegoeUI-Bold-4c" d="M 916 3706 
-Q 666 3706 506 3854 
-Q 347 4003 347 4219 
-Q 347 4441 506 4581 
-Q 666 4722 916 4722 
-Q 1169 4722 1326 4581 
-Q 1484 4441 1484 4219 
-Q 1484 3994 1326 3850 
-Q 1169 3706 916 3706 
-z
-M 1403 0 
-L 416 0 
-L 416 3200 
-L 1403 3200 
-L 1403 0 
-z
-" transform="scale(0.015625)"/>
-      <path id="SegoeUI-Bold-51" d="M 3506 0 
-L 2522 0 
-L 2522 1778 
-Q 2522 2522 1991 2522 
-Q 1734 2522 1568 2325 
-Q 1403 2128 1403 1825 
-L 1403 0 
-L 416 0 
-L 416 3200 
-L 1403 3200 
-L 1403 2694 
-L 1416 2694 
-Q 1769 3278 2444 3278 
-Q 3506 3278 3506 1959 
-L 3506 0 
-z
-" transform="scale(0.015625)"/>
-      <path id="SegoeUI-Bold-5c" d="M 3463 3200 
-L 2163 -256 
-Q 1694 -1503 750 -1503 
-Q 391 -1503 159 -1422 
-L 159 -634 
-Q 356 -750 588 -750 
-Q 969 -750 1119 -391 
-L 1288 6 
-L -13 3200 
-L 1081 3200 
-L 1678 1253 
-Q 1734 1072 1766 825 
-L 1778 825 
-Q 1806 1006 1881 1247 
-L 2484 3200 
-L 3463 3200 
-z
-" transform="scale(0.015625)"/>
-      <path id="SegoeUI-Bold-48" d="M 3291 1319 
-L 1203 1319 
-Q 1253 622 2081 622 
-Q 2609 622 3009 872 
-L 3009 159 
-Q 2566 -78 1856 -78 
-Q 1081 -78 653 351 
-Q 225 781 225 1550 
-Q 225 2347 687 2812 
-Q 1150 3278 1825 3278 
-Q 2525 3278 2908 2862 
-Q 3291 2447 3291 1734 
-L 3291 1319 
-z
-M 2375 1925 
-Q 2375 2613 1819 2613 
-Q 1581 2613 1407 2416 
-Q 1234 2219 1197 1925 
-L 2375 1925 
-z
-" transform="scale(0.015625)"/>
-      <path id="SegoeUI-Bold-44" d="M 3078 0 
-L 2144 0 
-L 2144 459 
-L 2131 459 
-Q 1809 -78 1178 -78 
-Q 713 -78 445 186 
-Q 178 450 178 891 
-Q 178 1822 1281 1966 
-L 2150 2081 
-Q 2150 2606 1581 2606 
-Q 1009 2606 494 2266 
-L 494 3009 
-Q 700 3116 1058 3197 
-Q 1416 3278 1709 3278 
-Q 3078 3278 3078 1913 
-L 3078 0 
-z
-M 2150 1300 
-L 2150 1516 
-L 1569 1441 
-Q 1088 1378 1088 1006 
-Q 1088 838 1205 730 
-Q 1322 622 1522 622 
-Q 1800 622 1975 814 
-Q 2150 1006 2150 1300 
-z
-" transform="scale(0.015625)"/>
-      <path id="SegoeUI-Bold-55" d="M 2503 2309 
-Q 2325 2406 2088 2406 
-Q 1766 2406 1584 2170 
-Q 1403 1934 1403 1528 
-L 1403 0 
-L 416 0 
-L 416 3200 
-L 1403 3200 
-L 1403 2606 
-L 1416 2606 
-Q 1650 3256 2259 3256 
-Q 2416 3256 2503 3219 
-L 2503 2309 
-z
-" transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#SegoeUI-Bold-14"/>
-     <use xlink:href="#SegoeUI-Bold-11" transform="translate(57.515625 0)"/>
-     <use xlink:href="#SegoeUI-Bold-14" transform="translate(84.609375 0)"/>
-     <use xlink:href="#SegoeUI-Bold-13" transform="translate(142.125 0)"/>
-     <use xlink:href="#SegoeUI-Bold-3" transform="translate(199.640625 0)"/>
-     <use xlink:href="#SegoeUI-Bold-4c" transform="translate(227.234375 0)"/>
-     <use xlink:href="#SegoeUI-Bold-51" transform="translate(255.65625 0)"/>
-     <use xlink:href="#SegoeUI-Bold-3" transform="translate(316.15625 0)"/>
-     <use xlink:href="#SegoeUI-Bold-5c" transform="translate(343.75 0)"/>
-     <use xlink:href="#SegoeUI-Bold-48" transform="translate(396.59375 0)"/>
-     <use xlink:href="#SegoeUI-Bold-44" transform="translate(450.703125 0)"/>
-     <use xlink:href="#SegoeUI-Bold-55" transform="translate(504.515625 0)"/>
-     <use xlink:href="#SegoeUI-Bold-3" transform="translate(544.3125 0)"/>
-     <use xlink:href="#SegoeUI-Bold-14" transform="translate(571.90625 0)"/>
+    <g style="fill: #2e2d29" transform="translate(494.885279 454.946543) scale(0.115 -0.115)">
+     <use xlink:href="#SegoeUI-14"/>
+     <use xlink:href="#SegoeUI-11" transform="translate(53.90625 0)"/>
+     <use xlink:href="#SegoeUI-14" transform="translate(75.59375 0)"/>
+     <use xlink:href="#SegoeUI-13" transform="translate(129.5 0)"/>
+     <use xlink:href="#SegoeUI-3" transform="translate(183.40625 0)"/>
+     <use xlink:href="#SegoeUI-4c" transform="translate(210.796875 0)"/>
+     <use xlink:href="#SegoeUI-51" transform="translate(235.015625 0)"/>
+     <use xlink:href="#SegoeUI-3" transform="translate(291.609375 0)"/>
+     <use xlink:href="#SegoeUI-5c" transform="translate(319 0)"/>
+     <use xlink:href="#SegoeUI-48" transform="translate(367.390625 0)"/>
+     <use xlink:href="#SegoeUI-44" transform="translate(419.6875 0)"/>
+     <use xlink:href="#SegoeUI-55" transform="translate(470.5625 0)"/>
+     <use xlink:href="#SegoeUI-3" transform="translate(505.328125 0)"/>
+     <use xlink:href="#SegoeUI-14" transform="translate(532.71875 0)"/>
     </g>
    </g>
    <g id="text_38">
     <!-- revenue, rising 2% a year -->
-    <g style="fill: #2e2d29" transform="translate(423.638886 502.169844) scale(0.115 -0.115)">
+    <g style="fill: #2e2d29" transform="translate(423.638886 491.009844) scale(0.115 -0.115)">
      <use xlink:href="#SegoeUI-55"/>
      <use xlink:href="#SegoeUI-48" transform="translate(34.765625 0)"/>
      <use xlink:href="#SegoeUI-59" transform="translate(87.0625 0)"/>
@@ -2390,7 +2224,7 @@ z
    </g>
    <g id="text_39">
     <!-- (an assumption) with the -->
-    <g style="fill: #2e2d29" transform="translate(424.08541 517.734297) scale(0.115 -0.115)">
+    <g style="fill: #2e2d29" transform="translate(424.08541 506.574297) scale(0.115 -0.115)">
      <use xlink:href="#SegoeUI-b"/>
      <use xlink:href="#SegoeUI-44" transform="translate(30.171875 0)"/>
      <use xlink:href="#SegoeUI-51" transform="translate(81.046875 0)"/>
@@ -2419,7 +2253,7 @@ z
    </g>
    <g id="text_40">
     <!-- same fifteen-year total -->
-    <g style="fill: #2e2d29" transform="translate(429.496699 533.244844) scale(0.115 -0.115)">
+    <g style="fill: #2e2d29" transform="translate(429.496699 522.084844) scale(0.115 -0.115)">
      <use xlink:href="#SegoeUI-56"/>
      <use xlink:href="#SegoeUI-44" transform="translate(42.4375 0)"/>
      <use xlink:href="#SegoeUI-50" transform="translate(93.3125 0)"/>
@@ -2447,7 +2281,7 @@ z
    </g>
    <g id="text_41">
     <!-- on USD 4,300 the cover first -->
-    <g style="fill: #6b675f" transform="translate(420.328847 551.558637) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(420.328847 540.398637) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-52"/>
      <use xlink:href="#SegoeUI-51" transform="translate(58.59375 0)"/>
      <use xlink:href="#SegoeUI-3" transform="translate(115.1875 0)"/>
@@ -2480,7 +2314,7 @@ z
    </g>
    <g id="text_42">
     <!-- reaches 1.40 in year 7 -->
-    <g style="fill: #6b675f" transform="translate(435.507066 566.847) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(435.507066 555.687) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-55"/>
      <use xlink:href="#SegoeUI-48" transform="translate(34.765625 0)"/>
      <use xlink:href="#SegoeUI-44" transform="translate(87.0625 0)"/>
@@ -2507,7 +2341,7 @@ z
    </g>
    <g id="text_43">
     <!-- revenue a kW: USD 686.3 in year -->
-    <g style="fill: #6b675f" transform="translate(409.603097 582.327) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(409.603097 571.167) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-55"/>
      <use xlink:href="#SegoeUI-48" transform="translate(34.765625 0)"/>
      <use xlink:href="#SegoeUI-59" transform="translate(87.0625 0)"/>
@@ -2543,7 +2377,7 @@ z
    </g>
    <g id="text_44">
     <!-- 1, 905.6 in year 15 -->
-    <g style="fill: #6b675f" transform="translate(443.717597 597.756375) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(443.717597 586.596375) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-14"/>
      <use xlink:href="#SegoeUI-f" transform="translate(53.90625 0)"/>
      <use xlink:href="#SegoeUI-3" transform="translate(75.59375 0)"/>
@@ -2567,7 +2401,7 @@ z
    </g>
    <g id="text_45">
     <!-- debt a kW that year 1 carries at -->
-    <g style="fill: #6b675f" transform="translate(412.507285 613.287) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(412.507285 602.127) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-47"/>
      <use xlink:href="#SegoeUI-48" transform="translate(58.890625 0)"/>
      <use xlink:href="#SegoeUI-45" transform="translate(111.1875 0)"/>
@@ -2604,7 +2438,7 @@ z
    </g>
    <g id="text_46">
     <!-- 1.40: USD 3,762 -->
-    <g style="fill: #6b675f" transform="translate(449.564785 628.834922) scale(0.108 -0.108)">
+    <g style="fill: #6b675f" transform="translate(449.564785 617.674922) scale(0.108 -0.108)">
      <use xlink:href="#SegoeUI-14"/>
      <use xlink:href="#SegoeUI-11" transform="translate(53.90625 0)"/>
      <use xlink:href="#SegoeUI-17" transform="translate(75.59375 0)"/>
@@ -2625,19 +2459,6 @@ z
   </g>
   <g id="line2d_21">
    <defs>
-    <path id="m596b731805" d="M 0 5.656854 
-L 5.656854 0 
-L 0 -5.656854 
-L -5.656854 0 
-z
-" style="stroke: #8c1515; stroke-width: 1.3; stroke-linejoin: miter"/>
-   </defs>
-   <g>
-    <use xlink:href="#m596b731805" x="33.12" y="171.72" style="fill: #8c1515; stroke: #8c1515; stroke-width: 1.3; stroke-linejoin: miter"/>
-   </g>
-  </g>
-  <g id="line2d_22">
-   <defs>
     <path id="m05aba8c876" d="M 0 5.656854 
 L 5.656854 0 
 L 0 -5.656854 
@@ -2646,10 +2467,10 @@ z
 " style="stroke: #2e2d29; stroke-width: 1.3; stroke-linejoin: miter"/>
    </defs>
    <g>
-    <use xlink:href="#m05aba8c876" x="33.12" y="191.16" style="fill: #2e2d29; stroke: #2e2d29; stroke-width: 1.3; stroke-linejoin: miter"/>
+    <use xlink:href="#m05aba8c876" x="33.12" y="180" style="fill: #2e2d29; stroke: #2e2d29; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
   </g>
-  <g id="line2d_23">
+  <g id="line2d_22">
    <defs>
     <path id="mc1b6eae3fe" d="M 0 4 
 C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
@@ -2664,10 +2485,10 @@ z
 " style="stroke: #2e2d29; stroke-width: 1.3"/>
    </defs>
    <g>
-    <use xlink:href="#mc1b6eae3fe" x="280.26" y="191.16" style="fill: #2e2d29; stroke: #2e2d29; stroke-width: 1.3"/>
+    <use xlink:href="#mc1b6eae3fe" x="213.66" y="180" style="fill: #2e2d29; stroke: #2e2d29; stroke-width: 1.3"/>
    </g>
   </g>
-  <g id="line2d_24">
+  <g id="line2d_23">
    <defs>
     <path id="m8772a7054a" d="M -3.75 3.75 
 L 3.75 3.75 
@@ -2677,11 +2498,11 @@ z
 " style="stroke: #6b675f; stroke-width: 1.3; stroke-linejoin: miter"/>
    </defs>
    <g>
-    <use xlink:href="#m8772a7054a" x="460.8" y="191.16" style="fill: #ffffff; stroke: #6b675f; stroke-width: 1.3; stroke-linejoin: miter"/>
+    <use xlink:href="#m8772a7054a" x="394.2" y="180" style="fill: #ffffff; stroke: #6b675f; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
   </g>
   <g id="text_47">
-   <!-- One kilowatt financed: by our sum the federal loan's payment is -->
+   <!-- One kilowatt financed: our sum covers the loan's payment 0.72 times -->
    <g style="fill: #2e2d29" transform="translate(25.2 31.637344) scale(0.17 -0.17)">
     <defs>
      <path id="DejaVuSerif-Bold-32" d="M 2784 288 
@@ -3038,65 +2859,6 @@ Q 934 -91 761 84
 Q 588 259 588 506 
 z
 " transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Bold-45" d="M 622 378 
-L 622 4488 
-L 147 4488 
-L 147 4863 
-L 1728 4863 
-L 1728 2900 
-Q 1869 3159 2106 3286 
-Q 2344 3413 2694 3413 
-Q 3403 3413 3811 2945 
-Q 4219 2478 4219 1663 
-Q 4219 847 3811 378 
-Q 3403 -91 2694 -91 
-Q 2344 -91 2106 36 
-Q 1869 163 1728 422 
-L 1728 0 
-L 147 0 
-L 147 378 
-L 622 378 
-z
-M 1728 1497 
-Q 1728 916 1876 656 
-Q 2025 397 2356 397 
-Q 2697 397 2836 672 
-Q 2975 947 2975 1663 
-Q 2975 2378 2836 2651 
-Q 2697 2925 2356 2925 
-Q 2025 2925 1876 2665 
-Q 1728 2406 1728 1825 
-L 1728 1497 
-z
-" transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Bold-5c" d="M 1997 -750 
-Q 1847 -1116 1634 -1269 
-Q 1422 -1422 1063 -1422 
-Q 909 -1422 721 -1387 
-Q 534 -1353 313 -1288 
-L 313 -594 
-L 666 -597 
-Q 675 -838 779 -953 
-Q 884 -1069 1094 -1069 
-Q 1297 -1069 1422 -958 
-Q 1547 -847 1672 -538 
-L 1722 -422 
-L 275 2944 
-L -84 2944 
-L -84 3322 
-L 1831 3322 
-L 1831 2944 
-L 1434 2944 
-L 2278 978 
-L 3066 2944 
-L 2625 2944 
-L 2625 3322 
-L 3872 3322 
-L 3872 2944 
-L 3469 2944 
-L 1997 -750 
-z
-" transform="scale(0.015625)"/>
      <path id="DejaVuSerif-Bold-58" d="M 3963 3322 
 L 3963 378 
 L 4434 378 
@@ -3223,6 +2985,24 @@ Q 3241 3413 3494 3258
 Q 3747 3103 3884 2778 
 z
 " transform="scale(0.015625)"/>
+     <path id="DejaVuSerif-Bold-59" d="M 1428 0 
+L 250 2944 
+L -116 2944 
+L -116 3322 
+L 1791 3322 
+L 1791 2944 
+L 1388 2944 
+L 2228 844 
+L 3066 2944 
+L 2631 2944 
+L 2631 3322 
+L 3878 3322 
+L 3878 2944 
+L 3494 2944 
+L 2316 0 
+L 1428 0 
+z
+" transform="scale(0.015625)"/>
      <path id="DejaVuSerif-Bold-4b" d="M 219 0 
 L 219 378 
 L 691 378 
@@ -3250,34 +3030,6 @@ L 1797 378
 L 2203 378 
 L 2203 0 
 L 219 0 
-z
-" transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Bold-49" d="M 3097 4031 
-L 2747 4031 
-Q 2722 4275 2605 4394 
-Q 2488 4513 2272 4513 
-Q 2022 4513 1909 4333 
-Q 1797 4153 1797 3750 
-L 1797 3322 
-L 2631 3322 
-L 2631 2944 
-L 1797 2944 
-L 1797 378 
-L 2438 378 
-L 2438 0 
-L 219 0 
-L 219 378 
-L 691 378 
-L 691 2944 
-L 197 2944 
-L 197 3322 
-L 691 3322 
-L 691 3738 
-Q 691 4291 1044 4577 
-Q 1397 4863 2081 4863 
-Q 2347 4863 2600 4833 
-Q 2853 4803 3097 4744 
-L 3097 4031 
 z
 " transform="scale(0.015625)"/>
      <path id="DejaVuSerif-Bold-a" d="M 1350 4666 
@@ -3320,116 +3072,32 @@ L 622 -953
 L 622 2944 
 z
 " transform="scale(0.015625)"/>
-    </defs>
-    <use xlink:href="#DejaVuSerif-Bold-32"/>
-    <use xlink:href="#DejaVuSerif-Bold-51" transform="translate(87.109375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(159.8125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(223.4375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4e" transform="translate(258.25 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4c" transform="translate(327.53125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4f" transform="translate(365.515625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-52" transform="translate(403.5 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-5a" transform="translate(470.203125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(556.28125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(621.078125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(667.265625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(713.453125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-cde" transform="translate(748.265625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-51" transform="translate(820.96875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(893.671875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-51" transform="translate(958.46875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-46" transform="translate(1031.171875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(1092.0625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-47" transform="translate(1155.6875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-1d" transform="translate(1225.609375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1262.53125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-45" transform="translate(1297.34375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-5c" transform="translate(1367.265625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1425.375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-52" transform="translate(1460.1875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-58" transform="translate(1526.890625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(1599.59375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1652.28125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-56" transform="translate(1687.09375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-58" transform="translate(1743.390625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-50" transform="translate(1816.09375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1921.90625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(1956.71875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4b" transform="translate(2002.90625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(2075.609375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2139.234375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-49" transform="translate(2174.046875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(2217.0625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-47" transform="translate(2280.6875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(2350.609375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(2414.234375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(2466.921875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4f" transform="translate(2531.71875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2569.703125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4f" transform="translate(2604.515625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-52" transform="translate(2642.5 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(2709.203125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-51" transform="translate(2774 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-a" transform="translate(2846.703125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-56" transform="translate(2877.3125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2933.609375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-53" transform="translate(2968.421875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(3038.34375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-5c" transform="translate(3103.140625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-50" transform="translate(3161.25 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(3267.0625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-51" transform="translate(3330.6875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(3403.390625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(3449.578125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4c" transform="translate(3484.390625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-56" transform="translate(3522.375 0)"/>
-   </g>
-  </g>
-  <g id="text_48">
-   <!-- covered 1.10 times in the weakest first year, and a kilowatt returns -->
-   <g style="fill: #2e2d29" transform="translate(25.2 55.757344) scale(0.17 -0.17)">
-    <defs>
-     <path id="DejaVuSerif-Bold-59" d="M 1428 0 
-L 250 2944 
-L -116 2944 
-L -116 3322 
-L 1791 3322 
-L 1791 2944 
-L 1388 2944 
-L 2228 844 
+     <path id="DejaVuSerif-Bold-5c" d="M 1997 -750 
+Q 1847 -1116 1634 -1269 
+Q 1422 -1422 1063 -1422 
+Q 909 -1422 721 -1387 
+Q 534 -1353 313 -1288 
+L 313 -594 
+L 666 -597 
+Q 675 -838 779 -953 
+Q 884 -1069 1094 -1069 
+Q 1297 -1069 1422 -958 
+Q 1547 -847 1672 -538 
+L 1722 -422 
+L 275 2944 
+L -84 2944 
+L -84 3322 
+L 1831 3322 
+L 1831 2944 
+L 1434 2944 
+L 2278 978 
 L 3066 2944 
-L 2631 2944 
-L 2631 3322 
-L 3878 3322 
-L 3878 2944 
-L 3494 2944 
-L 2316 0 
-L 1428 0 
-z
-" transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Bold-14" d="M 878 0 
-L 878 378 
-L 1753 378 
-L 1753 4153 
-L 781 3578 
-L 781 4044 
-L 1953 4750 
-L 2938 4750 
-L 2938 378 
-L 3816 378 
-L 3816 0 
-L 878 0 
-z
-" transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Bold-11" d="M 519 506 
-Q 519 750 694 925 
-Q 869 1100 1113 1100 
-Q 1359 1100 1534 925 
-Q 1709 750 1709 506 
-Q 1709 259 1534 84 
-Q 1359 -91 1113 -91 
-Q 869 -91 694 84 
-Q 519 259 519 506 
+L 2625 2944 
+L 2625 3322 
+L 3872 3322 
+L 3872 2944 
+L 3469 2944 
+L 1997 -750 
 z
 " transform="scale(0.015625)"/>
      <path id="DejaVuSerif-Bold-13" d="M 2228 275 
@@ -3453,91 +3121,17 @@ Q 4153 1156 3656 532
 Q 3159 -91 2228 -91 
 z
 " transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Bold-f" d="M 84 -616 
-Q 409 -353 562 -28 
-Q 716 297 716 728 
-L 716 997 
-L 1606 997 
-L 1606 972 
-Q 1606 281 1317 -217 
-Q 1028 -716 428 -1056 
-L 84 -616 
+     <path id="DejaVuSerif-Bold-11" d="M 519 506 
+Q 519 750 694 925 
+Q 869 1100 1113 1100 
+Q 1359 1100 1534 925 
+Q 1709 750 1709 506 
+Q 1709 259 1534 84 
+Q 1359 -91 1113 -91 
+Q 869 -91 694 84 
+Q 519 259 519 506 
 z
 " transform="scale(0.015625)"/>
-    </defs>
-    <use xlink:href="#DejaVuSerif-Bold-46"/>
-    <use xlink:href="#DejaVuSerif-Bold-52" transform="translate(60.890625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-59" transform="translate(127.59375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(185.703125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(249.328125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(302.015625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-47" transform="translate(365.640625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(435.5625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-14" transform="translate(470.375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-11" transform="translate(539.953125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-14" transform="translate(574.765625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-13" transform="translate(644.34375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(713.921875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(748.734375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4c" transform="translate(794.921875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-50" transform="translate(832.90625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(938.71875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-56" transform="translate(1002.34375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1058.640625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4c" transform="translate(1093.453125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-51" transform="translate(1131.4375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1204.140625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(1238.953125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4b" transform="translate(1285.140625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(1357.84375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1421.46875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-5a" transform="translate(1456.28125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(1542.359375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(1605.984375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4e" transform="translate(1670.78125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(1740.0625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-56" transform="translate(1803.6875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(1859.984375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1906.171875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-cde" transform="translate(1940.984375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(2013.6875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-56" transform="translate(2066.375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(2122.671875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2168.859375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-5c" transform="translate(2203.671875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(2261.78125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(2325.40625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(2390.203125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-f" transform="translate(2435.609375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2470.421875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(2505.234375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-51" transform="translate(2570.03125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-47" transform="translate(2642.734375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2712.65625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(2747.46875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2812.265625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4e" transform="translate(2847.078125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4c" transform="translate(2916.359375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4f" transform="translate(2954.34375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-52" transform="translate(2992.328125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-5a" transform="translate(3059.03125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(3145.109375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(3209.90625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(3256.09375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(3302.28125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(3337.09375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(3389.78125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(3453.40625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-58" transform="translate(3499.59375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(3572.296875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-51" transform="translate(3624.984375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-56" transform="translate(3697.6875 0)"/>
-   </g>
-  </g>
-  <g id="text_49">
-   <!-- 7.6% to 11.2% after tax over 15 years, the credit sold at USD 0.90 -->
-   <g style="fill: #2e2d29" transform="translate(25.2 79.877344) scale(0.17 -0.17)">
-    <defs>
      <path id="DejaVuSerif-Bold-1a" d="M 3922 3872 
 L 1997 0 
 L 1363 0 
@@ -3548,6 +3142,115 @@ L 506 3150
 L 506 4666 
 L 3922 4666 
 L 3922 3872 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSerif-Bold-15" d="M 844 3513 
+L 469 3513 
+L 469 4519 
+Q 850 4634 1223 4692 
+Q 1597 4750 1978 4750 
+Q 2869 4750 3367 4386 
+Q 3866 4022 3866 3372 
+Q 3866 2909 3591 2542 
+Q 3316 2175 2541 1672 
+L 1241 819 
+L 3450 819 
+L 3450 1369 
+L 3878 1369 
+L 3878 0 
+L 428 0 
+L 428 763 
+L 1119 1241 
+Q 2003 1850 2297 2278 
+Q 2591 2706 2591 3278 
+Q 2591 3819 2367 4101 
+Q 2144 4384 1716 4384 
+Q 1347 4384 1125 4161 
+Q 903 3938 844 3513 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#DejaVuSerif-Bold-32"/>
+    <use xlink:href="#DejaVuSerif-Bold-51" transform="translate(87.109375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(159.8125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(223.4375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-4e" transform="translate(258.25 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-4c" transform="translate(327.53125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-4f" transform="translate(365.515625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-52" transform="translate(403.5 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-5a" transform="translate(470.203125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(556.28125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(621.078125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(667.265625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(713.453125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-cde" transform="translate(748.265625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-51" transform="translate(820.96875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(893.671875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-51" transform="translate(958.46875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-46" transform="translate(1031.171875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(1092.0625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-47" transform="translate(1155.6875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-1d" transform="translate(1225.609375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1262.53125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-52" transform="translate(1297.34375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-58" transform="translate(1364.046875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(1436.75 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1489.4375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-56" transform="translate(1524.25 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-58" transform="translate(1580.546875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-50" transform="translate(1653.25 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1759.0625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-46" transform="translate(1793.875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-52" transform="translate(1854.765625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-59" transform="translate(1921.46875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(1979.578125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(2043.203125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-56" transform="translate(2095.890625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2152.1875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(2187 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-4b" transform="translate(2233.1875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(2305.890625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2369.515625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-4f" transform="translate(2404.328125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-52" transform="translate(2442.3125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(2509.015625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-51" transform="translate(2573.8125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-a" transform="translate(2646.515625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-56" transform="translate(2677.125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2733.421875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-53" transform="translate(2768.234375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(2838.15625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-5c" transform="translate(2902.953125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-50" transform="translate(2961.0625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(3066.875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-51" transform="translate(3130.5 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(3203.203125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(3249.390625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-13" transform="translate(3284.203125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-11" transform="translate(3353.78125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-1a" transform="translate(3388.59375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-15" transform="translate(3458.171875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(3527.75 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(3562.5625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-4c" transform="translate(3608.75 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-50" transform="translate(3646.734375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(3752.546875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-56" transform="translate(3816.171875 0)"/>
+   </g>
+  </g>
+  <g id="text_48">
+   <!-- in the worst first year, and a kilowatt returns 7.6% to 11.2% after tax -->
+   <g style="fill: #2e2d29" transform="translate(25.2 55.757344) scale(0.17 -0.17)">
+    <defs>
+     <path id="DejaVuSerif-Bold-f" d="M 84 -616 
+Q 409 -353 562 -28 
+Q 716 297 716 728 
+L 716 997 
+L 1606 997 
+L 1606 972 
+Q 1606 281 1317 -217 
+Q 1028 -716 428 -1056 
+L 84 -616 
 z
 " transform="scale(0.015625)"/>
      <path id="DejaVuSerif-Bold-19" d="M 1575 2766 
@@ -3628,29 +3331,46 @@ Q 5075 1703 4987 1920
 Q 4900 2138 4697 2138 
 z
 " transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Bold-15" d="M 844 3513 
-L 469 3513 
-L 469 4519 
-Q 850 4634 1223 4692 
-Q 1597 4750 1978 4750 
-Q 2869 4750 3367 4386 
-Q 3866 4022 3866 3372 
-Q 3866 2909 3591 2542 
-Q 3316 2175 2541 1672 
-L 1241 819 
-L 3450 819 
-L 3450 1369 
-L 3878 1369 
-L 3878 0 
-L 428 0 
-L 428 763 
-L 1119 1241 
-Q 2003 1850 2297 2278 
-Q 2591 2706 2591 3278 
-Q 2591 3819 2367 4101 
-Q 2144 4384 1716 4384 
-Q 1347 4384 1125 4161 
-Q 903 3938 844 3513 
+     <path id="DejaVuSerif-Bold-14" d="M 878 0 
+L 878 378 
+L 1753 378 
+L 1753 4153 
+L 781 3578 
+L 781 4044 
+L 1953 4750 
+L 2938 4750 
+L 2938 378 
+L 3816 378 
+L 3816 0 
+L 878 0 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSerif-Bold-49" d="M 3097 4031 
+L 2747 4031 
+Q 2722 4275 2605 4394 
+Q 2488 4513 2272 4513 
+Q 2022 4513 1909 4333 
+Q 1797 4153 1797 3750 
+L 1797 3322 
+L 2631 3322 
+L 2631 2944 
+L 1797 2944 
+L 1797 378 
+L 2438 378 
+L 2438 0 
+L 219 0 
+L 219 378 
+L 691 378 
+L 691 2944 
+L 197 2944 
+L 197 3322 
+L 691 3322 
+L 691 3738 
+Q 691 4291 1044 4577 
+Q 1397 4863 2081 4863 
+Q 2347 4863 2600 4833 
+Q 2853 4803 3097 4744 
+L 3097 4031 
 z
 " transform="scale(0.015625)"/>
      <path id="DejaVuSerif-Bold-5b" d="M 2247 2119 
@@ -3684,217 +3404,82 @@ L 1656 2944
 L 2247 2119 
 z
 " transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Bold-18" d="M 3609 4666 
-L 3609 3847 
-L 1113 3847 
-L 1113 2822 
-Q 1319 2981 1572 3062 
-Q 1825 3144 2106 3144 
-Q 2969 3144 3469 2708 
-Q 3969 2272 3969 1522 
-Q 3969 759 3469 334 
-Q 2969 -91 2069 -91 
-Q 1688 -91 1311 -28 
-Q 934 34 525 166 
-L 525 1184 
-L 900 1184 
-Q 919 725 1139 500 
-Q 1359 275 1791 275 
-Q 2250 275 2472 583 
-Q 2694 891 2694 1522 
-Q 2694 2144 2476 2451 
-Q 2259 2759 1819 2759 
-Q 1581 2759 1395 2661 
-Q 1209 2563 1050 2356 
-L 738 2356 
-L 738 4666 
-L 3609 4666 
-z
-" transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Bold-38" d="M 813 4288 
-L 219 4288 
-L 219 4666 
-L 2619 4666 
-L 2619 4288 
-L 2022 4288 
-L 2022 1953 
-Q 2022 1081 2294 732 
-Q 2566 384 3225 384 
-Q 3869 384 4139 736 
-Q 4409 1088 4409 1953 
-L 4409 4288 
-L 3816 4288 
-L 3816 4666 
-L 5441 4666 
-L 5441 4288 
-L 4844 4288 
-L 4844 1888 
-Q 4844 819 4381 364 
-Q 3919 -91 2828 -91 
-Q 1744 -91 1278 368 
-Q 813 828 813 1894 
-L 813 4288 
-z
-" transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Bold-36" d="M 494 225 
-L 494 1331 
-L 891 1331 
-Q 981 806 1318 547 
-Q 1656 288 2253 288 
-Q 2738 288 2991 472 
-Q 3244 656 3244 1013 
-Q 3244 1294 3072 1450 
-Q 2900 1606 2363 1741 
-L 1663 1913 
-Q 978 2088 700 2398 
-Q 422 2709 422 3284 
-Q 422 3978 883 4364 
-Q 1344 4750 2175 4750 
-Q 2584 4750 3026 4681 
-Q 3469 4613 3944 4475 
-L 3944 3444 
-L 3547 3444 
-Q 3456 3925 3150 4148 
-Q 2844 4372 2278 4372 
-Q 1816 4372 1580 4211 
-Q 1344 4050 1344 3731 
-Q 1344 3441 1506 3289 
-Q 1669 3138 2303 2975 
-L 3003 2803 
-Q 3653 2641 3945 2297 
-Q 4238 1953 4238 1350 
-Q 4238 644 3750 276 
-Q 3263 -91 2316 -91 
-Q 1859 -91 1409 -12 
-Q 959 66 494 225 
-z
-" transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Bold-27" d="M 2100 378 
-L 2534 378 
-Q 3266 378 3605 847 
-Q 3944 1316 3944 2338 
-Q 3944 3353 3606 3820 
-Q 3269 4288 2534 4288 
-L 2100 4288 
-L 2100 378 
-z
-M 300 0 
-L 300 378 
-L 897 378 
-L 897 4288 
-L 300 4288 
-L 300 4666 
-L 2694 4666 
-Q 3950 4666 4615 4066 
-Q 5281 3466 5281 2338 
-Q 5281 1203 4614 601 
-Q 3947 0 2694 0 
-L 300 0 
-z
-" transform="scale(0.015625)"/>
-     <path id="DejaVuSerif-Bold-1c" d="M 2181 4384 
-Q 1859 4384 1723 4111 
-Q 1588 3838 1588 3163 
-Q 1588 2488 1723 2214 
-Q 1859 1941 2181 1941 
-Q 2503 1941 2640 2214 
-Q 2778 2488 2778 3163 
-Q 2778 3838 2640 4111 
-Q 2503 4384 2181 4384 
-z
-M 2878 1900 
-Q 2672 1734 2420 1651 
-Q 2169 1569 1875 1569 
-Q 1163 1569 755 1986 
-Q 347 2403 347 3138 
-Q 347 3913 803 4331 
-Q 1259 4750 2106 4750 
-Q 3063 4750 3556 4172 
-Q 4050 3594 4050 2478 
-Q 4050 1206 3503 557 
-Q 2956 -91 1881 -91 
-Q 1600 -91 1278 -44 
-Q 956 3 588 97 
-L 588 922 
-L 966 922 
-Q 1044 603 1261 439 
-Q 1478 275 1825 275 
-Q 2375 275 2625 658 
-Q 2875 1041 2878 1900 
-z
-" transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#DejaVuSerif-Bold-1a"/>
-    <use xlink:href="#DejaVuSerif-Bold-11" transform="translate(69.578125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-19" transform="translate(104.390625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-8" transform="translate(173.96875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(268.984375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(303.796875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-52" transform="translate(349.984375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(416.6875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-14" transform="translate(451.5 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-14" transform="translate(521.078125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-11" transform="translate(590.65625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-15" transform="translate(625.46875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-8" transform="translate(695.046875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(790.0625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(824.875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-49" transform="translate(889.671875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(932.6875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(978.875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(1042.5 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1095.1875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(1130 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(1176.1875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-5b" transform="translate(1240.984375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1300.609375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-52" transform="translate(1335.421875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-59" transform="translate(1402.125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(1460.234375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(1523.859375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1576.546875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-14" transform="translate(1611.359375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-18" transform="translate(1680.9375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1750.515625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-5c" transform="translate(1785.328125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(1843.4375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(1907.0625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(1971.859375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-56" transform="translate(2024.546875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-f" transform="translate(2080.84375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2115.65625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(2150.46875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4b" transform="translate(2196.65625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(2269.359375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2332.984375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-46" transform="translate(2367.796875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(2428.6875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(2481.375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-47" transform="translate(2545 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4c" transform="translate(2614.921875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(2652.90625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2699.09375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-56" transform="translate(2733.90625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-52" transform="translate(2790.203125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-4f" transform="translate(2856.90625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-47" transform="translate(2894.890625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2964.8125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(2999.625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(3064.421875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(3110.609375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-38" transform="translate(3145.421875 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-36" transform="translate(3232.625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-27" transform="translate(3304.84375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(3391.5625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-13" transform="translate(3426.375 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-11" transform="translate(3495.953125 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-1c" transform="translate(3530.765625 0)"/>
-    <use xlink:href="#DejaVuSerif-Bold-13" transform="translate(3600.34375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-4c"/>
+    <use xlink:href="#DejaVuSerif-Bold-51" transform="translate(37.984375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(110.6875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(145.5 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-4b" transform="translate(191.6875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(264.390625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(328.015625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-5a" transform="translate(362.828125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-52" transform="translate(448.90625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(515.609375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-56" transform="translate(568.296875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(624.59375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(670.78125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-cde" transform="translate(705.59375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(778.296875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-56" transform="translate(830.984375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(887.28125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(933.46875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-5c" transform="translate(968.28125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(1026.390625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(1090.015625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(1154.8125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-f" transform="translate(1200.21875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1235.03125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(1269.84375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-51" transform="translate(1334.640625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-47" transform="translate(1407.34375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1477.265625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(1512.078125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(1576.875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-4e" transform="translate(1611.6875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-4c" transform="translate(1680.96875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-4f" transform="translate(1718.953125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-52" transform="translate(1756.9375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-5a" transform="translate(1823.640625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(1909.71875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(1974.515625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(2020.703125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2066.890625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(2101.703125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(2154.390625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(2218.015625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-58" transform="translate(2264.203125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(2336.90625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-51" transform="translate(2389.59375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-56" transform="translate(2462.296875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2518.59375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-1a" transform="translate(2553.40625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-11" transform="translate(2622.984375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-19" transform="translate(2657.796875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-8" transform="translate(2727.375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2822.390625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(2857.203125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-52" transform="translate(2903.390625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(2970.09375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-14" transform="translate(3004.90625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-14" transform="translate(3074.484375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-11" transform="translate(3144.0625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-15" transform="translate(3178.875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-8" transform="translate(3248.453125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(3343.46875 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(3378.28125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-49" transform="translate(3443.078125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(3486.09375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-48" transform="translate(3532.28125 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-55" transform="translate(3595.90625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-3" transform="translate(3648.59375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-57" transform="translate(3683.40625 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-44" transform="translate(3729.59375 0)"/>
+    <use xlink:href="#DejaVuSerif-Bold-5b" transform="translate(3794.390625 0)"/>
    </g>
   </g>
-  <g id="text_50">
+  <g id="text_49">
    <!-- Our sum: cover of the federal loan's level payment, times, after USD 160 of operating cost, for the same fifteen-year revenue set -->
-   <g style="fill: #6b675f" transform="translate(25.2 103.315781) scale(0.115 -0.115)">
+   <g style="fill: #6b675f" transform="translate(25.2 79.195781) scale(0.115 -0.115)">
     <defs>
      <path id="SegoeUI-32" d="M 2394 -75 
 Q 1441 -75 867 553 
@@ -4056,9 +3641,9 @@ z
     <use xlink:href="#SegoeUI-57" transform="translate(5585.15625 0)"/>
    </g>
   </g>
-  <g id="text_51">
+  <g id="text_50">
    <!-- out three ways: on USD 4,300 of debt a kilowatt in year 1 and in year 15 of the contract, and on USD 4,800 in year 1. The flat line -->
-   <g style="fill: #6b675f" transform="translate(25.2 119.515781) scale(0.115 -0.115)">
+   <g style="fill: #6b675f" transform="translate(25.2 95.395781) scale(0.115 -0.115)">
     <defs>
      <path id="SegoeUI-37" d="M 3238 4006 
 L 1944 4006 
@@ -4205,9 +3790,9 @@ z
     <use xlink:href="#SegoeUI-48" transform="translate(5583.5 0)"/>
    </g>
   </g>
-  <g id="text_52">
+  <g id="text_51">
    <!-- is the fifteen-year average, not a first year; the escalator is an assumption at two values, and no contract price is published. The -->
-   <g style="fill: #6b675f" transform="translate(25.2 135.715781) scale(0.115 -0.115)">
+   <g style="fill: #6b675f" transform="translate(25.2 111.595781) scale(0.115 -0.115)">
     <use xlink:href="#SegoeUI-4c"/>
     <use xlink:href="#SegoeUI-56" transform="translate(24.21875 0)"/>
     <use xlink:href="#SegoeUI-3" transform="translate(66.65625 0)"/>
@@ -4342,9 +3927,150 @@ z
     <use xlink:href="#SegoeUI-48" transform="translate(5520.53125 0)"/>
    </g>
   </g>
+  <g id="text_52">
+   <!-- lowest cover here is 1.10. The headline's cover in the worst first year takes a higher operating cost as well: it is a row of the page's -->
+   <g style="fill: #6b675f" transform="translate(25.2 127.795781) scale(0.115 -0.115)">
+    <use xlink:href="#SegoeUI-4f"/>
+    <use xlink:href="#SegoeUI-52" transform="translate(24.21875 0)"/>
+    <use xlink:href="#SegoeUI-5a" transform="translate(82.8125 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(155.078125 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(207.375 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(249.8125 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(283.703125 0)"/>
+    <use xlink:href="#SegoeUI-46" transform="translate(311.09375 0)"/>
+    <use xlink:href="#SegoeUI-52" transform="translate(357.28125 0)"/>
+    <use xlink:href="#SegoeUI-59" transform="translate(415.875 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(463.78125 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(516.078125 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(550.84375 0)"/>
+    <use xlink:href="#SegoeUI-4b" transform="translate(578.234375 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(634.828125 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(687.125 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(721.890625 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(774.1875 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(801.578125 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(825.796875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(868.234375 0)"/>
+    <use xlink:href="#SegoeUI-14" transform="translate(895.625 0)"/>
+    <use xlink:href="#SegoeUI-11" transform="translate(949.53125 0)"/>
+    <use xlink:href="#SegoeUI-14" transform="translate(971.21875 0)"/>
+    <use xlink:href="#SegoeUI-13" transform="translate(1025.125 0)"/>
+    <use xlink:href="#SegoeUI-11" transform="translate(1079.03125 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(1100.71875 0)"/>
+    <use xlink:href="#SegoeUI-37" transform="translate(1128.109375 0)"/>
+    <use xlink:href="#SegoeUI-4b" transform="translate(1180.5 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(1237.09375 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(1289.390625 0)"/>
+    <use xlink:href="#SegoeUI-4b" transform="translate(1316.78125 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(1373.375 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(1425.671875 0)"/>
+    <use xlink:href="#SegoeUI-47" transform="translate(1476.546875 0)"/>
+    <use xlink:href="#SegoeUI-4f" transform="translate(1535.4375 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(1559.65625 0)"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(1583.875 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(1640.46875 0)"/>
+    <use xlink:href="#SegoeUI-a" transform="translate(1692.765625 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(1715.765625 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(1758.203125 0)"/>
+    <use xlink:href="#SegoeUI-46" transform="translate(1785.59375 0)"/>
+    <use xlink:href="#SegoeUI-52" transform="translate(1831.78125 0)"/>
+    <use xlink:href="#SegoeUI-59" transform="translate(1890.375 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(1938.28125 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(1990.578125 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(2025.34375 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(2052.734375 0)"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(2076.953125 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(2133.546875 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(2160.9375 0)"/>
+    <use xlink:href="#SegoeUI-4b" transform="translate(2194.828125 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(2251.421875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(2303.71875 0)"/>
+    <use xlink:href="#SegoeUI-5a" transform="translate(2331.109375 0)"/>
+    <use xlink:href="#SegoeUI-52" transform="translate(2403.375 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(2461.96875 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(2496.734375 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(2539.171875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(2573.0625 0)"/>
+    <use xlink:href="#SegoeUI-49" transform="translate(2600.453125 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(2631.75 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(2655.96875 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(2690.734375 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(2733.171875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(2767.0625 0)"/>
+    <use xlink:href="#SegoeUI-5c" transform="translate(2794.453125 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(2842.84375 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(2895.140625 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(2946.015625 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(2980.78125 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(3008.171875 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(3042.0625 0)"/>
+    <use xlink:href="#SegoeUI-4e" transform="translate(3092.9375 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(3142.640625 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(3194.9375 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(3237.375 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(3264.765625 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(3315.640625 0)"/>
+    <use xlink:href="#SegoeUI-4b" transform="translate(3343.03125 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(3399.625 0)"/>
+    <use xlink:href="#SegoeUI-4a" transform="translate(3423.84375 0)"/>
+    <use xlink:href="#SegoeUI-4b" transform="translate(3482.734375 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(3539.328125 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(3591.625 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(3626.390625 0)"/>
+    <use xlink:href="#SegoeUI-52" transform="translate(3653.78125 0)"/>
+    <use xlink:href="#SegoeUI-53" transform="translate(3712.375 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(3771.171875 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(3823.46875 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(3858.234375 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(3909.109375 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(3943 0)"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(3967.21875 0)"/>
+    <use xlink:href="#SegoeUI-4a" transform="translate(4023.8125 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(4082.703125 0)"/>
+    <use xlink:href="#SegoeUI-46" transform="translate(4110.09375 0)"/>
+    <use xlink:href="#SegoeUI-52" transform="translate(4156.28125 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(4214.875 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(4257.3125 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(4291.203125 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(4318.59375 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(4369.46875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(4411.90625 0)"/>
+    <use xlink:href="#SegoeUI-5a" transform="translate(4439.296875 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(4511.5625 0)"/>
+    <use xlink:href="#SegoeUI-4f" transform="translate(4563.859375 0)"/>
+    <use xlink:href="#SegoeUI-4f" transform="translate(4588.078125 0)"/>
+    <use xlink:href="#SegoeUI-1d" transform="translate(4612.296875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(4633.984375 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(4661.375 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(4685.59375 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(4719.484375 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(4746.875 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(4771.09375 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(4813.53125 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(4840.921875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(4891.796875 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(4919.1875 0)"/>
+    <use xlink:href="#SegoeUI-52" transform="translate(4953.953125 0)"/>
+    <use xlink:href="#SegoeUI-5a" transform="translate(5012.546875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(5084.8125 0)"/>
+    <use xlink:href="#SegoeUI-52" transform="translate(5112.203125 0)"/>
+    <use xlink:href="#SegoeUI-49" transform="translate(5170.796875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(5202.09375 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(5229.484375 0)"/>
+    <use xlink:href="#SegoeUI-4b" transform="translate(5263.375 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(5319.96875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(5372.265625 0)"/>
+    <use xlink:href="#SegoeUI-53" transform="translate(5399.65625 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(5458.453125 0)"/>
+    <use xlink:href="#SegoeUI-4a" transform="translate(5509.328125 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(5568.21875 0)"/>
+    <use xlink:href="#SegoeUI-a" transform="translate(5620.515625 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(5643.515625 0)"/>
+   </g>
+  </g>
   <g id="text_53">
-   <!-- return after tax, the headline's second half, is worked in another file and is not drawn -->
-   <g style="fill: #6b675f" transform="translate(25.2 151.915781) scale(0.115 -0.115)">
+   <!-- table of downsides, in another file, and is not drawn here. The return after tax, the headline's second half, is worked in another file -->
+   <g style="fill: #6b675f" transform="translate(25.2 143.995781) scale(0.115 -0.115)">
     <defs>
      <path id="SegoeUI-5b" d="M 2856 3200 
 L 1781 1581 
@@ -4367,193 +4093,167 @@ L 2856 3200
 z
 " transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#SegoeUI-55"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(34.765625 0)"/>
-    <use xlink:href="#SegoeUI-57" transform="translate(87.0625 0)"/>
-    <use xlink:href="#SegoeUI-58" transform="translate(120.953125 0)"/>
-    <use xlink:href="#SegoeUI-55" transform="translate(177.546875 0)"/>
-    <use xlink:href="#SegoeUI-51" transform="translate(212.3125 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(268.90625 0)"/>
-    <use xlink:href="#SegoeUI-44" transform="translate(296.296875 0)"/>
-    <use xlink:href="#SegoeUI-49" transform="translate(347.171875 0)"/>
-    <use xlink:href="#SegoeUI-57" transform="translate(378.46875 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(412.359375 0)"/>
-    <use xlink:href="#SegoeUI-55" transform="translate(464.65625 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(499.421875 0)"/>
-    <use xlink:href="#SegoeUI-57" transform="translate(526.8125 0)"/>
-    <use xlink:href="#SegoeUI-44" transform="translate(560.703125 0)"/>
-    <use xlink:href="#SegoeUI-5b" transform="translate(611.578125 0)"/>
-    <use xlink:href="#SegoeUI-f" transform="translate(657.484375 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(679.171875 0)"/>
-    <use xlink:href="#SegoeUI-57" transform="translate(706.5625 0)"/>
-    <use xlink:href="#SegoeUI-4b" transform="translate(740.453125 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(797.046875 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(849.34375 0)"/>
-    <use xlink:href="#SegoeUI-4b" transform="translate(876.734375 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(933.328125 0)"/>
-    <use xlink:href="#SegoeUI-44" transform="translate(985.625 0)"/>
-    <use xlink:href="#SegoeUI-47" transform="translate(1036.5 0)"/>
-    <use xlink:href="#SegoeUI-4f" transform="translate(1095.390625 0)"/>
-    <use xlink:href="#SegoeUI-4c" transform="translate(1119.609375 0)"/>
-    <use xlink:href="#SegoeUI-51" transform="translate(1143.828125 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(1200.421875 0)"/>
-    <use xlink:href="#SegoeUI-a" transform="translate(1252.71875 0)"/>
-    <use xlink:href="#SegoeUI-56" transform="translate(1275.71875 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(1318.15625 0)"/>
-    <use xlink:href="#SegoeUI-56" transform="translate(1345.546875 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(1387.984375 0)"/>
-    <use xlink:href="#SegoeUI-46" transform="translate(1440.28125 0)"/>
-    <use xlink:href="#SegoeUI-52" transform="translate(1486.46875 0)"/>
-    <use xlink:href="#SegoeUI-51" transform="translate(1545.0625 0)"/>
-    <use xlink:href="#SegoeUI-47" transform="translate(1601.65625 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(1660.546875 0)"/>
-    <use xlink:href="#SegoeUI-4b" transform="translate(1687.9375 0)"/>
-    <use xlink:href="#SegoeUI-44" transform="translate(1744.53125 0)"/>
-    <use xlink:href="#SegoeUI-4f" transform="translate(1795.40625 0)"/>
-    <use xlink:href="#SegoeUI-49" transform="translate(1819.625 0)"/>
-    <use xlink:href="#SegoeUI-f" transform="translate(1850.921875 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(1872.609375 0)"/>
-    <use xlink:href="#SegoeUI-4c" transform="translate(1900 0)"/>
-    <use xlink:href="#SegoeUI-56" transform="translate(1924.21875 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(1966.65625 0)"/>
-    <use xlink:href="#SegoeUI-5a" transform="translate(1994.046875 0)"/>
-    <use xlink:href="#SegoeUI-52" transform="translate(2066.3125 0)"/>
-    <use xlink:href="#SegoeUI-55" transform="translate(2124.90625 0)"/>
-    <use xlink:href="#SegoeUI-4e" transform="translate(2159.671875 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(2209.375 0)"/>
-    <use xlink:href="#SegoeUI-47" transform="translate(2261.671875 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(2320.5625 0)"/>
-    <use xlink:href="#SegoeUI-4c" transform="translate(2347.953125 0)"/>
-    <use xlink:href="#SegoeUI-51" transform="translate(2372.171875 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(2428.765625 0)"/>
-    <use xlink:href="#SegoeUI-44" transform="translate(2456.15625 0)"/>
-    <use xlink:href="#SegoeUI-51" transform="translate(2507.03125 0)"/>
-    <use xlink:href="#SegoeUI-52" transform="translate(2563.625 0)"/>
-    <use xlink:href="#SegoeUI-57" transform="translate(2622.21875 0)"/>
-    <use xlink:href="#SegoeUI-4b" transform="translate(2656.109375 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(2712.703125 0)"/>
-    <use xlink:href="#SegoeUI-55" transform="translate(2765 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(2799.765625 0)"/>
-    <use xlink:href="#SegoeUI-49" transform="translate(2827.15625 0)"/>
-    <use xlink:href="#SegoeUI-4c" transform="translate(2858.453125 0)"/>
-    <use xlink:href="#SegoeUI-4f" transform="translate(2882.671875 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(2906.890625 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(2959.1875 0)"/>
-    <use xlink:href="#SegoeUI-44" transform="translate(2986.578125 0)"/>
-    <use xlink:href="#SegoeUI-51" transform="translate(3037.453125 0)"/>
-    <use xlink:href="#SegoeUI-47" transform="translate(3094.046875 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(3152.9375 0)"/>
-    <use xlink:href="#SegoeUI-4c" transform="translate(3180.328125 0)"/>
-    <use xlink:href="#SegoeUI-56" transform="translate(3204.546875 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(3246.984375 0)"/>
-    <use xlink:href="#SegoeUI-51" transform="translate(3274.375 0)"/>
-    <use xlink:href="#SegoeUI-52" transform="translate(3330.96875 0)"/>
-    <use xlink:href="#SegoeUI-57" transform="translate(3389.5625 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(3423.453125 0)"/>
-    <use xlink:href="#SegoeUI-47" transform="translate(3450.84375 0)"/>
-    <use xlink:href="#SegoeUI-55" transform="translate(3509.734375 0)"/>
-    <use xlink:href="#SegoeUI-44" transform="translate(3544.5 0)"/>
-    <use xlink:href="#SegoeUI-5a" transform="translate(3595.375 0)"/>
-    <use xlink:href="#SegoeUI-51" transform="translate(3667.640625 0)"/>
+    <use xlink:href="#SegoeUI-57"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(33.890625 0)"/>
+    <use xlink:href="#SegoeUI-45" transform="translate(84.765625 0)"/>
+    <use xlink:href="#SegoeUI-4f" transform="translate(143.5625 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(167.78125 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(220.078125 0)"/>
+    <use xlink:href="#SegoeUI-52" transform="translate(247.46875 0)"/>
+    <use xlink:href="#SegoeUI-49" transform="translate(306.0625 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(337.359375 0)"/>
+    <use xlink:href="#SegoeUI-47" transform="translate(364.75 0)"/>
+    <use xlink:href="#SegoeUI-52" transform="translate(423.640625 0)"/>
+    <use xlink:href="#SegoeUI-5a" transform="translate(482.234375 0)"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(554.5 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(611.09375 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(653.53125 0)"/>
+    <use xlink:href="#SegoeUI-47" transform="translate(677.75 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(736.640625 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(788.9375 0)"/>
+    <use xlink:href="#SegoeUI-f" transform="translate(831.375 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(853.0625 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(880.453125 0)"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(904.671875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(961.265625 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(988.65625 0)"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(1039.53125 0)"/>
+    <use xlink:href="#SegoeUI-52" transform="translate(1096.125 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(1154.71875 0)"/>
+    <use xlink:href="#SegoeUI-4b" transform="translate(1188.609375 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(1245.203125 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(1297.5 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(1332.265625 0)"/>
+    <use xlink:href="#SegoeUI-49" transform="translate(1359.65625 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(1390.953125 0)"/>
+    <use xlink:href="#SegoeUI-4f" transform="translate(1415.171875 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(1439.390625 0)"/>
+    <use xlink:href="#SegoeUI-f" transform="translate(1491.6875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(1513.375 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(1540.765625 0)"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(1591.640625 0)"/>
+    <use xlink:href="#SegoeUI-47" transform="translate(1648.234375 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(1707.125 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(1734.515625 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(1758.734375 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(1801.171875 0)"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(1828.5625 0)"/>
+    <use xlink:href="#SegoeUI-52" transform="translate(1885.15625 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(1943.75 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(1977.640625 0)"/>
+    <use xlink:href="#SegoeUI-47" transform="translate(2005.03125 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(2063.921875 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(2098.6875 0)"/>
+    <use xlink:href="#SegoeUI-5a" transform="translate(2149.5625 0)"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(2221.828125 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(2278.421875 0)"/>
+    <use xlink:href="#SegoeUI-4b" transform="translate(2305.8125 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(2362.40625 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(2414.703125 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(2449.46875 0)"/>
+    <use xlink:href="#SegoeUI-11" transform="translate(2501.765625 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(2523.453125 0)"/>
+    <use xlink:href="#SegoeUI-37" transform="translate(2550.84375 0)"/>
+    <use xlink:href="#SegoeUI-4b" transform="translate(2603.234375 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(2659.828125 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(2712.125 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(2739.515625 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(2774.28125 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(2826.578125 0)"/>
+    <use xlink:href="#SegoeUI-58" transform="translate(2860.46875 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(2917.0625 0)"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(2951.828125 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(3008.421875 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(3035.8125 0)"/>
+    <use xlink:href="#SegoeUI-49" transform="translate(3086.6875 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(3117.984375 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(3151.875 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(3204.171875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(3238.9375 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(3266.328125 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(3300.21875 0)"/>
+    <use xlink:href="#SegoeUI-5b" transform="translate(3351.09375 0)"/>
+    <use xlink:href="#SegoeUI-f" transform="translate(3397 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(3418.6875 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(3446.078125 0)"/>
+    <use xlink:href="#SegoeUI-4b" transform="translate(3479.96875 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(3536.5625 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(3588.859375 0)"/>
+    <use xlink:href="#SegoeUI-4b" transform="translate(3616.25 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(3672.84375 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(3725.140625 0)"/>
+    <use xlink:href="#SegoeUI-47" transform="translate(3776.015625 0)"/>
+    <use xlink:href="#SegoeUI-4f" transform="translate(3834.90625 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(3859.125 0)"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(3883.34375 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(3939.9375 0)"/>
+    <use xlink:href="#SegoeUI-a" transform="translate(3992.234375 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(4015.234375 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(4057.671875 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(4085.0625 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(4127.5 0)"/>
+    <use xlink:href="#SegoeUI-46" transform="translate(4179.796875 0)"/>
+    <use xlink:href="#SegoeUI-52" transform="translate(4225.984375 0)"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(4284.578125 0)"/>
+    <use xlink:href="#SegoeUI-47" transform="translate(4341.171875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(4400.0625 0)"/>
+    <use xlink:href="#SegoeUI-4b" transform="translate(4427.453125 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(4484.046875 0)"/>
+    <use xlink:href="#SegoeUI-4f" transform="translate(4534.921875 0)"/>
+    <use xlink:href="#SegoeUI-49" transform="translate(4559.140625 0)"/>
+    <use xlink:href="#SegoeUI-f" transform="translate(4590.4375 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(4612.125 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(4639.515625 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(4663.734375 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(4706.171875 0)"/>
+    <use xlink:href="#SegoeUI-5a" transform="translate(4733.5625 0)"/>
+    <use xlink:href="#SegoeUI-52" transform="translate(4805.828125 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(4864.421875 0)"/>
+    <use xlink:href="#SegoeUI-4e" transform="translate(4899.1875 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(4948.890625 0)"/>
+    <use xlink:href="#SegoeUI-47" transform="translate(5001.1875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(5060.078125 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(5087.46875 0)"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(5111.6875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(5168.28125 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(5195.671875 0)"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(5246.546875 0)"/>
+    <use xlink:href="#SegoeUI-52" transform="translate(5303.140625 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(5361.734375 0)"/>
+    <use xlink:href="#SegoeUI-4b" transform="translate(5395.625 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(5452.21875 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(5504.515625 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(5539.28125 0)"/>
+    <use xlink:href="#SegoeUI-49" transform="translate(5566.671875 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(5597.96875 0)"/>
+    <use xlink:href="#SegoeUI-4f" transform="translate(5622.1875 0)"/>
+    <use xlink:href="#SegoeUI-48" transform="translate(5646.40625 0)"/>
    </g>
   </g>
   <g id="text_54">
-   <!-- the weakest first year, the cover of the headline: USD 4,800 of debt, the price rising 2% -->
-   <g style="fill: #6b675f" transform="translate(48.24 174.504375) scale(0.108 -0.108)">
-    <use xlink:href="#SegoeUI-57"/>
-    <use xlink:href="#SegoeUI-4b" transform="translate(33.890625 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(90.484375 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(142.78125 0)"/>
-    <use xlink:href="#SegoeUI-5a" transform="translate(170.171875 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(242.4375 0)"/>
-    <use xlink:href="#SegoeUI-44" transform="translate(294.734375 0)"/>
-    <use xlink:href="#SegoeUI-4e" transform="translate(345.609375 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(395.3125 0)"/>
-    <use xlink:href="#SegoeUI-56" transform="translate(447.609375 0)"/>
-    <use xlink:href="#SegoeUI-57" transform="translate(490.046875 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(523.9375 0)"/>
-    <use xlink:href="#SegoeUI-49" transform="translate(551.328125 0)"/>
-    <use xlink:href="#SegoeUI-4c" transform="translate(582.625 0)"/>
-    <use xlink:href="#SegoeUI-55" transform="translate(606.84375 0)"/>
-    <use xlink:href="#SegoeUI-56" transform="translate(641.609375 0)"/>
-    <use xlink:href="#SegoeUI-57" transform="translate(684.046875 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(717.9375 0)"/>
-    <use xlink:href="#SegoeUI-5c" transform="translate(745.328125 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(793.71875 0)"/>
-    <use xlink:href="#SegoeUI-44" transform="translate(846.015625 0)"/>
-    <use xlink:href="#SegoeUI-55" transform="translate(896.890625 0)"/>
-    <use xlink:href="#SegoeUI-f" transform="translate(931.65625 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(953.34375 0)"/>
-    <use xlink:href="#SegoeUI-57" transform="translate(980.734375 0)"/>
-    <use xlink:href="#SegoeUI-4b" transform="translate(1014.625 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(1071.21875 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(1123.515625 0)"/>
-    <use xlink:href="#SegoeUI-46" transform="translate(1150.90625 0)"/>
-    <use xlink:href="#SegoeUI-52" transform="translate(1197.09375 0)"/>
-    <use xlink:href="#SegoeUI-59" transform="translate(1255.6875 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(1303.59375 0)"/>
-    <use xlink:href="#SegoeUI-55" transform="translate(1355.890625 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(1390.65625 0)"/>
-    <use xlink:href="#SegoeUI-52" transform="translate(1418.046875 0)"/>
-    <use xlink:href="#SegoeUI-49" transform="translate(1476.640625 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(1507.9375 0)"/>
-    <use xlink:href="#SegoeUI-57" transform="translate(1535.328125 0)"/>
-    <use xlink:href="#SegoeUI-4b" transform="translate(1569.21875 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(1625.8125 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(1678.109375 0)"/>
-    <use xlink:href="#SegoeUI-4b" transform="translate(1705.5 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(1762.09375 0)"/>
-    <use xlink:href="#SegoeUI-44" transform="translate(1814.390625 0)"/>
-    <use xlink:href="#SegoeUI-47" transform="translate(1865.265625 0)"/>
-    <use xlink:href="#SegoeUI-4f" transform="translate(1924.15625 0)"/>
-    <use xlink:href="#SegoeUI-4c" transform="translate(1948.375 0)"/>
-    <use xlink:href="#SegoeUI-51" transform="translate(1972.59375 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(2029.1875 0)"/>
-    <use xlink:href="#SegoeUI-1d" transform="translate(2081.484375 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(2103.171875 0)"/>
-    <use xlink:href="#SegoeUI-38" transform="translate(2130.5625 0)"/>
-    <use xlink:href="#SegoeUI-36" transform="translate(2199.265625 0)"/>
-    <use xlink:href="#SegoeUI-27" transform="translate(2252.390625 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(2322.515625 0)"/>
-    <use xlink:href="#SegoeUI-17" transform="translate(2349.90625 0)"/>
-    <use xlink:href="#SegoeUI-f" transform="translate(2403.8125 0)"/>
-    <use xlink:href="#SegoeUI-1b" transform="translate(2425.5 0)"/>
-    <use xlink:href="#SegoeUI-13" transform="translate(2479.40625 0)"/>
-    <use xlink:href="#SegoeUI-13" transform="translate(2533.3125 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(2587.21875 0)"/>
-    <use xlink:href="#SegoeUI-52" transform="translate(2614.609375 0)"/>
-    <use xlink:href="#SegoeUI-49" transform="translate(2673.203125 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(2704.5 0)"/>
-    <use xlink:href="#SegoeUI-47" transform="translate(2731.890625 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(2790.78125 0)"/>
-    <use xlink:href="#SegoeUI-45" transform="translate(2843.078125 0)"/>
-    <use xlink:href="#SegoeUI-57" transform="translate(2901.875 0)"/>
-    <use xlink:href="#SegoeUI-f" transform="translate(2935.765625 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(2957.453125 0)"/>
-    <use xlink:href="#SegoeUI-57" transform="translate(2984.84375 0)"/>
-    <use xlink:href="#SegoeUI-4b" transform="translate(3018.734375 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(3075.328125 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(3127.625 0)"/>
-    <use xlink:href="#SegoeUI-53" transform="translate(3155.015625 0)"/>
-    <use xlink:href="#SegoeUI-55" transform="translate(3213.8125 0)"/>
-    <use xlink:href="#SegoeUI-4c" transform="translate(3248.578125 0)"/>
-    <use xlink:href="#SegoeUI-46" transform="translate(3272.796875 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(3318.984375 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(3371.28125 0)"/>
-    <use xlink:href="#SegoeUI-55" transform="translate(3398.671875 0)"/>
-    <use xlink:href="#SegoeUI-4c" transform="translate(3433.4375 0)"/>
-    <use xlink:href="#SegoeUI-56" transform="translate(3457.65625 0)"/>
-    <use xlink:href="#SegoeUI-4c" transform="translate(3500.09375 0)"/>
-    <use xlink:href="#SegoeUI-51" transform="translate(3524.3125 0)"/>
-    <use xlink:href="#SegoeUI-4a" transform="translate(3580.90625 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(3639.796875 0)"/>
-    <use xlink:href="#SegoeUI-15" transform="translate(3667.1875 0)"/>
-    <use xlink:href="#SegoeUI-8" transform="translate(3721.09375 0)"/>
+   <!-- and is not drawn -->
+   <g style="fill: #6b675f" transform="translate(25.2 160.073594) scale(0.115 -0.115)">
+    <use xlink:href="#SegoeUI-44"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(50.875 0)"/>
+    <use xlink:href="#SegoeUI-47" transform="translate(107.46875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(166.359375 0)"/>
+    <use xlink:href="#SegoeUI-4c" transform="translate(193.75 0)"/>
+    <use xlink:href="#SegoeUI-56" transform="translate(217.96875 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(260.40625 0)"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(287.796875 0)"/>
+    <use xlink:href="#SegoeUI-52" transform="translate(344.390625 0)"/>
+    <use xlink:href="#SegoeUI-57" transform="translate(402.984375 0)"/>
+    <use xlink:href="#SegoeUI-3" transform="translate(436.875 0)"/>
+    <use xlink:href="#SegoeUI-47" transform="translate(464.265625 0)"/>
+    <use xlink:href="#SegoeUI-55" transform="translate(523.15625 0)"/>
+    <use xlink:href="#SegoeUI-44" transform="translate(557.921875 0)"/>
+    <use xlink:href="#SegoeUI-5a" transform="translate(608.796875 0)"/>
+    <use xlink:href="#SegoeUI-51" transform="translate(681.0625 0)"/>
    </g>
   </g>
   <g id="text_55">
-   <!-- year 1 on USD 4,800 of debt, another case -->
-   <g style="fill: #6b675f" transform="translate(48.24 193.944375) scale(0.108 -0.108)">
+   <!-- year 1 on USD 4,800 of debt -->
+   <g style="fill: #6b675f" transform="translate(48.24 182.784375) scale(0.108 -0.108)">
     <use xlink:href="#SegoeUI-5c"/>
     <use xlink:href="#SegoeUI-48" transform="translate(48.390625 0)"/>
     <use xlink:href="#SegoeUI-44" transform="translate(100.6875 0)"/>
@@ -4581,25 +4281,11 @@ z
     <use xlink:href="#SegoeUI-48" transform="translate(1097.8125 0)"/>
     <use xlink:href="#SegoeUI-45" transform="translate(1150.109375 0)"/>
     <use xlink:href="#SegoeUI-57" transform="translate(1208.90625 0)"/>
-    <use xlink:href="#SegoeUI-f" transform="translate(1242.796875 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(1264.484375 0)"/>
-    <use xlink:href="#SegoeUI-44" transform="translate(1291.875 0)"/>
-    <use xlink:href="#SegoeUI-51" transform="translate(1342.75 0)"/>
-    <use xlink:href="#SegoeUI-52" transform="translate(1399.34375 0)"/>
-    <use xlink:href="#SegoeUI-57" transform="translate(1457.9375 0)"/>
-    <use xlink:href="#SegoeUI-4b" transform="translate(1491.828125 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(1548.421875 0)"/>
-    <use xlink:href="#SegoeUI-55" transform="translate(1600.71875 0)"/>
-    <use xlink:href="#SegoeUI-3" transform="translate(1635.484375 0)"/>
-    <use xlink:href="#SegoeUI-46" transform="translate(1662.875 0)"/>
-    <use xlink:href="#SegoeUI-44" transform="translate(1709.0625 0)"/>
-    <use xlink:href="#SegoeUI-56" transform="translate(1759.9375 0)"/>
-    <use xlink:href="#SegoeUI-48" transform="translate(1802.375 0)"/>
    </g>
   </g>
   <g id="text_56">
    <!-- year 1 on USD 4,300 of debt -->
-   <g style="fill: #6b675f" transform="translate(295.38 193.944375) scale(0.108 -0.108)">
+   <g style="fill: #6b675f" transform="translate(228.78 182.784375) scale(0.108 -0.108)">
     <use xlink:href="#SegoeUI-5c"/>
     <use xlink:href="#SegoeUI-48" transform="translate(48.390625 0)"/>
     <use xlink:href="#SegoeUI-44" transform="translate(100.6875 0)"/>
@@ -4631,7 +4317,7 @@ z
   </g>
   <g id="text_57">
    <!-- year 15 on USD 4,300 -->
-   <g style="fill: #6b675f" transform="translate(475.92 193.82066) scale(0.108 -0.108)">
+   <g style="fill: #6b675f" transform="translate(409.32 182.66066) scale(0.108 -0.108)">
     <use xlink:href="#SegoeUI-5c"/>
     <use xlink:href="#SegoeUI-48" transform="translate(48.390625 0)"/>
     <use xlink:href="#SegoeUI-44" transform="translate(100.6875 0)"/>
@@ -4656,7 +4342,7 @@ z
   </g>
   <g id="text_58">
    <!-- Source: ERW from S14, S148, S201 and the assumptions in the file's head; data: geothermal_2026_unit_financing.csv -->
-   <g style="fill: #6b675f" transform="translate(25.2 664.898625) scale(0.108 -0.108)">
+   <g style="fill: #6b675f" transform="translate(25.2 653.738625) scale(0.108 -0.108)">
     <defs>
      <path id="SegoeUI-28" d="M 2963 0 
 L 588 0 
@@ -4837,8 +4523,8 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pd8f412ca2c">
-   <rect x="68.4" y="227.88" width="619.2" height="255.6"/>
+  <clipPath id="p84a8500b23">
+   <rect x="68.4" y="216.72" width="619.2" height="255.6"/>
   </clipPath>
  </defs>
 </svg>
