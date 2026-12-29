@@ -40,6 +40,15 @@ A source no authority of the region has printed in any held hour since July 2018
 
 Check: Texas's monthly shares equal those of `site/data/mix/ercot.json` to the hundredth of a percent in every month read.
 
+## The hours are as EIA stamps them (chain 1010, 29 December 2026)
+
+These files move no hour. Two regions hold hours that stand an hour off in EIA's files, and the Grid tool says so under their views:
+
+- **California.** California's demand stands an hour late from June 2022 and its generation from November 2023, both to 2 December 2025. The days and how they were measured, against CAISO's own load and supply, are in [eia930_caiso_break.md](eia930_caiso_break.md), "The late hours by column". In this file the average day of July has its solar centred at 12.9 to 13.0 on the Pacific clock in 2022, 2023 and 2026 and at 13.8 in 2024 and in 2025.
+- **The Mid-Atlantic.** PJM's generation by fuel stands an hour early to 11 February 2025. No second source of PJM's hours by fuel is held, so the sun is the clock: for each day, the clock time of the centre of PJM's solar output in Eastern standard time, set beside that of Duke Energy Carolinas, which lies in the same band of longitude (`eia930_ba_wind_solar_hourly`). By the median of the days PJM's stands 1.04 to 1.17 hours earlier than Duke's in every year from July 2018 to 11 February 2025 (the seven days to 11 February: 1.06 earlier) and 0.06 and 0.05 hours later from 12 February to December 2025 and in 2026 (the seven days from 12 February: 0.10 later). In this file the Mid-Atlantic's July solar is centred at 12.2 to 12.4 in each year from 2019 to 2024 and at 13.5 in 2025 and 2026; the Carolinas' is at 13.2 to 13.3 in every year. It is measured on solar, the one fuel the sun gives a clock for; the other fuels come in the same file of EIA's.
+
+Both are in the register of known faults (`eia930_ciso_hours_one_hour_late`, `eia930_pjm_fuel_hours_one_hour_early`), and the page's days are the register's. Setting the hours right in these files (California's rows taken off the region, set back and added again; PJM's days turned by one hour) waits for a rebuild; the sentence under the views then changes with the files.
+
 ## Trade files
 
 From `eia930_region_pair_hourly`, by EIA's Eastern month. For a pair A-B (A before B by EIA's code), the table's first report is A's, read as power from A to B, and its second report is B's with its sign turned to the same direction. For region A, net imports from B by its own report are the first report with its sign turned and the neighbour's report is the second turned; for region B, its own report is the second and the neighbour's the first. The gap is the region's own report less the neighbour's, over the hours both reported. A region's total net imports for a month are written only when every neighbour's own report holds at least half the month's hours.
