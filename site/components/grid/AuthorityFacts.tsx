@@ -13,7 +13,7 @@ type Block = { table?: string; vintage?: string; source?: string; why?: string }
 type Plant = { plant_id: string; name: string; state: string | null; mw: number; technology_group: string; operator: string | null };
 type Step = { year: number; technology_group: string; mw: number; generators: number };
 type Partner = { code: string; name: string; exchange_gross_mwh?: number; net_import_mwh?: number; flow_mwh?: number; direction?: string };
-type LoadRow = { date: string | null; group: string | null; row_kind: string | null; mw: Num; mw_low: Num; mw_high: Num; document_title: string | null; source_url: string | null };
+type LoadRow = { date: string | null; group: string | null; row_kind: string | null; mw: Num; mw_low: Num; mw_high: Num; document_title: string | null; source_url: string | null; stage_class?: string | null };   // chain 1010 (QRY-08): stage_class, the ERW's class of the row's stage
 export type Facts = {
   code: string; name: string; region: string; level: "ba" | "region"; bas?: string[];
   owns: Block & { total_mw?: Num; generators?: Num; capacity_mw?: Record<string, Num>; largest_plants?: Plant[]; basis?: string };
@@ -53,6 +53,40 @@ function Row({ label, block, children, data }: { label: string; block: Block; ch
 }
 
 const Why = ({ b }: { b: Block }) => <span className="italic text-muted" data-facts-why="1">Not held: {b.why ?? "the file gives no figure"}</span>;
+
+/** Chain 1010 (QRY-08): a large-load row's stage as the panel prints it, the file's class without its rank
+ *  ("2 study or engineering" reads "study or engineering"); null where the row is "not classed" or the file gives none. */
+export function stageOf(r: LoadRow): string | null {
+  const s = (r.stage_class ?? "").trim().toLowerCase();
+  return !s || s === "none" || s === "not classed" ? null : s.replace(/^\d+\s+/, "");
+}
+
+/** Chain 1010 (QRY-08): what public documents say of large loads in an authority, the newest eight rows. The rows are
+ *  figures of many kinds (every request a grid operator has received, the part under study, a signed contract), and
+ *  they were printed alike: Texas read "302,200 MW" beside "1,400 MW". A row now carries its stage after its MW; a row
+ *  with no stage, or "not classed", is printed without its MW, for a megawatt figure that cannot be placed says
+ *  nothing a reader can use; and the line under the list says what the rows are. */
+export function LargeLoads({ block }: { block: Facts["large_loads"] }) {
+  if (!block.count) return <Why b={block} />;
+  const figure = (r: LoadRow) => (typeof r.mw === "number" ? `${mw(r.mw)} MW` : typeof r.mw_low === "number" && typeof r.mw_high === "number" ? `${mw(r.mw_low)} to ${mw(r.mw_high)} MW` : null);
+  const tail = (r: LoadRow) => {
+    const stage = stageOf(r);
+    if (!stage) return "";
+    const fig = figure(r);
+    return fig ? ` (${fig}, ${stage})` : ` (${stage})`;
+  };
+  return (
+    <details className="text-xs" data-facts-loads={block.count}>
+      <summary className="cursor-pointer text-accent">{block.count} public row{block.count === 1 ? "" : "s"}, newest first</summary>
+      <ul className="mt-0.5 space-y-0.5">
+        {[...(block.rows ?? [])].sort((a, b) => (b.date ?? "").localeCompare(a.date ?? "")).slice(0, 8).map((r, i) => (
+          <li key={i} data-load-stage={stageOf(r) ?? "none"}>{r.date ?? "undated"}{r.group ? `, ${r.group}` : ""}: {r.source_url ? <a href={r.source_url} rel="noopener noreferrer" target="_blank">{r.document_title ?? "the document"}</a> : r.document_title ?? "a document"}{tail(r)}</li>
+        ))}
+      </ul>
+      <p className="mt-1" data-facts-loads-what="1">These are requests, studies and contracts, not load on the grid, and they do not add up.</p>
+    </details>
+  );
+}
 
 function Body({ f }: { f: Facts }) {
   const caps = Object.entries(f.owns.capacity_mw ?? {}).filter((e): e is [string, number] => typeof e[1] === "number" && e[1] > 0).sort((a, b) => b[1] - a[1]);
@@ -128,16 +162,7 @@ function Body({ f }: { f: Facts }) {
         ) : <Why b={s} />}
       </Row>
       <Row label="What is said of large loads there" block={f.large_loads} data="large-loads">
-        {f.large_loads.count ? (
-          <details className="text-xs" data-facts-loads={f.large_loads.count}>
-            <summary className="cursor-pointer text-accent">{f.large_loads.count} public row{f.large_loads.count === 1 ? "" : "s"}, newest first</summary>
-            <ul className="mt-0.5 space-y-0.5">
-              {[...(f.large_loads.rows ?? [])].sort((a, b) => (b.date ?? "").localeCompare(a.date ?? "")).slice(0, 8).map((r, i) => (
-                <li key={i}>{r.date ?? "undated"}{r.group ? `, ${r.group}` : ""}: {r.source_url ? <a href={r.source_url} rel="noopener noreferrer" target="_blank">{r.document_title ?? "the document"}</a> : r.document_title ?? "a document"}{typeof r.mw === "number" ? ` (${mw(r.mw)} MW)` : typeof r.mw_low === "number" && typeof r.mw_high === "number" ? ` (${mw(r.mw_low)} to ${mw(r.mw_high)} MW)` : ""}</li>
-              ))}
-            </ul>
-          </details>
-        ) : <Why b={f.large_loads} />}
+        <LargeLoads block={f.large_loads} />
       </Row>
     </dl>
   );
