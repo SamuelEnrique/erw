@@ -35,7 +35,9 @@ class TheReplication(unittest.TestCase):
     def test_every_figure_passes(self):
         r = subprocess.run([sys.executable, os.path.join(REP, "replicate.py")], capture_output=True, text=True, cwd=ROOT, timeout=300)
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
-        self.assertIn("146 checks (figures by check key, and answers in words): 146 pass, 0 named, 0 differ", r.stdout)
+        # chain 1010 (the export of 29 December 2026): the kept record was made again after the sets' fixes (TEA-01 to
+        # TEA-24), so the count is that record's: 152 checks where the record of 16 November had 146
+        self.assertIn("152 checks (figures by check key, and answers in words): 152 pass, 0 named, 0 differ", r.stdout)
         # session 8905 (chain 590, data request 561): every edition held is compared, so the counts grow with each new
         # edition: none may differ, and the only figures named are the network hour's three of set E in each edition
         m = re.search(r"the dated edition: (\d+) figures: (\d+) pass, (\d+) named, (\d+) differ", r.stdout)
@@ -55,7 +57,10 @@ class TheReplication(unittest.TestCase):
     def test_the_do_file_names_its_five(self):
         do = src("replication", "problem_sets", "replicate.do")
         self.assertEqual(do.count("assert abs("), 5)
-        for v in ("2.08", "47.74", "1.12", "24.88", "73.06"):
+        # chain 1010 (the export): the five of the record of 29 December 2026 (ERCOT over SPP on 2026-12-27, the gas
+        # share, 2026-11's shape premium and bill share, thirty days of batteries); until then 2.08, 47.74, 1.12, 24.88
+        # and 73.06 of the record of 16 November. tests/test_c1010_export.py works each out again from the kept rows
+        for v in ("1.53", "32.58", "0.14", "20.37", "81.15"):
             self.assertIn(v, do)
 
     @unittest.skipUnless(NODE and REACT, "node or the site's packages are not installed")
@@ -75,19 +80,26 @@ class TheReplication(unittest.TestCase):
         # and the four are held to be drawn whole (scripts/test-problem-sets-country.mjs pins their figures to their files)
         self.assertEqual({s: v for s, v in strip(got).items() if s in kept["sets"]}, strip(kept))
         # session 8905 (chain 590, part C): and the fifth, your own balancing authority
-        self.assertEqual(sorted(set(got["sets"]) - set(kept["sets"])), ["storm-across-the-country", "under-the-ground-and-in-the-wind", "where-energy-goes", "who-trades-with-whom", "your-own-balancing-authority"])
+        # chain 1010 (the export): and a forecast's report card, the set added since, which reads the forecast's committed
+        # page files; this line had not been run to its end since, the replay stopping at a read the old record lacked
+        self.assertEqual(sorted(set(got["sets"]) - set(kept["sets"])), ["a-forecasts-report-card", "storm-across-the-country", "under-the-ground-and-in-the-wind", "where-energy-goes", "who-trades-with-whom", "your-own-balancing-authority"])
         for slug, v in got["sets"].items():
             self.assertEqual(v["drawn"]["missing"], [], slug)
             self.assertTrue(v["decisions"], slug)
         # session 8901: 15 choices and the five of the whole country (page-file, trade-month, storm-hour, layer-by-id, industry-pick)
         # session 8905: and authority-pick, the fifth set's
-        self.assertEqual(len(got["index_decisions"]), 21)
+        # chain 1010 (the export): and the report card's three (report-card-place, report-card-hours, report-card-same-hours)
+        self.assertEqual(len(got["index_decisions"]), 24)
         d = {q["id"]: q for q in got["sets"]["storage-and-taxes"]["questions"]}
-        self.assertIn("Over the seven latest days held (2026-11-03 to 2026-11-14)", d["d1"]["q"])
-        self.assertIn("(77.4 Mcf a day over its 31 days)", d["d5"]["q"])
-        self.assertIn("the newest it holds; 2026-10 is later", d["d4"]["steps"][3])
+        # chain 1010 (the export): the same four fixes, read on the record of 29 December 2026. Question 1 adds thirty
+        # days (TEA-01); November has 30 days, so the well's 2,400 Mcf are 80 a day; the rules file now states New
+        # Mexico's rates for the period the month falls in, so the step names that period, not "the newest it holds"
+        self.assertIn("Over the thirty latest days held (2026-11-25 to 2026-12-24)", d["d1"]["q"])
+        self.assertIn("(80 Mcf a day over its 30 days)", d["d5"]["q"])
+        self.assertIn("the rates the rules file states for 2026-09-01 to 2027-08-31", d["d4"]["steps"][3])
         b2 = next(q for q in got["sets"]["prices-and-your-bill"]["questions"] if q["id"] == "b2")
-        self.assertTrue(b2["q"].startswith("The table's public rows hold 4 hubs: CAISO NP15, CAISO SP15, ERCOT hub average, SPP North hub."))
+        # chain 1010 (TEA-08): four hubs outside California, the two ERCOT load zones among them
+        self.assertTrue(b2["q"].startswith("The table's public rows hold 4 hubs outside California: ERCOT hub average, ERCOT Houston load zone, ERCOT North load zone, SPP North hub."))
 
     @unittest.skipUnless(NODE and REACT, "node or the site's packages are not installed")
     def test_the_decisions_block(self):
@@ -114,7 +126,9 @@ class TheFixes(unittest.TestCase):
         self.assertIn("Mcf a day over its ${gmDays} days", self.p)
         self.assertNotIn('["New Mexico: severance 3.75', self.p)
         self.assertIn("`New Mexico: ${nmWords}: `", self.p)
-        self.assertIn("The table's public rows hold ${ents.length} hubs: ", self.p)
+        # chain 1010 (TEA-08): the question ranks the hubs outside California and says so (this pin was not moved in
+        # TEA-08's own commit, a04638a661: the test already failed on the old record and the new failure was not seen)
+        self.assertIn("The table's public rows hold ${ents.length} hubs outside California: ", self.p)
 
     def test_files_and_words(self):
         faults = src("docs", "reviews", "problem-sets-faults-2026-11-16.md")

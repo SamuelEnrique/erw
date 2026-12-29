@@ -151,7 +151,13 @@ no input, so nothing is editable in place.
   the reads the five sets made of the live set (kept by `site/scripts/problem-sets-figures.mjs`, which also draws the
   pages with the site's code), every figure by its check key and every answer in words, 146 of 146 on 16 November 2026
   at 22:51 UTC; the edition of 15 October from its own downloads, 89 of 92, three network figures named.
-  `replicate.do` gives five headline figures in Stata.
+  The reads were kept again on 29 December 2026 at 11:30 UTC (chain 1010), after the sets' fixes of that chain:
+  152 of 152, and the three editions held from their own downloads, 539 of 548, nine network figures named (three
+  an edition). The kept figures are the five live sets'; the sets of the whole country and the forecast's report
+  card read committed page files and are replicated by `replicate_country.py`. No row of a held grid's own market
+  is kept: the recorder drops them, and a test refuses a record that holds one.
+  `replicate.do` gives five headline figures in Stata; on the record of 29 December its five were worked out by the
+  file's own steps in Python (`tests/test_c1010_export.py`), Stata not being on the machine that made the record.
 - The cross-check: `docs/reviews/problem-sets-crosscheck-2026-11-16.md` (13 rows: the event figures against FERC's,
   CAISO's and ERCOT's own accounts, the bills against EIA's average retail prices, the tax rules against their quoted
   statutes, the debt service against Lazard's illustration).
