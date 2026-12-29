@@ -49,8 +49,14 @@ class OneSearchTwoPublications(unittest.TestCase):
         note = src("docs", "methods", "ai_energy_published.md").split("### Decisions (session 8012)")[1]
         self.assertIn("where two publications give a figure for the same thing, both rows stand", note)
         self.assertNotIn("since no two publications measure the same thing", note)
-        # no ratio of the ERW's own on the page or in its decisions
-        self.assertIsNone(re.search(r"\b8[78](\.\d+)? times\b", dec + page))
+        # no ratio of the ERW's own on the page or in its decisions. Chain 1010, AIE-14, moved this pin: the page now
+        # says what Google's authors print of the 2019 estimate, "88 times in emissions for Google" among it. That
+        # figure is theirs, in both papers, and is not the ERW's division of one row by the other (656,347 kWh by
+        # 7.5 MWh, 87.5). So the authors' sentence is set aside, once in each file, and the rule holds for the rest.
+        said = ("Google's authors, who ran the search, say in two papers listed here that the 2019 estimate took a small trial task "
+                "for the full one: 18.7 times too high in energy for an average organization, and 88 times in emissions for Google.")
+        self.assertEqual((dec.count(said), page.count(said)), (1, 1))
+        self.assertIsNone(re.search(r"\b8[78](\.\d+)? times\b", (dec + page).replace(said, "")))
 
 
 if __name__ == "__main__":
