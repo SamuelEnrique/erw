@@ -57,7 +57,9 @@ class TheQuestionNamesIt(unittest.TestCase):
             kept = json.load(f)
         qs = {q["id"]: q["q"] for q in kept["sets"]["prices-and-your-bill"]["questions"]}
         self.assertTrue(qs["b3"].endswith("at the load-weighted real-time price of the CAISO NP15 in the latest complete month, 2026-09."))
-        self.assertTrue(qs["b4"].endswith("at the load-weighted real-time price of the ERCOT hub average in the latest complete month, 2026-09."))
+        # chain 1010 (the export of 29 December 2026): the kept record was made again; ERCOT's latest complete month in it
+        # is 2026-11 (2026-09 in the record of 16 November). California's is still 2026-09 in the new record
+        self.assertTrue(qs["b4"].endswith("at the load-weighted real-time price of the ERCOT hub average in the latest complete month, 2026-11."))
         for q in (qs["b3"], qs["b4"]):
             self.assertNotIn(chr(0x2014), q)
 

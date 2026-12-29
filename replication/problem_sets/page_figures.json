@@ -1,5 +1,5 @@
 {
- "now": "2026-11-16T22:51:27Z",
+ "now": "2026-12-29T11:30:26Z",
  "sets": {
   "know-your-grid": {
    "title": "Know your grid: ERCOT and CAISO side by side",
@@ -14,107 +14,107 @@
    "questions": [
     {
      "id": "ax",
-     "q": "On 2026-11-14 (UTC), what was the highest hour of demand in ERCOT and in CAISO, and ERCOT's peak was how many times CAISO's?",
+     "q": "On 2026-12-26 (UTC), what was the highest hour of demand in ERCOT and in SPP, and ERCOT's peak was how many times SPP's?",
      "tables": [
       "eia930_all_demand"
      ],
      "day": null,
-     "answer": "2026-11-14: ERCOT 53,695 MW, CAISO 26,746 MW; ERCOT's peak was 2.01 times CAISO's.",
-     "line": "53,695 MW / 26,746 MW = 2.01 times",
+     "answer": "2026-12-26: ERCOT 53,418 MW, SPP 34,321 MW; ERCOT's peak was 1.56 times SPP's.",
+     "line": "53,418 MW / 34,321 MW = 1.56 times",
      "steps": [
-      "Open eia930_all_demand and keep the rows of variable demand_mw for eia930:ERCO and eia930:CISO from 2026-11-14T00:00:00Z to 2026-11-15T00:00:00Z: 24 hours each.",
-      "Take the largest of each grid's 24 values: ERCOT 53,695 MW, CAISO 26,746 MW.",
-      "Divide the first by the second: 53,695 MW / 26,746 MW = 2.01 times."
+      "Open eia930_all_demand and keep the rows of variable demand_mw for eia930:ERCO and eia930:SWPP from 2026-12-26T00:00:00Z to 2026-12-27T00:00:00Z: 24 hours each.",
+      "Take the largest of each grid's 24 values: ERCOT 53,418 MW, SPP 34,321 MW.",
+      "Divide the first by the second: 53,418 MW / 34,321 MW = 1.56 times."
      ],
-     "words": "On 2026-11-14 (UTC), what was the highest hour of demand in ERCOT and in CAISO, and ERCOT's peak was how many times CAISO's? | 2026-11-14: ERCOT  | , CAISO  | ; ERCOT's peak was  |  CAISO's. |  /  |  =  | Open eia930_all_demand and keep the rows of variable demand_mw for eia930:ERCO and eia930:CISO from 2026-11-14T00:00:00Z to 2026-11-15T00:00:00Z: 24 hours each. | Take the largest of each grid's 24 values: ERCOT  | , CAISO  | . | Divide the first by the second:  |  /  |  =  | .",
+     "words": "On 2026-12-26 (UTC), what was the highest hour of demand in ERCOT and in SPP, and ERCOT's peak was how many times SPP's? | 2026-12-26: ERCOT  | , SPP  | ; ERCOT's peak was  |  SPP's. |  /  |  =  | Open eia930_all_demand and keep the rows of variable demand_mw for eia930:ERCO and eia930:SWPP from 2026-12-26T00:00:00Z to 2026-12-27T00:00:00Z: 24 hours each. | Take the largest of each grid's 24 values: ERCOT  | , SPP  | . | Divide the first by the second:  |  /  |  =  | .",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "series_max|eia930_all_demand|demand_mw|2026-11-14T00:00:00Z|2026-11-15T00:00:00Z|eia930:ERCO",
-       "v": 53695,
+       "k": "series_max|eia930_all_demand|demand_mw|2026-12-26T00:00:00Z|2026-12-27T00:00:00Z|eia930:ERCO",
+       "v": 53418,
        "u": "MW",
-       "shown": "53,695"
+       "shown": "53,418"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "series_max|eia930_all_demand|demand_mw|2026-11-14T00:00:00Z|2026-11-15T00:00:00Z|eia930:CISO",
-       "v": 26746,
+       "k": "series_max|eia930_all_demand|demand_mw|2026-12-26T00:00:00Z|2026-12-27T00:00:00Z|eia930:SWPP",
+       "v": 34321,
        "u": "MW",
-       "shown": "26,746"
+       "shown": "34,321"
       },
       {
        "where": "answer",
        "i": 5,
-       "k": "calc|ratio|series_max~eia930_all_demand~demand_mw~2026-11-14T00:00:00Z~2026-11-15T00:00:00Z~eia930:ERCO|series_max~eia930_all_demand~demand_mw~2026-11-14T00:00:00Z~2026-11-15T00:00:00Z~eia930:CISO",
-       "v": 2.0075899199880354,
+       "k": "calc|ratio|series_max~eia930_all_demand~demand_mw~2026-12-26T00:00:00Z~2026-12-27T00:00:00Z~eia930:ERCO|series_max~eia930_all_demand~demand_mw~2026-12-26T00:00:00Z~2026-12-27T00:00:00Z~eia930:SWPP",
+       "v": 1.5564231811427407,
        "u": "times",
-       "shown": "2.01"
+       "shown": "1.56"
       },
       {
        "where": "line",
        "i": 0,
-       "k": "series_max|eia930_all_demand|demand_mw|2026-11-14T00:00:00Z|2026-11-15T00:00:00Z|eia930:ERCO",
-       "v": 53695,
+       "k": "series_max|eia930_all_demand|demand_mw|2026-12-26T00:00:00Z|2026-12-27T00:00:00Z|eia930:ERCO",
+       "v": 53418,
        "u": "MW",
-       "shown": "53,695"
+       "shown": "53,418"
       },
       {
        "where": "line",
        "i": 2,
-       "k": "series_max|eia930_all_demand|demand_mw|2026-11-14T00:00:00Z|2026-11-15T00:00:00Z|eia930:CISO",
-       "v": 26746,
+       "k": "series_max|eia930_all_demand|demand_mw|2026-12-26T00:00:00Z|2026-12-27T00:00:00Z|eia930:SWPP",
+       "v": 34321,
        "u": "MW",
-       "shown": "26,746"
+       "shown": "34,321"
       },
       {
        "where": "line",
        "i": 4,
-       "k": "calc|ratio|series_max~eia930_all_demand~demand_mw~2026-11-14T00:00:00Z~2026-11-15T00:00:00Z~eia930:ERCO|series_max~eia930_all_demand~demand_mw~2026-11-14T00:00:00Z~2026-11-15T00:00:00Z~eia930:CISO",
-       "v": 2.0075899199880354,
+       "k": "calc|ratio|series_max~eia930_all_demand~demand_mw~2026-12-26T00:00:00Z~2026-12-27T00:00:00Z~eia930:ERCO|series_max~eia930_all_demand~demand_mw~2026-12-26T00:00:00Z~2026-12-27T00:00:00Z~eia930:SWPP",
+       "v": 1.5564231811427407,
        "u": "times",
-       "shown": "2.01"
+       "shown": "1.56"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "series_max|eia930_all_demand|demand_mw|2026-11-14T00:00:00Z|2026-11-15T00:00:00Z|eia930:ERCO",
-       "v": 53695,
+       "k": "series_max|eia930_all_demand|demand_mw|2026-12-26T00:00:00Z|2026-12-27T00:00:00Z|eia930:ERCO",
+       "v": 53418,
        "u": "MW",
-       "shown": "53,695"
+       "shown": "53,418"
       },
       {
        "where": "step2",
        "i": 3,
-       "k": "series_max|eia930_all_demand|demand_mw|2026-11-14T00:00:00Z|2026-11-15T00:00:00Z|eia930:CISO",
-       "v": 26746,
+       "k": "series_max|eia930_all_demand|demand_mw|2026-12-26T00:00:00Z|2026-12-27T00:00:00Z|eia930:SWPP",
+       "v": 34321,
        "u": "MW",
-       "shown": "26,746"
+       "shown": "34,321"
       },
       {
        "where": "step3",
        "i": 1,
-       "k": "series_max|eia930_all_demand|demand_mw|2026-11-14T00:00:00Z|2026-11-15T00:00:00Z|eia930:ERCO",
-       "v": 53695,
+       "k": "series_max|eia930_all_demand|demand_mw|2026-12-26T00:00:00Z|2026-12-27T00:00:00Z|eia930:ERCO",
+       "v": 53418,
        "u": "MW",
-       "shown": "53,695"
+       "shown": "53,418"
       },
       {
        "where": "step3",
        "i": 3,
-       "k": "series_max|eia930_all_demand|demand_mw|2026-11-14T00:00:00Z|2026-11-15T00:00:00Z|eia930:CISO",
-       "v": 26746,
+       "k": "series_max|eia930_all_demand|demand_mw|2026-12-26T00:00:00Z|2026-12-27T00:00:00Z|eia930:SWPP",
+       "v": 34321,
        "u": "MW",
-       "shown": "26,746"
+       "shown": "34,321"
       },
       {
        "where": "step3",
        "i": 5,
-       "k": "calc|ratio|series_max~eia930_all_demand~demand_mw~2026-11-14T00:00:00Z~2026-11-15T00:00:00Z~eia930:ERCO|series_max~eia930_all_demand~demand_mw~2026-11-14T00:00:00Z~2026-11-15T00:00:00Z~eia930:CISO",
-       "v": 2.0075899199880354,
+       "k": "calc|ratio|series_max~eia930_all_demand~demand_mw~2026-12-26T00:00:00Z~2026-12-27T00:00:00Z~eia930:ERCO|series_max~eia930_all_demand~demand_mw~2026-12-26T00:00:00Z~2026-12-27T00:00:00Z~eia930:SWPP",
+       "v": 1.5564231811427407,
        "u": "times",
-       "shown": "2.01"
+       "shown": "1.56"
       }
      ]
     },
@@ -125,541 +125,541 @@
       "carbon_intensity_daily"
      ],
      "day": null,
-     "answer": "2026-11-12: ERCOT 368.48 kg CO2/MWh, CAISO 179.35 kg CO2/MWh; ERCOT's is higher by 189.13 kg CO2/MWh.",
-     "line": "368.48 kg CO2/MWh - 179.35 kg CO2/MWh = 189.13 kg CO2/MWh",
+     "answer": "2026-12-26: ERCOT 198.11 kg CO2/MWh, CAISO 123.84 kg CO2/MWh; ERCOT's is higher by 74.27 kg CO2/MWh.",
+     "line": "198.11 kg CO2/MWh - 123.84 kg CO2/MWh = 74.27 kg CO2/MWh",
      "steps": [
       "Read intensity_generation for each grid: the day's CO2 from generation over its net generation.",
-      "Subtract: 368.48 kg CO2/MWh - 179.35 kg CO2/MWh = 189.13 kg CO2/MWh."
+      "Subtract: 198.11 kg CO2/MWh - 123.84 kg CO2/MWh = 74.27 kg CO2/MWh."
      ],
-     "words": "On the latest day both are held, what was the carbon intensity of generation in ERCOT and in CAISO, and how much higher was ERCOT's? | 2026-11-12: ERCOT  | , CAISO  | ; ERCOT's is higher by  | . |  -  |  =  | Read intensity_generation for each grid: the day's CO2 from generation over its net generation. | Subtract:  |  -  |  =  | .",
+     "words": "On the latest day both are held, what was the carbon intensity of generation in ERCOT and in CAISO, and how much higher was ERCOT's? | 2026-12-26: ERCOT  | , CAISO  | ; ERCOT's is higher by  | . |  -  |  =  | Read intensity_generation for each grid: the day's CO2 from generation over its net generation. | Subtract:  |  -  |  =  | .",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "series|carbon_intensity_daily|eia930:ERCO|intensity_generation|2026-11-12T00:00:00+00:00",
-       "v": 368.4813,
+       "k": "series|carbon_intensity_daily|eia930:ERCO|intensity_generation|2026-12-26T00:00:00+00:00",
+       "v": 198.1062,
        "u": "kg CO2/MWh",
-       "shown": "368.48"
+       "shown": "198.11"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "series|carbon_intensity_daily|eia930:CISO|intensity_generation|2026-11-12T00:00:00+00:00",
-       "v": 179.3481,
+       "k": "series|carbon_intensity_daily|eia930:CISO|intensity_generation|2026-12-26T00:00:00+00:00",
+       "v": 123.8391,
        "u": "kg CO2/MWh",
-       "shown": "179.35"
+       "shown": "123.84"
       },
       {
        "where": "answer",
        "i": 5,
-       "k": "calc|diff|series~carbon_intensity_daily~eia930:ERCO~intensity_generation~2026-11-12T00:00:00+00:00|series~carbon_intensity_daily~eia930:CISO~intensity_generation~2026-11-12T00:00:00+00:00",
-       "v": 189.1332,
+       "k": "calc|diff|series~carbon_intensity_daily~eia930:ERCO~intensity_generation~2026-12-26T00:00:00+00:00|series~carbon_intensity_daily~eia930:CISO~intensity_generation~2026-12-26T00:00:00+00:00",
+       "v": 74.2671,
        "u": "kg CO2/MWh",
-       "shown": "189.13"
+       "shown": "74.27"
       },
       {
        "where": "line",
        "i": 0,
-       "k": "series|carbon_intensity_daily|eia930:ERCO|intensity_generation|2026-11-12T00:00:00+00:00",
-       "v": 368.4813,
+       "k": "series|carbon_intensity_daily|eia930:ERCO|intensity_generation|2026-12-26T00:00:00+00:00",
+       "v": 198.1062,
        "u": "kg CO2/MWh",
-       "shown": "368.48"
+       "shown": "198.11"
       },
       {
        "where": "line",
        "i": 2,
-       "k": "series|carbon_intensity_daily|eia930:CISO|intensity_generation|2026-11-12T00:00:00+00:00",
-       "v": 179.3481,
+       "k": "series|carbon_intensity_daily|eia930:CISO|intensity_generation|2026-12-26T00:00:00+00:00",
+       "v": 123.8391,
        "u": "kg CO2/MWh",
-       "shown": "179.35"
+       "shown": "123.84"
       },
       {
        "where": "line",
        "i": 4,
-       "k": "calc|diff|series~carbon_intensity_daily~eia930:ERCO~intensity_generation~2026-11-12T00:00:00+00:00|series~carbon_intensity_daily~eia930:CISO~intensity_generation~2026-11-12T00:00:00+00:00",
-       "v": 189.1332,
+       "k": "calc|diff|series~carbon_intensity_daily~eia930:ERCO~intensity_generation~2026-12-26T00:00:00+00:00|series~carbon_intensity_daily~eia930:CISO~intensity_generation~2026-12-26T00:00:00+00:00",
+       "v": 74.2671,
        "u": "kg CO2/MWh",
-       "shown": "189.13"
+       "shown": "74.27"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "series|carbon_intensity_daily|eia930:ERCO|intensity_generation|2026-11-12T00:00:00+00:00",
-       "v": 368.4813,
+       "k": "series|carbon_intensity_daily|eia930:ERCO|intensity_generation|2026-12-26T00:00:00+00:00",
+       "v": 198.1062,
        "u": "kg CO2/MWh",
-       "shown": "368.48"
+       "shown": "198.11"
       },
       {
        "where": "step2",
        "i": 3,
-       "k": "series|carbon_intensity_daily|eia930:CISO|intensity_generation|2026-11-12T00:00:00+00:00",
-       "v": 179.3481,
+       "k": "series|carbon_intensity_daily|eia930:CISO|intensity_generation|2026-12-26T00:00:00+00:00",
+       "v": 123.8391,
        "u": "kg CO2/MWh",
-       "shown": "179.35"
+       "shown": "123.84"
       },
       {
        "where": "step2",
        "i": 5,
-       "k": "calc|diff|series~carbon_intensity_daily~eia930:ERCO~intensity_generation~2026-11-12T00:00:00+00:00|series~carbon_intensity_daily~eia930:CISO~intensity_generation~2026-11-12T00:00:00+00:00",
-       "v": 189.1332,
+       "k": "calc|diff|series~carbon_intensity_daily~eia930:ERCO~intensity_generation~2026-12-26T00:00:00+00:00|series~carbon_intensity_daily~eia930:CISO~intensity_generation~2026-12-26T00:00:00+00:00",
+       "v": 74.2671,
        "u": "kg CO2/MWh",
-       "shown": "189.13"
+       "shown": "74.27"
       }
      ]
     },
     {
      "id": "a3",
-     "q": "On the latest day both are held, how many MWh did batteries discharge in ERCOT and in CAISO? CAISO's discharge was how many times ERCOT's?",
+     "q": "Over the thirty latest days both are held (2026-11-25 to 2026-12-24), how many MWh did batteries discharge in ERCOT and in CAISO? CAISO's discharge was how many times ERCOT's?",
      "tables": [
       "storage_daily_cycle"
      ],
      "day": null,
-     "answer": "2026-11-14: ERCOT 3,755 MWh, CAISO 43,912.75 MWh; CAISO's was 11.69 times ERCOT's.",
-     "line": "43,912.75 MWh / 3,755 MWh = 11.69 times",
+     "answer": "2026-11-25 to 2026-12-24: ERCOT 777,762 MWh, CAISO 1,385,395.58 MWh; CAISO's was 1.78 times ERCOT's.",
+     "line": "1,385,395.58 MWh / 777,762 MWh = 1.78 times",
      "steps": [
-      "Read mwh_discharged for 2026-11-14 (each grid's local day): ERCOT (eia930:ERCO, EIA-930) 3,755 MWh, CAISO (caiso:ISO, CAISO's own data) 43,912.75 MWh.",
-      "Divide: 43,912.75 MWh / 3,755 MWh = 11.69 times."
+      "Add mwh_discharged over the thirty days from 2026-11-25 to 2026-12-24 (each grid's local days): ERCOT (eia930:ERCO, EIA-930) 777,762 MWh, CAISO (caiso:ISO, CAISO's own data) 1,385,395.58 MWh.",
+      "Divide: 1,385,395.58 MWh / 777,762 MWh = 1.78 times."
      ],
-     "words": "On the latest day both are held, how many MWh did batteries discharge in ERCOT and in CAISO? CAISO's discharge was how many times ERCOT's? | 2026-11-14: ERCOT  | , CAISO  | ; CAISO's was  |  ERCOT's. |  /  |  =  | Read mwh_discharged for 2026-11-14 (each grid's local day): ERCOT (eia930:ERCO, EIA-930)  | , CAISO (caiso:ISO, CAISO's own data)  | . | Divide:  |  /  |  =  | .",
+     "words": "Over the thirty latest days both are held (2026-11-25 to 2026-12-24), how many MWh did batteries discharge in ERCOT and in CAISO? CAISO's discharge was how many times ERCOT's? | 2026-11-25 to 2026-12-24: ERCOT  | , CAISO  | ; CAISO's was  |  ERCOT's. |  /  |  =  | Add mwh_discharged over the thirty days from 2026-11-25 to 2026-12-24 (each grid's local days): ERCOT (eia930:ERCO, EIA-930)  | , CAISO (caiso:ISO, CAISO's own data)  | . | Divide:  |  /  |  =  | .",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_discharged|2026-11-14T00:00:00+00:00",
-       "v": 3755,
+       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|eia930:ERCO",
+       "v": 777762,
        "u": "MWh",
-       "shown": "3,755"
+       "shown": "777,762"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "series|storage_daily_cycle|caiso:ISO|mwh_discharged|2026-11-14T00:00:00+00:00",
-       "v": 43912.75,
+       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|caiso:ISO",
+       "v": 1385395.5839999996,
        "u": "MWh",
-       "shown": "43,912.75"
+       "shown": "1,385,395.58"
       },
       {
        "where": "answer",
        "i": 5,
-       "k": "calc|ratio|series~storage_daily_cycle~caiso:ISO~mwh_discharged~2026-11-14T00:00:00+00:00|series~storage_daily_cycle~eia930:ERCO~mwh_discharged~2026-11-14T00:00:00+00:00",
-       "v": 11.694474034620505,
+       "k": "calc|ratio|series_sum~storage_daily_cycle~mwh_discharged~2026-11-25T00:00:00Z~2026-12-25T00:00:00Z~caiso:ISO|series_sum~storage_daily_cycle~mwh_discharged~2026-11-25T00:00:00Z~2026-12-25T00:00:00Z~eia930:ERCO",
+       "v": 1.7812590278259925,
        "u": "times",
-       "shown": "11.69"
+       "shown": "1.78"
       },
       {
        "where": "line",
        "i": 0,
-       "k": "series|storage_daily_cycle|caiso:ISO|mwh_discharged|2026-11-14T00:00:00+00:00",
-       "v": 43912.75,
+       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|caiso:ISO",
+       "v": 1385395.5839999996,
        "u": "MWh",
-       "shown": "43,912.75"
+       "shown": "1,385,395.58"
       },
       {
        "where": "line",
        "i": 2,
-       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_discharged|2026-11-14T00:00:00+00:00",
-       "v": 3755,
+       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|eia930:ERCO",
+       "v": 777762,
        "u": "MWh",
-       "shown": "3,755"
+       "shown": "777,762"
       },
       {
        "where": "line",
        "i": 4,
-       "k": "calc|ratio|series~storage_daily_cycle~caiso:ISO~mwh_discharged~2026-11-14T00:00:00+00:00|series~storage_daily_cycle~eia930:ERCO~mwh_discharged~2026-11-14T00:00:00+00:00",
-       "v": 11.694474034620505,
+       "k": "calc|ratio|series_sum~storage_daily_cycle~mwh_discharged~2026-11-25T00:00:00Z~2026-12-25T00:00:00Z~caiso:ISO|series_sum~storage_daily_cycle~mwh_discharged~2026-11-25T00:00:00Z~2026-12-25T00:00:00Z~eia930:ERCO",
+       "v": 1.7812590278259925,
        "u": "times",
-       "shown": "11.69"
+       "shown": "1.78"
       },
       {
        "where": "step1",
        "i": 1,
-       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_discharged|2026-11-14T00:00:00+00:00",
-       "v": 3755,
+       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|eia930:ERCO",
+       "v": 777762,
        "u": "MWh",
-       "shown": "3,755"
+       "shown": "777,762"
       },
       {
        "where": "step1",
        "i": 3,
-       "k": "series|storage_daily_cycle|caiso:ISO|mwh_discharged|2026-11-14T00:00:00+00:00",
-       "v": 43912.75,
+       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|caiso:ISO",
+       "v": 1385395.5839999996,
        "u": "MWh",
-       "shown": "43,912.75"
+       "shown": "1,385,395.58"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "series|storage_daily_cycle|caiso:ISO|mwh_discharged|2026-11-14T00:00:00+00:00",
-       "v": 43912.75,
+       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|caiso:ISO",
+       "v": 1385395.5839999996,
        "u": "MWh",
-       "shown": "43,912.75"
+       "shown": "1,385,395.58"
       },
       {
        "where": "step2",
        "i": 3,
-       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_discharged|2026-11-14T00:00:00+00:00",
-       "v": 3755,
+       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|eia930:ERCO",
+       "v": 777762,
        "u": "MWh",
-       "shown": "3,755"
+       "shown": "777,762"
       },
       {
        "where": "step2",
        "i": 5,
-       "k": "calc|ratio|series~storage_daily_cycle~caiso:ISO~mwh_discharged~2026-11-14T00:00:00+00:00|series~storage_daily_cycle~eia930:ERCO~mwh_discharged~2026-11-14T00:00:00+00:00",
-       "v": 11.694474034620505,
+       "k": "calc|ratio|series_sum~storage_daily_cycle~mwh_discharged~2026-11-25T00:00:00Z~2026-12-25T00:00:00Z~caiso:ISO|series_sum~storage_daily_cycle~mwh_discharged~2026-11-25T00:00:00Z~2026-12-25T00:00:00Z~eia930:ERCO",
+       "v": 1.7812590278259925,
        "u": "times",
-       "shown": "11.69"
+       "shown": "1.78"
       }
      ]
     },
     {
      "id": "a1",
-     "q": "On 2026-11-15 (UTC), the latest day both grids' demand and generation are held in full, what was the highest hour of demand in ERCOT and in CAISO? ERCOT's peak was how many times CAISO's?",
+     "q": "On 2026-12-27 (UTC), the latest day both grids' demand and generation are held in full, what was the highest hour of demand in ERCOT and in SPP? ERCOT's peak was how many times SPP's?",
      "tables": [
       "eia930_all_demand"
      ],
      "day": {
-      "d": "2026-11-15",
-      "k": "fullday|know-your-grid|2026-11-15",
+      "d": "2026-12-27",
+      "k": "fullday|know-your-grid|2026-12-27",
       "note": "the newest UTC day both eia930_all_demand and eia930_all_generation hold in full (24 hours, both grids)"
      },
-     "answer": "2026-11-15: ERCOT 54,008 MW, CAISO 25,964 MW; ERCOT's peak was 2.08 times CAISO's.",
-     "line": "54,008 MW / 25,964 MW = 2.08 times",
+     "answer": "2026-12-27: ERCOT 53,542 MW, SPP 35,054 MW; ERCOT's peak was 1.53 times SPP's.",
+     "line": "53,542 MW / 35,054 MW = 1.53 times",
      "steps": [
-      "Take the 24 hourly demand values of 2026-11-15 (UTC) for each grid (entity eia930:ERCO and eia930:CISO, variable demand_mw).",
-      "The highest ERCOT hour is 54,008 MW; the highest CAISO hour is 25,964 MW.",
-      "Divide: 54,008 MW / 25,964 MW = 2.08 times."
+      "Take the 24 hourly demand values of 2026-12-27 (UTC) for each grid (entity eia930:ERCO and eia930:SWPP, variable demand_mw). Both operators run on Central time, so the UTC day cuts both grids at the same local hour.",
+      "The highest ERCOT hour is 53,542 MW; the highest SPP hour is 35,054 MW.",
+      "Divide: 53,542 MW / 35,054 MW = 1.53 times."
      ],
-     "words": "On 2026-11-15 (UTC), the latest day both grids' demand and generation are held in full, what was the highest hour of demand in ERCOT and in CAISO? ERCOT's peak was how many times CAISO's? | 2026-11-15: ERCOT  | , CAISO  | ; ERCOT's peak was  |  CAISO's. |  /  |  =  | Take the 24 hourly demand values of 2026-11-15 (UTC) for each grid (entity eia930:ERCO and eia930:CISO, variable demand_mw). | The highest ERCOT hour is  | ; the highest CAISO hour is  | . | Divide:  |  /  |  =  | .",
+     "words": "On 2026-12-27 (UTC), the latest day both grids' demand and generation are held in full, what was the highest hour of demand in ERCOT and in SPP? ERCOT's peak was how many times SPP's? | 2026-12-27: ERCOT  | , SPP  | ; ERCOT's peak was  |  SPP's. |  /  |  =  | Take the 24 hourly demand values of 2026-12-27 (UTC) for each grid (entity eia930:ERCO and eia930:SWPP, variable demand_mw). Both operators run on Central time, so the UTC day cuts both grids at the same local hour. | The highest ERCOT hour is  | ; the highest SPP hour is  | . | Divide:  |  /  |  =  | .",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "series_max|eia930_all_demand|demand_mw|2026-11-15T00:00:00Z|2026-11-16T00:00:00Z|eia930:ERCO",
-       "v": 54008,
+       "k": "series_max|eia930_all_demand|demand_mw|2026-12-27T00:00:00Z|2026-12-28T00:00:00Z|eia930:ERCO",
+       "v": 53542,
        "u": "MW",
-       "shown": "54,008"
+       "shown": "53,542"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "series_max|eia930_all_demand|demand_mw|2026-11-15T00:00:00Z|2026-11-16T00:00:00Z|eia930:CISO",
-       "v": 25964,
+       "k": "series_max|eia930_all_demand|demand_mw|2026-12-27T00:00:00Z|2026-12-28T00:00:00Z|eia930:SWPP",
+       "v": 35054,
        "u": "MW",
-       "shown": "25,964"
+       "shown": "35,054"
       },
       {
        "where": "answer",
        "i": 5,
-       "k": "calc|ratio|series_max~eia930_all_demand~demand_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:ERCO|series_max~eia930_all_demand~demand_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:CISO",
-       "v": 2.080110922816207,
+       "k": "calc|ratio|series_max~eia930_all_demand~demand_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:ERCO|series_max~eia930_all_demand~demand_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:SWPP",
+       "v": 1.5274148456666856,
        "u": "times",
-       "shown": "2.08"
+       "shown": "1.53"
       },
       {
        "where": "line",
        "i": 0,
-       "k": "series_max|eia930_all_demand|demand_mw|2026-11-15T00:00:00Z|2026-11-16T00:00:00Z|eia930:ERCO",
-       "v": 54008,
+       "k": "series_max|eia930_all_demand|demand_mw|2026-12-27T00:00:00Z|2026-12-28T00:00:00Z|eia930:ERCO",
+       "v": 53542,
        "u": "MW",
-       "shown": "54,008"
+       "shown": "53,542"
       },
       {
        "where": "line",
        "i": 2,
-       "k": "series_max|eia930_all_demand|demand_mw|2026-11-15T00:00:00Z|2026-11-16T00:00:00Z|eia930:CISO",
-       "v": 25964,
+       "k": "series_max|eia930_all_demand|demand_mw|2026-12-27T00:00:00Z|2026-12-28T00:00:00Z|eia930:SWPP",
+       "v": 35054,
        "u": "MW",
-       "shown": "25,964"
+       "shown": "35,054"
       },
       {
        "where": "line",
        "i": 4,
-       "k": "calc|ratio|series_max~eia930_all_demand~demand_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:ERCO|series_max~eia930_all_demand~demand_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:CISO",
-       "v": 2.080110922816207,
+       "k": "calc|ratio|series_max~eia930_all_demand~demand_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:ERCO|series_max~eia930_all_demand~demand_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:SWPP",
+       "v": 1.5274148456666856,
        "u": "times",
-       "shown": "2.08"
+       "shown": "1.53"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "series_max|eia930_all_demand|demand_mw|2026-11-15T00:00:00Z|2026-11-16T00:00:00Z|eia930:ERCO",
-       "v": 54008,
+       "k": "series_max|eia930_all_demand|demand_mw|2026-12-27T00:00:00Z|2026-12-28T00:00:00Z|eia930:ERCO",
+       "v": 53542,
        "u": "MW",
-       "shown": "54,008"
+       "shown": "53,542"
       },
       {
        "where": "step2",
        "i": 3,
-       "k": "series_max|eia930_all_demand|demand_mw|2026-11-15T00:00:00Z|2026-11-16T00:00:00Z|eia930:CISO",
-       "v": 25964,
+       "k": "series_max|eia930_all_demand|demand_mw|2026-12-27T00:00:00Z|2026-12-28T00:00:00Z|eia930:SWPP",
+       "v": 35054,
        "u": "MW",
-       "shown": "25,964"
+       "shown": "35,054"
       },
       {
        "where": "step3",
        "i": 1,
-       "k": "series_max|eia930_all_demand|demand_mw|2026-11-15T00:00:00Z|2026-11-16T00:00:00Z|eia930:ERCO",
-       "v": 54008,
+       "k": "series_max|eia930_all_demand|demand_mw|2026-12-27T00:00:00Z|2026-12-28T00:00:00Z|eia930:ERCO",
+       "v": 53542,
        "u": "MW",
-       "shown": "54,008"
+       "shown": "53,542"
       },
       {
        "where": "step3",
        "i": 3,
-       "k": "series_max|eia930_all_demand|demand_mw|2026-11-15T00:00:00Z|2026-11-16T00:00:00Z|eia930:CISO",
-       "v": 25964,
+       "k": "series_max|eia930_all_demand|demand_mw|2026-12-27T00:00:00Z|2026-12-28T00:00:00Z|eia930:SWPP",
+       "v": 35054,
        "u": "MW",
-       "shown": "25,964"
+       "shown": "35,054"
       },
       {
        "where": "step3",
        "i": 5,
-       "k": "calc|ratio|series_max~eia930_all_demand~demand_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:ERCO|series_max~eia930_all_demand~demand_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:CISO",
-       "v": 2.080110922816207,
+       "k": "calc|ratio|series_max~eia930_all_demand~demand_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:ERCO|series_max~eia930_all_demand~demand_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:SWPP",
+       "v": 1.5274148456666856,
        "u": "times",
-       "shown": "2.08"
+       "shown": "1.53"
       },
       {
        "where": "day",
        "i": 0,
-       "k": "fullday|know-your-grid|2026-11-15",
+       "k": "fullday|know-your-grid|2026-12-27",
        "v": null,
        "u": "",
-       "shown": "2026-11-15"
+       "shown": "2026-12-27"
       }
      ]
     },
     {
      "id": "a2",
-     "q": "On the same day, 2026-11-15 (UTC), what share of each grid's net generation came from natural gas?",
+     "q": "On the same day, 2026-12-27 (UTC), what share of ERCOT's and of SPP's net generation came from natural gas?",
      "tables": [
       "eia930_all_generation"
      ],
      "day": {
-      "d": "2026-11-15",
-      "k": "fullday|know-your-grid|2026-11-15",
+      "d": "2026-12-27",
+      "k": "fullday|know-your-grid|2026-12-27",
       "note": "the newest UTC day both eia930_all_demand and eia930_all_generation hold in full (24 hours, both grids)"
      },
-     "answer": "2026-11-15: ERCOT 47.74 %, CAISO 34.72 %.",
-     "line": "ERCOT 555,509 MWh / 1,163,690 MWh x 100 = 47.74 %; CAISO 135,523 MWh / 390,314 MWh x 100 = 34.72 %",
+     "answer": "2026-12-27: ERCOT 32.58 %, SPP 26.47 %.",
+     "line": "ERCOT 393,208 MWh / 1,206,850 MWh x 100 = 32.58 %; SPP 211,981 MWh / 800,829 MWh x 100 = 26.47 %",
      "steps": [
-      "Add the 24 hourly values of net_generation_natural_gas_mw and of net_generation_mw for 2026-11-15 (UTC).",
-      "ERCOT: 555,509 MWh from gas of 1,163,690 MWh in all: 47.74 %.",
-      "CAISO: 135,523 MWh from gas of 390,314 MWh in all: 34.72 %."
+      "Add the 24 hourly values of net_generation_natural_gas_mw and of net_generation_mw for 2026-12-27 (UTC).",
+      "ERCOT: 393,208 MWh from gas of 1,206,850 MWh in all: 32.58 %.",
+      "SPP: 211,981 MWh from gas of 800,829 MWh in all: 26.47 %."
      ],
-     "words": "On the same day, 2026-11-15 (UTC), what share of each grid's net generation came from natural gas? | 2026-11-15: ERCOT  | , CAISO  | . | ERCOT  |  /  |  x 100 =  | ; CAISO  |  /  |  x 100 =  | Add the 24 hourly values of net_generation_natural_gas_mw and of net_generation_mw for 2026-11-15 (UTC). | ERCOT:  |  from gas of  |  in all:  | . | CAISO:  |  from gas of  |  in all:  | .",
+     "words": "On the same day, 2026-12-27 (UTC), what share of ERCOT's and of SPP's net generation came from natural gas? | 2026-12-27: ERCOT  | , SPP  | . | ERCOT  |  /  |  x 100 =  | ; SPP  |  /  |  x 100 =  | Add the 24 hourly values of net_generation_natural_gas_mw and of net_generation_mw for 2026-12-27 (UTC). | ERCOT:  |  from gas of  |  in all:  | . | SPP:  |  from gas of  |  in all:  | .",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "calc|pct|series_sum~eia930_all_generation~net_generation_natural_gas_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:ERCO|series_sum~eia930_all_generation~net_generation_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:ERCO",
-       "v": 47.73685431687133,
+       "k": "calc|pct|series_sum~eia930_all_generation~net_generation_natural_gas_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:ERCO|series_sum~eia930_all_generation~net_generation_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:ERCO",
+       "v": 32.58134813771388,
        "u": "%",
-       "shown": "47.74"
+       "shown": "32.58"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "calc|pct|series_sum~eia930_all_generation~net_generation_natural_gas_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:CISO|series_sum~eia930_all_generation~net_generation_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:CISO",
-       "v": 34.72153189483339,
+       "k": "calc|pct|series_sum~eia930_all_generation~net_generation_natural_gas_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:SWPP|series_sum~eia930_all_generation~net_generation_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:SWPP",
+       "v": 26.470195260161656,
        "u": "%",
-       "shown": "34.72"
+       "shown": "26.47"
       },
       {
        "where": "line",
        "i": 1,
-       "k": "series_sum|eia930_all_generation|net_generation_natural_gas_mw|2026-11-15T00:00:00Z|2026-11-16T00:00:00Z|eia930:ERCO",
-       "v": 555509,
+       "k": "series_sum|eia930_all_generation|net_generation_natural_gas_mw|2026-12-27T00:00:00Z|2026-12-28T00:00:00Z|eia930:ERCO",
+       "v": 393208,
        "u": "MWh",
-       "shown": "555,509"
+       "shown": "393,208"
       },
       {
        "where": "line",
        "i": 3,
-       "k": "series_sum|eia930_all_generation|net_generation_mw|2026-11-15T00:00:00Z|2026-11-16T00:00:00Z|eia930:ERCO",
-       "v": 1163690,
+       "k": "series_sum|eia930_all_generation|net_generation_mw|2026-12-27T00:00:00Z|2026-12-28T00:00:00Z|eia930:ERCO",
+       "v": 1206850,
        "u": "MWh",
-       "shown": "1,163,690"
+       "shown": "1,206,850"
       },
       {
        "where": "line",
        "i": 5,
-       "k": "calc|pct|series_sum~eia930_all_generation~net_generation_natural_gas_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:ERCO|series_sum~eia930_all_generation~net_generation_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:ERCO",
-       "v": 47.73685431687133,
+       "k": "calc|pct|series_sum~eia930_all_generation~net_generation_natural_gas_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:ERCO|series_sum~eia930_all_generation~net_generation_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:ERCO",
+       "v": 32.58134813771388,
        "u": "%",
-       "shown": "47.74"
+       "shown": "32.58"
       },
       {
        "where": "line",
        "i": 7,
-       "k": "series_sum|eia930_all_generation|net_generation_natural_gas_mw|2026-11-15T00:00:00Z|2026-11-16T00:00:00Z|eia930:CISO",
-       "v": 135523,
+       "k": "series_sum|eia930_all_generation|net_generation_natural_gas_mw|2026-12-27T00:00:00Z|2026-12-28T00:00:00Z|eia930:SWPP",
+       "v": 211981,
        "u": "MWh",
-       "shown": "135,523"
+       "shown": "211,981"
       },
       {
        "where": "line",
        "i": 9,
-       "k": "series_sum|eia930_all_generation|net_generation_mw|2026-11-15T00:00:00Z|2026-11-16T00:00:00Z|eia930:CISO",
-       "v": 390314,
+       "k": "series_sum|eia930_all_generation|net_generation_mw|2026-12-27T00:00:00Z|2026-12-28T00:00:00Z|eia930:SWPP",
+       "v": 800829,
        "u": "MWh",
-       "shown": "390,314"
+       "shown": "800,829"
       },
       {
        "where": "line",
        "i": 11,
-       "k": "calc|pct|series_sum~eia930_all_generation~net_generation_natural_gas_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:CISO|series_sum~eia930_all_generation~net_generation_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:CISO",
-       "v": 34.72153189483339,
+       "k": "calc|pct|series_sum~eia930_all_generation~net_generation_natural_gas_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:SWPP|series_sum~eia930_all_generation~net_generation_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:SWPP",
+       "v": 26.470195260161656,
        "u": "%",
-       "shown": "34.72"
+       "shown": "26.47"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "series_sum|eia930_all_generation|net_generation_natural_gas_mw|2026-11-15T00:00:00Z|2026-11-16T00:00:00Z|eia930:ERCO",
-       "v": 555509,
+       "k": "series_sum|eia930_all_generation|net_generation_natural_gas_mw|2026-12-27T00:00:00Z|2026-12-28T00:00:00Z|eia930:ERCO",
+       "v": 393208,
        "u": "MWh",
-       "shown": "555,509"
+       "shown": "393,208"
       },
       {
        "where": "step2",
        "i": 3,
-       "k": "series_sum|eia930_all_generation|net_generation_mw|2026-11-15T00:00:00Z|2026-11-16T00:00:00Z|eia930:ERCO",
-       "v": 1163690,
+       "k": "series_sum|eia930_all_generation|net_generation_mw|2026-12-27T00:00:00Z|2026-12-28T00:00:00Z|eia930:ERCO",
+       "v": 1206850,
        "u": "MWh",
-       "shown": "1,163,690"
+       "shown": "1,206,850"
       },
       {
        "where": "step2",
        "i": 5,
-       "k": "calc|pct|series_sum~eia930_all_generation~net_generation_natural_gas_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:ERCO|series_sum~eia930_all_generation~net_generation_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:ERCO",
-       "v": 47.73685431687133,
+       "k": "calc|pct|series_sum~eia930_all_generation~net_generation_natural_gas_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:ERCO|series_sum~eia930_all_generation~net_generation_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:ERCO",
+       "v": 32.58134813771388,
        "u": "%",
-       "shown": "47.74"
+       "shown": "32.58"
       },
       {
        "where": "step3",
        "i": 1,
-       "k": "series_sum|eia930_all_generation|net_generation_natural_gas_mw|2026-11-15T00:00:00Z|2026-11-16T00:00:00Z|eia930:CISO",
-       "v": 135523,
+       "k": "series_sum|eia930_all_generation|net_generation_natural_gas_mw|2026-12-27T00:00:00Z|2026-12-28T00:00:00Z|eia930:SWPP",
+       "v": 211981,
        "u": "MWh",
-       "shown": "135,523"
+       "shown": "211,981"
       },
       {
        "where": "step3",
        "i": 3,
-       "k": "series_sum|eia930_all_generation|net_generation_mw|2026-11-15T00:00:00Z|2026-11-16T00:00:00Z|eia930:CISO",
-       "v": 390314,
+       "k": "series_sum|eia930_all_generation|net_generation_mw|2026-12-27T00:00:00Z|2026-12-28T00:00:00Z|eia930:SWPP",
+       "v": 800829,
        "u": "MWh",
-       "shown": "390,314"
+       "shown": "800,829"
       },
       {
        "where": "step3",
        "i": 5,
-       "k": "calc|pct|series_sum~eia930_all_generation~net_generation_natural_gas_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:CISO|series_sum~eia930_all_generation~net_generation_mw~2026-11-15T00:00:00Z~2026-11-16T00:00:00Z~eia930:CISO",
-       "v": 34.72153189483339,
+       "k": "calc|pct|series_sum~eia930_all_generation~net_generation_natural_gas_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:SWPP|series_sum~eia930_all_generation~net_generation_mw~2026-12-27T00:00:00Z~2026-12-28T00:00:00Z~eia930:SWPP",
+       "v": 26.470195260161656,
        "u": "%",
-       "shown": "34.72"
+       "shown": "26.47"
       },
       {
        "where": "day",
        "i": 0,
-       "k": "fullday|know-your-grid|2026-11-15",
+       "k": "fullday|know-your-grid|2026-12-27",
        "v": null,
        "u": "",
-       "shown": "2026-11-15"
+       "shown": "2026-12-27"
       }
      ]
     },
     {
      "id": "a5",
-     "q": "What share of ERCOT's demand on 2026-11-14 (Central time) did its batteries' discharge equal?",
+     "q": "What share of ERCOT's demand over the thirty latest days in a row that are held whole (2026-11-25 to 2026-12-24, Central time) did its batteries' discharge equal?",
      "tables": [
       "storage_daily_cycle",
       "eia930_all_demand"
      ],
      "day": null,
-     "answer": "0.33 % of the day's demand.",
-     "line": "3,755 MWh / 1,139,244 MWh x 100 = 0.33 %",
+     "answer": "2.06 % of those days' demand.",
+     "line": "777,762 MWh / 37,703,685 MWh x 100 = 2.06 %",
      "steps": [
-      "ERCOT's batteries discharged 3,755 MWh on that local day.",
-      "Add ERCOT's hourly demand_mw from 2026-11-14T06:00:00Z to 2026-11-15T06:00:00Z (the Central-time day in UTC): 1,139,244 MWh.",
-      "Divide: 3,755 MWh / 1,139,244 MWh x 100 = 0.33 %."
+      "Add ERCOT's daily mwh_discharged from 2026-11-25 to 2026-12-24: 777,762 MWh.",
+      "Add ERCOT's hourly demand_mw from 2026-11-25T06:00:00Z to 2026-12-25T06:00:00Z (those Central-time days in UTC): 37,703,685 MWh.",
+      "Divide: 777,762 MWh / 37,703,685 MWh x 100 = 2.06 %."
      ],
-     "words": "What share of ERCOT's demand on 2026-11-14 (Central time) did its batteries' discharge equal? |  of the day's demand. |  /  |  x 100 =  | ERCOT's batteries discharged  |  on that local day. | Add ERCOT's hourly demand_mw from 2026-11-14T06:00:00Z to 2026-11-15T06:00:00Z (the Central-time day in UTC):  | . | Divide:  |  /  |  x 100 =  | .",
+     "words": "What share of ERCOT's demand over the thirty latest days in a row that are held whole (2026-11-25 to 2026-12-24, Central time) did its batteries' discharge equal? |  of those days' demand. |  /  |  x 100 =  | Add ERCOT's daily mwh_discharged from 2026-11-25 to 2026-12-24:  | . | Add ERCOT's hourly demand_mw from 2026-11-25T06:00:00Z to 2026-12-25T06:00:00Z (those Central-time days in UTC):  | . | Divide:  |  /  |  x 100 =  | .",
      "figures": [
       {
        "where": "answer",
        "i": 0,
-       "k": "calc|pct|series~storage_daily_cycle~eia930:ERCO~mwh_discharged~2026-11-14T00:00:00+00:00|series_sum~eia930_all_demand~demand_mw~2026-11-14T06:00:00Z~2026-11-15T06:00:00Z~eia930:ERCO",
-       "v": 0.32960454476828493,
+       "k": "calc|pct|series_sum~storage_daily_cycle~mwh_discharged~2026-11-25T00:00:00Z~2026-12-25T00:00:00Z~eia930:ERCO|series_sum~eia930_all_demand~demand_mw~2026-11-25T06:00:00Z~2026-12-25T06:00:00Z~eia930:ERCO",
+       "v": 2.0628275459016807,
        "u": "%",
-       "shown": "0.33"
+       "shown": "2.06"
       },
       {
        "where": "line",
        "i": 0,
-       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_discharged|2026-11-14T00:00:00+00:00",
-       "v": 3755,
+       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|eia930:ERCO",
+       "v": 777762,
        "u": "MWh",
-       "shown": "3,755"
+       "shown": "777,762"
       },
       {
        "where": "line",
        "i": 2,
-       "k": "series_sum|eia930_all_demand|demand_mw|2026-11-14T06:00:00Z|2026-11-15T06:00:00Z|eia930:ERCO",
-       "v": 1139244,
+       "k": "series_sum|eia930_all_demand|demand_mw|2026-11-25T06:00:00Z|2026-12-25T06:00:00Z|eia930:ERCO",
+       "v": 37703685,
        "u": "MWh",
-       "shown": "1,139,244"
+       "shown": "37,703,685"
       },
       {
        "where": "line",
        "i": 4,
-       "k": "calc|pct|series~storage_daily_cycle~eia930:ERCO~mwh_discharged~2026-11-14T00:00:00+00:00|series_sum~eia930_all_demand~demand_mw~2026-11-14T06:00:00Z~2026-11-15T06:00:00Z~eia930:ERCO",
-       "v": 0.32960454476828493,
+       "k": "calc|pct|series_sum~storage_daily_cycle~mwh_discharged~2026-11-25T00:00:00Z~2026-12-25T00:00:00Z~eia930:ERCO|series_sum~eia930_all_demand~demand_mw~2026-11-25T06:00:00Z~2026-12-25T06:00:00Z~eia930:ERCO",
+       "v": 2.0628275459016807,
        "u": "%",
-       "shown": "0.33"
+       "shown": "2.06"
       },
       {
        "where": "step1",
        "i": 1,
-       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_discharged|2026-11-14T00:00:00+00:00",
-       "v": 3755,
+       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|eia930:ERCO",
+       "v": 777762,
        "u": "MWh",
-       "shown": "3,755"
+       "shown": "777,762"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "series_sum|eia930_all_demand|demand_mw|2026-11-14T06:00:00Z|2026-11-15T06:00:00Z|eia930:ERCO",
-       "v": 1139244,
+       "k": "series_sum|eia930_all_demand|demand_mw|2026-11-25T06:00:00Z|2026-12-25T06:00:00Z|eia930:ERCO",
+       "v": 37703685,
        "u": "MWh",
-       "shown": "1,139,244"
+       "shown": "37,703,685"
       },
       {
        "where": "step3",
        "i": 1,
-       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_discharged|2026-11-14T00:00:00+00:00",
-       "v": 3755,
+       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|eia930:ERCO",
+       "v": 777762,
        "u": "MWh",
-       "shown": "3,755"
+       "shown": "777,762"
       },
       {
        "where": "step3",
        "i": 3,
-       "k": "series_sum|eia930_all_demand|demand_mw|2026-11-14T06:00:00Z|2026-11-15T06:00:00Z|eia930:ERCO",
-       "v": 1139244,
+       "k": "series_sum|eia930_all_demand|demand_mw|2026-11-25T06:00:00Z|2026-12-25T06:00:00Z|eia930:ERCO",
+       "v": 37703685,
        "u": "MWh",
-       "shown": "1,139,244"
+       "shown": "37,703,685"
       },
       {
        "where": "step3",
        "i": 5,
-       "k": "calc|pct|series~storage_daily_cycle~eia930:ERCO~mwh_discharged~2026-11-14T00:00:00+00:00|series_sum~eia930_all_demand~demand_mw~2026-11-14T06:00:00Z~2026-11-15T06:00:00Z~eia930:ERCO",
-       "v": 0.32960454476828493,
+       "k": "calc|pct|series_sum~storage_daily_cycle~mwh_discharged~2026-11-25T00:00:00Z~2026-12-25T00:00:00Z~eia930:ERCO|series_sum~eia930_all_demand~demand_mw~2026-11-25T06:00:00Z~2026-12-25T06:00:00Z~eia930:ERCO",
+       "v": 2.0628275459016807,
        "u": "%",
-       "shown": "0.33"
+       "shown": "2.06"
       }
      ]
     }
@@ -692,107 +692,107 @@
    "questions": [
     {
      "id": "bx",
-     "q": "For ERCOT's hub average in 2026-08, what were the load-weighted and the simple average real-time prices, and what is the shape premium?",
+     "q": "For ERCOT's hub average in 2026-10, what were the load-weighted and the simple average real-time prices, and what is the shape premium?",
      "tables": [
       "cost_of_power_monthly"
      ],
      "day": null,
-     "answer": "2026-08: load-weighted 36.70 USD/MWh, simple 35.45 USD/MWh, shape premium 1.24 USD/MWh.",
-     "line": "36.70 USD/MWh - 35.45 USD/MWh = 1.24 USD/MWh",
+     "answer": "2026-10: load-weighted 38.07 USD/MWh, simple 37.02 USD/MWh, shape premium 1.05 USD/MWh.",
+     "line": "38.07 USD/MWh - 37.02 USD/MWh = 1.05 USD/MWh",
      "steps": [
-      "Open cost_of_power_monthly and keep the rows of entity ercot:HB_HUBAVG for 2026-08; check that rt_hours equals hours_in_month (every hour held).",
-      "Read rt_load_weighted, 36.70 USD/MWh, and rt_simple_mean, 35.45 USD/MWh.",
-      "Subtract: 36.70 USD/MWh - 35.45 USD/MWh = 1.24 USD/MWh."
+      "Open cost_of_power_monthly and keep the rows of entity ercot:HB_HUBAVG for 2026-10; check that rt_load_hours equals hours_in_month (every hour held).",
+      "Read rt_load_weighted, 38.07 USD/MWh, and rt_simple_mean, 37.02 USD/MWh.",
+      "Subtract: 38.07 USD/MWh - 37.02 USD/MWh = 1.05 USD/MWh."
      ],
-     "words": "For ERCOT's hub average in 2026-08, what were the load-weighted and the simple average real-time prices, and what is the shape premium? | 2026-08: load-weighted  | , simple  | , shape premium  | . |  -  |  =  | Open cost_of_power_monthly and keep the rows of entity ercot:HB_HUBAVG for 2026-08; check that rt_hours equals hours_in_month (every hour held). | Read rt_load_weighted,  | , and rt_simple_mean,  | . | Subtract:  |  -  |  =  | .",
+     "words": "For ERCOT's hub average in 2026-10, what were the load-weighted and the simple average real-time prices, and what is the shape premium? | 2026-10: load-weighted  | , simple  | , shape premium  | . |  -  |  =  | Open cost_of_power_monthly and keep the rows of entity ercot:HB_HUBAVG for 2026-10; check that rt_load_hours equals hours_in_month (every hour held). | Read rt_load_weighted,  | , and rt_simple_mean,  | . | Subtract:  |  -  |  =  | .",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-08-01T00:00:00+00:00",
-       "v": 36.6951,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-10-01T00:00:00+00:00",
+       "v": 38.0691,
        "u": "USD/MWh",
-       "shown": "36.70"
+       "shown": "38.07"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_simple_mean|2026-08-01T00:00:00+00:00",
-       "v": 35.4505,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_simple_mean|2026-10-01T00:00:00+00:00",
+       "v": 37.0204,
        "u": "USD/MWh",
-       "shown": "35.45"
+       "shown": "37.02"
       },
       {
        "where": "answer",
        "i": 5,
-       "k": "calc|diff|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_load_weighted~2026-08-01T00:00:00+00:00|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_simple_mean~2026-08-01T00:00:00+00:00",
-       "v": 1.2445999999999984,
+       "k": "calc|diff|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_load_weighted~2026-10-01T00:00:00+00:00|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_simple_mean~2026-10-01T00:00:00+00:00",
+       "v": 1.0486999999999966,
        "u": "USD/MWh",
-       "shown": "1.24"
+       "shown": "1.05"
       },
       {
        "where": "line",
        "i": 0,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-08-01T00:00:00+00:00",
-       "v": 36.6951,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-10-01T00:00:00+00:00",
+       "v": 38.0691,
        "u": "USD/MWh",
-       "shown": "36.70"
+       "shown": "38.07"
       },
       {
        "where": "line",
        "i": 2,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_simple_mean|2026-08-01T00:00:00+00:00",
-       "v": 35.4505,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_simple_mean|2026-10-01T00:00:00+00:00",
+       "v": 37.0204,
        "u": "USD/MWh",
-       "shown": "35.45"
+       "shown": "37.02"
       },
       {
        "where": "line",
        "i": 4,
-       "k": "calc|diff|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_load_weighted~2026-08-01T00:00:00+00:00|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_simple_mean~2026-08-01T00:00:00+00:00",
-       "v": 1.2445999999999984,
+       "k": "calc|diff|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_load_weighted~2026-10-01T00:00:00+00:00|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_simple_mean~2026-10-01T00:00:00+00:00",
+       "v": 1.0486999999999966,
        "u": "USD/MWh",
-       "shown": "1.24"
+       "shown": "1.05"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-08-01T00:00:00+00:00",
-       "v": 36.6951,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-10-01T00:00:00+00:00",
+       "v": 38.0691,
        "u": "USD/MWh",
-       "shown": "36.70"
+       "shown": "38.07"
       },
       {
        "where": "step2",
        "i": 3,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_simple_mean|2026-08-01T00:00:00+00:00",
-       "v": 35.4505,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_simple_mean|2026-10-01T00:00:00+00:00",
+       "v": 37.0204,
        "u": "USD/MWh",
-       "shown": "35.45"
+       "shown": "37.02"
       },
       {
        "where": "step3",
        "i": 1,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-08-01T00:00:00+00:00",
-       "v": 36.6951,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-10-01T00:00:00+00:00",
+       "v": 38.0691,
        "u": "USD/MWh",
-       "shown": "36.70"
+       "shown": "38.07"
       },
       {
        "where": "step3",
        "i": 3,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_simple_mean|2026-08-01T00:00:00+00:00",
-       "v": 35.4505,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_simple_mean|2026-10-01T00:00:00+00:00",
+       "v": 37.0204,
        "u": "USD/MWh",
-       "shown": "35.45"
+       "shown": "37.02"
       },
       {
        "where": "step3",
        "i": 5,
-       "k": "calc|diff|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_load_weighted~2026-08-01T00:00:00+00:00|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_simple_mean~2026-08-01T00:00:00+00:00",
-       "v": 1.2445999999999984,
+       "k": "calc|diff|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_load_weighted~2026-10-01T00:00:00+00:00|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_simple_mean~2026-10-01T00:00:00+00:00",
+       "v": 1.0486999999999966,
        "u": "USD/MWh",
-       "shown": "1.24"
+       "shown": "1.05"
       }
      ]
     },
@@ -803,86 +803,86 @@
       "cost_of_power_monthly"
      ],
      "day": null,
-     "answer": "2026-09: load-weighted 39.50 USD/MWh, simple 38.39 USD/MWh, shape premium 1.12 USD/MWh.",
-     "line": "39.50 USD/MWh - 38.39 USD/MWh = 1.12 USD/MWh",
+     "answer": "2026-11: load-weighted 32.34 USD/MWh, simple 32.20 USD/MWh, shape premium 0.14 USD/MWh.",
+     "line": "32.34 USD/MWh - 32.20 USD/MWh = 0.14 USD/MWh",
      "steps": [
-      "Load-weighted: each hour's price times ERCOT's demand that hour, over the month's demand: 39.50 USD/MWh.",
-      "Simple: the plain mean of the same hours: 38.39 USD/MWh.",
-      "Shape premium = load-weighted - simple = 1.12 USD/MWh."
+      "Load-weighted: each hour's price times ERCOT's demand that hour, over the month's demand: 32.34 USD/MWh.",
+      "Simple: the plain mean of the same hours: 32.20 USD/MWh.",
+      "Shape premium = load-weighted - simple = 0.14 USD/MWh."
      ],
-     "words": "For ERCOT's hub average in its latest complete month, what were the load-weighted and the simple average real-time prices, and what is the shape premium? | 2026-09: load-weighted  | , simple  | , shape premium  | . |  -  |  =  | Load-weighted: each hour's price times ERCOT's demand that hour, over the month's demand:  | . | Simple: the plain mean of the same hours:  | . | Shape premium = load-weighted - simple =  | .",
+     "words": "For ERCOT's hub average in its latest complete month, what were the load-weighted and the simple average real-time prices, and what is the shape premium? | 2026-11: load-weighted  | , simple  | , shape premium  | . |  -  |  =  | Load-weighted: each hour's price times ERCOT's demand that hour, over the month's demand:  | . | Simple: the plain mean of the same hours:  | . | Shape premium = load-weighted - simple =  | .",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-09-01T00:00:00+00:00",
-       "v": 39.5037,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-11-01T00:00:00+00:00",
+       "v": 32.3439,
        "u": "USD/MWh",
-       "shown": "39.50"
+       "shown": "32.34"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_simple_mean|2026-09-01T00:00:00+00:00",
-       "v": 38.3874,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_simple_mean|2026-11-01T00:00:00+00:00",
+       "v": 32.2042,
        "u": "USD/MWh",
-       "shown": "38.39"
+       "shown": "32.20"
       },
       {
        "where": "answer",
        "i": 5,
-       "k": "calc|diff|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_load_weighted~2026-09-01T00:00:00+00:00|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_simple_mean~2026-09-01T00:00:00+00:00",
-       "v": 1.1163000000000025,
+       "k": "calc|diff|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_load_weighted~2026-11-01T00:00:00+00:00|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_simple_mean~2026-11-01T00:00:00+00:00",
+       "v": 0.13969999999999771,
        "u": "USD/MWh",
-       "shown": "1.12"
+       "shown": "0.14"
       },
       {
        "where": "line",
        "i": 0,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-09-01T00:00:00+00:00",
-       "v": 39.5037,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-11-01T00:00:00+00:00",
+       "v": 32.3439,
        "u": "USD/MWh",
-       "shown": "39.50"
+       "shown": "32.34"
       },
       {
        "where": "line",
        "i": 2,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_simple_mean|2026-09-01T00:00:00+00:00",
-       "v": 38.3874,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_simple_mean|2026-11-01T00:00:00+00:00",
+       "v": 32.2042,
        "u": "USD/MWh",
-       "shown": "38.39"
+       "shown": "32.20"
       },
       {
        "where": "line",
        "i": 4,
-       "k": "calc|diff|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_load_weighted~2026-09-01T00:00:00+00:00|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_simple_mean~2026-09-01T00:00:00+00:00",
-       "v": 1.1163000000000025,
+       "k": "calc|diff|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_load_weighted~2026-11-01T00:00:00+00:00|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_simple_mean~2026-11-01T00:00:00+00:00",
+       "v": 0.13969999999999771,
        "u": "USD/MWh",
-       "shown": "1.12"
+       "shown": "0.14"
       },
       {
        "where": "step1",
        "i": 1,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-09-01T00:00:00+00:00",
-       "v": 39.5037,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-11-01T00:00:00+00:00",
+       "v": 32.3439,
        "u": "USD/MWh",
-       "shown": "39.50"
+       "shown": "32.34"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_simple_mean|2026-09-01T00:00:00+00:00",
-       "v": 38.3874,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_simple_mean|2026-11-01T00:00:00+00:00",
+       "v": 32.2042,
        "u": "USD/MWh",
-       "shown": "38.39"
+       "shown": "32.20"
       },
       {
        "where": "step3",
        "i": 1,
-       "k": "calc|diff|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_load_weighted~2026-09-01T00:00:00+00:00|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_simple_mean~2026-09-01T00:00:00+00:00",
-       "v": 1.1163000000000025,
+       "k": "calc|diff|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_load_weighted~2026-11-01T00:00:00+00:00|series~cost_of_power_monthly~ercot:HB_HUBAVG~rt_simple_mean~2026-11-01T00:00:00+00:00",
+       "v": 0.13969999999999771,
        "u": "USD/MWh",
-       "shown": "1.12"
+       "shown": "0.14"
       }
      ]
     },
@@ -1018,27 +1018,27 @@
     },
     {
      "id": "b4",
-     "q": "On the default Oncor (Texas) bill of /learn/bill (600 kWh; taxes and local fees are not on it), how many dollars are wholesale energy, and what share of the bill is that? Value the kWh on the meter, with no losses added, at the load-weighted real-time price of the ERCOT hub average in the latest complete month, 2026-09.",
+     "q": "On the default Oncor (Texas) bill of /learn/bill (600 kWh; taxes and local fees are not on it), how many dollars are wholesale energy, and what share of the bill is that? Value the kWh on the meter, with no losses added, at the load-weighted real-time price of the ERCOT hub average in the latest complete month, 2026-11.",
      "tables": [
       "cost_of_power_monthly"
      ],
      "day": null,
-     "answer": "23.70 USD of 95.27 USD: 24.88 %.",
-     "line": "600 kWh x 39.50 USD/MWh / 1,000 = 23.70 USD; 23.70 USD / 95.27 USD x 100 = 24.88 %",
+     "answer": "19.41 USD of 95.27 USD: 20.37 %.",
+     "line": "600 kWh x 32.34 USD/MWh / 1,000 = 19.41 USD; 19.41 USD / 95.27 USD x 100 = 20.37 %",
      "steps": [
       "The bill: 95.27 USD (the tariff lines on /learn/bill).",
-      "Wholesale: 600 kWh x 39.50 USD/MWh / 1,000 (2026-09) = 23.70 USD.",
-      "Share: 23.70 USD / 95.27 USD x 100 = 24.88 %."
+      "Wholesale: 600 kWh x 32.34 USD/MWh / 1,000 (2026-11) = 19.41 USD.",
+      "Share: 19.41 USD / 95.27 USD x 100 = 20.37 %."
      ],
-     "words": "On the default Oncor (Texas) bill of /learn/bill (600 kWh; taxes and local fees are not on it), how many dollars are wholesale energy, and what share of the bill is that? Value the kWh on the meter, with no losses added, at the load-weighted real-time price of the ERCOT hub average in the latest complete month, 2026-09. |  of  | :  | . | 600 kWh x  |  / 1,000 =  | ;  |  /  |  x 100 =  | The bill:  |  (the tariff lines on /learn/bill). | Wholesale: 600 kWh x  |  / 1,000 (2026-09) =  | . | Share:  |  /  |  x 100 =  | .",
+     "words": "On the default Oncor (Texas) bill of /learn/bill (600 kWh; taxes and local fees are not on it), how many dollars are wholesale energy, and what share of the bill is that? Value the kWh on the meter, with no losses added, at the load-weighted real-time price of the ERCOT hub average in the latest complete month, 2026-11. |  of  | :  | . | 600 kWh x  |  / 1,000 =  | ;  |  /  |  x 100 =  | The bill:  |  (the tariff lines on /learn/bill). | Wholesale: 600 kWh x  |  / 1,000 (2026-11) =  | . | Share:  |  /  |  x 100 =  | .",
      "figures": [
       {
        "where": "answer",
        "i": 0,
-       "k": "bill|TX|wholesale|2026-09-01T00:00:00+00:00",
-       "v": 23.70222,
+       "k": "bill|TX|wholesale|2026-11-01T00:00:00+00:00",
+       "v": 19.40634,
        "u": "USD",
-       "shown": "23.70"
+       "shown": "19.41"
       },
       {
        "where": "answer",
@@ -1051,34 +1051,34 @@
       {
        "where": "answer",
        "i": 4,
-       "k": "bill|TX|share|2026-09-01T00:00:00+00:00",
-       "v": 24.87816090988862,
+       "k": "bill|TX|share|2026-11-01T00:00:00+00:00",
+       "v": 20.369148931703776,
        "u": "%",
-       "shown": "24.88"
+       "shown": "20.37"
       },
       {
        "where": "line",
        "i": 1,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-09-01T00:00:00+00:00",
-       "v": 39.5037,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-11-01T00:00:00+00:00",
+       "v": 32.3439,
        "u": "USD/MWh",
-       "shown": "39.50"
+       "shown": "32.34"
       },
       {
        "where": "line",
        "i": 3,
-       "k": "bill|TX|wholesale|2026-09-01T00:00:00+00:00",
-       "v": 23.70222,
+       "k": "bill|TX|wholesale|2026-11-01T00:00:00+00:00",
+       "v": 19.40634,
        "u": "USD",
-       "shown": "23.70"
+       "shown": "19.41"
       },
       {
        "where": "line",
        "i": 5,
-       "k": "bill|TX|wholesale|2026-09-01T00:00:00+00:00",
-       "v": 23.70222,
+       "k": "bill|TX|wholesale|2026-11-01T00:00:00+00:00",
+       "v": 19.40634,
        "u": "USD",
-       "shown": "23.70"
+       "shown": "19.41"
       },
       {
        "where": "line",
@@ -1091,10 +1091,10 @@
       {
        "where": "line",
        "i": 9,
-       "k": "bill|TX|share|2026-09-01T00:00:00+00:00",
-       "v": 24.87816090988862,
+       "k": "bill|TX|share|2026-11-01T00:00:00+00:00",
+       "v": 20.369148931703776,
        "u": "%",
-       "shown": "24.88"
+       "shown": "20.37"
       },
       {
        "where": "step1",
@@ -1107,26 +1107,26 @@
       {
        "where": "step2",
        "i": 1,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-09-01T00:00:00+00:00",
-       "v": 39.5037,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_load_weighted|2026-11-01T00:00:00+00:00",
+       "v": 32.3439,
        "u": "USD/MWh",
-       "shown": "39.50"
+       "shown": "32.34"
       },
       {
        "where": "step2",
        "i": 3,
-       "k": "bill|TX|wholesale|2026-09-01T00:00:00+00:00",
-       "v": 23.70222,
+       "k": "bill|TX|wholesale|2026-11-01T00:00:00+00:00",
+       "v": 19.40634,
        "u": "USD",
-       "shown": "23.70"
+       "shown": "19.41"
       },
       {
        "where": "step3",
        "i": 1,
-       "k": "bill|TX|wholesale|2026-09-01T00:00:00+00:00",
-       "v": 23.70222,
+       "k": "bill|TX|wholesale|2026-11-01T00:00:00+00:00",
+       "v": 19.40634,
        "u": "USD",
-       "shown": "23.70"
+       "shown": "19.41"
       },
       {
        "where": "step3",
@@ -1139,10 +1139,10 @@
       {
        "where": "step3",
        "i": 5,
-       "k": "bill|TX|share|2026-09-01T00:00:00+00:00",
-       "v": 24.87816090988862,
+       "k": "bill|TX|share|2026-11-01T00:00:00+00:00",
+       "v": 20.369148931703776,
        "u": "%",
-       "shown": "24.88"
+       "shown": "20.37"
       }
      ]
     },
@@ -1154,203 +1154,213 @@
       "cost_of_power_monthly"
      ],
      "day": null,
-     "answer": "2026-09: cheapest 09:00, 22.53 USD/MWh; dearest 20:00, 73.13 USD/MWh; spread 50.60 USD/MWh.",
-     "line": "73.13 USD/MWh - 22.53 USD/MWh = 50.60 USD/MWh",
+     "answer": "2026-11: cheapest 09:00, 19.31 USD/MWh; dearest 17:00, 52.97 USD/MWh; spread 33.66 USD/MWh.",
+     "line": "52.97 USD/MWh - 19.31 USD/MWh = 33.66 USD/MWh",
      "steps": [
-      "The latest month every hour of which is held (cost_of_power_monthly: rt_hours equals hours_in_month): 2026-09. Read the 24 values rt_mean_h00 to rt_mean_h23 for that month (Central time).",
-      "The lowest is 22.53 USD/MWh, at 09:00; the highest 73.13 USD/MWh, at 20:00.",
-      "Spread = 73.13 USD/MWh - 22.53 USD/MWh = 50.60 USD/MWh."
+      "The latest month every hour of which is held (cost_of_power_monthly: rt_load_hours equals hours_in_month): 2026-11. Read the 24 values rt_mean_h00 to rt_mean_h23 for that month (Central time).",
+      "The lowest is 19.31 USD/MWh, at 09:00; the highest 52.97 USD/MWh, at 17:00.",
+      "Spread = 52.97 USD/MWh - 19.31 USD/MWh = 33.66 USD/MWh."
      ],
-     "words": "In the latest complete month of ERCOT's hour-of-day profile, which hour was cheapest and which dearest on average, and how far apart were they? | 2026-09: cheapest 09:00,  | ; dearest 20:00,  | ; spread  | . |  -  |  =  | The latest month every hour of which is held (cost_of_power_monthly: rt_hours equals hours_in_month): 2026-09. Read the 24 values rt_mean_h00 to rt_mean_h23 for that month (Central time). | The lowest is  | , at 09:00; the highest  | , at 20:00. | Spread =  |  -  |  =  | .",
+     "words": "In the latest complete month of ERCOT's hour-of-day profile, which hour was cheapest and which dearest on average, and how far apart were they? | 2026-11: cheapest 09:00,  | ; dearest 17:00,  | ; spread  | . |  -  |  =  | The latest month every hour of which is held (cost_of_power_monthly: rt_load_hours equals hours_in_month): 2026-11. Read the 24 values rt_mean_h00 to rt_mean_h23 for that month (Central time). | The lowest is  | , at 09:00; the highest  | , at 17:00. | Spread =  |  -  |  =  | .",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h09|2026-09-01T00:00:00+00:00",
-       "v": 22.5327,
+       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h09|2026-11-01T00:00:00+00:00",
+       "v": 19.3147,
        "u": "USD/MWh",
-       "shown": "22.53"
+       "shown": "19.31"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h20|2026-09-01T00:00:00+00:00",
-       "v": 73.128,
+       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h17|2026-11-01T00:00:00+00:00",
+       "v": 52.973,
        "u": "USD/MWh",
-       "shown": "73.13"
+       "shown": "52.97"
       },
       {
        "where": "answer",
        "i": 5,
-       "k": "calc|diff|series~cost_of_power_hourly_profile~ercot:HB_HUBAVG~rt_mean_h20~2026-09-01T00:00:00+00:00|series~cost_of_power_hourly_profile~ercot:HB_HUBAVG~rt_mean_h09~2026-09-01T00:00:00+00:00",
-       "v": 50.5953,
+       "k": "calc|diff|series~cost_of_power_hourly_profile~ercot:HB_HUBAVG~rt_mean_h17~2026-11-01T00:00:00+00:00|series~cost_of_power_hourly_profile~ercot:HB_HUBAVG~rt_mean_h09~2026-11-01T00:00:00+00:00",
+       "v": 33.6583,
        "u": "USD/MWh",
-       "shown": "50.60"
+       "shown": "33.66"
       },
       {
        "where": "line",
        "i": 0,
-       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h20|2026-09-01T00:00:00+00:00",
-       "v": 73.128,
+       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h17|2026-11-01T00:00:00+00:00",
+       "v": 52.973,
        "u": "USD/MWh",
-       "shown": "73.13"
+       "shown": "52.97"
       },
       {
        "where": "line",
        "i": 2,
-       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h09|2026-09-01T00:00:00+00:00",
-       "v": 22.5327,
+       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h09|2026-11-01T00:00:00+00:00",
+       "v": 19.3147,
        "u": "USD/MWh",
-       "shown": "22.53"
+       "shown": "19.31"
       },
       {
        "where": "line",
        "i": 4,
-       "k": "calc|diff|series~cost_of_power_hourly_profile~ercot:HB_HUBAVG~rt_mean_h20~2026-09-01T00:00:00+00:00|series~cost_of_power_hourly_profile~ercot:HB_HUBAVG~rt_mean_h09~2026-09-01T00:00:00+00:00",
-       "v": 50.5953,
+       "k": "calc|diff|series~cost_of_power_hourly_profile~ercot:HB_HUBAVG~rt_mean_h17~2026-11-01T00:00:00+00:00|series~cost_of_power_hourly_profile~ercot:HB_HUBAVG~rt_mean_h09~2026-11-01T00:00:00+00:00",
+       "v": 33.6583,
        "u": "USD/MWh",
-       "shown": "50.60"
+       "shown": "33.66"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h09|2026-09-01T00:00:00+00:00",
-       "v": 22.5327,
+       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h09|2026-11-01T00:00:00+00:00",
+       "v": 19.3147,
        "u": "USD/MWh",
-       "shown": "22.53"
+       "shown": "19.31"
       },
       {
        "where": "step2",
        "i": 3,
-       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h20|2026-09-01T00:00:00+00:00",
-       "v": 73.128,
+       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h17|2026-11-01T00:00:00+00:00",
+       "v": 52.973,
        "u": "USD/MWh",
-       "shown": "73.13"
+       "shown": "52.97"
       },
       {
        "where": "step3",
        "i": 1,
-       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h20|2026-09-01T00:00:00+00:00",
-       "v": 73.128,
+       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h17|2026-11-01T00:00:00+00:00",
+       "v": 52.973,
        "u": "USD/MWh",
-       "shown": "73.13"
+       "shown": "52.97"
       },
       {
        "where": "step3",
        "i": 3,
-       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h09|2026-09-01T00:00:00+00:00",
-       "v": 22.5327,
+       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h09|2026-11-01T00:00:00+00:00",
+       "v": 19.3147,
        "u": "USD/MWh",
-       "shown": "22.53"
+       "shown": "19.31"
       },
       {
        "where": "step3",
        "i": 5,
-       "k": "calc|diff|series~cost_of_power_hourly_profile~ercot:HB_HUBAVG~rt_mean_h20~2026-09-01T00:00:00+00:00|series~cost_of_power_hourly_profile~ercot:HB_HUBAVG~rt_mean_h09~2026-09-01T00:00:00+00:00",
-       "v": 50.5953,
+       "k": "calc|diff|series~cost_of_power_hourly_profile~ercot:HB_HUBAVG~rt_mean_h17~2026-11-01T00:00:00+00:00|series~cost_of_power_hourly_profile~ercot:HB_HUBAVG~rt_mean_h09~2026-11-01T00:00:00+00:00",
+       "v": 33.6583,
        "u": "USD/MWh",
-       "shown": "50.60"
+       "shown": "33.66"
       }
      ]
     },
     {
      "id": "b2",
-     "q": "The table's public rows hold 4 hubs: CAISO NP15, CAISO SP15, ERCOT hub average, SPP North hub. In the latest month all 4 hold at least 95 percent of their hours, which had the largest shape premium, and which the smallest?",
+     "q": "The table's public rows hold 4 hubs outside California: ERCOT hub average, ERCOT Houston load zone, ERCOT North load zone, SPP North hub. In the latest month all 4 hold at least 95 percent of their hours, which had the largest shape premium, and which the smallest?",
      "tables": [
       "cost_of_power_monthly"
      ],
      "day": null,
-     "answer": "2026-09: largest SPP North hub, 2.84 USD/MWh; smallest CAISO SP15, 0.21 USD/MWh.",
-     "line": "max over the 4 hubs = 2.84 USD/MWh (SPP North hub); min = 0.21 USD/MWh (CAISO SP15)",
+     "answer": "2026-11: largest ERCOT Houston load zone, 0.71 USD/MWh; smallest ERCOT North load zone, 0.05 USD/MWh.",
+     "line": "max over the 4 hubs = 0.71 USD/MWh (ERCOT Houston load zone); min = 0.05 USD/MWh (ERCOT North load zone)",
      "steps": [
-      "Find the latest month in which every hub's rt_hours is at least 95 percent of its hours_in_month: 2026-09. Every hub holds every hour.",
-      "Read rt_shape_premium of each hub for that month: CAISO NP15 0.59 USD/MWh; CAISO SP15 0.21 USD/MWh; ERCOT hub average 1.12 USD/MWh; SPP North hub 2.84 USD/MWh.",
+      "Leave out California's hubs (CAISO NP15 and CAISO SP15). EIA's demand for California counts the power batteries draw to charge, most of it in the middle of the day when prices are lowest, so a price weighted by that demand reads low and its premium cannot be set beside the others.",
+      "Find the latest month in which every hub's rt_load_hours is at least 95 percent of its hours_in_month: 2026-11. SPP North hub holds 697 of 721 hours; the other 3 hold every hour.",
+      "Read rt_shape_premium of each hub for that month: ERCOT hub average 0.14 USD/MWh; ERCOT Houston load zone 0.71 USD/MWh; ERCOT North load zone 0.05 USD/MWh; SPP North hub 0.42 USD/MWh.",
       "Rank them."
      ],
-     "words": "The table's public rows hold 4 hubs: CAISO NP15, CAISO SP15, ERCOT hub average, SPP North hub. In the latest month all 4 hold at least 95 percent of their hours, which had the largest shape premium, and which the smallest? | 2026-09: largest SPP North hub,  | ; smallest CAISO SP15,  | . | max over the 4 hubs =  |  (SPP North hub); min =  |  (CAISO SP15) | Find the latest month in which every hub's rt_hours is at least 95 percent of its hours_in_month: 2026-09.  | Every hub holds every hour | . | Read rt_shape_premium of each hub for that month:  | CAISO NP15  | ; CAISO SP15  | ; ERCOT hub average  | ; SPP North hub  | . | Rank them.",
+     "words": "The table's public rows hold 4 hubs outside California: ERCOT hub average, ERCOT Houston load zone, ERCOT North load zone, SPP North hub. In the latest month all 4 hold at least 95 percent of their hours, which had the largest shape premium, and which the smallest? | 2026-11: largest ERCOT Houston load zone,  | ; smallest ERCOT North load zone,  | . | max over the 4 hubs =  |  (ERCOT Houston load zone); min =  |  (ERCOT North load zone) | Leave out California's hubs (CAISO NP15 and CAISO SP15). EIA's demand for California counts the power batteries draw to charge, most of it in the middle of the day when prices are lowest, so a price weighted by that demand reads low and its premium cannot be set beside the others. | Find the latest month in which every hub's rt_load_hours is at least 95 percent of its hours_in_month: 2026-11.  | SPP North hub holds  |  of  | ; the other 3 hold every hour. | Read rt_shape_premium of each hub for that month:  | ERCOT hub average  | ; ERCOT Houston load zone  | ; ERCOT North load zone  | ; SPP North hub  | . | Rank them.",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "series|cost_of_power_monthly|spp:SPPNORTH_HUB|rt_shape_premium|2026-09-01T00:00:00+00:00",
-       "v": 2.8403,
+       "k": "series|cost_of_power_monthly|ercot:LZ_HOUSTON|rt_shape_premium|2026-11-01T00:00:00+00:00",
+       "v": 0.7105,
        "u": "USD/MWh",
-       "shown": "2.84"
+       "shown": "0.71"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "series|cost_of_power_monthly|caiso:TH_SP15_GEN-APND|rt_shape_premium|2026-09-01T00:00:00+00:00",
-       "v": 0.2102,
+       "k": "series|cost_of_power_monthly|ercot:LZ_NORTH|rt_shape_premium|2026-11-01T00:00:00+00:00",
+       "v": 0.0477,
        "u": "USD/MWh",
-       "shown": "0.21"
+       "shown": "0.05"
       },
       {
        "where": "line",
        "i": 1,
-       "k": "series|cost_of_power_monthly|spp:SPPNORTH_HUB|rt_shape_premium|2026-09-01T00:00:00+00:00",
-       "v": 2.8403,
+       "k": "series|cost_of_power_monthly|ercot:LZ_HOUSTON|rt_shape_premium|2026-11-01T00:00:00+00:00",
+       "v": 0.7105,
        "u": "USD/MWh",
-       "shown": "2.84"
+       "shown": "0.71"
       },
       {
        "where": "line",
        "i": 3,
-       "k": "series|cost_of_power_monthly|caiso:TH_SP15_GEN-APND|rt_shape_premium|2026-09-01T00:00:00+00:00",
-       "v": 0.2102,
+       "k": "series|cost_of_power_monthly|ercot:LZ_NORTH|rt_shape_premium|2026-11-01T00:00:00+00:00",
+       "v": 0.0477,
        "u": "USD/MWh",
-       "shown": "0.21"
+       "shown": "0.05"
       },
       {
        "where": "step2",
        "i": 2,
-       "k": "series|cost_of_power_monthly|caiso:TH_NP15_GEN-APND|rt_shape_premium|2026-09-01T00:00:00+00:00",
-       "v": 0.5921,
-       "u": "USD/MWh",
-       "shown": "0.59"
+       "k": "series|cost_of_power_monthly|spp:SPPNORTH_HUB|rt_load_hours|2026-11-01T00:00:00+00:00",
+       "v": 697,
+       "u": "",
+       "shown": "697"
       },
       {
        "where": "step2",
        "i": 4,
-       "k": "series|cost_of_power_monthly|caiso:TH_SP15_GEN-APND|rt_shape_premium|2026-09-01T00:00:00+00:00",
-       "v": 0.2102,
-       "u": "USD/MWh",
-       "shown": "0.21"
+       "k": "series|cost_of_power_monthly|spp:SPPNORTH_HUB|hours_in_month|2026-11-01T00:00:00+00:00",
+       "v": 721,
+       "u": "hours",
+       "shown": "721"
       },
       {
-       "where": "step2",
+       "where": "step3",
+       "i": 2,
+       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_shape_premium|2026-11-01T00:00:00+00:00",
+       "v": 0.1397,
+       "u": "USD/MWh",
+       "shown": "0.14"
+      },
+      {
+       "where": "step3",
+       "i": 4,
+       "k": "series|cost_of_power_monthly|ercot:LZ_HOUSTON|rt_shape_premium|2026-11-01T00:00:00+00:00",
+       "v": 0.7105,
+       "u": "USD/MWh",
+       "shown": "0.71"
+      },
+      {
+       "where": "step3",
        "i": 6,
-       "k": "series|cost_of_power_monthly|ercot:HB_HUBAVG|rt_shape_premium|2026-09-01T00:00:00+00:00",
-       "v": 1.1163,
+       "k": "series|cost_of_power_monthly|ercot:LZ_NORTH|rt_shape_premium|2026-11-01T00:00:00+00:00",
+       "v": 0.0477,
        "u": "USD/MWh",
-       "shown": "1.12"
+       "shown": "0.05"
       },
       {
-       "where": "step2",
+       "where": "step3",
        "i": 8,
-       "k": "series|cost_of_power_monthly|spp:SPPNORTH_HUB|rt_shape_premium|2026-09-01T00:00:00+00:00",
-       "v": 2.8403,
+       "k": "series|cost_of_power_monthly|spp:SPPNORTH_HUB|rt_shape_premium|2026-11-01T00:00:00+00:00",
+       "v": 0.4202,
        "u": "USD/MWh",
-       "shown": "2.84"
+       "shown": "0.42"
       }
      ]
     }
    ],
    "drawn": {
-    "figures": 67,
-    "found": 43,
-    "held": 24,
+    "figures": 69,
+    "found": 69,
+    "held": 0,
     "missing": [],
-    "held_keys": [
-     "b3 bill|CA|wholesale|2026-09-01T00:00:00+00:00",
-     "b3 bill|CA|total",
-     "b3 bill|CA|share|2026-09-01T00:00:00+00:00",
-     "b4 bill|TX|wholesale|2026-09-01T00:00:00+00:00",
-     "b4 bill|TX|total",
-     "b4 bill|TX|share|2026-09-01T00:00:00+00:00"
-    ]
+    "held_keys": []
    },
-   "held": 24,
+   "held": 0,
    "decisions": [
     "live",
     "complete-month",
@@ -1486,9 +1496,10 @@
      "line": "max of demand_max_mw from 2022-12-19 = 135,328 MW, on 2022-12-23; that day's demand_max_pct_vs_baseline = 41.76 %",
      "steps": [
       "Read demand_max_mw (event elliott_2022, eia930:PJM) from 2022-12-19 on and find the highest: 135,328 MW.",
-      "Read demand_max_pct_vs_baseline for that day: 41.76 %."
+      "Read demand_max_pct_vs_baseline for that day: 41.76 %.",
+      "The baseline of 2022-12-23 is the same weekday 364 and 728 days earlier: 2021-12-24 and 2020-12-25."
      ],
-     "words": "Winter Storm Elliott (December 2022): what was PJM's highest hour of demand served in the window, on which day, and how far above the same weekdays of 2021 and 2020 was that day's peak? | 2022-12-23:  | ,  |  above the baseline. | max of demand_max_mw from 2022-12-19 =  | , on 2022-12-23; that day's demand_max_pct_vs_baseline =  | Read demand_max_mw (event elliott_2022, eia930:PJM) from 2022-12-19 on and find the highest:  | . | Read demand_max_pct_vs_baseline for that day:  | .",
+     "words": "Winter Storm Elliott (December 2022): what was PJM's highest hour of demand served in the window, on which day, and how far above the same weekdays of 2021 and 2020 was that day's peak? | 2022-12-23:  | ,  |  above the baseline. | max of demand_max_mw from 2022-12-19 =  | , on 2022-12-23; that day's demand_max_pct_vs_baseline =  | Read demand_max_mw (event elliott_2022, eia930:PJM) from 2022-12-19 on and find the highest:  | . | Read demand_max_pct_vs_baseline for that day:  | . | The baseline of 2022-12-23 is the same weekday 364 and 728 days earlier: 2021-12-24 and 2020-12-25.",
      "figures": [
       {
        "where": "answer",
@@ -1552,9 +1563,10 @@
      "steps": [
       "Read demand_max_pct_vs_baseline (event caiso_heat_2020) for each day and find the highest: 23.50 %.",
       "2020-08-14: 10.74 %.",
-      "Subtract: 12.75 percentage points."
+      "Subtract: 12.75 percentage points.",
+      "The highest hour of 2020-08-14 was 46,024 MW and of 2020-08-18 46,643 MW (demand_max_mw)."
      ],
-     "words": "CAISO, August 2020: on which day was the peak hour furthest above the same weekdays of earlier years, and by how many percentage points did it exceed 2020-08-14, the first day of rotating outages? | 2020-08-18,  | ;  |  above 2020-08-14 ( | ). |  -  |  =  | Read demand_max_pct_vs_baseline (event caiso_heat_2020) for each day and find the highest:  | . | 2020-08-14:  | . | Subtract:  | .",
+     "words": "CAISO, August 2020: on which day was the peak hour furthest above the same weekdays of earlier years, and by how many percentage points did it exceed 2020-08-14, the first day of rotating outages? | 2020-08-18,  | ;  |  above 2020-08-14 ( | ). |  -  |  =  | Read demand_max_pct_vs_baseline (event caiso_heat_2020) for each day and find the highest:  | . | 2020-08-14:  | . | Subtract:  | . | The highest hour of 2020-08-14 was  |  and of 2020-08-18  |  (demand_max_mw).",
      "figures": [
       {
        "where": "answer",
@@ -1627,6 +1639,22 @@
        "v": 12.7517,
        "u": "percentage points",
        "shown": "12.75"
+      },
+      {
+       "where": "step4",
+       "i": 1,
+       "k": "series|event_window_daily|eia930:CISO|demand_max_mw|2020-08-14T00:00:00+00:00|caiso_heat_2020",
+       "v": 46024,
+       "u": "MW",
+       "shown": "46,024"
+      },
+      {
+       "where": "step4",
+       "i": 3,
+       "k": "series|event_window_daily|eia930:CISO|demand_max_mw|2020-08-18T00:00:00+00:00|caiso_heat_2020",
+       "v": 46643,
+       "u": "MW",
+       "shown": "46,643"
       }
      ]
     },
@@ -1798,9 +1826,10 @@
      "steps": [
       "Uri's highest rt_max: 9,051.55 USD/MWh.",
       "The 2023 heat's highest rt_max: 5,075.46 USD/MWh.",
-      "Divide: 1.78 times."
+      "Divide: 1.78 times.",
+      "ERCOT's offer cap was 9,000 USD per MWh in February 2021 (EIA, Today in Energy, 7 May 2021) and has been 5,000 USD per MWh since 1 January 2022 (ERCOT's Independent Market Monitor, 2021 State of the Market Report, page 18). A settlement point price can pass the cap by a little."
      ],
-     "words": "Compare two ERCOT events: Winter Storm Uri's highest 15-minute real-time price was how many times the summer 2023 heat's? |  (Uri) /  |  (2023) =  | . |  /  |  =  | Uri's highest rt_max:  | . | The 2023 heat's highest rt_max:  | . | Divide:  | .",
+     "words": "Compare two ERCOT events: Winter Storm Uri's highest 15-minute real-time price was how many times the summer 2023 heat's? |  (Uri) /  |  (2023) =  | . |  /  |  =  | Uri's highest rt_max:  | . | The 2023 heat's highest rt_max:  | . | Divide:  | . | ERCOT's offer cap was 9,000 USD per MWh in February 2021 (EIA, Today in Energy, 7 May 2021) and has been 5,000 USD per MWh since 1 January 2022 (ERCOT's Independent Market Monitor, 2021 State of the Market Report, page 18). A settlement point price can pass the cap by a little.",
      "figures": [
       {
        "where": "answer",
@@ -1878,21 +1907,13 @@
     }
    ],
    "drawn": {
-    "figures": 50,
-    "found": 27,
-    "held": 23,
+    "figures": 52,
+    "found": 52,
+    "held": 0,
     "missing": [],
-    "held_keys": [
-     "cx series|event_window_daily|eia930:ERCO|demand_max_mw|2021-02-14T00:00:00+00:00|uri_2021",
-     "cx series|event_window_daily|eia930:ERCO|demand_max_mw|2020-02-14T00:00:00+00:00|uri_2021",
-     "c3 series|event_window_daily|eia930:PJM|demand_max_mw|2022-12-23T00:00:00+00:00|elliott_2022",
-     "c3 series|event_window_daily|eia930:PJM|demand_max_pct_vs_baseline|2022-12-23T00:00:00+00:00|elliott_2022",
-     "c2 series|event_window_daily|eia930:CISO|demand_max_pct_vs_baseline|2020-08-18T00:00:00+00:00|caiso_heat_2020",
-     "c2 series|event_window_daily|eia930:CISO|demand_max_pct_vs_baseline|2020-08-14T00:00:00+00:00|caiso_heat_2020",
-     "c4 series|event_window_daily|eia930:ERCO|demand_max_mw|2023-08-10T00:00:00+00:00|ercot_heat_2023"
-    ]
+    "held_keys": []
    },
-   "held": 23,
+   "held": 0,
    "decisions": [
     "live",
     "baseline"
@@ -1911,238 +1932,238 @@
    "questions": [
     {
      "id": "dx",
-     "q": "On 2026-11-14 alone, how much energy did ERCOT's batteries discharge and charge, and what share of the energy in came back out?",
+     "q": "On 2026-12-24 alone, how much energy did ERCOT's batteries discharge and charge, and what share of the energy in came back out?",
      "tables": [
       "storage_daily_cycle"
      ],
      "day": null,
-     "answer": "2026-11-14: discharged 3,755 MWh, charged 24,833 MWh: 15.12 % came back out.",
-     "line": "3,755 MWh / 24,833 MWh x 100 = 15.12 %",
+     "answer": "2026-12-24: discharged 50,589 MWh, charged 36,783 MWh: 137.53 % came back out.",
+     "line": "50,589 MWh / 36,783 MWh x 100 = 137.53 %",
      "steps": [
-      "Open storage_daily_cycle and keep the rows of entity eia930:ERCO for 2026-11-14 (a local day).",
-      "Read mwh_discharged, 3,755 MWh, and mwh_charged, 24,833 MWh.",
-      "Energy out over energy in: 3,755 MWh / 24,833 MWh x 100 = 15.12 %. One day's charge can be discharged the next, so a single day can read above or below the true round trip: the problem on a week below adds seven days."
+      "Open storage_daily_cycle and keep the rows of entity eia930:ERCO for 2026-12-24 (a local day).",
+      "Read mwh_discharged, 50,589 MWh, and mwh_charged, 36,783 MWh.",
+      "Energy out over energy in: 50,589 MWh / 36,783 MWh x 100 = 137.53 %. One day's charge can be discharged the next, so a single day can read above or below the true round trip: the problem on a week below adds seven days."
      ],
-     "words": "On 2026-11-14 alone, how much energy did ERCOT's batteries discharge and charge, and what share of the energy in came back out? | 2026-11-14: discharged  | , charged  | :  |  came back out. |  /  |  x 100 =  | Open storage_daily_cycle and keep the rows of entity eia930:ERCO for 2026-11-14 (a local day). | Read mwh_discharged,  | , and mwh_charged,  | . | Energy out over energy in:  |  /  |  x 100 =  | . One day's charge can be discharged the next, so a single day can read above or below the true round trip: the problem on a week below adds seven days.",
+     "words": "On 2026-12-24 alone, how much energy did ERCOT's batteries discharge and charge, and what share of the energy in came back out? | 2026-12-24: discharged  | , charged  | :  |  came back out. |  /  |  x 100 =  | Open storage_daily_cycle and keep the rows of entity eia930:ERCO for 2026-12-24 (a local day). | Read mwh_discharged,  | , and mwh_charged,  | . | Energy out over energy in:  |  /  |  x 100 =  | . One day's charge can be discharged the next, so a single day can read above or below the true round trip: the problem on a week below adds seven days.",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_discharged|2026-11-14T00:00:00+00:00",
-       "v": 3755,
+       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_discharged|2026-12-24T00:00:00+00:00",
+       "v": 50589,
        "u": "MWh",
-       "shown": "3,755"
+       "shown": "50,589"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_charged|2026-11-14T00:00:00+00:00",
-       "v": 24833,
+       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_charged|2026-12-24T00:00:00+00:00",
+       "v": 36783,
        "u": "MWh",
-       "shown": "24,833"
+       "shown": "36,783"
       },
       {
        "where": "answer",
        "i": 5,
-       "k": "calc|pct|series~storage_daily_cycle~eia930:ERCO~mwh_discharged~2026-11-14T00:00:00+00:00|series~storage_daily_cycle~eia930:ERCO~mwh_charged~2026-11-14T00:00:00+00:00",
-       "v": 15.12100833568236,
+       "k": "calc|pct|series~storage_daily_cycle~eia930:ERCO~mwh_discharged~2026-12-24T00:00:00+00:00|series~storage_daily_cycle~eia930:ERCO~mwh_charged~2026-12-24T00:00:00+00:00",
+       "v": 137.53364325911426,
        "u": "%",
-       "shown": "15.12"
+       "shown": "137.53"
       },
       {
        "where": "line",
        "i": 0,
-       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_discharged|2026-11-14T00:00:00+00:00",
-       "v": 3755,
+       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_discharged|2026-12-24T00:00:00+00:00",
+       "v": 50589,
        "u": "MWh",
-       "shown": "3,755"
+       "shown": "50,589"
       },
       {
        "where": "line",
        "i": 2,
-       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_charged|2026-11-14T00:00:00+00:00",
-       "v": 24833,
+       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_charged|2026-12-24T00:00:00+00:00",
+       "v": 36783,
        "u": "MWh",
-       "shown": "24,833"
+       "shown": "36,783"
       },
       {
        "where": "line",
        "i": 4,
-       "k": "calc|pct|series~storage_daily_cycle~eia930:ERCO~mwh_discharged~2026-11-14T00:00:00+00:00|series~storage_daily_cycle~eia930:ERCO~mwh_charged~2026-11-14T00:00:00+00:00",
-       "v": 15.12100833568236,
+       "k": "calc|pct|series~storage_daily_cycle~eia930:ERCO~mwh_discharged~2026-12-24T00:00:00+00:00|series~storage_daily_cycle~eia930:ERCO~mwh_charged~2026-12-24T00:00:00+00:00",
+       "v": 137.53364325911426,
        "u": "%",
-       "shown": "15.12"
+       "shown": "137.53"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_discharged|2026-11-14T00:00:00+00:00",
-       "v": 3755,
+       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_discharged|2026-12-24T00:00:00+00:00",
+       "v": 50589,
        "u": "MWh",
-       "shown": "3,755"
+       "shown": "50,589"
       },
       {
        "where": "step2",
        "i": 3,
-       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_charged|2026-11-14T00:00:00+00:00",
-       "v": 24833,
+       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_charged|2026-12-24T00:00:00+00:00",
+       "v": 36783,
        "u": "MWh",
-       "shown": "24,833"
+       "shown": "36,783"
       },
       {
        "where": "step3",
        "i": 1,
-       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_discharged|2026-11-14T00:00:00+00:00",
-       "v": 3755,
+       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_discharged|2026-12-24T00:00:00+00:00",
+       "v": 50589,
        "u": "MWh",
-       "shown": "3,755"
+       "shown": "50,589"
       },
       {
        "where": "step3",
        "i": 3,
-       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_charged|2026-11-14T00:00:00+00:00",
-       "v": 24833,
+       "k": "series|storage_daily_cycle|eia930:ERCO|mwh_charged|2026-12-24T00:00:00+00:00",
+       "v": 36783,
        "u": "MWh",
-       "shown": "24,833"
+       "shown": "36,783"
       },
       {
        "where": "step3",
        "i": 5,
-       "k": "calc|pct|series~storage_daily_cycle~eia930:ERCO~mwh_discharged~2026-11-14T00:00:00+00:00|series~storage_daily_cycle~eia930:ERCO~mwh_charged~2026-11-14T00:00:00+00:00",
-       "v": 15.12100833568236,
+       "k": "calc|pct|series~storage_daily_cycle~eia930:ERCO~mwh_discharged~2026-12-24T00:00:00+00:00|series~storage_daily_cycle~eia930:ERCO~mwh_charged~2026-12-24T00:00:00+00:00",
+       "v": 137.53364325911426,
        "u": "%",
-       "shown": "15.12"
+       "shown": "137.53"
       }
      ]
     },
     {
      "id": "d2",
-     "q": "On 2026-11-14, at which hour (Central time) did ERCOT's batteries charge hardest, at which did they discharge hardest, and how many hours apart were they?",
+     "q": "On 2026-12-24, at which hour (Central time) did ERCOT's batteries charge hardest, at which did they discharge hardest, and how many hours apart were they?",
      "tables": [
       "storage_daily_cycle"
      ],
      "day": null,
-     "answer": "Charging peaked in hour 10, discharging in hour 17: 7 hours apart.",
-     "line": "17 - 10 = 7 hours",
+     "answer": "Charging peaked in hour 14, discharging in hour 7: -7 hours apart.",
+     "line": "7 - 14 = -7 hours",
      "steps": [
       "Read peak_charge_hour and peak_discharge_hour for that day (the hour starting, 0 to 23, local time).",
-      "Subtract: 17 - 10 = 7 hours."
+      "Subtract: 7 - 14 = -7 hours."
      ],
-     "words": "On 2026-11-14, at which hour (Central time) did ERCOT's batteries charge hardest, at which did they discharge hardest, and how many hours apart were they? | Charging peaked in hour  | , discharging in hour  | :  |  apart. |  -  |  =  | Read peak_charge_hour and peak_discharge_hour for that day (the hour starting, 0 to 23, local time). | Subtract:  |  -  |  =  | .",
+     "words": "On 2026-12-24, at which hour (Central time) did ERCOT's batteries charge hardest, at which did they discharge hardest, and how many hours apart were they? | Charging peaked in hour  | , discharging in hour  | :  |  apart. |  -  |  =  | Read peak_charge_hour and peak_discharge_hour for that day (the hour starting, 0 to 23, local time). | Subtract:  |  -  |  =  | .",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "series|storage_daily_cycle|eia930:ERCO|peak_charge_hour|2026-11-14T00:00:00+00:00",
-       "v": 10,
+       "k": "series|storage_daily_cycle|eia930:ERCO|peak_charge_hour|2026-12-24T00:00:00+00:00",
+       "v": 14,
        "u": "",
-       "shown": "10"
+       "shown": "14"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "series|storage_daily_cycle|eia930:ERCO|peak_discharge_hour|2026-11-14T00:00:00+00:00",
-       "v": 17,
+       "k": "series|storage_daily_cycle|eia930:ERCO|peak_discharge_hour|2026-12-24T00:00:00+00:00",
+       "v": 7,
        "u": "",
-       "shown": "17"
+       "shown": "7"
       },
       {
        "where": "answer",
        "i": 5,
-       "k": "calc|diff|series~storage_daily_cycle~eia930:ERCO~peak_discharge_hour~2026-11-14T00:00:00+00:00|series~storage_daily_cycle~eia930:ERCO~peak_charge_hour~2026-11-14T00:00:00+00:00",
-       "v": 7,
+       "k": "calc|diff|series~storage_daily_cycle~eia930:ERCO~peak_discharge_hour~2026-12-24T00:00:00+00:00|series~storage_daily_cycle~eia930:ERCO~peak_charge_hour~2026-12-24T00:00:00+00:00",
+       "v": -7,
        "u": "hours",
-       "shown": "7"
+       "shown": "-7"
       },
       {
        "where": "line",
        "i": 0,
-       "k": "series|storage_daily_cycle|eia930:ERCO|peak_discharge_hour|2026-11-14T00:00:00+00:00",
-       "v": 17,
+       "k": "series|storage_daily_cycle|eia930:ERCO|peak_discharge_hour|2026-12-24T00:00:00+00:00",
+       "v": 7,
        "u": "",
-       "shown": "17"
+       "shown": "7"
       },
       {
        "where": "line",
        "i": 2,
-       "k": "series|storage_daily_cycle|eia930:ERCO|peak_charge_hour|2026-11-14T00:00:00+00:00",
-       "v": 10,
+       "k": "series|storage_daily_cycle|eia930:ERCO|peak_charge_hour|2026-12-24T00:00:00+00:00",
+       "v": 14,
        "u": "",
-       "shown": "10"
+       "shown": "14"
       },
       {
        "where": "line",
        "i": 4,
-       "k": "calc|diff|series~storage_daily_cycle~eia930:ERCO~peak_discharge_hour~2026-11-14T00:00:00+00:00|series~storage_daily_cycle~eia930:ERCO~peak_charge_hour~2026-11-14T00:00:00+00:00",
-       "v": 7,
+       "k": "calc|diff|series~storage_daily_cycle~eia930:ERCO~peak_discharge_hour~2026-12-24T00:00:00+00:00|series~storage_daily_cycle~eia930:ERCO~peak_charge_hour~2026-12-24T00:00:00+00:00",
+       "v": -7,
        "u": "hours",
-       "shown": "7"
+       "shown": "-7"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "series|storage_daily_cycle|eia930:ERCO|peak_discharge_hour|2026-11-14T00:00:00+00:00",
-       "v": 17,
+       "k": "series|storage_daily_cycle|eia930:ERCO|peak_discharge_hour|2026-12-24T00:00:00+00:00",
+       "v": 7,
        "u": "",
-       "shown": "17"
+       "shown": "7"
       },
       {
        "where": "step2",
        "i": 3,
-       "k": "series|storage_daily_cycle|eia930:ERCO|peak_charge_hour|2026-11-14T00:00:00+00:00",
-       "v": 10,
+       "k": "series|storage_daily_cycle|eia930:ERCO|peak_charge_hour|2026-12-24T00:00:00+00:00",
+       "v": 14,
        "u": "",
-       "shown": "10"
+       "shown": "14"
       },
       {
        "where": "step2",
        "i": 5,
-       "k": "calc|diff|series~storage_daily_cycle~eia930:ERCO~peak_discharge_hour~2026-11-14T00:00:00+00:00|series~storage_daily_cycle~eia930:ERCO~peak_charge_hour~2026-11-14T00:00:00+00:00",
-       "v": 7,
+       "k": "calc|diff|series~storage_daily_cycle~eia930:ERCO~peak_discharge_hour~2026-12-24T00:00:00+00:00|series~storage_daily_cycle~eia930:ERCO~peak_charge_hour~2026-12-24T00:00:00+00:00",
+       "v": -7,
        "u": "hours",
-       "shown": "7"
+       "shown": "-7"
       }
      ]
     },
     {
      "id": "d1",
-     "q": "Over the seven latest days held (2026-11-03 to 2026-11-14), how much energy did ERCOT's batteries discharge and charge, and what share of the energy in came back out? How does that compare with the game's battery?",
+     "q": "Over the thirty latest days held (2026-11-25 to 2026-12-24), how much energy did ERCOT's batteries discharge and charge, and what share of the energy in came back out? How does that compare with the game's battery?",
      "tables": [
       "storage_daily_cycle"
      ],
      "day": null,
-     "answer": "Discharged 167,897 MWh, charged 229,806 MWh: 73.06 % came back out, against 90 % assumed for the game's battery.",
-     "line": "167,897 MWh / 229,806 MWh x 100 = 73.06 %",
+     "answer": "Discharged 777,762 MWh, charged 958,456 MWh: 81.15 % came back out, against 90 % assumed for the game's battery.",
+     "line": "777,762 MWh / 958,456 MWh x 100 = 81.15 %",
      "steps": [
-      "Add ERCOT's (eia930:ERCO) daily mwh_discharged and mwh_charged over 2026-11-03 to 2026-11-14 (local days).",
-      "Energy out over energy in: 167,897 MWh / 229,806 MWh x 100 = 73.06 %.",
+      "Add ERCOT's (eia930:ERCO) daily mwh_discharged and mwh_charged over 2026-11-25 to 2026-12-24 (local days).",
+      "Energy out over energy in: 777,762 MWh / 958,456 MWh x 100 = 81.15 %.",
       "The game's battery is an assumption: 90 % round trip (lib/battery.ts)."
      ],
-     "words": "Over the seven latest days held (2026-11-03 to 2026-11-14), how much energy did ERCOT's batteries discharge and charge, and what share of the energy in came back out? How does that compare with the game's battery? | Discharged  | , charged  | :  |  came back out, against  |  assumed for the game's battery. |  /  |  x 100 =  | Add ERCOT's (eia930:ERCO) daily mwh_discharged and mwh_charged over 2026-11-03 to 2026-11-14 (local days). | Energy out over energy in:  |  /  |  x 100 =  | . | The game's battery is an assumption:  |  round trip (lib/battery.ts).",
+     "words": "Over the thirty latest days held (2026-11-25 to 2026-12-24), how much energy did ERCOT's batteries discharge and charge, and what share of the energy in came back out? How does that compare with the game's battery? | Discharged  | , charged  | :  |  came back out, against  |  assumed for the game's battery. |  /  |  x 100 =  | Add ERCOT's (eia930:ERCO) daily mwh_discharged and mwh_charged over 2026-11-25 to 2026-12-24 (local days). | Energy out over energy in:  |  /  |  x 100 =  | . | The game's battery is an assumption:  |  round trip (lib/battery.ts).",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-03T00:00:00Z|2026-11-15T00:00:00Z|eia930:ERCO",
-       "v": 167897,
+       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|eia930:ERCO",
+       "v": 777762,
        "u": "MWh",
-       "shown": "167,897"
+       "shown": "777,762"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "series_sum|storage_daily_cycle|mwh_charged|2026-11-03T00:00:00Z|2026-11-15T00:00:00Z|eia930:ERCO",
-       "v": 229806,
+       "k": "series_sum|storage_daily_cycle|mwh_charged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|eia930:ERCO",
+       "v": 958456,
        "u": "MWh",
-       "shown": "229,806"
+       "shown": "958,456"
       },
       {
        "where": "answer",
        "i": 5,
-       "k": "calc|pct|series_sum~storage_daily_cycle~mwh_discharged~2026-11-03T00:00:00Z~2026-11-15T00:00:00Z~eia930:ERCO|series_sum~storage_daily_cycle~mwh_charged~2026-11-03T00:00:00Z~2026-11-15T00:00:00Z~eia930:ERCO",
-       "v": 73.06032044420077,
+       "k": "calc|pct|series_sum~storage_daily_cycle~mwh_discharged~2026-11-25T00:00:00Z~2026-12-25T00:00:00Z~eia930:ERCO|series_sum~storage_daily_cycle~mwh_charged~2026-11-25T00:00:00Z~2026-12-25T00:00:00Z~eia930:ERCO",
+       "v": 81.1473870475014,
        "u": "%",
-       "shown": "73.06"
+       "shown": "81.15"
       },
       {
        "where": "answer",
@@ -2155,50 +2176,50 @@
       {
        "where": "line",
        "i": 0,
-       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-03T00:00:00Z|2026-11-15T00:00:00Z|eia930:ERCO",
-       "v": 167897,
+       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|eia930:ERCO",
+       "v": 777762,
        "u": "MWh",
-       "shown": "167,897"
+       "shown": "777,762"
       },
       {
        "where": "line",
        "i": 2,
-       "k": "series_sum|storage_daily_cycle|mwh_charged|2026-11-03T00:00:00Z|2026-11-15T00:00:00Z|eia930:ERCO",
-       "v": 229806,
+       "k": "series_sum|storage_daily_cycle|mwh_charged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|eia930:ERCO",
+       "v": 958456,
        "u": "MWh",
-       "shown": "229,806"
+       "shown": "958,456"
       },
       {
        "where": "line",
        "i": 4,
-       "k": "calc|pct|series_sum~storage_daily_cycle~mwh_discharged~2026-11-03T00:00:00Z~2026-11-15T00:00:00Z~eia930:ERCO|series_sum~storage_daily_cycle~mwh_charged~2026-11-03T00:00:00Z~2026-11-15T00:00:00Z~eia930:ERCO",
-       "v": 73.06032044420077,
+       "k": "calc|pct|series_sum~storage_daily_cycle~mwh_discharged~2026-11-25T00:00:00Z~2026-12-25T00:00:00Z~eia930:ERCO|series_sum~storage_daily_cycle~mwh_charged~2026-11-25T00:00:00Z~2026-12-25T00:00:00Z~eia930:ERCO",
+       "v": 81.1473870475014,
        "u": "%",
-       "shown": "73.06"
+       "shown": "81.15"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-03T00:00:00Z|2026-11-15T00:00:00Z|eia930:ERCO",
-       "v": 167897,
+       "k": "series_sum|storage_daily_cycle|mwh_discharged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|eia930:ERCO",
+       "v": 777762,
        "u": "MWh",
-       "shown": "167,897"
+       "shown": "777,762"
       },
       {
        "where": "step2",
        "i": 3,
-       "k": "series_sum|storage_daily_cycle|mwh_charged|2026-11-03T00:00:00Z|2026-11-15T00:00:00Z|eia930:ERCO",
-       "v": 229806,
+       "k": "series_sum|storage_daily_cycle|mwh_charged|2026-11-25T00:00:00Z|2026-12-25T00:00:00Z|eia930:ERCO",
+       "v": 958456,
        "u": "MWh",
-       "shown": "229,806"
+       "shown": "958,456"
       },
       {
        "where": "step2",
        "i": 5,
-       "k": "calc|pct|series_sum~storage_daily_cycle~mwh_discharged~2026-11-03T00:00:00Z~2026-11-15T00:00:00Z~eia930:ERCO|series_sum~storage_daily_cycle~mwh_charged~2026-11-03T00:00:00Z~2026-11-15T00:00:00Z~eia930:ERCO",
-       "v": 73.06032044420077,
+       "k": "calc|pct|series_sum~storage_daily_cycle~mwh_discharged~2026-11-25T00:00:00Z~2026-12-25T00:00:00Z~eia930:ERCO|series_sum~storage_daily_cycle~mwh_charged~2026-11-25T00:00:00Z~2026-12-25T00:00:00Z~eia930:ERCO",
+       "v": 81.1473870475014,
        "u": "%",
-       "shown": "73.06"
+       "shown": "81.15"
       },
       {
        "where": "step3",
@@ -2212,155 +2233,155 @@
     },
     {
      "id": "d4",
-     "q": "A well produces 1,000 barrels of oil in 2026-10, valued at that month's WTI Cushing mean. What state production tax does it owe in Texas, in Louisiana (a well completed before July 2025, no transport deducted) and in New Mexico (no royalty, trucking or district ad valorem)?",
+     "q": "A well produces 1,000 barrels of oil in 2026-11, valued at that month's WTI Cushing mean. What state production tax does it owe in Texas, in Louisiana (a well completed before July 2025, no transport deducted) and in New Mexico (no royalty, trucking or district ad valorem)?",
      "tables": [
       "eia_fuel_spot_prices"
      ],
      "day": null,
-     "answer": "At 102.07 USD/bbl: Texas 4,695.05 USD, Louisiana 12,758.30 USD, New Mexico 7,287.54 USD; Louisiana's is 2.72 times Texas's.",
-     "line": "1,000 bbl x 102.07 USD/bbl x each state's rate: Texas 4,695.05 USD, Louisiana 12,758.30 USD, New Mexico 7,287.54 USD; 12,758.30 USD / 4,695.05 USD = 2.72 times",
+     "answer": "At 89.38 USD/bbl: Texas 4,111.46 USD, Louisiana 11,172.44 USD, New Mexico 6,381.70 USD; Louisiana's is 2.72 times Texas's.",
+     "line": "1,000 bbl x 89.38 USD/bbl x each state's rate: Texas 4,111.46 USD, Louisiana 11,172.44 USD, New Mexico 6,381.70 USD; 11,172.44 USD / 4,111.46 USD = 2.72 times",
      "steps": [
-      "The mean of 2026-10's daily WTI Cushing spot prices: 102.07 USD/bbl.",
-      "Texas: 4.6 percent of value, or 4.6 cents a barrel if more: 4,695.05 USD.",
-      "Louisiana: 12.5 percent of value: 12,758.30 USD.",
-      "New Mexico: severance 3.75, emergency school 3.15, conservation 0.24 percent of value, the rates the rules file states for 2026-04-01 to 2026-08-31 (TRD table) (the newest it holds; 2026-10 is later): 7,287.54 USD.",
+      "The mean of 2026-11's daily WTI Cushing spot prices: 89.38 USD/bbl.",
+      "Texas: 4.6 percent of value, or 4.6 cents a barrel if more: 4,111.46 USD.",
+      "Louisiana: 12.5 percent of value: 11,172.44 USD.",
+      "New Mexico: severance 3.75, emergency school 3.15, conservation 0.24 percent of value, the rates the rules file states for 2026-09-01 to 2027-08-31 (TRD table): 6,381.70 USD.",
       "Louisiana over Texas: 2.72 times."
      ],
-     "words": "A well produces 1,000 barrels of oil in 2026-10, valued at that month's WTI Cushing mean. What state production tax does it owe in Texas, in Louisiana (a well completed before July 2025, no transport deducted) and in New Mexico (no royalty, trucking or district ad valorem)? | At  | : Texas  | , Louisiana  | , New Mexico  | ; Louisiana's is  |  Texas's. | 1,000 bbl x  |  x each state's rate: Texas  | , Louisiana  | , New Mexico  | ;  |  /  |  =  | The mean of 2026-10's daily WTI Cushing spot prices:  | . | Texas: 4.6 percent of value, or 4.6 cents a barrel if more:  | . | Louisiana: 12.5 percent of value:  | . | New Mexico: severance 3.75, emergency school 3.15, conservation 0.24 percent of value, the rates the rules file states for 2026-04-01 to 2026-08-31 (TRD table) (the newest it holds; 2026-10 is later):  | . | Louisiana over Texas:  | .",
+     "words": "A well produces 1,000 barrels of oil in 2026-11, valued at that month's WTI Cushing mean. What state production tax does it owe in Texas, in Louisiana (a well completed before July 2025, no transport deducted) and in New Mexico (no royalty, trucking or district ad valorem)? | At  | : Texas  | , Louisiana  | , New Mexico  | ; Louisiana's is  |  Texas's. | 1,000 bbl x  |  x each state's rate: Texas  | , Louisiana  | , New Mexico  | ;  |  /  |  =  | The mean of 2026-11's daily WTI Cushing spot prices:  | . | Texas: 4.6 percent of value, or 4.6 cents a barrel if more:  | . | Louisiana: 12.5 percent of value:  | . | New Mexico: severance 3.75, emergency school 3.15, conservation 0.24 percent of value, the rates the rules file states for 2026-09-01 to 2027-08-31 (TRD table):  | . | Louisiana over Texas:  | .",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "spotmean|eia:wti_cushing|2026-10",
-       "v": 102.06636363636366,
+       "k": "spotmean|eia:wti_cushing|2026-11",
+       "v": 89.3795,
        "u": "USD/bbl",
-       "shown": "102.07"
+       "shown": "89.38"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "sev|TX|oil|1000|2026-10|base",
-       "v": 4695.052727272729,
+       "k": "sev|TX|oil|1000|2026-11|base",
+       "v": 4111.457,
        "u": "USD",
-       "shown": "4,695.05"
+       "shown": "4,111.46"
       },
       {
        "where": "answer",
        "i": 5,
-       "k": "sev|LA|oil|1000|2026-10|base",
-       "v": 12758.295454545458,
+       "k": "sev|LA|oil|1000|2026-11|base",
+       "v": 11172.4375,
        "u": "USD",
-       "shown": "12,758.30"
+       "shown": "11,172.44"
       },
       {
        "where": "answer",
        "i": 7,
-       "k": "sev|NM|oil|1000|2026-10|base",
-       "v": 7287.538363636365,
+       "k": "sev|NM|oil|1000|2026-11|base",
+       "v": 6381.6963,
        "u": "USD",
-       "shown": "7,287.54"
+       "shown": "6,381.70"
       },
       {
        "where": "answer",
        "i": 9,
-       "k": "calc|ratio|sev~LA~oil~1000~2026-10~base|sev~TX~oil~1000~2026-10~base",
-       "v": 2.717391304347826,
+       "k": "calc|ratio|sev~LA~oil~1000~2026-11~base|sev~TX~oil~1000~2026-11~base",
+       "v": 2.7173913043478257,
        "u": "times",
        "shown": "2.72"
       },
       {
        "where": "line",
        "i": 1,
-       "k": "spotmean|eia:wti_cushing|2026-10",
-       "v": 102.06636363636366,
+       "k": "spotmean|eia:wti_cushing|2026-11",
+       "v": 89.3795,
        "u": "USD/bbl",
-       "shown": "102.07"
+       "shown": "89.38"
       },
       {
        "where": "line",
        "i": 3,
-       "k": "sev|TX|oil|1000|2026-10|base",
-       "v": 4695.052727272729,
+       "k": "sev|TX|oil|1000|2026-11|base",
+       "v": 4111.457,
        "u": "USD",
-       "shown": "4,695.05"
+       "shown": "4,111.46"
       },
       {
        "where": "line",
        "i": 5,
-       "k": "sev|LA|oil|1000|2026-10|base",
-       "v": 12758.295454545458,
+       "k": "sev|LA|oil|1000|2026-11|base",
+       "v": 11172.4375,
        "u": "USD",
-       "shown": "12,758.30"
+       "shown": "11,172.44"
       },
       {
        "where": "line",
        "i": 7,
-       "k": "sev|NM|oil|1000|2026-10|base",
-       "v": 7287.538363636365,
+       "k": "sev|NM|oil|1000|2026-11|base",
+       "v": 6381.6963,
        "u": "USD",
-       "shown": "7,287.54"
+       "shown": "6,381.70"
       },
       {
        "where": "line",
        "i": 9,
-       "k": "sev|LA|oil|1000|2026-10|base",
-       "v": 12758.295454545458,
+       "k": "sev|LA|oil|1000|2026-11|base",
+       "v": 11172.4375,
        "u": "USD",
-       "shown": "12,758.30"
+       "shown": "11,172.44"
       },
       {
        "where": "line",
        "i": 11,
-       "k": "sev|TX|oil|1000|2026-10|base",
-       "v": 4695.052727272729,
+       "k": "sev|TX|oil|1000|2026-11|base",
+       "v": 4111.457,
        "u": "USD",
-       "shown": "4,695.05"
+       "shown": "4,111.46"
       },
       {
        "where": "line",
        "i": 13,
-       "k": "calc|ratio|sev~LA~oil~1000~2026-10~base|sev~TX~oil~1000~2026-10~base",
-       "v": 2.717391304347826,
+       "k": "calc|ratio|sev~LA~oil~1000~2026-11~base|sev~TX~oil~1000~2026-11~base",
+       "v": 2.7173913043478257,
        "u": "times",
        "shown": "2.72"
       },
       {
        "where": "step1",
        "i": 1,
-       "k": "spotmean|eia:wti_cushing|2026-10",
-       "v": 102.06636363636366,
+       "k": "spotmean|eia:wti_cushing|2026-11",
+       "v": 89.3795,
        "u": "USD/bbl",
-       "shown": "102.07"
+       "shown": "89.38"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "sev|TX|oil|1000|2026-10|base",
-       "v": 4695.052727272729,
+       "k": "sev|TX|oil|1000|2026-11|base",
+       "v": 4111.457,
        "u": "USD",
-       "shown": "4,695.05"
+       "shown": "4,111.46"
       },
       {
        "where": "step3",
        "i": 1,
-       "k": "sev|LA|oil|1000|2026-10|base",
-       "v": 12758.295454545458,
+       "k": "sev|LA|oil|1000|2026-11|base",
+       "v": 11172.4375,
        "u": "USD",
-       "shown": "12,758.30"
+       "shown": "11,172.44"
       },
       {
        "where": "step4",
        "i": 1,
-       "k": "sev|NM|oil|1000|2026-10|base",
-       "v": 7287.538363636365,
+       "k": "sev|NM|oil|1000|2026-11|base",
+       "v": 6381.6963,
        "u": "USD",
-       "shown": "7,287.54"
+       "shown": "6,381.70"
       },
       {
        "where": "step5",
        "i": 1,
-       "k": "calc|ratio|sev~LA~oil~1000~2026-10~base|sev~TX~oil~1000~2026-10~base",
-       "v": 2.717391304347826,
+       "k": "calc|ratio|sev~LA~oil~1000~2026-11~base|sev~TX~oil~1000~2026-11~base",
+       "v": 2.7173913043478257,
        "u": "times",
        "shown": "2.72"
       }
@@ -2368,37 +2389,37 @@
     },
     {
      "id": "d3",
-     "q": "The home battery game's battery charges once from empty at ERCOT's cheapest average hour of 2026-09 (the latest complete month) and empties at its dearest. What does that one cycle earn, and what would the game's fictional fleet of homes earn?",
+     "q": "The home battery game's battery charges once from empty at ERCOT's cheapest average hour of 2026-11 (the latest complete month) and empties at its dearest. What does that one cycle earn, and what would the game's fictional fleet of homes earn?",
      "tables": [
       "cost_of_power_hourly_profile",
       "cost_of_power_monthly"
      ],
      "day": null,
-     "answer": "One cycle earns 0.62 USD; the fleet 6,159.21 USD.",
-     "line": "(12.81 kWh x 73.13 USD/MWh - 14.23 kWh x 22.53 USD/MWh) / 1,000 = 0.62 USD; times the fleet's homes = 6,159.21 USD",
+     "answer": "One cycle earns 0.40 USD; the fleet 4,035.84 USD.",
+     "line": "(12.81 kWh x 52.97 USD/MWh - 14.23 kWh x 19.31 USD/MWh) / 1,000 = 0.40 USD; times the fleet's homes = 4,035.84 USD",
      "steps": [
-      "The cheapest hour of the month's profile is 09:00, 22.53 USD/MWh; the dearest 20:00, 73.13 USD/MWh.",
+      "The cheapest hour of the month's profile is 09:00, 19.31 USD/MWh; the dearest 17:00, 52.97 USD/MWh.",
       "To store 13.5 kWh at 90 percent round trip (the square root of 0.9 each way) it buys 14.23 kWh and delivers 12.81 kWh.",
-      "Cash: (12.81 kWh x 73.13 USD/MWh - 14.23 kWh x 22.53 USD/MWh) / 1,000 = 0.62 USD.",
-      "Times the fleet's homes: 6,159.21 USD."
+      "Cash: (12.81 kWh x 52.97 USD/MWh - 14.23 kWh x 19.31 USD/MWh) / 1,000 = 0.40 USD.",
+      "Times the fleet's homes: 4,035.84 USD."
      ],
-     "words": "The home battery game's battery charges once from empty at ERCOT's cheapest average hour of 2026-09 (the latest complete month) and empties at its dearest. What does that one cycle earn, and what would the game's fictional fleet of homes earn? | One cycle earns  | ; the fleet  | . | ( |  x  |  -  |  x  | ) / 1,000 =  | ; times the fleet's homes =  | The cheapest hour of the month's profile is 09:00,  | ; the dearest 20:00,  | . | To store 13.5 kWh at 90 percent round trip (the square root of 0.9 each way) it buys  |  and delivers  | . | Cash: ( |  x  |  -  |  x  | ) / 1,000 =  | . | Times the fleet's homes:  | .",
+     "words": "The home battery game's battery charges once from empty at ERCOT's cheapest average hour of 2026-11 (the latest complete month) and empties at its dearest. What does that one cycle earn, and what would the game's fictional fleet of homes earn? | One cycle earns  | ; the fleet  | . | ( |  x  |  -  |  x  | ) / 1,000 =  | ; times the fleet's homes =  | The cheapest hour of the month's profile is 09:00,  | ; the dearest 17:00,  | . | To store 13.5 kWh at 90 percent round trip (the square root of 0.9 each way) it buys  |  and delivers  | . | Cash: ( |  x  |  -  |  x  | ) / 1,000 =  | . | Times the fleet's homes:  | .",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "battery|cycle|cost_of_power_hourly_profile|ercot:HB_HUBAVG|2026-09-01T00:00:00+00:00|rt_mean_h09|rt_mean_h20",
-       "v": 0.6159207727180706,
+       "k": "battery|cycle|cost_of_power_hourly_profile|ercot:HB_HUBAVG|2026-11-01T00:00:00+00:00|rt_mean_h09|rt_mean_h17",
+       "v": 0.40358410524015936,
        "u": "USD",
-       "shown": "0.62"
+       "shown": "0.40"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "battery|cycle_fleet|cost_of_power_hourly_profile|ercot:HB_HUBAVG|2026-09-01T00:00:00+00:00|rt_mean_h09|rt_mean_h20",
-       "v": 6159.207727180706,
+       "k": "battery|cycle_fleet|cost_of_power_hourly_profile|ercot:HB_HUBAVG|2026-11-01T00:00:00+00:00|rt_mean_h09|rt_mean_h17",
+       "v": 4035.8410524015935,
        "u": "USD",
-       "shown": "6,159.21"
+       "shown": "4,035.84"
       },
       {
        "where": "line",
@@ -2411,10 +2432,10 @@
       {
        "where": "line",
        "i": 3,
-       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h20|2026-09-01T00:00:00+00:00",
-       "v": 73.128,
+       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h17|2026-11-01T00:00:00+00:00",
+       "v": 52.973,
        "u": "USD/MWh",
-       "shown": "73.13"
+       "shown": "52.97"
       },
       {
        "where": "line",
@@ -2427,42 +2448,42 @@
       {
        "where": "line",
        "i": 7,
-       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h09|2026-09-01T00:00:00+00:00",
-       "v": 22.5327,
+       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h09|2026-11-01T00:00:00+00:00",
+       "v": 19.3147,
        "u": "USD/MWh",
-       "shown": "22.53"
+       "shown": "19.31"
       },
       {
        "where": "line",
        "i": 9,
-       "k": "battery|cycle|cost_of_power_hourly_profile|ercot:HB_HUBAVG|2026-09-01T00:00:00+00:00|rt_mean_h09|rt_mean_h20",
-       "v": 0.6159207727180706,
+       "k": "battery|cycle|cost_of_power_hourly_profile|ercot:HB_HUBAVG|2026-11-01T00:00:00+00:00|rt_mean_h09|rt_mean_h17",
+       "v": 0.40358410524015936,
        "u": "USD",
-       "shown": "0.62"
+       "shown": "0.40"
       },
       {
        "where": "line",
        "i": 11,
-       "k": "battery|cycle_fleet|cost_of_power_hourly_profile|ercot:HB_HUBAVG|2026-09-01T00:00:00+00:00|rt_mean_h09|rt_mean_h20",
-       "v": 6159.207727180706,
+       "k": "battery|cycle_fleet|cost_of_power_hourly_profile|ercot:HB_HUBAVG|2026-11-01T00:00:00+00:00|rt_mean_h09|rt_mean_h17",
+       "v": 4035.8410524015935,
        "u": "USD",
-       "shown": "6,159.21"
+       "shown": "4,035.84"
       },
       {
        "where": "step1",
        "i": 1,
-       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h09|2026-09-01T00:00:00+00:00",
-       "v": 22.5327,
+       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h09|2026-11-01T00:00:00+00:00",
+       "v": 19.3147,
        "u": "USD/MWh",
-       "shown": "22.53"
+       "shown": "19.31"
       },
       {
        "where": "step1",
        "i": 3,
-       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h20|2026-09-01T00:00:00+00:00",
-       "v": 73.128,
+       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h17|2026-11-01T00:00:00+00:00",
+       "v": 52.973,
        "u": "USD/MWh",
-       "shown": "73.13"
+       "shown": "52.97"
       },
       {
        "where": "step2",
@@ -2491,10 +2512,10 @@
       {
        "where": "step3",
        "i": 3,
-       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h20|2026-09-01T00:00:00+00:00",
-       "v": 73.128,
+       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h17|2026-11-01T00:00:00+00:00",
+       "v": 52.973,
        "u": "USD/MWh",
-       "shown": "73.13"
+       "shown": "52.97"
       },
       {
        "where": "step3",
@@ -2507,58 +2528,58 @@
       {
        "where": "step3",
        "i": 7,
-       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h09|2026-09-01T00:00:00+00:00",
-       "v": 22.5327,
+       "k": "series|cost_of_power_hourly_profile|ercot:HB_HUBAVG|rt_mean_h09|2026-11-01T00:00:00+00:00",
+       "v": 19.3147,
        "u": "USD/MWh",
-       "shown": "22.53"
+       "shown": "19.31"
       },
       {
        "where": "step3",
        "i": 9,
-       "k": "battery|cycle|cost_of_power_hourly_profile|ercot:HB_HUBAVG|2026-09-01T00:00:00+00:00|rt_mean_h09|rt_mean_h20",
-       "v": 0.6159207727180706,
+       "k": "battery|cycle|cost_of_power_hourly_profile|ercot:HB_HUBAVG|2026-11-01T00:00:00+00:00|rt_mean_h09|rt_mean_h17",
+       "v": 0.40358410524015936,
        "u": "USD",
-       "shown": "0.62"
+       "shown": "0.40"
       },
       {
        "where": "step4",
        "i": 1,
-       "k": "battery|cycle_fleet|cost_of_power_hourly_profile|ercot:HB_HUBAVG|2026-09-01T00:00:00+00:00|rt_mean_h09|rt_mean_h20",
-       "v": 6159.207727180706,
+       "k": "battery|cycle_fleet|cost_of_power_hourly_profile|ercot:HB_HUBAVG|2026-11-01T00:00:00+00:00|rt_mean_h09|rt_mean_h17",
+       "v": 4035.8410524015935,
        "u": "USD",
-       "shown": "6,159.21"
+       "shown": "4,035.84"
       }
      ]
     },
     {
      "id": "d5",
-     "q": "A Texas gas well produced 2,400 Mcf in 2026-08 (77.4 Mcf a day over its 31 days), valued at that month's Henry Hub mean. What is its tax, and what does it owe with the low-producing well credit?",
+     "q": "A Texas gas well produced 2,400 Mcf in 2026-11 (80 Mcf a day over its 30 days), valued at that month's Henry Hub mean. What is its tax, and what does it owe with the low-producing well credit?",
      "tables": [
       "eia_fuel_spot_prices"
      ],
      "day": null,
-     "answer": "Tax 501.34 USD; the Comptroller certified 1.36 USD/Mcf (2005 dollars) for the month, a 100 % credit, so it owes 0 USD.",
-     "line": "2,400 Mcf x 2.79 USD/MMBtu x Texas's gas rate = 501.34 USD; less the 100 % credit = 0 USD",
+     "answer": "Tax 545.04 USD; the Comptroller certified 1.36 USD/Mcf (2005 dollars) for the month, a 100 % credit, so it owes 0 USD.",
+     "line": "2,400 Mcf x 3.03 USD/MMBtu x Texas's gas rate = 545.04 USD; less the 100 % credit = 0 USD",
      "steps": [
-      "The mean of 2026-08's daily Henry Hub spot prices, applied per Mcf: 2.79 USD/MMBtu.",
-      "7.5 percent of value: 501.34 USD.",
+      "The mean of 2026-11's daily Henry Hub spot prices, applied per Mcf: 3.03 USD/MMBtu.",
+      "7.5 percent of value: 545.04 USD.",
       "The well averages 90 Mcf a day or less, so it may claim the credit, set by the Comptroller's certified price for the month in 2005 dollars: 1.36 USD/Mcf (2005 dollars), which gives 100 %.",
       "With the credit: 0 USD."
      ],
-     "words": "A Texas gas well produced 2,400 Mcf in 2026-08 (77.4 Mcf a day over its 31 days), valued at that month's Henry Hub mean. What is its tax, and what does it owe with the low-producing well credit? | Tax  | ; the Comptroller certified  |  for the month, a  |  credit, so it owes  | . | 2,400 Mcf x  |  x Texas's gas rate =  | ; less the  |  credit =  | The mean of 2026-08's daily Henry Hub spot prices, applied per Mcf:  | . | 7.5 percent of value:  | . | The well averages 90 Mcf a day or less, so it may claim the credit, set by the Comptroller's certified price for the month in 2005 dollars:  | , which gives  | . | With the credit:  | .",
+     "words": "A Texas gas well produced 2,400 Mcf in 2026-11 (80 Mcf a day over its 30 days), valued at that month's Henry Hub mean. What is its tax, and what does it owe with the low-producing well credit? | Tax  | ; the Comptroller certified  |  for the month, a  |  credit, so it owes  | . | 2,400 Mcf x  |  x Texas's gas rate =  | ; less the  |  credit =  | The mean of 2026-11's daily Henry Hub spot prices, applied per Mcf:  | . | 7.5 percent of value:  | . | The well averages 90 Mcf a day or less, so it may claim the credit, set by the Comptroller's certified price for the month in 2005 dollars:  | , which gives  | . | With the credit:  | .",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "sev|TX|gas|2400|2026-08|base",
-       "v": 501.34285714285704,
+       "k": "sev|TX|gas|2400|2026-11|base",
+       "v": 545.0399999999998,
        "u": "USD",
-       "shown": "501.34"
+       "shown": "545.04"
       },
       {
        "where": "answer",
        "i": 3,
-       "k": "sevcert|tx_lp_gas|2026-08",
+       "k": "sevcert|tx_lp_gas|2026-11",
        "v": 1.36,
        "u": "USD/Mcf (2005 dollars)",
        "shown": "1.36"
@@ -2566,7 +2587,7 @@
       {
        "where": "answer",
        "i": 5,
-       "k": "sevcredit|tx_lp_gas|2026-08",
+       "k": "sevcredit|tx_lp_gas|2026-11",
        "v": 100,
        "u": "%",
        "shown": "100"
@@ -2574,7 +2595,7 @@
       {
        "where": "answer",
        "i": 7,
-       "k": "sev|TX|gas|2400|2026-08|tx_lp_gas",
+       "k": "sev|TX|gas|2400|2026-11|tx_lp_gas",
        "v": 0,
        "u": "USD",
        "shown": "0"
@@ -2582,23 +2603,23 @@
       {
        "where": "line",
        "i": 1,
-       "k": "spotmean|eia:henry_hub|2026-08",
-       "v": 2.785238095238095,
+       "k": "spotmean|eia:henry_hub|2026-11",
+       "v": 3.0279999999999996,
        "u": "USD/MMBtu",
-       "shown": "2.79"
+       "shown": "3.03"
       },
       {
        "where": "line",
        "i": 3,
-       "k": "sev|TX|gas|2400|2026-08|base",
-       "v": 501.34285714285704,
+       "k": "sev|TX|gas|2400|2026-11|base",
+       "v": 545.0399999999998,
        "u": "USD",
-       "shown": "501.34"
+       "shown": "545.04"
       },
       {
        "where": "line",
        "i": 5,
-       "k": "sevcredit|tx_lp_gas|2026-08",
+       "k": "sevcredit|tx_lp_gas|2026-11",
        "v": 100,
        "u": "%",
        "shown": "100"
@@ -2606,7 +2627,7 @@
       {
        "where": "line",
        "i": 7,
-       "k": "sev|TX|gas|2400|2026-08|tx_lp_gas",
+       "k": "sev|TX|gas|2400|2026-11|tx_lp_gas",
        "v": 0,
        "u": "USD",
        "shown": "0"
@@ -2614,23 +2635,23 @@
       {
        "where": "step1",
        "i": 1,
-       "k": "spotmean|eia:henry_hub|2026-08",
-       "v": 2.785238095238095,
+       "k": "spotmean|eia:henry_hub|2026-11",
+       "v": 3.0279999999999996,
        "u": "USD/MMBtu",
-       "shown": "2.79"
+       "shown": "3.03"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "sev|TX|gas|2400|2026-08|base",
-       "v": 501.34285714285704,
+       "k": "sev|TX|gas|2400|2026-11|base",
+       "v": 545.0399999999998,
        "u": "USD",
-       "shown": "501.34"
+       "shown": "545.04"
       },
       {
        "where": "step3",
        "i": 1,
-       "k": "sevcert|tx_lp_gas|2026-08",
+       "k": "sevcert|tx_lp_gas|2026-11",
        "v": 1.36,
        "u": "USD/Mcf (2005 dollars)",
        "shown": "1.36"
@@ -2638,7 +2659,7 @@
       {
        "where": "step3",
        "i": 3,
-       "k": "sevcredit|tx_lp_gas|2026-08",
+       "k": "sevcredit|tx_lp_gas|2026-11",
        "v": 100,
        "u": "%",
        "shown": "100"
@@ -2646,7 +2667,7 @@
       {
        "where": "step4",
        "i": 1,
-       "k": "sev|TX|gas|2400|2026-08|tx_lp_gas",
+       "k": "sev|TX|gas|2400|2026-11|tx_lp_gas",
        "v": 0,
        "u": "USD",
        "shown": "0"
@@ -2897,24 +2918,24 @@
     },
     {
      "id": "e1",
-     "q": "In the newest hour of the network snapshot, 2026-11-15 04:00 UTC (Nov 14, 23:00 Eastern), with how many neighboring balancing authorities did ERCOT exchange power, and what was the largest flow?",
+     "q": "In the newest hour of the network snapshot, 2026-12-27 04:00 UTC (Dec 26, 23:00 Eastern), with how many neighboring balancing authorities did ERCOT exchange power, and what was the largest flow?",
      "tables": [
       "eia930_all_interchange"
      ],
      "day": null,
-     "answer": "ERCOT exchanged power with 2 neighbors; the largest flow, 144 MW, in from Southwest Power Pool.",
-     "line": "count of ERCOT's ties with a flow = 2 neighbors; the largest flow in size = 144 MW",
+     "answer": "ERCOT exchanged power with 2 neighbors; the largest flow, 2 MW, in from Southwest Power Pool.",
+     "line": "count of ERCOT's ties with a flow = 2 neighbors; the largest flow in size = 2 MW",
      "steps": [
       "On /network, pick ERCOT and set the slider to the last hour; or read the snapshot's links that have ERCO at either end, in that hour.",
       "Count the neighbors with a reported flow: 2 neighbors: Southwest Power Pool (SWPP), Centro Nacional de Control de Energia (CEN).",
-      "The largest in size, whichever way it runs: 144 MW, ERCOT importing. EIA's sign: positive when the reporting balancing authority exports."
+      "The largest in size, whichever way it runs: 2 MW, ERCOT importing. EIA's sign: positive when the reporting balancing authority exports."
      ],
-     "words": "In the newest hour of the network snapshot, 2026-11-15 04:00 UTC (Nov 14, 23:00 Eastern), with how many neighboring balancing authorities did ERCOT exchange power, and what was the largest flow? | ERCOT exchanged power with  | ; the largest flow,  | ,  | in from  | Southwest Power Pool | . | count of ERCOT's ties with a flow =  | ; the largest flow in size =  | On /network, pick ERCOT and set the slider to the last hour; or read the snapshot's links that have ERCO at either end, in that hour. | Count the neighbors with a reported flow:  | :  | Southwest Power Pool (SWPP), Centro Nacional de Control de Energia (CEN) | . | The largest in size, whichever way it runs:  | ,  | ERCOT importing | . EIA's sign: positive when the reporting balancing authority exports.",
+     "words": "In the newest hour of the network snapshot, 2026-12-27 04:00 UTC (Dec 26, 23:00 Eastern), with how many neighboring balancing authorities did ERCOT exchange power, and what was the largest flow? | ERCOT exchanged power with  | ; the largest flow,  | ,  | in from  | Southwest Power Pool | . | count of ERCOT's ties with a flow =  | ; the largest flow in size =  | On /network, pick ERCOT and set the slider to the last hour; or read the snapshot's links that have ERCO at either end, in that hour. | Count the neighbors with a reported flow:  | :  | Southwest Power Pool (SWPP), Centro Nacional de Control de Energia (CEN) | . | The largest in size, whichever way it runs:  | ,  | ERCOT importing | . EIA's sign: positive when the reporting balancing authority exports.",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "net|ties|ERCO|2026-11-15T04:00:00Z",
+       "k": "net|ties|ERCO|2026-12-27T04:00:00Z",
        "v": 2,
        "u": "neighbors",
        "shown": "2"
@@ -2922,15 +2943,15 @@
       {
        "where": "answer",
        "i": 3,
-       "k": "net|maxflow|ERCO|2026-11-15T04:00:00Z",
-       "v": 144,
+       "k": "net|maxflow|ERCO|2026-12-27T04:00:00Z",
+       "v": 2,
        "u": "MW",
-       "shown": "144"
+       "shown": "2"
       },
       {
        "where": "line",
        "i": 1,
-       "k": "net|ties|ERCO|2026-11-15T04:00:00Z",
+       "k": "net|ties|ERCO|2026-12-27T04:00:00Z",
        "v": 2,
        "u": "neighbors",
        "shown": "2"
@@ -2938,15 +2959,15 @@
       {
        "where": "line",
        "i": 3,
-       "k": "net|maxflow|ERCO|2026-11-15T04:00:00Z",
-       "v": 144,
+       "k": "net|maxflow|ERCO|2026-12-27T04:00:00Z",
+       "v": 2,
        "u": "MW",
-       "shown": "144"
+       "shown": "2"
       },
       {
        "where": "step2",
        "i": 1,
-       "k": "net|ties|ERCO|2026-11-15T04:00:00Z",
+       "k": "net|ties|ERCO|2026-12-27T04:00:00Z",
        "v": 2,
        "u": "neighbors",
        "shown": "2"
@@ -2954,10 +2975,10 @@
       {
        "where": "step3",
        "i": 1,
-       "k": "net|maxflow|ERCO|2026-11-15T04:00:00Z",
-       "v": 144,
+       "k": "net|maxflow|ERCO|2026-12-27T04:00:00Z",
+       "v": 2,
        "u": "MW",
-       "shown": "144"
+       "shown": "2"
       }
      ]
     },
@@ -2968,57 +2989,57 @@
       "eia930_all_interchange"
      ],
      "day": null,
-     "answer": "Salt River Project Agricultural Improvement and Power District (SRP), a net export of 5,559 MW.",
-     "line": "the largest, over every balancing authority, of the sum of its tie flows = 5,559 MW (SRP)",
+     "answer": "Salt River Project Agricultural Improvement and Power District (SRP), a net export of 3,800 MW.",
+     "line": "the largest, over every balancing authority, of the sum of its tie flows = 3,800 MW (SRP)",
      "steps": [
       "For each balancing authority, add the flows on all its ties in that hour, exports positive and imports negative.",
-      "The largest sum: Salt River Project Agricultural Improvement and Power District (SRP), 5,559 MW; the next, Southern Company Services, Inc. - Trans (SOCO), about 2,284 MW.",
+      "The largest sum: Salt River Project Agricultural Improvement and Power District (SRP), 3,800 MW; the next, Hydro-Quebec TransEnergie (HQT), about 2,186 MW.",
       "The sum covers the ties between balancing authorities in the snapshot; EIA's regions and its country totals are left out, since they repeat the same flows."
      ],
-     "words": "In the same hour, which balancing authority exported the most power, net, to its neighbors? | Salt River Project Agricultural Improvement and Power District (SRP), a net export of  | . | the largest, over every balancing authority, of the sum of its tie flows =  |  (SRP) | For each balancing authority, add the flows on all its ties in that hour, exports positive and imports negative. | The largest sum:  | Salt River Project Agricultural Improvement and Power District (SRP),  | ; the next, Southern Company Services, Inc. - Trans (SOCO), about 2,284 MW. | The sum covers the ties between balancing authorities in the snapshot; EIA's regions and its country totals are left out, since they repeat the same flows.",
+     "words": "In the same hour, which balancing authority exported the most power, net, to its neighbors? | Salt River Project Agricultural Improvement and Power District (SRP), a net export of  | . | the largest, over every balancing authority, of the sum of its tie flows =  |  (SRP) | For each balancing authority, add the flows on all its ties in that hour, exports positive and imports negative. | The largest sum:  | Salt River Project Agricultural Improvement and Power District (SRP),  | ; the next, Hydro-Quebec TransEnergie (HQT), about 2,186 MW. | The sum covers the ties between balancing authorities in the snapshot; EIA's regions and its country totals are left out, since they repeat the same flows.",
      "figures": [
       {
        "where": "answer",
        "i": 1,
-       "k": "net|topexport|2026-11-15T04:00:00Z",
-       "v": 5559,
+       "k": "net|topexport|2026-12-27T04:00:00Z",
+       "v": 3800,
        "u": "MW",
-       "shown": "5,559"
+       "shown": "3,800"
       },
       {
        "where": "line",
        "i": 1,
-       "k": "net|topexport|2026-11-15T04:00:00Z",
-       "v": 5559,
+       "k": "net|topexport|2026-12-27T04:00:00Z",
+       "v": 3800,
        "u": "MW",
-       "shown": "5,559"
+       "shown": "3,800"
       },
       {
        "where": "step2",
        "i": 2,
-       "k": "net|topexport|2026-11-15T04:00:00Z",
-       "v": 5559,
+       "k": "net|topexport|2026-12-27T04:00:00Z",
+       "v": 3800,
        "u": "MW",
-       "shown": "5,559"
+       "shown": "3,800"
       }
      ]
     },
     {
      "id": "e4",
-     "q": "A default merchant battery at ERCOT's hub average, 100 MW / 400 MWh, financed with 60 percent debt at 8 percent over its 20-year life at Lazard's midpoint cost, owes 6,783,357 USD of debt service a year. In how many of the months held, 2018-07 to 2026-11, could its cash flow at best cover that month's share?",
+     "q": "A default merchant battery at ERCOT's hub average, 100 MW / 400 MWh, financed with 60 percent debt at 8 percent over its 20-year life at Lazard's midpoint cost, owes 6,783,357 USD of debt service a year. In how many of the months held, 2018-07 to 2026-11, could its cash flow cover that month's share, with perfect foresight of energy prices?",
      "tables": [
       "merchant_revenue_monthly"
      ],
      "day": null,
-     "answer": "At best, in 26 of 101 months; it fell short in 75 months even with perfect foresight. A real battery, which cannot see the day's prices in advance, earns less and covers fewer.",
+     "answer": "With perfect foresight of energy prices, in 26 of 101 months; it fell short in 75 months. A real battery cannot see the day's prices in advance, which costs it months. It also sells reserves, which this revenue leaves out: that would add months.",
      "line": "101 months - 75 months = 26",
      "steps": [
-      "Each month: the battery's arbitrage revenue (one cycle a day with perfect foresight, an upper bound) less fixed O&M, over one twelfth of the annual debt service: the debt service coverage ratio.",
+      "Each month: the battery's arbitrage revenue (one cycle a day with perfect foresight, optimistic and not an upper bound) less fixed O&M, over one twelfth of the annual debt service: the debt service coverage ratio.",
       "Months held: 101 months; months below 1.0x: 75 months.",
-      "Months covered, at best: 101 months - 75 months = 26.",
-      "At best, because the revenue is an upper bound, as the seller's tab notes: the battery knows each day's prices in advance; a real one captures a fraction of this."
+      "Months covered: 101 months - 75 months = 26.",
+      "The battery knows each day's energy prices in advance, as the seller's tab notes: the revenue is optimistic and not an upper bound (whole hours, one cycle a day, each day from empty). A real one captures a fraction of the energy spread, and adds what it is paid to hold reserves, which the battery page counts and this problem does not."
      ],
-     "words": "A default merchant battery at ERCOT's hub average, 100 MW / 400 MWh, financed with 60 percent debt at 8 percent over its 20-year life at Lazard's midpoint cost, owes 6,783,357 USD of debt service a year. In how many of the months held, 2018-07 to 2026-11, could its cash flow at best cover that month's share? | At best, in  |  of  | ; it fell short in  |  even with perfect foresight. A real battery, which cannot see the day's prices in advance, earns less and covers fewer. |  -  |  =  | Each month: the battery's arbitrage revenue (one cycle a day with perfect foresight, an upper bound) less fixed O&M, over one twelfth of the annual debt service: the debt service coverage ratio. | Months held:  | ; months below 1.0x:  | . | Months covered, at best:  |  -  |  =  | . | At best, because the revenue is an upper bound, as the seller's tab notes: the battery knows each day's prices in advance; a real one captures a fraction of this.",
+     "words": "A default merchant battery at ERCOT's hub average, 100 MW / 400 MWh, financed with 60 percent debt at 8 percent over its 20-year life at Lazard's midpoint cost, owes 6,783,357 USD of debt service a year. In how many of the months held, 2018-07 to 2026-11, could its cash flow cover that month's share, with perfect foresight of energy prices? | With perfect foresight of energy prices, in  |  of  | ; it fell short in  | . A real battery cannot see the day's prices in advance, which costs it months. It also sells reserves, which this revenue leaves out: that would add months. |  -  |  =  | Each month: the battery's arbitrage revenue (one cycle a day with perfect foresight, optimistic and not an upper bound) less fixed O&M, over one twelfth of the annual debt service: the debt service coverage ratio. | Months held:  | ; months below 1.0x:  | . | Months covered:  |  -  |  =  | . | The battery knows each day's energy prices in advance, as the seller's tab notes: the revenue is optimistic and not an upper bound (whole hours, one cycle a day, each day from empty). A real one captures a fraction of the energy spread, and adds what it is paid to hold reserves, which the battery page counts and this problem does not.",
      "figures": [
       {
        "where": "answer",
@@ -3112,7 +3133,7 @@
     },
     {
      "id": "e5",
-     "q": "During Winter Storm Uri, February 2021 (the 18 days from 2021-02-07 to 2021-02-24), what did the same 100 MW merchant solar plant at ERCOT's hub average earn, against as many normal days before the storm?",
+     "q": "During Winter Storm Uri, February 2021 (the 18 days from 2021-02-07 to 2021-02-24), what did the same 100 MW merchant solar plant at ERCOT's hub average earn, against as many normal days: the average of the same dates in 2019 and 2020?",
      "tables": [
       "merchant_revenue_monthly",
       "event_window_daily"
@@ -3123,11 +3144,11 @@
      "steps": [
       "Each day's revenue: the plant's hourly output (the fleet's shape that day) times the hour's real-time price, added up.",
       "Add the 18 days of the event window: 12,382,219.96 USD.",
-      "A normal day: the mean of the baseline days of the same event (the same dates of earlier years): 8,758.96 USD. A normal week is seven of them, 61,312.70 USD.",
+      "A normal day: the average of the same dates in 2019 and 2020, the baseline days of the same event: 8,758.96 USD. A normal week is seven of them, 61,312.70 USD.",
       "As many normal days as the storm lasted: 8,758.96 USD x 18 days = 157,661.22 USD.",
       "The ratio: 12,382,219.96 USD / 157,661.22 USD = 78.54 times."
      ],
-     "words": "During Winter Storm Uri, February 2021 (the 18 days from 2021-02-07 to 2021-02-24), what did the same 100 MW merchant solar plant at ERCOT's hub average earn, against as many normal days before the storm? | Over the storm's  |  it earned  | ; as many normal days earned  | :  |  as much. |  / ( |  x  | ) =  | Each day's revenue: the plant's hourly output (the fleet's shape that day) times the hour's real-time price, added up. | Add the  |  of the event window:  | . | A normal day: the mean of the baseline days of the same event (the same dates of earlier years):  | . A normal week is seven of them,  | . | As many normal days as the storm lasted:  |  x  |  =  | . | The ratio:  |  /  |  =  | .",
+     "words": "During Winter Storm Uri, February 2021 (the 18 days from 2021-02-07 to 2021-02-24), what did the same 100 MW merchant solar plant at ERCOT's hub average earn, against as many normal days: the average of the same dates in 2019 and 2020? | Over the storm's  |  it earned  | ; as many normal days earned  | :  |  as much. |  / ( |  x  | ) =  | Each day's revenue: the plant's hourly output (the fleet's shape that day) times the hour's real-time price, added up. | Add the  |  of the event window:  | . | A normal day: the average of the same dates in 2019 and 2020, the baseline days of the same event:  | . A normal week is seven of them,  | . | As many normal days as the storm lasted:  |  x  |  =  | . | The ratio:  |  /  |  =  | .",
      "figures": [
       {
        "where": "answer",
@@ -3293,6 +3314,328 @@
   }
  },
  "edition": {
+  "2026-11-21": {
+   "know-your-grid": {
+    "teacher": {
+     "figures": 36,
+     "found": 36,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "prices-and-your-bill": {
+    "teacher": {
+     "figures": 44,
+     "found": 44,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "when-the-grid-broke": {
+    "teacher": {
+     "figures": 26,
+     "found": 26,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "storage-and-taxes": {
+    "teacher": {
+     "figures": 45,
+     "found": 45,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "networks-and-money": {
+    "teacher": {
+     "figures": 36,
+     "found": 36,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "who-trades-with-whom": {
+    "teacher": {
+     "figures": 72,
+     "found": 72,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "storm-across-the-country": {
+    "teacher": {
+     "figures": 82,
+     "found": 82,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "under-the-ground-and-in-the-wind": {
+    "teacher": {
+     "figures": 50,
+     "found": 50,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "where-energy-goes": {
+    "teacher": {
+     "figures": 56,
+     "found": 56,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "your-own-balancing-authority": {
+    "teacher": {
+     "figures": 66,
+     "found": 66,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "2026-11-20": {
+   "know-your-grid": {
+    "teacher": {
+     "figures": 36,
+     "found": 36,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "prices-and-your-bill": {
+    "teacher": {
+     "figures": 40,
+     "found": 40,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "when-the-grid-broke": {
+    "teacher": {
+     "figures": 26,
+     "found": 26,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "storage-and-taxes": {
+    "teacher": {
+     "figures": 45,
+     "found": 45,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "networks-and-money": {
+    "teacher": {
+     "figures": 36,
+     "found": 36,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "who-trades-with-whom": {
+    "teacher": {
+     "figures": 72,
+     "found": 72,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "storm-across-the-country": {
+    "teacher": {
+     "figures": 82,
+     "found": 82,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "under-the-ground-and-in-the-wind": {
+    "teacher": {
+     "figures": 50,
+     "found": 50,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "where-energy-goes": {
+    "teacher": {
+     "figures": 56,
+     "found": 56,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "your-own-balancing-authority": {
+    "teacher": {
+     "figures": 66,
+     "found": 66,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
   "2026-10-15": {
    "know-your-grid": {
     "teacher": {
@@ -3311,14 +3654,14 @@
    },
    "prices-and-your-bill": {
     "teacher": {
-     "figures": 43,
-     "found": 43,
+     "figures": 38,
+     "found": 38,
      "missing": []
     },
     "students_frozen": 0,
     "students_rows_links": [
      true,
-     true,
+     false,
      true,
      true,
      true
@@ -3386,6 +3729,15 @@
   "credit",
   "network-hour",
   "seller",
-  "storm-days"
+  "storm-days",
+  "page-file",
+  "trade-month",
+  "storm-hour",
+  "layer-by-id",
+  "industry-pick",
+  "authority-pick",
+  "report-card-place",
+  "report-card-hours",
+  "report-card-same-hours"
  ]
 }
