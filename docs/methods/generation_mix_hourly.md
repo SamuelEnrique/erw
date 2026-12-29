@@ -56,6 +56,18 @@ Why each test, from what the workbooks hold:
   At 5 percent, 36 of PJM's 93 months could be written; at 10 percent, 74; at 15 percent, 91 (January 2020 and
   June 2022 stay unwritten). The hours are kept, and the shares are of the sources. This is
   a choice, and the one in this method most open to another answer.
+  - **The cause (chain 1010, 29 December 2026).** PJM's generation by fuel sits one hour early to 11 February 2025,
+    each Eastern day turned within itself. EIA's total was mended on 18 August 2020. Between those two days the
+    total is on time and the sources are not, so the two part wherever generation moves fast. On EIA's six-month
+    files as read on 28 December 2026, by the Eastern day of the local clock: to 17 August 2020 the sources add up
+    to the total at the same hour (median gap 0.0 percent); from 18 August 2020 to 11 February 2025 they fit the
+    total one hour on within the same Eastern day (0.3 percent, against 1.7 at the same hour), the day's last hour
+    fitting the day's own first; from 12 February 2025 the same hour again (0.3 percent). 2,618 hours part by 5 to
+    15 percent from 18 August 2020 to 11 February 2025, 676 of them at the last hour of the Eastern day and 610 at
+    5 in the morning; with the sources' day turned back by the hour, 44 do. The register of known data faults
+    holds the full measure.
+  - The looser test is left as it is (the owner's instruction of 29 December 2026). No hour of PJM's is turned
+    back in the tables yet: that waits for a rebuild, and whether 5 percent would then do is not tried.
 - **The main sources.** EIA's workbook holds no hydro for California from October 2019 to mid August 2020 (blank in
   97 to 100 percent of the hours of those months). EIA's total leaves it out too, so the sources still add up to it;
   what shows the fault is EIA's balance, demand against net generation less interchange, which is off by 9 to 15
