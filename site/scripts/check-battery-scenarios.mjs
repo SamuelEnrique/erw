@@ -264,7 +264,7 @@ try {
   const r0 = F.resultOf(d, s.l12kw);
   check(near(s.cells["a|npv"].raw, r0.npv) && near(s.cells["a|toll"].raw, r0.toll) && near(s.cells["a|tail"].raw, r0.tail.pv) && (r0.irr === null ? s.cells["a|irr"].raw === null : near(s.cells["a|irr"].raw, r0.irr)),
     "NPV, IRR, the toll and the tail are the library's on the page's revenue", `${s.cells["a|npv"].text} | ${s.cells["a|irr"].text} | ${s.cells["a|toll"].text} | ${s.cells["a|tail"].text}`);
-  check(/^Scenario A, 100 MW, 4-hour: at a hurdle rate of 12 percent and after federal income tax at 21 percent, NPV is USD -?[\d,.]+( million| billion)?\.$/.test(s.sentence ?? ""), "the sentence states the number", s.sentence ?? "");
+  check(/^Scenario A, 100 MW, 4-hour: at a hurdle rate of 12 percent and after federal income tax at 21 percent, NPV is USD -?[\d,.]+( million| billion)?, with no investment tax credit\. At the 30 percent federal credit, for a project that qualifies, it would be USD -?[\d,.]+( million| billion)?\.$/.test(s.sentence ?? ""), "the sentence states the number, and with no credit set what the federal credit would make it (chain 1010, BAT-08: it ended at the number)", s.sentence ?? "");
   check(s.steps === "held" && JSON.stringify(s.fields.find((f) => f.key === "rte").options) === JSON.stringify(STEPS.rte_steps.map(String)) && JSON.stringify(s.fields.find((f) => f.key === "cycles").options) === JSON.stringify(STEPS.cycle_steps.map(String)),
     "efficiency and cycles offer exactly the steps the model was run at", `${s.steps}: ${s.stepsText}`);
   await shot("scenarios-default-desktop", 1280);
@@ -295,7 +295,7 @@ try {
   check(near(s.cells["b|npv"].raw, rb.npv) && near(s.cells["b|tail"].raw, rb.tail.pv) && /years 11 to 20/.test(s.cells["b|tail"].text) && near(s.cells["b|toll"].raw, rb.toll), "B's NPV, toll and tail follow (a ten-year term leaves years 11 to 20)", `${s.cells["b|npv"].text} | ${s.cells["b|toll"].text} | ${s.cells["b|tail"].text}`);
   check(s.headA.length === 5 && s.headB.length === 5 && s.words === "B: capex USD 1,110 per kW against 1,300; term 10 years against 20; round-trip efficiency 92 percent against 86; cycles a day 2 against 1; hurdle rate 10 percent against 12.", "five differences, in the headers and in words", s.words);
   check(s.chartView === "b" && /scenario B/.test(s.legend), "the chart follows the scenario in view");
-  check(/^Scenario A, 100 MW, 4-hour: at a hurdle rate of 12 percent and after federal income tax at 21 percent, NPV is USD /.test(s.sentence ?? "") && (s.sentence ?? "").endsWith(`NPV is ${s.cells["a|npv"].text.match(/^USD -?[\d.,]+( million| billion)?/)[0]}.`),
+  check(/^Scenario A, 100 MW, 4-hour: at a hurdle rate of 12 percent and after federal income tax at 21 percent, NPV is USD /.test(s.sentence ?? "") && (s.sentence ?? "").includes(`NPV is ${s.cells["a|npv"].text.match(/^USD -?[\d.,]+( million| billion)?/)[0]}, with no investment tax credit.`),   // chain 1010, BAT-08: the sentence goes on after the number
     "the sentence under the table states scenario A, the headline's scenario, with B in view (session 195)", s.sentence ?? "");
 
   // 7: the sensitivity chart

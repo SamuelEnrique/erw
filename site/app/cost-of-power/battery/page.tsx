@@ -30,6 +30,7 @@ import { V } from "./nums";
 import { NODE_LIST, placeNotes } from "./place";
 import { internalView, reviewRows, rowsOf, stressRowsOf } from "./read";
 import { RealFleet } from "./RealFleet";   // chain 1010, BAT-01: the model's battery beside Texas's real fleet, under the headline
+import { AlwaysAvailable, RegulationCalled } from "./Said";   // chain 1010, BAT-11 and BAT-13: in the note under the income
 import { REAL_FLEET, realFleet } from "@/lib/battery/realfleet";
 import { BatteryCharts, BatteryDecisions, BatteryHeadline, BatterySensitivity, Scenarios } from "./Scenarios";
 import { Settings } from "./Settings";
@@ -134,12 +135,13 @@ export default async function Battery({ searchParams }: { searchParams: Promise<
   // nodes wider than the hub; the twelve months' means weighted by the days held. Shown beside the figures, added to none.
   const l12m = lastTwelve(ms)?.map((r) => r.m) ?? [];
   // chain 820, session 15005 (the laptop's row FW19): ERCOT's twelve months stop while its ancillary prices are held
-  // (ERCOT's hourly ancillary service prices, newest hour 30 October 2026, held by the ruling of 6 November 2026). Said in the internal view only,
+  // (ERCOT's hourly ancillary service prices, newest hour 30 October 2026, held by the ruling of 6 November 2026). Said in the internal view only
+  // until chain 1010 (item BAT-15, the owner's list): a visitor is shown the note too, whole, since the months a visitor reads stop there as well;
   // and only while the newest month held is two or more months behind the current one (one is the usual lag)
   const lastHeld = l12m.length === 12 ? l12m[11] : null;
   const now = new Date();
   const behind = lastHeld ? now.getUTCFullYear() * 12 + now.getUTCMonth() - (Number(lastHeld.slice(0, 4)) * 12 + Number(lastHeld.slice(5, 7)) - 1) : 0;
-  const ercotWaits = internal && asked.grid === "ercot" && lastHeld !== null && behind >= 2;
+  const ercotWaits = asked.grid === "ercot" && lastHeld !== null && behind >= 2;
   const nodeRead = asked.grid === "ercot" && g.entity === "ercot:HB_HUBAVG" && l12m.length === 12 ? await storageRows() : null;
   type NodeMonth = { m: string; ts: string } & Record<(typeof nodeVars)[number], number>;
   const nodeMonths: NodeMonth[] | null = nodeRead?.ok ? (() => {
@@ -281,6 +283,8 @@ export default async function Battery({ searchParams }: { searchParams: Promise<
                       Session 296: kept in view, not a hover tip, for its checked number and its link */}
                   <p className="mt-2 max-w-3xl text-xs text-muted" data-income-note="1">
                     Energy is priced at {g.name}&apos;s {g.at ?? `${g.hub} hub`}, not the battery&apos;s own node; reserves are paid for being held and are assumed never called.
+                    {/* chain 1010, items BAT-13 and BAT-11 (Said.tsx): what ERCOT's telemetry shows of regulation, and what the model's battery is beside the real fleet */}
+                    <RegulationCalled grid={x.grid} more={<Link href={`${ALGORITHM}#said-beside`}>What that is worth is in the method</Link>} /><AlwaysAvailable grid={x.grid} />
                     {top ? <> {topName} alone is <V pre={key} s="top_share" v={st("top_share")} /> percent of everything this battery would have earned in the {held.length} months held; leave it out of your window to see the average without it.</> : null}
                     {" "}<Link href={`${ALGORITHM}#cannot-see`}>What else the model cannot see</Link>.
                     {/* session 7519 (the read, row 2): where the site holds a settlement point by its name, and two side by side */}

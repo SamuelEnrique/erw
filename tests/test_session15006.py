@@ -110,7 +110,9 @@ class FW17To20(unittest.TestCase):
 
     def test_fw19_ercot_months_wait_said_in_the_internal_view(self):
         p = read("site", "app", "cost-of-power", "battery", "page.tsx")
-        self.assertIn('const ercotWaits = internal && asked.grid === "ercot" && lastHeld !== null && behind >= 2;', p)
+        # chain 1010, item BAT-15 (the owner's list): the note is shown to a visitor too, so the condition no longer asks
+        # for the internal view (it read `internal && asked.grid === "ercot" && ...`). The test keeps its name.
+        self.assertIn('const ercotWaits = asked.grid === "ercot" && lastHeld !== null && behind >= 2;', p)
         self.assertIn('data-ercot-months-wait="1"', p)
         self.assertIn("robots", p[p.index('data-ercot-months-wait="1"'):][:600])
 

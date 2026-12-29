@@ -46,6 +46,7 @@ import {
   debtYears,
 } from "@/lib/battery/finance";
 import { CHARTS, HEADS, isViewParam, viewQuery, type View as PageView } from "@/lib/battery/view";
+import { FEDERAL_CREDIT, LENDER_COVER } from "@/lib/battery/said";   // chain 1010, BAT-02 and BAT-08
 import { U, V } from "./nums";
 import { ViewCtx } from "./ViewState";
 import { StormCap, StormCapped } from "./Storm";
@@ -192,6 +193,16 @@ function CapacityLeftOut({ x, where, a, kw, ctx }: { x: Inputs; where: "headline
   );
 }
 
+/** Chain 1010, item BAT-02: beside the debt coverage, what kind of figure it is and what a lender asks. The page's
+ * coverage is worked out on prices the battery knew when it was scheduled (both strategies); a lender sizes debt on the
+ * cash flow it expects ahead. The 2.0 is a publisher's figure, typed once with its document (lib/battery/said.ts). */
+function LenderCover() {
+  return (
+    <span data-said="lender-cover"> This is coverage on prices known in advance. Banks ask about {LENDER_COVER.times.toFixed(1)} times of expected cash flow from a battery with no contract.
+      {" "}<a href={LENDER_COVER.url} rel="noopener">{LENDER_COVER.source}</a>.</span>
+  );
+}
+
 /** The summary sentence and the headline numbers, computed from scenario A. At the model's own efficiency and
  * cycle limit, with no contract, every figure carries the check key the page always wrote (bs|<inputs>|<stat>, the
  * inputs with A's fixed O&M and debt payments), so scripts/check-values.mjs recomputes it from the table. With a
@@ -232,7 +243,7 @@ export function BatteryHeadline({ ms, x, gridName, gridFrom }: { ms: Month[]; x:
       value={v.units === "kw" ? <>USD <V pre={key} s="p10_36_kw" v={bad ? bad.total! / 1000 : null} keyed={false} /><span className="ml-1 font-sans text-sm text-muted">per kW</span></> : <>USD <U pre={key} s="p10_36" v={bad ? Math.round(bad.total! * x.mw) : null} keyed={model} /></>}
       note={bad && w36 ? <>{monthName(bad.m)}. One month in ten of the <V pre={key} s="n36" v={w36.months.length} keyed={model} /> months held from {monthName(w36.months[0].m)} to {monthName(w36.to)} would have earned this or less{w36.months.length < 36 ? `: ${gridName} is held from ${gridFrom}` : ""}.</> : null} />,
     cover: <HeadlineNumber key="cover" label="Debt coverage, last twelve months" value={noDebt ? <span data-no-debt="2">No debt</span> : <><V pre={key} s="cover" v={cover} keyed={keyed} /><span className="ml-1 font-sans text-sm text-muted">times</span></>}
-      note={l12 ? <>{monthName(l12[0].m)} to {monthName(l12[11].m)}: {contracted ? <span data-headline-contract="2">scenario A&apos;s contract ({plain(a.cshare)} percent at USD {plain(a.cprice)} per kW-month) plus the market on the rest, </span> : "revenue "}less fixed O&amp;M, over debt payments of USD <U pre={key} s="ds" v={y.ds} /> a year: scenario A&apos;s debt, {plain(a.share)} percent of the cost at {plain(a.rate)} percent over {plain(debtYears(a))} years.</> : <>No twelve consecutive months are held.</>} />,
+      note={l12 ? <>{monthName(l12[0].m)} to {monthName(l12[11].m)}: {contracted ? <span data-headline-contract="2">scenario A&apos;s contract ({plain(a.cshare)} percent at USD {plain(a.cprice)} per kW-month) plus the market on the rest, </span> : "revenue "}less fixed O&amp;M, over debt payments of USD <U pre={key} s="ds" v={y.ds} /> a year: scenario A&apos;s debt, {plain(a.share)} percent of the cost at {plain(a.rate)} percent over {plain(debtYears(a))} years.{noDebt ? null : <LenderCover />}</> : <>No twelve consecutive months are held.</>} />,
     npv: <HeadlineNumber key="npv" label="NPV at the hurdle rate" value={r ? <span data-headline-raw={r.npv}>{money(r.npv)}</span> : none}
       note={r ? <>To equity, scenario A, at {plain(a.hurdle)} percent{afterTax(a, ", ")}: USD {num(r.npv)} per kW for {size}.<CapacityLeftOut x={x} where="headline" a={a} kw={kw} ctx={ctx} /></> : <>No twelve consecutive months are held.</>} />,
     irr: <HeadlineNumber key="irr" label="IRR" value={r ? (r.irr === null || r.irrWhy.kind === "noequity" ? <span className="text-muted" data-headline-raw="">none</span> : <span data-headline-raw={r.irr}>{num(r.irr, 1)}<span className="ml-1 font-sans text-sm text-muted">percent</span></span>) : none}
@@ -446,7 +457,9 @@ export function Scenarios({ x, carbon = null, carbonMarginal = null, carbonOn = 
       (c) => (c.rev?.bad ? { v: usd(c.rev.bad.total! * x.mw), raw: Math.round(c.rev.bad.total! * x.mw), note: `${monthName(c.rev.bad.m)}, of ${c.rev.n36} months` } : none)),
     row("coverage", "Debt coverage", "last twelve months: the contract plus the market on the rest, less fixed O&M, over debt payments",
       (c) => (c.r ? (c.r.coverage === null ? { v: "no debt", raw: null } : { v: `${num(c.r.coverage)} times`, raw: c.r.coverage, note: `${contractNote(c)}debt payments ${usd(c.r.debt * scale)} a year` }) : none)),
-    row("npv", "NPV at the hurdle rate", `to equity, for ${size}`,
+    // chain 1010, item BAT-16: what the years of the NPV are made of (lib/battery/finance.ts, revenueInYear and flows:
+    // the twelve months' revenue falling by the degradation alone, the fixed O&M one number, no inflation on either)
+    row("npv", "NPV at the hurdle rate", `to equity, for ${size}. Revenue is held flat in money for the life, less the fade, and so is fixed O&M.`,
       (c) => (c.r ? { v: usd(c.r.npv * scale), raw: c.r.npv, note: `USD ${num(c.r.npv)} per kW at ${plain(c.y.hurdle)} percent${afterTax(c.y, ", ")}` } : none)),
     row("irr", "IRR", "to equity, percent a year",
       (c) => (c.r ? (c.r.irrWhy.kind === "noequity" || c.r.irrWhy.kind === "several" /* chain 820, session 15005 (FW4, FW22: the value as before, the rates in the note) */ ? { v: c.r.irr === null || c.r.irrWhy.kind === "noequity" ? "none" : `${num(c.r.irr, 1)} percent`, raw: c.r.irrWhy.kind === "noequity" ? null : c.r.irr, note: `${irrWords(c.r.irrWhy, (v) => num(v, 1))}${afterTax(c.y, "; ")}` } : c.r.irr === null ? { v: "none", raw: null, note: `no single rate from -99 to 1,000 percent sets NPV${afterTax(c.y, ", ", ",")} to zero` } : { v: `${num(c.r.irr, 1)} percent`, raw: c.r.irr, note: afterTax(c.y) || undefined }) : none)),
@@ -486,7 +499,10 @@ export function Scenarios({ x, carbon = null, carbonMarginal = null, carbonOn = 
         differing={differing(s.a, s.b)} short={(k, v) => SPECS[k as Key].short(v)} differs={differenceWords(s.a, s.b)}
         sentence={cols.a.r ? (
           <p className="mt-3 max-w-3xl text-sm" data-npv-sentence="a">
-            Scenario A, {size}: at a hurdle rate of {plain(s.a.hurdle)} percent{afterTax(s.a, " and ")}, NPV is {usd(cols.a.r.npv * scale)}.
+            Scenario A, {size}: at a hurdle rate of {plain(s.a.hurdle)} percent{afterTax(s.a, " and ")}, NPV is {usd(cols.a.r.npv * scale)}{/* chain 1010, item BAT-08: with no credit set, say so and give the NPV at the federal credit, by the page's own finance */}
+            {(s.a.itc ?? 0) === 0 && cols.a.rev?.l12 != null
+              ? <span data-no-credit="1" data-raw={resultOf({ ...s.a, itc: FEDERAL_CREDIT }, cols.a.rev.l12, ctx).npv}>, with no investment tax credit. At the {FEDERAL_CREDIT} percent federal credit, for a project that qualifies, it would be {usd(resultOf({ ...s.a, itc: FEDERAL_CREDIT }, cols.a.rev.l12, ctx).npv * scale)}.</span>
+              : "."}
             <CapacityLeftOut x={x} where="sentence" a={s.a} kw={cols.a.rev?.l12 ?? null} ctx={ctx} />
           </p>
         ) : null}
