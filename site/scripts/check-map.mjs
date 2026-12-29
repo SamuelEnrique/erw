@@ -45,7 +45,9 @@ function expected(c) {
 function pieces(t) {
   const [op, pl, q, dc] = t.byKind;
   const out = [];
-  if (op.rows + pl.rows) out.push(`${whole(op.rows + pl.rows)} `, `${whole(op.mw + pl.mw)} MW`);
+  // chain 1010, AST-06: the operating and the planned units are printed apart, each with its MW; one kind as before
+  if (op.rows && pl.rows) out.push(`${whole(op.rows)} operating units, ${whole(op.mw)} MW, and ${whole(pl.rows)} planned units, ${whole(pl.mw)} MW, of EIA`);
+  else if (op.rows + pl.rows) out.push(`${whole(op.rows + pl.rows)} `, `${whole(op.mw + pl.mw)} MW`);
   if (q.rows) out.push(`${whole(q.rows)} queue positions`, `${whole(q.mw)} MW requested`);
   if (dc.rows) out.push(`${whole(dc.rows)} datacenters`);
   return out;

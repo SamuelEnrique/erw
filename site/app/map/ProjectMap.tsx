@@ -404,11 +404,12 @@ function Sentence({ f, choice, sum, sized }: { f: MapFace; choice: Choice; sum: 
   const near = nearOf(choice);
   const within = near ? <span data-map-near-said="1">, within {near.miles.toLocaleString("en-US")} {near.miles === 1 ? "mile" : "miles"} of {near.la}, {near.lo}</span> : null;
   const [op, pl, q, dc] = sum.byKind;
-  const units = op.rows + pl.rows;
-  const unitWord = op.rows && pl.rows ? "generating units" : op.rows ? "operating units" : "planned units";
   const parts: ReactNode[] = [];
   const su = srcOf(f, KIND.operating), sq = srcOf(f, KIND.queue), sd = srcOf(f, KIND.datacenter);
-  if (units) parts.push(<span key="u"><strong data-source={su}>{whole(units)}</strong> {unitWord} of EIA&apos;s inventory of {f.vintage}, <strong data-source={su}>{whole(op.mw + pl.mw)} MW</strong></span>);
+  // chain 1010, AST-06: the operating and the planned units are printed apart, each with its own MW (sum.byKind): a fleet
+  // that runs and a list of plans are not one figure (one count and one MW of the two until then). One kind reads as before.
+  if (op.rows && pl.rows) parts.push(<span key="u" data-map-units-apart="1"><strong data-source={su}>{whole(op.rows)}</strong> operating units, <strong data-source={su}>{whole(op.mw)} MW</strong>, and <strong data-source={su}>{whole(pl.rows)}</strong> planned units, <strong data-source={su}>{whole(pl.mw)} MW</strong>, of EIA&apos;s inventory of {f.vintage}</span>);
+  else if (op.rows || pl.rows) { const one = op.rows ? op : pl; parts.push(<span key="u"><strong data-source={su}>{whole(one.rows)}</strong> {op.rows ? "operating units" : "planned units"} of EIA&apos;s inventory of {f.vintage}, <strong data-source={su}>{whole(one.mw)} MW</strong></span>); }
   if (q.rows) parts.push(<span key="q"><strong data-source={sq}>{whole(q.rows)}</strong> queue positions, <strong data-source={sq}>{whole(q.mw)} MW</strong> requested</span>);
   if (dc.rows) parts.push(<span key="d"><strong data-source={sd}>{whole(dc.rows)}</strong> datacenters, {dc.withMw ? <><strong data-source={sd}>{whole(dc.mw)} MW</strong> stated at <span data-source={sd}>{whole(dc.withMw)}</span> of them</> : <>no MW stated</>}</span>);
   return (
