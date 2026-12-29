@@ -247,10 +247,11 @@ function NumberInput({ f, value, onValue }: { f: FieldDef; value: number | null;
 // ---- A and B side by side ------------------------------------------------------------------------------------------
 type Line = { key: string; label: string; tip: string; tipFor?: (x: Record<View, Inputs>, P: Params) => string; figure: string; fmt: (v: number) => string; why?: (r: Result, x: Inputs) => string | null };
 const LINES: Line[] = [
-  { key: "cjobs", label: "Construction jobs", tip: "Job-years over the build (one is a full-time job for a year): on site, in the state's supply chain and induced by the wages' spending. JEDI's per-MW construction figures, scaled by the spending.", figure: "c:jobs:total", fmt: jobs },
+  // chain 1010, IMP-11: the two construction rows hold job-years, and their labels say so ("Construction jobs" until then)
+  { key: "cjobs", label: "Construction job-years", tip: "Job-years over the build (one is a full-time job for a year): on site, in the state's supply chain and induced by the wages' spending. JEDI's per-MW construction figures, scaled by the spending.", figure: "c:jobs:total", fmt: jobs },
   { key: "ojobs", label: "Operating jobs, each year", tip: "Full-time jobs in each year the plant runs, all three effects. JEDI's per-MW operating figures; for solar, JEDI's 2010 operating costs give an upper reading, so the field Operating spending starts at EIA's later running cost without the land lease (its hover has the figures); at 100 the jobs are JEDI's own.", figure: "o:jobs:total", fmt: jobs },
   // the on-site jobs beside the three effects together (decided by chain 795 on 29 November 2026)
-  { key: "cjobsite", label: "Construction jobs on site", tip: "Of the construction job-years, those on site: JEDI's on-site effect alone, without the supply chain and the induced jobs. Source: NLR's JEDI models.", figure: "c:jobs:onsite", fmt: jobs },
+  { key: "cjobsite", label: "Construction job-years on site", tip: "Of the construction job-years, those on site: JEDI's on-site effect alone, without the supply chain and the induced jobs. Source: NLR's JEDI models.", figure: "c:jobs:onsite", fmt: jobs },
   { key: "ojobsite", label: "Operating jobs on site, each year", tip: "Of the operating jobs, those on site: JEDI's on-site effect alone. Source: NLR's JEDI models.", figure: "o:jobs:onsite", fmt: jobs },
   { key: "cearn", label: "Construction earnings", tip: "Wages, salaries and benefits of those jobs over the build, in 2025 dollars.", figure: "c:earnings:total", fmt: usd },
   { key: "oearn", label: "Operating earnings, each year", tip: "Wages, salaries and benefits of the operating jobs each year, in 2025 dollars.", figure: "o:earnings:total", fmt: usd },
@@ -278,6 +279,14 @@ const LINES: Line[] = [
     why: (r) => (r.pv.taxes === null ? "not held: every tax of this case is either not held or a true zero, so no sum is given" : null) },
   { key: "pvearn", label: "Earnings, present value", tip: "Every year's earnings discounted the same way.", figure: "pv:earnings", fmt: usd },
 ];
+
+/** Chain 1010, IMP-11: under a construction row's job-years, a build longer than a year said as jobs a year (the model
+ *  spreads construction evenly over its years; a datacenter holds its workers on site in every construction year) */
+const CONSTRUCTION_ROWS = new Set(["cjobs", "cjobsite"]);
+function perYear(key: string, v: number, build: number): ReactNode {
+  if (!CONSTRUCTION_ROWS.has(key) || !(build > 1) || !(v > 0)) return null;
+  return <span className="block whitespace-normal text-xs italic text-muted" data-per-year={v / build} data-build-years={build}>about {jobs(v / build)} a year for {plain(build, 0)} years</span>;
+}
 
 /** Chain 1010, IMP-09: what share of a plant's earnings the income tax is worked on (lib/forecast.ts, wageShare). JEDI's
  *  earnings hold benefits; until a publisher's share of wages is typed (data/forecast/earnings_wages.json) the whole is taxed. */
@@ -379,6 +388,7 @@ function Compare({ sc, names, dcNames, P, P2 }: { sc: Record<View, Scn>; names: 
     // chain 1010, IMP-04: the total under it adds that same tax, so it carries the same words whenever the sales cell does
     const before = (key === "sales" || key === "pvtax") && (!s.r.exemption.held || !!P2.rules.states[s.x.state]?.sales_exemption?.discretionary);
     return <td key={p} className={cls} data-cell={`${p}|${key}`}><Num check={`${dcKey(s.x)}|${figure}`} raw={v}>{dcDisplay(figure!, v)}</Num>
+      {perYear(key, v, s.x.build)}
       {left.length ? <span className="block whitespace-normal text-xs italic text-muted" data-left-out={left.map((l) => l.key).join(",")}>without {orList(left.map((l) => l.words))}</span> : null}
       {onsite ? <span className="block whitespace-normal text-xs italic text-muted" data-onsite-only="1" title={s.r.chain.note}>on site only</span> : null}
       {before ? <span className="block whitespace-normal text-xs italic text-muted" data-before-exemption="1" title={DC_UNREAD_EXEMPTION[s.x.state] ?? s.r.exemption.note}>before any exemption</span> : null}</td>;
@@ -421,6 +431,7 @@ function Compare({ sc, names, dcNames, P, P2 }: { sc: Record<View, Scn>; names: 
                   // fault 11: a short word in the cell, the reason in its hover (a long reason widened the table past its column)
                   if (v === null) return <td key={p} className={`${cls} italic text-muted`} data-cell={`${p}|${l.key}`}><span className="cursor-help border-b border-dotted border-muted" title={why ?? "not held"}>{l.key === "sev" && x[p].tech !== "natural_gas" ? "none" : "not held"}</span></td>;
                   return <td key={p} className={cls} data-cell={`${p}|${l.key}`}><Num check={`${inputsKey(x[p])}|${l.figure}`} raw={v}>{displayOf(l.figure, v)}</Num>
+                    {perYear(l.key, v, x[p].build)}
                     {/* session 30033 (row C990-17): a plant's total said nothing of the tax it leaves out; the datacenter's cell did */}
                     {l.key === "pvtax" && !res.property.held ? <span className="block whitespace-normal text-xs italic text-muted" data-left-out="property" title="Property tax is not included: its rates are each locality's. Type the locality's own rate to add it.">without property tax</span> : null}</td>;
                 })}
