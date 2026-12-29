@@ -69,7 +69,7 @@ export const figureTier = (unit: string): string => (unit === "USD" ? "0" : unit
 function keyOf(r: MonitorRow, k: SortKey, today = ""): string | number | null {
   switch (k) {
     case "significance": return r.significance ?? null;
-    case "next": return nextOf(r, today)?.date ?? null;
+    case "next": return nextOf(r, today)?.date || null;   // chain 1010, AST-04: a step with no date printed sorts as no date
     case "figure": return r.figure ? r.figure.value * (MW_PER[r.figure.unit] ?? 1) : null;
     case "n": return r.n;
     case "sector": return r.sector ?? null;
@@ -215,12 +215,15 @@ export const lastDateOf = (rows: MonitorRow[]): string => rows.reduce((m, r) => 
  *  row 4): `last` is the file's newest document date; when it is before today the week is the seven days to it
  *  (`stale`), since the file holds nothing after it, and the month ahead still runs from today. */
 export function calendarOf(rows: MonitorRow[], today: string, last = ""): Calendar {
+  // chain 1010, AST-04: a withdrawn record has no line in the month ahead (its dated steps are those of the document it
+  // withdrew), and neither has a record whose dates are not printed (DATES_NOT_READ)
+  const stepped = rows.filter((r) => r.status !== "withdrawn" && !(r.id in DATES_NOT_READ));
   const stale = !!last && last < today;
   const weekTo = stale ? last : today;
   const weekFrom = day(weekTo, -7), aheadTo = day(today, 30);
   const week = rows.filter((r) => r.date >= weekFrom && r.date <= weekTo).sort((a, b) => (a.date !== b.date ? (a.date < b.date ? 1 : -1) : a.id < b.id ? -1 : 1));
   const ahead: { row: MonitorRow; step: CalStep }[] = [];
-  for (const r of rows) for (const s of ((r as MonitorRow & { steps?: CalStep[] }).steps ?? [])) if (s.date >= today && s.date <= aheadTo) ahead.push({ row: r, step: s });
+  for (const r of stepped) for (const s of ((r as MonitorRow & { steps?: CalStep[] }).steps ?? [])) if (s.date >= today && s.date <= aheadTo) ahead.push({ row: r, step: s });
   ahead.sort((a, b) => (a.step.date !== b.step.date ? (a.step.date < b.step.date ? -1 : 1) : a.row.id < b.row.id ? -1 : a.row.id > b.row.id ? 1 : a.step.kind < b.step.kind ? -1 : 1));
   return { today, weekFrom, weekTo, stale, aheadTo, week, ahead };
 }
@@ -234,11 +237,21 @@ export function floorHidden(rows: MonitorRow[], f: Filters, today: string): numb
   return all - calendarOf(filterRows(rows, { ...f, from: "", to: "" }), today).ahead.length;
 }
 
-export type NextStep = CalStep & { passed: boolean };
+/** Chain 1010, AST-04: records whose dates are not printed until the builder reads their notices again. Four DOE direct
+ *  final rules of 2025 whose effective date later notices delayed, the newest on 22 December 2026: the file's "takes
+ *  effect" dates for them are the Federal Register's record dates of those notices, not the dates the rules take effect.
+ *  The builder's part of the item (warehouse/policy/fields.py) reads the notices; this list is then emptied. */
+export const DATES_NOT_READ: Record<string, string> = Object.fromEntries(["docket:DOE-HQ-2025-0014", "docket:DOE-HQ-2025-0015", "docket:DOE-HQ-2025-0024", "docket:DOE-HQ-2025-0025"].map((id) => [id,
+  "No date is printed: later notices delayed this rule's effective date, and the dates held here are those notices' own record dates. The newest notice, in the sources of this record, gives the date."]));
+
+export type NextStep = CalStep & { passed: boolean; /** chain 1010, AST-04: a step whose date is not printed (date is "") */ undated?: boolean };
 /** Session 1876 (policy faults row 16): the record's next step as of the page's day: the first of its steps dated on or
  *  after `today`, else its last step, marked passed. A record with no steps but the file's `next` keeps that. */
 export function nextOf(r: MonitorRow, today: string): NextStep | null {
-  const st = [...(r.steps ?? [])].sort((a, b) => (a.date !== b.date ? (a.date < b.date ? -1 : 1) : a.kind !== b.kind ? (a.kind < b.kind ? -1 : 1) : a.event_id < b.event_id ? -1 : a.event_id > b.event_id ? 1 : 0));
+  // chain 1010, AST-04: a withdrawn record has no next step: the steps the file holds for it are the withdrawn document's
+  if (r.status === "withdrawn") return null;
+  if (r.id in DATES_NOT_READ) return { kind: "effective", date: "", words: DATES_NOT_READ[r.id], event_id: "", passed: false, undated: true };
+  const st =[...(r.steps ?? [])].sort((a, b) => (a.date !== b.date ? (a.date < b.date ? -1 : 1) : a.kind !== b.kind ? (a.kind < b.kind ? -1 : 1) : a.event_id < b.event_id ? -1 : a.event_id > b.event_id ? 1 : 0));
   if (st.length) {
     const ahead = st.find((s) => s.date >= today);
     return ahead ? { ...ahead, passed: false } : { ...st[st.length - 1], passed: true };
