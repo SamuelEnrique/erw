@@ -40,6 +40,17 @@ A figure that needs two tables takes two calls. The client does the arithmetic.
 
 **Publishers spell one thing several ways.** SPP's queue writes "Wind", "Wind - Wind", "WIND" and "wind - wind". `list_values` shows them all, so that `count_rows` can be given every one. It was added on 24 December 2026 after an AI model counted only the first. A wrong entity name (`TX`) is now answered with the right ones (`eia:retail_sales:TX:ALL` and the others).
 
+## How a window and a sum are read
+
+Since 29 December 2026 (chain 1010):
+
+- **Rows of a day or longer are read by date.** A daily, weekly, monthly, quarterly or yearly row is stamped at 00:00 UTC of its date. Asked for in a time zone, such a table is still read by date, and the answer says that the zone was set aside. Before, a month asked for in Pacific time came back as the month after. Hourly rows keep the zone you name. In a table that holds both kinds, a zone is refused when the rows read are a day or longer.
+- **Every answer names its first and its last row** (`first_row`, `last_row`), so the reader can see what was read.
+- **A sum of MW, GW or kW is energy.** It is multiplied by the step in hours and labelled MWh, GWh or kWh, and the answer says so (`sum_is`). A day of 3,000 MW held every five minutes is 72,000 MWh. In `read_table`, MW added across entities within one step stays MW.
+- **A price, a share, an intensity or a rate a day is not added.** The sum is refused; the mean, the minimum and the maximum are given.
+- **Several rows under one time stamp make no figure.** `list` shows them.
+- **Weekends are not missing steps in a series of trading days.** When no row read falls on a Saturday or a Sunday, the weekends of the window are not counted as missing, and the answer says so. A weekday without a row is still counted.
+
 ## What comes with every figure
 
 - **Table, publisher and license.** The license says what the publisher's terms allow, and gives the day those terms were read and their address.
@@ -56,7 +67,7 @@ A figure that needs two tables takes two calls. The client does the arithmetic.
 
 ## Checked
 
-- `tests/test_c980_connector.py`: 18 tests, no network. `tests/test_session41301_connector_files.py`: 13 tests of the table files, no network.
+- `tests/test_c980_connector.py`: 18 tests, no network. `tests/test_session41301_connector_files.py`: 13 tests of the table files, no network. `tests/test_c1010_aie01.py` (9 tests) and `tests/test_c1010_aie08.py` (16 tests): windows by date, and what is added.
 - **Every table asked once** (24 December 2026, `connector/every_table.py`): all 733 tables of the record, by the tools' own door and reader, the first 200 rows of each. The result is in `connector/every_table.json`.
 - `connector/ten_questions.py` starts the server as a client does and answers ten questions of the [context benchmark](../docs/benchmark/README.md). All ten agree with their keys (`docs/benchmark/connector_ten.json`). The script chose the calls; no AI model did.
 

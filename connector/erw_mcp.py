@@ -17,7 +17,16 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")); sys.path.insert(0, os.path.join(ROOT, "warehouse", "chat"))
 import license_hold as hold   # the site's own hold and MISO's pause, one copy of the rule
 VERSIONS = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"]; PAGE, MAX_ROWS, LIST_ROWS = 1000, 40000, 100; BIG = 300_000_000   # a larger file is described from the live set's latest rows
-STEP = {"PT1H": dt.timedelta(hours=1), "P1D": dt.timedelta(days=1), "P1W": dt.timedelta(days=7), "PT15M": dt.timedelta(minutes=15), "PT5M": dt.timedelta(minutes=5)}
+STEP = {"PT1H": dt.timedelta(hours=1), "P1D": dt.timedelta(days=1), "P1W": dt.timedelta(days=7), "PT15M": dt.timedelta(minutes=15), "PT5M": dt.timedelta(minutes=5), "PT30M": dt.timedelta(minutes=30), "PT3H": dt.timedelta(hours=3)}
+# chain 1010, AIE-08: a sum of power is energy, and a price, a share, an intensity or a rate a day is not added at all
+ENERGY = {"MW": "MWh", "GW": "GWh", "kW": "kWh"}; RATE_UNIT = re.compile(r"/|%|\bper\b|pct|percent|share|ratio|index|factor|\bdeg", re.I); RATE_WORD = {"price", "share", "rate", "intensity", "pct", "percent", "factor", "index", "lmp", "temperature", "spread", "yield"}
+def _not_added(variable, unit): return bool(RATE_UNIT.search(unit or "")) or (unit or "") in ("F", "C", "K") or bool(RATE_WORD & set(re.split(r"[^a-z]+", (variable or "").lower())))
+def _no_sum(variable, unit): return Refusal(f"{variable} ({unit}) is not added: a price, a share, an intensity or a rate a day adds up to no quantity. Ask for the mean, the min or the max, or for the rows.")
+def _span(step): m = step.total_seconds() / 60; return f"{m:g} minutes" if m < 60 else ("1 hour" if m == 60 else f"{m / 60:g} hours") if m < 1440 else ("1 day" if m == 1440 else f"{m / 1440:g} days")
+def _energy(unit, step):
+    """the factor and the words that turn a sum of power into energy, or a refusal when the rows have no one step in hours"""
+    if not step: raise Refusal(f"A sum of {unit} is energy only when every row has one step of a known length in hours: ask for the mean, or for the rows.")
+    return step.total_seconds() / 3600, f"energy: each row's {unit} times its step of {_span(step)}"
 NOT_ABOUT = re.compile(r"^(Rebuilt from|Retrieved:|Run log:|Raw files|access:|document list:|File holds|Files read|Rows read|Energy Research Warehouse|Source:|License|Derived from: runs)", re.I)
 AGG = ["value", "sum", "mean", "min", "max", "count", "list"]; OPS = {"eq", "neq", "gt", "gte", "lt", "lte", "like", "in"}
 
@@ -200,12 +209,21 @@ def get_figure(w, table, entity, variable, start, end=None, aggregate="value", t
     if not r: raise Refusal(f"The {'warehouse' if w.path(table) else 'live set'} holds no {variable} of {entity} in {table} from {T(a)} to {T(b)}. describe_table shows what it holds" + ("." if w.path(table) else "; the live set keeps only the latest part of a long table."))
     if len({x["unit"] for x in r}) > 1: raise Refusal("The rows carry more than one unit: no figure is made of them.")
     if zoned and not dated and any(_long(x.get("freq")) for x in r): raise Refusal(f"{table} holds steps of more than one length, and the rows read here are of a day or longer: they are stamped by date, not by the hour. Ask again without a time zone.")
-    v = [float(x["value"]) for x in r]; st = {x["freq"] for x in r}; step = STEP.get(next(iter(st))) if len(st) == 1 else None; missing = None; f = next(iter(st)) if len(st) == 1 else None
-    if step and c["interval"] != "irregular": want = round((b - a) / step) if step < dt.timedelta(days=1) else (b.astimezone(ZoneInfo(zone)).date() - a.astimezone(ZoneInfo(zone)).date()).days // step.days; missing = max(0, want - len(v))
+    if aggregate != "list" and len({x["ts_utc"] for x in r}) < len(r): raise Refusal(f"Several rows of {variable} stand under one time stamp in {table}: no figure is made of them. Ask for list to see the rows.")
+    v = [float(x["value"]) for x in r]; st = {x["freq"] for x in r}; step = STEP.get(next(iter(st))) if len(st) == 1 else None; missing = None; f = next(iter(st)) if len(st) == 1 else None; notes = []
+    if step and c["interval"] != "irregular":
+        d0, d1 = a.astimezone(ZoneInfo(zone)).date(), b.astimezone(ZoneInfo(zone)).date(); want = round((b - a) / step) if step < dt.timedelta(days=1) else (d1 - d0).days // step.days
+        if step == dt.timedelta(days=1) and all(dt.date.fromisoformat(x["ts_utc"][:10]).weekday() < 5 for x in r):   # a series of trading days has no row on a weekend, and misses none there
+            wk = sum((d0 + dt.timedelta(days=i)).weekday() < 5 for i in range((d1 - d0).days))
+            if wk < want: want = wk; notes.append("No row read falls on a Saturday or a Sunday, so the series is taken for one of trading days and the weekends of the window are not counted as missing.")
+        missing = max(0, want - len(v))
     elif f == "P1M": x, y = a.astimezone(ZoneInfo(zone)), b.astimezone(ZoneInfo(zone)) - dt.timedelta(days=1); missing = max(0, (y.year - x.year) * 12 + y.month - x.month + (x.day == 1) - len(v))
     out = {"variable": variable, "entity": entity, "unit": r[0]["unit"], "aggregate": aggregate, "window_utc": [T(a), T(b)], "first_row": r[0]["ts_utc"][:16], "last_row": r[-1]["ts_utc"][:16], "rows_used": len(v), "steps_missing_in_the_window": missing, "read_from": came}
-    if dated and zoned: out["note"] = f"The rows of {table} are of a day or longer and are stamped by date, so the window was read as dates and the time zone {timezone} was set aside."
-    if aggregate == "value":
+    if dated and zoned: notes.append(f"The rows of {table} are of a day or longer and are stamped by date, so the window was read as dates and the time zone {timezone} was set aside.")
+    if notes: out["note"] = " ".join(notes)
+    if aggregate == "sum" and _not_added(variable, out["unit"]): raise _no_sum(variable, out["unit"])
+    if aggregate == "sum" and out["unit"] in ENERGY: k, out["sum_is"] = _energy(out["unit"], step); out["figure"] = _num(sum(v) * k); out["unit"] = ENERGY[out["unit"]]
+    elif aggregate == "value":
         if len(v) != 1: raise Refusal(f"{len(v)} rows match, not one. Ask for one step, or for an aggregate (sum, mean, min, max) or list.")
         out["figure"] = _num(v[0])
     elif aggregate == "list": out["figures"] = [[x["ts_utc"][:16], _num(float(x["value"]))] for x in r[:LIST_ROWS]]; out["listed"] = f"{min(len(r), LIST_ROWS)} of {len(r)}"
@@ -250,7 +268,7 @@ def read_table(w, table=None, words="", where=None, columns=None, limit=50, offs
         if k not in have: raise Refusal(f"{table} has no column {k}. It has: {', '.join(have)}.")
     if aggregate and aggregate not in ("count", "sum", "mean", "min", "max"): raise Refusal("aggregate is one of count, sum, mean, min, max.")
     if aggregate and aggregate != "count" and not of: raise Refusal("Name the column to work on in of.")
-    n = 0; shown = []; seen = []; g = {}; kinds = set()
+    n = 0; shown = []; seen = []; g = {}; kinds = set(); freqs = set()
     for x in rows:
         if not all(_ok(x, *t) for t in tests): continue
         n += 1
@@ -262,12 +280,17 @@ def read_table(w, table=None, words="", where=None, columns=None, limit=50, offs
             except ValueError: raise Refusal(f"{of} is not a number in every row.") from None
             if of == "value": kinds.add((x.get("variable"), x.get("unit")))
             if len(kinds) > 1: raise Refusal("The rows carry more than one variable or unit: add a condition on variable. No figure is made of them.")
-            y = g.setdefault(str(x.get(by) or "") if by else "", [0, 0.0, z, z]); y[0] += 1; y[1] += z; y[2] = min(y[2], z); y[3] = max(y[3], z)
+            if aggregate == "sum" and kinds and _not_added(*next(iter(kinds))): raise _no_sum(*next(iter(kinds)))
+            y = g.setdefault(str(x.get(by) or "") if by else "", [0, 0.0, z, z, set()]); y[0] += 1; y[1] += z; y[2] = min(y[2], z); y[3] = max(y[3], z)
+            if of == "value": freqs.add(x.get("freq")); len(y[4]) < 2 and y[4].add(x.get("ts_utc"))
         elif offset < n <= offset + limit: shown.append({k: x.get(k) for k in columns} if columns else {k: v for k, v in x.items() if v not in (None, "") and k not in ("table_name", "source_url")})
     if not n: raise Refusal(f"No row of {table} meets the conditions. describe_table shows how its values are written.")
     out = {"table": table, "rows_that_match": n, "where": where or [], "read_from": came}
     if aggregate:
-        f = {k: _num({"count": y[0], "sum": y[1], "mean": y[1] / y[0], "min": y[2], "max": y[3]}[aggregate]) for k, y in g.items()}; out.update({"aggregate": aggregate, "of": of, **({"unit": next(iter(kinds))[1]} if kinds else {})})
+        unit = next(iter(kinds))[1] if kinds else None; e = 1.0
+        if aggregate == "sum" and unit in ENERGY and any(len(y[4]) > 1 for y in g.values()):   # added across time: MW times the step is MWh. Across entities in one step it stays MW
+            e, out["sum_is"] = _energy(unit, STEP.get(next(iter(freqs))) if len(freqs) == 1 else None); unit = ENERGY[unit]
+        f = {k: _num({"count": y[0], "sum": y[1] * e, "mean": y[1] / y[0], "min": y[2], "max": y[3]}[aggregate]) for k, y in g.items()}; out.update({"aggregate": aggregate, "of": of, **({"unit": unit} if kinds else {})})
         if by: o = sorted(f.items(), key=lambda x: (-x[1], x[0])); out.update({"by": by, "groups_found": len(o), "groups": [{by: k, "figure": v, "rows": g[k][0]} for k, v in o[offset:offset + limit]], "order": "largest first"})
         else: out["figure"] = f.get("")
     else: out.update({"rows_shown": f"{offset + 1} to {offset + len(shown)}", "rows": shown, "order": "as the table holds them"})
