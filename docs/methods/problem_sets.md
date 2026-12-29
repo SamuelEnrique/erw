@@ -97,7 +97,7 @@ such figures (`calc|<op>|<A>|<B>`). The rule picks the day, month or row; the wo
 | E1 | the network snapshot (`eia930_all_interchange`) | The newest hour in which ERCOT's ties report a flow: the ties with a flow, and the largest in size, its direction from ERCOT's side |
 | E2 | the same | The same hour: each balancing authority's sum of its signed tie flows; the largest |
 | E, example and E3 | `merchant_revenue_monthly` (the snapshot) | Solar at ERCOT's hub average, the latest (and the one before) month holding 90 percent of its hours: sales over energy, the flat price, their ratio in percent |
-| E4 | the snapshot | The 100 MW / 400 MWh battery's held months (90 percent of the month's days): each month's revenue less fixed O&M over a twelfth of the debt service; the months below 1.0 and the rest |
+| E4 | the snapshot | The 100 MW / 400 MWh battery's held months (90 percent of the month's days): each month's revenue less fixed O&M over a twelfth of the debt service; the months below 1.0 and the rest. The answer reads "With perfect foresight of energy prices, in ..." (chain 1010: "at best" is gone, because the revenue leaves out reserves; on `battery_stack_monthly` the same battery with reserves, foresight, 4 hours, covers 85 of 106 months from January 2018 to October 2026, read on 29 December 2026) |
 | E5 | the snapshot (`event_window_daily`'s window) | Uri's window days: the plant's revenue summed; the mean baseline day times the window's days; their ratio |
 
 ### The decisions

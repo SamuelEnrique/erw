@@ -505,7 +505,8 @@ async function setD(): Promise<Built> {
     steps: [[`The cheapest hour of the month's profile is ${lo.variable.slice(-2)}:00, `, LO, `; the dearest ${hi.variable.slice(-2)}:00, `, HI, "."],
       ["To store 13.5 kWh at 90 percent round trip (the square root of 0.9 each way) it buys ", bought, " and delivers ", delivered, "."],
       ["Cash: (", delivered, " x ", HI, " - ", bought, " x ", LO, ") / 1,000 = ", cash, "."], ["Times the fleet's homes: ", fleet, "."]],
-    why: "The price spread between hours is a battery's whole business, and a home battery's share of it is small: what matters is scale.",
+    // chain 1010 (TEA-11): not a battery's "whole business": a grid battery also sells reserves
+    why: "The price spread between hours is what a battery earns by moving energy, and a home battery's share of it is small: what matters is scale. A grid battery also sells reserves.",
   };
   // session 4051: 400 days, not 75: the Texas gas question below needs a held month that has a certified price, and at
   // midnight on 14 November 2026 the 75-day window lost 31 August, the last such month, so the month was undefined
@@ -632,12 +633,15 @@ async function setE(): Promise<Built> {
   const covered = calc("diff", n, under);
   const q4: Question = {
     id: "e4", tables: ["merchant_revenue_monthly"],
-    q: `A default merchant battery at ERCOT's hub average, ${bat.mw} MW / ${bat.mwh} MWh, financed with 60 percent debt at 8 percent over its 20-year life at Lazard's midpoint cost, owes ${Math.round(bat.ds).toLocaleString("en-US")} USD of debt service a year. In how many of the months held, ${sm.first} to ${sm.last}, could its cash flow at best cover that month's share?`,
-    answer: ["At best, in ", covered, " of ", n, "; it fell short in ", under, " even with perfect foresight. A real battery, which cannot see the day's prices in advance, earns less and covers fewer."],
+    q: `A default merchant battery at ERCOT's hub average, ${bat.mw} MW / ${bat.mwh} MWh, financed with 60 percent debt at 8 percent over its 20-year life at Lazard's midpoint cost, owes ${Math.round(bat.ds).toLocaleString("en-US")} USD of debt service a year. In how many of the months held, ${sm.first} to ${sm.last}, could its cash flow cover that month's share, with perfect foresight of energy prices?`,
+    // chain 1010 (TEA-11): "at best" is gone. Foresight of energy prices is not the most a battery can earn: selling
+    // reserves, which this revenue leaves out, would add months (on battery_stack_monthly the same battery with reserves
+    // covers 85 of 106 months, January 2018 to October 2026)
+    answer: ["With perfect foresight of energy prices, in ", covered, " of ", n, "; it fell short in ", under, ". A real battery cannot see the day's prices in advance, which costs it months. It also sells reserves, which this revenue leaves out: that would add months."],
     line: [n, " - ", under, " = ", covered],
     steps: [["Each month: the battery's arbitrage revenue (one cycle a day with perfect foresight, optimistic and not an upper bound) less fixed O&M, over one twelfth of the annual debt service: the debt service coverage ratio."],
-      ["Months held: ", n, "; months below 1.0x: ", under, "."], ["Months covered, at best: ", n, " - ", under, " = ", covered, "."],
-      ["At best, because the battery knows each day's prices in advance, as the seller's tab notes: the revenue is optimistic and not an upper bound (whole hours, one cycle a day, each day from empty), and a real one captures a fraction of this."]],
+      ["Months held: ", n, "; months below 1.0x: ", under, "."], ["Months covered: ", n, " - ", under, " = ", covered, "."],
+      ["The battery knows each day's energy prices in advance, as the seller's tab notes: the revenue is optimistic and not an upper bound (whole hours, one cycle a day, each day from empty). A real one captures a fraction of the energy spread, and adds what it is paid to hold reserves, which the battery page counts and this problem does not."]],
     why: "A lender looks at the bad months, not the average: a battery's revenue comes in bursts, a few price spikes a year, and the months between them must still pay the debt.",
   };
   const ev = "uri_2021";
