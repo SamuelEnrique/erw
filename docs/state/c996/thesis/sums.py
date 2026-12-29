@@ -4686,8 +4686,523 @@ def sums_v7():
     return M
 
 
+# ---------------------------------------------------------------------------------------------------------------
+# VERSION 8: the sums and files that are new in the thesis of 24 pages as mended on 29 December 2026
+# ---------------------------------------------------------------------------------------------------------------
+THESIS8 = "geothermal_thesis_v8.md"
+MACRS5_8 = (20.00, 32.00, 19.20, 11.52, 11.52, 5.76)   # IRS Publication 946 (2025), Table A-1, half-year convention, 5-year property, per cent a year [S441]
+CAPEX_2026_8 = (172.8, 226.5, 256.7)   # capital expenditures of the first three quarters of 2026, USD million [S398, S38, S14]; the nine months are 656.0 [S202]
+OPLOSS_Q3_8, STOCKCOMP_Q3_8 = 43.746, 13.8   # operating loss and stock-based compensation of the third quarter of 2026, USD million [S202]
+PAYABLES_8 = 181.392     # capital expenditures included in accounts payable and accrued at 30 September 2026, USD million [S202]
+DEBT_CURRENT_8, MERCURIA_DRAWN_8 = 18.686, 30.0   # current portion of long-term debt; the Mercuria facility's drawn sum, which matures 20 November 2027 [S202]
+QUARTERS_8 = ("2026 Q4", "2027 Q1", "2027 Q2", "2027 Q3", "2027 Q4", "2028 Q1", "2028 Q2")
+PREF_PAID_8 = 175.0      # paid in by the two holders of Phase I's project-level preferred equity, USD million [S201]
+BLUE_MOUNTAIN_8 = (88.7, 20.0, 22.0)   # price, "a 20MW facility", 22 under "Generating capacity (MW)" [S51, S353]
+DAYS_TOOL_8 = 21         # days a tool is in one well: the length the page of the tools already uses, ours
+FLEET_8 = (6, 18, 40)    # one supplier's tools now, planned by the second quarter of 2027, and possible by the end of 2027, by a paper (reported, R32)
+SRC8 = [  # id, publisher, title, address, date, kind
+    ("S430", "Emissions Reduction Alberta", "Release of 7 July 2026 on funding for ten drilling technology projects (our description of the page)", "https://www.eralberta.ca/media-releases/alberta-invests-37-million-in-ten-projects-to-advance-drilling-technologies-and-cut-emissions/", "2026-07-07", "agency"),
+    ("S431", "Innovative Downhole Solutions", "Innovative Downhole Solutions, its home page (our description of the page)", "https://innovativedhs.com/", "", "company"),
+    ("S432", "GTC Analytics", "GTC Analytics, its about page (our description of the page)", "https://gtcanalytics.com/resources/about-us/", "", "company"),
+    ("S433", "PetroQuip Energy Services", "PetroQuip, its home page (our description of the page)", "https://www.petroquip.com/", "", "company"),
+    ("S434", "Canopus Drilling Solutions", "Canopus Drilling Solutions, its home page (our description of the page)", "https://www.canopusdrillingsolutions.com/en/index.html", "", "company"),
+    ("S435", "Nabors Industries", "Nabors Industries, its page on geothermal (our description of the page)", "https://www.nabors.com/for-operators/energy-transition/geothermal/", "", "company"),
+    ("S436", "Baker Hughes", "Baker Hughes, its page on measurement-while-drilling services (our description of the page)", "https://www.bakerhughes.com/drilling/measurementwhiledrilling-services", "", "company"),
+    ("S437", "US Department of Energy, OSTI", "Record of a technical report of 30 November 2018, High Temperature 300\u00b0C Measurement While Drilling System (Kruspe, Baker Hughes Oilfield Operations)", "https://www.osti.gov/biblio/1496969", "2018-11-30", "agency"),
+    ("S438", "Drilling Tools International", "Form 8-K of Drilling Tools International Corporation on an agreement of 8 October 2026 to buy Saltire Energy and Foxley Energy (our description of the page)", "https://www.sec.gov/Archives/edgar/data/1884516/000119312526417370/d168409d8k.htm", "2026-10-08", "filing"),
+    ("S439", "Drilling Tools International", "Release filed under Rule 425 on the purchase of Saltire, date of report 8 October 2026 (our description of the page)", "https://www.sec.gov/Archives/edgar/data/1884516/000119312526417371/d168409d425.htm", "2026-10-08", "filing"),
+    ("S440", "TechEnergy Ventures", "TechEnergy Ventures, its portfolio page (our description of the page)", "https://www.techenergyventures.com/en/portfolio", "", "company"),
+    ("S441", "Internal Revenue Service", "Publication 946 (2025), How To Depreciate Property", "https://www.irs.gov/pub/irs-pdf/p946.pdf", "2026", "agency"),
+    ("S442", "Fermi America", "Exhibit 99.1, a letter to shareholders dated 10 November 2025 (our description of the page)", "https://www.sec.gov/Archives/edgar/data/2071778/000121390025108289/ea026472101ex99-1_fermi.htm", "2025-11-10", "filing"),
+]
+RSRC8 = [  # id, paper, title, address, day
+    ("R33", "ESG Today", "Article of 11 June 2025 on Fervo Energy's project capital (our description of the page)", "https://www.esgtoday.com/fervo-energy-raises-over-200-million-to-build-u-s-geothermal-energy-project/", "2025-06-11"),
+    ("R34", "Canary Media", "Article of 9 December 2026 on geothermal work in Utah (our description of the page)", "https://www.canarymedia.com/articles/geothermal/hotbed-us-geothermal-energy-utah", "2026-12-09"),
+    ("R35", "Canary Media", "Article of 16 December 2026 on the federal loan commitment to Fervo Energy (our description of the page)", "https://www.canarymedia.com/articles/geothermal/fervo-loan-doe-energy-dominance-financing-enhanced-geothermal-utah", "2026-12-16"),
+    ("R36", "GEO ExPro", "Has enhanced geothermal been proven at scale? Comments and opinion of 23 April 2026 (by the page's address)", "https://geoexpro.com/has-enhanced-geothermal-been-proven-at-scale/", "2026-04-23"),
+]
+EST8 = "left out: an established supplier, named beside the map"
+CAND8 = [  # name, where the name came from, product sentence, its source, test 1, source, test 2, source, test 3, source, status
+    ("Canopus Drilling Solutions", "the portfolio page of Underground Ventures, an investor found in four companies (S241)", "fail",
+     "its own home page says its offer is built for the shallow heating and cooling market: heat for buildings, S434; it names multilaterals for deep geothermal as a further use", "fail", "no page says: its home page has no word of work in the United States, S434",
+     "-", "", "-", "", "left out: fails the product test"),
+    ("Innovative Downhole Solutions", "the Department of Energy's page on five projects for wellbore construction and evaluation (S368)", "fail",
+     "its own home page offers formation evaluation, engineering and manufacturing, software and consulting and has no word of geothermal work, S431; the ultrasonic tool for hot wells is a federal project to build, S368, and a project to build is not a product on offer", "pass", "an address in Houston, Texas, S431",
+     "-", "", "-", "", "left out: fails the product test"),
+    ("Global Technology Connection", "the Department of Energy's page on the projects of Utah FORGE (S369)", "fail",
+     "its own about page, under the name GTC Analytics, offers specialised software for agencies and businesses and has no word of geothermal work or seismicity, S432; seismicity monitoring at Utah FORGE is a federal project, S369", "-", "", "-", "", "-", "", "left out: fails the product test"),
+    ("PetroQuip Energy Services", "the Department of Energy's page on the projects of Utah FORGE (S369)", "pass",
+     "its own home page says it has delivered completion and production technologies to oil and gas, geothermal and carbon capture customers for 25 years, S433", "pass", "a Texas headquarters, S433; Utah FORGE, S369",
+     "fail", "no page says: its home page names no round and no sum, S433", "pass", "its home page as read on 29 December 2026, S433", EST8),
+    ("Welltec", "the Department of Energy's page on the projects of Utah FORGE (S369)", "not decided",
+     "only its story page was read: established in Denmark in 1994, more than 1,000 employees, no word of geothermal work, S394", "-", "", "-", "", "-", "", EST8),
+    ("Downhole Emerging Technologies", "the Department of Energy's page on the winners of its manufacturing prize of 2022 (S375)", "not decided",
+     "no page of its own was read: the one page read is the Department's on the prize, S375", "-", "", "-", "", "-", "", "left out: no cited page decides the tests"),
+    ("Phase Advanced Sensor Systems", "the release of Alberta's agency of 7 July 2026 on ten projects (S430)", "not decided",
+     "no page of its own was read: the agency's release describes a project to develop and test downhole pressure sensors for geothermal wells above 200 C, S430", "-", "", "-", "", "-", "", "left out: no cited page decides the tests"),
+    ("Blade Energy Partners", "ARPA-E's page on the projects of its SUPERHOT program (S374)", "not decided",
+     "its own site is not readable by us; ARPA-E's page describes a project, S374", "-", "", "-", "", "-", "", "not readable by us"),
+]
+REP_INV8 = [  # company, what a paper names (reported), papers, the first-tier rows it fills: (substring of the date or the kind)
+    ("Fervo Energy", "round of 2022: DCVC (lead); round of early 2024: Devon Energy (lead), Galvanize Climate Solutions, John Arnold, Liberty Mutual Investments, Marunouchi Innovation Partners, Mercuria, Mitsubishi Heavy Industries; December 2024: Capricorn's Technology Impact Fund II (lead); Series E: B Capital (lead), Google, Breakthrough Energy Ventures", "R11, R12, R13, R14", ("Series C",)),
+    ("Quaise Energy", "Series A of 2022: Safar Partners (lead), Prelude Ventures, The Engine; as expanded: TechEnergy Ventures (lead of the added sum), HostPlus, Xplorer Capital; Series B: Prelude Ventures (lead of the first close), JERA, Idemitsu Kosan, Nabors Industries", "R20, R21, R1, R2", ("2022-01-24", "2026-06-30")),
+    ("Zanskar", "Series C: Spring Lane Capital (lead), Obvious Ventures, Union Square Ventures, Lowercarbon Capital", "R5", ()),
+    ("Mazama Energy", "new capital with a Series B: Centaurus Capital and Doerr Capital (leads), ConocoPhillips, Shell Ventures, Khosla Ventures, Gates Frontier", "R15", ()),
+    ("Sage Geosystems", "Series B: Ormat Technologies and Carbon Direct Capital (leads); Series A: Chesapeake Energy (lead), Arch Meredith, Helium-3 Ventures, Virya, Nabors Industries, Ignis Energy", "R6, R18, R19", ()),
+    ("XGS Energy", "Series A of 2024: Valo Ventures and VoLo Earth Ventures (leads); round of 2025: Aligned Climate Capital, ClearSky, ClimateIC, WovenEarth Ventures", "R7, R8", ("2024-05-21", "2025-03-27")),
+    ("Eavor Technologies", "equity round of 2023: OMV AG (lead), Canada Growth Fund, Japan Energy Fund, Monaco Asset Management, Microsoft's Climate Innovation Fund", "R9", ()),
+    ("GA Drilling", "round of USD 44.1 million: TomEnterprise (lead), Underground Ventures, Nabors Industries", "R3", ("undated on its page",)),
+    ("Hephae Energy Technology", "Series A: Susquehanna Sustainable Investments and Underground Ventures (leads); new: alfa8, Baruch Future Ventures, Centaurus Capital, Elemental Impact, Exa Ventures, Future Ventures, the Grantham Foundation, New System Ventures, True North Institute; existing: Nabors Industries", "R4", ("2026-06-30",)),
+    ("TerraWave Energy", "seed: Square One Labs (lead), Ormat New Ventures, Doral Energy-Tech Ventures, Trust Ventures", "R17", ("2026-12",)),
+    ("TerraFerno", "seed: Underground Ventures and alfa8 (leads), the Grantham Foundation, Susquehanna Sustainable Investments, Sunna Ventures, Nomadic Venture Partners", "R16", ()),
+    ("Critical Energy", "a raise of June 2026: the lead and investors are on papers not readable by us", "R24", ()),
+]
+COND8 = {  # link -> column -> the cell as page 23 prints it
+    "wells drilled a year": {"the_date_that_tells": "through 2027: wells spudded for the eight blocks, and the leader's capital spending each quarter"},
+}
+KIND_OF_8 = collections.OrderedDict([  # the ten suppliers of the proofs' table by kind; 400C Energy stands in two kinds, as the kinds' file has it
+    ("measurement tools and downhole electronics", ("Hephae Energy Technology", "Ozark Integrated Circuits", "Teverra")),
+    ("completion hardware: sleeves, flow control, well integrity", ("TerraFerno", "GTO Technologies", "400C Energy")),
+    ("stimulation", ("Eden GeoPower", "400C Energy")),
+    ("drilling with no bit, or a new drive", ("TerraWave Energy", "GA Drilling")),
+    ("surface power units", ("Critical Energy",)),
+    ("exploration software and sites", ("Teverra",)),
+])
+WINDOW_8 = {"measurement tools and downhole electronics": "cooling", "completion hardware: sleeves, flow control, well integrity": "the developer's own work", "stimulation": "the developer's own work",
+            "drilling with no bit, or a new drive": "the developer's own work", "surface power units": "neither", "exploration software and sites": "neither"}
+
+
+def _aftertax8(cost, rev, om, years, price, inp, sched, carry):
+    """Return on the whole cost of one kilowatt after federal tax, the credit sold, under a schedule of depreciation in per cent a year; carry: a year's tax loss is carried to later years."""
+    credit = inp["credit_rate"] / 100.0 * cost
+    basis = cost - inp["credit_basis_reduction"] / 100.0 * credit
+    flows, loss = [-cost + price * credit], 0.0
+    for y in range(1, years + 1):
+        dep = basis * sched[y - 1] / 100.0 if y <= len(sched) else 0.0
+        ti = rev - om - dep
+        if carry:
+            ti += loss
+            loss = min(0.0, ti)
+        flows.append(rev - om - inp["rate_tax"] / 100.0 * max(0.0, ti))
+    return irr(flows)
+
+
+def _own8(cost, rev, om, inp, debt, price, sched, carry):
+    """One kilowatt with the loan and the credit together: own money in, the cash left each year after the payment and federal tax, and the return on own money over the loan's 15 years."""
+    credit = inp["credit_rate"] / 100.0 * cost
+    basis = cost - inp["credit_basis_reduction"] / 100.0 * credit
+    own = cost - debt - price * credit
+    r = inp["rate_loan"] / 100.0
+    pay = debt / _annuity(inp["rate_loan"], 15)
+    bal, loss, cash = debt, 0.0, []
+    for y in range(1, 16):
+        interest = bal * r
+        bal -= pay - interest
+        dep = basis * sched[y - 1] / 100.0 if y <= len(sched) else 0.0
+        ti = rev - om - interest - dep
+        if carry:
+            ti += loss
+            loss = min(0.0, ti)
+        cash.append(rev - om - pay - inp["rate_tax"] / 100.0 * max(0.0, ti))
+    return own, cash, (irr([-own] + cash) if own > 0 else None), pay
+
+
+def v8():
+    """Every worked figure that is new in version 8."""
+    import statistics
+    M7 = v7()
+    inp, rev = M7["inputs"], M7["rev_kw"]
+    V = collections.OrderedDict()
+    rc = read("rounds_class")
+    scope = lambda r: r["status_v5"] in ("core", "in scope, not proven")
+    tier = [r for r in rc if scope(r) and r["in_first_tier"] == "yes"]
+    tot = sum(float(r["first_tier_usd_million"]) for r in tier)
+    fervo = sum(float(r["first_tier_usd_million"]) for r in tier if r["company"] == "Fervo Energy")
+    V["tier"] = (tot, fervo)
+    # fault 1: one list of Series B rounds, Quaise's offering of 2026 in it
+    sb4 = sorted(float(r["first_tier_usd_million"]) for r in tier if "Series B" in r["kind_as_the_page_words_it"])
+    q = [float(r["first_tier_usd_million"]) for r in tier if r["company"] == "Quaise Energy" and r["date"] == "2026-06-30"]
+    sb5 = sorted(sb4 + q)
+    V["series_b"] = (sb5, statistics.median(sb5), statistics.median(sb4))
+    # fault 3: the weakest first-year cover of the downside rows
+    pay43, pay48 = 4300.0 / _annuity(inp["rate_loan"], 15), 4800.0 / _annuity(inp["rate_loan"], 15)
+    V["cover"] = ((rev - COSO_OM6) / pay43, (rev - COSO_OM6) / pay48, pay43, pay48)
+    # fault 4 and Part 3, 4: sources and uses for Cape Station's 499 MW by quarter to the end of June 2028
+    q4 = sum(GUIDED_QUARTER) / 2.0
+    run = OPLOSS_Q3_8 - STOCKCOMP_Q3_8
+    su = collections.OrderedDict()
+    for label, kw2 in (("5500", 5500.0), ("7000", 7000.0)):
+        whole = 99.0 * 7000.0 / 1000.0 + 400.0 * kw2 / 1000.0
+        finish = whole - FERVO_PPE
+        later = (finish + PAYABLES_8 - q4) / 6.0
+        cash, rows = FERVO_CASH, []
+        for i, qn in enumerate(QUARTERS_8):
+            capex = q4 if i == 0 else later
+            debt = (DEBT_CURRENT_8 / 4.0 if i < 4 else 0.0) + (MERCURIA_DRAWN_8 if qn == "2027 Q4" else 0.0)
+            cash = cash - capex - run - debt
+            rows.append((qn, capex, run, debt, cash))
+        su[label] = {"whole": whole, "finish": finish, "later": later, "rows": rows, "end": cash}
+    V["su"] = su
+    V["su_fixed"] = (q4, run, 7 * run, PAYABLES_8, DEBT_CURRENT_8 + MERCURIA_DRAWN_8)
+    credit1 = 0.30 * 99.0 * 7000.0 / 1000.0
+    V["su_other"] = (82.7 + 70.0, credit1, 0.90 * credit1, 0.95 * credit1, LOAN["p400_costs"])
+    V["su_with"] = collections.OrderedDict((label, (su[label]["end"] + 152.7 + 0.90 * credit1, su[label]["end"] + 152.7 + 0.90 * credit1 + LOAN["p400_costs"])) for label in su)
+    V["capex_2026"] = CAPEX_2026_8 + (sum(CAPEX_2026_8),)
+    # fault 7 and Part 3, 4: the tax class, and the loan and the credit together
+    sl15 = [100.0 / 15.0] * 15
+    at = collections.OrderedDict()
+    for name, sched, carry in (("5-year class, no loss carried", MACRS5_8, False), ("5-year class, a year's loss carried to later years (a further assumption)", MACRS5_8, True)):
+        row = []
+        for years in (15, 30):
+            for cost in (inp["cost_expected"], inp["cost_target"]):
+                row.append(_aftertax8(cost, rev, inp["operating_cost"], years, inp["credit_price_b"], inp, sched, carry))
+        at[name] = row
+    V["aftertax5"] = at
+    V["aftertax15_check"] = [_aftertax8(c, rev, inp["operating_cost"], 15, inp["credit_price_b"], inp, sl15, False) for c in (inp["cost_expected"], inp["cost_target"])]
+    own = collections.OrderedDict()
+    for cost in (inp["cost_expected"], inp["cost_target"]):
+        for name, sched, carry in (("straight line over 15 years", sl15, False), ("5-year class, no loss carried", MACRS5_8, False), ("5-year class, loss carried", MACRS5_8, True)):
+            o, cash, ret, pay = _own8(cost, rev, inp["operating_cost"], inp, 4300.0, inp["credit_price_b"], sched, carry)
+            own[(cost, name)] = (o, cash[0], cash[-1], sum(cash) / 15.0, ret)
+    V["own"] = own
+    pref_kw = PREF_PAID_8 * 1e6 / 99000.0
+    pref_year = PREF_OWED6 * 1e6 / 99000.0 / 15.0
+    left_pretax = rev - inp["operating_cost"] - pay43
+    V["pref"] = (pref_kw, pref_year, left_pretax, left_pretax - pref_year)
+    # fault 5: one sale on two megawatt figures
+    price, mw_f, mw_g = BLUE_MOUNTAIN_8
+    V["blue"] = (price * 1000.0 / mw_f, price * 1000.0 / mw_g, PLANT56982_2025[0] / 744.0)
+    # Part 3, 5: megawatts by buyer
+    sce = 384.0 - 48.0
+    V["buyers"] = (sce, 460.0 - sce, 396.0 + 115.0, 396.0 + 115.0 + sce, 100.0 * (396.0 + 115.0 + sce) / 1054.0, 100.0 * (396.0 + 115.0) / 1054.0, 100.0 * sce / 1054.0)
+    # fault 13: months from the last dated entry of money, one treatment
+    V["months"] = ((2026 - 2022) * 12 + (12 - 5), (2026 - 2022) * 12 + (12 - 3))
+    # Part 3, 2: the floor with stated foreign-currency sums converted
+    memo = [r for r in read("memo_currency") if r["company"] == "TLS Geothermics"]
+    conv = [float(r["sum"]) * float(r["rate"]) for r in memo]
+    V["converted"] = (conv, sum(conv), tot + sum(conv), 100.0 * fervo / (tot + sum(conv)))
+    # Part 3, 3: how much of the first tier names an investor once the papers' names are added (reported in part)
+    bare = [r for r in tier if not r["investors"].strip()]
+    fills = dict((c, keys) for c, _, _, keys in REP_INV8)
+    filled = [r for r in bare if any(k in r["date"] or k in r["kind_as_the_page_words_it"] for k in fills.get(r["company"], ()))]
+    left = [r for r in bare if r not in filled]
+    usd_left = sum(float(r["first_tier_usd_million"]) for r in left)
+    V["coverage_reported"] = (len(tier), len(bare), len(filled), len(left), sum(float(r["first_tier_usd_million"]) for r in filled), usd_left, 100.0 * usd_left / tot,
+                              ["%s %s" % (r["company"], r["date"]) for r in left])
+    # Part 3, 6: a fleet of tools against the wells, as tools times days in use
+    V["tools"] = [(w, w * DAYS_TOOL_8, w * DAYS_TOOL_8 / 365.0) for w in (21.0, 40.0, 105.5)]
+    V["fleet"] = [(n, n * 365.0 / DAYS_TOOL_8, n * 500.0 * 8760.0 / 1e6) for n in FLEET_8]
+    # Part 3, 7: the second market, hot and high-pressure exploratory wells a year in the Gulf of Mexico, 2000 to 2016 [S405]
+    V["gom"] = (25 / 17.0, 667 / 17.0)
+    # Part 3, 6: the six kinds, counted from the rows of the proofs' file
+    sp = dict((r["company"].replace(" (n)", ""), r) for r in read("suppliers_proofs"))
+    kinds = collections.OrderedDict()
+    for kind, names in KIND_OF_8.items():
+        cells_ = [v for n in names for k, v in sp[n].items() if k != "company"]
+        kinds[kind] = (len(names), len(cells_), len([c for c in cells_ if "shown" in c]), len([c for c in cells_ if "reported" in c]),
+                       len([c for c in cells_ if "shown" not in c and "reported" not in c]), WINDOW_8[kind])
+    V["kinds"] = kinds
+    # Part 3, 6: the seed list by the size of the last round on a page, beside a cheque of USD 0.5 to 3 million
+    fc = read("firstcheck_table")
+    where = []
+    for r in fc:
+        m = r["last_round_sum"].replace("USD ", "").replace(" million", "")
+        try:
+            s_ = float(m)
+        except ValueError:
+            continue
+        where.append((r["company"], s_, r["last_round_date"], 100 * 0.5 / s_, 100 * 3.0 / s_))
+    V["where"] = sorted(where, key=lambda x: x[1])
+    V["where_none"] = len(fc) - len(where)
+    # the scope tests, counted again from the map file
+    seg = read("map_segments", every=True)
+    st = collections.Counter(r["status_v5"] for r in seg)
+    V["names"] = (len(seg), st["core"], st["in scope, not proven"], st["annex: another business"],
+                  len(seg) - st["core"] - st["in scope, not proven"] - st["annex: another business"] - st["known by report only: in no first-tier count"], dict(st))
+    return V
+
+
+def _setrows8(name, fn, note, cols=(), newrows=(), key=None):
+    """One data file written again under its name: cells changed by fn(row), columns added at the right, rows added once by their key cell; none renamed or removed.
+    A file carries one note of version 8: an earlier wording of this version's own note is replaced by _notes8, and no note of an earlier version is touched."""
+    global _notes
+    _notes_all = _notes
+    if note and note.startswith("Version 8:"):
+        _notes = lambda nm: [n for n in _notes_all(nm) if not n.startswith("Version 8:") or n == note]
+    try:
+        _setrows8_do(name, fn, note, cols, newrows, key)
+    finally:
+        _notes = _notes_all
+
+
+def _setrows8_do(name, fn, note, cols=(), newrows=(), key=None):
+    rows = read(name, every=True)
+    head = list(rows[0].keys())
+    newcols = [c for c in cols if c not in head]
+    key = key or head[0]
+    have = set(r[key] for r in rows)
+    for nr in newrows:
+        if nr[key] not in have:
+            rows.append(dict((k, nr.get(k, "")) for k in head))
+    out = []
+    for r in rows:
+        r = dict(r)
+        for c in newcols:
+            r[c] = ""
+        fn(r)
+        out.append([r[k] for k in head + newcols])
+    notes = _notes(name)
+    if note and note not in notes:
+        notes.append(note)
+    write(name, head + newcols, out, notes)
+
+
+def build_v8():
+    f1 = lambda x: "%.1f" % x
+    # the sources that are new: each a page a checked row of 29 December 2026 was read on
+    def nosrc(r):
+        pass
+    srows = [dict(id=i, publisher=p_, title=t_, address=a_, date=d_, kind=k_, date_read="2026-12-29", title_from="a description of ours: the page's own title was not kept") for i, p_, t_, a_, d_, k_ in SRC8]
+    srows += [dict(id=i, publisher=p_, title=t_, address=a_, date=d_, kind="press, reported tier", date_read="2026-12-29", title_from="a description of ours: the page's own title was not kept") for i, p_, t_, a_, d_ in RSRC8]
+    _setrows8("sources_list", nosrc, "Version 8: S430 to S442 and R33 to R36 are the pages of the checked rows of 29 December 2026 that the thesis cites; each title is a description of ours.", newrows=srows, key="id")
+    # the candidates and their tests, once in a file; the same rows stand in the map file
+    V0 = CAND8
+    write("candidates_tests", ["name", "where_the_name_came_from", "product_sentence", "product_source", "test_1_work_in_the_united_states", "test_1_source", "test_2_private_round_or_offering", "test_2_source",
+                               "test_3_dated_page_within_four_years", "test_3_source", "status"], [list(x) for x in V0],
+          ["The names that came from the four stated sources of candidates and had not been put to the tests, with Canopus Drilling Solutions, tested again on its own page: each with the product sentence and the three tests, pass, fail, not decided or a dash where an earlier failure ends the row.",
+           "The sources of candidates: the Department of Energy's lists and project pages, the release of Alberta's agency of 7 July 2026, the portfolio pages of the investors found in two or more companies, and the workshop's programme. The same rows stand in geothermal_2026_map_segments.csv, which holds every name.",
+           "Two clauses of the rule decide these rows: a federal project or an award to build a tool is not a product on offer, so the product sentence is decided on the company's own page; and an established oilfield supplier, by its own account in that trade for twenty years or more, is named beside the map and counted nowhere."])
+    seg_new = []
+    for n, came, prod, psrc, t1, s1, t2, s2, t3, s3, status in CAND8:
+        seg_new.append({"company": n, "card": "none", "on_the_map": "no", "test_product": prod, "test_product_source": psrc, "test_1_work_in_the_united_states": t1, "test_1_source": s1,
+                        "test_2_private_round_or_offering": t2, "test_2_source": s2, "test_3_dated_page_within_four_years": t3, "test_3_source": s3, "status_v5": status, "counted_in_scope": "no"})
+    cand = dict((x[0], x) for x in CAND8)
+
+    def segfix(r):
+        if r["company"] == "Canopus Drilling Solutions":
+            x = cand[r["company"]]
+            r["test_product"], r["test_product_source"], r["test_1_source"], r["status_v5"] = x[2], x[3], x[5], x[10]
+            r["test_2_private_round_or_offering"], r["test_2_source"], r["test_3_dated_page_within_four_years"], r["test_3_source"] = "-", "", "-", ""
+    _setrows8("map_segments", segfix, "Version 8: seven names from the stated sources of candidates were put to the tests (geothermal_2026_candidates_tests.csv), and Canopus Drilling Solutions was tested again on its own page, which says its offer is built for the shallow heating and cooling market; 68 names in all.",
+              newrows=seg_new, key="company")
+    V = v8()
+    names, core, np_, annex, leftout, st = V["names"]
+
+    def scfix(r):
+        if r["what"] == "names looked at and left out":
+            r["value"] = str(leftout)
+        if r["what"] == "names put to the tests":
+            r["value"] = str(names)
+    _setrows8("scope_counts", scfix, "Version 8: 68 names put to the tests and 29 left out, with the seven candidates of geothermal_2026_candidates_tests.csv; the companies in scope are 27 as before.",
+              newrows=[{"what": "the floor with stated foreign-currency sums converted (two sums of TLS Geothermics in euros)", "value": f1(V["converted"][2]), "unit": "USD million", "source": "charts/geothermal_2026_memo_currency.csv", "tier": "first, converted by us"}], key="what")
+    # the conditions, the committee's file, the median
+    def condfix(r):
+        for k, v in COND8.get(r["link"], {}).items():
+            r[k] = v
+        if r["link"] == "money and wires for what is contracted":
+            r["the_case_for"] = ("by our sum the cash is USD 515.2 million over what Cape Station's 499 MW have left to cost, if all of the whole company's net plant is on them and Phase II costs USD 5,500 a kW; "
+                                 "USD %s million is left at the end of June 2028 after running costs, payables and debt due, on the assumptions of page 8, the funding bridge" % f1(V["su"]["5500"]["end"]))
+            r["the_case_against"] = ("at USD 7,000 a kW for Phase II the same sum is USD 84.8 million short, and USD %s million short at the end of June 2028 on the uses of page 8, the funding bridge, before loans not drawn, the credit's sale and the federal loan; "
+                                     "559 MW of the earlier contracts have no block under construction, if the eight blocks beyond Phase I are Google's and Phase I's 99 MW all serve the earlier contracts; rights for about 300 MW of Google's 396" % f1(-V["su"]["7000"]["end"]))
+    _setrows8("conditions_kind", condfix, "Version 8: belief V1's date is that of the beliefs' page (wells spudded through 2027, capital spending each quarter); the money's row rests on the sources and uses of geothermal_2026_sources_uses.csv and no longer on a sum in which nothing had been spent beyond the sum placed in service.")
+
+    def medfix(r):
+        if r["line"] == "the median Series B counted in this thesis":
+            r["result"] = f1(V["series_b"][1])
+            r["how"] = "USD million; the five rounds counted as Series B for the 27 companies in scope: " + ", ".join(f1(x) for x in V["series_b"][0]) + "; Quaise Energy's offering of 30 June 2026 is in the list because its investor's exhibit calls its own funding part of the Series B (S220); without it the median of four is " + f1(V["series_b"][2])
+    _setrows8("conditions_sums", medfix, "Version 8: the median Series B is of five rounds, Quaise Energy's offering of 2026 among them: 97.0; of the four without it, 63.5.")
+
+    def comfix(r):
+        if r["number"].startswith("cover of the federal loan"):
+            r["worst_case_on_a_page"] = "0.72 on USD 4,800 in year 1 with Coso's operating cost; 1.10 if the price rises 2% a year"
+        if r["number"].startswith("cash against what Cape Station"):
+            r["headline_case"] = "515.2 over, if all of the whole company's net plant is on these megawatts and Phase II costs USD 5,500 a kW; %s left at the end of June 2028 after running costs, payables and debt due" % f1(V["su"]["5500"]["end"])
+            r["worst_case_on_a_page"] = "84.8 short if Phase II costs USD 7,000 a kW; %s short at the end of June 2028 on the same uses, before loans not drawn, the credit's sale and the federal loan" % f1(-V["su"]["7000"]["end"])
+    _setrows8("committee_page", comfix, "Version 8: the cover's worst case is the downside table's weakest first year, 0.72; the cash row's worst case is the sum at USD 7,000 a kW and the sources and uses to the end of June 2028, not a sum in which nothing had been spent.")
+    # one sale on two megawatt figures
+    _setrows8("plant_sales", lambda r: None, "Version 8: Blue Mountain stands on two figures of its buyer: 'a 20MW facility' (S51, S353) and 22 under 'Generating capacity (MW)', gross less auxiliary power by the table's footnote (S353); the EIA's inventory gives three generators of 15 MW of nameplate each (T4), which divides nothing here.",
+              newrows=[{"sale": "Blue Mountain, the same price on generating capacity", "when": "closed 2025-06-18", "status": "closed", "price_usd_million": "88.7", "mw": "22.0", "usd_per_kw": "%.0f" % V["blue"][1],
+                        "basis_of_the_mw": "22 under 'Generating capacity (MW)' in the buyer's annual report for 2025: gross generating capacity less auxiliary power", "note": "the same sale as the row on 20 MW; in no range of the thesis's headline",
+                        "source": "S353", "kind_of_row": "a sale", "what_the_price_buys_v6": "a geothermal plant or a share of one", "geothermal_megawatts_alone_v6": "yes"}], key="sale")
+    # megawatts by buyer, by our subtraction
+    sce, cal, goog, two, two_share, goog_share, sce_share = V["buyers"]
+
+    def mwfix(r):
+        if r["contract"] == "Southern California Edison":
+            r["megawatts_by_our_subtraction_v8"] = "%.0f: 384 less Clean Power Alliance's 48" % sce
+        if r["contract"] == "Calchoice":
+            r["megawatts_by_our_subtraction_v8"] = "%.0f: 460 less 336" % cal
+    _setrows8("megawatts_account", mwfix, "Version 8: megawatts_by_our_subtraction_v8 holds Southern California Edison's and Calchoice's megawatts, each a subtraction of ours and on no page; two rows of sums of ours were added.",
+              cols=("megawatts_by_our_subtraction_v8",),
+              newrows=[{"contract": "Google's two contracts together", "megawatts": "%.0f" % goog, "whose_join": "our sum: 396 + 115", "source": "S14, S423"},
+                       {"contract": "The two largest buyers together", "megawatts": "%.0f, %.1f%% of 1,054" % (two, two_share), "whose_join": "our sum: Google's 511 and Southern California Edison's 336, itself our subtraction", "source": "S14, S201, S423, S426"}], key="contract")
+    # the seed list: one treatment of the months, the award as the agency writes it, the cheque beside the round
+    where = dict((x[0], x) for x in V["where"])
+
+    def fcfix(r):
+        if r["company"] == "GreenFire Energy":
+            r["months_since_last_round_to_december_2026_v6"], r["month_of_last_round_v6"] = str(V["months"][0]), "2022-05"
+            r["public_awards_note_v7"] = "the months run from the strategic investment of 3 May 2022 (S233), the last dated entry of money on a page read, as for Criterion Energy Partners"
+        if r["company"] == "Rodatherm Energy":
+            r["public_awards_note_v7"] = "funding of $8,000,000 from Emissions Reduction Alberta toward a project of $46,400,000 at Milford, Utah, by the agency's release of 7 July 2026 (S430); the release names no currency: read by us as Canadian dollars, the agency being Alberta's; in no sum in US dollars"
+        if r["company"] in where:
+            r["last_round_usd_million_v8"], r["cheque_of_usd_0_5_million_percent_of_the_round_v8"], r["cheque_of_usd_3_million_percent_of_the_round_v8"] = f1(where[r["company"]][1]), f1(where[r["company"]][3]), f1(where[r["company"]][4])
+    _setrows8("firstcheck_table", fcfix, "Version 8: GreenFire Energy's months run from its strategic investment of May 2022, the treatment used for Criterion Energy Partners; Rodatherm Energy's award is worded as the agency's release gives it; three columns set a cheque of USD 0.5 to 3 million beside the last round with a sum on a page.",
+              cols=("last_round_usd_million_v8", "cheque_of_usd_0_5_million_percent_of_the_round_v8", "cheque_of_usd_3_million_percent_of_the_round_v8"), key="company")
+    # the tax class beside the straight line
+    def atfix(r):
+        if not r.get("depreciation_v8"):
+            r["depreciation_v8"] = "" if r["case"].startswith("before tax") else "straight line over 15 years, an assumption of ours; no loss carried"
+    at_new = []
+    for name, row in V["aftertax5"].items():
+        at_new.append(dict(zip(["case", "operating_cost_usd_per_kw_year", "credit_price_usd_per_dollar", "return_15_years_at_7000_percent", "return_15_years_at_5500_percent", "return_30_years_at_7000_percent", "return_30_years_at_5500_percent", "depreciation_v8"],
+                               ["after federal tax at 21%, the credit sold by transfer: " + name, "160.0", "0.90"] + [f1(x) for x in row] + [name + "; rates of Publication 946, Table A-1 (S441)"])))
+    rows_at = read("unit_aftertax", every=True)
+    head_at = list(rows_at[0].keys()) + (["depreciation_v8"] if "depreciation_v8" not in rows_at[0] else [])
+    have_at = set(r["case"] for r in rows_at)
+    out_at = []
+    for r in rows_at + [x for x in at_new if x["case"] not in have_at]:
+        r = dict(r)
+        r.setdefault("depreciation_v8", "")
+        atfix(r)
+        out_at.append([r[k] for k in head_at])
+    notes_at = _notes("unit_aftertax")
+    n8 = "Version 8: depreciation_v8 names each row's schedule. The 5-year class is our reading of Publication 946 (2025), which lists certain geothermal property and facilities under sections 45Y and 48E placed in service after 2024 as 5-year property (S441); its rates are 20.00, 32.00, 19.20, 11.52, 11.52 and 5.76 per cent. No special allowance is taken."
+    if n8 not in notes_at:
+        notes_at.append(n8)
+    write("unit_aftertax", head_at, out_at, notes_at)
+    # sources and uses, by quarter
+    su_rows = []
+    q4, run, run7, payables, debt_due = V["su_fixed"]
+    for label in ("5500", "7000"):
+        s = V["su"][label]
+        su_rows.append(["Phase II at USD %s a kW" % label, "start", "cash and equivalents, 30 September 2026", f1(FERVO_CASH), "the quarterly report", "S202"])
+        su_rows.append(["Phase II at USD %s a kW" % label, "all", "cost left to finish Cape Station's 499 MW: the whole cost, %s, less the plant on the balance sheet, 1,491.7" % f1(s["whole"]), f1(s["finish"]), "ours: an assumption, all of the whole company's net plant is on these megawatts", "S14, S201, S202"])
+        su_rows.append(["Phase II at USD %s a kW" % label, "all", "capital spending accrued and not yet paid at 30 September 2026", f1(payables), "the quarterly report; that it is paid from the cash in these quarters is our assumption", "S202"])
+        for qn, capex, r_, debt, cash in s["rows"]:
+            su_rows.append(["Phase II at USD %s a kW" % label, qn, "capital spending in the quarter", f1(capex), "the middle of the company's approximately 450.0 to 500.0" if qn == "2026 Q4" else "ours: the rest of the cost and the payables, level over six quarters", "S14, S202" if qn == "2026 Q4" else ""])
+            su_rows.append(["Phase II at USD %s a kW" % label, qn, "running costs in the quarter", f1(r_), "ours: the third quarter's operating loss, 43.7, less stock-based compensation, 13.8, held level; no revenue of Phase I is taken", "S202"])
+            if debt:
+                su_rows.append(["Phase II at USD %s a kW" % label, qn, "debt due in the quarter", f1(debt), "the current portion of long-term debt, 18.7, level over four quarters (our assumption)" if qn != "2027 Q4" else "the Mercuria facility's drawn sum, which matures 20 November 2027", "S202"])
+            su_rows.append(["Phase II at USD %s a kW" % label, qn, "cash at the end of the quarter", f1(cash), "ours", ""])
+    for what, val, how, src_ in (("borrowing not drawn on two loans", V["su_other"][0], "the quarterly report's 82.7 and 70.0", "S202"),
+                                 ("Phase I's investment credit at 30% of its expected cost of 693.0, at face", V["su_other"][1], "ours: the credit's base is on no page; receipt may require prepayment of the project loans, by the report", "S14, S202"),
+                                 ("that credit sold at USD 0.90 for a dollar", V["su_other"][2], "ours: the price is an assumption", ""), ("that credit sold at USD 0.95 for a dollar", V["su_other"][3], "ours: the price is an assumption", ""),
+                                 ("the federal loan's first part, eligible costs, if it closes", V["su_other"][4], "conditional; no closing date", "S148")):
+        su_rows.append(["other sources, in no quarter", "", what, f1(val), how, src_])
+    write("sources_uses", ["case", "quarter", "line", "usd_million", "whose_figure_and_how", "source"], su_rows,
+          ["Sources and uses for Cape Station's 499 MW by quarter from 1 October 2026 to 30 June 2028, with Phase II at the two costs a kilowatt the company's pages give. A sum of ours on the company's figures; each line says whose figure it is and names its assumption.",
+           "Not in it: megawatts beyond the 499, revenue of Phase I, the amortisation of the project loans after September 2027 (on no page read by year), distributions to the preferred holders, and the credit of Phase II, which follows its blocks' service from 2028."])
+    # the loan and the credit together, on own money
+    own_rows = []
+    for (cost, name), (o, c1, c15, cav, ret) in V["own"].items():
+        own_rows.append(["%.0f" % cost, "4300", "0.90", name, f1(o), f1(c1), f1(c15), f1(cav), ("%.1f" % ret) if ret is not None else "none: the loan and the credit's proceeds exceed the cost"])
+    write("unit_ownmoney", ["cost_usd_per_kw", "loan_usd_per_kw", "credit_price_usd_per_dollar", "depreciation", "own_money_usd_per_kw", "cash_left_year_1_usd_per_kw", "cash_left_year_15_usd_per_kw", "cash_left_average_usd_per_kw", "return_on_own_money_15_years_percent"], own_rows,
+          ["One kilowatt with the federal loan and the investment credit together: own money is the cost less USD 4,300 of loan and less the credit of 30% sold at USD 0.90 for a dollar; cash left is revenue of USD 791 less USD 160 of operating cost, the loan's level payment and federal tax at 21% on revenue less operating cost, interest and depreciation.",
+           "Every figure is ours. Assumptions: the loan at 5.545% over 15 years, drawn at the start; the credit's proceeds untaxed and received at the start; depreciation on the cost less half the credit; no state tax; nothing left at the end. A negative own money means the two sources exceed the cost."])
+    # the investors a paper names, one row a company
+    write("investors_reported", ["company", "investors_a_paper_names_reported", "papers"], [[c, txt, ids] for c, txt, ids, _ in REP_INV8],
+          ["For each company in scope with a round a named paper reported: the leads and investors the paper names (reported), from the rows of geothermal_2026_rounds_reported.csv. Every cell is the reported tier's; none enters a count marked first tier."])
+    # a fleet against the wells
+    tf = [["wells a year: %s" % ("%.1f" % w).rstrip("0").rstrip("."), "%.0f" % d, "%.1f" % t, "", "ours: wells times %d days in a well, over 365" % DAYS_TOOL_8, "S367, S14, S201"] for w, d, t in V["tools"]]
+    tf += [["a fleet of %d tools (reported)" % n, "", "", "%.0f" % w, "ours on a reported count: tools times 365 over %d days; all year at USD 500 an hour they would bill USD %.1f million" % (DAYS_TOOL_8, usd), "R32, S361"] for n, w, usd in V["fleet"]]
+    write("tools_fleet", ["line", "tool_days_a_year", "tools_kept_in_use", "wells_a_year_that_keep_the_fleet_in_use", "how", "source"], tf,
+          ["One supplier's reported fleet of tools set against the wells, as tools times days in use. Assumptions of ours: one tool in a well at a time, %d days in each well, every well won. The fleet's counts are a paper's (reported, R32)." % DAYS_TOOL_8])
+
+    # the kinds, counted
+    def kfix(r):
+        k = V["kinds"].get(r["kind_of_supplier"])
+        if k:
+            r["suppliers_among_the_ten_v8"], r["proof_cells_v8"], r["cells_with_something_shown_v8"], r["cells_with_something_reported_v8"], r["cells_blank_v8"] = [str(x) for x in k[:5]]
+    _setrows8("supplier_kinds", kfix, "Version 8: five columns count, for each kind, the suppliers among the ten of geothermal_2026_suppliers_proofs.csv, their cells of proof (four each), and those with something shown, something reported, or blank; 400C Energy and Teverra stand in two kinds each.",
+              cols=("suppliers_among_the_ten_v8", "proof_cells_v8", "cells_with_something_shown_v8", "cells_with_something_reported_v8", "cells_blank_v8"))
+
+    # Mazama Energy's reported cells
+    def orfix(r):
+        if r["company"] == "Mazama Energy":
+            r["reported_place_v8"], r["reported_founded_v8"], r["reported_people_v8"], r["reported_source_v8"] = "Frisco, Texas (reported)", "launched in 2023 (reported; the paper's word)", "chief executive Sriram Vasantharajan, a chemical engineer who previously worked on complex oil and gas wells (reported)", "R15"
+    _setrows8("origins_place", orfix, "Version 8: four columns hold what a named paper reported of Mazama Energy's place, year and chief executive (reported, R15); the first-tier cells are unchanged.",
+              cols=("reported_place_v8", "reported_founded_v8", "reported_people_v8", "reported_source_v8"))
+    # the range: the floor with stated foreign-currency sums converted
+    rs_head = list(read("range_steps", every=True)[0].keys())
+    conv_row = dict(zip(rs_head, ["the floor with stated foreign-currency sums converted: two sums of TLS Geothermics in euros, at yearly average rates", f1(V["converted"][2]), "1012.6", f1(V["converted"][3]), "first, converted by us", "%.3f" % V["converted"][2], "1012.557"]))
+    _setrows8("range_steps", lambda r: None, "Version 8: one row sets beside the floor the two sums a company's own page states in euros, converted at the Federal Reserve's yearly average rates (geothermal_2026_memo_currency.csv); Eavor's round of 2023 stays a labelled line apart.", newrows=[conv_row])
+    # the index of the files, from the thesis of version 8
+    thesis = os.path.join(HERE, THESIS8)
+    pages = {}
+    if os.path.exists(thesis):
+        body = open(thesis, encoding="utf-8").read().split("## References")[0]
+        for ch in body.split("\n## Page ")[1:]:
+            n = ch.split(".", 1)[0]
+            for fn in set(x for x in ch.replace("`", " ").replace("/", " ").split() if x.startswith(P) and ".csv" in x):
+                pages.setdefault(fn.split(".csv")[0] + ".csv", []).append(n)
+    idx = []
+    for fn in sorted(set([f for f in os.listdir(CH) if f.endswith(".csv")] + [P + "files_index.csv"])):
+        key_ = fn[len(P):-4]
+        on = pages.get(fn, [])
+        basis = BASIS6.get(key_, "the 27 companies in scope, or a table that counts no companies" if on else "on no page: its basis was not examined again for this version")
+        basis = basis.replace("the 61 names", "the 68 names put to the tests")
+        if key_ == "map_sensitivity":
+            basis = "the 36 of an earlier version in its first two columns; the 27 companies in scope in the two columns ending _27_v7"
+        if key_ == "candidates_tests":
+            basis = "the eight names of the candidates' tests, among the 68 names put to the tests"
+        used = ("used on page " + ", ".join(on)) if on else ("earlier basis, on no page" if "earlier" in basis or "36" in basis else "on no page: kept for the files")
+        idx.append([fn, ", ".join(on), basis, used])
+    write("files_index", ["file", "page", "basis", "used"], idx,
+          ["Every file of this folder with the page of the thesis that names it, its basis (the 27 companies in scope; the 68 names put to the tests; the 36 of an earlier version) and whether a page uses it. A file on an earlier basis is kept and not renamed; lift no count from it.",
+           "The page column is that of the thesis of 24 pages. A page number inside an older file's own notes is that of the version that wrote the note."])
+
+
+def sums_v8():
+    V = v8()
+    L = ["VERSION 8", "CURRENT BASIS: the 27 companies in scope (15 core, 12 in scope and not proven) of the names put to the tests; VERSION 8, 5, 6 and 7 below are on it."]
+
+    def p(a, b):
+        L.append("%-92s %s" % (a, b))
+    n = V["names"]
+    p("names put to the tests (61 in the part of version 5 below, printed before the seven candidates were tested); core; in scope, not proven; annex; left out", "%d; %d; %d; %d; %d" % n[:5])
+    p("left out, by reason", "; ".join("%s %d" % (k, v) for k, v in sorted(n[5].items()) if k not in ("core", "in scope, not proven", "annex: another business")))
+    p("the rounds counted as Series B for the 27, Quaise's offering of 2026 among them: " + ", ".join("%.1f" % x for x in V["series_b"][0]) + "; median of five; of four", "%.1f; %.1f" % V["series_b"][1:])
+    p("cover with Coso's operating cost in year 1: on 4,300; on 4,800 | the payments", "%.2f; %.2f | %.1f; %.1f" % V["cover"])
+    p("capital spending of 2026 by quarter and the nine months", "%.1f; %.1f; %.1f; %.1f" % V["capex_2026"])
+    p("sources and uses: the fourth quarter at the guide's middle; running costs a quarter; over seven quarters; payables; debt due", "%.1f; %.1f; %.1f; %.1f; %.1f" % V["su_fixed"])
+    for label, s in V["su"].items():
+        p("sources and uses, Phase II at %s: the whole cost; left to finish; a quarter from 2027; cash at the end of June 2028" % label, "%.1f; %.1f; %.1f; %.1f" % (s["whole"], s["finish"], s["later"], s["end"]))
+        p("  cash at the end of each quarter", "; ".join("%.1f" % r[4] for r in s["rows"]))
+        p("  with the loans not drawn and Phase I's credit sold at 0.90; with the federal loan's first part too", "%.1f; %.1f" % V["su_with"][label])
+    p("other sources: not drawn; Phase I's credit at face, 30% of 693.0; sold at 0.90; at 0.95; the federal loan's first part", "%.1f; %.1f; %.1f; %.1f; %.1f" % V["su_other"])
+    for name, row in V["aftertax5"].items():
+        p("after tax, credit sold at 0.90, %s: 15 years at 7,000; at 5,500; 30 years at 7,000; at 5,500" % name, "; ".join("%.1f%%" % x for x in row))
+    p("the same by the new routine under the straight line over 15 years (a check of 7.6 and 11.2)", "; ".join("%.1f%%" % x for x in V["aftertax15_check"]))
+    for (cost, name), (o, c1, c15, cav, ret) in V["own"].items():
+        p("own money at %.0f, loan 4,300, credit sold at 0.90, %s: own money; cash left in year 1; in year 15; average; return" % (cost, name), "%.1f; %.1f; %.1f; %.1f; %s" % (o, c1, c15, cav, ("%.1f%%" % ret) if ret is not None else "none"))
+    p("a preferred layer of Phase I's size: paid in a kW, 175.0 / 99 MW; owed a kW a year; left before tax after the payment; after the layer", "%.0f; %.1f; %.1f; %.1f" % V["pref"])
+    p("Blue Mountain: 88.7 on 20 MW; on 22 MW; January 2025's average MW, 16,501 MWh over 744 hours", "%.0f; %.0f; %.1f" % V["blue"])
+    p("megawatts by buyer: Southern California Edison, 384 - 48; Calchoice, 460 - 336; Google, 396 + 115; the two largest; their share; Google's; Edison's", "%.0f; %.0f; %.0f; %.0f; %.1f%%; %.1f%%; %.1f%%" % V["buyers"])
+    p("months to December 2026: from May 2022; from March 2022", "%d; %d" % V["months"])
+    p("the floor with stated foreign-currency sums converted: " + " + ".join("%.1f" % x for x in V["converted"][0]) + "; with the floor; the leader's share", "%.1f; %.1f; %.1f%%" % V["converted"][1:])
+    c = V["coverage_reported"]
+    p("counted rows; with no investor on the round's page; named by a paper (reported); still none; USD million named by a paper; still none; its share", "%d; %d; %d; %d; %.1f; %.1f; %.1f%%" % c[:7])
+    p("  the rows that still name none", "; ".join(c[7]))
+    for w, d, t in V["tools"]:
+        p("tools kept in use by %.1f wells a year at %d days a well: tool-days; tools" % (w, DAYS_TOOL_8), "%.1f; %.1f" % (d, t))
+    for nfl, w, usd in V["fleet"]:
+        p("a reported fleet of %d tools: wells a year that keep it in use; billed all year at USD 500 an hour, USD million" % nfl, "%.0f; %.1f" % (w, usd))
+    p("the Gulf of Mexico's exploratory wells, 2000 to 2016, a year over 17 years: 25 above 350 F; 667 above 15,000 psia", "%.1f; %.0f" % V["gom"])
+    for k, v in V["kinds"].items():
+        p("kind, " + k + ": suppliers; cells; shown; reported; blank; what closes the window", "%d; %d; %d; %d; %d; %s" % v)
+    for co, s_, d_, lo, hi in V["where"]:
+        p("a cheque of USD 0.5 to 3 million beside the last round of %s, USD %.1f million (%s)" % (co, s_, d_), "%.1f%% to %.1f%%" % (lo, hi))
+    p("seed list rows with no last round in USD on a page", "%d" % V["where_none"])
+    print("\n".join(L))
+    return V
+
+
 if __name__ == "__main__":
-    if "--write" in sys.argv:
+    if "--write8" in sys.argv:
+        build_v8()
+        print("the data files of version 8 written to", CH)
+    elif "--write" in sys.argv:
         build()
         build_v3()
         build_v4()
@@ -4696,11 +5211,19 @@ if __name__ == "__main__":
         build_v6b()
         build_v6c()
         build_v7()
+        build_v8()
         print("data files written to", CH)
     else:
-        s = sums()
-        sums_v3(s)
-        sums_v4()
+        import contextlib
+        import io
+        older = io.StringIO()
+        with contextlib.redirect_stdout(older):
+            s = sums()
+            sums_v3(s)
+            sums_v4()
+        sums_v8()
         sums_v5()
         sums_v6()
         sums_v7()
+        print("\nOLDER BASES: the parts below were printed for versions 2 to 4, on the 36 names of an earlier basis. They are kept for the record; lift no figure from them.")
+        print(older.getvalue())

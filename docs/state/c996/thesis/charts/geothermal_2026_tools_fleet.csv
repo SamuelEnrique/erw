@@ -1,0 +1,9 @@
+# One supplier's reported fleet of tools set against the wells, as tools times days in use. Assumptions of ours: one tool in a well at a time, 21 days in each well, every well won. The fleet's counts are a paper's (reported, R32).
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+line,tool_days_a_year,tools_kept_in_use,wells_a_year_that_keep_the_fleet_in_use,how,source
+wells a year: 21,441,1.2,,"ours: wells times 21 days in a well, over 365","S367, S14, S201"
+wells a year: 40,840,2.3,,"ours: wells times 21 days in a well, over 365","S367, S14, S201"
+wells a year: 105.5,2216,6.1,,"ours: wells times 21 days in a well, over 365","S367, S14, S201"
+a fleet of 6 tools (reported),,,104,ours on a reported count: tools times 365 over 21 days; all year at USD 500 an hour they would bill USD 26.3 million,"R32, S361"
+a fleet of 18 tools (reported),,,313,ours on a reported count: tools times 365 over 21 days; all year at USD 500 an hour they would bill USD 78.8 million,"R32, S361"
+a fleet of 40 tools (reported),,,695,ours on a reported count: tools times 365 over 21 days; all year at USD 500 an hour they would bill USD 175.2 million,"R32, S361"

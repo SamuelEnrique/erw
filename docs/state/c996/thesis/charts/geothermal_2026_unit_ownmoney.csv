@@ -1,0 +1,10 @@
+# One kilowatt with the federal loan and the investment credit together: own money is the cost less USD 4,300 of loan and less the credit of 30% sold at USD 0.90 for a dollar; cash left is revenue of USD 791 less USD 160 of operating cost, the loan's level payment and federal tax at 21% on revenue less operating cost, interest and depreciation.
+# Every figure is ours. Assumptions: the loan at 5.545% over 15 years, drawn at the start; the credit's proceeds untaxed and received at the start; depreciation on the cost less half the credit; no state tax; nothing left at the end. A negative own money means the two sources exceed the cost.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+cost_usd_per_kw,loan_usd_per_kw,credit_price_usd_per_dollar,depreciation,own_money_usd_per_kw,cash_left_year_1_usd_per_kw,cash_left_year_15_usd_per_kw,cash_left_average_usd_per_kw,return_on_own_money_15_years_percent
+7000,4300,0.90,straight line over 15 years,810.0,201.6,157.1,182.3,22.6
+7000,4300,0.90,"5-year class, no loss carried",810.0,201.6,73.8,132.9,19.2
+7000,4300,0.90,"5-year class, loss carried",810.0,201.6,73.8,182.3,23.4
+5500,4300,0.90,straight line over 15 years,-285.0,184.5,139.2,164.5,none: the loan and the credit's proceeds exceed the cost
+5500,4300,0.90,"5-year class, no loss carried",-285.0,201.6,73.8,131.9,none: the loan and the credit's proceeds exceed the cost
+5500,4300,0.90,"5-year class, loss carried",-285.0,201.6,73.8,164.5,none: the loan and the credit's proceeds exceed the cost

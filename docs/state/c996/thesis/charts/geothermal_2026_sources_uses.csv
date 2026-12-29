@@ -1,0 +1,67 @@
+# Sources and uses for Cape Station's 499 MW by quarter from 1 October 2026 to 30 June 2028, with Phase II at the two costs a kilowatt the company's pages give. A sum of ours on the company's figures; each line says whose figure it is and names its assumption.
+# Not in it: megawatts beyond the 499, revenue of Phase I, the amortisation of the project loans after September 2027 (on no page read by year), distributions to the preferred holders, and the credit of Phase II, which follows its blocks' service from 2028.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+case,quarter,line,usd_million,whose_figure_and_how,source
+Phase II at USD 5500 a kW,start,"cash and equivalents, 30 September 2026",1916.5,the quarterly report,S202
+Phase II at USD 5500 a kW,all,"cost left to finish Cape Station's 499 MW: the whole cost, 2893.0, less the plant on the balance sheet, 1,491.7",1401.3,"ours: an assumption, all of the whole company's net plant is on these megawatts","S14, S201, S202"
+Phase II at USD 5500 a kW,all,capital spending accrued and not yet paid at 30 September 2026,181.4,the quarterly report; that it is paid from the cash in these quarters is our assumption,S202
+Phase II at USD 5500 a kW,2026 Q4,capital spending in the quarter,475.0,the middle of the company's approximately 450.0 to 500.0,"S14, S202"
+Phase II at USD 5500 a kW,2026 Q4,running costs in the quarter,29.9,"ours: the third quarter's operating loss, 43.7, less stock-based compensation, 13.8, held level; no revenue of Phase I is taken",S202
+Phase II at USD 5500 a kW,2026 Q4,debt due in the quarter,4.7,"the current portion of long-term debt, 18.7, level over four quarters (our assumption)",S202
+Phase II at USD 5500 a kW,2026 Q4,cash at the end of the quarter,1406.9,ours,
+Phase II at USD 5500 a kW,2027 Q1,capital spending in the quarter,184.6,"ours: the rest of the cost and the payables, level over six quarters",
+Phase II at USD 5500 a kW,2027 Q1,running costs in the quarter,29.9,"ours: the third quarter's operating loss, 43.7, less stock-based compensation, 13.8, held level; no revenue of Phase I is taken",S202
+Phase II at USD 5500 a kW,2027 Q1,debt due in the quarter,4.7,"the current portion of long-term debt, 18.7, level over four quarters (our assumption)",S202
+Phase II at USD 5500 a kW,2027 Q1,cash at the end of the quarter,1187.6,ours,
+Phase II at USD 5500 a kW,2027 Q2,capital spending in the quarter,184.6,"ours: the rest of the cost and the payables, level over six quarters",
+Phase II at USD 5500 a kW,2027 Q2,running costs in the quarter,29.9,"ours: the third quarter's operating loss, 43.7, less stock-based compensation, 13.8, held level; no revenue of Phase I is taken",S202
+Phase II at USD 5500 a kW,2027 Q2,debt due in the quarter,4.7,"the current portion of long-term debt, 18.7, level over four quarters (our assumption)",S202
+Phase II at USD 5500 a kW,2027 Q2,cash at the end of the quarter,968.4,ours,
+Phase II at USD 5500 a kW,2027 Q3,capital spending in the quarter,184.6,"ours: the rest of the cost and the payables, level over six quarters",
+Phase II at USD 5500 a kW,2027 Q3,running costs in the quarter,29.9,"ours: the third quarter's operating loss, 43.7, less stock-based compensation, 13.8, held level; no revenue of Phase I is taken",S202
+Phase II at USD 5500 a kW,2027 Q3,debt due in the quarter,4.7,"the current portion of long-term debt, 18.7, level over four quarters (our assumption)",S202
+Phase II at USD 5500 a kW,2027 Q3,cash at the end of the quarter,749.2,ours,
+Phase II at USD 5500 a kW,2027 Q4,capital spending in the quarter,184.6,"ours: the rest of the cost and the payables, level over six quarters",
+Phase II at USD 5500 a kW,2027 Q4,running costs in the quarter,29.9,"ours: the third quarter's operating loss, 43.7, less stock-based compensation, 13.8, held level; no revenue of Phase I is taken",S202
+Phase II at USD 5500 a kW,2027 Q4,debt due in the quarter,30.0,"the Mercuria facility's drawn sum, which matures 20 November 2027",S202
+Phase II at USD 5500 a kW,2027 Q4,cash at the end of the quarter,504.6,ours,
+Phase II at USD 5500 a kW,2028 Q1,capital spending in the quarter,184.6,"ours: the rest of the cost and the payables, level over six quarters",
+Phase II at USD 5500 a kW,2028 Q1,running costs in the quarter,29.9,"ours: the third quarter's operating loss, 43.7, less stock-based compensation, 13.8, held level; no revenue of Phase I is taken",S202
+Phase II at USD 5500 a kW,2028 Q1,cash at the end of the quarter,290.1,ours,
+Phase II at USD 5500 a kW,2028 Q2,capital spending in the quarter,184.6,"ours: the rest of the cost and the payables, level over six quarters",
+Phase II at USD 5500 a kW,2028 Q2,running costs in the quarter,29.9,"ours: the third quarter's operating loss, 43.7, less stock-based compensation, 13.8, held level; no revenue of Phase I is taken",S202
+Phase II at USD 5500 a kW,2028 Q2,cash at the end of the quarter,75.5,ours,
+Phase II at USD 7000 a kW,start,"cash and equivalents, 30 September 2026",1916.5,the quarterly report,S202
+Phase II at USD 7000 a kW,all,"cost left to finish Cape Station's 499 MW: the whole cost, 3493.0, less the plant on the balance sheet, 1,491.7",2001.3,"ours: an assumption, all of the whole company's net plant is on these megawatts","S14, S201, S202"
+Phase II at USD 7000 a kW,all,capital spending accrued and not yet paid at 30 September 2026,181.4,the quarterly report; that it is paid from the cash in these quarters is our assumption,S202
+Phase II at USD 7000 a kW,2026 Q4,capital spending in the quarter,475.0,the middle of the company's approximately 450.0 to 500.0,"S14, S202"
+Phase II at USD 7000 a kW,2026 Q4,running costs in the quarter,29.9,"ours: the third quarter's operating loss, 43.7, less stock-based compensation, 13.8, held level; no revenue of Phase I is taken",S202
+Phase II at USD 7000 a kW,2026 Q4,debt due in the quarter,4.7,"the current portion of long-term debt, 18.7, level over four quarters (our assumption)",S202
+Phase II at USD 7000 a kW,2026 Q4,cash at the end of the quarter,1406.9,ours,
+Phase II at USD 7000 a kW,2027 Q1,capital spending in the quarter,284.6,"ours: the rest of the cost and the payables, level over six quarters",
+Phase II at USD 7000 a kW,2027 Q1,running costs in the quarter,29.9,"ours: the third quarter's operating loss, 43.7, less stock-based compensation, 13.8, held level; no revenue of Phase I is taken",S202
+Phase II at USD 7000 a kW,2027 Q1,debt due in the quarter,4.7,"the current portion of long-term debt, 18.7, level over four quarters (our assumption)",S202
+Phase II at USD 7000 a kW,2027 Q1,cash at the end of the quarter,1087.6,ours,
+Phase II at USD 7000 a kW,2027 Q2,capital spending in the quarter,284.6,"ours: the rest of the cost and the payables, level over six quarters",
+Phase II at USD 7000 a kW,2027 Q2,running costs in the quarter,29.9,"ours: the third quarter's operating loss, 43.7, less stock-based compensation, 13.8, held level; no revenue of Phase I is taken",S202
+Phase II at USD 7000 a kW,2027 Q2,debt due in the quarter,4.7,"the current portion of long-term debt, 18.7, level over four quarters (our assumption)",S202
+Phase II at USD 7000 a kW,2027 Q2,cash at the end of the quarter,768.4,ours,
+Phase II at USD 7000 a kW,2027 Q3,capital spending in the quarter,284.6,"ours: the rest of the cost and the payables, level over six quarters",
+Phase II at USD 7000 a kW,2027 Q3,running costs in the quarter,29.9,"ours: the third quarter's operating loss, 43.7, less stock-based compensation, 13.8, held level; no revenue of Phase I is taken",S202
+Phase II at USD 7000 a kW,2027 Q3,debt due in the quarter,4.7,"the current portion of long-term debt, 18.7, level over four quarters (our assumption)",S202
+Phase II at USD 7000 a kW,2027 Q3,cash at the end of the quarter,449.2,ours,
+Phase II at USD 7000 a kW,2027 Q4,capital spending in the quarter,284.6,"ours: the rest of the cost and the payables, level over six quarters",
+Phase II at USD 7000 a kW,2027 Q4,running costs in the quarter,29.9,"ours: the third quarter's operating loss, 43.7, less stock-based compensation, 13.8, held level; no revenue of Phase I is taken",S202
+Phase II at USD 7000 a kW,2027 Q4,debt due in the quarter,30.0,"the Mercuria facility's drawn sum, which matures 20 November 2027",S202
+Phase II at USD 7000 a kW,2027 Q4,cash at the end of the quarter,104.6,ours,
+Phase II at USD 7000 a kW,2028 Q1,capital spending in the quarter,284.6,"ours: the rest of the cost and the payables, level over six quarters",
+Phase II at USD 7000 a kW,2028 Q1,running costs in the quarter,29.9,"ours: the third quarter's operating loss, 43.7, less stock-based compensation, 13.8, held level; no revenue of Phase I is taken",S202
+Phase II at USD 7000 a kW,2028 Q1,cash at the end of the quarter,-209.9,ours,
+Phase II at USD 7000 a kW,2028 Q2,capital spending in the quarter,284.6,"ours: the rest of the cost and the payables, level over six quarters",
+Phase II at USD 7000 a kW,2028 Q2,running costs in the quarter,29.9,"ours: the third quarter's operating loss, 43.7, less stock-based compensation, 13.8, held level; no revenue of Phase I is taken",S202
+Phase II at USD 7000 a kW,2028 Q2,cash at the end of the quarter,-524.5,ours,
+"other sources, in no quarter",,borrowing not drawn on two loans,152.7,the quarterly report's 82.7 and 70.0,S202
+"other sources, in no quarter",,"Phase I's investment credit at 30% of its expected cost of 693.0, at face",207.9,"ours: the credit's base is on no page; receipt may require prepayment of the project loans, by the report","S14, S202"
+"other sources, in no quarter",,that credit sold at USD 0.90 for a dollar,187.1,ours: the price is an assumption,
+"other sources, in no quarter",,that credit sold at USD 0.95 for a dollar,197.5,ours: the price is an assumption,
+"other sources, in no quarter",,"the federal loan's first part, eligible costs, if it closes",1750.0,conditional; no closing date,S148

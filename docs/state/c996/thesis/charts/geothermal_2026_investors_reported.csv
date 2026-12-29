@@ -1,0 +1,15 @@
+# For each company in scope with a round a named paper reported: the leads and investors the paper names (reported), from the rows of geothermal_2026_rounds_reported.csv. Every cell is the reported tier's; none enters a count marked first tier.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+company,investors_a_paper_names_reported,papers
+Fervo Energy,"round of 2022: DCVC (lead); round of early 2024: Devon Energy (lead), Galvanize Climate Solutions, John Arnold, Liberty Mutual Investments, Marunouchi Innovation Partners, Mercuria, Mitsubishi Heavy Industries; December 2024: Capricorn's Technology Impact Fund II (lead); Series E: B Capital (lead), Google, Breakthrough Energy Ventures","R11, R12, R13, R14"
+Quaise Energy,"Series A of 2022: Safar Partners (lead), Prelude Ventures, The Engine; as expanded: TechEnergy Ventures (lead of the added sum), HostPlus, Xplorer Capital; Series B: Prelude Ventures (lead of the first close), JERA, Idemitsu Kosan, Nabors Industries","R20, R21, R1, R2"
+Zanskar,"Series C: Spring Lane Capital (lead), Obvious Ventures, Union Square Ventures, Lowercarbon Capital",R5
+Mazama Energy,"new capital with a Series B: Centaurus Capital and Doerr Capital (leads), ConocoPhillips, Shell Ventures, Khosla Ventures, Gates Frontier",R15
+Sage Geosystems,"Series B: Ormat Technologies and Carbon Direct Capital (leads); Series A: Chesapeake Energy (lead), Arch Meredith, Helium-3 Ventures, Virya, Nabors Industries, Ignis Energy","R6, R18, R19"
+XGS Energy,"Series A of 2024: Valo Ventures and VoLo Earth Ventures (leads); round of 2025: Aligned Climate Capital, ClearSky, ClimateIC, WovenEarth Ventures","R7, R8"
+Eavor Technologies,"equity round of 2023: OMV AG (lead), Canada Growth Fund, Japan Energy Fund, Monaco Asset Management, Microsoft's Climate Innovation Fund",R9
+GA Drilling,"round of USD 44.1 million: TomEnterprise (lead), Underground Ventures, Nabors Industries",R3
+Hephae Energy Technology,"Series A: Susquehanna Sustainable Investments and Underground Ventures (leads); new: alfa8, Baruch Future Ventures, Centaurus Capital, Elemental Impact, Exa Ventures, Future Ventures, the Grantham Foundation, New System Ventures, True North Institute; existing: Nabors Industries",R4
+TerraWave Energy,"seed: Square One Labs (lead), Ormat New Ventures, Doral Energy-Tech Ventures, Trust Ventures",R17
+TerraFerno,"seed: Underground Ventures and alfa8 (leads), the Grantham Foundation, Susquehanna Sustainable Investments, Sunna Ventures, Nomadic Venture Partners",R16
+Critical Energy,a raise of June 2026: the lead and investors are on papers not readable by us,R24
