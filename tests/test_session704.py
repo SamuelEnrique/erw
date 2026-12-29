@@ -78,8 +78,11 @@ class Tab(unittest.TestCase):
     def test_no_market_grids_are_zero_and_the_four_are_held(self):
         for rid, v in self.o.items():
             g = rid.split(":")[0]
-            if g in ("ercot", "caiso", "spp"):
+            if g == "ercot":
                 self.assertEqual(v["kind"], "zero", rid)
+            elif g in ("caiso", "spp"):
+                # chain 1010, SIT-10: no capacity market, and capacity is still paid for, by contract: a cost, not a zero
+                self.assertEqual(v["kind"], "bought by contract", rid)
             else:
                 self.assertEqual(v["kind"], "held", rid)
                 self.assertEqual(v["industry"], "not held", rid)   # interruptible: its utility's tariff is not held

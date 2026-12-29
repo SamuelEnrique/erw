@@ -75,7 +75,7 @@ export const COLUMNS: Column[] = [
   { id: "transmission", head: "Transmission and 4CP", unit: "USD per MWh", tables: ["ercot_4cp_intervals", "texas_transmission_matrix", "utility_large_load_tariffs"],
     tip: "ERCOT: the load's demand in the four summer peak intervals of the newest summer held (ercot_4cp_intervals) at the Commission's approved rate, over its energy: the profile's own, then firm (on in all four) and off (curtailing). Elsewhere the row's utility's filed large-load schedule where one is held (utility_large_load_tariffs), as its per-kW month figure with the filing on hover, not added to the all-in." },
   { id: "capacity", head: "Capacity", unit: "USD per MWh", tables: ["iso_all_capacity_prices", "pjm_rpm_capacity_prices"],
-    tip: "The latest cleared capacity price for the zone, over the load's energy (iso_all_capacity_prices, pjm_rpm_capacity_prices). ERCOT, CAISO and SPP have no capacity market." },
+    tip: "The latest cleared capacity price for the zone, over the load's energy (iso_all_capacity_prices, pjm_rpm_capacity_prices). ERCOT has no capacity market and no capacity charge. CAISO and SPP have no capacity market either, but a load there pays for capacity bought by contract, at no public price: no figure, and no all-in figure." },
   // chain 800, hostile read D5, Samuel's word of 4 December 2026: the figure is generators' months in the queue, not a
   // datacenter's wait, so the head says so; the cell draws it in whole months (AllGridsView.tsx, ConnectTd)
   { id: "connect", head: "Generator queue, median months", unit: "months", tables: ["interconnection_durations", "lbnl_interconnection_queue", "large_load_rules", "large_load_waits", "ercot_large_load_status", "nyiso_load_queue", "large_load_connection_rules"],
@@ -540,12 +540,34 @@ export function cpCharge(dc: DC, f: Files, r: Row, x: Pick<SitingInputs, "profil
   return { year: summer.year, rate, hours, share, firm: per(1) as number, curtailing: per(mean(off)), own: per(share),
     intervals: summer.intervals.map((iv, k) => ({ ts: iv.ts, local: iv.local, w: own[k] })), region };
 }
-/** The grids with no capacity market: their capacity part is zero by market design, with why (session 703). */
+/** The grids with no capacity market and no capacity charge: their capacity part is zero by market design, with why
+ * (session 703). Chain 1010, SIT-10: ERCOT alone. California and SPP stood here too and were counted as zero, which a
+ * load there does not pay: its capacity is bought by contract (CONTRACT_CAPACITY below). */
 export const NO_CAPACITY_MARKET: Record<string, string> = {
   ercot: "ERCOT is an energy-only market: it has no capacity market and no capacity charge.",
-  caiso: "California has no capacity market: resource adequacy is bought in bilateral contracts, and no public price of it is held.",
-  spp: "SPP has no capacity market: each load-serving entity meets its planning reserve itself.",
 };
+/** Chain 1010, SIT-10: the grids with no capacity market whose loads still pay for capacity, bought by contract. No
+ * public price of those contracts is held, so the cell prints "bought by contract", has no value (it sorts as missing)
+ * and the row has no all-in figure: the cost is real and is not zero. */
+export const CONTRACT_WORDS = "bought by contract";
+export const CONTRACT_CAPACITY: Record<string, string> = {
+  caiso: "California has no capacity market, and capacity is still paid for: each supplier of load buys resource adequacy in bilateral contracts and passes the cost on. It is not zero. No public price of those contracts is held, so this cell has no figure and the row has no all-in figure.",
+  spp: "SPP has no capacity market, and capacity is still paid for: each load-serving entity meets its planning reserve with its own plants or by contract and passes the cost on. It is not zero. No public price of it is held, so this cell has no figure and the row has no all-in figure.",
+};
+/** A published benchmark of the contracts' price, for the hover alone, typed by hand with its address once it has been
+ * read: USD per kW-month, the year it is for, the publisher's name for it. Null: none is typed. (The owner's list of
+ * chain 1010 gives "about USD 13.85 per MWh for a flat load at California's 2026 benchmark"; that chain read no
+ * benchmark, so it typed none.) Never added to the all-in figure: a benchmark is not what a load's supplier paid. */
+export type ContractBenchmark = { year: number; usd_per_kw_month: number; name: string; url: string };
+export const CONTRACT_BENCHMARK: Record<string, ContractBenchmark | null> = { caiso: null, spp: null };
+/** The hover of a "bought by contract" cell: why, and, where a benchmark is typed, what it comes to for a flat load by
+ * the page's own rule (USD per kW-month x 12,000 is USD per MW a year; a flat load runs 8,760 hours). */
+export function contractWords(grid: string, b: ContractBenchmark | null = CONTRACT_BENCHMARK[grid] ?? null): string {
+  const why = CONTRACT_CAPACITY[grid] ?? "";
+  if (!b) return why;
+  const place = grid === "caiso" ? "California's" : `${GRID_NAMES[grid] ?? grid}'s`;
+  return `${why} For scale: about USD ${((b.usd_per_kw_month * 12000) / 8760).toFixed(2)} per MWh for a flat load at ${place} ${b.year} benchmark (${b.name}, USD ${b.usd_per_kw_month} per kW-month, times 12,000 over 8,760 hours; ${b.url}). A benchmark, not a price any load paid, and not counted in the all-in figure.`;
+}
 /** A row's all-in figure: the profile's energy, its transmission and its capacity, each held or zero by design. */
 export function allInCell(dc: DC, f: Files, r: Row, x: Pick<SitingInputs, "profile" | "lf" | "strike">): { v: number; parts: Record<string, number> } | { missing: string; words: string } {
   const e = profileCell(dc, f, r, x, f.cp);
@@ -596,6 +618,7 @@ export const CAPACITY_RULE = "A price in USD per MW-day is times 365, in USD per
 export type CapacityCell = { zero: string } | { held: { table: string; market: CapMarket; entity: string; own: boolean } } | { why: string; words: string };
 export function capacityCell(f: Files, r: Row, x: Pick<SitingInputs, "profile">): CapacityCell {
   if (NO_CAPACITY_MARKET[r.grid]) return { zero: NO_CAPACITY_MARKET[r.grid] };
+  if (CONTRACT_CAPACITY[r.grid]) return { why: contractWords(r.grid), words: CONTRACT_WORDS };  // chain 1010, SIT-10: a cost, not a zero
   const m = f.cap?.markets[CAPACITY_MARKET[r.grid] ?? ""];
   const z = capacityZone(r, m);
   if (!m || !z) return { why: `No capacity price is held for ${r.region} (${GRID_NAMES[r.grid]}).`, words: "not held" };
