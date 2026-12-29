@@ -1036,3 +1036,43 @@ faults:
       the other tables that read these hours should leave them out is not ruled.
     recorded_in: >-
       session 49101 (chain 1010, item FOR-17); docs/methods/predict.md, section 32
+
+  - id: eia930_pjm_fuel_hours_one_hour_early
+    title: >-
+      EIA's generation by fuel for PJM stands one hour early to 11 February 2025
+    publisher: >-
+      U.S. Energy Information Administration (EIA), Form EIA-930
+    source: eia:gridmonitor/sixMonthFiles
+    first: "2018-07-01"
+    last: "2025-02-11"
+    dates_note: >-
+      Eastern standard days, from the first day the table holds (1 July 2018) to 11 February 2025; on time from
+      12 February 2025
+    status: held_as_published
+    resolution: open
+    resolution_reason: >-
+      The Grid tool says it under the Mid-Atlantic region's views (chain 1010). Turning PJM's days by one hour in
+      the region files, and wherever else PJM's hours by fuel are set against a clock, waits for a rebuild. The
+      hours stay in the tables as EIA stamps them.
+    evidence: >-
+      EIA's solar for PJM by hour (the six-month files as read on 28 December 2026), day by day: the clock time of
+      the centre of the day's solar output, in Eastern standard time, set beside that of Duke Energy Carolinas,
+      which lies in the same band of longitude. By the median of the days, PJM's stands 1.17 hours earlier than
+      Duke's in July to December 2018, 1.06 in 2019, 1.13 in 2020, 1.08 in 2021 and in 2022, 1.06 in 2023 and 1.04
+      from January 2024 to 11 February 2025; it stands 0.06 hours later from 12 February to December 2025 and 0.05
+      later in 2026. The seven days to 11 February 2025 have a median of 1.06 hours earlier, the seven from 12
+      February 0.10 later. The Mid-Atlantic region's page file shows the same: the average day of July has its
+      solar centred at 12.2 to 12.4 on the local clock in each year from 2019 to 2024 and at 13.5 in 2025 and in
+      2026, while the Carolinas' stands at 13.2 to 13.3 in every year. Measured on solar, the one fuel the sun gives
+      a clock for; the other fuels come in the same file.
+    tables: >-
+      eia930_ba_wind_solar_hourly; eia930_region_fuel_hourly
+    erw_does: >-
+      Holds the hours as EIA stamps them, and says under the Mid-Atlantic region's views of the Grid tool that
+      PJM's generation by fuel stands an hour early to 11 February 2025.
+    open: >-
+      Why is not known: EIA has not said it in the files read. Wind and the other fuels cannot be clocked against
+      the sun, and PJM's own generation by fuel is not held to set beside them. Whether PJM's demand, its page of
+      the energy mix and its carbon figures carry the same hour is not measured.
+    recorded_in: >-
+      session 49101 (chain 1010, item LIB-17); docs/methods/regions_pages.md

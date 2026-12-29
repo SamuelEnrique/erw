@@ -10,6 +10,7 @@ import { TableLicenses } from "@/components/tool/TableLicenses";
 import { ToolTabs } from "@/components/tool/Choose";
 import { Fold, ViewTabs } from "@/components/look";   // chain 800 (the Grid's look B, session 13041)
 import { RegionSelect } from "@/components/grid/RegionSelect";
+import { StampedHours } from "@/components/grid/StampedHours";
 import { SiteLink } from "@/components/SiteLink";
 import { AskView } from "@/components/grid/AskView";
 import { AskExamples } from "@/components/grid/AskExamples";
@@ -119,6 +120,9 @@ export async function RegionTool({ sp, index, region, view, node }: { sp: Query;
               {view === "mix" ? <RegionMixView region={region} mixFile={mixFile} period={one(sp.period) ?? null} cal={one(sp.cal) ?? null} /> : null}
               {view === "clean" ? <RegionCleanView region={region} /> : null}
               {view === "gravity" ? <RegionTradeView region={region} trade={trade} month={one(sp.month) ?? null} /> : null}
+              {/* chain 1010 (LIB-17): under the views of California and of the Mid-Atlantic, the hours that stand an
+                  hour off in EIA's files (lib/stampedhours.ts); the region files move no hour */}
+              <StampedHours code={code} />
               {/* chain 800, hostile read G11, Samuel's word of 4 December 2026: the decisions block, with its session
                   numbers and "the data machine", is an internal note: not drawn for a reviewer */}
               <InternalOnly><RegionDecisions region={region} /></InternalOnly>
