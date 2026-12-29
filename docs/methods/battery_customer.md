@@ -163,7 +163,8 @@ As printed on 29 November 2026: `339 of 339 inside the tolerance, 12 cases; comp
 
 - No tariff, no bill and no load: it cannot check that a typed rate is a real one, or that a peak lasts the hours typed.
 - No ratchet, no second demand charge, no season but the two others a reader may type (the peak, the battery and the days are the same in each), no third energy rate, no block prices (section 6).
-- No cost of the battery, so no payback and no return.
+- No cost of the battery, so no payback and no return. Since chain 1010 (items BAT-19 and BIL-06) the page says so in sight, under its first sentence: "This is the saving on the bill, not a return: what the battery costs is not counted." While the example it opens on is still on the page it adds "It is taken to be on the city's optional time-of-use rate already.": the example's customer is priced on Seattle City Light's time-of-use rates before and after the battery, so the saving holds nothing from moving to that rate. With a reader's own numbers the first sentence stands alone.
+- No load, so no peak that grows longer as the battery grows. The hours typed are one number. A small battery clips the tip of a peak, which is short; a larger one has to hold its discharge across the wider part of the day that lies above the lower line it sets. Since chain 1010 (item BIL-05) the line under "How long your peak lasts" ends "A bigger battery meets a longer peak, so it takes less off for each kW.", and the same words stand beside the peak's figure for a battery whose power is over a quarter of the peak typed (`BIGGER_SHARE` in `site/lib/customerbattery.ts`; a quarter exactly, the example's 100 kW on 400 kW, does not draw them). No figure moves: the 85 percent of a battery of 4 hours or more is as chain 795 decided it.
 - No solar on the same meter, no export, no program payment.
 - No two cases side by side: a reader compares two batteries by typing each in turn.
 

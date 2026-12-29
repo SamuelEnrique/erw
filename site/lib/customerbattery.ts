@@ -20,6 +20,14 @@ export type Inputs = {
   peakHours: number; days: number; roundTrip: number;
 };
 
+/** Chain 1010, item BIL-05. The hours typed are one number, and the tool holds no load: it cannot know that the peak a
+ * battery has to meet grows longer as the battery grows. A small battery clips the tip of the peak, which is short; a
+ * larger one must hold its discharge across the wider span of the day that lies above the lower line it sets, so each
+ * further kW takes less off. The words stand under the field for the hours, and beside the peak's figure for a battery
+ * whose power is over a quarter of the peak typed. The 85 percent of chain 795 (SHAVE_SHARE) is not changed by this. */
+export const BIGGER_SHARE = 0.25;
+export const BIGGER_WORDS = "A bigger battery meets a longer peak, so it takes less off for each kW.";
+
 /** The fields, in the order the page asks for them. `start` is a starting value the reader can change; a field with
  * none starts empty. Limits only keep a typing slip (a rate in cents, a negative size) from giving a result. */
 export const FIELDS: Field[] = [
@@ -31,7 +39,7 @@ export const FIELDS: Field[] = [
   { key: "offPeakRate", label: "Energy rate, off-peak hours", unit: "USD per kWh", hint: "The rate in the hours the battery would charge, in dollars.", min: 0, max: 1, zero: true },
   { key: "batteryKw", label: "Battery power", unit: "kW", hint: "How fast it can discharge.", min: 0, max: 1e6 },
   { key: "batteryKwh", label: "Battery energy", unit: "kWh", hint: "How much it holds. Energy over power is its duration.", min: 0, max: 1e7 },
-  { key: "peakHours", label: "How long your peak lasts", unit: "hours", hint: "How long your own demand stays near its highest, in the hours your demand charge counts. The battery must hold its discharge this long to lower the peak.", start: "4", min: 0, max: 24 },   // Seattle City Light's peak-rate hours (entry 10, decided by chain 795 on 29 November 2026)
+  { key: "peakHours", label: "How long your peak lasts", unit: "hours", hint: `How long your own demand stays near its highest, in the hours your demand charge counts. The battery must hold its discharge this long to lower the peak. ${BIGGER_WORDS}`, start: "4", min: 0, max: 24 },   // Seattle City Light's peak-rate hours (entry 10, decided by chain 795 on 29 November 2026)
   { key: "days", label: "Days a month it runs", unit: "days", hint: "The days with peak-rate hours: about 21 if weekends are off-peak.", start: "21", min: 0, max: 31, zero: true },
   { key: "roundTrip", label: "Round trip", unit: "percent", hint: "Of each kWh put in, how much comes back out.", start: "86", min: 1, max: 100 },
 ];

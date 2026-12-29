@@ -6,7 +6,7 @@
 // Session 7504: a typed number is printed back as typed (typed, rate), and a refused one is told its range in words.
 import { useState } from "react";
 // Session 7513: a refused rate is told that the field takes dollars (inDollars), not its range alone.
-import { FIELDS, SEASON_FIELDS, inDollars, qty, range, rate, readAll, readSeason, saving, shaveWords, typed, usd, yearBySeasons, type Example, type Season } from "@/lib/customerbattery";
+import { BIGGER_SHARE, BIGGER_WORDS, FIELDS, SEASON_FIELDS, inDollars, qty, range, rate, readAll, readSeason, saving, shaveWords, typed, usd, yearBySeasons, type Example, type Season } from "@/lib/customerbattery";
 
 const field = "w-full border border-rule bg-white px-2 py-1 text-sm";
 
@@ -80,10 +80,15 @@ export function Calc({ opensWith }: { opensWith?: Example } = {}) {
           </p>
         ) : (
           <>
-            <p className="mb-6 max-w-3xl font-serif text-xl leading-snug" data-result="summary">
+            <p className="mb-2 max-w-3xl font-serif text-xl leading-snug" data-result="summary">
               {left > 0 ? "In this example" : "On your numbers"}, a {typed(x.batteryKw)} kW battery holding {typed(x.batteryKwh)} kWh ({qty(s.hours, 1)} hours) lowers the bill by{" "}
               <span data-n="month">{usd(s.monthSaved)}</span> a month, <span data-n="year">{usd(year)}</span> a year{by ? " by your seasons" : ""}:{" "}
               <span data-n="demand">{usd(s.demandSaved)}</span> a month from a lower peak and <span data-n="energy">{usd(s.energySaved)}</span> a month from moving energy.
+            </p>
+            {/* chain 1010, items BAT-19 and BIL-06: what the figure is and is not. The second sentence is about the example
+                the page opens on (Seattle City Light's time-of-use rates), so it is drawn while the example is on the page. */}
+            <p className="mb-6 max-w-3xl text-sm" data-not-a-return={left > 0 ? "example" : "own"}>
+              This is the saving on the bill, not a return: what the battery costs is not counted.{left > 0 ? <span data-on-the-rate="1"> It is taken to be on the city&apos;s optional time-of-use rate already.</span> : null}
             </p>
             <div className="mb-10 grid gap-6 sm:grid-cols-3">
               <div className="border-t-2 border-accent pt-2">
@@ -96,7 +101,9 @@ export function Calc({ opensWith }: { opensWith?: Example } = {}) {
               <div className="border-t-2 border-accent pt-2">
                 <div className="text-xs uppercase tracking-wide text-muted">From shaving the peak</div>
                 <div className="font-serif text-3xl">{usd(s.demandSaved)}<span className="text-base text-muted"> a month</span></div>
-                <div className="text-xs text-muted"><span className="cursor-help" title={shaveWords(s)} data-shave-share={s.long ? "85" : "100"}>{qty(s.shavedKw, 1)} kW</span> off a {typed(x.peakKw)} kW peak; the demand charge was {usd(s.demandBefore)} a month.</div>
+                <div className="text-xs text-muted"><span className="cursor-help" title={shaveWords(s)} data-shave-share={s.long ? "85" : "100"}>{qty(s.shavedKw, 1)} kW</span> off a {typed(x.peakKw)} kW peak; the demand charge was {usd(s.demandBefore)} a month.
+                  {/* chain 1010, item BIL-05: beside a battery whose power is over a quarter of the peak typed */}
+                  {x.batteryKw > BIGGER_SHARE * x.peakKw ? <span data-bigger-battery={BIGGER_SHARE}> {BIGGER_WORDS}</span> : null}</div>
               </div>
               <div className="border-t-2 border-accent pt-2">
                 <div className="text-xs uppercase tracking-wide text-muted">From shifting energy</div>
