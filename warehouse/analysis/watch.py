@@ -102,8 +102,11 @@ WATCH = [
          variable="shoulder_hours_needed", by="month", how="last", compare="previous", unit="hours", label="California shoulder hours needed"),
     dict(name="watch_shoulder_ercot", title="Texas's shoulder hours", table="shoulder_hours_monthly", entity="iso:ercot",
          variable="shoulder_hours_needed", by="month", how="last", compare="year", unit="hours", label="Texas shoulder hours needed"),
-    dict(name="watch_battery_discharge_us", title="Batteries discharging, Lower 48", table="storage_daily_cycle", entity="eia930:US48",
-         variable="mwh_discharged", by="week", how="mean", need=7, compare="previous", unit="MWh a day", label="Lower 48 battery discharge, daily mean of the week"),
+    # chain 1010, TEA-05: the rows are EIA-930's Lower 48 total, and California's, New York's and PJM's operators report no
+    # battery output to it (docs/methods/storage.md), so the title and the label say what the total leaves out
+    dict(name="watch_battery_discharge_us", title="Batteries discharging, without California, New York and PJM", table="storage_daily_cycle", entity="eia930:US48",
+         variable="mwh_discharged", by="week", how="mean", need=7, compare="previous", unit="MWh a day",
+         label="Battery discharge without California, New York and PJM, daily mean of the week"),
     # what is thrown away, and what is made
     dict(name="watch_curtailment_caiso", title="California wind and solar curtailed", table="iso_curtailment_monthly", entity="caiso:ISO",
          variable=["curtailed_solar_mwh", "curtailed_wind_mwh"], by="month", how="last", compare="year", unit="MWh",
