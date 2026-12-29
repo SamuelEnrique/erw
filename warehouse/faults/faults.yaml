@@ -506,32 +506,54 @@ faults:
 
   - id: eia930_pjm_sources_and_total_part
     title: >-
-      PJM's sources and its total part by 5 to 15 percent in 2,689 hours
+      PJM's sources and its total part by 5 to 15 percent in 2,689 hours: its generation by fuel sits one hour early
     publisher: >-
       U.S. Energy Information Administration (EIA), Form EIA-930
     source: eia:gridmonitor/knownissues/xls
-    first: "2020-01-01"
-    last: "2024-12-31"
+    first: "2020-08-18"
+    last: "2025-02-11"
     dates_note: >-
-      recorded as 2020 to 2024, most at 05:00 and 06:00; the hours are not listed in the reports
+      Eastern days by the local clock, from 18 August 2020, the first day EIA's total is on time, to 11 February
+      2025, the last day the sources sit early. First recorded as 2020 to 2024, most at 05:00 and 06:00 (2,689
+      hours on the workbook session 73 read; 2,592 over 2020 to 2024 on the files as read on 28 December 2026); the
+      hours are not listed in the reports
     status: held_as_published
     resolution: open
     resolution_reason: >-
-      PJM is held to a looser test (15 percent against 5) so that 91 of its 93 months can be written. That is a
-      session's choice and waits for a person's ruling: keep the looser test, or write only PJM's 36 months that
-      pass the test the other grids pass.
+      The cause is found (chain 1010, 29 December 2026): the sources sit one hour early and the total, since 18
+      August 2020, does not. The looser test is left as it is (the owner's instruction of 29 December 2026): PJM is
+      held to 15 percent against 5 so that 91 of its 93 months can be written. Turning PJM's days back by the hour
+      in the energy mix tables waits for a rebuild; the hours stay in the tables as EIA stamps them.
     evidence: >-
-      PJM itemizes no storage, and in 2,689 of its hours its sources and its total part by 5 to 15 percent, above
-      about as often as below, with no source blank. At the 5 percent test the other grids are held to, only 36 of
-      PJM's 93 months could be written.
+      PJM's generation by fuel sits one hour early to 11 February 2025, each Eastern day turned within itself.
+      EIA's total was mended on 18 August 2020. Between those two days the total is on time and the sources are
+      not, so the two part wherever generation moves fast. Measured on EIA's six-month files as read on 28 December
+      2026, by the Eastern day of the local clock (daylight time kept), on the sum of the Mid-Atlantic region's
+      sources in the hours the region is PJM alone (January 2019 on) against EIA's total for PJM:
+      to 17 August 2020 the sources add up to the total at the same hour (median gap 0.0 percent; 9 hours part by 5
+      to 15 percent from January 2019); from 18 August 2020 to 11 February 2025 they fit the total one hour on
+      within the same Eastern day (median gap 0.3 percent, against 1.7 at the same hour), the day's last hour
+      fitting the day's own first; from 12 February 2025 the same hour again (0.3 percent). 2,618 hours part by 5
+      to 15 percent from 18 August 2020 to 11 February 2025; with the sources' day turned back by the hour, 44. Of
+      the 2,618, the hours of the day with the most are the last of the Eastern day (676) and 5 in the morning
+      (610). The count is 70 from 12 February 2025 to 26 December 2026. The turn within the day shows on PJM's
+      wind alone: by the median of the days, the wind at the last hour of the Eastern day stands 44.9 percent from
+      the hour before it and 6.6 percent from the day's own first hour to 11 February 2025, and 7.1 and 44.2
+      percent from 12 February 2025. So the last hour of each day held the day's first, and to 17 August 2020 the
+      total was turned the same way. As first recorded (sessions 73 and 94): PJM itemizes no storage, and in 2,689
+      of its hours its sources and its total part by 5 to 15 percent, above about as often as below, with no source
+      blank. At the 5 percent test the other grids are held to, only 36 of PJM's 93 months could be written.
     tables: >-
-      generation_mix_hourly_profile; generation_mix_records
+      generation_mix_hourly_profile; generation_mix_records; eia930_region_fuel_hourly
     erw_does: >-
       PJM is held to a looser test, 15 percent, in the energy mix tables (mix_profile.py, LOOSE); 91 of its 93 months are written.
+      The Mid-Atlantic region's hours by fuel are held to the same 15 percent. No hour of PJM's is turned back.
     open: >-
-      The looser test is a session's choice, not yet ruled on. PJM's residual since May 2025 is flagged as unexplained (session 73).
+      Whether 5 percent would do for PJM once its days are turned back is not tried on the energy mix tables
+      themselves. PJM's residual since May 2025 is flagged as unexplained (session 73). Why the sources sat early,
+      and why the total was set right four and a half years before them, EIA has not said in the files read.
     recorded_in: >-
-      sessions 73 and 94
+      sessions 73 and 94; session 49101 (chain 1010, item LIB-09); docs/methods/generation_mix_hourly.md
 
   - id: eia930_uri_demand_blank
     title: >-
@@ -1064,15 +1086,21 @@ faults:
       February 0.10 later. The Mid-Atlantic region's page file shows the same: the average day of July has its
       solar centred at 12.2 to 12.4 on the local clock in each year from 2019 to 2024 and at 13.5 in 2025 and in
       2026, while the Carolinas' stands at 13.2 to 13.3 in every year. Measured on solar, the one fuel the sun gives
-      a clock for; the other fuels come in the same file.
+      a clock for; the other fuels come in the same file. How the hour is taken (chain 1010, item LIB-09): each
+      Eastern day turned within itself, the day's last hour holding the day's first. By the median of the days,
+      PJM's wind at the last hour of the Eastern day (local clock, daylight time kept) stands 44.9 percent from the
+      hour before it and 6.6 percent from the day's own first hour to 11 February 2025, and 7.1 and 44.2 percent
+      from 12 February 2025. EIA's total for PJM was turned the same way to 17 August 2020 and is on time from 18
+      August 2020 (the entry on PJM's sources and its total has the measure).
     tables: >-
       eia930_ba_wind_solar_hourly; eia930_region_fuel_hourly
     erw_does: >-
       Holds the hours as EIA stamps them, and says under the Mid-Atlantic region's views of the Grid tool that
       PJM's generation by fuel stands an hour early to 11 February 2025.
     open: >-
-      Why is not known: EIA has not said it in the files read. Wind and the other fuels cannot be clocked against
-      the sun, and PJM's own generation by fuel is not held to set beside them. Whether PJM's demand, its page of
-      the energy mix and its carbon figures carry the same hour is not measured.
+      Why is not known: EIA has not said it in the files read. Wind carries the turn (measured at the day's edge);
+      the fuels with no clock and no edge to show it, nuclear above all, are taken to carry it because they come
+      in the same file and add up with the rest, and PJM's own generation by fuel is not held to set beside them.
+      Whether PJM's demand, its page of the energy mix and its carbon figures carry the same hour is not measured.
     recorded_in: >-
-      session 49101 (chain 1010, item LIB-17); docs/methods/regions_pages.md
+      session 49101 (chain 1010, items LIB-17 and LIB-09); docs/methods/regions_pages.md
