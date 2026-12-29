@@ -2,7 +2,8 @@ import { InReview } from "@/components/tool/InReview";
 import Link from "next/link";
 import { ChartFrame, Fold, InputPanel, SourceLine, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import fileJson from "@/data/demand_weather.json";
-import { FIGURES, ORDER, TABLE, choices, day, figureOf, href, lastWholeYear, meteredWhy, one, reading, signed, split, summaryParts, whole, years, type Figure, type WeatherFile } from "@/lib/demandweather";
+import chargingJson from "@/data/demand_weather_charging.json";
+import { FIGURES, ORDER, TABLE, apartOf, apartWords, choices, counted, day, figureOf, href, lastWholeYear, meteredWhy, one, reading, signed, summaryParts, whole, years, type ChargingWeather, type Figure, type WeatherFile } from "@/lib/demandweather";
 import meteredJson from "@/data/demand_growth.json";
 import type { DemandFile } from "@/lib/demandgrowth";
 import { Hint } from "./Hint";
@@ -18,6 +19,7 @@ import { Hover } from "./Hover";
 // and the method is docs/methods/demand_weather.md.
 
 const file = fileJson as unknown as WeatherFile;
+const charging = chargingJson as unknown as ChargingWeather;   // chain 1010 (ECO-04): California's figures without the batteries' charging
 const metered = meteredJson as unknown as DemandFile;   // session 7543: the as-metered view's copy, for the hover of "Metered, MW"
 /** The years the fit was made on: growth is against their average. */
 export const FIT_YEARS = { from: file.train[0], to: file.train[file.train.length - 1] };
@@ -79,8 +81,10 @@ export function WeatherView({ q }: { q: Record<string, string | undefined> }) {
   const { figure, year } = choices(file, q);
   const ys = years(file);
   const t0 = file.train[0], t1 = file.train[file.train.length - 1];
-  const { found, not, absent } = split(file, year, figure.key);
+  // chain 1010 (ECO-04): California is read apart where the charging file holds its figure (lib/demandweather.ts, counted)
+  const { found, not, apart, grids } = counted(file, charging, year, figure.key);
   const { up, down, within, beyond } = summaryParts(found, not);
+  const aw = apart ? apartWords(apart, year) : null;
   const list = (xs: typeof found) => (xs.length ? <>: {xs.map((x, i) => <span key={x.ba}>{i ? (i === xs.length - 1 ? " and " : ", ") : ""}{x.name} (<N k={`sum|${x.ba}|u`}>{signed(x.g!.unexplained_pct)}</N> percent, give or take <N k={`sum|${x.ba}|pm`}>{one(x.g!.uncertainty_pct!)}</N>)</span>)}</> : null);
   const item = (on: boolean) => `no-underline ${on ? "font-semibold text-accent" : "text-ink hover:text-accent"}`;
   const pm = (g: Figure, k: string) => (g.uncertainty_pct === null ? NOT : <N k={k}>{one(g.uncertainty_pct)}</N>);
@@ -100,14 +104,15 @@ export function WeatherView({ q }: { q: Record<string, string | undefined> }) {
           more; and a peak beyond the weather the fit saw is not a finding for that reason, not for being inside the fit's
           error (ERCOT's summer peak of 2026: +16.0, give or take 6.2). Where neither occurs the sentence is as it was. */}
       <p className="mb-4 max-w-3xl font-serif text-xl leading-snug" data-summary="1">
-        In {year}, against the average of {t0} to {t1}, {lower} grew by more than the temperature explains in <N k="sum|found">{String(up.length)}</N> of the {ORDER.length - absent.length} grids that hold the figure
+        In {year}, against the average of {t0} to {t1}, {lower} grew by more than the temperature explains in <N k="sum|found">{String(up.length)}</N> of the {grids} grids {apart ? "other than California " : ""}that hold the figure
         {list(up)}
         {down.length ? <>, and by less than it explains in <N k="sum|down">{String(down.length)}</N>{list(down)}</> : null}
         {within.length ? <>; in {found.length && !beyond.length ? "the other " : ""}<N k="sum|not">{String(within.length)}</N> the part the temperature does not explain is smaller than the fit&apos;s own error</> : null}
         {beyond.length ? <>; in <N k="sum|beyond">{String(beyond.length)}</N> the peak hour was {figure.key === "winter_peak" ? "colder" : "hotter"} than any hour of {t0} to {t1}, beyond the weather the fit saw, so the figure is not called a finding{list(beyond)}</> : null}.
+        {aw ? <span data-apart={apart!.ba}> {aw.lead} {aw.before}<N k="apart|u">{aw.u}</N> percent, give or take <N k="apart|pm">{aw.pm}</N>{aw.after}</span> : null}
       </p>
       <p className="mb-8 text-sm" data-remainder="1">
-        <Hint words="What the remainder is not." why="It is growth the temperature does not explain. More people, electric heating and vehicles, new industry and datacenters are all in it together, and so are things that lower metered demand: rooftop solar, efficiency, a recession. The warehouse cannot split them, and this page does not say which it is." />
+        <Hint words="What the remainder is not." why="It is growth the temperature does not explain. More people, electric heating and vehicles, new industry, datacenters and the charging of grid batteries where EIA counts it as demand, as it does in California, are all in it together, and so are things that lower metered demand: rooftop solar, efficiency, a recession. The warehouse cannot split them, and this page does not say which it is; only California's battery charging is taken out, in the sentence above." />
       </p>
       <div className="grid gap-8 lg:grid-cols-[240px_minmax(0,1fr)]">
         <aside>
@@ -139,7 +144,7 @@ export function WeatherView({ q }: { q: Record<string, string | undefined> }) {
                 const g = figureOf(file, ba, y, figure.key), k = `t|${ba}|${y}`;
                 return { key: k, highlight: y === year, muted: !g, cells: g
                   ? [file.grids[ba].name, partial(ba, y) && g.window !== "the season" ? `${y}, part` : y, <span key="a" title={meteredWhy(file.grids[ba].name, y, figure.key, g, metered.areas[ba]?.years[y])} data-metered-why={`${ba}|${y}`}><N k={`${k}|mw`}>{whole(g.actual)}</N></span>, <N key="g" k={`${k}|g`}>{signed(g.growth_pct)}</N>, <N key="w" k={`${k}|w`}>{signed(g.weather_pct)}</N>,
-                    <N key="u" k={`${k}|u`}>{signed(g.unexplained_pct)}</N>, pm(g, `${k}|pm`), <span key="r" data-reading={g.finding ? "finding" : "no"} title={reading(g)}>{g.finding ? "yes" : g.outside ? "beyond" : "no"}</span>]
+                    <N key="u" k={`${k}|u`}>{signed(g.unexplained_pct)}</N>, pm(g, `${k}|pm`), <span key="r" data-reading={g.finding ? "finding" : "no"} title={(() => { const a = ba === "CISO" ? apartOf(file, charging, y, figure.key) : null; return a ? `${reading(g)}, on EIA's demand as printed. ${apartWords(a, y).all}` : reading(g); })()} data-apart-why={ba === "CISO" && apartOf(file, charging, y, figure.key) ? y : undefined}>{g.finding ? "yes" : g.outside ? "beyond" : "no"}</span>]
                   : [file.grids[ba].name, y, NOT, NOT, NOT, NOT, NOT, ""] };
               }))} />
           </ToolSection>
