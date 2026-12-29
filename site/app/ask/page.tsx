@@ -9,6 +9,12 @@ import { AskWarehouse } from "./AskWarehouse";
 import { Fold } from "@/components/look";
 import { askReviewDay } from "@/lib/start";
 import { StoredAnswer } from "./StoredAnswer";   // session 14000: the mockup's answer at the right, one stored answer
+// chain 1010, AIE-15: the held-out set's counts, written by warehouse/chat/eval/heldout_summary.py from the run's grades
+import heldout from "@/data/ask_heldout.json";
+import { askMeasuredWhy, askMeasuredWords, type AskHeldout } from "@/lib/askmeasured";
+import { Hint } from "@/components/demand/Hint";
+
+const HELDOUT = heldout as AskHeldout;
 
 export const metadata: Metadata = { title: "Ask" };
 
@@ -56,6 +62,10 @@ export default async function AskPage({ searchParams }: { searchParams: Promise<
             <p className="m-0 max-w-[68ch] text-base leading-relaxed" data-ask-intro="1">
               {g ? `A question about ${g.label}, answered from the warehouse's tables for it.` :"A question about ERCOT, CAISO and SPP prices, US demand and generation, or fuel spot prices, answered from the warehouse's own tables."}
               {" "}Every figure is checked against the results of the queries made for it.
+            </p>
+            {/* chain 1010, AIE-15: the one time Ask was measured on questions it had not seen, from the counts file */}
+            <p className="mt-3 mb-0 max-w-[68ch] text-sm leading-relaxed" data-ask-measured="1">
+              {askMeasuredWords(HELDOUT)}{" "}<Hint words="How that was counted" why={askMeasuredWhy(HELDOUT)} />.
             </p>
             {g ? null : <StoredAnswer />}
             </>
