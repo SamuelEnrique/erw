@@ -85,6 +85,45 @@ export function split(f: WeatherFile, year: string, key: string) {
   const found = all.filter((x) => x.g && x.g.finding).sort((a, b) => Math.abs(b.g!.unexplained_pct) - Math.abs(a.g!.unexplained_pct));
   return { found, not: all.filter((x) => x.g && !x.g.finding), absent: all.filter((x) => !x.g) };
 }
+/** Chain 1010 (ECO-04): California read apart. EIA's demand for California counts the power its batteries draw to
+ *  charge, the fit is made on 2019 to 2021 when the fleet was small, and so the fleet's growth lands in the part the
+ *  temperature does not explain. data/demand_weather_charging.json (warehouse/derived/demand_weather_charging.py)
+ *  holds California's figures from the same fit with the charging taken off hour by hour first. Where it holds the
+ *  figure of a year, California leaves the summary sentence's count and has its own sentence after it; where it does
+ *  not, California is counted as before. Nothing is computed here: these choose and word. */
+export type ChargingWeather = {
+  grid: string; built: string; site_file_built_at: string; through: string | null; newest: number;
+  hours: { demand: number; charging_held: number; hours_kept: number };
+  years: Record<string, Record<string, Figure | null>>;
+};
+export const APART = "CISO";
+export type Apart = { ba: string; printed: Figure; less: Figure };
+/** California's figure of one year as EIA prints demand and without the charging, or null where either is not held. */
+export function apartOf(f: Grids, c: ChargingWeather | null | undefined, year: string, key: string): Apart | null {
+  if (!c || c.grid !== APART || !f.grids[APART]) return null;
+  const printed = figureOf(f, APART, year, key), less = c.years[year]?.[key] ?? null;
+  return printed && less && printed.uncertainty_pct !== null && less.uncertainty_pct !== null ? { ba: APART, printed, less } : null;
+}
+/** split(), with California taken out of the three lists where apartOf() holds its figure. */
+export function counted(f: WeatherFile, c: ChargingWeather | null | undefined, year: string, key: string) {
+  const apart = apartOf(f, c, year, key);
+  const s = split(f, year, key);
+  const keep = <T extends { ba: string }>(xs: T[]) => (apart ? xs.filter((x) => x.ba !== apart.ba) : xs);
+  return { found: keep(s.found), not: keep(s.not), absent: keep(s.absent), apart, grids: ORDER.length - s.absent.length - (apart ? 1 : 0) };
+}
+/** California's own sentence, in three parts so the page can mark its two numbers. Where EIA's figure is a finding
+ *  and the figure without the charging is not one, or is one the other way, the remainder is the charging. */
+export function apartWords(a: Apart, year: string): { lead: string; before: string; u: string; pm: string; after: string; all: string } {
+  const p = a.printed, l = a.less;
+  const isCharging = p.finding && (!l.finding || (p.unexplained_pct >= 0) !== (l.unexplained_pct >= 0));
+  const lead = isCharging ? "California's remainder is the charging of its batteries, which EIA counts as demand."
+    : "California is read apart, because EIA counts the charging of its batteries as demand.";
+  const part = /^1 January to \d\d-\d\d$/.test(l.window) ? `, read through ${day(`${year}-${l.window.slice(-5)}T00:00:00Z`)},` : "";
+  const before = `Without it the ${year} figure${part} is `;
+  const u = signed(l.unexplained_pct), pm = one(l.uncertainty_pct!);
+  const after = l.finding ? `, which is a finding: growth by ${l.unexplained_pct >= 0 ? "more" : "less"} than the temperature explains.` : ", which is not a finding.";
+  return { lead, before, u, pm, after, all: `${lead} ${before}${u} percent, give or take ${pm}${after}` };
+}
 /** Session 7543 (the read of /demand, rows 3 and 4): the grids of the summary sentence in four parts. A finding above
  *  zero grew by more than the temperature explains, one below zero by less; of the rest, a peak beyond the weather the
  *  fit saw is not a finding for that reason, and the others are inside the fit's own error. */

@@ -20,7 +20,9 @@ that growth the year's temperatures explain, and the part they do not, each with
 The remainder is growth that temperature does not explain. It is not a count of datacenters. Population,
 electrification, new industry and datacenters raise it together; rooftop solar behind the meter, efficiency and a
 weak economy lower it; humidity, wind and cloud, which are not in the fit, move it either way. The warehouse cannot
-split these, and neither this table nor its page says which one a figure is.
+split these, and neither this table nor its page says which one a figure is. One more thing raises it and can be
+split: the charging of grid batteries where EIA counts it as demand, as it does in California ("California without
+the batteries' charging", below).
 
 ## The weather
 
@@ -416,6 +418,35 @@ Session 126 built these figures on stated weights and without dew point. With th
 | CAISO | 2026 | the overnight minimum | +4.9 | +4.6 | 4.9 | no longer a finding |
 | PJM | 2023 | the summer peak | -4.3 | -4.4 | 3.6 | now a finding |
 | ISO-NE | 2023 | the summer peak | +6.9 | +3.5 | 7.1 | no longer a finding |
+
+## California without the batteries' charging (chain 1010, 29 December 2026)
+
+EIA's demand for California counts the power the grid's batteries draw when they charge. The fit is made on 2019 to 2021, when that was 9, 9 and 104 MW on average over the year; in 2025 it was 1,621 MW ([demand_growth.md](demand_growth.md), "California: the whole years without the batteries' charging"). So the growth of the battery fleet lands in the part the temperature does not explain, and California's +4.6 percent of 2025 was read as a finding about demand.
+
+`warehouse/derived/demand_weather_charging.py` reads California a second time:
+
+1. An hour's charging is CAISO's own supply by fuel, the batteries' figure of that hour where it is below zero, sign turned, and zero in every other hour held (`caiso_fuel_supply_history` to May 2025, `caiso_fuel_supply` from June 2025).
+2. It is taken off EIA's demand of the same hour before the fit, after EIA's late hours are set back as the demand tables set them. An hour CAISO's supply does not hold keeps EIA's figure: 1,225 of the 70,039 hours from 31 December 2018.
+3. The fit is this table's own, called for California alone: the same 48 kinds of hour, the same terms, the same years, the same years left out for the uncertainty, the same rule for a finding.
+4. Before it writes anything it fits EIA's demand as printed and sets every figure beside the site's copy of this table; if one differs by more than 0.0001 it stops. So the two figures of a year come from one reading.
+
+It writes `site/data/demand_weather_charging.json` and no table. The year's energy:
+
+| Year | As EIA prints demand | Give or take | Finding | Without the charging | Give or take | Finding |
+|---|---|---|---|---|---|---|
+| 2022 | +2.0 | 3.2 | no | +1.4 | 2.8 | no |
+| 2023 | +2.0 | 3.2 | no | +0.1 | 2.8 | no |
+| 2024 | +4.9 | 3.2 | yes | +0.8 | 2.8 | no |
+| 2025 | +4.6 | 3.2 | yes | -1.8 | 2.8 | no |
+| 2026, to 6 December | +5.3 | 3.2 | yes | -3.1 | 2.8 | yes, below zero |
+
+The other figures: the summer peak does not move by more than 0.1 points in any year (the batteries are not charging at the peak hour); the winter peak of 2025 goes from +4.5 to +2.8 and of 2026 from +1.1 to -5.0, because EIA's highest winter hour of those years stood at midday, when the batteries charge, and without the charging it is an evening hour; the overnight minimum is 0.5 to 1.7 points lower, and its findings of 2024 and 2026 are no longer findings.
+
+If the hours CAISO's supply does not hold are left out of the fit, not kept, 2025 reads -1.8 percent, give or take 2.6: the same reading.
+
+**On the page.** The first sentence of the weather view counts the six other grids, and California has its own sentence after it, from the file: "California's remainder is the charging of its batteries, which EIA counts as demand. Without it the 2025 figure is -1.8 percent, give or take 2.8, which is not a finding." Where EIA's figure is not a finding either, or the figure without the charging is still a finding the same way, the sentence starts "California is read apart, because EIA counts the charging of its batteries as demand." The chart and the table keep California's figures on EIA's demand as printed; the hover of California's "Finding" cell says both.
+
+**Not done yet.** This table still holds California on EIA's demand as printed. Taking the charging off inside the table's own fit waits for a rebuild; until then the file above is built beside it, and a test fails when one is rebuilt without the other.
 
 ## What is not in it
 

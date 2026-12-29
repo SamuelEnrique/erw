@@ -25,6 +25,7 @@ const base = (process.argv[2] ?? "http://localhost:3126").replace(/\/$/, "");
 let bad = 0, n = 0;
 const check = (ok, what) => { n += 1; if (!ok) { bad += 1; console.log(`FAIL ${what}`); } else console.log(`ok   ${what}`); };
 const file = JSON.parse(fs.readFileSync(new URL("../data/demand_weather.json", import.meta.url), "utf-8"));
+const charging = JSON.parse(fs.readFileSync(new URL("../data/demand_weather_charging.json", import.meta.url), "utf-8"));
 
 const token = env("INTERNAL_COSTS_TOKEN");
 const unlock = await unlockPost(base, token ?? "");
@@ -52,7 +53,10 @@ async function view(slug, year) {
     want(`${k}|mw`, g.whole(f.actual)); want(`${k}|g`, g.signed(f.growth_pct)); want(`${k}|w`, g.signed(f.weather_pct)); want(`${k}|u`, g.signed(f.unexplained_pct));
     if (f.uncertainty_pct !== null) want(`${k}|pm`, g.one(f.uncertainty_pct));
   }
-  const { found, not } = g.split(file, String(year), figure.key);
+  // chain 1010 (ECO-04): California is read apart (lib/demandweather.ts, counted): the sentence counts the other grids
+  // and gives California's figure without its batteries' charging, from data/demand_weather_charging.json
+  const { found, not, apart } = g.counted(file, charging, String(year), figure.key);
+  if (apart) { const a = g.apartWords(apart, String(year)); want("apart|u", a.u); want("apart|pm", a.pm); }
   // session 7543: the summary in four parts (lib/demandweather.ts, summaryParts): above zero, below zero, inside the
   // fit's error, and beyond the weather the fit saw
   const { up, down, within, beyond } = g.summaryParts(found, not);

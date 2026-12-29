@@ -86,16 +86,18 @@ for (const ba of g.ORDER) for (const y of g.years(W)) {
 ok(peaksAll >= 30 && peaksSame === peaksAll, `row 2: where the year's peak fell in June to September, the two views give the same hour and MW (${peaksSame} of ${peaksAll})`);
 
 // ---- rows 3 and 4: the summary sentence, for every figure and year
-const sentence = (h) => words((h.match(/data-summary="1">([\s\S]*?)<\/p>/) ?? ["", ""])[1]);
-ok(sentence(views.weather) === "In 2025, against the average of 2019 to 2021, the year's energy grew by more than the temperature explains in 5 of the 7 grids that hold the figure: ERCOT (+24.2 percent, give or take 4.0), SPP (+12.5 percent, give or take 1.5), PJM (+6.6 percent, give or take 2.5), CAISO (+4.6 percent, give or take 3.2) and MISO (+3.5 percent, give or take 2.6); in the other 2 the part the temperature does not explain is smaller than the fit's own error.",
-  "rows 3 and 4: the default view's sentence is as it was");
+const sentence = (h) => words((h.match(/data-summary="1">([\s\S]*?)<\/p>/) ?? ["", ""])[1]).trim();   // chain 1010: the paragraph now ends with a marked sentence, whose closing tag reads as a space
+ok(sentence(views.weather) === "In 2025, against the average of 2019 to 2021, the year's energy grew by more than the temperature explains in 4 of the 6 grids other than California that hold the figure: ERCOT (+24.2 percent, give or take 4.0), SPP (+12.5 percent, give or take 1.5), PJM (+6.6 percent, give or take 2.5) and MISO (+3.5 percent, give or take 2.6); in the other 2 the part the temperature does not explain is smaller than the fit's own error. California's remainder is the charging of its batteries, which EIA counts as demand. Without it the 2025 figure is -1.8 percent, give or take 2.8, which is not a finding.",
+  "rows 3 and 4: the default view's sentence is as it was, but for California, which chain 1010 (ECO-04) reads apart: EIA's demand counts its batteries' charging");
 const summer26 = sentence(await (async () => { console.error = () => {}; const h = await draw({ view: "weather", figure: "summer", year: "2026" }); console.error = log; return h; })());
-ok(summer26.includes("grew by more than the temperature explains in 0 of the 7 grids that hold the figure, and by less than it explains in 1: NYISO (-7.8 percent, give or take 3.9)"), "row 3: a finding below zero is growth by less than the temperature explains (NYISO, summer 2026)");
-ok(summer26.includes("in 5 the peak hour was hotter than any hour of 2019 to 2021, beyond the weather the fit saw, so the figure is not called a finding: ERCOT (+16.0 percent, give or take 6.2)") && summer26.includes("in 1 the part the temperature does not explain is smaller than the fit's own error"),
+ok(summer26.includes("grew by more than the temperature explains in 0 of the 6 grids other than California that hold the figure, and by less than it explains in 1: NYISO (-7.8 percent, give or take 3.9)"), "row 3: a finding below zero is growth by less than the temperature explains (NYISO, summer 2026)");
+ok(summer26.includes("in 5 the peak hour was hotter than any hour of 2019 to 2021, beyond the weather the fit saw, so the figure is not called a finding: ERCOT (+16.0 percent, give or take 6.2)")
+  // chain 1010 (ECO-04): the one grid inside the fit's error was California, which now has its own sentence
+  && !summer26.includes("the part the temperature does not explain is smaller than the fit's own error") && summer26.includes("California is read apart, because EIA counts the charging of its batteries as demand. Without it the 2026 figure is -2.3 percent, give or take 12.7, which is not a finding."),
   "row 4: a peak beyond the fit's weather is not counted as inside the fit's error (ERCOT, summer 2026: +16.0, give or take 6.2)");
 let combos = 0, right = 0;
 for (const fig of g.FIGURES) for (const y of g.years(W)) {
-  const { found, not } = g.split(W, y, fig.key);
+  const { found, not } = g.counted(W, JSON.parse(file("data", "demand_weather_charging.json")), y, fig.key);   // chain 1010 (ECO-04): the grids the sentence counts
   const p = g.summaryParts(found, not);
   combos++;
   if (p.up.every((x) => x.g.unexplained_pct >= 0) && p.down.every((x) => x.g.unexplained_pct < 0) && p.within.every((x) => !x.g.outside && Math.abs(x.g.unexplained_pct) <= x.g.uncertainty_pct)
