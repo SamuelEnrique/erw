@@ -215,4 +215,15 @@ of October 5 where the table holds November 2. `replicate.do` rebuilds the five 
 
 Not read: fueleconomy.gov (its robots file twice refused the connection, so no request was made to it; the mpg, the
 kWh a mile and the 15,000 miles stand as read on 15 October 2026); PG&E's EV2-A schedule (fetched, but no PDF reader
-on this machine); Chevrolet's prices (no request: the defaults stay "to confirm").
+on this machine; read on 29 December 2026 by chain 1010, see below); Chevrolet's prices (no request: the defaults stay "to confirm").
+
+PG&E's rate for EV owners, read on 29 December 2026 (chain 1010): Electric Schedule EV2, "Residential time-of-use
+service for plug-in electric vehicle customers" (the rate PG&E sells as EV2-A), at
+<https://www.pge.com/tariffs/assets/pdf/tariffbook/ELEC_SCHEDS_EV2%20(Sch).pdf>.
+Its sheet of total bundled rates (Advice 7921-E, Decision D.26-04-036, effective June 1, 2026) gives the off-peak
+total energy rate as $0.22558 a kWh in summer and in winter, against $0.53809 and $0.41099 at peak and $0.42760
+and $0.39428 at partial peak. Peak is 4 p.m. to 9 p.m. every day and partial peak 3 p.m. to 4 p.m. and 9 p.m. to
+midnight, so off-peak, "all other hours", is midnight to 3 p.m. The schedule also carries a base services charge
+by the day, which the rate per kWh leaves out. The game's home price is still the state's average: the choice's
+source line names this rate beside it, where it named E-TOU-C, which is not a rate for EV owners and is dearer
+off-peak than the state's average.
