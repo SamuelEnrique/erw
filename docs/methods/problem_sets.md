@@ -74,9 +74,9 @@ such figures (`calc|<op>|<A>|<B>`). The rule picks the day, month or row; the wo
 | A, example | `eia930_all_demand` | Question 1's method on the UTC day before (when both grids' demand holds 24 hours there; else the same day): the two peaks and their ratio |
 | A1 | `eia930_all_demand`, `eia930_all_generation` | The newest UTC day both tables hold in full (24 hours, ERCOT and CAISO, demand and both generation variables): each grid's highest hour, ERCOT's over CAISO's |
 | A2 | `eia930_all_generation` | The same day: the 24 hours of natural gas over the 24 hours of all net generation, each grid, in percent |
-| A3 | `storage_daily_cycle` | The latest day both ERCOT (`eia930:ERCO`, EIA-930) and CAISO (`caiso:ISO`, CAISO's own) are held: `mwh_discharged`, CAISO's over ERCOT's |
+| A3 | `storage_daily_cycle` | The thirty latest days both ERCOT (`eia930:ERCO`, EIA-930) and CAISO (`caiso:ISO`, CAISO's own) hold in the last 75 days, named by the first and the last (fewer when fewer are held, or when a day inside the range is held by one grid only: the range then starts after it): the sum of `mwh_discharged`, CAISO's over ERCOT's. One day, the latest both held, until chain 1010 (29 December 2026): one day of batteries is an odd day as often as not |
 | A4 | `carbon_intensity_daily` | The latest day both are held: `intensity_generation`, ERCOT's less CAISO's |
-| A5 | `storage_daily_cycle`, `eia930_all_demand` | The newest ERCOT battery day whose Central-time day of hourly demand is whole: the day's discharge over the day's demand, in percent |
+| A5 | `storage_daily_cycle`, `eia930_all_demand` | The latest run of up to thirty days in a row, each an ERCOT battery day whose Central-time day of hourly demand is whole: the run's discharge over the run's demand, in percent. The newest such day alone until chain 1010 (29 December 2026) |
 | B, example | `cost_of_power_monthly` | Question 1 on the complete month before |
 | B1 | `cost_of_power_monthly` | ERCOT's hub average, the latest complete month (`rt_hours` equal to `hours_in_month`): `rt_load_weighted` less `rt_simple_mean` |
 | B2 | `cost_of_power_monthly` | Every hub of the public rows (four since the hold of 21 October: CAISO NP15 and SP15, ERCOT's hub average, SPP North), the latest month each holds at least 95 percent of its hours: the largest and smallest `rt_shape_premium`, any hub short of its hours named with them. September 2026 on 16 November, every hub whole |
@@ -89,7 +89,7 @@ such figures (`calc|<op>|<A>|<B>`). The rule picks the day, month or row; the wo
 | C4 | `event_window_daily` | ERCOT 2023 from 1 August: the day of the highest `rt_max` and the day of the highest `demand_max_mw`, and whether they are one |
 | C5 | `event_window_daily` | Uri's highest `rt_max` over the 2023 heat's |
 | D, example | `storage_daily_cycle` | One day, the latest holding both discharge and charge: out over in, in percent |
-| D1 | `storage_daily_cycle` | The seven latest days ERCOT holds in the last 45 days (since session 7534; 12 days until then): the sums of discharge and charge, out over in; beside it the game's 90 percent |
+| D1 | `storage_daily_cycle` | The thirty latest days ERCOT holds in the last 75 days (since chain 1010, 29 December 2026; seven in 45 days from session 7534; 12 days until then): the sums of discharge and charge, out over in; beside it the game's 90 percent |
 | D2 | `storage_daily_cycle` | The latest day holding both peak hours: `peak_discharge_hour` less `peak_charge_hour` |
 | D3 | `cost_of_power_hourly_profile` | B5's month: the game's 13.5 kWh battery buys 13.5 / 0.9^0.5 kWh at the cheapest hour and delivers 13.5 x 0.9^0.5 kWh at the dearest; the cash over 1,000; times 10,000 homes |
 | D4 | `eia_fuel_spot_prices` and `site/data/severance_rules.json` | The latest complete month of WTI Cushing (the month before the newest held): the mean of its days; 1,000 barrels at that price; each state's base tax (Texas the greater of 4.6 percent and 4.6 cents a barrel, Louisiana 12.5 percent, New Mexico its three percent-of-value taxes); no fee |
@@ -110,13 +110,13 @@ no input, so nothing is editable in place.
 |---|---|---|---|
 | `live` | Live sets ask of the newest rows; a dated edition keeps its day's | rebuilt at most hourly; the edition of 15 October 2026 | this note; ruling 8a |
 | `full-day` | Set A's day | the newest UTC day both tables hold whole | EIA-930; `site/lib/gridday.ts` |
-| `battery-day` | A battery question's day | the latest day the daily cycle holds, whatever its hours | `storage_daily_cycle` (no hour count) |
-| `local-day` | A5's demand day | Central time, local midnight to local midnight, only whole | ERCOT's local day |
+| `battery-day` | A battery question's days | the latest days the daily cycle holds, whatever their hours: thirty that both grids hold for A3's sum, one for a day's hours | `storage_daily_cycle` (no hour count); `site/lib/problemdays.ts` |
+| `local-day` | A5's demand days | Central time, local midnight to local midnight, only whole days, up to thirty in a row | ERCOT's local day; `site/lib/problemdays.ts` |
 | `complete-month` | A month question's month | `rt_hours` equal to `hours_in_month` | ruling 5a |
 | `public-hubs` | B2's hubs and month | the public rows' hubs; 95 percent of hours | ruling 4; `site/lib/license.ts` |
 | `bill` | B3 and B4's bills | the default bills of /learn/bill, 600 kWh | `site/data/bill_rules.json` |
 | `baseline` | An event's normal days | the event table's baseline | `docs/methods/events.md` |
-| `seven-days` | D1's week | the seven latest days held in 45 days | session 7534 |
+| `seven-days` | D1's days | the thirty latest days held in 75 days (seven in 45 until 29 December 2026; the key keeps its name) | session 7534; chain 1010 |
 | `game-battery` | D1 and D3's battery | 13.5 kWh, 90 percent, 10,000 homes | `docs/methods/battery_game.md` |
 | `tax` | D4 and D5's tax | the base rate on the month's mean spot price, no fee; New Mexico's newest rates | `site/data/severance_rules.json` |
 | `credit` | D5's credit | the Comptroller's certified price and its tier | Tax Code Sec. 201.059 |

@@ -49,7 +49,9 @@ class TheProblemSet(unittest.TestCase):
     def test_question_five_needs_a_whole_day_of_demand(self):
         p = src("site", "lib", "problems.ts")
         self.assertIn("whole: new Set(rows.map((r) => Date.parse(r.ts_utc))).size === (b - a) / 3_600_000", p)
-        self.assertIn("const d5 = eDays.find((d) => localDay(d).whole);", p)
+        # chain 1010 (TEA-01): question 5 adds the latest run of up to thirty whole days in a row, where it took the
+        # newest whole day alone. The rule this test guards stands: no day enters the sum unless its demand is whole.
+        self.assertIn("const r5 = latestRun(eDays.filter((d) => localDay(d).whole));", p)
         self.assertIn("Not held yet: no day of the batteries' table has every hour of ERCOT's demand in the live set.", p)
         self.assertEqual(len(re.findall(r'id: "a5"', p)), 1)           # one question 5, with or without its day
         # the sum's own window is the one the check recomputes: the same two instants in the key and in the filter

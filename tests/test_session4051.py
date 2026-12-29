@@ -21,7 +21,9 @@ class TheLookbacks(unittest.TestCase):
             self.s = f.read()
 
     def test_the_latest_day_both_grids_hold_is_looked_for_over_45_days(self):
-        self.assertIn("const LOOK = 45 * DAY;", self.s)
+        # chain 1010 (TEA-01): 75 days, not 45. Question 3 now adds the thirty latest days both grids hold, and thirty
+        # held days need more than 45 calendar days when a table has a gap. The lookback this test guards only grew.
+        self.assertIn("const LOOK = 75 * DAY;", self.s)
         self.assertIn('variable: "mwh_discharged", since: iso(Date.now() - LOOK)', self.s)
         self.assertIn('variable: "intensity_generation", since: iso(Date.now() - LOOK)', self.s)
 

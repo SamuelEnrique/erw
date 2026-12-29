@@ -103,7 +103,8 @@ class TheFixes(unittest.TestCase):
 
     def test_seven_days_held(self):
         d = self.p[self.p.index("async function setD()"):self.p.index('id: "d1"')]
-        self.assertIn("since: iso(Date.now() - 45 * DAY)", d)
+        # chain 1010 (TEA-01): 75 days, not 45: question 1 adds the thirty latest days held, where it added seven
+        self.assertIn("since: iso(Date.now() - 75 * DAY)", d)
         self.assertNotIn("12 * DAY", d)
         self.assertIn("Over the ${howMany} latest days held", self.p)
 

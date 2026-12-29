@@ -127,6 +127,36 @@ def day_of(ts: str) -> str:
     return ts[:10]
 
 
+# chain 1010 (TEA-01): which days a question's "latest days" are, as site/lib/problemdays.ts chooses them
+THIRTY = 30
+
+
+def day_count(n: int) -> str:
+    return "thirty" if n == 30 else "seven" if n == 7 else str(n)
+
+
+def latest_common_days(a, b, n: int = THIRTY) -> list[str]:
+    """The latest n days both hold, oldest first; the range starts after the newest day inside it that only one holds."""
+    A, B = set(a), set(b)
+    take = sorted(A & B)[-n:]
+    if not take:
+        return []
+    one_sided = sorted(d for d in (A | B) if take[0] <= d <= take[-1] and d not in (A & B))
+    return [d for d in take if d > one_sided[-1]] if one_sided else take
+
+
+def latest_run(ok, n: int = THIRTY) -> list[str]:
+    """The latest run of up to n calendar days in a row, each in ok, ending at ok's newest day, oldest first."""
+    S = set(ok)
+    if not S:
+        return []
+    out = [max(S)]
+    prev = lambda d: (dt.date.fromisoformat(d) - dt.timedelta(days=1)).isoformat()
+    while len(out) < n and prev(out[0]) in S:
+        out.insert(0, prev(out[0]))
+    return out
+
+
 # ------------------------------------------------------------------ set A: know your grid
 def set_a(rows, o: Out):
     D, G, S, C = (Rows(rows, t) for t in ("eia930_all_demand", "eia930_all_generation", "storage_daily_cycle", "carbon_intensity_daily"))
@@ -150,14 +180,20 @@ def set_a(rows, o: Out):
           for e in (E, CA) for v in ("net_generation_mw", "net_generation_natural_gas_mw")}
     for e in (E, CA):
         o.calc("pct", sm[(e, "net_generation_natural_gas_mw")], sm[(e, "net_generation_mw")])
-    # question 3: the latest day both grids' battery rows are held (ERCOT from EIA-930, CAISO's own)
+    # question 3 (chain 1010, TEA-01): the thirty latest days both grids' battery rows are held (ERCOT from EIA-930,
+    # CAISO's own), added; one day, the latest both held, until then. The days are chosen as site/lib/problemdays.ts does.
     dis = {e: S.get(e, "mwh_discharged") for e in (E, "caiso:ISO")}
-    both = sorted(set(map(day_of, dis[E])) & set(map(day_of, dis["caiso:ISO"])))[-1]
+    d30 = latest_common_days(map(day_of, dis[E]), map(day_of, dis["caiso:ISO"]))
     ts_of = lambda m, d: next(t for t in m if day_of(t) == d)
-    bE = o.put(S.key(E, "mwh_discharged", ts_of(dis[E], both)), dis[E][ts_of(dis[E], both)])
-    bC = o.put(S.key("caiso:ISO", "mwh_discharged", ts_of(dis["caiso:ISO"], both)), dis["caiso:ISO"][ts_of(dis["caiso:ISO"], both)])
+
+    def discharged(ent, first, last):
+        f0, f1 = f"{first}T00:00:00Z", iso(parse_ts(f"{last}T00:00:00Z") + DAY)
+        return o.put(f"series_sum|storage_daily_cycle|mwh_discharged|{f0}|{f1}|{ent}",
+                     sum(v for t, v in dis[ent].items() if parse_ts(f0) <= parse_ts(t) < parse_ts(f1)))
+
+    bE, bC = discharged(E, d30[0], d30[-1]), discharged("caiso:ISO", d30[0], d30[-1])
     o.calc("ratio", bC, bE)
-    o.words["a3"] += [both]
+    o.words["a3"] += [f"Over the {day_count(len(d30))} latest days both are held ({d30[0]} to {d30[-1]})"]
     # question 4: carbon intensity, the latest day both are held
     ci = {e: C.get(e, "intensity_generation") for e in (E, CA)}
     cd = sorted(set(map(day_of, ci[E])) & set(map(day_of, ci[CA])))[-1]
@@ -165,20 +201,27 @@ def set_a(rows, o: Out):
     iC = o.put(C.key(CA, "intensity_generation", ts_of(ci[CA], cd)), ci[CA][ts_of(ci[CA], cd)])
     o.calc("diff", iE, iC)
     o.words["a4"] += [cd]
-    # question 5: the newest battery day of ERCOT whose Central-time day of hourly demand is whole
+    # question 5 (chain 1010, TEA-01): the latest run of up to thirty days in a row, each a battery day of ERCOT whose
+    # Central-time day of hourly demand is whole; the newest such day alone until then
     dem = {parse_ts(ts): v for ts, v in D.get(E, "demand_mw").items()}
-    for d in sorted(map(day_of, dis[E]), reverse=True):
+
+    def local_day(d):
         a = dt.datetime.fromisoformat(d).replace(tzinfo=CENTRAL)
         b = (a + dt.timedelta(hours=30)).replace(hour=0, tzinfo=CENTRAL)
         b = dt.datetime(b.year, b.month, b.day, tzinfo=CENTRAL)
         want = int((b.astimezone(dt.timezone.utc) - a.astimezone(dt.timezone.utc)).total_seconds() // 3600)
-        inside = {t: v for t, v in dem.items() if a <= t < b}
-        if len(inside) == want:
-            b5 = o.put(S.key(E, "mwh_discharged", ts_of(dis[E], d)), dis[E][ts_of(dis[E], d)])
-            dd = o.put(f"series_sum|eia930_all_demand|demand_mw|{iso(a)}|{iso(b)}|{E}", sum(inside.values()))
-            o.calc("pct", b5, dd)
-            o.words["a5"] += [d]
-            break
+        return a, b, sum(1 for t in dem if a <= t < b) == want
+
+    # the page reads the demand of the 45 newest battery days at most
+    e_days = sorted(set(map(day_of, dis[E])), reverse=True)[:45]
+    r5 = latest_run(d for d in e_days if local_day(d)[2])
+    if r5:
+        a, b = local_day(r5[0])[0], local_day(r5[-1])[1]
+        b5 = discharged(E, r5[0], r5[-1])
+        dd = o.put(f"series_sum|eia930_all_demand|demand_mw|{iso(a)}|{iso(b)}|{E}", sum(v for t, v in dem.items() if a <= t < b))
+        o.calc("pct", b5, dd)
+        o.words["a5"] += [f"on {r5[0]} (Central time)" if len(r5) == 1 else
+                          f"over the {day_count(len(r5))} latest days in a row that are held whole ({r5[0]} to {r5[-1]}, Central time)"]
     # the worked example: question 1's method on the day before, when both grids' demand holds its 24 hours
     prev = day_of(iso(parse_ts(s0) - DAY))
     dx = prev if all(whole(D, e, "demand_mw", prev) for e in (E, CA)) else d0
@@ -331,15 +374,15 @@ def set_d(rows, o: Out, profile):
     S, F = Rows(rows, "storage_daily_cycle"), Rows(rows, "eia_fuel_spot_prices")
     E = "eia930:ERCO"
     dis, chg = S.get(E, "mwh_discharged"), S.get(E, "mwh_charged")
-    days = sorted(map(day_of, dis))
-    last7 = days[-7:]
+    days = sorted(set(map(day_of, dis)))
+    last7 = days[-THIRTY:]   # chain 1010 (TEA-01): thirty days, where it was seven; the name stays
     s0, s1 = f"{last7[0]}T00:00:00Z", iso(parse_ts(f"{last7[-1]}T00:00:00Z") + DAY)
     inr = lambda ts: parse_ts(s0) <= parse_ts(ts) < parse_ts(s1)
     out = o.put(f"series_sum|storage_daily_cycle|mwh_discharged|{s0}|{s1}|{E}", sum(v for t, v in dis.items() if inr(t)))
     inn = o.put(f"series_sum|storage_daily_cycle|mwh_charged|{s0}|{s1}|{E}", sum(v for t, v in chg.items() if inr(t)))
     o.calc("pct", out, inn)
     o.put("battery|round_trip_pct", ROUND_TRIP * 100)
-    o.words["d1"] += [f"({last7[0]} to {last7[-1]})"]
+    o.words["d1"] += [f"Over the {day_count(len(last7))} latest days held ({last7[0]} to {last7[-1]})"]
     # question 2: the latest day holding both peak hours
     pc, pd = S.get(E, "peak_charge_hour"), S.get(E, "peak_discharge_hour")
     dl = max(set(map(day_of, pc)) & set(map(day_of, pd)))
