@@ -30,7 +30,9 @@ discharges in the same hour (it pays only at negative prices) is solved again wi
 hour, as a mixed-integer program.
 
 Two strategies:
-    foresight  perfect foresight, the upper bound: energy at the hourly real-time price, ancillary at day-ahead prices
+    foresight  perfect foresight, optimistic and not an upper bound: energy at the hourly real-time price, ancillary at day-ahead prices
+               (chain 1010, item BAT-14: hourly prices and an empty start each day leave out revenue a battery that
+               foresaw the prices could take, so the figure is not called a bound)
     dayahead   the day-ahead schedule: energy and ancillary at day-ahead prices, no real-time trading; it assumes the
                battery's offers clear at the day-ahead price
 
@@ -810,7 +812,7 @@ def main(argv=None):
             f"Round trip {RTE} (the seller tab's battery: Lazard LCOS v10.0, utility-scale, low end); each local day from "
             "empty; at most one full cycle a day; hourly; per MW of rated power. Reserves are not deployed: an award is "
             "paid its capacity price and moves no energy.",
-            "Strategies: foresight (perfect foresight, the upper bound: energy at the hourly mean of the real-time price, "
+            "Strategies: foresight (perfect foresight, optimistic and not an upper bound: energy at the hourly mean of the real-time price, "
             "ancillary at day-ahead prices, all known in advance); dayahead (the day-ahead schedule: energy and ancillary "
             "at day-ahead prices, no real-time trading; assumes offers clear at the day-ahead price).",
             "Required duration of each product (stored energy behind an upward reserve; room behind downward regulation): "

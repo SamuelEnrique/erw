@@ -74,7 +74,7 @@ export const PROBLEM_DECISIONS: ProblemDecision[] = [
     def: "The snapshot in Supabase Storage, else the committed site/data/grid_network.json; EIA's sign, positive when the reporting balancing authority exports.",
     source: "EIA-930 interchange (eia930_all_interchange); site/lib/network.ts.", session: "sessions 55 and 102" },
   { key: "seller", sets: [E],
-    text: "The money questions use the seller's model at its defaults: a plant at ERCOT's hub average selling every MWh at the real-time price, a month counted when it holds 90 percent of its hours (a battery's days), and the battery one cycle a day with perfect foresight, an upper bound.",
+    text: "The money questions use the seller's model at its defaults: a plant at ERCOT's hub average selling every MWh at the real-time price, a month counted when it holds 90 percent of its hours (a battery's days), and the battery one cycle a day with perfect foresight, optimistic and not an upper bound.",
     def: "100 MW solar; 100 MW / 400 MWh battery; Lazard's midpoint costs, 60 percent debt at 8 percent over the life.",
     source: "docs/methods/cost_of_power.md (the seller's tab); site/data/merchant_snapshot.json; Lazard, Levelized Cost of Energy+, June 2025.", session: "sessions 51 and 55" },
   { key: "storm-days", sets: [E],

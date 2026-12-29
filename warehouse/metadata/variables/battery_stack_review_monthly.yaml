@@ -133,7 +133,7 @@ columns:
     note: no cell holds a value
   missing_cells: 3744
 - name: x_strategy
-  label: 'The strategy: foresight (perfect foresight, the upper bound) or dayahead (the day-ahead schedule, no real-time trading)'
+  label: 'The strategy: foresight (perfect foresight, optimistic and not an upper bound) or dayahead (the day-ahead schedule, no real-time trading)'
   unit: none
   type: text
   values:

@@ -275,7 +275,7 @@ def write(rows, facts, in_dir, out, run_at):
         f"Exported: {run_at} (UTC) by warehouse/derived/battery_dispatch_export.py. Method: "
         "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/battery_earns_algorithm.md",
         "License: public. Derived by the ERW from ERCOT's public prices (https://www.ercot.com/help/terms). Not a forecast; not what "
-        "any battery earned: an upper bound under perfect foresight",
+        "any battery earned: optimistic and not an upper bound: perfect foresight but hourly prices and an empty start each day",
         f"Stata: import delimited using {CSV_NAME}; varnames({HEADER_LINES + 1}) rowrange({HEADER_LINES + 2}) stringcols(_all). "
         "These comment lines hold no comma and no double quote",
     ]
