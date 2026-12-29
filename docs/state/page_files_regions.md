@@ -239,7 +239,7 @@ One file a balancing authority of `index.json` that files Form EIA-930 in the lo
 | Key | Unit or form | Meaning |
 |---|---|---|
 | `built`, `tables`, `method`, `license`, `code`, `name`, `region`, `level` | | as in the other files; `level` is `ba` or `region`; a region's file has `bas` (the authorities summed) |
-| `owns.capacity_mw.<technology_group>` | MW | operating generators' capacity (EIA-860M `capacity_mw`, net summer) by the plant's balancing authority, by the ERW's technology group; `owns.generators` the count; `owns.total_mw` |
+| `owns.capacity_mw.<technology_group>` | MW | operating generators' capacity (EIA-860M `capacity_mw`, nameplate) by the plant's balancing authority, by the ERW's technology group; `owns.generators` the count; `owns.total_mw` |
 | `owns.largest_plants[]` | list of 10 | `{ plant_id, name, state, mw, technology_group, operator }`, largest first by the plant's operating capacity |
 | `coming.additions[]` | list | `{ year, technology_group, mw, generators }`: planned generators by their planned operation year (EIA-860M planned sheet) |
 | `coming.retirements[]` | list | `{ year, technology_group, mw, generators }`: operating generators with a planned retirement date, by its year |

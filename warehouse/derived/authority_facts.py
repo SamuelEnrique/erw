@@ -95,7 +95,7 @@ def owns_coming(op, pl, rt, bas, vint):
     plants["technology_group"] = plants["plant_id"].map(main)
     top = plants.sort_values("mw", ascending=False).head(10)
     src = "U.S. Energy Information Administration, Form EIA-860M (Preliminary Monthly Electric Generator Inventory)"
-    owns = {"table": "eia860m_operating_generators", "vintage": vint, "source": src, "basis": "net summer capacity (capacity_mw) by the plant's balancing authority",
+    owns = {"table": "eia860m_operating_generators", "vintage": vint, "source": src, "basis": "nameplate capacity (capacity_mw) by the plant's balancing authority",
             "generators": int(len(o)), "total_mw": round(float(o["mw"].sum()), 1),
             "capacity_mw": {k: round(float(v), 1) for k, v in cap.items()},
             "largest_plants": [{"plant_id": r["plant_id"], "name": r["name"], "state": r["state"], "mw": round(float(r["mw"]), 1),
