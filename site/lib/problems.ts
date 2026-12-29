@@ -651,14 +651,18 @@ async function setE(): Promise<Built> {
   const tot = mr(sol, `stress_total:${ev}`, "USD"), week = mr(sol, `stress_week:${ev}`, "USD");
   const mrs = (what: string, v: number, u: string): V => ({ v, k: `mrs|${inputsKey(sol)}|${ev}|${what}`, u });
   const nDays = mrs("days", st.days, "days"), baseDay = mrs("base_mean", st.baseMean, "USD"), normal = mrs("base_window", st.baseMean * st.days, "USD");
+  // chain 1010 (TEA-12): the normal days are named. They are not days "before the storm": they are the same dates of
+  // the baseline years, which the snapshot holds beside the storm's own (the years are read from it, not typed)
+  const baseYears = [...new Set((M.isos[sol.iso].stress?.[ev]?.days ?? []).filter((d) => !d.window).map((d) => d.day.slice(0, 4)))].sort();
+  const sameDates = `the average of the same dates in ${baseYears.length > 2 ? `${baseYears.slice(0, -1).join(", ")} and ${baseYears.at(-1)}` : baseYears.join(" and ")}`;
   const q5: Question = {
     id: "e5", tables: ["merchant_revenue_monthly", "event_window_daily"],
-    q: `During ${EVENTS[ev]} (the ${st.days} days from ${st.start} to ${st.end}), what did the same ${sol.mw} MW merchant solar plant at ${ISO_NAMES.ercot}'s hub average earn, against as many normal days before the storm?`,
+    q: `During ${EVENTS[ev]} (the ${st.days} days from ${st.start} to ${st.end}), what did the same ${sol.mw} MW merchant solar plant at ${ISO_NAMES.ercot}'s hub average earn, against as many normal days: ${sameDates}?`,
     answer: ["Over the storm's ", nDays, " it earned ", tot, "; as many normal days earned ", normal, ": ", calc("ratio", tot, normal, "times"), " as much."],
     line: [tot, " / (", baseDay, " x ", nDays, ") = ", calc("ratio", tot, normal, "times")],
     steps: [["Each day's revenue: the plant's hourly output (the fleet's shape that day) times the hour's real-time price, added up."],
       ["Add the ", nDays, " of the event window: ", tot, "."],
-      ["A normal day: the mean of the baseline days of the same event (the same dates of earlier years): ", baseDay, ". A normal week is seven of them, ", week, "."],
+      [`A normal day: ${sameDates}, the baseline days of the same event: `, baseDay, ". A normal week is seven of them, ", week, "."],
       ["As many normal days as the storm lasted: ", baseDay, " x ", nDays, " = ", normal, "."], ["The ratio: ", tot, " / ", normal, " = ", calc("ratio", tot, normal, "times"), "."]],
     why: "Scarcity pays whoever can deliver in it. Uri's prices sat at the cap for days, so even a plant whose output fell with the snow and the short days could earn more in the storm than on as many normal days. " + uriAfterShedWords(),   // chain 1010, TEA-04
   };
