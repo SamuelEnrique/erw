@@ -3,8 +3,8 @@ message: >-
   If you use the Energy Research Warehouse (ERW), cite the publisher of each table you use, then the ERW table and the
   released Redivis version you read. Each table's own citation line is in docs/redivis/release-full/tables.csv (column
   citation) and in its dictionary, docs/redivis/release-full/dictionary/<table>.md. Cite a released version only: the
-  draft is not citable.
-title: "Energy Research Warehouse (ERW)"
+  draft is not citable. The DOI below names the one released version, v1.0, which holds one table.
+title: "Hourly demand of the seven US ISOs, 2019 to 2025 (ERW starter table)"
 type: dataset
 authors:
   - name: "Energy Research Warehouse (ERW)"
@@ -12,8 +12,10 @@ abstract: >-
   The live, citable record of the US energy system: prices, flows, projects, deals and policy across power, natural gas,
   oil, nuclear, renewables, storage and transmission, with the global prices and events that move US markets. Every
   source is reshaped into three standard table shapes (series, entities and events) so that tables can be joined and
-  compared. The released record holds every table whose license allows it to be published, each with its source, its
-  license, the days it was read and its data dictionary.
+  compared. The released version this file cites, v1.0, holds one table of it: the hourly electricity demand of the
+  seven US independent system operators' balancing authorities for 2019 to 2025, from Form EIA-930 (429,525 rows),
+  with its codebook. v1.1, the first full release, is staged in the dataset's draft and is not released; a draft is
+  not citable.
 doi: 10.57761/4f55-6d55
 identifiers:
   - type: doi
@@ -23,8 +25,8 @@ identifiers:
     value: "https://stanford.redivis.com/datasets/b9wm-3hb080mtm"
     description: "The dataset on Redivis"
 repository-code: "https://github.com/SamuelEnrique/erw"
-url: "https://stanford.redivis.com/datasets/b9wm-3hb080mtm"
-version: v1.1
+url: "https://stanford.redivis.com/datasets/b9wm-3hb080mtm?v=1.0"
+version: v1.0
 keywords:
   - energy
   - electricity

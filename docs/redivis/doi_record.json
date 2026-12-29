@@ -1,0 +1,110 @@
+{
+ "_about": "A copy of the public record of the ERW's DOI, as the registrar (DataCite) served it. Kept so that CITATION.cff can be compared with what the DOI names, with no network (tests/test_c1010_lib06.py). Chain 1010, item LIB-06.",
+ "_source": "https://api.datacite.org/dois/10.57761/4f55-6d55",
+ "_retrieved": "2026-12-29T09:06:14Z",
+ "_left_out": "contributors (a person's name and identifier), xml (the same record again, encoded), the view, download and citation counts, and the registrar's own relationships. Every other field is as served.",
+ "record": {
+  "doi": "10.57761/4f55-6d55",
+  "prefix": "10.57761",
+  "suffix": "4f55-6d55",
+  "identifiers": [
+   {
+    "identifier": "datapages.erw:b9wm:v1_0",
+    "identifierType": "redivis_reference"
+   },
+   {
+    "identifier": "b9wm-3hb080mtm",
+    "identifierType": "redivis_dataset_id"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "redivis_reference",
+    "alternateIdentifier": "datapages.erw:b9wm:v1_0"
+   },
+   {
+    "alternateIdentifierType": "redivis_dataset_id",
+    "alternateIdentifier": "b9wm-3hb080mtm"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Datapages",
+    "nameType": "Organizational",
+    "affiliation": [
+     "Stanford University"
+    ],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "erw"
+   }
+  ],
+  "publisher": "Redivis",
+  "container": {},
+  "publicationYear": 2026,
+  "subjects": [],
+  "dates": [
+   {
+    "date": "2026-10-02T11:37:04.720Z",
+    "dateType": "Created"
+   },
+   {
+    "date": "2026-10-02T11:37:04.721Z",
+    "dateType": "Updated"
+   },
+   {
+    "date": "2019-01-01T00:00:00.000Z/2025-12-31T23:00:00.000Z",
+    "dateType": "Coverage"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "DATA",
+   "bibtex": "misc",
+   "citeproc": "dataset",
+   "schemaOrg": "Dataset",
+   "resourceTypeGeneral": "Dataset"
+  },
+  "relatedIdentifiers": [],
+  "relatedItems": [],
+  "sizes": [
+   "31475275 bytes",
+   "1 tables",
+   "8 variables",
+   "429525 records",
+   "0 files"
+  ],
+  "formats": [
+   "text/csv",
+   "application/jsonl",
+   "application/x-avro",
+   "application/x-parquet",
+   "application/x-sas-data",
+   "application/x-stata-dta",
+   "application/x-spss-sav",
+   "application/vnd.apache.arrow.stream"
+  ],
+  "version": "1.0",
+  "rightsList": [],
+  "descriptions": [],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "url": "https://stanford.redivis.com/datasets/b9wm-3hb080mtm?v=1.0",
+  "contentUrl": [
+   "https://stanford.redivis.com/datasets/b9wm-3hb080mtm/tables/jv1v-4qc3rq7ne?v=1.0"
+  ],
+  "metadataVersion": 2,
+  "schemaVersion": "http://datacite.org/schema/kernel-4.6",
+  "source": "api",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "created": "2026-10-02T11:36:13.000Z",
+  "registered": "2026-10-09T12:00:06.000Z",
+  "published": "2026",
+  "updated": "2026-10-09T12:00:06.000Z"
+ }
+}
