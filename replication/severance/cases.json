@@ -44,6 +44,28 @@
    }
   },
   {
+   "id": "TX-oil-tx_oil_restim",
+   "what": "Texas, oil, 1,000 bbl at the default price, with Oil from certain restimulation wells at the page's defaults (chain 1010, TAX-09)",
+   "state": "TX",
+   "product": "oil",
+   "volume": 1000,
+   "price": "default",
+   "option": {
+    "id": "tx_oil_restim"
+   }
+  },
+  {
+   "id": "TX-condensate-tx_cond_restim",
+   "what": "Texas, condensate, 1,000 bbl at the default price, with Condensate from certain restimulation wells at the page's defaults (chain 1010, TAX-09)",
+   "state": "TX",
+   "product": "condensate",
+   "volume": 1000,
+   "price": "default",
+   "option": {
+    "id": "tx_cond_restim"
+   }
+  },
+  {
    "id": "TX-oil-tx_lp_oil",
    "what": "Texas, oil, 1,000 bbl at the default price, with Low-producing oil lease credit, Exempt Type 11 at the page's defaults",
    "state": "TX",
