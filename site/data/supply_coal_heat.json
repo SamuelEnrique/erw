@@ -1,0 +1,50 @@
+{
+ "what": "ERW: the heat content of the coal burned for electricity in 2025 by the power plants of two balancing authorities, MMBtu a short ton: EIA's MMBtu over EIA's short tons, summed over the plants. Worked out by warehouse/derived/coal_heat_content.py from EIA's own workbook; the supply page sets it beside the one heat content its coal rows are turned into tons at.",
+ "by": "warehouse/derived/coal_heat_content.py",
+ "source": "U.S. Energy Information Administration, Form EIA-923, page 1 (generation and fuel data)",
+ "source_url": "https://www.eia.gov/electricity/data/eia923/",
+ "workbook": "EIA923_Schedules_2_3_4_5_M_12_2025_Final.xlsx",
+ "file_url": "https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip",
+ "retrieved_at": "2026-12-25T22:11:34Z",
+ "year": 2025,
+ "sheet": "Page 1 Generation and Fuel Data",
+ "fuels": [
+  "ANT",
+  "BIT",
+  "LIG",
+  "SUB",
+  "RC",
+  "WC"
+ ],
+ "columns": {
+  "mmbtu": "Elec Fuel Consumption MMBtu",
+  "short_tons": "Electric Fuel Consumption Quantity"
+ },
+ "grids": {
+  "ercot": {
+   "balancing_authority": "ERCO",
+   "rows": 14,
+   "plants": 10,
+   "short_tons": 44457110,
+   "mmbtu": 693048292,
+   "mmbtu_per_short_ton": 15.589,
+   "short_tons_by_fuel": {
+    "LIG": 12965682,
+    "SUB": 31491428
+   }
+  },
+  "pjm": {
+   "balancing_authority": "PJM",
+   "rows": 117,
+   "plants": 94,
+   "short_tons": 66869393,
+   "mmbtu": 1462294531,
+   "mmbtu_per_short_ton": 21.868,
+   "short_tons_by_fuel": {
+    "BIT": 48708560,
+    "SUB": 10068809,
+    "WC": 8092024
+   }
+  }
+ }
+}

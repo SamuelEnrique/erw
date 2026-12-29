@@ -189,6 +189,21 @@ export function burnPair(file: SupplyFile, a: string, b: string): BurnPair[] {
   }
   return out;
 }
+/** Chain 1010 (AST-10): what the one heat content does to the coal rows. Every grid's coal is turned into tons at the
+ *  file's one stated heat content; the coal a grid's plants burn holds more or less than that (data/supply_coal_heat.json:
+ *  EIA's MMBtu over EIA's short tons burned for electricity, by balancing authority, a year of Form EIA-923). The tons
+ *  shown are the true tons times the grid's own heat content over the stated one, so a grid of lighter coal reads low.
+ *  Every figure of the sentence is worked out here from the two files; null when a file lacks one, or when Texas's
+ *  coal is no longer below the stated figure and PJM's above it (the words "low" and "high" would then be wrong). */
+export type CoalHeat = { year: number; source_url: string; grids: Record<string, { mmbtu_per_short_ton: number } | undefined> };
+export function coalHeatWords(file: SupplyFile, heat: CoalHeat): string | null {
+  const c = file.heat_content?.coal;
+  if (!c || !c.unit.startsWith("thousand short tons") || !(c.mmbtu_per_unit > 0)) return null;
+  const stated = c.mmbtu_per_unit / 1000, tx = heat.grids?.ercot?.mmbtu_per_short_ton, pjm = heat.grids?.pjm?.mmbtu_per_short_ton;
+  if (!tx || !pjm || !(tx < stated) || !(pjm > stated)) return null;
+  const off = (v: number) => Math.round(Math.abs(v / stated - 1) * 100);
+  return `Coal is turned into tons at one heat content for every grid, ${stated.toFixed(1)} MMBtu a ton. Texas's coal is nearer ${tx.toFixed(1)} and PJM's nearer ${pjm.toFixed(1)}, so Texas's tons read about ${off(tx)} percent low and PJM's about ${off(pjm)} percent high.`;
+}
 /** The headline answers: for the stock series a desk reads first, tighter or looser against each of the three. */
 export const HEADLINE = ["eia-nw2-epg0-swo-r48-bcf", "eia-wcestus1", "eia-w-epc0-sax-ycuok-mbbl", "eia-wgtstus1", "eia-wdistus1"];
 

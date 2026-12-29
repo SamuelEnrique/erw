@@ -9,7 +9,8 @@ import { TableDownloads } from "@/components/tool/TableDownloads";
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { SUPPLY_DECISIONS } from "@/lib/decisions";
 import fileJson from "@/data/supply.json";
-import { HEADLINE, PLACEHOLDER, burnWeekWords, joinWords, choiceOf, dateWords, easternNow, fmt, holdRows, latestTitle, nextRelease, onHoliday, hrefOf, pct, reading, releaseWords, rowsOf, shortDate, signed, surprises, toggled, unitTitle, withPlaceWords, withUnitWords, burnPair, type BurnPair, type Choice, type Group, type Row, type SupplyFile } from "@/lib/supply";
+import coalHeatJson from "@/data/supply_coal_heat.json";
+import { HEADLINE, PLACEHOLDER, coalHeatWords, type CoalHeat, burnWeekWords, joinWords, choiceOf, dateWords, easternNow, fmt, holdRows, latestTitle, nextRelease, onHoliday, hrefOf, pct, reading, releaseWords, rowsOf, shortDate, signed, surprises, toggled, unitTitle, withPlaceWords, withUnitWords, burnPair, type BurnPair, type Choice, type Group, type Row, type SupplyFile } from "@/lib/supply";
 import { licenseGridTitle, licenseHeldGrids } from "@/lib/license";
 import { GRID_CHOICES, gridHref } from "@/lib/gridtool";
 import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
@@ -37,6 +38,10 @@ const LAST_52 = "The last 52 values held: 52 weeks for a weekly series, 52 month
 const FIVE_YEARS = "The mean of the values 52, 104, 156, 208 and 260 weeks before (for a monthly series, the same month of the five years before), with their lowest and highest on hover; given only when all five are held. It stands for normal at this point of the year only for a series with a season and no trend. For production, which has grown, and for positioning, it measures the five years' trend, not the season; and where a series changed its level within the five years (New York's and SPP's oil burned for power fell to near zero from 2023), it stands for a level the series no longer has. Read the year before beside it";
 const STORAGE_REGIONS = "East, Midwest, Mountain, Pacific and South Central are the five storage regions of EIA's Weekly Natural Gas Storage Report, each a group of states. They are not the electricity regions of the section \"The whole country\" below, which are EIA's groups of balancing authorities: the Midwest there has other borders";
 const METHOD = "/data/methods/supply_and_trade";
+// chain 1010 (AST-10): the one heat content of the coal rows beside what Texas's and PJM's coal held, each figure from a
+// file (lib/supply.ts, coalHeatWords); the page's rule of no method on its face gives way to the owner's sentence here
+const COAL_HEAT = coalHeatJson as unknown as CoalHeat;
+const COAL_HEAT_WORDS = coalHeatWords(file, COAL_HEAT);
 // session 333: the tables the file is built from, as its sources name them in brackets ("CFTC, ... (cftc_cot_positions)")
 const TABLES = [...new Set((file.sources as string[]).flatMap((s) => [...s.matchAll(/\(([a-z0-9]+(?:_[a-z0-9]+)+)\)/g)].map((m) => m[1])))];
 const NH = ({ why, words = "not held yet" }: { why: string; words?: string }) => <span className="cursor-help whitespace-nowrap border-b border-dotted border-muted text-[11px] italic text-muted" title={why} data-missing="1">{words}</span>;
@@ -146,6 +151,11 @@ function Table({ group, c, ab = null }: { group: Group; c: Choice; ab?: { a: str
           </tbody>
         </table>
       </div>
+      {group.id === "burn" && COAL_HEAT_WORDS ? (
+        <p className="mt-2 max-w-[68ch] text-xs" data-coal-heat="1">
+          {COAL_HEAT_WORDS} What each grid&apos;s coal held is the heat over the tons its power plants burned for electricity in {COAL_HEAT.year}, from EIA&apos;s <a href={COAL_HEAT.source_url}>Form EIA-923</a>.
+        </p>
+      ) : null}
       {/* two grids side by side over the weeks both hold (decided by chain 795 on 29 November 2026, ranked entry 103) */}
       {group.id === "burn" ? (
         <div id="ab" className="mt-3 border border-rule bg-paper px-3 py-2 text-sm" data-burn-ab={ab ? `${ab.a}|${ab.b}` : "none"}>
