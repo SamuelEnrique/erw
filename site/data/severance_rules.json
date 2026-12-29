@@ -2,7 +2,8 @@
   "version": "2026-12-29.1",
   "note": "ERW, session 40: severance tax rules for /severance (Texas, Louisiana, New Mexico). Every rate, exemption, threshold and effective date cites a page whose text states it, read as text on 2026-09-30 (sessions 40 and 41); 'quote' is the passage that states it. Figures no page stated are not here: see docs/methods/severance.md, 'Left out'. An estimate for education and planning, not tax advice.",
   "changes": [
-    "2026-12-29.1 (chain 1010, session 49101), each from a document read on 29 December 2026 and named in its rule: Louisiana condensate takes the oil product's two rates by the well's completion, as the Department of Revenue's return has them (TAX-01)."
+    "2026-12-29.1 (chain 1010, session 49101), each from a document read on 29 December 2026 and named in its rule: Louisiana condensate takes the oil product's two rates by the well's completion, as the Department of Revenue's return has them (TAX-01).",
+    "The same day, for the owner's ruling (TAX-06): Louisiana condensate takes the transport deduction oil takes, by the second sentence of La. R.S. 47:633(A)(4); it had none since 29 November 2026."
   ],
   "sources": {
     "tx_cpa_oil": {
@@ -661,14 +662,17 @@
     },
     "LA": {
       "name": "Louisiana",
-      "basis_note": "Oil is taxed on value at the time and place of severance: the higher of the first purchaser's gross receipts less trucking, barging and pipeline fees, or the posted field price (La. R.S. 47:633(A)(3)(a)); condensate on its gross value at the time and place of severance (La. R.S. 47:633), with no deduction; gas is taxed per Mcf. The transport deduction below applies to oil only.",
+      "basis_note": "Oil is taxed on value at the time and place of severance: the higher of the first purchaser's gross receipts less trucking, barging and pipeline fees, or the posted field price (La. R.S. 47:633(A)(3)(a)); condensate on its gross value at the time and place of severance, which the second sentence of La. R.S. 47:633(A)(4) says is determined as oil's value is, by Subparagraph (3)(a); gas is taxed per Mcf. The transport deduction below applies to oil and to condensate.",
       "value_deduction": {
         "products": [
-          "oil"
+          "oil",
+          "condensate"
         ],
         "label": "Trucking, barging and pipeline fees, USD per bbl",
         "cite": "la_rs_47_633",
-        "quote": "the value of oil shall be the higher of the gross receipts received from the first purchaser less charges for trucking, barging, and pipeline fees; or the posted field price"
+        "quote": "the value of oil shall be the higher of the gross receipts received from the first purchaser less charges for trucking, barging, and pipeline fees; or the posted field price",
+        "quote2": "For the levy of this tax, gross value shall be determined in accordance with the provisions of Subparagraph (3)(a) of this Subsection.",
+        "quote2_where": "La. R.S. 47:633(A)(4), its second sentence, on distillate and condensate (read 29 December 2026)"
       },
       "products": {
         "oil": {
