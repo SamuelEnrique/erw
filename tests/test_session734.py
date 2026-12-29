@@ -25,7 +25,9 @@ class Card(unittest.TestCase):
         self.assertEqual(c["chart"]["kind"], "bars_free")
         self.assertEqual(len(c["callouts"]), 3)
         n = c["numbers"]
-        self.assertEqual(n["rows"], 14)
+        # chain 1010, SIT-01: 10 since the four load zones of a city-owned or cooperative utility (LZ_AEN, LZ_CPS, LZ_LCRA,
+        # LZ_RAYBN) print "set by the city or cooperative utility" and have no all-in figure; 14 until then
+        self.assertEqual(n["rows"], 10)
         self.assertLessEqual(n["saved_least"], n["saved_most"])
         self.assertLessEqual(n["lost_fewest"], n["lost_most"])
         self.assertAlmostEqual(n["hub_flat"] - n["hub_flex"], c["chart"]["series"][0]["values"][c["chart"]["x"].index("HB_HUBAVG")] - c["chart"]["series"][1]["values"][c["chart"]["x"].index("HB_HUBAVG")], places=9)

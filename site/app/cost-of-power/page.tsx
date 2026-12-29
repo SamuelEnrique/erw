@@ -29,6 +29,7 @@ import { largeLoadStatements } from "@/lib/largeloadpublic";
 import { GRID_STATE, listsOf, statedOf, type Stated, type Statement } from "@/lib/datacenter/statements";
 import { RULES_ANCHOR, lines } from "@/lib/largeloadrules";
 import { LARGE_LOAD } from "@/lib/sitingdata";
+import { TxRuleNote } from "./TxRuleNote";  // chain 1010, SIT-01: Texas's rule for a large new load, drawn only once its figures are typed
 import { crossChecks, crossWords } from "@/lib/datacenter/crosschecks";
 import { DOCS } from "@/lib/markdown";
 
@@ -240,7 +241,7 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                 <Fold label="Four summer peaks" value={M.cp.on ? "counted" : "not counted"}>
                   <ParamChoice name="cp" value={M.cp.on ? "1" : ""} dflt="" label="Four summer peaks" path="/cost-of-power"
                     options={[["", "Not counted (default)"], ["1", "Counted: the newest summer held"]]}
-                    note={<>Default: not counted, the page&apos;s market energy alone. Counted, the flexible way&apos;s cost falls by the share of its four-peak demand it avoided in summer {M.cp.newest!.year} at the Commission&apos;s {M.cp.rate!.year} rate (ercot_4cp_intervals; the transmission matrix).</>} />
+                    note={<>Default: not counted, the page&apos;s market energy alone. Counted, the flexible way&apos;s cost falls by the share of its four-peak demand it avoided in summer {M.cp.newest!.year} at the Commission&apos;s {M.cp.rate!.year} rate (ercot_4cp_intervals; the transmission matrix).<TxRuleNote at="input" /></>} />
                 </Fold>
               ) : null}
               {/* chain 830 (look B, inputs left): the power per GPU the headline's per GPU-hour figure uses, a Fold that states its value; it is set in scenario A below.
@@ -344,7 +345,7 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                       : [{ key: "delivery", cells: ["Delivery charges"], wide: <Missing why={`The delivery and transmission tariffs of ${g.name}'s utilities are not in the warehouse. Texas's four large wires utilities are.`} /> }]),
                     // session 354: capacity charges, only from a public table; none is held, so no figure but ERCOT's own words
                     { key: "capacity", cells: ["Capacity charges"], wide: x.grid === "ercot"
-                      ? <span data-capacity="ercot">None: ERCOT is an energy-only market with no capacity charge. Its four summer peaks set the transmission charge (the row above, and the four peaks under the scenarios).</span>
+                      ? <span data-capacity="ercot">None: ERCOT is an energy-only market with no capacity charge. Its four summer peaks set the transmission charge (the row above, and the four peaks under the scenarios).<TxRuleNote at="capacity" /></span>
                       : <Missing words="no public figure" why={CAPACITY_WHY[x.grid] ?? `No public table of ${g.name}'s capacity prices is held.`} /> },
                   ])} />
                 {/* session 236: Texas's delivery charges, one row a component in USD per MWh, and the total; the tariff's own
@@ -438,7 +439,7 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                   <div className="mt-3 max-w-3xl text-sm" data-four-peaks={M.cp.on ? "1" : "0"}>
                     {/* session 354: the four summer peaks against the flexible way's own hours, each interval's load with its key */}
                     <p>
-                      ERCOT&apos;s four summer peaks<Tip label="ERCOT's four summer peaks" id="dc-4cp">Transmission is charged on a load&apos;s demand in the four 15-minute intervals of June to September&apos;s monthly peaks, for the next year.
+                      ERCOT&apos;s four summer peaks<Tip label="ERCOT's four summer peaks" id="dc-4cp">Transmission is charged on a load&apos;s demand in the four 15-minute intervals of June to September&apos;s monthly peaks, for the next year.<TxRuleNote at="four-peaks" />
                       {M.cp.newest && M.cp.perMw !== null ? <> In summer {M.cp.newest.year} the flexible way ({facts.words[1]}) drew {two(100 * (1 - M.cp.newest.avoided!))} percent of its load in those intervals, so it avoided {two(100 * M.cp.newest.avoided!)} percent of its four-peak demand: USD {two(M.cp.perMw / 1000)} per kW a year at the Commission&apos;s {M.cp.rate!.year} rate of USD {M.cp.rate!.value.toFixed(6)} per kW of four-peak demand, {M.cp.on ? "taken off the flexible way's cost at this site in scenario A and B" : 'not counted in scenario A and B ("Four summer peaks" in the box counts it)'}. The newest summer held is {M.cp.summers.at(-1)!.year}.</>
                         : <> {M.cpWhy || "The flexible way's hours are not held for every interval of a summer held."}</>}</Tip>
                     </p>

@@ -468,7 +468,32 @@ export function newestRate(rows: { quantity: string; status: string; matrix: str
  * Hours run a year: the profile's hours over its twelve months (ProfileTwelve.run). A node is charged as its hub's hours
  * (HB_HUBAVG; node_basis_daily is daily). */
 export type CpCharge = { year: number; rate: Rate; hours: number; share: number | null; firm: number; curtailing: number | null; own: number | null;
-  intervals: { ts: string; local: string; w: number | null }[]; region: string };
+  intervals: { ts: string; local: string; w: number | null }[]; region: string;
+  /** chain 1010, SIT-01: set when Texas's rule for a large new load decided the charge (own and firm are then the same, and no "off" figure is held) */
+  rule?: { minMw: number; floor: number; factor: number; note: string; url: string } };
+/** Chain 1010, SIT-01 (an OWNER item): data/siting/tx_wires_rule.json, typed by hand. Texas's rule on what a large new
+ * load pays its wires company (PUCT Project 58000): the day adopted, the day in effect, the size it starts at and the
+ * share of the contracted peak the load pays on at least, with the order's address. While any of them is null no rule
+ * is applied and no note is printed (the chain that wrote this read no document stating them). `utility_set` names the
+ * ERCOT load zones of a city-owned or cooperative utility, which sets its own delivery charges. */
+export type TxWiresRule = { project: string; adopted: string | null; effective: string | null; min_mw: number | null; floor_share: number | null; url: string | null;
+  not_read?: string; utility_set?: Record<string, string> };
+export const UTILITY_SET_WORDS = "set by the city or cooperative utility";
+/** The rule as typed, when it is typed whole: the four figures and the order's address. */
+export function txRuleOn(f: Pick<Files, "txRule">): { project: string; adopted: string; effective: string; minMw: number; floor: number; url: string } | null {
+  const t = f.txRule;
+  if (!t || !t.adopted || !t.effective || !t.url || t.min_mw === null || t.floor_share === null || !(t.min_mw > 0) || !(t.floor_share > 0 && t.floor_share <= 1)) return null;
+  return { project: t.project, adopted: t.adopted, effective: t.effective, minMw: t.min_mw, floor: t.floor_share, url: t.url };
+}
+const MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const dayWords = (iso: string) => `${Number(iso.slice(8, 10))} ${MONTH_NAMES[Number(iso.slice(5, 7)) - 1]} ${iso.slice(0, 4)}`;
+/** The rule's note, in the owner's words, or null while the rule is not typed. */
+export function txRuleNote(f: Pick<Files, "txRule">): string | null {
+  const t = txRuleOn(f);
+  if (!t) return null;
+  const pct = 100 * t.floor;
+  return `Texas adopted this rule on ${dayWords(t.adopted)} (Project ${t.project}), effective ${dayWords(t.effective)}. A new load of ${t.minMw.toLocaleString("en-US")} MW or more pays its wires company on at least ${Number.isInteger(pct) ? pct : pct.toFixed(1)} percent of its contracted peak.`;
+}
 /** data/siting/tariffs.json (warehouse/derived/siting_page.py, from utility_large_load_tariffs; session 3764): each
  * utility's filed large-load schedules by EIA id, every figure as printed with its page, the filing and its status; held
  * lists the EIA ids of schedules held for a license (ruling 4 of 6 November 2026), whose figures are not in the file. */
@@ -509,9 +534,13 @@ export function filedSteps(f: Files, r: Row): string | null {
   const lines = (timed.length ? timed : g.slice(0, 3)).map((x) => `${x.step}${x.duration ? `: ${x.duration} ${x.unit}` : ""} (${x.document}, ${x.page ? `page ${x.page}` : x.section})`);
   return `What the documents held state for ${GRID_NAMES[r.grid]} (${f.connRules?.table}): ${lines.join("; ")}.`;
 }
-export function cpCharge(dc: DC, f: Files, r: Row, x: Pick<SitingInputs, "profile" | "lf" | "strike">): CpCharge | { why: string; words: string } {
+export function cpCharge(dc: DC, f: Files, r: Row, x: Pick<SitingInputs, "profile" | "lf" | "strike"> & { mw?: number }): CpCharge | { why: string; words: string } {
   // the owner's yes of 30 November 2026, item 2: a grid whose prices alone are held keeps its tariffs, which are public filings
   if (r.blank && r.blank.words !== "license needed") return { why: r.blank.why, words: r.grid === "miso" ? "paused" : "not held" };
+  // chain 1010, SIT-01: the load zone of a city-owned or cooperative utility. It sets its own delivery charges, and none
+  // of its schedules is held, so the Commission's rate is not drawn as what a load there pays.
+  const setBy = r.grid === "ercot" && r.kind !== "node" ? f.txRule?.utility_set?.[r.region] : undefined;
+  if (setBy) return { why: `${r.region} is ${setBy}'s load zone. A city-owned or cooperative utility sets its own delivery charges for a large load, and none of its schedules is held (the Commission's rate, texas_transmission_matrix, is drawn for the other ERCOT rows).`, words: UTILITY_SET_WORDS };
   if (r.grid !== "ercot") return tariffWords(f, r) ?? { why: `The transmission and delivery charge a large load pays in ${GRID_NAMES[r.grid]} is set by its utility's large-load tariff, and no such tariff of the row's utility is held in the warehouse. Only ERCOT's four-peak charge is held (ercot_4cp_intervals, at the Commission's rate).`, words: "not held" };
   const rate = f.rate;
   if (!rate) return { why: "The Commission's approved postage stamp rate is not in the page's files (texas_transmission_matrix).", words: "not held" };
@@ -537,8 +566,19 @@ export function cpCharge(dc: DC, f: Files, r: Row, x: Pick<SitingInputs, "profil
   const hours = (t.run * 8760) / t.held;  // hours run in a year of 8,760 hours held
   const per = (share: number | null) => (share === null ? null : (rate.value * 1000 * share) / hours);
   const share = mean(own);
-  return { year: summer.year, rate, hours, share, firm: per(1) as number, curtailing: per(mean(off)), own: per(share),
-    intervals: summer.intervals.map((iv, k) => ({ ts: iv.ts, local: iv.local, w: own[k] })), region };
+  const intervals = summer.intervals.map((iv, k) => ({ ts: iv.ts, local: iv.local, w: own[k] }));
+  // chain 1010, SIT-01: Texas's rule for a large new load, when it is typed (txRuleOn) and the load is of its size. The
+  // load pays on its own draw or on the floor's share of its contracted peak, whichever is greater, in every month: the
+  // rate over the hours it runs, times the greater of 1 and the floor over the load factor. Being off in the four
+  // intervals saves nothing, so no "off" figure is held. The load factor here is the load's draw while it runs over
+  // its size: the reader's load factor, or 1 for a profile that draws its whole size while it runs (yearOf's rule).
+  const ruled = txRuleOn(f);
+  if (ruled && x.mw !== undefined && x.mw >= ruled.minMw) {
+    const draws = p.curtail === "below_strike" ? 1 : x.lf, factor = Math.max(1, ruled.floor / draws), v = (per(1) as number) * factor;
+    return { year: summer.year, rate, hours, share, firm: v, curtailing: null, own: v, intervals, region,
+      rule: { minMw: ruled.minMw, floor: ruled.floor, factor, note: txRuleNote(f) as string, url: ruled.url } };
+  }
+  return { year: summer.year, rate, hours, share, firm: per(1) as number, curtailing: per(mean(off)), own: per(share), intervals, region };
 }
 /** The grids with no capacity market: their capacity part is zero by market design, with why (session 703). */
 export const NO_CAPACITY_MARKET: Record<string, string> = {
@@ -547,7 +587,7 @@ export const NO_CAPACITY_MARKET: Record<string, string> = {
   spp: "SPP has no capacity market: each load-serving entity meets its planning reserve itself.",
 };
 /** A row's all-in figure: the profile's energy, its transmission and its capacity, each held or zero by design. */
-export function allInCell(dc: DC, f: Files, r: Row, x: Pick<SitingInputs, "profile" | "lf" | "strike">): { v: number; parts: Record<string, number> } | { missing: string; words: string } {
+export function allInCell(dc: DC, f: Files, r: Row, x: Pick<SitingInputs, "profile" | "lf" | "strike"> & { mw?: number }): { v: number; parts: Record<string, number> } | { missing: string; words: string } {
   const e = profileCell(dc, f, r, x, f.cp);
   const energy: Part = "why" in e ? { missing: e.why } : { v: e.per };
   const c = cpCharge(dc, f, r, x);
@@ -1145,6 +1185,8 @@ export function allIn(parts: Record<"energy" | "transmission" | "capacity", Part
 export type Files = { index: Pick<Index, "grids" | "blank">; nodes: Pick<NodeFile, "nodes" | "projects" | "planned">; years: (grid: string) => YearFile[]; cp?: CpFile;
   /** session 703: the Commission's newest approved postage stamp rate (newestRate over texas_delivery.json's matrix) */
   rate?: Rate | null;
+  /** chain 1010, SIT-01: Texas's rule for a large new load and the zones of a city-owned or cooperative utility (data/siting/tx_wires_rule.json, typed by hand) */
+  txRule?: TxWiresRule;
   /** session 704: the capacity tables' newest periods and zones, no price (data/siting/capacity.json) */
   cap?: CapFile;
   /** session 705: the queue durations (data/siting/connect.json), the rules, ERCOT's large-load reports and the waits */

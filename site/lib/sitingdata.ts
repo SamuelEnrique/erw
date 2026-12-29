@@ -19,6 +19,7 @@ import facilitiesJson from "@/data/siting/facilities.json";
 import cpJson from "@/data/siting/ercot_4cp.json";
 import nodesJson from "@/data/siting/nodes.json";
 import largeLoadJson from "@/data/siting/large_load_rules.json";
+import txRuleJson from "@/data/siting/tx_wires_rule.json";  // chain 1010, SIT-01: typed by hand, no builder writes it
 import type { RulesFile as LargeLoadFile } from "@/lib/largeloadrules";
 import * as DCL from "@/lib/datacenter";
 import { DELIVERY, INDEX, yearFiles } from "@/lib/datacenterdata";
@@ -43,6 +44,8 @@ export const SITING_FILES: Files = { index: INDEX, nodes: NODES, years: yearFile
   demand: demandJson as unknown as DemandYears, headroom: headroomJson as unknown as HeadroomFile, carbon: carbonJson as unknown as CarbonFile,
   utility: utilityJson as unknown as UtilityFile,
   // session 3764: the filed large-load schedules and the operators' connection rules
-  tariffs: tariffsJson as unknown as TariffFile, connRules: connRulesJson as unknown as ConnRulesFile };
+  tariffs: tariffsJson as unknown as TariffFile, connRules: connRulesJson as unknown as ConnRulesFile,
+  // chain 1010, SIT-01: Texas's rule for a large new load (no figure typed until the order is read) and the zones of a city-owned or cooperative utility
+  txRule: txRuleJson as unknown as Files["txRule"] };
 /** Session 701: lib/datacenter.ts's own functions, for lib/siting.ts (one arithmetic for both views). */
 export const SITING_DC: DC = { monthsRuled: DCL.monthsRuled, lastTwelve: DCL.lastTwelve, span: DCL.span, years: DCL.years, expand: DCL.expand, monthsOfYear: DCL.monthsOfYear, monthStarts: DCL.monthStarts };

@@ -170,6 +170,15 @@ function TxTd({ r, x }: { r: Row; x: SitingInputs }) {
   // two are readings of one charge and differ, so the hover names both (lib/datacenter/delivery.ts, the same function)
   const own = TEXAS_WIRES.map((u) => [u, deliveryStat(DELIVERY.rows, x.mw, `${slugOf(u)}:transmission`)] as const).filter((p): p is readonly [string, number] => p[1] !== undefined);
   const wires = own.length ? ` This is the Commission's rate for every wires utility together, not one utility's tariff: for a flat ${x.mw.toLocaleString("en-US")} MW load at transmission voltage the utilities' own transmission lines, as filed, sum to ${own.map(([u, v]) => `USD ${two(v)} per MWh at ${u}`).join(", ")} (texas_delivery_charges; "Your load", Delivery charges in Texas).` : "";
+  // chain 1010, SIT-01: Texas's rule for a large new load decided the charge (lib/siting.ts, cpCharge): one figure, the
+  // rule's note in its hover, and no "firm" or "off" beside it, since being off in the four intervals saves nothing
+  if (c.rule && c.own !== null) {
+    return (
+      <span className="whitespace-nowrap" data-tx-rule={c.rule.factor.toFixed(4)}>
+        <Fig check={`allgrids|tx|${r.id}|${k}`} v={c.own} tip={`${c.rule.note} So this ${x.mw.toLocaleString("en-US")} MW load pays the Commission's ${c.rate.year} rate, USD ${c.rate.value.toFixed(6)} per kW a year (texas_transmission_matrix), over the ${Math.round(c.hours).toLocaleString("en-US")} hours a year it runs, times ${c.rule.factor.toFixed(4)}: the greater of 1 and ${c.rule.floor} over its load factor. Being off in the four summer peak intervals no longer lowers it. The order: ${c.rule.url}.${wires}`} />
+      </span>
+    );
+  }
   const firmTip = `Firm: the load's full demand in all four intervals. ${base}`;
   const curtTip = `Curtailing: a load off in the four intervals' hours, computed from its weights in those hours, not assumed. ${base}`;
   return (

@@ -1,0 +1,16 @@
+{
+ "what": "Texas's rule on what a large new load pays its wires company for transmission (Public Utility Commission of Texas, Project No. 58000), as the All grids tab of /cost-of-power applies it (lib/siting.ts, cpCharge). Typed by hand from the Commission's order, with the order's address; no builder writes this file. While a figure below is null the page applies no rule and prints no note.",
+ "project": "58000",
+ "adopted": null,
+ "effective": null,
+ "min_mw": null,
+ "floor_share": null,
+ "url": null,
+ "not_read": "Chain 1010, item SIT-01, 29 December 2026. The owner's list gives: adopted 17 December 2026, effective 6 January 2027, a new load of 75 MW or more, at least 85 percent of its contracted peak. No document of the Commission that states these was read in that chain, and the ERW's own record of the project is the proposal of 9 July 2026 (large_load_connection_rules), which reads differently. Type the four figures (adopted and effective as YYYY-MM-DD, min_mw 75, floor_share 0.85) and the order's address in url once the order has been read. The check keys of the All grids tab (allgrids|tx|...) do not carry the load's size: add it to them before the rule is switched on, or scripts/check-values.mjs will read the charge without the rule.",
+ "utility_set": {
+  "LZ_AEN": "Austin Energy",
+  "LZ_CPS": "CPS Energy",
+  "LZ_LCRA": "LCRA",
+  "LZ_RAYBN": "Rayburn"
+ }
+}
