@@ -7,7 +7,9 @@ import { prerender } from "react-dom/static.edge";
 register("./font-stub-loader.mjs", import.meta.url);
 const { default: Page } = await import("../app/congestion/page.tsx");
 const text = (h) => (h ?? "").replace(/<!--.*?-->/gs, "").replace(/<[^>]+>/g, "").replace(/&#x27;/g, "'").replace(/&gt;/g, ">").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
-for (const q of [{}, { op: "spp" }, { op: "caiso" }, { op: "spp", year: "all" }]) {
+// chain 1010, PRI-01: other views can be asked for, each a JSON query on the command line; with none, the four of session 30067
+const asked = process.argv.slice(2).map((a) => JSON.parse(a));
+for (const q of asked.length ? asked : [{}, { op: "spp" }, { op: "caiso" }, { op: "spp", year: "all" }]) {
   const { prelude } = await prerender(await Page({ searchParams: Promise.resolve(q) }), { onError: () => {} });
   const h = await new Response(prelude).text();
   const tables = [...h.matchAll(/<table[^>]*>.*?<\/table>/gs)].slice(0, 2).map((t) => ({

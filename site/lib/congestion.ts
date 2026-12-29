@@ -50,6 +50,18 @@ export function yearOf(c: Constraint, year: string): ConstraintYear | null {
   return c.by_year[year] ?? null;
 }
 
+/** Chain 1010, PRI-01: the days an operator's file holds in a year, or in every year held ("all"). */
+export function daysHeld(o: OperatorConstraints, year: string): number {
+  return year === ALL ? Object.values(o.days_held).reduce((a, d) => a + d, 0) : (o.days_held[year] ?? 0);
+}
+
+/** Chain 1010, PRI-01: a constraint's average shadow price over every hour of a period: its shadow price summed over
+ * the hours it bound (zero in the others), divided by the hours of the days held, 24 a day. The figure SPP's market
+ * monitor ranks its most congested flowgates by. Null when the sum or the days are not held. */
+export function periodAverage(cost: number | null, days: number): number | null {
+  return cost === null || !(days > 0) ? null : cost / (days * 24);
+}
+
 /** The largest figure of a grid, for shading (by size: a negative mean shades as deep as a positive one). */
 export function maxAbs(cells: (number | null)[][]): number {
   let m = 0;
