@@ -37,8 +37,10 @@ class TheFigures(unittest.TestCase):
     def test_oncor_draws_30_72_and_40_85(self):
         f = case("tx_default")
         self.assertIn("bar|power_above_usd", f)
-        self.assertEqual(f["bar|power_above_usd"]["shown"], "$30.72")
-        self.assertEqual(f["bar|other_usd"]["shown"], "$40.85")
+        # BIL-08 moved both, as the list says ("BIL-07's test moves with it"): they were $30.72 and $40.85 at BIL-07's own commit, on
+        # the energy charge of 0.0907 and the delivery lines read in September 2026
+        self.assertEqual(f["bar|power_above_usd"]["shown"], "$28.50")
+        self.assertEqual(f["bar|other_usd"]["shown"], "$43.08")
 
     def test_the_parts_are_the_bills_own_lines(self):
         for cid in ("tx_default", "txc_default", "sce_default", "ca_default"):

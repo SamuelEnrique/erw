@@ -1,5 +1,5 @@
 # ERW problem sets, the edition of 2026-12-29: "Who trades with whom: power between regions", question 1 (t1): the rows it needs.
-# Read from the ERW live set (Supabase table series) on 2026-12-29T11:39:20Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
+# Read from the ERW live set (Supabase table series) on 2026-12-29T12:21:42Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
 # Question: In November 2026, what were Tennessee's net imports from all its neighbours together, by its own report, and from each of its 4 neighbours? From which did it import the most?
 source,entity,variable,ts_utc,value,unit,event,note
 site/data/regions/trade/ten.json,,pf|regions/trade/ten.json|net_imports_mwh/100,,785809,MWh,,page file

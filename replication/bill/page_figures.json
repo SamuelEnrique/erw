@@ -1,6 +1,6 @@
 {
  "about": "ERW, What is on an electricity bill (/learn/bill): every number the page prints, read off the page drawn to HTML by site/scripts/bill-figures.mjs: the page as it opens on the rows of source_rows.csv, and the calculator for each case of cases.json. 'shown' is the page's text; 'tolerance' is half of its last shown digit; a line's 'detail' is the words under its name. Written by session 7533; rewrite with the script, never by hand.",
- "rules_version": "2026-11-16.1",
+ "rules_version": "2026-12-29.1",
  "wholesale": {
   "CA": {
    "price": 44.8469,
@@ -33,7 +33,7 @@
    "entity": "ercot:HB_HUBAVG"
   }
  },
- "figures": 484,
+ "figures": 476,
  "cases": [
   {
    "id": "page",
@@ -170,8 +170,8 @@
     {
      "key": "card|TX|total",
      "name": "TX card: total (USD)",
-     "shown": "95.27",
-     "value": 95.27,
+     "shown": "95.28",
+     "value": 95.28,
      "tolerance": 0.005
     },
     {
@@ -212,9 +212,9 @@
     {
      "key": "card|TX|energy_rate",
      "name": "TX card: the energy charge of the default (USD per kWh)",
-     "shown": "0.0907",
-     "value": 0.0907,
-     "tolerance": 0.00005
+     "shown": "0.087",
+     "value": 0.087,
+     "tolerance": 0.0005
     },
     {
      "key": "card|TXC|total",
@@ -1063,10 +1063,10 @@
     {
      "key": "line|Energy charge (your retail electric provider)",
      "name": "Energy: Energy charge (your retail electric provider) (USD)",
-     "shown": "$54.42",
-     "value": 54.42,
+     "shown": "$52.20",
+     "value": 52.2,
      "tolerance": 0.005,
-     "detail": "600 kWh at $0.0907"
+     "detail": "600 kWh at $0.087"
     },
     {
      "key": "line|Customer Charge",
@@ -1095,10 +1095,10 @@
     {
      "key": "line|Transmission Cost Recovery Factor (TCRF)",
      "name": "Delivery (Oncor): Transmission Cost Recovery Factor (TCRF) (USD)",
-     "shown": "$11.43",
-     "value": 11.43,
+     "shown": "$13.00",
+     "value": 13,
      "tolerance": 0.005,
-     "detail": "600 kWh at $0.019046"
+     "detail": "600 kWh at $0.021669"
     },
     {
      "key": "line|Energy Efficiency Cost Recovery Factor (EECRF)",
@@ -1111,10 +1111,10 @@
     {
      "key": "line|Distribution Cost Recovery Factor (DCRF)",
      "name": "Delivery (Oncor): Distribution Cost Recovery Factor (DCRF) (USD)",
-     "shown": "$0.00",
-     "value": 0,
+     "shown": "$3.45",
+     "value": 3.45,
      "tolerance": 0.005,
-     "detail": "600 kWh at $0"
+     "detail": "600 kWh at $0.005755"
     },
     {
      "key": "line|Nuclear Decommissioning Charge (NDC)",
@@ -1133,26 +1133,10 @@
      "detail": "600 kWh at $0.000086"
     },
     {
-     "key": "line|Mobile Generation Rider (MG)",
-     "name": "Delivery (Oncor): Mobile Generation Rider (MG) (USD)",
-     "shown": "$0.62",
-     "value": 0.62,
-     "tolerance": 0.005,
-     "detail": "600 kWh at $0.001027"
-    },
-    {
-     "key": "line|Interim Surcharge (IS)",
-     "name": "Delivery (Oncor): Interim Surcharge (IS) (USD)",
-     "shown": "$2.18",
-     "value": 2.18,
-     "tolerance": 0.005,
-     "detail": "600 kWh at $0.003633"
-    },
-    {
      "key": "total",
      "name": "Total (USD)",
-     "shown": "$95.27",
-     "value": 95.27,
+     "shown": "$95.28",
+     "value": 95.28,
      "tolerance": 0.005
     },
     {
@@ -1200,22 +1184,22 @@
     {
      "key": "bar|rest_usd",
      "name": "The bar: everything else (USD)",
-     "shown": "$71.57",
-     "value": 71.57,
+     "shown": "$71.58",
+     "value": 71.58,
      "tolerance": 0.005
     },
     {
      "key": "bar|power_above_usd",
      "name": "The bar: the charge for power above the wholesale price (USD)",
-     "shown": "$30.72",
-     "value": 30.72,
+     "shown": "$28.50",
+     "value": 28.5,
      "tolerance": 0.005
     },
     {
      "key": "bar|other_usd",
      "name": "The bar: the rest, after the bill's lines for power (USD)",
-     "shown": "$40.85",
-     "value": 40.85,
+     "shown": "$43.08",
+     "value": 43.08,
      "tolerance": 0.005
     }
    ]
@@ -1653,10 +1637,10 @@
     {
      "key": "line|Energy charge (your retail electric provider)",
      "name": "Energy: Energy charge (your retail electric provider) (USD)",
-     "shown": "$99.41",
-     "value": 99.41,
+     "shown": "$95.35",
+     "value": 95.35,
      "tolerance": 0.005,
-     "detail": "1096 kWh at $0.0907"
+     "detail": "1096 kWh at $0.087"
     },
     {
      "key": "line|Customer Charge",
@@ -1685,10 +1669,10 @@
     {
      "key": "line|Transmission Cost Recovery Factor (TCRF)",
      "name": "Delivery (Oncor): Transmission Cost Recovery Factor (TCRF) (USD)",
-     "shown": "$20.87",
-     "value": 20.87,
+     "shown": "$23.75",
+     "value": 23.75,
      "tolerance": 0.005,
-     "detail": "1096 kWh at $0.019046"
+     "detail": "1096 kWh at $0.021669"
     },
     {
      "key": "line|Energy Efficiency Cost Recovery Factor (EECRF)",
@@ -1701,10 +1685,10 @@
     {
      "key": "line|Distribution Cost Recovery Factor (DCRF)",
      "name": "Delivery (Oncor): Distribution Cost Recovery Factor (DCRF) (USD)",
-     "shown": "$0.00",
-     "value": 0,
+     "shown": "$6.31",
+     "value": 6.31,
      "tolerance": 0.005,
-     "detail": "1096 kWh at $0"
+     "detail": "1096 kWh at $0.005755"
     },
     {
      "key": "line|Nuclear Decommissioning Charge (NDC)",
@@ -1723,26 +1707,10 @@
      "detail": "1096 kWh at $0.000086"
     },
     {
-     "key": "line|Mobile Generation Rider (MG)",
-     "name": "Delivery (Oncor): Mobile Generation Rider (MG) (USD)",
-     "shown": "$1.13",
-     "value": 1.13,
-     "tolerance": 0.005,
-     "detail": "1096 kWh at $0.001027"
-    },
-    {
-     "key": "line|Interim Surcharge (IS)",
-     "name": "Delivery (Oncor): Interim Surcharge (IS) (USD)",
-     "shown": "$3.98",
-     "value": 3.98,
-     "tolerance": 0.005,
-     "detail": "1096 kWh at $0.003633"
-    },
-    {
      "key": "total",
      "name": "Total (USD)",
-     "shown": "$170.68",
-     "value": 170.68,
+     "shown": "$170.70",
+     "value": 170.7,
      "tolerance": 0.005
     },
     {
@@ -1790,22 +1758,22 @@
     {
      "key": "bar|rest_usd",
      "name": "The bar: everything else (USD)",
-     "shown": "$127.38",
-     "value": 127.38,
+     "shown": "$127.40",
+     "value": 127.4,
      "tolerance": 0.005
     },
     {
      "key": "bar|power_above_usd",
      "name": "The bar: the charge for power above the wholesale price (USD)",
-     "shown": "$56.11",
-     "value": 56.11,
+     "shown": "$52.06",
+     "value": 52.06,
      "tolerance": 0.005
     },
     {
      "key": "bar|other_usd",
      "name": "The bar: the rest, after the bill's lines for power (USD)",
-     "shown": "$71.27",
-     "value": 71.27,
+     "shown": "$75.34",
+     "value": 75.34,
      "tolerance": 0.005
     }
    ]
@@ -3167,10 +3135,10 @@
     {
      "key": "line|Transmission Cost Recovery Factor (TCRF)",
      "name": "Delivery (Oncor): Transmission Cost Recovery Factor (TCRF) (USD)",
-     "shown": "$19.05",
-     "value": 19.05,
+     "shown": "$21.67",
+     "value": 21.67,
      "tolerance": 0.005,
-     "detail": "1000 kWh at $0.019046"
+     "detail": "1000 kWh at $0.021669"
     },
     {
      "key": "line|Energy Efficiency Cost Recovery Factor (EECRF)",
@@ -3183,10 +3151,10 @@
     {
      "key": "line|Distribution Cost Recovery Factor (DCRF)",
      "name": "Delivery (Oncor): Distribution Cost Recovery Factor (DCRF) (USD)",
-     "shown": "$0.00",
-     "value": 0,
+     "shown": "$5.76",
+     "value": 5.76,
      "tolerance": 0.005,
-     "detail": "1000 kWh at $0"
+     "detail": "1000 kWh at $0.005755"
     },
     {
      "key": "line|Nuclear Decommissioning Charge (NDC)",
@@ -3205,26 +3173,10 @@
      "detail": "1000 kWh at $0.000086"
     },
     {
-     "key": "line|Mobile Generation Rider (MG)",
-     "name": "Delivery (Oncor): Mobile Generation Rider (MG) (USD)",
-     "shown": "$1.03",
-     "value": 1.03,
-     "tolerance": 0.005,
-     "detail": "1000 kWh at $0.001027"
-    },
-    {
-     "key": "line|Interim Surcharge (IS)",
-     "name": "Delivery (Oncor): Interim Surcharge (IS) (USD)",
-     "shown": "$3.63",
-     "value": 3.63,
-     "tolerance": 0.005,
-     "detail": "1000 kWh at $0.003633"
-    },
-    {
      "key": "total",
      "name": "Total (USD)",
-     "shown": "$205.28",
-     "value": 205.28,
+     "shown": "$209.00",
+     "value": 209,
      "tolerance": 0.005
     },
     {
@@ -3272,8 +3224,8 @@
     {
      "key": "bar|rest_usd",
      "name": "The bar: everything else (USD)",
-     "shown": "$165.78",
-     "value": 165.78,
+     "shown": "$169.50",
+     "value": 169.5,
      "tolerance": 0.005
     },
     {
@@ -3286,8 +3238,8 @@
     {
      "key": "bar|other_usd",
      "name": "The bar: the rest, after the bill's lines for power (USD)",
-     "shown": "$65.38",
-     "value": 65.38,
+     "shown": "$69.10",
+     "value": 69.1,
      "tolerance": 0.005
     }
    ]
@@ -3303,10 +3255,10 @@
     {
      "key": "line|Energy charge (your retail electric provider)",
      "name": "Energy: Energy charge (your retail electric provider) (USD)",
-     "shown": "$181.40",
-     "value": 181.4,
+     "shown": "$174.00",
+     "value": 174,
      "tolerance": 0.005,
-     "detail": "2000 kWh at $0.0907"
+     "detail": "2000 kWh at $0.087"
     },
     {
      "key": "line|Customer Charge",
@@ -3335,10 +3287,10 @@
     {
      "key": "line|Transmission Cost Recovery Factor (TCRF)",
      "name": "Delivery (Oncor): Transmission Cost Recovery Factor (TCRF) (USD)",
-     "shown": "$38.09",
-     "value": 38.09,
+     "shown": "$43.34",
+     "value": 43.34,
      "tolerance": 0.005,
-     "detail": "2000 kWh at $0.019046"
+     "detail": "2000 kWh at $0.021669"
     },
     {
      "key": "line|Energy Efficiency Cost Recovery Factor (EECRF)",
@@ -3351,10 +3303,10 @@
     {
      "key": "line|Distribution Cost Recovery Factor (DCRF)",
      "name": "Delivery (Oncor): Distribution Cost Recovery Factor (DCRF) (USD)",
-     "shown": "$0.00",
-     "value": 0,
+     "shown": "$11.51",
+     "value": 11.51,
      "tolerance": 0.005,
-     "detail": "2000 kWh at $0"
+     "detail": "2000 kWh at $0.005755"
     },
     {
      "key": "line|Nuclear Decommissioning Charge (NDC)",
@@ -3373,26 +3325,10 @@
      "detail": "2000 kWh at $0.000086"
     },
     {
-     "key": "line|Mobile Generation Rider (MG)",
-     "name": "Delivery (Oncor): Mobile Generation Rider (MG) (USD)",
-     "shown": "$2.05",
-     "value": 2.05,
-     "tolerance": 0.005,
-     "detail": "2000 kWh at $0.001027"
-    },
-    {
-     "key": "line|Interim Surcharge (IS)",
-     "name": "Delivery (Oncor): Interim Surcharge (IS) (USD)",
-     "shown": "$7.27",
-     "value": 7.27,
-     "tolerance": 0.005,
-     "detail": "2000 kWh at $0.003633"
-    },
-    {
      "key": "total",
      "name": "Total (USD)",
-     "shown": "$308.10",
-     "value": 308.1,
+     "shown": "$308.14",
+     "value": 308.14,
      "tolerance": 0.005
     },
     {
@@ -3440,22 +3376,22 @@
     {
      "key": "bar|rest_usd",
      "name": "The bar: everything else (USD)",
-     "shown": "$229.10",
-     "value": 229.1,
+     "shown": "$229.13",
+     "value": 229.13,
      "tolerance": 0.005
     },
     {
      "key": "bar|power_above_usd",
      "name": "The bar: the charge for power above the wholesale price (USD)",
-     "shown": "$102.39",
-     "value": 102.39,
+     "shown": "$94.99",
+     "value": 94.99,
      "tolerance": 0.005
     },
     {
      "key": "bar|other_usd",
      "name": "The bar: the rest, after the bill's lines for power (USD)",
-     "shown": "$126.70",
-     "value": 126.7,
+     "shown": "$134.14",
+     "value": 134.14,
      "tolerance": 0.005
     }
    ]

@@ -69,7 +69,7 @@ figures and the tariffs as posted on 16 November 2026, a decisions fold on the p
 | PG&E (`CA`) | kWh (600); share of use from 4 to 9 p.m. (20 percent); season (winter); baseline territory (T, San Francisco); income tier (3); the climate credit box (off) |
 | SCE (`SCE`) | kWh (600); share from 4 to 9 p.m. (20 percent); share in super off-peak hours (33.33 percent); season (winter); baseline region (9); the climate credit box (off) |
 | SDG&E (`SDGE`) | kWh (600); share from 4 to 9 p.m. (20 percent); share in super off-peak hours (46.43 percent); season (winter); the climate zone of the baseline allowance (coastal); the reader's own allowance (empty: the zone's) |
-| Oncor (`TX`), CenterPoint (`TXC`) | kWh (600); the plan's energy charge (USD 0.0907 and 0.0853 per kWh) |
+| Oncor (`TX`), CenterPoint (`TXC`) | kWh (600); the plan's energy charge (USD 0.0870 and 0.0853 per kWh) |
 
 The days (30) and SCE's share of weekdays (5 of 7) are not fields. The two shares of a time-of-use bill hold at most 100
 percent together: the one just typed is held to what the other leaves, and a line under the fields says so (Samuel's
@@ -117,7 +117,7 @@ summer has none, so the share moves nothing until the season is winter.
 
 The fold's 14 lines, by their keys in `Decisions.tsx`: `kwh` (600 kWh), `peak-share` (20 percent), `super-share` (SCE
 33.33, SDG&E 46.43 percent), `weekdays` (5 of 7), `season` (winter), `baseline` (PG&E T, SCE 9, SDG&E coastal),
-`income-tier` (3), `days` (30), `climate-credit` (off), `texas-energy` (USD 0.0907 and 0.0853 per kWh), `wholesale-zone`
+`income-tier` (3), `days` (30), `climate-credit` (off), `texas-energy` (USD 0.0870 and 0.0853 per kWh), `wholesale-zone`
 (NP15; SP15; ERCOT's hub average), `wholesale-month` (the latest complete month), `wholesale-energy` (metered kWh times
 the price, no losses) and `left-out` (taxes, local fees, SCE's Modified Cost Allocation Mechanism charge, SCE's Regions
 15 and 16). Each line says where to change it on the page, or that it is not a field. The default and source of each are
@@ -137,10 +137,10 @@ session). No figure of the page was adjusted.
 | PG&E default bill, all in | 38.27 cents/kWh (229.63 USD, 600 kWh, winter) | 39.62: EIA, Electric Sales, Revenue, and Average Price 2024, Table 6, PG&E bundled residential (released October 2025) | -1.35 | Ours is one winter month on today's rates; EIA's is 2024's revenue over sales, all seasons, CARE households included |
 | SCE default bill, all in | 37.46 | 32.43: the same table, SCE | +5.03 | The same: one winter month on the rates of June 2026 against 2024 revenue over sales; its average home used 506 kWh, not 600 |
 | SDG&E default bill, all in | 47.97 (55.48 until 29 December 2026) | 43.63: the same table, SDG&E | +4.34 (was +11.85) | Until 29 December 2026 the default allowance was 0 kWh, so the default bill carried no baseline credit; it now carries the coastal zone's (see "San Diego's allowance and hours" below). What is left: 600 kWh against the utility's average month of 365, and rates of August 2026 against a 2024 average |
-| California default bills, all in | 37.46 to 55.48 | 29.75: EIA, Electric Power Monthly, Table 5.6.A, California residential, August 2026 (released October 23, 2026) | +7.71 to +25.73 | EIA's state average includes the municipal utilities (Los Angeles, Sacramento) and the CARE and FERA households |
+| California default bills, all in | 37.46 to 47.97 (to 55.48 until 29 December 2026, before SDG&E's baseline credit) | 29.75: EIA, Electric Power Monthly, Table 5.6.A, California residential, August 2026 (released October 23, 2026) | +7.71 to +18.22 (was to +25.73) | EIA's state average includes the municipal utilities (Los Angeles, Sacramento) and the CARE and FERA households |
 | PG&E bill at EIA's 2024 California average month, 503 kWh | 193.39 USD | 160.86: EIA, ESRAP 2024, Table 5A, California average monthly residential bill | +32.53 | The same reasons; at PG&E's own 2024 price (39.62 cents) 503 kWh is USD 199.29 |
 | Oncor and CenterPoint default bills, all in | 15.88 cents/kWh | 15.91: EIA EPM Table 5.6.A, Texas residential, August 2026 | -0.03 | By construction: the default energy charges are set so the 600 kWh bill equals EIA's July 2026 Texas average (158.8 USD/MWh); August's is 159.1 |
-| Oncor bill at EIA's 2024 Texas average month, 1,096 kWh | 170.68 USD | 163.72: EIA, ESRAP 2024, Table 5A, Texas average monthly residential bill | +6.96 | Today's rates against 2024's; EIA's 2024 Texas price was 14.94 cents |
+| Oncor bill at EIA's 2024 Texas average month, 1,096 kWh | 170.70 USD (170.68 until 29 December 2026) | 163.72: EIA, ESRAP 2024, Table 5A, Texas average monthly residential bill | +6.98 | Today's rates against 2024's; EIA's 2024 Texas price was 14.94 cents |
 | EIA's figures in the ERW table | California 297.5, Texas 159.1 USD/MWh, August 2026 (`eia_retail_electricity_prices`) | 29.75 and 15.91 cents/kWh (EPM Table 5.6.A) | 0 | The table is EIA's own series |
 | PG&E E-TOU-C as posted | the rules file's Sheet 2 totals, baseline credit, Base Services Charge and climate credit | the tariff as posted on 16 November 2026: Sheet 2 Advice 7921-E effective June 1, 2026, the same figures; Sheets 1, 3 to 5 Advice 7846-E effective March 1, 2026 | 0 | Unchanged since the read of 30 September |
 | CenterPoint tariff as posted | TC5 Refund -0.000278 USD/kWh (6th revision, effective 5/18/2026) | 0.000000: Rider TC5 Refund, 7th revision, effective 11/13/2026 | +0.000278 (USD 0.17 on 600 kWh) | The refund ended three days before this read; the page says its rates are as read on 2026-10-01 (faults file, row 6). The other residential rates read the same; the DCRF page is now its 17th revision (effective 9/30/26) at the same 0.006137 |
@@ -156,12 +156,12 @@ reads another copy of the table) and recomputes every figure the page prints: th
 the calculator on PG&E, the option lists) and the calculator for 19 cases (`cases.json`: the five defaults, EIA's 2024
 average month in California and Texas, and cases that move each field). The page's figures are read off the page drawn
 to HTML (`site/scripts/bill-figures.mjs`, into `page_figures.json` and `.csv`). Since 29 December 2026 (chain 1010) the
-cases are 20, with SDG&E's inland zone, and 717 of 717 figures are inside (the two parts of "Everything else" among them). On 16 November 2026: **669 of 669** figures inside half the
+cases are 20, with SDG&E's inland zone, and 701 of 701 figures are inside (the two parts of "Everything else" among them; 717 before Oncor's two riders left the monthly lines). On 16 November 2026: **669 of 669** figures inside half the
 page's last shown digit, the numbers inside each line's words included, and the PG&E lines equal Sheet 2's totals in
 every PG&E case. On the page as origin/main drew it the same morning, 652 of 669: the 15 card figures printed "license
 needed" and two lines printed floating-point kWh (`replicate_on_origin_main.txt`). `replicate.do` rebuilds the five
-default bills (229.63, 224.76, 287.84, 95.27, 95.28 USD) and their shares (11.72, 10.28, 8.03, 24.88, 24.88 percent);
-SDG&E's were 332.91 USD and 6.94 percent until 29 December 2026.
+default bills (229.63, 224.76, 287.84, 95.28, 95.28 USD) and their shares (11.72, 10.28, 8.03, 24.88, 24.88 percent);
+SDG&E's were 332.91 USD and 6.94 percent, and Oncor's bill 95.27 USD, until 29 December 2026.
 
 ### San Diego's allowance and hours (chain 1010, 29 December 2026)
 
@@ -200,6 +200,33 @@ session 52: the figures of tariffs filed with the state commission, each with a 
 quoted passages stay is put to the owner in the chain's report. Two requests to `www.cpuc.ca.gov`: its robots file
 (the answer was 404, so it sets no rule) and the one document.
 
+### Oncor's delivery lines (chain 1010, 29 December 2026)
+
+Oncor's Tariff for Retail Delivery Service, the file the rules cite, was read again on 29 December 2026. Four things
+had moved since the read of 30 September.
+
+- **Rider TCRF**, residential: 0.021669 USD a kWh from October 4, 2026 (0.019046 from August 1).
+- **Rider DCRF**, residential: 0.005755 from October 4, 2026 (0.000000 from June 1, after the rate review).
+- **Rider MG** (mobile generation, 0.001027): "Rider MG shall be effective each December calendar month." It is charged
+  once a year, on December's use, so it is not a line of a month's bill. The page had billed it every month.
+- **Rider IS** (the interim surcharge, 0.003633): "Rider IS shall remain in effect through December 2026." The lines are
+  a bill for use from 1 January 2027, so it is out. A page landed before that day would be early on this one line
+  (USD 2.18 at 600 kWh).
+
+The two riders are named under the calculator's table, each with its reason and the tariff's sentence. The other lines
+read the same: customer 1.48 and metering 2.58 a month, distribution 0.036043, EECRF 0.001487, RCE 0.000086, NDC 0.
+Delivery at 600 kWh is 4.06 + 600 x 0.065040 = USD 43.08 (40.85 before).
+
+The default energy charge is derived, not read: EIA's July 2026 Texas average less the delivery charges at 600 kWh, so
+that the default bill equals that average. On the new lines it is 0.1588 - 0.065040 - 4.06 / 600 = 0.086993, held as
+0.0870 (0.0907 before), and the default bill is USD 95.28 (95.27 before). Left at 0.0907 the bill would be USD 97.50
+and the page's own sentence about the average would be untrue. Whether the default follows its derivation, as here, or
+stays at 0.0907 is put to the owner in the chain's report.
+
+The read: `www.oncor.com`'s robots file (it answered this time; it closes other folders, not the tariff's), its terms
+(its content may be used "for personal, noncommercial, and, as applicable, educational purposes only"; nothing on
+automated reading), then the tariff: three requests.
+
 ### What the tool does not hold
 
 No tax, franchise fee or local charge; no community choice aggregator's generation rate (every California bill is
@@ -207,7 +234,7 @@ bundled); no tiered (non-time-of-use) California rate; no all-electric baseline;
 climate credit and its total rates after August 1, 2026 (its baseline allowances by climate zone are held since 29 December 2026); any Texas retail plan's price (the energy
 charge is the reader's to type); ERCOT's load-zone prices (the wholesale reference is the hub average); line losses in
 the wholesale share; a demand charge (none of the five tariffs has one for a home); any bill after the rates read
-(PG&E and Oncor 2026-09-30; SCE, SDG&E and CenterPoint 2026-10-01).
+(PG&E 2026-09-30; SCE, SDG&E and CenterPoint 2026-10-01; Oncor 2026-12-29).
 
 ### Tests
 

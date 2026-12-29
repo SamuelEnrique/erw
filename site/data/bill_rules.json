@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-16.1",
+  "version": "2026-12-29.1",
   "note": "ERW, session 43: two residential electricity bills for /learn/bill, for education. Every rate cites the tariff page that states it, read as text on 2026-09-30; 'quote' is the passage (checked against the page text, whitespace ignored). An estimate, not a bill. Session 52 adds three bills (SCE TOU-D Option 4-9 PM, SDG&E TOU-DR1, CenterPoint), read as text on 2026-10-01 and checked the same way.",
   "sources": {
     "pge_etouc": {
@@ -453,8 +453,8 @@
       "wholesale_entity": "ercot:HB_HUBAVG",
       "note": "In most of ERCOT, a retail electric provider sells the power and a wires company (here Oncor) delivers it. The retailer's energy charge is set by the plan the customer picks: it is an input. Oncor's delivery charges are passed through by the retailer.",
       "energy_default": {
-        "rate": 0.0907,
-        "derivation": "EIA's average Texas residential price for July 2026 (158.8 USD/MWh, all customers of all utilities and retailers) less Oncor's delivery charges at 600 kWh, so the default bill at 600 kWh matches that average; an assumption: enter the energy charge on your plan's Electricity Facts Label",
+        "rate": 0.087,
+        "derivation": "EIA's average Texas residential price for July 2026 (158.8 USD/MWh, all customers of all utilities and retailers) less Oncor's delivery charges at 600 kWh (the tariff as read on 29 December 2026: the factors of October 4, 2026, without the December-only Rider MG and without the Interim Surcharge that ends with December 2026), so the default bill at 600 kWh matches that average; an assumption: enter the energy charge on your plan's Electricity Facts Label",
         "eia_row": {
           "table": "eia_retail_electricity_prices",
           "entity": "eia:retail_price:TX:RES",
@@ -463,7 +463,7 @@
           "unit": "USD/MWh"
         },
         "cite": "eia_retail",
-        "arithmetic": "0.1588 - 0.061322 (Oncor per kWh) - 4.06 / 600 (Oncor fixed per kWh at 600) = 0.090711, rounded to 0.0907"
+        "arithmetic": "0.1588 - 0.065040 (Oncor per kWh) - 4.06 / 600 (Oncor fixed per kWh at 600) = 0.086993, rounded to 0.0870"
       },
       "fixed": [
         {
@@ -507,10 +507,10 @@
           "what": "A charge for the high-voltage transmission lines across ERCOT.",
           "why": "Every wires company in ERCOT pays for the shared transmission grid; it passes the cost through.",
           "basis": "per_kWh",
-          "rate": 0.019046,
+          "rate": 0.021669,
           "cite": "oncor_tariff",
-          "quote": "Effective Date ($/kWh) ($/kWh) ($/NCP kW) ($/4CP kW) ($/kWh) ($/NCP kW) ($/4CP kW) ($/4CP kW) ($/4CP kW) August 1, 2026 0.019046",
-          "effective": "2026-08-01 (Rider TCRF, 6.1.1.6.1; the first column is Residential Service)"
+          "quote": "Effective Date ($/kWh) ($/kWh) ($/NCP kW) ($/4CP kW) ($/kWh) ($/NCP kW) ($/4CP kW) ($/4CP kW) ($/4CP kW) Oct. 4, 2026 0.021669",
+          "effective": "2026-10-04 (Rider TCRF, 6.1.1.6.1; the first column is Residential Service)"
         },
         {
           "id": "onc_eecrf",
@@ -526,13 +526,13 @@
         {
           "id": "onc_dcrf",
           "name": "Distribution Cost Recovery Factor (DCRF)",
-          "what": "A charge for new distribution investment between rate cases; now zero.",
-          "why": "It recovers new wires spending until the next full rate review, which reset it.",
+          "what": "A charge for new distribution investment between rate cases.",
+          "why": "It recovers new wires spending until the next full rate review. The 2026 review reset it to zero on June 1, 2026; it carries a rate again since October 4, 2026.",
           "basis": "per_kWh",
-          "rate": 0.0,
+          "rate": 0.005755,
           "cite": "oncor_tariff",
-          "quote": "June 1, 2026 0.000000 0.000000",
-          "effective": "2026-06-01 (Rider DCRF, 6.1.1.6.4; the first column is Residential Service)"
+          "quote": "Oct. 4, 2026 0.005755 0.006208",
+          "effective": "2026-10-04 (Rider DCRF, 6.1.1.6.4; the first column is Residential Service)"
         },
         {
           "id": "onc_ndc",
@@ -555,7 +555,9 @@
           "cite": "oncor_tariff",
           "quote": "R esidential Service $ 0.000086 per kWh",
           "effective": "Rider RCE (6.1.1.6.5), Docket No. 58306, in effect until $8,291,399 has been billed"
-        },
+        }
+      ],
+      "not_monthly": [
         {
           "id": "onc_mg",
           "name": "Mobile Generation Rider (MG)",
@@ -565,7 +567,9 @@
           "rate": 0.001027,
           "cite": "oncor_tariff",
           "quote": "Dec 1, 2025 $0.001027 $0.000606",
-          "effective": "2025-12-01 (Rider MG, 6.1.1.6.6; the first column is Residential Service)"
+          "effective": "2025-12-01 (Rider MG, 6.1.1.6.6; the first column is Residential Service)",
+          "rule": "Rider MG shall be effective each December calendar month.",
+          "note": "charged once a year, on December's use, so it is not in the lines of a month's bill"
         },
         {
           "id": "onc_is",
@@ -576,7 +580,9 @@
           "rate": 0.003633,
           "cite": "oncor_tariff",
           "quote": "Rate Schedule IS Residential Service $ 0.003633 per kWh",
-          "effective": "Rider IS (6.1.1.6.7), in effect through December 2026"
+          "effective": "Rider IS (6.1.1.6.7), in effect through December 2026",
+          "rule": "Rider IS shall remain in effect through December 2026.",
+          "note": "ended with December 2026: these lines are a bill for use from 1 January 2027, which does not carry it"
         }
       ],
       "defaults": {

@@ -10,10 +10,11 @@
 *   California: a PG&E home on time-of-use rate E-TOU-C: the default bill (USD): 229.63
 *   California: an SCE home (Southern California Edison, TOU-D-4-9PM): the default bill (USD): 224.76
 *   California: an SDG&E home (San Diego Gas & Electric, TOU-DR1): the default bill (USD): 287.84
-*   Texas: a home in Oncor's area of ERCOT: the default bill (USD): 95.27
+*   Texas: a home in Oncor's area of ERCOT: the default bill (USD): 95.28
 *   Texas: a home in CenterPoint's area (Houston): the default bill (USD): 95.28
 *
-* The page shows each to the cent, on its five cards: 229.63, 224.76, 332.91, 95.27 and 95.28 USD.
+* The page shows each to the cent, on its five cards: 229.63, 224.76, 287.84, 95.28 and 95.28 USD (chain 1010: SDG&E's
+* was 332.91 before its baseline credit and its hours of 1 April 2026, Oncor's 95.27 before its tariff was read again).
 
 clear all
 scalar kwh = 600
@@ -41,9 +42,10 @@ scalar sups = 0.4643
 scalar sdge = kwh * (pk * 0.61471 + sups * 0.43719 + (1 - pk - sups) * 0.53060) - min(kwh, 1.3 * 9.2 * days) * 0.10702 + days * 0.79343
 display "SDG&E TOU-DR1, the default bill (USD): " %9.2f sdge
 
-* 4: Oncor: the retailer's default energy charge 0.0907; Oncor's fixed 1.48 + 2.58 a month; its per-kWh charges and
-* riders 0.036043 + 0.019046 + 0.001487 + 0 + 0 + 0.000086 + 0.001027 + 0.003633 = 0.061322
-scalar oncor = kwh * 0.0907 + 1.48 + 2.58 + kwh * (0.036043 + 0.019046 + 0.001487 + 0.000086 + 0.001027 + 0.003633)
+* 4: Oncor: the retailer's default energy charge 0.0870; Oncor's fixed 1.48 + 2.58 a month; its per-kWh charges and
+* riders of October 4, 2026, 0.036043 + 0.021669 + 0.001487 + 0.005755 + 0 + 0.000086 = 0.065040 (Rider MG, charged in
+* December only, and Rider IS, ended with December 2026, are not in a month's lines)
+scalar oncor = kwh * 0.0870 + 1.48 + 2.58 + kwh * (0.036043 + 0.021669 + 0.001487 + 0.005755 + 0.000086)
 display "Oncor, the default bill (USD): " %9.2f oncor
 
 * 5: CenterPoint: the default energy charge 0.0853; fixed 2.11 + 2.79; per kWh 0.023240 + 0.030812 + 0.006137 + 0.001576

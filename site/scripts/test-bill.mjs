@@ -30,13 +30,15 @@ check(near(totalCA(rules, { ...ca, kwh: 1000 }), ca1000.total), "CA 1,000 kWh: t
 const caw = billCA(rules, { ...ca, kwh: 600, season: "winter" });
 check(near(caw.total, 224.142 - 225 * 0.0814 + 23.8029), `CA winter 600 kWh: $224.142 - $18.315 + $23.8029 = $229.6299 | calculator ${caw.total.toFixed(4)}`);
 check(near(totalCA(rules, { ...ca, kwh: 600, season: "winter" }), caw.total), "CA winter: the unbundled lines equal the total rates");
-// Texas, Oncor: default energy $0.0907; per kWh 0.036043 + 0.019046 + 0.001487 + 0 + 0 + 0.000086 + 0.001027 + 0.003633 = $0.061322; fixed $1.48 + $2.58 = $4.06
+// Texas, Oncor: default energy $0.0870; per kWh 0.036043 + 0.021669 + 0.001487 + 0.005755 + 0 + 0.000086 = $0.065040; fixed $1.48 + $2.58 = $4.06
+// (chain 1010, BIL-08: the factors of October 4, 2026; Rider MG, December only, and Rider IS, ended with December 2026, are not lines;
+// the default energy charge on its derivation, 0.1588 - 0.065040 - 4.06 / 600 = 0.086993. Until then 0.0907 and 0.061322.)
 const tx = defaultsTX(rules);
-check(near(tx.energyRate, 0.0907), `TX default energy charge $0.0907 | ${tx.energyRate}`);
+check(near(tx.energyRate, 0.0870), `TX default energy charge $0.0870 | ${tx.energyRate}`);
 const tx600 = billTX(rules, { ...tx, kwh: 600 });
-check(near(tx600.total, 600 * 0.0907 + 600 * 0.061322 + 4.06), `TX 600 kWh: $54.42 + $36.7932 + $4.06 = $95.2732 | calculator ${tx600.total.toFixed(4)}`);
+check(near(tx600.total, 600 * 0.0870 + 600 * 0.065040 + 4.06), `TX 600 kWh: $52.20 + $39.024 + $4.06 = $95.284 | calculator ${tx600.total.toFixed(4)}`);
 const tx1000 = billTX(rules, { ...tx, kwh: 1000 });
-check(near(tx1000.total, 90.70 + 61.322 + 4.06), `TX 1,000 kWh: $90.70 + $61.322 + $4.06 = $156.082 | calculator ${tx1000.total.toFixed(4)}`);
+check(near(tx1000.total, 87.00 + 65.040 + 4.06), `TX 1,000 kWh: $87.00 + $65.040 + $4.06 = $156.10 | calculator ${tx1000.total.toFixed(4)}`);
 // session 52: SCE TOU-D-4-9PM, SDG&E TOU-DR1 and CenterPoint, by hand from the cited rates
 // SCE, winter, Region 9 (12.0 kWh a day x 30 = 360 kWh baseline), 20% 4-9 p.m. (mid-peak), 33.33% 8 a.m.-4 p.m. (super
 // off-peak), the rest off-peak; delivery + generation per period, the Fixed Recovery Charge, the baseline credit, the

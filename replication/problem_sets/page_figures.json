@@ -1023,12 +1023,12 @@
       "cost_of_power_monthly"
      ],
      "day": null,
-     "answer": "19.41 USD of 95.27 USD: 20.37 %.",
-     "line": "600 kWh x 32.34 USD/MWh / 1,000 = 19.41 USD; 19.41 USD / 95.27 USD x 100 = 20.37 %",
+     "answer": "19.41 USD of 95.28 USD: 20.37 %.",
+     "line": "600 kWh x 32.34 USD/MWh / 1,000 = 19.41 USD; 19.41 USD / 95.28 USD x 100 = 20.37 %",
      "steps": [
-      "The bill: 95.27 USD (the tariff lines on /learn/bill).",
+      "The bill: 95.28 USD (the tariff lines on /learn/bill).",
       "Wholesale: 600 kWh x 32.34 USD/MWh / 1,000 (2026-11) = 19.41 USD.",
-      "Share: 19.41 USD / 95.27 USD x 100 = 20.37 %."
+      "Share: 19.41 USD / 95.28 USD x 100 = 20.37 %."
      ],
      "words": "On the default Oncor (Texas) bill of /learn/bill (600 kWh; taxes and local fees are not on it), how many dollars are wholesale energy, and what share of the bill is that? Value the kWh on the meter, with no losses added, at the load-weighted real-time price of the ERCOT hub average in the latest complete month, 2026-11. |  of  | :  | . | 600 kWh x  |  / 1,000 =  | ;  |  /  |  x 100 =  | The bill:  |  (the tariff lines on /learn/bill). | Wholesale: 600 kWh x  |  / 1,000 (2026-11) =  | . | Share:  |  /  |  x 100 =  | .",
      "figures": [
@@ -1044,15 +1044,15 @@
        "where": "answer",
        "i": 2,
        "k": "bill|TX|total",
-       "v": 95.27319999999999,
+       "v": 95.28399999999999,
        "u": "USD",
-       "shown": "95.27"
+       "shown": "95.28"
       },
       {
        "where": "answer",
        "i": 4,
        "k": "bill|TX|share|2026-11-01T00:00:00+00:00",
-       "v": 20.369148931703776,
+       "v": 20.36684018303178,
        "u": "%",
        "shown": "20.37"
       },
@@ -1084,15 +1084,15 @@
        "where": "line",
        "i": 7,
        "k": "bill|TX|total",
-       "v": 95.27319999999999,
+       "v": 95.28399999999999,
        "u": "USD",
-       "shown": "95.27"
+       "shown": "95.28"
       },
       {
        "where": "line",
        "i": 9,
        "k": "bill|TX|share|2026-11-01T00:00:00+00:00",
-       "v": 20.369148931703776,
+       "v": 20.36684018303178,
        "u": "%",
        "shown": "20.37"
       },
@@ -1100,9 +1100,9 @@
        "where": "step1",
        "i": 1,
        "k": "bill|TX|total",
-       "v": 95.27319999999999,
+       "v": 95.28399999999999,
        "u": "USD",
-       "shown": "95.27"
+       "shown": "95.28"
       },
       {
        "where": "step2",
@@ -1132,15 +1132,15 @@
        "where": "step3",
        "i": 3,
        "k": "bill|TX|total",
-       "v": 95.27319999999999,
+       "v": 95.28399999999999,
        "u": "USD",
-       "shown": "95.27"
+       "shown": "95.28"
       },
       {
        "where": "step3",
        "i": 5,
        "k": "bill|TX|share|2026-11-01T00:00:00+00:00",
-       "v": 20.369148931703776,
+       "v": 20.36684018303178,
        "u": "%",
        "shown": "20.37"
       }
@@ -3314,6 +3314,183 @@
   }
  },
  "edition": {
+  "2026-12-29": {
+   "know-your-grid": {
+    "teacher": {
+     "figures": 36,
+     "found": 36,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "prices-and-your-bill": {
+    "teacher": {
+     "figures": 40,
+     "found": 40,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "when-the-grid-broke": {
+    "teacher": {
+     "figures": 28,
+     "found": 28,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "storage-and-taxes": {
+    "teacher": {
+     "figures": 45,
+     "found": 45,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "networks-and-money": {
+    "teacher": {
+     "figures": 36,
+     "found": 36,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "who-trades-with-whom": {
+    "teacher": {
+     "figures": 72,
+     "found": 72,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "storm-across-the-country": {
+    "teacher": {
+     "figures": 92,
+     "found": 92,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "under-the-ground-and-in-the-wind": {
+    "teacher": {
+     "figures": 51,
+     "found": 51,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "where-energy-goes": {
+    "teacher": {
+     "figures": 62,
+     "found": 62,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "your-own-balancing-authority": {
+    "teacher": {
+     "figures": 62,
+     "found": 62,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "a-forecasts-report-card": {
+    "teacher": {
+     "figures": 50,
+     "found": 50,
+     "missing": []
+    },
+    "students_frozen": 0,
+    "students_rows_links": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
   "2026-11-21": {
    "know-your-grid": {
     "teacher": {

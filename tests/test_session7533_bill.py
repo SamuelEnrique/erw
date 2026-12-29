@@ -78,13 +78,14 @@ class TheReplication(unittest.TestCase):
         for line in out.strip().splitlines():
             self.assertIn(line, do)
         # chain 1010 (BIL-04): SDG&E's default bill carries its baseline credit and the hours in force since 1 April 2026 (332.91 until then)
-        for v in ("229.63", "224.76", "287.84", "95.27", "95.28"):
+        # chain 1010 (BIL-08): Oncor's default bill is 95.28, as CenterPoint's (95.27 until its delivery lines were read again)
+        for v in ("229.63", "224.76", "287.84", "95.28"):
             self.assertIn(v, out)
 
     def test_texas_defaults_derive_from_eia(self):
         code, out = replicate("--texas-default")
         self.assertEqual(code, 0)
-        self.assertIn("= 0.090711; the file holds 0.0907", out)
+        self.assertIn("= 0.086993; the file holds 0.087", out)  # chain 1010 (BIL-08): Oncor's delivery lines of 29 December 2026 (0.090711 and 0.0907 until then)
         self.assertIn("= 0.085300; the file holds 0.0853", out)
 
     def test_crosscheck_prints_the_published_figures(self):

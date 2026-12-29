@@ -128,7 +128,7 @@ class TheRecord(unittest.TestCase):
             self.assertEqual(len(hub[v]), 1, v)               # "duplicates drop variable" keeps one: every copy is the same
         lw, sm = next(iter(hub["rt_load_weighted"])), next(iter(hub["rt_simple_mean"]))
         self.assertEqual(hub["rt_hours"], hub["hours_in_month"])
-        bill = 600 * 0.0907 + 1.48 + 2.58 + 600 * (0.036043 + 0.019046 + 0.001487 + 0.000086 + 0.001027 + 0.003633)   # the file's own line
+        bill = 600 * 0.0870 + 1.48 + 2.58 + 600 * (0.036043 + 0.021669 + 0.001487 + 0.005755 + 0.000086)   # the file's own line (BIL-08: Oncor's lines of 29 December 2026)
         four = 100 * (600 * lw / 1000) / bill
         cyc = kept(lambda r: r["entity"] == "eia930:ERCO" and r["variable"] in ("mwh_discharged", "mwh_charged") and d_from <= r["day"] <= d_to, lambda r: r["variable"])
         self.assertEqual({len(v) for v in cyc.values()}, {n_days})

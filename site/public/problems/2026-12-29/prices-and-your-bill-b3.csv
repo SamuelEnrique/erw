@@ -1,5 +1,5 @@
 # ERW problem sets, the edition of 2026-12-29: "Prices and your bill", question 2 (b3): the rows it needs.
-# Read from the ERW live set (Supabase table series) on 2026-12-29T11:39:20Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
+# Read from the ERW live set (Supabase table series) on 2026-12-29T12:21:42Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
 # Question: On the default PG&E (California) bill of /learn/bill (600 kWh; taxes and local fees are not on it), how many dollars are wholesale energy, and what share of the bill is that? Value the kWh on the meter, with no losses added, at the load-weighted real-time price of the CAISO NP15 in the latest complete month, 2026-09.
 source,entity,variable,ts_utc,value,unit,event,note
 cost_of_power_monthly,caiso:TH_NP15_GEN-APND,rt_load_weighted,2026-09-01T00:00:00+00:00,44.8469,USD/MWh,,

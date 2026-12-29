@@ -1,5 +1,5 @@
 # ERW problem sets, the edition of 2026-12-29: "Who trades with whom: power between regions", question 5 (t5): the rows it needs.
-# Read from the ERW live set (Supabase table series) on 2026-12-29T11:39:20Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
+# Read from the ERW live set (Supabase table series) on 2026-12-29T12:21:42Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
 # Question: Power from the Midwest to Tennessee: by Tennessee's own report, its 2025 flow was how many times its 2019 flow? And by the Midwest's report?
 source,entity,variable,ts_utc,value,unit,event,note
 site/data/regions/trade_matrix.json,,pf|regions/trade_matrix.json|region_pairs/@a=MIDW+b=TEN+year=2025/b_report_mwh,,16681508,,,page file

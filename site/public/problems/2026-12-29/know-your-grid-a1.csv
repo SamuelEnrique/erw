@@ -1,5 +1,5 @@
 # ERW problem sets, the edition of 2026-12-29: "Know your grid: ERCOT and CAISO side by side", question 3 (a1): the rows it needs.
-# Read from the ERW live set (Supabase table series) on 2026-12-29T11:39:20Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
+# Read from the ERW live set (Supabase table series) on 2026-12-29T12:21:42Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
 # Question: On 2026-12-27 (UTC), the latest day both grids' demand and generation are held in full, what was the highest hour of demand in ERCOT and in SPP? ERCOT's peak was how many times SPP's?
 source,entity,variable,ts_utc,value,unit,event,note
 eia930_all_demand,eia930:ERCO,demand_mw,2026-12-27T00:00:00+00:00,51730,MW,,

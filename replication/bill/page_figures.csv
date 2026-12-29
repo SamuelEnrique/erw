@@ -17,13 +17,13 @@ page,card|SDGE|wholesale_usd,SDGE card: wholesale energy (USD),23.11,23.11,0.005
 page,card|SDGE|share_pct,SDGE card: wholesale share (percent),8.03,8.03,0.005,
 page,card|SDGE|price,SDGE card: wholesale price (USD/MWh),38.52,38.52,0.005,
 page,card|SDGE|month,SDGE card: the price's month,2026-09,2026-09,,
-page,card|TX|total,TX card: total (USD),95.27,95.27,0.005,
+page,card|TX|total,TX card: total (USD),95.28,95.28,0.005,
 page,card|TX|kwh,TX card: kWh,600,600,0.5,
 page,card|TX|wholesale_usd,TX card: wholesale energy (USD),23.70,23.7,0.005,
 page,card|TX|share_pct,TX card: wholesale share (percent),24.88,24.88,0.005,
 page,card|TX|price,TX card: wholesale price (USD/MWh),39.50,39.5,0.005,
 page,card|TX|month,TX card: the price's month,2026-09,2026-09,,
-page,card|TX|energy_rate,TX card: the energy charge of the default (USD per kWh),0.0907,0.0907,0.00005,
+page,card|TX|energy_rate,TX card: the energy charge of the default (USD per kWh),0.087,0.087,0.0005,
 page,card|TXC|total,TXC card: total (USD),95.28,95.28,0.005,
 page,card|TXC|kwh,TXC card: kWh,600,600,0.5,
 page,card|TXC|wholesale_usd,TXC card: wholesale energy (USD),23.70,23.7,0.005,
@@ -134,27 +134,25 @@ sdge_default,bar|kwh,The bar: the kWh,600,600,0.5,
 sdge_default,bar|price,The bar: the wholesale price (USD/MWh),38.52,38.52,0.005,
 sdge_default,bar|month,The bar: the wholesale price's month,2026-09,2026-09,,
 sdge_default,bar|rest_usd,The bar: everything else (USD),$264.72,264.72,0.005,
-tx_default,line|Energy charge (your retail electric provider),Energy: Energy charge (your retail electric provider) (USD),$54.42,54.42,0.005,600 kWh at $0.0907
+tx_default,line|Energy charge (your retail electric provider),Energy: Energy charge (your retail electric provider) (USD),$52.20,52.2,0.005,600 kWh at $0.087
 tx_default,line|Customer Charge,Delivery (Oncor): Customer Charge (USD),$1.48,1.48,0.005,per month
 tx_default,line|Metering Charge,Delivery (Oncor): Metering Charge (USD),$2.58,2.58,0.005,per month
 tx_default,line|Distribution System Charge,Delivery (Oncor): Distribution System Charge (USD),$21.63,21.63,0.005,600 kWh at $0.036043
-tx_default,line|Transmission Cost Recovery Factor (TCRF),Delivery (Oncor): Transmission Cost Recovery Factor (TCRF) (USD),$11.43,11.43,0.005,600 kWh at $0.019046
+tx_default,line|Transmission Cost Recovery Factor (TCRF),Delivery (Oncor): Transmission Cost Recovery Factor (TCRF) (USD),$13.00,13,0.005,600 kWh at $0.021669
 tx_default,line|Energy Efficiency Cost Recovery Factor (EECRF),Delivery (Oncor): Energy Efficiency Cost Recovery Factor (EECRF) (USD),$0.89,0.89,0.005,600 kWh at $0.001487
-tx_default,line|Distribution Cost Recovery Factor (DCRF),Delivery (Oncor): Distribution Cost Recovery Factor (DCRF) (USD),$0.00,0,0.005,600 kWh at $0
+tx_default,line|Distribution Cost Recovery Factor (DCRF),Delivery (Oncor): Distribution Cost Recovery Factor (DCRF) (USD),$3.45,3.45,0.005,600 kWh at $0.005755
 tx_default,line|Nuclear Decommissioning Charge (NDC),Delivery (Oncor): Nuclear Decommissioning Charge (NDC) (USD),$0.00,0,0.005,600 kWh at $0
 tx_default,line|Rate Case Expense Surcharge (RCE),Delivery (Oncor): Rate Case Expense Surcharge (RCE) (USD),$0.05,0.05,0.005,600 kWh at $0.000086
-tx_default,line|Mobile Generation Rider (MG),Delivery (Oncor): Mobile Generation Rider (MG) (USD),$0.62,0.62,0.005,600 kWh at $0.001027
-tx_default,line|Interim Surcharge (IS),Delivery (Oncor): Interim Surcharge (IS) (USD),$2.18,2.18,0.005,600 kWh at $0.003633
-tx_default,total,Total (USD),$95.27,95.27,0.005,
+tx_default,total,Total (USD),$95.28,95.28,0.005,
 tx_default,per_kwh,"Per kWh, all in (USD)",$0.16,0.16,0.005,
 tx_default,bar|wholesale_usd,The bar: wholesale energy (USD),$23.70,23.7,0.005,
 tx_default,bar|share_pct,The bar: wholesale energy's share of the bill (percent),25,25,0.5,
 tx_default,bar|kwh,The bar: the kWh,600,600,0.5,
 tx_default,bar|price,The bar: the wholesale price (USD/MWh),39.50,39.5,0.005,
 tx_default,bar|month,The bar: the wholesale price's month,2026-09,2026-09,,
-tx_default,bar|rest_usd,The bar: everything else (USD),$71.57,71.57,0.005,
-tx_default,bar|power_above_usd,The bar: the charge for power above the wholesale price (USD),$30.72,30.72,0.005,
-tx_default,bar|other_usd,"The bar: the rest, after the bill's lines for power (USD)",$40.85,40.85,0.005,
+tx_default,bar|rest_usd,The bar: everything else (USD),$71.58,71.58,0.005,
+tx_default,bar|power_above_usd,The bar: the charge for power above the wholesale price (USD),$28.50,28.5,0.005,
+tx_default,bar|other_usd,"The bar: the rest, after the bill's lines for power (USD)",$43.08,43.08,0.005,
 txc_default,line|Energy charge (your retail electric provider),Energy: Energy charge (your retail electric provider) (USD),$51.18,51.18,0.005,600 kWh at $0.0853
 txc_default,line|Customer Charge,Delivery (CenterPoint): Customer Charge (USD),$2.11,2.11,0.005,per month
 txc_default,line|Metering Charge,Delivery (CenterPoint): Metering Charge (USD),$2.79,2.79,0.005,per month
@@ -208,27 +206,25 @@ ca_eia_avg,bar|month,The bar: the wholesale price's month,2026-09,2026-09,,
 ca_eia_avg,bar|rest_usd,The bar: everything else (USD),$170.84,170.84,0.005,
 ca_eia_avg,bar|power_above_usd,The bar: the charge for power above the wholesale price (USD),$30.58,30.58,0.005,
 ca_eia_avg,bar|other_usd,"The bar: the rest, after the bill's lines for power (USD)",$140.25,140.25,0.005,
-tx_eia_avg,line|Energy charge (your retail electric provider),Energy: Energy charge (your retail electric provider) (USD),$99.41,99.41,0.005,1096 kWh at $0.0907
+tx_eia_avg,line|Energy charge (your retail electric provider),Energy: Energy charge (your retail electric provider) (USD),$95.35,95.35,0.005,1096 kWh at $0.087
 tx_eia_avg,line|Customer Charge,Delivery (Oncor): Customer Charge (USD),$1.48,1.48,0.005,per month
 tx_eia_avg,line|Metering Charge,Delivery (Oncor): Metering Charge (USD),$2.58,2.58,0.005,per month
 tx_eia_avg,line|Distribution System Charge,Delivery (Oncor): Distribution System Charge (USD),$39.50,39.5,0.005,1096 kWh at $0.036043
-tx_eia_avg,line|Transmission Cost Recovery Factor (TCRF),Delivery (Oncor): Transmission Cost Recovery Factor (TCRF) (USD),$20.87,20.87,0.005,1096 kWh at $0.019046
+tx_eia_avg,line|Transmission Cost Recovery Factor (TCRF),Delivery (Oncor): Transmission Cost Recovery Factor (TCRF) (USD),$23.75,23.75,0.005,1096 kWh at $0.021669
 tx_eia_avg,line|Energy Efficiency Cost Recovery Factor (EECRF),Delivery (Oncor): Energy Efficiency Cost Recovery Factor (EECRF) (USD),$1.63,1.63,0.005,1096 kWh at $0.001487
-tx_eia_avg,line|Distribution Cost Recovery Factor (DCRF),Delivery (Oncor): Distribution Cost Recovery Factor (DCRF) (USD),$0.00,0,0.005,1096 kWh at $0
+tx_eia_avg,line|Distribution Cost Recovery Factor (DCRF),Delivery (Oncor): Distribution Cost Recovery Factor (DCRF) (USD),$6.31,6.31,0.005,1096 kWh at $0.005755
 tx_eia_avg,line|Nuclear Decommissioning Charge (NDC),Delivery (Oncor): Nuclear Decommissioning Charge (NDC) (USD),$0.00,0,0.005,1096 kWh at $0
 tx_eia_avg,line|Rate Case Expense Surcharge (RCE),Delivery (Oncor): Rate Case Expense Surcharge (RCE) (USD),$0.09,0.09,0.005,1096 kWh at $0.000086
-tx_eia_avg,line|Mobile Generation Rider (MG),Delivery (Oncor): Mobile Generation Rider (MG) (USD),$1.13,1.13,0.005,1096 kWh at $0.001027
-tx_eia_avg,line|Interim Surcharge (IS),Delivery (Oncor): Interim Surcharge (IS) (USD),$3.98,3.98,0.005,1096 kWh at $0.003633
-tx_eia_avg,total,Total (USD),$170.68,170.68,0.005,
+tx_eia_avg,total,Total (USD),$170.70,170.7,0.005,
 tx_eia_avg,per_kwh,"Per kWh, all in (USD)",$0.16,0.16,0.005,
 tx_eia_avg,bar|wholesale_usd,The bar: wholesale energy (USD),$43.30,43.3,0.005,
 tx_eia_avg,bar|share_pct,The bar: wholesale energy's share of the bill (percent),25,25,0.5,
 tx_eia_avg,bar|kwh,The bar: the kWh,1096,1096,0.5,
 tx_eia_avg,bar|price,The bar: the wholesale price (USD/MWh),39.50,39.5,0.005,
 tx_eia_avg,bar|month,The bar: the wholesale price's month,2026-09,2026-09,,
-tx_eia_avg,bar|rest_usd,The bar: everything else (USD),$127.38,127.38,0.005,
-tx_eia_avg,bar|power_above_usd,The bar: the charge for power above the wholesale price (USD),$56.11,56.11,0.005,
-tx_eia_avg,bar|other_usd,"The bar: the rest, after the bill's lines for power (USD)",$71.27,71.27,0.005,
+tx_eia_avg,bar|rest_usd,The bar: everything else (USD),$127.40,127.4,0.005,
+tx_eia_avg,bar|power_above_usd,The bar: the charge for power above the wholesale price (USD),$52.06,52.06,0.005,
+tx_eia_avg,bar|other_usd,"The bar: the rest, after the bill's lines for power (USD)",$75.34,75.34,0.005,
 ca_summer_r,line|Generation,Generation: Generation (USD),$110.98,110.98,0.005,"850 kWh, 25% at $0.20782, the rest at $0.10482"
 ca_summer_r,line|Bundled Power Charge Indifference Adjustment,Generation: Bundled Power Charge Indifference Adjustment (USD),-$8.59,-8.59,0.005,850 kWh at -$0.01011
 ca_summer_r,line|Distribution,Distribution: Distribution (USD),$160.55,160.55,0.005,"850 kWh, 25% at $0.20388, the rest at $0.18388"
@@ -394,44 +390,40 @@ tx_1000_efl,line|Energy charge (your retail electric provider),Energy: Energy ch
 tx_1000_efl,line|Customer Charge,Delivery (Oncor): Customer Charge (USD),$1.48,1.48,0.005,per month
 tx_1000_efl,line|Metering Charge,Delivery (Oncor): Metering Charge (USD),$2.58,2.58,0.005,per month
 tx_1000_efl,line|Distribution System Charge,Delivery (Oncor): Distribution System Charge (USD),$36.04,36.04,0.005,1000 kWh at $0.036043
-tx_1000_efl,line|Transmission Cost Recovery Factor (TCRF),Delivery (Oncor): Transmission Cost Recovery Factor (TCRF) (USD),$19.05,19.05,0.005,1000 kWh at $0.019046
+tx_1000_efl,line|Transmission Cost Recovery Factor (TCRF),Delivery (Oncor): Transmission Cost Recovery Factor (TCRF) (USD),$21.67,21.67,0.005,1000 kWh at $0.021669
 tx_1000_efl,line|Energy Efficiency Cost Recovery Factor (EECRF),Delivery (Oncor): Energy Efficiency Cost Recovery Factor (EECRF) (USD),$1.49,1.49,0.005,1000 kWh at $0.001487
-tx_1000_efl,line|Distribution Cost Recovery Factor (DCRF),Delivery (Oncor): Distribution Cost Recovery Factor (DCRF) (USD),$0.00,0,0.005,1000 kWh at $0
+tx_1000_efl,line|Distribution Cost Recovery Factor (DCRF),Delivery (Oncor): Distribution Cost Recovery Factor (DCRF) (USD),$5.76,5.76,0.005,1000 kWh at $0.005755
 tx_1000_efl,line|Nuclear Decommissioning Charge (NDC),Delivery (Oncor): Nuclear Decommissioning Charge (NDC) (USD),$0.00,0,0.005,1000 kWh at $0
 tx_1000_efl,line|Rate Case Expense Surcharge (RCE),Delivery (Oncor): Rate Case Expense Surcharge (RCE) (USD),$0.09,0.09,0.005,1000 kWh at $0.000086
-tx_1000_efl,line|Mobile Generation Rider (MG),Delivery (Oncor): Mobile Generation Rider (MG) (USD),$1.03,1.03,0.005,1000 kWh at $0.001027
-tx_1000_efl,line|Interim Surcharge (IS),Delivery (Oncor): Interim Surcharge (IS) (USD),$3.63,3.63,0.005,1000 kWh at $0.003633
-tx_1000_efl,total,Total (USD),$205.28,205.28,0.005,
+tx_1000_efl,total,Total (USD),$209.00,209,0.005,
 tx_1000_efl,per_kwh,"Per kWh, all in (USD)",$0.21,0.21,0.005,
 tx_1000_efl,bar|wholesale_usd,The bar: wholesale energy (USD),$39.50,39.5,0.005,
 tx_1000_efl,bar|share_pct,The bar: wholesale energy's share of the bill (percent),19,19,0.5,
 tx_1000_efl,bar|kwh,The bar: the kWh,1000,1000,0.5,
 tx_1000_efl,bar|price,The bar: the wholesale price (USD/MWh),39.50,39.5,0.005,
 tx_1000_efl,bar|month,The bar: the wholesale price's month,2026-09,2026-09,,
-tx_1000_efl,bar|rest_usd,The bar: everything else (USD),$165.78,165.78,0.005,
+tx_1000_efl,bar|rest_usd,The bar: everything else (USD),$169.50,169.5,0.005,
 tx_1000_efl,bar|power_above_usd,The bar: the charge for power above the wholesale price (USD),$100.40,100.4,0.005,
-tx_1000_efl,bar|other_usd,"The bar: the rest, after the bill's lines for power (USD)",$65.38,65.38,0.005,
-tx_2000,line|Energy charge (your retail electric provider),Energy: Energy charge (your retail electric provider) (USD),$181.40,181.4,0.005,2000 kWh at $0.0907
+tx_1000_efl,bar|other_usd,"The bar: the rest, after the bill's lines for power (USD)",$69.10,69.1,0.005,
+tx_2000,line|Energy charge (your retail electric provider),Energy: Energy charge (your retail electric provider) (USD),$174.00,174,0.005,2000 kWh at $0.087
 tx_2000,line|Customer Charge,Delivery (Oncor): Customer Charge (USD),$1.48,1.48,0.005,per month
 tx_2000,line|Metering Charge,Delivery (Oncor): Metering Charge (USD),$2.58,2.58,0.005,per month
 tx_2000,line|Distribution System Charge,Delivery (Oncor): Distribution System Charge (USD),$72.09,72.09,0.005,2000 kWh at $0.036043
-tx_2000,line|Transmission Cost Recovery Factor (TCRF),Delivery (Oncor): Transmission Cost Recovery Factor (TCRF) (USD),$38.09,38.09,0.005,2000 kWh at $0.019046
+tx_2000,line|Transmission Cost Recovery Factor (TCRF),Delivery (Oncor): Transmission Cost Recovery Factor (TCRF) (USD),$43.34,43.34,0.005,2000 kWh at $0.021669
 tx_2000,line|Energy Efficiency Cost Recovery Factor (EECRF),Delivery (Oncor): Energy Efficiency Cost Recovery Factor (EECRF) (USD),$2.97,2.97,0.005,2000 kWh at $0.001487
-tx_2000,line|Distribution Cost Recovery Factor (DCRF),Delivery (Oncor): Distribution Cost Recovery Factor (DCRF) (USD),$0.00,0,0.005,2000 kWh at $0
+tx_2000,line|Distribution Cost Recovery Factor (DCRF),Delivery (Oncor): Distribution Cost Recovery Factor (DCRF) (USD),$11.51,11.51,0.005,2000 kWh at $0.005755
 tx_2000,line|Nuclear Decommissioning Charge (NDC),Delivery (Oncor): Nuclear Decommissioning Charge (NDC) (USD),$0.00,0,0.005,2000 kWh at $0
 tx_2000,line|Rate Case Expense Surcharge (RCE),Delivery (Oncor): Rate Case Expense Surcharge (RCE) (USD),$0.17,0.17,0.005,2000 kWh at $0.000086
-tx_2000,line|Mobile Generation Rider (MG),Delivery (Oncor): Mobile Generation Rider (MG) (USD),$2.05,2.05,0.005,2000 kWh at $0.001027
-tx_2000,line|Interim Surcharge (IS),Delivery (Oncor): Interim Surcharge (IS) (USD),$7.27,7.27,0.005,2000 kWh at $0.003633
-tx_2000,total,Total (USD),$308.10,308.1,0.005,
+tx_2000,total,Total (USD),$308.14,308.14,0.005,
 tx_2000,per_kwh,"Per kWh, all in (USD)",$0.15,0.15,0.005,
 tx_2000,bar|wholesale_usd,The bar: wholesale energy (USD),$79.01,79.01,0.005,
 tx_2000,bar|share_pct,The bar: wholesale energy's share of the bill (percent),26,26,0.5,
 tx_2000,bar|kwh,The bar: the kWh,2000,2000,0.5,
 tx_2000,bar|price,The bar: the wholesale price (USD/MWh),39.50,39.5,0.005,
 tx_2000,bar|month,The bar: the wholesale price's month,2026-09,2026-09,,
-tx_2000,bar|rest_usd,The bar: everything else (USD),$229.10,229.1,0.005,
-tx_2000,bar|power_above_usd,The bar: the charge for power above the wholesale price (USD),$102.39,102.39,0.005,
-tx_2000,bar|other_usd,"The bar: the rest, after the bill's lines for power (USD)",$126.70,126.7,0.005,
+tx_2000,bar|rest_usd,The bar: everything else (USD),$229.13,229.13,0.005,
+tx_2000,bar|power_above_usd,The bar: the charge for power above the wholesale price (USD),$94.99,94.99,0.005,
+tx_2000,bar|other_usd,"The bar: the rest, after the bill's lines for power (USD)",$134.14,134.14,0.005,
 txc_1000,line|Energy charge (your retail electric provider),Energy: Energy charge (your retail electric provider) (USD),$125.00,125,0.005,1000 kWh at $0.125
 txc_1000,line|Customer Charge,Delivery (CenterPoint): Customer Charge (USD),$2.11,2.11,0.005,per month
 txc_1000,line|Metering Charge,Delivery (CenterPoint): Metering Charge (USD),$2.79,2.79,0.005,per month

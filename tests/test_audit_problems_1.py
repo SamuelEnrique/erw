@@ -14,7 +14,8 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SRC = os.path.join(ROOT, "site", "lib", "problems.ts")
 ROWS = os.path.join(ROOT, "replication", "bill", "source_rows.csv")
 KEPT = os.path.join(ROOT, "replication", "problem_sets", "page_figures.json")
-BILL = {"caiso:TH_NP15_GEN-APND": 229.6299, "ercot:HB_HUBAVG": 95.2732}  # the default bills, USD (lib/bill.ts)
+# chain 1010 (BIL-08): Oncor's default bill on its tariff as read on 29 December 2026, 52.20 + 43.084 (95.2732 until then)
+BILL = {"caiso:TH_NP15_GEN-APND": 229.6299, "ercot:HB_HUBAVG": 95.284}  # the default bills, USD (lib/bill.ts)
 
 
 def rows():

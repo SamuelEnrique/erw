@@ -67,7 +67,7 @@ export default async function LearnBill() {
     CA: "Winter (the season on 2026-10-01, when the tariffs were read), 20 percent in peak hours, territory T (San Francisco), Income Tier 3, 30 days.",
     SCE: "Winter (the season on 2026-10-01), 20 percent from 4 to 9 p.m., a third in 8 a.m. to 4 p.m., Baseline Region 9, 30 days.",
     // chain 1010 (BIL-04): the share and the allowance are the rules file's (the hours in force since 1 April 2026; SDG&E's allowance by climate zone)
-    SDGE: `Winter (the season on 2026-10-01, as the other two), 20 percent from 4 to 9 p.m., ${Math.round(rules.bills.SDGE.defaults.super_share * 1000) / 10} percent in super off-peak hours (the hours in force since 1 April 2026), 30 days; the baseline credit on the ${rules.bills.SDGE.defaults.region} zone's allowance, ${rules.bills.SDGE.baseline_quantities.basic[rules.bills.SDGE.defaults.region][1]} kWh a day in winter, until you pick your zone or enter your own.`,
+    SDGE: `Winter (the season on 2026-10-01, as the other two), 20 percent from 4 to 9 p.m., ${Math.round(rules.bills.SDGE.defaults.super_share * 1000) / 10} percent in super off-peak hours (the hours in force since 1 April 2026), 30 days; the baseline credit on the ${rules.bills.SDGE.defaults.region} zone's allowance, ${(rules.bills.SDGE.baseline_quantities.basic as Record<string, number[]>)[rules.bills.SDGE.defaults.region][1]} kWh a day in winter, until you pick your zone or enter your own.`,
     TX: `Energy charge $${rules.bills.TX.energy_default.rate} per kWh (the labelled default).`,
     TXC: `Energy charge $${rules.bills.TXC.energy_default.rate} per kWh (the labelled default).`,
   };
@@ -82,7 +82,7 @@ export default async function LearnBill() {
           home in California and a home in Oncor&apos;s and in CenterPoint&apos;s area of Texas, then shows how much of each is the wholesale price of energy. <Chip />
         </p>
         <p className="text-muted">
-          For learning, not a bill: the rates are the tariffs&apos; as read on 2026-09-30 (PG&amp;E, Oncor) and 2026-10-01 (SCE, SDG&amp;E, CenterPoint), taxes and local fees are not included, and your usage and plan
+          For learning, not a bill: the rates are the tariffs&apos; as read on 2026-09-30 (PG&amp;E), 2026-10-01 (SCE, SDG&amp;E, CenterPoint) and 2026-12-29 (Oncor, and SDG&amp;E&apos;s allowance and hours), taxes and local fees are not included, and your usage and plan
           differ. Wholesale prices: <Link href="/cost-of-power">cost of power</Link>. The grids: <Link href="/grid?grid=caiso">CAISO</Link>, <Link href="/grid?grid=ercot">ERCOT</Link>.
         </p>
       </div>

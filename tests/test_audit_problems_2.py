@@ -31,7 +31,9 @@ class TheDefaultTexasBills(unittest.TestCase):
             self.assertGreater(energy / (energy + wires), 0.5, key)
             self.assertLess(wires / (energy + wires), 0.5, key)
         kwh, energy, wires = texas("TX")
-        self.assertEqual(round(energy / (energy + wires) * 100, 2), 57.12)
+        # chain 1010 (BIL-08): 52.20 of 95.284 on Oncor's lines as read on 29 December 2026 (57.12, 54.42 of 95.2732, until then);
+        # still more than half, as the question's words say
+        self.assertEqual(round(energy / (energy + wires) * 100, 2), 54.78)
 
     def test_the_wholesale_energy_is_the_smaller_part(self):
         with open(ROWS, encoding="utf-8") as f:

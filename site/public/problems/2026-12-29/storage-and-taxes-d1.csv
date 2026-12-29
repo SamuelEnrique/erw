@@ -1,5 +1,5 @@
 # ERW problem sets, the edition of 2026-12-29: "Storage and taxes", question 2 (d1): the rows it needs.
-# Read from the ERW live set (Supabase table series) on 2026-12-29T11:39:20Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
+# Read from the ERW live set (Supabase table series) on 2026-12-29T12:21:42Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
 # Question: Over the thirty latest days held (2026-11-25 to 2026-12-24), how much energy did ERCOT's batteries discharge and charge, and what share of the energy in came back out? How does that compare with the game's battery?
 source,entity,variable,ts_utc,value,unit,event,note
 storage_daily_cycle,eia930:ERCO,mwh_discharged,2026-11-25T00:00:00+00:00,30206,MWh,,

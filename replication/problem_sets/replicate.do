@@ -6,7 +6,7 @@
 *   1. Know your grid, question 1: ERCOT's peak over SPP's on 2026-12-27 (UTC)              1.53 times  (53,542 / 35,054 MW)
 *   2. Know your grid, question 2: ERCOT's natural gas share of net generation, 2026-12-27  32.58 percent
 *   3. Prices and your bill, question 1: ERCOT hub average shape premium, 2026-11            0.14 USD/MWh (32.34 - 32.20)
-*   4. Prices and your bill, question 4: the wholesale share of Oncor's 600 kWh bill         20.37 percent (bill 95.27 USD)
+*   4. Prices and your bill, question 4: the wholesale share of Oncor's 600 kWh bill         20.37 percent (bill 95.28 USD)
 *   5. Storage and taxes, question 1: ERCOT's batteries out over in, the thirty days
 *      2026-11-25 to 2026-12-24                                                             81.15 percent
 * Until chain 1010 the five were 2.08 times (ERCOT over CAISO, 2026-11-15), 47.74 percent, 1.12 USD/MWh (2026-09),
@@ -65,10 +65,12 @@ local sm = r(mean)
 display "3. Shape premium: " %9.4f `lw' - `sm'
 assert abs((`lw' - `sm') - 0.14) <= 0.005
 
-* Oncor's default bill (site/data/bill_rules.json, TX): 600 kWh at the retailer's 0.0907 USD/kWh, the customer and
-* metering charges 1.48 and 2.58 USD, and the per-kWh charges and riders 0.036043 + 0.019046 + 0.001487 + 0.000086
-* + 0.001027 + 0.003633 USD/kWh (two more are zero), each quoted from Oncor's tariff in the file
-local bill = 600 * 0.0907 + 1.48 + 2.58 + 600 * (0.036043 + 0.019046 + 0.001487 + 0.000086 + 0.001027 + 0.003633)
+* Oncor's default bill (site/data/bill_rules.json, TX): 600 kWh at the retailer's 0.0870 USD/kWh, the customer and
+* metering charges 1.48 and 2.58 USD, and the per-kWh charges and riders 0.036043 + 0.021669 + 0.001487 + 0.005755
+* + 0.000086 USD/kWh (one more is zero), each quoted from Oncor's tariff in the file. Chain 1010, BIL-08: the tariff
+* as read on 29 December 2026 (the factors of October 4, 2026; Rider MG, charged in December only, and Rider IS,
+* ended with December 2026, are not in a month's lines; the energy charge on its own derivation). Before: 95.27 USD
+local bill = 600 * 0.0870 + 1.48 + 2.58 + 600 * (0.036043 + 0.021669 + 0.001487 + 0.005755 + 0.000086)
 local wh = 600 * `lw' / 1000
 local bshare = 100 * `wh' / `bill'
 display "4. Wholesale share of Oncor's bill: " %9.4f `bshare' "  (bill " %7.2f `bill' " USD)"

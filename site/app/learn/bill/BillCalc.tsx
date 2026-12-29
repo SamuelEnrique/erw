@@ -170,6 +170,17 @@ export function BillCalc({ rules, wholesale, first = "CA" }: { rules: any; whole
             </tbody>
           </table>
           </div>
+          {/* chain 1010 (BIL-08): charges of the tariff that are not in a month's lines, each with its reason and the tariff's words */}
+          {Array.isArray(b.not_monthly) && b.not_monthly.length ? (
+            <div className="mt-3 text-xs text-muted" data-not-monthly="1">
+              <p className="font-semibold">In the tariff, not in these monthly lines</p>
+              <ul className="list-disc pl-5">
+                {(b.not_monthly as { id: string; name: string; rate: number; note: string; rule: string; cite: string }[]).map((n) => (
+                  <li key={n.id} data-not-monthly-line={n.id}>{n.name}, ${n.rate} per kWh: {n.note}. &quot;{n.rule}&quot; (<a href={src(n.cite)?.url}>{src(n.cite)?.title}</a>)</li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
           {share !== null && wholesaleUsd !== null && w ? (
             <div className="mt-4">
               <div className="mb-1 flex h-5 w-full overflow-hidden border border-rule" role="img" aria-label={`Wholesale energy ${Math.round(share * 100)} percent of the bill${aboveShare !== null ? `, the charge for power above the wholesale price ${Math.round(aboveShare * 100)} percent` : ""}`}>

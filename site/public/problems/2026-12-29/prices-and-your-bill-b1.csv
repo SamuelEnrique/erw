@@ -1,5 +1,5 @@
 # ERW problem sets, the edition of 2026-12-29: "Prices and your bill", question 1 (b1): the rows it needs.
-# Read from the ERW live set (Supabase table series) on 2026-12-29T11:39:20Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
+# Read from the ERW live set (Supabase table series) on 2026-12-29T12:21:42Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
 # Question: For ERCOT's hub average in its latest complete month, what were the load-weighted and the simple average real-time prices, and what is the shape premium?
 source,entity,variable,ts_utc,value,unit,event,note
 cost_of_power_monthly,ercot:HB_HUBAVG,rt_load_weighted,2026-11-01T00:00:00+00:00,32.3439,USD/MWh,,

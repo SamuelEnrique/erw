@@ -1,5 +1,5 @@
 # ERW problem sets, the edition of 2026-12-29: "Know your grid: ERCOT and CAISO side by side", question 4 (a2): the rows it needs.
-# Read from the ERW live set (Supabase table series) on 2026-12-29T11:39:20Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
+# Read from the ERW live set (Supabase table series) on 2026-12-29T12:21:42Z by site/scripts/build-problem-edition.mjs; a row marked "computed" is a figure lib/ computes from the file named in "source", not a table row.
 # Question: On the same day, 2026-12-27 (UTC), what share of ERCOT's and of SPP's net generation came from natural gas?
 source,entity,variable,ts_utc,value,unit,event,note
 eia930_all_generation,eia930:ERCO,net_generation_natural_gas_mw,2026-12-27T00:00:00+00:00,16586,MW,,

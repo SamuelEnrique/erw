@@ -95,17 +95,30 @@ check(draw(rules, "TXC").includes("Delivery (CenterPoint)"), "first=TXC opens on
   }
 }
 // chain 1010 (BIL-07): "Everything else" in two parts where the bill has its own lines for power (wholesale at 40 here:
-// 600 kWh x 0.0907 = 54.42, less 24.00 of wholesale energy = 30.42; the total 95.27 less 54.42 = 40.85)
+// 600 kWh x 0.0870 = 52.20, less 24.00 of wholesale energy = 28.20; the total 95.28 less 52.20 = 43.08. BIL-08 moved
+// both: they were 30.42 and 40.85 on the energy charge of 0.0907 and the delivery lines read in September 2026)
 {
   const html = draw(clone(rules), "TX");
   const i = html.indexOf("the charge for power above the wholesale price"), before = html.slice(0, Math.max(0, i));
-  check(i > 0 && before.lastIndexOf("<details") < before.lastIndexOf("</details>") && html.includes('data-bill-power-above="1">$30.42<') && html.includes('data-bill-rest="1">$40.85<'),
+  check(i > 0 && before.lastIndexOf("<details") < before.lastIndexOf("</details>") && html.includes('data-bill-power-above="1">$28.20<') && html.includes('data-bill-rest="1">$43.08<'),
     "Oncor: the charge for power above the wholesale price and the rest, outside a fold");
   const usdOf = (re) => Number((html.match(re) ?? [0, "NaN"])[1]);
   const a = usdOf(/data-bill-power-above="1">\$([\d.]+)</), r = usdOf(/data-bill-rest="1">\$([\d.]+)</), e = usdOf(/Everything else, \$([\d.]+):/);
   check(Math.abs(a + r - e) < 0.011, `Oncor: the two parts sum to everything else (${a} + ${r} = ${e})`);
   const s = draw(clone(rules), "SDGE");
   check(!s.includes("data-bill-split") && s.includes('data-bill-no-split="1"') && s.includes("Everything else, $"), "SDG&E: one total rate, so no split, and the page says so");
+}
+
+// chain 1010 (BIL-08): Oncor's Rider MG (December only) and Rider IS (ended with December 2026) are not monthly lines; a
+// note under the table names both, outside a fold
+{
+  const html = draw(clone(rules), "TX");
+  const i = html.indexOf('data-not-monthly="1"'), before = html.slice(0, Math.max(0, i)), tbody = html.slice(html.indexOf("<tbody>"), html.indexOf("</tbody>"));
+  check(!tbody.includes("Mobile Generation Rider (MG)") && !tbody.includes("Interim Surcharge (IS)") && i > 0 && before.lastIndexOf("<details") < before.lastIndexOf("</details>")
+    && html.includes("Mobile Generation Rider (MG), $0.001027 per kWh: charged once a year") && html.includes("Interim Surcharge (IS), $0.003633 per kWh: ended with December 2026")
+    && html.includes("Rider MG shall be effective each December calendar month.") && html.includes("Rider IS shall remain in effect through December 2026."),
+    "Oncor: the two riders are not lines, and the note under the table names both with their reasons");
+  check(!draw(clone(rules), "TXC").includes("data-not-monthly"), "CenterPoint: no such note");
 }
 
 // chain 1010 (BIL-04): SDG&E opens on the coastal zone's allowance and the hours in force since 1 April 2026

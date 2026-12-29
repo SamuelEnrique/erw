@@ -249,7 +249,16 @@ def full_months(M: Rows, ent):
     return sorted(ts for ts, n in M.get(ent, "hours_in_month").items() if ts in h and h[ts][1] == n)
 
 
-def bill_totals():
+# Chain 1010 (BIL-08): Oncor's lines as site/data/bill_rules.json held them until 29 December 2026, for the editions
+# built before that day: the retailer's default energy charge and the per-kWh charges and riders, each as the file then
+# quoted it from Oncor's tariff (the transmission factor of August 2026, the distribution factor at zero, Rider MG and
+# the Interim Surcharge billed every month). An edition is kept as it was built, so its bill is recomputed on the rules
+# of its own day, not on today's.
+ONCOR_UNTIL = "2026-12-29"
+ONCOR_BEFORE = {"energy": 0.0907, "per_kwh": (0.036043, 0.019046, 0.001487, 0.0, 0.0, 0.000086, 0.001027, 0.003633)}
+
+
+def bill_totals(date=None):
     """The two default bills of /learn/bill, from the tariffs' own stated rules in site/data/bill_rules.json: PG&E by
     E-TOU-C's total rates (Sheet 2: energy at the season's peak and off-peak totals, less the baseline credit on the
     territory's baseline allowance times the days, plus the Base Services Charge of the tier times the days); Oncor by its
@@ -263,8 +272,11 @@ def bill_totals():
                 + x["days"] * ca["base_services"]["tiers"][x["income_tier"]] + (ca["climate_credit"]["rate"] if x["climate_credit"] else 0))
     tx = b["TX"]
     kwh_tx = tx["defaults"]["kwh"]
-    total_tx = (kwh_tx * tx["energy_default"]["rate"] + sum(l["rate"] for l in tx["fixed"] if l["basis"] == "per_month")
-                + kwh_tx * sum(l["rate"] for l in tx["per_kwh"]))
+    energy, per_kwh = tx["energy_default"]["rate"], [l["rate"] for l in tx["per_kwh"]]
+    if date is not None and date < ONCOR_UNTIL:   # an edition built on the lines read in September 2026
+        energy, per_kwh = ONCOR_BEFORE["energy"], ONCOR_BEFORE["per_kwh"]
+    total_tx = (kwh_tx * energy + sum(l["rate"] for l in tx["fixed"] if l["basis"] == "per_month")
+                + kwh_tx * sum(per_kwh))
     return {"CA": (total_ca, x["kwh"], ca["wholesale_entity"]), "TX": (total_tx, kwh_tx, tx["wholesale_entity"])}
 
 
@@ -654,9 +666,9 @@ def compare_edition(o_template, detail):
     passed = failed = named = 0
     lines, fails = [], []
     rules = sev_rules()
-    bills = bill_totals()
     for date in json.load(open(os.path.join(EDITIONS, "index.json"), encoding="utf-8"))["editions"]:
         e = json.load(open(os.path.join(EDITIONS, f"{date}.json"), encoding="utf-8"))
+        bills = bill_totals(date)   # chain 1010 (BIL-08): Oncor's lines of the edition's own day
         template = o_template(date) if callable(o_template) else o_template   # chain 1010 (TEA-18): the snapshot of the edition's day
         for s in e["sets"]:
             for q in s["questions"]:
