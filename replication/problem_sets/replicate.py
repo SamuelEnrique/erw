@@ -55,7 +55,8 @@ DEBT_SHARE, DEBT_RATE, NEAR = 0.6, 0.08, 0.9
 NEAR_FULL_B2 = 0.95   # set B question 2: every hub holds at least 95 percent of its hours (the note, ruling 4)
 HUB_NAMES = {"caiso:TH_NP15_GEN-APND": "CAISO NP15", "caiso:TH_SP15_GEN-APND": "CAISO SP15", "ercot:HB_HUBAVG": "ERCOT hub average",
              "isone:.H.INTERNAL_HUB": "ISO-NE internal hub", "miso:INDIANA.HUB": "MISO Indiana hub", "nyiso:N.Y.C.": "NYISO New York City",
-             "spp:SPPNORTH_HUB": "SPP North hub"}
+             "spp:SPPNORTH_HUB": "SPP North hub",
+             "ercot:LZ_HOUSTON": "ERCOT Houston load zone", "ercot:LZ_NORTH": "ERCOT North load zone"}   # chain 1010: in the table since session 7052
 # Differences the script knows of and names (check key or word id: reason); each is a numbered row of
 # docs/reviews/problem-sets-faults-2026-11-16.md. Empty when every figure is inside half the last shown digit.
 NAMED: dict[str, str] = {}
@@ -235,9 +236,17 @@ def set_a(rows, o: Out):
 
 
 # ------------------------------------------------------------------ set B: prices and your bill
+def load_hours(M: Rows, ent):
+    """{month: (variable, hours)}: the hours behind a hub's load-weighted price, rt_load_hours where the table holds it and
+    rt_hours where it does not (the page's loadHours; chain 1010, after row D-A3 of the read of 4 December 2026)."""
+    out = {ts: ("rt_hours", n) for ts, n in M.get(ent, "rt_hours").items()}
+    out.update({ts: ("rt_load_hours", n) for ts, n in M.get(ent, "rt_load_hours").items()})
+    return out
+
+
 def full_months(M: Rows, ent):
-    h = M.get(ent, "rt_hours")
-    return sorted(ts for ts, n in M.get(ent, "hours_in_month").items() if h.get(ts) == n)
+    h = load_hours(M, ent)
+    return sorted(ts for ts, n in M.get(ent, "hours_in_month").items() if ts in h and h[ts][1] == n)
 
 
 def bill_totals():
@@ -274,18 +283,20 @@ def set_b(rows, o: Out):
     o.calc("diff", xl, xs)
     o.words["bx"] += [mx[:7]]
     # question 2: every hub the rows hold, the latest month each holds at least 95 percent of its hours
-    ents = M.entities()
-    near = lambda e, t: t in M.get(e, "rt_hours") and t in M.get(e, "hours_in_month") and M.get(e, "rt_hours")[t] >= NEAR_FULL_B2 * M.get(e, "hours_in_month")[t]
+    # chain 1010 (TEA-08): the hubs outside California (EIA's demand for California counts the power batteries draw to charge)
+    ents = [e for e in M.entities() if not e.startswith("caiso:")]
+    held = {e: load_hours(M, e) for e in ents}
+    near = lambda e, t: t in held[e] and t in M.get(e, "hours_in_month") and held[e][t][1] >= NEAR_FULL_B2 * M.get(e, "hours_in_month")[t]
     common = sorted(t for t in M.get(ents[0], "hours_in_month") if all(near(e, t) for e in ents))[-1]
     prem = {e: o.put(M.key(e, "rt_shape_premium", common), M.get(e, "rt_shape_premium")[common]) for e in ents}
     top = max(ents, key=lambda e: prem[e][1])
     low = min(ents, key=lambda e: prem[e][1])
     for e in ents:   # a hub short of its hours is named with them
-        h, n = M.get(e, "rt_hours")[common], M.get(e, "hours_in_month")[common]
+        (var, h), n = held[e][common], M.get(e, "hours_in_month")[common]
         if h < n:
-            o.put(M.key(e, "rt_hours", common), h)
+            o.put(M.key(e, var, common), h)
             o.put(M.key(e, "hours_in_month", common), n)
-    o.words["b2"] += [common[:7], f"{len(ents)} hubs", f"largest {HUB_NAMES[top]}", f"smallest {HUB_NAMES[low]}"]
+    o.words["b2"] += [common[:7], f"{len(ents)} hubs outside California", f"largest {HUB_NAMES[top]}", f"smallest {HUB_NAMES[low]}"]
     # questions 3 and 4: the wholesale share of the two default bills
     for s, qid in (("CA", "b3"), ("TX", "b4")):
         total, kwh, ent = bill_totals()[s]

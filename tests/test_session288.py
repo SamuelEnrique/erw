@@ -63,7 +63,9 @@ class TheProblemSets(unittest.TestCase):
     def test_hubs_named_and_counted(self):
         self.assertNotIn("all six ISO hubs", self.p)
         # session 7534: the count is of the public rows' hubs (the held hubs' rows never reach the page)
-        self.assertIn("The table's public rows hold ${ents.length} hubs: ${ents.map(hubName).join(\", \")}", self.p)
+        # chain 1010 (TEA-08): the hubs ranked are those outside California, named and counted as before; California's two
+        # are named in the first step, with the reason they are left out (EIA's demand there counts battery charging)
+        self.assertIn("The table's public rows hold ${ents.length} hubs outside California: ${ents.map(hubName).join(\", \")}", self.p)
         for e, n in (("caiso:TH_NP15_GEN-APND", "CAISO NP15"), ("caiso:TH_SP15_GEN-APND", "CAISO SP15"), ("ercot:HB_HUBAVG", "ERCOT hub average"),
                      ("isone:.H.INTERNAL_HUB", "ISO-NE internal hub"), ("miso:INDIANA.HUB", "MISO Indiana hub"), ("nyiso:N.Y.C.", "NYISO New York City"),
                      ("spp:SPPNORTH_HUB", "SPP North hub")):
