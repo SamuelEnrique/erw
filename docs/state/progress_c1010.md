@@ -1,6 +1,8 @@
 # Chain 1010: the January 4 method fixes (progress)
 
-**If this window stops here (written 29 December 2026, 08:32 UTC):** the list is readable now. Samuel sent it again at 08:25 UTC and put it on this machine as a file at 08:30 UTC; session 49101 read it whole from disk (317 lines) and carries on with it in its order on this branch. One item is committed, BAT-04 (`f3379f6391`, by session 49100, from chain 1003's row), and it stands by his word. Nothing else is fixed yet. Three lanes are starting on the list in the one worktree: forecast and demand (groups A and B), prices, generators, batteries and severance (C, D, E), and the rest (F onward). To go on from here: read the list from the file, read the table of items below for what is done, and take the first item not done in each group. Drive C is under 14 GB, so only W items and the W part of "W, then B" items are worked, and every B part reads "needs rebuild".
+<!-- stop start -->
+**If this window stops here:** (written 29 December 2026, 08:50 UTC, after group M) The list is readable now: Samuel sent it again and put it on this machine as a file, and session 49101 read it whole from disk and carries on with it in its order on this branch. Group M (the connector and Ask) is done, all six items. Three lanes are in their first groups in the one worktree: forecast (group A, then B), the batteries left half made by session 49100 and then congestion, the board and the generators (C, D), and local impact (F, then H and I). Nothing is landed. Drive C is under 14 GB, so only W items and the W part of "W, then B" items are worked; every B part reads "needs rebuild". Counted from the lanes' results when this line was written: 15 of the list's 224 ids are committed (FOR-01, FOR-02, FOR-14, BAT-03, BAT-04, IMP-04, IMP-08, IMP-14, IMP-06, AIE-01, AIE-08, AIE-07, AIE-09, AIE-02, AIE-13), and 1 lines read "needs rebuild". To go on: read the list from `C:/Users/Shared/Desktop/chain_1010_desktop.txt`, read the table of items below for what is done, and take the first item not done in each group, on this branch.
+<!-- stop end -->
 
 Energy Research Warehouse (ERW). Machine: lab-desktop, window 1. Session 49100 (checked free on 29 December 2026: no file and no mention of sessions 49001 to 49999 on main or on any remote branch). Branch `wip/c1010-methods`, cut from origin/main at `f6e758a518`. The window ends at 02:00 UTC on 30 December 2026 or when the list is done. Nothing is landed, loaded, released or deployed by this chain, and no model is called.
 
@@ -63,9 +65,8 @@ The table is written by `runs/c1010/compile.py` from the lanes' results, in the 
 <!-- items start -->
 | id | kind | commit | test | before | after | what the page says now, or the state |
 |---|---|---|---|---:|---:|---|
-| FOR-01 | W | | | | | not started |
-| FOR-02 | W | | | | | not started |
-| FOR-14 | W, then B | | | | | not started |
+| FOR-01, FOR-02 | W | 3257b55fb3 | tests/test_c1010_for01.py | 1 | 0 | /forecast names the operator as the rival only where its filed forecast and the demand measure the same thing; elsewhere the rival is the better simple guess, the paragraph says why, and the tables of every place print "not comparable". |
+| FOR-14 | W, then B | 308f1485ae | tests/test_c1010_for14.py | 1 | 0 | For ba-pjm and region-mida the operator's rows of the peak's hour read "not scored", with "PJM's forecast is stamped an hour early in EIA's file, so its peak hour is not scored here." under the table; needs rebuild for the B part (run.py demand_place moves the hours). |
 | FOR-06 | W, then B | | | | | not started |
 | FOR-04 | W | | | | | not started |
 | FOR-05 | W | | | | | not started |
@@ -103,7 +104,7 @@ The table is written by `runs/c1010/compile.py` from the lanes' results, in the 
 | GEN-14 | W | | | | | not started |
 | BAT-07 | W, after GEN-05 | | | | | not started |
 | BAT-01 | W | | | | | not started |
-| BAT-03 | W; reuse C1003-25 | | | | | not started |
+| BAT-03 | W; reuse C1003-25 | 745925a046 | tests/test_c1010_bat03.py (runs site/scripts/test-c1010-bat03.mjs) | 1 | 0 | The line of the highest and lowest whole year gives each year's USD per kW with no NPV, and 2021 at an ERCOT price point reads "2021, the year of Winter Storm Uri,". |
 | BAT-04 | W; reuse C1003-24 | f3379f6391 | tests/test_c1010_bat04.py | 1 | 0 | The storm week's reserve prices cleared far above the cap of the day, and both caps are named (made from row C1003-24 before the list was readable; lane gen sets it beside the list's own words) |
 | BAT-14 | W | | | | | not started |
 | TAX-01 | W | | | | | not started |
@@ -116,10 +117,9 @@ The table is written by `runs/c1010/compile.py` from the lanes' results, in the 
 | TAX-13 | W | | | | | not started |
 | TAX-14 | W | | | | | not started |
 | TAX-15 | W | | | | | not started |
-| IMP-04 | W | | | | | not started |
-| IMP-08 | W | | | | | not started |
-| IMP-14 | W | | | | | not started |
-| IMP-06 | W | | | | | not started |
+| IMP-04 | W | 4945c1f429 | tests/test_c1010_imp04.py | 1 | 0 | On /impact a datacenter's "Taxes, present value" cell now reads "before any exemption", with the reason on hover, whenever its sales cell does (Texas, the default, and every state whose relief is held as words only). Also: not done: not reproduced. Texas's rule is not typed into site/data/forecast/datacenter_rules.json. The item asks for it cited to the statute; on 29 December 2026 statutes.capitol.texas.gov answered its robots address and chapter 151's address with one script page (250,874 bytes each, kept in runs/c1010/raw/sit/), the legislature's other host disallows its bill texts, and the item rules out the Comptroller's site. No further request was made. The list's rule as a test fixture gives the list's figure through the page's model (375,131,671.96 against 1,577,476,774.40 today), so the model needs no change: a person who reads the statute enters the rule. Note for Samuel: the list names section 151.359; docs/methods/forecast.md:153 gives USD 500 million, 40 jobs and 20 years to section 151.3595, and USD 200 million, 20 jobs and 10 or 15 years to 151.359. |
+| IMP-08, IMP-14 | W | 409fc2f32f | tests/test_c1010_imp08.py | 1 | 0 | /impact's list of planned projects leaves out offshore wind plants and gas plants with no combined cycle generator, says beside the list how many it left out in the state and in all states, labels the gas choice "Natural gas, combined cycle", and writes no "County" where EIA gives none. |
+| IMP-06 | W | a9a981ac6e | tests/test_c1010_imp06.py | 1 | 0 | /impact's datacenter has a field "Share of the equipment bought again" (default 100, the whole, said to be an upper reading); each refresh buys that share, and the property tax schedule, the check key, the downloads and replication/impact/datacenter follow it. Also: not done: not reproduced. The list's default of 68.8 percent has no source in the repository or in the documents chain 740 kept (JLARC's report was searched), so it is not typed and today's figures stand. For Samuel: name the document and the default is one value and one citation in site/data/forecast/datacenter_rules.json (refresh.share_pct, share_cite). |
 | IMP-07 | W | | | | | not started |
 | IMP-09 | W | | | | | not started |
 | IMP-11 | W | | | | | not started |
@@ -173,12 +173,12 @@ The table is written by `runs/c1010/compile.py` from the lanes' results, in the 
 | TEA-12 | W | | | | | not started |
 | TEA-15 | W | | | | | not started |
 | TEA-18 | last of all, once every set fix is in | | | | | not started |
-| AIE-01 | W | | | | | not started |
-| AIE-08 | W | | | | | not started |
-| AIE-07 | W | | | | | not started |
-| AIE-09 | W | | | | | not started |
-| AIE-02 | W | | | | | not started |
-| AIE-13 | W | | | | | not started |
+| AIE-01 | W | a03bdadf71 | tests/test_c1010_aie01.py | 1 | 0 | The connector reads rows of a day or longer by date whatever zone is asked, says when a zone was set aside, names the first and last row, and refuses a zone for a dated row of a table of mixed steps |
+| AIE-08 | W | 01f8d70aa0 | tests/test_c1010_aie08.py | 1 | 0 | A sum of MW, GW or kW is multiplied by the step in hours and labelled MWh, GWh or kWh; a sum of a price, a share, an intensity or a rate a day is refused; several rows under one time stamp make no figure; weekends are not missing steps in a series of trading days |
+| AIE-07 | W | 682c152133 | tests/test_c1010_aie07.py | 1 | 0 | Each publisher of a figure carries commercial_use from the license record, and the instructions and the method note say: When commercial_use says permission is needed, say so with the figure |
+| AIE-09 | W | b9074e30ab | tests/test_c1010_aie09.py | 1 | 0 | The method address of a figure is the codebook's method note, else the note of the table's own name, and only a file that is in the repository; otherwise none |
+| AIE-02 | W | 38e9011083 | tests/test_c1010_aie02.py | 1 | 0 | The page, the hover under an answer and the method note say that a draft with a number found neither in the queries, nor in their results, nor in the question is sent back, and that the check matches digits and does not prove the place, the day or the unit |
+| AIE-13 | W | 30913a3c65 | tests/test_c1010_aie13.py | 1 | 0 | Ask runs on one named model, ASK_MODEL (claude-sonnet-5-5), carried to the site in the spec; a list with a newer model still returns the named one, and a list without it stops the run |
 | ECO-05 | B | | | | | not started |
 | PRI-05 | B | | | | | not started |
 | PRI-06 | W | | | | | not started |
