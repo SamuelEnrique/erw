@@ -209,9 +209,11 @@ check(!has(flags([{ state: "LA", well_id: "z", month: "2027-01", gas_mcf: 9000, 
 check(has(flags([{ state: "LA", well_id: "z", month: "2027-01", oil_bbl: 900, oil_price: 70, horizontal: "yes", completion_date: "2025-07-01" }], "z", "2027-01", "oil"), "la_oil_horizontal"), "LA horizontal oil, month 19 of 24: flags la_oil_horizontal");
 // the Texas credit follows the certified price of the production month; a month not published gives none
 {
-  const { a } = run([{ state: "TX", well_id: "g", month: "2026-09", gas_mcf: 1000, gas_price: 3 }]);
-  const f = line(a, "g", "2026-09", "gas").flags.find((x) => x.id === "tx_lp_gas");
-  check(f && f.savings === 0 && f.notes.some((s) => s.includes("no certified price")), "TX gas in 2026-09, no certified price published: flagged, no credit computed");
+  // chain 1010, TAX-11 (29 December 2026): the month was 2026-09, which the rules file holds now (its lists run to
+  // November 2026); December 2026 is the month past the file
+  const { a } = run([{ state: "TX", well_id: "g", month: "2026-12", gas_mcf: 1000, gas_price: 3 }]);
+  const f = line(a, "g", "2026-12", "gas").flags.find((x) => x.id === "tx_lp_gas");
+  check(f && f.savings === 0 && f.notes.some((s) => s.includes("no certified price")), "TX gas in 2026-12, no certified price in the rules file: flagged, no credit computed");
 }
 // Louisiana's oil rate follows the completion date (July 1, 2025)
 {
