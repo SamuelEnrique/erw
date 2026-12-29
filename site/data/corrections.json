@@ -1,0 +1,42 @@
+{
+ "what": "ERW: corrections to its own tables, newest first: the day, the tables, what was wrong, and one figure before and after. Worked out by warehouse/derived/corrections.py from spp_curtailment_daily and from EIA's saved extract for California with CAISO's own hours; a fault in a publisher's data is in the register of known data faults instead.",
+ "by": "warehouse/derived/corrections.py",
+ "rows": [
+  {
+   "id": "spp_curtailment_total",
+   "day": "2026-12-24",
+   "tables": [
+    "spp_curtailment_daily"
+   ],
+   "wrong": "A fuel's total counted SPP's \"curtailed for energy\" twice: it is a part of redispatch, and the total is redispatch plus manual.",
+   "of": "SPP's wind and solar curtailment in 2024",
+   "unit": "TWh",
+   "decimals": 2,
+   "old": 15.6522,
+   "new": 13.0619,
+   "note": "curtailment",
+   "day_words": "24 December 2026"
+  },
+  {
+   "id": "california_co2_rate",
+   "day": "2026-12-22",
+   "tables": [
+    "carbon_intensity_hourly",
+    "carbon_intensity_daily",
+    "carbon_intensity_monthly"
+   ],
+   "wrong": "From 12 December 2023 to 15 December 2025 EIA's natural gas for California also held geothermal, biomass and battery charging, so California's CO2 rate was too high. It is rebuilt on CAISO's own gas for those days.",
+   "of": "California's CO2 per MWh generated in May 2025",
+   "unit": "kg per MWh",
+   "decimals": 1,
+   "old": 138.1251,
+   "new": 79.6187,
+   "period": {
+    "first": "2023-12-12",
+    "last": "2025-12-15"
+   },
+   "note": "eia930_caiso_break",
+   "day_words": "22 December 2026"
+  }
+ ]
+}

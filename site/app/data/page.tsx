@@ -16,6 +16,7 @@ import { DOCS, render } from "@/lib/markdown";
 import { attempt } from "@/lib/supabase";
 import { scrollRegion } from "@/lib/cells";   // session 1586: the scrolling <pre> blocks reachable by keyboard (AccessLint, 67 on /data)
 import site from "@/data/site.json";
+import correctionsJson from "@/data/corrections.json";  // chain 1010 (LIB-12): the corrections to the ERW's own tables, each figure worked out by warehouse/derived/corrections.py
 import { siteOpen } from "@/lib/openpages";  // session 30076: a visitor may download once the site is open
 import { fullView } from "@/lib/fullview";             // chain 800, session 13012 (P8): the internal view's form alone (lib/fullpaths.ts)
 import { withoutRepoText } from "@/lib/repolinks";
@@ -31,6 +32,11 @@ export const revalidate = 3600;
 export const metadata: Metadata = { title: "Data and methods" };
 
 const title = noteTitle;
+
+// chain 1010 (LIB-12): one row a correction, newest first: the day, the tables, what was wrong, one figure before and after
+type Correction = { id: string; day: string; day_words: string; tables: string[]; wrong: string; of: string; unit: string; decimals: number; old: number; new: number; note: string };
+const CORRECTIONS = correctionsJson.rows as unknown as Correction[];
+const figure = (v: number, decimals: number) => v.toLocaleString("en-US", { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
 
 /** The data standard's three shape sections (series, entities, events), for the data dictionary. Session 13508
  * (first-visit /data FD3 to FD5): the slice ends before "Provenance tiers" (the Tier tip says the rule), and the cells'
@@ -200,7 +206,7 @@ export default async function Data() {
         </section>
       ) : null}
       <nav aria-label="On this page" className="mb-8 flex flex-wrap gap-x-4 gap-y-1 text-sm">
-        <a href="#methods">Method notes</a><a href="#coverage">Tables</a><a href="#sources">Sources</a><a href="#access">Access</a><a href="#tools">Python, Stata, R</a><a href="#dictionary">Data dictionary</a>
+        <a href="#methods">Method notes</a><a href="#coverage">Tables</a><a href="#sources">Sources</a><a href="#access">Access</a><a href="#tools">Python, Stata, R</a><a href="#dictionary">Data dictionary</a><a href="#corrections">Corrections</a>
       </nav>
 
       {/* session 13051 (look B; the brand read's change 1 for /data): the page opens on the method notes and the tables; the
@@ -442,6 +448,41 @@ export default async function Data() {
         <Fold label="The data standard" value="every column of the three shapes">
         <div className="prose-erw max-w-none overflow-x-auto text-sm" dangerouslySetInnerHTML={{ __html: render(dictionary(DOCS.datastandard), "docs/datastandard.md") }} />
         </Fold>
+      </Section>
+
+      {/* chain 1010 (LIB-12): the corrections the ERW made to its own tables. Every word and figure is the site's own
+          file's (data/corrections.json), which the builder works out from the tables: nothing is typed here */}
+      <Section title="Corrections" id="corrections">
+        <p className="mb-3 max-w-3xl text-sm text-muted">
+          Changes of the ERW&apos;s own rules that moved figures already published, newest first, each with one figure before and after.
+          A fault in a publisher&apos;s data is listed under <Link href="/data/faults">known data faults</Link>.
+        </p>
+        <div className="overflow-x-auto">
+          <table className="w-full min-w-[720px] text-sm" data-corrections={CORRECTIONS.length}>
+            <thead>
+              <tr className="border-b border-rule text-left text-xs text-muted">
+                <th scope="col" className="py-1 pr-3 font-normal">Day</th>
+                <th scope="col" className="py-1 pr-3 font-normal">Table</th>
+                <th scope="col" className="py-1 pr-3 font-normal">What was wrong</th>
+                <th scope="col" className="py-1 pr-3 text-right font-normal">Old</th>
+                <th scope="col" className="py-1 text-right font-normal">New</th>
+              </tr>
+            </thead>
+            <tbody>
+              {CORRECTIONS.map((c) => (
+                <tr key={c.id} className="border-b border-rule align-top" data-correction={c.id}>
+                  <td className="whitespace-nowrap py-1 pr-3">{c.day_words}</td>
+                  <td className="py-1 pr-3 font-mono text-xs">{c.tables.join(", ")}</td>
+                  <td className="py-1 pr-3">
+                    {c.wrong} <span className="text-muted">The figure: {c.of}. <Link href={`/data/methods/${c.note}`} data-correction-note={c.note}>The method note</Link></span>
+                  </td>
+                  <td className="whitespace-nowrap py-1 pr-3 text-right tabular-nums">{figure(c.old, c.decimals)} {c.unit}</td>
+                  <td className="whitespace-nowrap py-1 text-right tabular-nums">{figure(c.new, c.decimals)} {c.unit}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </Section>
 
     </Brand>
