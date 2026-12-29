@@ -37,8 +37,8 @@ export function QueueCharts({ label, iso, years, entered, operating, rate, wait 
         <div data-source={sourceOf(iso, "wait_years_median")}>
           <SeriesChart id="queue-wait" title="Median wait, entry to operation" unit="years" kind="line" scale="linear" categories={cats} fmt={two}
             series={[{ name: "Median wait", color: "var(--color-accent)", values: wait }]}
-            says={(i) => `${years[i]}: ${wait[i] === null ? "no wait held" : `${two(wait[i]!)} years`}`}
-            note={`${from(label, iso)}: wait_years_median by entry year, over the year's positions that reached operation (the column "Waits counted" below says how many). The same figures are in the table below.`} />
+            says={(i) => `${years[i]}: ${wait[i] === null ? "no settled wait" : `${two(wait[i]!)} years`}`}
+            note={`${from(label, iso)}: wait_years_median by entry year, over the year's positions that reached operation (the column "Waits counted" below says how many). A year has a point only with at least 5 waits counted and at least as many positions operating as still waiting: a later year's median stands on the few that finished first and reads short, and the table below says "not settled" for it. The same figures are in the table below.`} />
         </div>
       ) : null}
     </div>

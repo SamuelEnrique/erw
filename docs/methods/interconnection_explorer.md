@@ -53,6 +53,10 @@ For the queue and the count chosen, with `lo` and `hi` the earlier and later of 
 2. **The stacked bars:** one bar an entry year from `lo` to `hi`, its four parts the rows `<count>_operating`,
    `<count>_withdrawn`, `<count>_waiting` and `<count>_status_not_stated`. A part with no row has no part.
 3. **Two lines, where the queue holds them:** `withdrawal_rate` by entry year, and `wait_years_median` by entry year.
+   The wait's line holds the settled years only (chain 1010): a year is settled when at least 5 waits are counted
+   (`wait_positions`) and at least as many of its positions are operating as still waiting (`positions_operating`,
+   `positions_waiting`). A later year's median stands on the few positions that finished first, so it reads short; in
+   both tables below such a year reads "not settled: N operating, M still waiting" in place of its median.
 4. **The table "Every entry year":** one row a year from `lo` to `hi`: entered, the four statuses, and in positions
    also `withdrawal_rate`, `wait_years_median` and `wait_positions` ("Waits counted"). Under it, the header's count of
    the queue's positions with no queue date.

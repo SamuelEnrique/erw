@@ -153,6 +153,24 @@ export function partialYear(year: number, retrieved: string | null, now = new Da
   return year >= y;
 }
 
+/** Chain 1010, SIT-02: when a year's median wait is drawn. The median of an entry year stands on the positions that have
+ *  reached operation; while most of a year's positions still wait, those are its fastest, so the line fell toward the
+ *  present and read as queues getting faster. A year is settled, and its median drawn, only with at least WAIT_FLOOR
+ *  waits counted and at least as many positions operating as still waiting; any other year with a median reads
+ *  notSettledWords() in a table and has no point on a line. */
+export const WAIT_FLOOR = 5;
+export type WaitRead = { median: number | undefined; waits: number | undefined; operating: number | undefined; waiting: number | undefined; settled: boolean };
+export function waitOf(rows: Row[], iso: string, year: number): WaitRead {
+  const median = valueOf(rows, iso, year, "wait_years_median"), waits = valueOf(rows, iso, year, "wait_positions");
+  const operating = valueOf(rows, iso, year, "positions_operating"), waiting = valueOf(rows, iso, year, "positions_waiting");
+  const settled = median !== undefined && waits !== undefined && operating !== undefined && waiting !== undefined && waits >= WAIT_FLOOR && operating >= waiting;
+  return { median, waits, operating, waiting, settled };
+}
+const count = (v: number | undefined) => (v === undefined ? "not held" : Math.round(v).toLocaleString("en-US"));
+export const notSettledWords = (w: Pick<WaitRead, "operating" | "waiting">) => `not settled: ${count(w.operating)} operating, ${count(w.waiting)} still waiting`;
+/** The rule in a reader's words, for a note or a hover. */
+export const WAIT_RULE = `A year's median is drawn only when at least ${WAIT_FLOOR} waits are counted and at least as many of its positions are operating as still waiting. A later year's median stands on the few positions that finished first, so it reads short: such a year says "not settled" with its two counts, and has no point on the line.`;
+
 /** Session 7509 (chain 304): how a figure is written, by its variable. A count of positions is whole; MW, the withdrawn
  *  share and a wait in years always carry two decimals. Until then lib/format.ts's shown() wrote a value that happened
  *  to be whole without them: "550" above "162.10" in the MW column, a share of "1" above "0.86". The text still begins

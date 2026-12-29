@@ -11,7 +11,7 @@ import { SourceLine, Tip, ToolHeader, ToolTable } from "@/components/tool/ToolPa
 import { LICENSE_NEEDED, licenseHeldGrid } from "@/lib/license";
 import { HOURLY, attempt, rest } from "@/lib/supabase";
 import { QueueCharts } from "./QueueCharts";
-import { NOT_HELD as EXPLORER } from "@/lib/explore/interconnection";
+import { NOT_HELD as EXPLORER, WAIT_RULE, notSettledWords, waitOf } from "@/lib/explore/interconnection";
 
 export const QUEUE_TABLE = "iso_queue_statistics";
 const METHOD = "/data/methods/energy_projects";
@@ -46,6 +46,9 @@ export async function QueuesView({ iso: asked }: { iso?: string }) {
   const years = Array.from(new Set(rows.map((r) => r.entity.split("_").pop()!))).sort();
   const at = (y: string, v: string) => rows.find((r) => r.entity === `${iso}:queue_${y}` && r.variable === v);
   const val = (y: string, v: string) => { const r = at(y, v); return r ? Number(r.value) : null; };
+  // chain 1010, SIT-02: a year's median wait is drawn only when it is settled (lib/explore/interconnection.ts, waitOf):
+  // at least 5 waits counted and at least as many positions operating as still waiting
+  const wait = (y: string) => waitOf(rows, iso, Number(y));
   return (
     <div data-map-queues={iso}>
       <ToolHeader title="The interconnection queues"
@@ -62,7 +65,7 @@ export async function QueuesView({ iso: asked }: { iso?: string }) {
         <>
           <QueueCharts label={label} iso={iso} years={years}
             entered={years.map((y) => val(y, "positions_entered"))} operating={years.map((y) => val(y, "positions_operating"))}
-            rate={years.map((y) => val(y, "withdrawal_rate"))} wait={years.map((y) => val(y, "wait_years_median"))} />
+            rate={years.map((y) => val(y, "withdrawal_rate"))} wait={years.map((y) => (wait(y).settled ? val(y, "wait_years_median") : null))} />
           <h2 className="mb-2 mt-2 font-serif text-lg text-accent">Every entry year
             <Tip id="queue-table" label="the figures of this table">Every figure is a row of {QUEUE_TABLE} as the live set holds it (its check key names the entity {iso}:queue_&lt;year&gt;, the variable and the timestamp), which the ERW derives from {label}&apos;s own queue table, {iso}_interconnection_queue, as last pulled. A figure the queue does not hold reads &quot;not held&quot; and is never filled.</Tip>
           </h2>
@@ -72,7 +75,9 @@ export async function QueuesView({ iso: asked }: { iso?: string }) {
               key: y,
               cells: [y, <S key="e" r={at(y, "positions_entered")} />, <S key="o" r={at(y, "positions_operating")} />, <S key="w" r={at(y, "positions_withdrawn")} />,
                 <S key="a" r={at(y, "positions_waiting")} />, <S key="n" r={at(y, "positions_status_not_stated")} />, <S key="r" r={at(y, "withdrawal_rate")} share />,
-                <S key="m" r={at(y, "wait_years_median")} share />, <S key="c" r={at(y, "wait_positions")} />, <S key="mw" r={at(y, "mw_entered")} share />],
+                at(y, "wait_years_median") && !wait(y).settled
+                  ? <span key="m" className="text-muted" data-wait-not-settled={`${iso}:${y}`} title={WAIT_RULE}>{notSettledWords(wait(y))}</span>
+                  : <S key="m" r={at(y, "wait_years_median")} share />, <S key="c" r={at(y, "wait_positions")} />, <S key="mw" r={at(y, "mw_entered")} share />],
             }))} />
           <p className="mt-2 max-w-3xl text-xs text-muted">A position with no queue date is in no year (the table&apos;s header counts them). A recent year&apos;s positions have had less time to reach operation or to be withdrawn: its shares are not final. The cross-check against Berkeley Lab&apos;s Queued Up is in <Link href={METHOD}>the method</Link>.</p>
         </>

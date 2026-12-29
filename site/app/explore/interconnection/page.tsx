@@ -11,7 +11,7 @@ import { headers } from "@/lib/data";
 import { choose, isoKey, longDay, longTime, type Params } from "@/lib/explore";
 import {
   MEASURES, METHOD, NOT_HELD, QUEUED_UP_GRIDS, QUEUES, QUEUE_COLUMNS, STATUSES, STATUS_WHY, STATUS_WORDS, TABLE, UNDATED, builtAt, entityOf, faultyBuild, figureText,
-  headerCount, headerKey, inputRetrieved, partialYear, queuedUpHref, statusWords, valueOf, waitTip, yearOf, yearTs, type Measure, type Row,
+  WAIT_RULE, headerCount, headerKey, inputRetrieved, notSettledWords, partialYear, queuedUpHref, statusWords, valueOf, waitOf, waitTip, yearOf, yearTs, type Measure, type Row,
 } from "@/lib/explore/interconnection";
 import { sourceOf } from "@/lib/explore/source";
 import { shown } from "@/lib/format";
@@ -172,6 +172,11 @@ export default async function InterconnectionExplorer({ searchParams }: { search
   const sourceWords = (q: string, y: number, v: string) => sourceOf(key(q, y, v), `${queueName(q)}'s queue, entry year ${y}`);
   const N = ({ q = iso, y, v, from = rows }: { q?: string; y: number; v: string; from?: Row[] }) => {
     const x = valueOf(from, q, y, v);
+    // chain 1010, SIT-02: a year's median wait is drawn only when it is settled (lib/explore/interconnection.ts, waitOf)
+    if (v === "wait_years_median" && x !== undefined) {
+      const w = waitOf(from, q, y);
+      if (!w.settled) return <span className="text-muted" data-wait-not-settled={`${q}:${y}`} title={WAIT_RULE}>{notSettledWords(w)}</span>;
+    }
     return x === undefined ? <span className="text-muted">not held</span> : <Num check={key(q, y, v)} raw={x} source={sourceWords(q, y, v)}>{figureText(v, x)}</Num>;
   };
   // the tip beside a headline's label: the figure's source, in the brand's keyboard-reachable tip
@@ -184,6 +189,8 @@ export default async function InterconnectionExplorer({ searchParams }: { search
   const along = (v: string): Line["points"] => span
     .map((y) => ({ t: Date.UTC(y, 0, 1) / 1000, v: valueOf(rows, iso, y, v) }))
     .filter((p): p is { t: number; v: number } => p.v !== undefined);
+  // chain 1010, SIT-02: the wait's line holds the settled entry years only
+  const settled = (points: Line["points"]): Line["points"] => points.filter((p) => waitOf(rows, iso, new Date(p.t * 1000).getUTCFullYear()).settled);
   const undated = headerCount(head, UNDATED, name);
   const statusHead = STATUSES.map((s) => s.label);
   const ownHead = STATUSES.map((s) => words(s.key).label);
@@ -222,10 +229,10 @@ export default async function InterconnectionExplorer({ searchParams }: { search
         </ChartFrame>
       ) : null}
       {has("wait_years_median") ? (
-        <ChartFrame title={`${name}: the median wait from entry to operation`} note="Years from the queue date to the in-service date, for the positions of each entry year that reached operation with both dates."
+        <ChartFrame title={`${name}: the median wait from entry to operation`} note={<>Years from the queue date to the in-service date, for the positions of each entry year that reached operation with both dates. <span data-wait-rule="1">{WAIT_RULE}</span></>}
           tip={<Tip id="wait-counts" label="whose waits a point counts">{waitTip(iso)}</Tip>}>
-          <LineChart x="year" unit="years" height={240} ariaLabel={`${name}: median years from queue entry to operation, by entry year`}
-            lines={[{ label: "Median wait", points: along("wait_years_median"), color: "accent" }]} />
+          <LineChart x="year" unit="years" height={240} ariaLabel={`${name}: median years from queue entry to operation, by entry year, the settled years`}
+            lines={[{ label: "Median wait", points: settled(along("wait_years_median")), color: "accent" }]} />
         </ChartFrame>
       ) : null}
 

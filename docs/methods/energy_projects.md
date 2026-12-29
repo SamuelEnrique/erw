@@ -231,7 +231,7 @@ Each number `/map` shows carries its key (`site/components/Num.tsx`), which `sit
 
 - `projects|count|queue|none`: under the map, the queue positions the ERW holds (withdrawn ones among them) that are not on the map, because their county words name no county, city or town of their state, or they state no county or no state.
 - `iso_queue_statistics`, `positions_operating`, `positions_withdrawn`, `positions_waiting`: on the Queues tab, in the table "Every entry year", the positions of the entry year that reached operation, were withdrawn and are still waiting (the columns Operating, Withdrawn and Still waiting); for ERCOT, operating is a day of approval to synchronize (chain 795).
-- `iso_queue_statistics`, `wait_years_median`: the column "Median wait, years", the median years from entry to operation of the year's positions that reached it.
+- `iso_queue_statistics`, `wait_years_median`: the column "Median wait, years", the median years from entry to operation of the year's positions that reached it. The page draws a year's median only when at least 5 waits are counted and at least as many of the year's positions are operating as still waiting (chain 1010); any other year with a median reads "not settled: N operating, M still waiting" in the table and has no point on the chart, because a later year's median stands on the few positions that finished first and reads short.
 - `iso_queue_statistics`, `mw_entered`: the column "MW entered", the MW of the positions that entered the queue that year.
 
 ## The figures on the grid page and their keys
