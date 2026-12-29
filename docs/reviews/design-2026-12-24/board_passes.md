@@ -295,3 +295,30 @@ Not mended; the board has its ten passes:
 - "Average of three $102.30" beside Brent $116.80, Dubai $93.30 and WTI $96.90, whose mean is $102.33: the figure is the publisher's own.
 - Holes under "The week's moves", "What refining adds" and "Texas at its peaks"; the one-row table of the country's electricity price; one mould for five sections and twenty tables; small lines near alike in a column.
 - The masthead's nine links in three rows on the phone (the head is the front page's); Brent's and WTI's end dots touching on the phone.
+
+## After pass 10: read, not mended
+
+Three fresh readers read pass 10 (`runs/c1001/board10/`, pictures only). The board has its ten passes, so nothing below is mended.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | "least on the southern Plains", $5.63, while the table under it prints Texas's West hub at $4.21 | Yes, once the Power section is corrected |
+| Trader | The slowest hub holds the power table four days back, and the lead describes Christmas Day | Would send it on, not keep it open: "a sound dated record", "not a live board" |
+| Designer | One template stamped five times | (not asked) |
+
+The trader: "Every difference I checked subtracts and every headline figure matches its table and chart."
+
+What a next pass would mend first, in the readers' order:
+
+1. **The power story's claim is of one hub a grid, and does not say so.** "Of three grids, power cost most in Northern California and least on the southern Plains" compares NP15, Texas's hub average and the Plains' South hub; Texas's West hub was cheaper that day ($4.21 against $5.63). Two readers named it. The sentence should say it compares one hub a grid, or name West Texas.
+2. **The newest power prices are in small print** ($49.98, $44.07 and $22.45 for 28 December). All three readers who check figures, in passes 9 and 10, asked for each hub's newest day, dated, in the table; pass 8's asked for one day a table. It is the review page's ruling 5.
+3. **Two days of real time on one page.** California's and the Plains' "last day that has run" is 25 December, while "From one hub to another" prints their real-time differences of 27 December ($12.72, $3.68). The cause is in main's file (ruling 7): two hubs' day-ahead rows stop at 25 December.
+4. **Two "Day-ahead" columns in the hub table**, told apart only by the day at the far right of a grid's line (Texas: $9.37 and $27.88 on one line). Put the day in each column's head. On the phone the heads "Less" and "The last day run" are unclear, and "Day-" breaks from "ahead".
+5. **"238 are old for their kind and say so"**: a row says so, and the find list, but tables of an old month ("October average", "Texas at its peaks, 2025", "Gas shipped as liquid, September", home gas of July) do not carry the tag in their heads, and the world's monthly Brent ($116.80, September) stands on a page whose Brent is $93.05.
+6. **A price shows that it can be pressed on the phone only** (ruling 6).
+7. **Signs and sums.** Pump differences print "+1.12" where oil's print "+$0.81"; storage prints "+0"; "Carbon in California, 7 December" stands over rows of November. Sums of rounded figures stand one off their printed total and no line says so (storage regions add to minus 100 against "-101"; terminals to 532.6 against "532.5"; "Average of three $102.30" against a mean of $102.33).
+8. **Layout.** Holes under "The week's moves", "What refiners paid for crude" and "By region"; a column for one row ("United States 18.6 cents"); the phone's state map starts left of the text; the history panel has no shadow or scrim and prints its price and date twice; the week's bars repeat the percentages beside them; small lines near alike in a column; sentences that read as rules ("old for their kind and say so").
+
+To check in the warehouse, not the page: Mont Belvieu propane's one-day fall from about $1.27 to about $0.97 and back near 1 November (read by eye off the chart; an earlier reader named the same dip); heating prices by state since 19 October; Treasury yields and EIA's spot prices since 22 December.
+
+Must not change, by these readers: the bold one-sentence lead of each section; a dated, unit-bearing line under every table; labels at line ends, "Neither scale starts at zero" and "One scale for the three"; the panel (price, unit, day, the week's, month's and year's changes, the ranges, "Save as CSV", the source); the tile map with older squares grey and marked; phone tables that fit without scrolling sideways; the exact arithmetic (hub spreads, Brent less WTI $6.41, gas margins at seven times $2.70, the three-two-one $28.45); the plain statement about ISO-NE, MISO, NYISO and PJM.

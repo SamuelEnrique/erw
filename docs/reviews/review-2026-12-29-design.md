@@ -72,7 +72,7 @@ What changed, and why:
 2. **All 1,114 prices are on the page in ruled tables by subject.** Power, oil, gas, the pump, state by state, and the world. Main keeps most rows in closed groups behind a list of links. In the design any price is a button that opens its history, its date and its source at the foot of the window.
 3. **The states are a map.** Seventeen prices by state (electricity, gas, heating, plant fuel) are one grid of squares, darker the more a state pays, where main has long monthly tables.
 
-Its last readers whose answers are in (pass 9): the graphics editor would run it once three faults were fixed; the trader would send it on as a dated, sourced reference and open it weekly, not keep it open on a desk. Both checked the sums and found them to agree but for a cent in the differences. Pass 10, the board's last, mended what they named (the holiday named, "same day" for a repeated price, the count of old prices at the top, differences as the printed prices subtracted, the small power charts as seven-day means). Pass 10's readers are reading now; their answers go under "After pass 10: read, not mended" in the pass log and nothing more is mended.
+Its last readers (pass 10): the graphics editor would run it "once the Power section is corrected"; the trader would send it on, not keep it open ("a sound dated record", "not a live board": power stops at 25 December and oil at 22 December). The trader found every difference to subtract and every headline figure to match its table and chart. What they named first, and no pass has mended: the power story says "least on the southern Plains" ($5.63) of one hub a grid, while Texas's West hub was at $4.21; the three prices of 28 December stand in small print under a table of 25 December. All of it is under "After pass 10: read, not mended" in the pass log.
 
 **The question: land it, change what, or drop it?**
 
@@ -87,4 +87,4 @@ Its review page is on another branch, `wip/c1002-thesis-look`: [review-2026-12-2
 - The front page's stills are of 24 December, when it was finished; its figures are of that week. The Grid's are of 13 to 19 December. The board's are of 28 December.
 - The readers named throughout are Claude agents given only pictures. Nobody outside has seen these pages.
 
-Last true: 29 December 2026, 09:57 UTC.
+Last true: 29 December 2026, 10:01 UTC.
