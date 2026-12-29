@@ -14,6 +14,11 @@ const pacificDay = (t: number) => new Date(t).toLocaleDateString("en-GB", { day:
 export const caisoRebuiltWords = (): string =>
   `From ${pacificDay(Date.parse(CAISO_REBUILT_FROM))} to ${pacificDay(Date.parse(CAISO_JOIN) - 3_600_000)} California's CO2 rate is ERW's own computation, not a figure EIA printed: CAISO's own gas generation at EIA's CO2 per MWh of gas, because EIA's file for those days counted geothermal and biomass plants and battery charging as gas`;
 
+/** Chain 1010 (ECO-02): the first and the last Pacific day of that span as a reader sees them, for the energy mix's
+ *  words on California's natural gas (lib/caisogas.ts). */
+export const caisoRebuiltDay = (): string => pacificDay(Date.parse(CAISO_REBUILT_FROM));
+export const caisoLastEiaDay = (): string => pacificDay(Date.parse(CAISO_JOIN) - 3_600_000);
+
 /** The join as a reader sees it: the Pacific day it starts, "16 December 2025". */
 export function caisoJoinDay(): string {
   return new Date(CAISO_JOIN).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "America/Los_Angeles" });

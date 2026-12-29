@@ -189,6 +189,27 @@ Session 133 pulled CAISO's own supply by fuel back to June 2018 (`caiso_fuel_sup
 
 Result: California holds 90 months in the mix (79 before), and the years 2019 and 2020.
 
+## California's natural gas on EIA's file and on CAISO's own supply (chain 1010, 29 December 2026)
+
+The mix draws California from EIA's file for every month to November 2025 but the months above, and on that file natural gas reads higher than on CAISO's own supply, for two reasons that are read from the numbers.
+
+- **From 12 December 2023 to 15 December 2025 EIA's natural gas itself is too high.** It also holds geothermal and biomass plants and battery charging ([eia930_caiso_break.md](eia930_caiso_break.md)). Month by month, the mean of EIA's gas for California over the days the mix holds is the mean of CAISO's own gas within 1 percent in 31 of the 35 months from January 2021 to November 2023 and within 3.3 percent in all of them; it is 8 percent above in December 2023, 14 to 84 percent above in each month of 2024 and 30 to 100 percent above in January to November 2025.
+- **Before that, EIA's total is smaller.** In 2022 EIA's net generation for California averages 19,486 MW over the hours both hold and the sum of CAISO's twelve sources 21,464 MW, of which geothermal, biomass and biogas are 1,364 MW; the "Other" group of EIA's file is under 1.2 percent of its total in every month of 2021 to 2023. The gas is the same and the total it is a share of is not.
+
+`warehouse/derived/mix_caiso_own_shares.py` works out gas's share on CAISO's own supply for each year of the page's own file, over the Pacific months that file holds for the year: gas over the sum of the twelve sources, batteries net and imports left out, on the hours that hold all twelve and imports (at least 95 of 100 of the months' hours, or the year is not written). It reads `caiso_fuel_supply_history` and `caiso_fuel_supply`, writes `site/data/mix_caiso_own.json` and no table. For 2026, which the page already draws from CAISO's own supply, it gives the page's own 27.17 percent: the reading is the mix tables' own.
+
+| Year | Natural gas on the page (EIA's file), percent of generation | On CAISO's own supply |
+|---|---|---|
+| 2021 | 49.9 | 45.4 |
+| 2022 | 48.7 | 44.5 |
+| 2023 | 47.7 | 43.0 |
+| 2024 | 44.8 | 34.7 |
+| January to November 2025 | 42.3 | 29.7 |
+
+**On the page.** Beside California's chart of the average day, for 2024, 2025 and each month from December 2023 to November 2025: "California's natural gas reads too high here from 12 December 2023 to 15 December 2025, because EIA's file counted geothermal and biomass plants and battery charging as gas. On CAISO's own supply gas made 34.7 percent of generation in 2024 and 29.7 percent in January to November 2025." For 2021, 2022 and 2023 the two shares stand side by side and no cause is claimed ("In 2022 natural gas is 48.7 percent of generation here, on EIA's file. On CAISO's own supply gas made 44.5 percent."). The days are the site's copies of the join's two constants and the shares are read from the file; none is typed. The chart, the table of shares and the other views keep EIA's figures.
+
+**Not done.** The mix tables still hold EIA's figures for those months. Reading CAISO's own supply for January 2024 to November 2025, as the months of the hydro gap are read, is for the owner to rule on.
+
 ## Installed capacity, and availability by source
 
 - **Installed capacity** is EIA's monthly generator inventory (EIA-860M): the units operating now (`eia860m_operating_generators`) and every unit EIA lists as retired (`eia860m_retired_generators_all`, 7,334 generators retired from 1972 to 2026, pulled in session 133). Nameplate MW by the balancing authority EIA gives each unit, month by month: a unit counts from its first month of operation to the month before its retirement. Before session 133 only the last two years' retirements were held, so capacity for gas, coal, nuclear and hydro was given from 2025 only; it is now given from 2019.

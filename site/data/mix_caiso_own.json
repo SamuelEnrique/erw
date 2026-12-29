@@ -1,0 +1,139 @@
+{
+ "file": "mix_caiso_own",
+ "what": "Natural gas's share of California's generation on CAISO's own supply by fuel, percent, for each year of the energy mix page's file over the months that file holds: gas over the sum of CAISO's twelve sources, batteries net, imports left out.",
+ "built": "2026-12-29T10:19:32Z",
+ "by": "warehouse/derived/mix_caiso_own_shares.py",
+ "entity": "caiso:ISO",
+ "tz": "America/Los_Angeles",
+ "near": 0.95,
+ "page_file_built": "2026-12-22T20:29:46Z",
+ "tables": [
+  {
+   "table": "caiso_fuel_supply_history",
+   "hours": 60216,
+   "first": "2018-06-01T07:00:00Z",
+   "last": "2025-06-01T06:00:00Z",
+   "said": [
+    "Retrieved: 20261006T091710Z (UTC) by warehouse/connectors/caiso_fuel_supply_history.py",
+    "Source: caiso:todays_outlook_fuelsource_history California ISO, Today's Outlook, supply by fuel source history files (https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv)"
+   ]
+  },
+  {
+   "table": "caiso_fuel_supply",
+   "hours": 13655,
+   "first": "2025-06-01T07:00:00Z",
+   "last": "2026-12-27T07:00:00Z",
+   "said": [
+    "Retrieved: 20261228T152044Z (UTC) by warehouse/connectors/caiso_fuel_supply.py",
+    "Source: caiso:todays_outlook_fuelsource California ISO, Today's Outlook, supply by fuel source history files (https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv)"
+   ]
+  }
+ ],
+ "years": {
+  "2019": {
+   "months": 11,
+   "first_month": "2019-01",
+   "last_month": "2019-12",
+   "named": "11 months of 2019",
+   "hours": 7872,
+   "hours_in_months": 8040,
+   "page_side": "caiso+eia930",
+   "page_natural_gas_share_pct": 40.78,
+   "natural_gas_share_pct": 38.28,
+   "natural_gas_mwh": 57603701,
+   "generation_mwh": 150463435
+  },
+  "2020": {
+   "months": 11,
+   "first_month": "2020-01",
+   "last_month": "2020-12",
+   "named": "11 months of 2020",
+   "hours": 7920,
+   "hours_in_months": 8040,
+   "page_side": "caiso+eia930",
+   "page_natural_gas_share_pct": 44.51,
+   "natural_gas_share_pct": 43.04,
+   "natural_gas_mwh": 64299948,
+   "generation_mwh": 149411163
+  },
+  "2021": {
+   "months": 12,
+   "first_month": "2021-01",
+   "last_month": "2021-12",
+   "named": "2021",
+   "hours": 8520,
+   "hours_in_months": 8760,
+   "page_side": "eia930",
+   "page_natural_gas_share_pct": 49.86,
+   "natural_gas_share_pct": 45.44,
+   "natural_gas_mwh": 76529945,
+   "generation_mwh": 168414469
+  },
+  "2022": {
+   "months": 12,
+   "first_month": "2022-01",
+   "last_month": "2022-12",
+   "named": "2022",
+   "hours": 8520,
+   "hours_in_months": 8760,
+   "page_side": "eia930",
+   "page_natural_gas_share_pct": 48.66,
+   "natural_gas_share_pct": 44.47,
+   "natural_gas_mwh": 81320530,
+   "generation_mwh": 182871340
+  },
+  "2023": {
+   "months": 12,
+   "first_month": "2023-01",
+   "last_month": "2023-12",
+   "named": "2023",
+   "hours": 8712,
+   "hours_in_months": 8760,
+   "page_side": "eia930",
+   "page_natural_gas_share_pct": 47.7,
+   "natural_gas_share_pct": 43.02,
+   "natural_gas_mwh": 86843057,
+   "generation_mwh": 201863997
+  },
+  "2024": {
+   "months": 12,
+   "first_month": "2024-01",
+   "last_month": "2024-12",
+   "named": "2024",
+   "hours": 8616,
+   "hours_in_months": 8784,
+   "page_side": "eia930",
+   "page_natural_gas_share_pct": 44.76,
+   "natural_gas_share_pct": 34.67,
+   "natural_gas_mwh": 64268851,
+   "generation_mwh": 185363887
+  },
+  "2025": {
+   "months": 11,
+   "first_month": "2025-01",
+   "last_month": "2025-11",
+   "named": "January to November 2025",
+   "hours": 7968,
+   "hours_in_months": 8016,
+   "page_side": "eia930",
+   "page_natural_gas_share_pct": 42.31,
+   "natural_gas_share_pct": 29.73,
+   "natural_gas_mwh": 49675927,
+   "generation_mwh": 167093909
+  },
+  "2026": {
+   "months": 11,
+   "first_month": "2026-01",
+   "last_month": "2026-11",
+   "named": "January to November 2026",
+   "hours": 7919,
+   "hours_in_months": 8016,
+   "page_side": "caiso",
+   "page_natural_gas_share_pct": 27.17,
+   "natural_gas_share_pct": 27.17,
+   "natural_gas_mwh": 45795627,
+   "generation_mwh": 168577978
+  }
+ },
+ "not_written": {}
+}

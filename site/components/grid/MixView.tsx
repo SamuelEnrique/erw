@@ -4,7 +4,7 @@ import { AutoSubmitSelect } from "@/components/AutoSubmit";
 import { Legend } from "@/components/StackedArea";
 import { HOURLY_FUELS, Hourly, LATEST, MONTHLY, Missing, Monthly, Today } from "@/components/mix/Now";
 import { Chips, CleanView, DayView, DuckView, ForecastView, HistoryView, RecordsView, StressView, SupplyView } from "@/components/mix/views";
-import { caisoJoinDay } from "@/lib/caisoJoin";
+import { caisoJoinDay, caisoRebuiltDay } from "@/lib/caisoJoin";
 import { daysAgo, series } from "@/lib/data";
 import { GRIDS, calName, periodOf } from "@/lib/mix2";
 import { CLEAN, HISTORY, MIX, PLUS, STRESS } from "@/lib/mixdata";
@@ -107,7 +107,8 @@ async function NowView({ c }: { c: Choice }) {
     attempt(() => series(MONTHLY, { entity: `eia:${st}` })),
   ]);
   // session 118: EIA-930's generation for California is the series the faults register calls changed; it is not drawn
-  const caiso = `EIA's hourly generation series for California changed on ${caisoJoinDay()} and is not drawn. California's mix from CAISO's own data is in the views beside this one.`;
+  // chain 1010 (ECO-02): the views beside this one are CAISO's own data from the join only; before it they draw EIA's file
+  const caiso = `EIA's hourly generation series for California changed on ${caisoJoinDay()} and is not drawn. The views beside this one draw California's mix from CAISO's own data from that day, and from EIA's file before it for most months, where natural gas reads too high from ${caisoRebuiltDay()}: the average day says so beside its chart.`;
   const failed = (reason: string) => <Missing why={`The table could not be read just now: ${reason}`} words="working on it" />;
   const h2 = "mb-2 border-b border-accent pb-0.5 font-serif text-lg text-accent";
   // chain 800, session 13090 (LA15, LA18): a reviewer's legend, bars, layers and state groups carry no storage group

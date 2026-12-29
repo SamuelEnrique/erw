@@ -8,6 +8,7 @@
 // page face carries no method: a missing figure is a short placeholder with its reason on hover, and the rest is in
 // the Method note (docs/methods/generation_mix_hourly.md).
 import { caisoRebuiltWords } from "@/lib/caisoJoin";
+import { caisoGasWords } from "@/lib/caisogas";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Bars, Heat, HourStack, Lines, type Series } from "@/components/mix/Charts";
@@ -101,6 +102,9 @@ export function DayView({ c, reviewer = false }: { c: Choice; reviewer?: boolean
             const peak = c.norm === "peak" ? peakOf(p.avg.demand) : null;
             const scale = (v: (number | null)[]) => (c.norm === "peak" ? ofPeak(v, peak) : v);
             const fl = factorLines(g, c, period, undefined);
+            // chain 1010 (ECO-02): on EIA's file California's natural gas reads too high; the page says so, with gas's
+            // share on CAISO's own supply from data/mix_caiso_own.json (lib/caisogas.ts). The chart keeps EIA's figures.
+            const gas = g === "caiso" ? caisoGasWords(period, p.side, Number(p.natural_gas_share_pct)) : null;
             return (
               <Card key={g} title={`${nameOf(g)}${p.side === "caiso" ? ", from CAISO's own data" : ""}`}>
                 <HourStack x={HOURS} unit={unit} unit2={fl.unit2} name={`erw-mix-${g}-${period}`} label={`${nameOf(g)}, ${mix.periodName(period)}, local hour`}
@@ -108,6 +112,7 @@ export function DayView({ c, reviewer = false }: { c: Choice; reviewer?: boolean
                   lines={[...(c.factor === "demand" || !p.avg.demand ? [] : [{ name: "Demand", color: "var(--color-ink)", values: scale(p.avg.demand), width: 2 }]),
                     ...(c.factor === "demand" && p.avg.demand ? [{ name: "Demand", color: "var(--color-ink)", values: scale(p.avg.demand), width: 2.4 }] : []), ...fl.lines]} />
                 {fl.missing ? <p className="mt-1 text-xs">Factor: <NH why={fl.missing.why} words={fl.missing.words} /></p> : null}
+                {gas ? <p className="mt-2 text-sm" data-caiso-gas={gas.kind}>{gas.words}</p> : null}
               </Card>
             );
           })}
