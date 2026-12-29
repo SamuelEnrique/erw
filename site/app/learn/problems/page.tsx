@@ -3,7 +3,7 @@ import { Brand } from "@/components/Brand";  // session 261: the page takes the 
 import { SiteLink as Link } from "@/components/SiteLink";  // session 67: every link passes the release gate
 import { Section } from "@/components/Section";
 import { SETS } from "@/lib/problems";
-import { editionHolds, editionPath, editions, longDate, teacherPath } from "@/lib/problemEditions";
+import { answersInFiles, countWord, editionHolds, editionPath, editions, longDate, teacherPath } from "@/lib/problemEditions";
 import { GUIDE, instructorNote } from "@/lib/problemkit";  // session 3650: each set's grids, tables and skills; the instructors' hover
 import { Tip } from "@/components/tool/ToolPage";
 import { ProblemDecisions } from "./Decisions";  // session 7534 (chain 304): the decisions block
@@ -12,6 +12,9 @@ import { ProblemDecisions } from "./Decisions";  // session 7534 (chain 304): th
 export const metadata: Metadata = { title: "Problem sets" };
 
 export default function ProblemSets() {
+  // chain 1010 (TEA-17): for which questions of the newest edition the data file still holds the answer, counted from
+  // the edition's own files (lib/problemEditions.ts, answersInFiles), so that a teacher knows which files not to hand out
+  const inFiles = editions().length ? answersInFiles(editions()[0]) : null;
   return (
     <Brand>
     <div>
@@ -26,6 +29,10 @@ export default function ProblemSets() {
         Each set comes two ways. The live set asks its questions of the newest data, so its numbers move as the tables update. A dated edition keeps the
         numbers of its day{editions().length ? <>, the newest of {longDate(editions()[0])}</> : null}: its students&apos; copy has no answers, each question
         comes with the rows it needs, and its teacher&apos;s copy has every answer, ready to print.
+        {inFiles && (inFiles.whole.length || inFiles.others) ? (
+          <span data-answers-in-files={inFiles.ids.length}> The students&apos; copy shows no answers. For {[...inFiles.whole, ...(inFiles.others ? [`${inFiles.whole.length ? "for " : ""}${countWord(inFiles.others)} other question${inFiles.others === 1 ? "" : "s"}`] : [])].join(", and ")}, the
+          data file still holds the answer: hand out the questions without the file.</span>
+        ) : null}
       </p>
       <Section title="Sets">
         <ul className="space-y-3">

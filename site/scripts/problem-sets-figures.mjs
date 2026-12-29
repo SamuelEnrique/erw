@@ -184,6 +184,7 @@ for (const d of editions()) {
   }
 }
 const indexHtml = renderToStaticMarkup(Index());
+if (process.env.ERW_PROBLEMS_HTML) fs.writeFileSync(path.join(process.env.ERW_PROBLEMS_HTML, "index.html"), indexHtml);   // chain 1010: the index too
 out.index_decisions = indexHtml.includes('data-decisions="problem-sets"') ? [...indexHtml.matchAll(/data-decision="([^"]+)"/g)].map((m) => m[1]) : null;
 
 if (mode === "record") {
