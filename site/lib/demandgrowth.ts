@@ -52,6 +52,35 @@ export function yearToDate(f: Period, a: Area): { year: string; row: Year; base:
   return row.ytd_avg_demand_mw === undefined || Number(y) <= f.last_year ? null : { year: y, row, base: a.years[String(f.base)] };
 }
 
+// ---- Chain 1010 (ECO-01): California's growth without the power its batteries draw to charge ------------------------
+
+/** The site's copy of the batteries' charging by whole year (data/demand_growth_charging.json, written by
+ *  warehouse/derived/demand_growth_charging.py from CAISO's own supply by fuel): the mean, over the hours held of a
+ *  Pacific calendar year, of the batteries' hours below zero with the sign turned, MW. */
+export type ChargingYear = { charging_mw: number; hours: number; hours_in_year: number };
+export type ChargingFile = { built: string; tz: string; near_year: number; tables: { table: string; said: string[] }[]; years: Record<string, ChargingYear> };
+/** The area whose demand counts its batteries' charging: EIA's California (CISO). */
+export const CHARGING_AREA = "CISO";
+export type LessCharging = { year: string; demand: number; charging: number; base: number; baseCharging: number; growthPct: number | undefined; lessPct: number };
+/** A whole year's growth since the base year with the charging taken off both years: with D a year's average demand
+ *  and C its mean charging, 100 * ((D - C) of the year / (D - C) of the base year - 1), rounded as the table rounds a
+ *  growth. Null where either file does not hold the year or the base year as a whole year. */
+export function lessCharging(f: Period, a: Area, c: ChargingFile, year: string | number): LessCharging | null {
+  const y = String(year), b = String(f.base);
+  const d1 = a.years[y]?.avg_demand_mw, d0 = a.years[b]?.avg_demand_mw, c1 = c.years[y]?.charging_mw, c0 = c.years[b]?.charging_mw;
+  if (y === b || d1 === undefined || d0 === undefined || c1 === undefined || c0 === undefined || !(d0 - c0 > 0)) return null;
+  return { year: y, demand: d1, charging: c1, base: d0, baseCharging: c0, growthPct: a.years[y].avg_demand_growth_since_2019_pct, lessPct: Math.round(10000 * ((d1 - c1) / (d0 - c0) - 1)) / 100 };
+}
+/** Every whole year after the base year that both files hold, in order. */
+export const lessChargingYears = (f: Period, a: Area, c: ChargingFile): LessCharging[] =>
+  wholeYears(a).map((w) => lessCharging(f, a, c, w.year)).filter((x): x is LessCharging => x !== null);
+/** The sentence the page prints beside California's growth, and how the figure is formed, for the hover. */
+export const lessChargingWords = (x: LessCharging) => `Without the power its batteries draw to charge: ${signed(x.lessPct)} percent.`;
+export const lessChargingWhy = (f: Period, x: LessCharging, c: ChargingFile) =>
+  `EIA's demand for California counts the power the grid's batteries take when they charge. Taken off: ${whole(x.charging)} MW on average in ${x.year} and ${whole(x.baseCharging)} MW in ${f.base}, ` +
+  `the mean of the batteries' hours below zero in CAISO's own supply by fuel (${c.years[x.year].hours.toLocaleString("en-US")} of the year's ${c.years[x.year].hours_in_year.toLocaleString("en-US")} hours held; nothing is filled). ` +
+  `Demand less the charging went from ${whole(x.base - x.baseCharging)} MW to ${whole(x.demand - x.charging)} MW. The headline stays EIA's demand as it is published.`;
+
 /** The hour of a peak in the area's own time: "18 August 2025, 17:00". */
 export function localHour(ts: string, tz: string): string {
   const d = new Date(ts);
