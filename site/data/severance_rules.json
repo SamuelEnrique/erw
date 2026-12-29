@@ -5,6 +5,7 @@
     "2026-12-29.1 (chain 1010, session 49101), each from a document read on 29 December 2026 and named in its rule: Louisiana condensate takes the oil product's two rates by the well's completion, as the Department of Revenue's return has them (TAX-01).",
     "The same day, for the owner's ruling (TAX-06): Louisiana condensate takes the transport deduction oil takes, by the second sentence of La. R.S. 47:633(A)(4); it had none since 29 November 2026.",
     "The same day (TAX-10): Louisiana's gas rate, its horizontal well shares and its inactive and orphan well rates are held by period from July 2022 (\"periods\"), from the Department's rate page and the instructions of its two returns; the lease tool takes the row that covers the month.",
+    "The same day (TAX-11): the Texas certified prices of September, October and November 2026 are added from the Comptroller's two pages (gas 1.23, 1.24, 1.36 per Mcf, a 100 percent credit; oil 48.59, 50.29, 53.83 per barrel, no credit); the lists ended at August 2026.",
     "The same day (TAX-09): Texas oil and condensate hold the restimulation exemption the gas product held (tx_oil_restim, tx_cond_restim), by Sec. 202.062(c)."
   ],
   "sources": {
@@ -269,9 +270,24 @@
               ],
               "certified": {
                 "cite": "tx_cpa_lp_oil",
-                "as_of": "2026-08",
-                "note": "The Comptroller-certified average taxable price by report period, in 2005 dollars, as the Comptroller's page publishes it. Rows inside an HTML comment on the page (September to December 2026, copied from 2025) are not published and are not here.",
+                "as_of": "2026-11",
+                "note": "The Comptroller-certified average taxable price by report period, in 2005 dollars, as the Comptroller's page publishes it. Read again on 29 December 2026 (chain 1010, TAX-11), when the page published September, October and November 2026; until then the list ended at August 2026, read on 30 September. A row inside an HTML comment on the page (December 2026 on that day) is not published and is not here.",
                 "prices": [
+                  {
+                    "period": "2026-11",
+                    "price": 53.83,
+                    "eligibility": "Not Eligible for Credit"
+                  },
+                  {
+                    "period": "2026-10",
+                    "price": 50.29,
+                    "eligibility": "Not Eligible for Credit"
+                  },
+                  {
+                    "period": "2026-09",
+                    "price": 48.59,
+                    "eligibility": "Not Eligible for Credit"
+                  },
                   {
                     "period": "2026-08",
                     "price": 53.55,
@@ -491,9 +507,24 @@
               ],
               "certified": {
                 "cite": "tx_cpa_lp_gas",
-                "as_of": "2026-08",
-                "note": "The Comptroller-certified average taxable price by report period, in 2005 dollars, as the Comptroller's page publishes it. Rows inside an HTML comment on the page (September to December 2026, copied from 2025) are not published and are not here.",
+                "as_of": "2026-11",
+                "note": "The Comptroller-certified average taxable price by report period, in 2005 dollars, as the Comptroller's page publishes it. Read again on 29 December 2026 (chain 1010, TAX-11), when the page published September, October and November 2026; until then the list ended at August 2026, read on 30 September. A row inside an HTML comment on the page (December 2026 on that day) is not published and is not here.",
                 "prices": [
+                  {
+                    "period": "2026-11",
+                    "price": 1.36,
+                    "eligibility": "Eligible for 100 Percent Credit"
+                  },
+                  {
+                    "period": "2026-10",
+                    "price": 1.24,
+                    "eligibility": "Eligible for 100 Percent Credit"
+                  },
+                  {
+                    "period": "2026-09",
+                    "price": 1.23,
+                    "eligibility": "Eligible for 100 Percent Credit"
+                  },
                   {
                     "period": "2026-08",
                     "price": 1.36,

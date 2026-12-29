@@ -52,7 +52,7 @@ Built in session 40 for the severance tax engine v0 (`/severance`): Texas, Louis
 
 **The "date inconsistency."** Session 40 saw rows for September to December 2026 on the Comptroller's pages. In the page source those four rows sit inside an HTML comment (`<!-- ... -->`), so a browser never shows them. They are placeholders, copied row for row from September to December 2025.
 
-**The certified prices in the rules file.** The file keeps the published rows only, January 2025 to August 2026, for gas and oil. The latest, August 2026, is gas $1.36 per Mcf (100 percent credit) and oil $53.55 per barrel (no credit). The calculator picks the credit tier from the certified price of the report period the reader chooses.
+**The certified prices in the rules file.** The file keeps the published rows only, January 2025 to November 2026, for gas and oil. The latest, November 2026, is gas $1.36 per Mcf (100 percent credit) and oil $53.83 per barrel (no credit). Chain 1010 read the Comptroller's two pages again on 29 December 2026 and added September, October and November 2026 (gas $1.23, $1.24 and $1.36, each a 100 percent credit; oil $48.59, $50.29 and $53.83, each no credit); until then the lists ended at August 2026 (gas $1.36, oil $53.55), read on 30 September. The December 2026 rows stood only inside an HTML comment on the pages that day and are not here. A test reads the clock and fails once the latest period held is more than two calendar months before the month of the day (`tests/test_c1010_tax11.py`): the mend is to read the two pages and add the months they publish. The calculator picks the credit tier from the certified price of the report period the reader chooses.
 
 **Base rates, by market value:**
 
@@ -384,7 +384,7 @@ The page's fold "Decisions on this page" lists these 14, each with its default a
 | One Mcf is priced as 1.034 MMBtu | 1,034 Btu a cubic foot, 2024 | EIA, Heat Content of Natural Gas Consumed, U.S., Electric Power, 2024 (`site/data/forecast/gas.json`) | the price box |
 | Texas oil's floor of 4.6 cents a barrel; none for condensate | the greater of the two for oil | Tax Code Sec. 202.052(a); Sec. 201.055(b) | not a setting |
 | One reduced rate a well and month; the oil credit stacks | none ticked | the Comptroller's pages | the list of rules |
-| A low-producing credit follows the certified price (2005 dollars) | the latest period held, August 2026 | the Comptroller's certified prices; Secs. 201.059(b), 202.058(c) | the report period list, which the price box follows unless a price was typed |
+| A low-producing credit follows the certified price (2005 dollars) | the latest period held, November 2026 | the Comptroller's certified prices; Secs. 201.059(b), 202.058(c) | the report period list, which the price box follows unless a price was typed |
 | High-cost gas by cost ratio; the 50 percent cap not tracked | ratio 1.0, so 3.75 percent | Sec. 201.057(c) | the ratio box; `hcg_cost_ratio` |
 | Louisiana oil by completion date | before July 1, 2025: 12.5 percent | La. R.S. 47:633 | the completion list; `completion_date` |
 | Louisiana gas by volume at the year's rate | 15.14 cents per Mcf, fiscal 2027 | RIB No. 26-013, RIB No. 26-014 | not a setting |
@@ -403,7 +403,7 @@ The page's fold "Decisions on this page" lists these 14, each with its default a
 |---|---|---|---|---|
 | Texas oil, gas and condensate rates; the two fees; the enhanced recovery rate | 4.6, 7.5, 4.6 percent; USD 0.00625 and 0.000667; 2.3 percent | the same | Texas Comptroller, Crude Oil Production Tax and Natural Gas Production Tax pages, read 16 November 2026 | none |
 | Texas certified prices, January 2025 to August 2026 | 20 periods each for oil and gas | the same 20, to the cent | Texas Comptroller, low-producing oil leases and gas wells pages, read 16 November 2026 | none |
-| The latest certified period | August 2026 | September 2026: oil USD 48.59 (no credit), gas USD 1.23 (100 percent credit) | the same pages | the rules file was read on 30 September 2026; one period is newer (faults file, row 2) |
+| The latest certified period | August 2026 | September 2026: oil USD 48.59 (no credit), gas USD 1.23 (100 percent credit) | the same pages | the rules file was read on 30 September 2026; one period is newer (faults file, row 2). Mended on 29 December 2026 by chain 1010: the file holds to November 2026 |
 | Louisiana oil 12.5 percent before July 1, 2025, incapable 6.25, stripper 10 barrels and USD 20, the gas base of 7 cents, horizontal 24 and 18 months | as the rules file | the statute's words | La. R.S. 47:633, legis.la.gov, read 16 November 2026 | none |
 | Texas oil production tax, fiscal 2025 | USD 6,621,844,278 (4.6 percent of EIA's Texas production, August 2024 to July 2025, at EIA's Texas first purchase price) | USD 5,383,668,225 | Texas Comptroller, Historical All Funds (Excluding Trusts) Revenue, fiscal 2025; EIA, Texas Field Production of Crude Oil (released 30 October 2026) and Texas Crude Oil First Purchase Price (released 2 November 2026) | ours is 23 percent above. Not measured here: EIA's crude holds lease condensate (taxed under the gas tax), enhanced recovery pays 2.3 percent, exempt royalty pays nothing, collections are cash |
 | The same, fiscal 2026 | USD 7,175,971,817 | USD 5,876,551,070 | the same documents, fiscal 2026 | ours is 22 percent above, for the same reasons |

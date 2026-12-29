@@ -65,12 +65,16 @@ ok(r10.applied[0].effect.includes(`certified price $${short.price.toFixed(2)} fo
 const tip3 = tipOf(gas, "sev-period-tx_lp_gas");
 ok(tip3 && tip3.includes(`The latest month this page holds is ${cert.as_of}.`) && tip3.includes("The price box follows this list while it holds a price the page put there") && tip3.includes("A price you typed is never replaced") && tip3.includes("in 2026-10"), "row 3: the report period's tip names the latest month held, the month the page opened on, and that the box follows the period unless a price was typed");
 ok(/<select[^>]*aria-label="Report period, Low-producing gas well credit"/.test(gas) && words(gas).includes("Report period (the production month)"), "row 3: the list is named, and says the period is the production month");
-ok(words(gas).includes("$417.11") && words(gas).includes("a 100 percent credit (certified price $1.36 for 2026-08, 2005 dollars)"), "case 1: 1,860 Mcf at $2.99: tax $417.11, a 100 percent credit for 2026-08");
+// chain 1010, TAX-11 (29 December 2026): the rules file's certified lists run to November 2026 (they ended at August), so
+// the period in force with none chosen is 2026-11, whose certified gas price is also $1.36; this line held 2026-08
+ok(words(gas).includes("$417.11") && words(gas).includes("a 100 percent credit (certified price $1.36 for 2026-11, 2005 dollars)"), "case 1: 1,860 Mcf at $2.99: tax $417.11, a 100 percent credit for 2026-11");
 
 // chain 795, 29 November 2026 (entry 54): the box holds the report period's own mean while no price is typed; the figures are
 // the Lease tab's, and a typed price (the empty box too) is kept
 const boxed = (o) => { first = {}; at = 0; for (const [k, v] of Object.entries(o)) first[ORDER.indexOf(k)] = v; const html = renderToStaticMarkup(h(Calculator, { rules, prices, means: { oil: book.oil, gas: book.gas } })); first = null; return html; };
-const followed = boxed({ state: "TX", product: "gas", volume: 1860, option: "tx_lp_gas" });
+// chain 1010, TAX-11: August is chosen here by name; it was the latest period held, in force with none chosen, until the
+// lists ran to November 2026 (the same for the oil lease credit below)
+const followed = boxed({ state: "TX", product: "gas", volume: 1860, option: "tx_lp_gas", period: { tx_lp_gas: "2026-08" } });
 ok(words(followed).includes("$389.21") && followed.includes('data-price-from="period"') && words(followed).includes("The report period's price (an assumption, edit it): Henry Hub, the mean of 21 daily EIA spot prices in 2026-08"), "entry 54: the credit ticked, August 2026 in force: the box holds August's $2.79 and the tax is the Lease tab's $389.21");
 const july = boxed({ state: "TX", product: "gas", volume: 1860, option: "tx_lp_gas", period: { tx_lp_gas: "2026-07" } });
 ok(words(july).includes("$405.95") && july.includes('data-price-from="period"'), "entry 54: July 2026 chosen: the box follows to July's $2.91, tax $405.95");
@@ -80,21 +84,32 @@ const emptied = boxed({ state: "TX", product: "gas", volume: 1860, price: "", op
 ok(words(emptied).includes("Enter a volume and a price.") && emptied.includes('data-price-from="typed"'), "entry 54: a box the reader emptied is not filled");
 const unticked = boxed({ state: "TX", product: "gas", volume: 1860 });
 ok(words(unticked).includes("$417.11") && unticked.includes('data-price-from="start"'), "entry 54: with nothing ticked the box holds the price the page opened on");
-const oilBox = boxed({ state: "TX", product: "oil", volume: 1000, credit: "tx_lp_oil" });
+const oilBox = boxed({ state: "TX", product: "oil", volume: 1000, credit: "tx_lp_oil", period: { tx_lp_oil: "2026-08" } });
 ok(words(oilBox).includes("$3,859.40") && oilBox.includes('data-price-from="period"'), "entry 54: the oil lease credit, August 2026: $83.90, tax $3,859.40");
 
 const months = ["2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10"];
 const panhandle = lease(file(months.map((m) => ({ state: "TX", well_id: "GAS-60", month: m, gas_mcf: 60 * days(m), well_type: "gas" }))));
 const pw = words(panhandle);
-ok(pw.includes("no certified price for 2026-09 is held in the rules file (its latest is 2026-08): no credit computed") && pw.includes("no certified price for 2026-10 is held in the rules file (its latest is 2026-08)"), "row 2: a gas month past the rules file says what the file holds and its latest month");
+// chain 1010, TAX-11: September and October 2026 are certified now, so the months past the file are December 2026 and
+// January 2027, in a file of their own with a typed price (the page holds no mean for them); the line held 2026-09 and
+// 2026-10 with "its latest is 2026-08"
+const past = words(lease(file(["2026-12", "2027-01"].map((m) => ({ state: "TX", well_id: "GAS-60", month: m, gas_mcf: 60 * days(m), gas_price: 2.99, well_type: "gas" })))));
+ok(past.includes("no certified price for 2026-12 is held in the rules file (its latest is 2026-11): no credit computed") && past.includes("no certified price for 2027-01 is held in the rules file (its latest is 2026-11)")
+  && pw.includes("certified price for 2026-09: $1.23 (2005 dollars), a 100 percent credit") && pw.includes("certified price for 2026-10: $1.24 (2005 dollars), a 100 percent credit"), "row 2: a gas month past the rules file says what the file holds and its latest month; September and October 2026 are held");
 ok(!pw.includes("is published"), "row 2: no flag says a certified price is or is not published");
 ok((pw.match(/the file does not hold gas in each of the three months before, so this month is the one tested/g) ?? []).length === 3 && !pw.includes("the well did not produce"), "row 4: the file's first three months say the file is short, not that the well did not produce");
-ok(pw.includes("$389.21") && pw.includes("$1,629.18"), "case 1: August 2026 at its own mean, $2.79: base tax $389.21; four certified months save $1,629.18");
+// chain 1010, TAX-11: all six months are certified now: the four of before saved $1,629.18, and September ($398.25) and
+// October ($417.11) bring it to $2,444.54
+ok(pw.includes("$389.21") && pw.includes("$2,444.54") && !pw.includes("$1,629.18"), "case 1: August 2026 at its own mean, $2.79: base tax $389.21; six certified months save $2,444.54");
 
 // ---- case 2: a three-well oil lease at 8 bbl a well a day
 const oil = lease(file(["2026-08", "2026-09", "2026-10"].flatMap((m) => [1, 2, 3].map((k) => ({ state: "TX", well_id: `OIL-${k}`, month: m, oil_bbl: 8 * days(m), well_type: "oil" })))));
 const ow = words(oil);
-ok(ow.includes("certified price for 2026-08: $53.55 (2005 dollars), a 0 percent credit") && (ow.match(/no certified price for 2026-10 is held in the rules file \(its latest is 2026-08\)/g) ?? []).length === 3, "row 2: the oil lease's flags say the same of a month past the file");
+// chain 1010, TAX-11: October 2026 is certified now ($50.29, no credit); the month past the file is December 2026, in a
+// file of its own with a typed price. The line held three flags of 2026-10 with "its latest is 2026-08"
+const oilPast = words(lease(file([1, 2, 3].map((k) => ({ state: "TX", well_id: `OIL-${k}`, month: "2026-12", oil_bbl: 8 * days("2026-12"), oil_price: 83.9, well_type: "oil" })))));
+ok(ow.includes("certified price for 2026-08: $53.55 (2005 dollars), a 0 percent credit") && (ow.match(/certified price for 2026-10: \$50\.29 \(2005 dollars\), a 0 percent credit/g) ?? []).length === 3
+  && (oilPast.match(/no certified price for 2026-12 is held in the rules file \(its latest is 2026-11\)/g) ?? []).length === 3, "row 2: the oil lease's flags say the same of a month past the file");
 ok(ow.includes("$9,580.59") && ow.includes("the lease averages 8 bbl per well per day over 2026-08, 2026-09, 2026-10 (3 wells), under 15"), "case 2: three months' base tax $9,580.59; the lease is under 15 barrels a well a day");
 ok(/data-fees-held="1"/.test(oil) && ow.includes("$13.80") && !oil.includes("lease-fees-not-held"), "row 8: a Texas file keeps its fees figure, $13.80, and no tip");
 
