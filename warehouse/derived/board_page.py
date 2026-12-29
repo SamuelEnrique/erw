@@ -416,9 +416,64 @@ def spark_at(iso):
     return "spark spread before the carbon allowance, indicative" if iso in ALLOWANCE_GRIDS else "spark spread, indicative"
 
 
-def spark_formula(iso, auctions):
+# Chain 1010, item PRI-15: every spark spread is priced on Henry Hub, in Louisiana. For ERCOT the board also holds what
+# Texas's power plants paid for gas, by month (EIA, Form EIA-923: eia_power_plant_fuel_costs, TX), so the hover of
+# ERCOT's spark rows says what the rows would have read on it: the heat rate times (Henry Hub less the Texas cost), a
+# month at a time (the mean of the month's trading days less EIA's month), the months of a period averaged with equal
+# weight. The periods are the last three calendar years held whole and the newest twelve months held.
+TEXAS_GAS_KEY = ("eia:plant_fuel_cost:TX:NG", "cost_per_mmbtu")
+TEXAS_GAS_GRIDS = ("ercot",)
+
+
+def texas_gas_gap(henry, texas, heat_rate=HEAT_RATE):
+    """[{label, gap}]: what ERCOT's spark spread would have read more (or, below zero, less) on EIA's cost of gas to
+    Texas power plants, USD per MWh. henry: {trading day: USD/MMBtu}; texas: {the month's first day: USD/MMBtu}."""
+    by = {}
+    for day, v in henry.items():
+        by.setdefault((day.year, day.month), []).append(v)
+    months = sorted(k for k in by if dt.date(k[0], k[1], 1) in texas)
+    if not months:
+        return []
+    gap = {k: heat_rate * (sum(by[k]) / len(by[k]) - texas[dt.date(k[0], k[1], 1)]) for k in months}
+
+    def mean(ks):
+        return sum(gap[k] for k in ks) / len(ks)
+    out = []
+    whole = [y for y in sorted({k[0] for k in months}) if all((y, m) in gap for m in range(1, 13))]
+    for y in whole[-3:]:
+        out.append(dict(label=str(y), gap=mean([(y, m) for m in range(1, 13)])))
+    last = months[-1]
+    twelve = [((last[0] * 12 + last[1] - 1 - i) // 12, (last[0] * 12 + last[1] - 1 - i) % 12 + 1) for i in range(12)]
+    if all(k in gap for k in twelve) and not (whole and last == (whole[-1], 12)):
+        out.append(dict(label=f"the twelve months to {MONTH_NAMES[last[1] - 1]} {last[0]}", gap=mean(twelve)))
+    return out
+
+
+def texas_gas_words(periods):
+    """The sentence of texas_gas_gap's periods, or None with none: "about the same" under half a dollar, else the
+    dollars to a tenth; periods that read the same are named together."""
+    if not periods:
+        return None
+
+    def said(v):
+        return "about the same" if abs(v) < 0.5 else f"USD {abs(v):.1f}".replace(".0", "") + (" higher" if v > 0 else " lower")
+    parts = []
+    for p in periods:
+        if parts and parts[-1][0] == said(p["gap"]):
+            parts[-1][1].append(p["label"])
+        else:
+            parts.append([said(p["gap"]), [p["label"]]])
+    bits = [f"{how} in {' and '.join(labels)}" for how, labels in parts]
+    listed = bits[0] if len(bits) == 1 else ", ".join(bits[:-1]) + " and " + bits[-1]
+    return f"On EIA's cost of gas to Texas power plants the ERCOT rows would have read {listed}."
+
+
+def spark_formula(iso, auctions, texas=None):
     """The hover of a grid's spark spread rows. California's adds what the allowance comes to, from the newest auction held;
-    with no auction held it says only that the row does not take the allowance off."""
+    with no auction held it says only that the row does not take the allowance off. ERCOT's adds what its rows would have
+    read on the gas Texas plants bought (`texas`, texas_gas_words' sentence), when the two tables give it."""
+    if iso in TEXAS_GAS_GRIDS and texas:
+        return f"{FORMULAS['spark']}. {texas}"
     if iso not in ALLOWANCE_GRIDS:
         return FORMULAS["spark"]
     said = "Before the carbon allowance: a gas plant in California also buys an allowance for the CO2 it emits"
@@ -1227,6 +1282,8 @@ def build_fuel_spreads(b, fuels, log):
 def build_spreads(b, daily, fuels, us_coal):
     gas = fuels.get("eia:henry_hub", {})
     auctions = table_daily(AUCTION_TABLE)[0].get(AUCTION_KEY, {})   # chain 1010, PRI-02: California's allowance, for its rows' words
+    # chain 1010, PRI-15: what ERCOT's rows would have read on the gas Texas plants bought, for their hover
+    texas = texas_gas_words(texas_gas_gap(gas, table_daily("eia_power_plant_fuel_costs")[0].get(TEXAS_GAS_KEY, {})))
     held = ls.held_grids()   # session 1606 (test_session207 counts four since session 3008)
     for iso, (grid, tz) in ISO.items():
         if grid in held:
@@ -1238,7 +1295,7 @@ def build_spreads(b, daily, fuels, us_coal):
         d = daily.get((entity, "da"))
         da = col(d, "mean") if d is not None else {}
         si, di = spark_inputs(da, gas), dark_inputs(da, us_coal)   # session 1118: the newest value's inputs, for its hover
-        b.add("spark", f"{entity}|spark", f"{grid} {words}", "USD/MWh", "D", spark(da, gas), at=spark_at(iso), code=MAIN[iso], tags=dict(grid=grid), formula=spark_formula(iso, auctions), source="the hub's day-ahead row and Henry Hub",
+        b.add("spark", f"{entity}|spark", f"{grid} {words}", "USD/MWh", "D", spark(da, gas), at=spark_at(iso), code=MAIN[iso], tags=dict(grid=grid), formula=spark_formula(iso, auctions, texas), source="the hub's day-ahead row and Henry Hub",
               extra=dict(inputs=si) if si else None)
         b.add("spark", f"{entity}|heat", f"{grid} {words}", "MMBtu/MWh", "D", implied_heat_rate(da, gas), at="implied heat rate", code=MAIN[iso], tags=dict(grid=grid), formula=FORMULAS["heat"], source="the hub's day-ahead row and Henry Hub",
               extra=dict(basis=HEAT_BASIS, **({"inputs": {k: v for k, v in si.items() if k != "heat_rate"}} if si else {})))   # session 11411: HEAT_BASIS
@@ -1264,7 +1321,7 @@ def build_spreads(b, daily, fuels, us_coal):
         da = col(d, "mean")
         si = spark_inputs(da, gas)
         b.add("spark", f"{entity}|spark", f"{grid} {HUB_WORDS.get(node, node)}", "USD/MWh", "D", spark(da, gas), at=spark_at(iso), code=node,
-              tags=dict(grid=grid, scope="all"), formula=spark_formula(iso, auctions), source="the hub's day-ahead row and Henry Hub",
+              tags=dict(grid=grid, scope="all"), formula=spark_formula(iso, auctions, texas), source="the hub's day-ahead row and Henry Hub",
               extra=dict(dict(inputs=si) if si else {}, basis=heat_basis("spark", ref), **({"heat_ref": ref["natural_gas"]} if ref else {})))
     for grid, status, note in (("MISO", "paused", MISO_NOTE), ("PJM", "licensed", PJM_NOTE)):
         b.grey("spark", f"{grid}|spark", f"{grid} spark and dark spreads", status, note, tags=dict(grid=grid), unit="USD/MWh")

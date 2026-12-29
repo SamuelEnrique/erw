@@ -88,7 +88,8 @@ class TheWordsOfARow(unittest.TestCase):
         b = src("warehouse", "derived", "board_page.py")
         self.assertEqual(b.count('at="spark spread, indicative"'), 0)
         self.assertEqual(b.count("at=spark_at(iso)"), 2)
-        self.assertEqual(b.count("formula=spark_formula(iso, auctions)"), 2)
+        # chain 1010, PRI-15: the two calls also pass what ERCOT's rows would have read on Texas's gas (`texas`)
+        self.assertEqual(b.count("formula=spark_formula(iso, auctions, texas)"), 2)
 
 
 class TheDecisionAndTheNote(unittest.TestCase):

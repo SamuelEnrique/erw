@@ -380,6 +380,17 @@ export function rowsCsv(file: BoardFile): string {
   return `${header.join("\n")}\n${csv(ROWS_HEAD, rows)}`;
 }
 
+// Chain 1010, item TAX-16: the cracks of the oil spreads group are gross. A refiner also pays for renewable fuel
+// credits (RINs under the Renewable Fuel Standard) on gasoline and diesel, and none on jet fuel. The group says so in
+// its head (CRACKS_GROSS_HEAD, in view with the group closed) and above its rows (CRACKS_GROSS). What the credits cost a
+// barrel is not typed here: the ERW holds EPA's weekly credit prices and not the year's percentage standards, so the
+// figure is a place that stays empty until a person gives it with its source and link (docs/methods/price_board.md).
+export const CRACKS_GROUP = "oilspreads";
+export const CRACKS_GROSS = "These cracks are gross. A refiner also pays for renewable fuel credits on gasoline and diesel, and none on jet fuel.";
+export const CRACKS_GROSS_HEAD = "gross, before renewable fuel credits";
+export type CreditCost = { day: string; usdPerBarrel: number; who: string; url: string };
+export const CRACKS_CREDIT_COST: CreditCost | null = null;
+
 /** Session 1616 (chain 165): the least rows with values a group holds when the board is whole, for the groups it has; a
  *  group not in the file (a file built before the group) is not judged. The counts are about two thirds of the rows with
  *  values after the day's hold on the file of 5 November 2026 (power 22, peak 18, spark 9, da_rt 11, battery 22, as 27,

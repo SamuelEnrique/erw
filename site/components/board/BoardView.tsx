@@ -19,6 +19,8 @@ import {
   FREQ_WORDS, MOVES, PLACEHOLDER, THRESHOLDS, windowWords, benchOf, benchQuery, closeAge, dateWords, extremeWords, fmt, gridExtremes, gridExtremesWords, headDate, weekStale, heldLines, heldNote, inputsWords, leadRow, nameTitle, noMove, pct, rangeExtremes, rowsOf, shortDate, shownMove, signed, sparkOf, topRows,
   type Bench, type BoardFile, type Group, type MoveKey, type Row, type WeekRow,
 } from "@/lib/board";
+// chain 1010, TAX-16: the oil spreads group says its cracks are gross, in its head and above its rows
+import { CRACKS_CREDIT_COST, CRACKS_GROSS, CRACKS_GROSS_HEAD, CRACKS_GROUP } from "@/lib/board";
 
 const METHOD = "/data/methods/price_board";
 /** Session 10402 (chain 720): the columns a lean group's table does not have (the 7-day, 30-day and 12-month means, the
@@ -251,7 +253,10 @@ function GroupTable({ file, group, chosen, pick, open, onOpen, unfolded, fold }:
       <GroupFold title={group.title} open={unfolded} onToggle={fold} meta={<>
         <span data-count={group.id}>{rows.length} {rows.length === 1 ? "row" : "rows"}</span>
         {lead ? <span className="ml-4" data-lead={group.id}>{lead.label}{lead.at ? `, ${lead.at}` : ""}: <span className="font-mono text-ink" data-n={`fold|${group.id}|last`}>{fmt(lead.last!.v, lead.unit)}</span> {lead.unit}, {shortDate(lead.last!.t, lead.freq)}{leadAge?.stale ? <span className="ml-1 border border-accent px-0.5 text-xs text-accent" title={leadAge.words} data-lead-stale={group.id}>stale</span> : null}</span> : null}
+        {group.id === CRACKS_GROUP ? <span className="ml-4" data-gross-head="1">{CRACKS_GROSS_HEAD}</span> : null}
       </>}>
+      {group.id === CRACKS_GROUP ? <p className="mb-2 max-w-3xl text-sm" data-gross="1">{CRACKS_GROSS}{CRACKS_CREDIT_COST
+        ? <> At <a href={CRACKS_CREDIT_COST.url} className="text-ink underline">{CRACKS_CREDIT_COST.who}</a>&apos;s prices of {dateWords(CRACKS_CREDIT_COST.day)} that was about USD {CRACKS_CREDIT_COST.usdPerBarrel} a barrel.</> : null}</p> : null}
       {group.filters.length ? <div className="mb-2 flex flex-wrap items-baseline gap-x-4 gap-y-1">
         {group.filters.map((f) => (
           <span key={f.key} className="flex flex-wrap items-center gap-1 text-xs" role="group" aria-label={f.label}>
