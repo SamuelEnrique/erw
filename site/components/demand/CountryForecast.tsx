@@ -10,6 +10,9 @@ import { TimeChart } from "@/components/TimeChart";
 import { ChartFrame, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import { readRegionFile } from "@/lib/countryfiles";
 import type { Place } from "@/lib/countrydemand";
+// chain 1010 (FOR-06): the eight authorities whose filed forecast EIA says not to set beside their demand, and
+// California, where EIA's demand counts the charging of batteries that CAISO's forecast leaves out
+import { CALIFORNIA_CHARGING_WORDS, EIA_NOT_COMPARED, EIA_NOT_COMPARED_WORDS } from "@/lib/predict";
 
 type Stats = { hours: number; mape_pct: number | null; wape_pct: number | null; bias_pct: number | null; mae_mw: number | null; bias_mw: number | null };
 type DayRow = { day: string; temp_f?: number; mape_pct: number; bias_mw: number; peak_forecast_mw: number; peak_demand_mw: number; peak_miss_pct: number };
@@ -39,13 +42,18 @@ const N = ({ k, why, children }: { k: string; why: string; children: string | nu
 const path = (p: Place) => (p.level === "region" ? `forecast/${p.code.toLowerCase()}.json` : `forecast/ba/${p.code.toLowerCase()}.json`);
 /** The operator grid whose wind and solar forecasts belong to a place: California and CAISO, Texas and ERCOT. */
 const renewOf = (p: Place, r: RenewFile | null) => r?.grids.find((g) => (p.level === "region" ? g.region === p.code : g.code === p.code)) ?? null;
+/** Chain 1010 (FOR-06): one of EIA's eight. Its file is not read: no figure, chart or table of it is drawn. */
+const notCompared = (p: Place) => p.level === "ba" && EIA_NOT_COMPARED.includes(p.code);
+/** California's grid operator, or the California region, of which it is nearly all. */
+const california = (p: Place) => (p.level === "ba" ? p.code === "CISO" : p.code === "CAL");
 
 export function CountryForecast({ slots, two }: { slots: ForecastSlot[]; two: string }) {
-  const files = slots.map((s) => ({ s, f: readRegionFile<ForecastFile>(path(s.place)) }));
+  const files = slots.map((s) => ({ s, f: notCompared(s.place) ? null : readRegionFile<ForecastFile>(path(s.place)) }));
   const renew = readRegionFile<RenewFile>("renewables_forecast.json");
   const k = (s: ForecastSlot, x: string) => `cdf|${s.mark}|${x}`;
   const notOn = (s: ForecastSlot) => `The forecast file of ${s.name} (site/data/regions/${path(s.place)}) is not on the site: either the place files no day-ahead forecast with EIA, or the data machine has not written it. No figure is drawn.`;
   const summary = files.map(({ s, f }) => {
+    if (notCompared(s.place)) return { key: s.mark, cells: [s.name], wide: <span data-cdf-not-compared={s.mark}>{EIA_NOT_COMPARED_WORDS}</span> };
     if (!f) return { key: s.mark, cells: [s.name], wide: <span className="cursor-help text-muted" title={notOn(s)} data-cdf-none={s.mark}>not held</span> };
     const o = f.overall;
     const span = `${f.first_hour.slice(0, 10)} to ${f.last_hour.slice(0, 10)}`;
@@ -68,6 +76,9 @@ export function CountryForecast({ slots, two }: { slots: ForecastSlot[]; two: st
       note={<><Hint words="What is compared" why="Every balancing authority files with EIA, for each hour, its forecast of demand made the day before (Form EIA-930). Here that forecast is set beside the demand that came for the same hour; a region's forecast is the sum of its authorities' forecasts for an hour every one of them holds. A miss is the forecast less the demand. No forecast of the ERW's own." />.{" "}
         <Hint words="Wind and solar" why="For California and Texas, the grid operator's own day-ahead forecasts of wind and solar output beside the output (CAISO's OASIS report SLD_REN_FCST; ERCOT's NP4-732-CD and NP4-745-CD). The other grids' forecasts are not drawn: each reason is in the file and on the row's hover." /></>}>
       <div data-cdf="1">
+        {files.filter(({ s, f }) => !!f && california(s.place)).map(({ s }) => (
+          <p key={s.mark} className="mb-2 max-w-3xl text-sm" data-cdf-california={s.mark}>{CALIFORNIA_CHARGING_WORDS}</p>
+        ))}
         <ToolTable minWidth={900} caption="The day-ahead demand forecast against the demand that came, every hour held"
           head={["Place", "Hours", "Span", "Mean miss, % of demand", "Absolute misses over demand, %", "Bias, %", "Mean absolute miss, MW", "Bias, MW"]}
           rows={summary} />

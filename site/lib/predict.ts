@@ -176,6 +176,11 @@ export const EIA_NOT_COMPARED: readonly string[] = ["AVA", "FPC", "GVL", "LGEE",
 /** California's two places. EIA's demand for California counts the power the grid's batteries take to charge, and
  *  CAISO's forecast does not, so the gap between the two is charging, not forecast error. */
 export const CALIFORNIA_PLACES: readonly string[] = ["ba-ciso", "region-cal"];
+/** Chain 1010 (FOR-06): what the pages that set the filed forecast beside EIA's demand say of the eight (the country
+ *  view of /demand, in place of their figures) and of California (the same view above its table, and /conditions under
+ *  the demand chart). */
+export const EIA_NOT_COMPARED_WORDS = "Not compared. EIA says setting this authority's forecast beside its demand is not very meaningful: much of the demand it serves lies outside its lines, or others serve demand inside them.";
+export const CALIFORNIA_CHARGING_WORDS = "EIA's demand for California counts the power the grid's batteries take to charge and CAISO's forecast does not, so the midday gap is charging, not forecast error.";
 export type NotCompared = "california" | "eia" | "flagged";
 /** Why the operator's forecast is not set beside the ERW's for a place, or null when it is. The operator is the rival
  *  only if the place is not California, the authority is not one of EIA's eight, and the ERW's own check of the filing
