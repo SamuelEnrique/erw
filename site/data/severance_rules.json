@@ -2,7 +2,8 @@
   "version": "2026-12-29.1",
   "note": "ERW, session 40: severance tax rules for /severance (Texas, Louisiana, New Mexico). Every rate, exemption, threshold and effective date cites a page whose text states it, read as text on 2026-09-30 (sessions 40 and 41); 'quote' is the passage that states it. Figures no page stated are not here: see docs/methods/severance.md, 'Left out'. An estimate for education and planning, not tax advice.",
   "changes": [
-    "2026-12-29.1 (chain 1010, session 49101), each from a document read on 29 December 2026 and named in its rule: Louisiana condensate takes the oil product's two rates by the well's completion, as the Department of Revenue's return has them (TAX-01)."
+    "2026-12-29.1 (chain 1010, session 49101), each from a document read on 29 December 2026 and named in its rule: Louisiana condensate takes the oil product's two rates by the well's completion, as the Department of Revenue's return has them (TAX-01).",
+    "The same day (TAX-09): Texas oil and condensate hold the restimulation exemption the gas product held (tx_oil_restim, tx_cond_restim), by Sec. 202.062(c)."
   ],
   "sources": {
     "tx_cpa_oil": {
@@ -182,6 +183,24 @@
                 "section": "Sec. 202.056(b)",
                 "quote": "Hydrocarbons produced from a well qualify for a five-year severance tax exemption if the commission designates the well as a two-year inactive well."
               }
+            },
+            {
+              "id": "tx_oil_restim",
+              "group": "rate",
+              "name": "Oil from certain restimulation wells",
+              "kind": "rate",
+              "rate": 0,
+              "who": "Oil from a restimulation well certified by the Railroad Commission",
+              "what": "0.0 percent of market value",
+              "how_long": "Until the earlier of the last day of the 36th consecutive month after the well first produces following the restimulation treatment, or the date the exempted taxes (chapters 201 and 202) reach the lesser of the restimulation costs or $750,000",
+              "cite": "tx_code_202",
+              "quote": "the cumulative amount of taxes exempted under Chapter 201 and this chapter and any credit under Subsection (l) equals the lesser of: (A) the restimulation costs described by Subsection (j); or (B) $750,000.",
+              "code": {
+                "cite": "tx_code_202",
+                "section": "Sec. 202.062(c)",
+                "quote": "until the earlier of: (1) the last day of the 36th consecutive month following the month in which the well first produces hydrocarbons after a restimulation treatment is completed; or (2) the date on which the cumulative amount of taxes exempted under Chapter 201 and this chapter and any credit under Subsection (l) equals the lesser of: (A) the restimulation costs described by Subsection (j); or (B) $750,000."
+              },
+              "note": "Copied on 29 December 2026 (chain 1010, TAX-09) from the gas option tx_restim, which cites the same section: it is in the oil chapter and exempts the well's hydrocarbons under chapters 201 and 202. The section's words are those read in session 41; no page was read again for it."
             },
             {
               "id": "tx_lp_oil",
@@ -655,7 +674,26 @@
             }
           ],
           "fees": [],
-          "options": []
+          "options": [
+            {
+              "id": "tx_cond_restim",
+              "group": "rate",
+              "name": "Condensate from certain restimulation wells",
+              "kind": "rate",
+              "rate": 0,
+              "who": "Condensate from a restimulation well certified by the Railroad Commission",
+              "what": "0.0 percent of market value",
+              "how_long": "Until the earlier of the last day of the 36th consecutive month after the well first produces following the restimulation treatment, or the date the exempted taxes (chapters 201 and 202) reach the lesser of the restimulation costs or $750,000",
+              "cite": "tx_code_202",
+              "quote": "the cumulative amount of taxes exempted under Chapter 201 and this chapter and any credit under Subsection (l) equals the lesser of: (A) the restimulation costs described by Subsection (j); or (B) $750,000.",
+              "code": {
+                "cite": "tx_code_202",
+                "section": "Sec. 202.062(c)",
+                "quote": "until the earlier of: (1) the last day of the 36th consecutive month following the month in which the well first produces hydrocarbons after a restimulation treatment is completed; or (2) the date on which the cumulative amount of taxes exempted under Chapter 201 and this chapter and any credit under Subsection (l) equals the lesser of: (A) the restimulation costs described by Subsection (j); or (B) $750,000."
+              },
+              "note": "Copied on 29 December 2026 (chain 1010, TAX-09) from the gas option tx_restim, which cites the same section: condensate is taxed under chapter 201, whose exempted taxes the section counts with chapter 202's. The section's words are those read in session 41; no page was read again for it."
+            }
+          ]
         }
       }
     },

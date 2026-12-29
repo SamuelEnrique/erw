@@ -72,6 +72,7 @@ Built in session 40 for the severance tax engine v0 (`/severance`): Texas, Louis
 - **Enhanced Oil Recovery (Exempt Type 05):** 2.3 percent.
 - **EOR using anthropogenic CO2 (Type 14):** "up to an additional 50 percent reduction in the tax rate". The calculator applies the reduction chosen to the 2.3 percent.
 - **Two-Year Inactive Well:** 0.0 percent.
+- **Restimulation wells (`tx_oil_restim`, and `tx_cond_restim` for condensate; chain 1010, 29 December 2026):** 0.0 percent, with the limits the gas rule has: until the earlier of the last day of the 36th consecutive month after the well first produces following the treatment, or the date the exempted taxes reach the lesser of the restimulation costs or $750,000. The file held this exemption for gas alone, cited to Sec. 202.062(c), which stands in the oil chapter, speaks of the well's hydrocarbons and counts the taxes exempted "under Chapter 201 and this chapter". The two options cite that section in the words session 41 read; no page was read again for them, and the calculator does not track the 36 months or the USD 750,000.
 - **Low-producing lease credit (Type 11):**
   - It qualifies below 15 barrels per well per day over 90 days, or below 5 percent recoverable oil per barrel of produced water.
   - The credit is 25, 50 or 100 percent, set by the Comptroller-certified average oil price: over $30 none; over $25 to $30, 25 percent; over $22 to $25, 50 percent; $22 or less, 100 percent.
