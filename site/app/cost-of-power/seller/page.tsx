@@ -23,6 +23,7 @@ import { CoverHeadline, SellerDecisions, SellerScenarios, SellerSensitivity } fr
 import { BATTERY_GRIDS, CAPTURE, HUBS, HYBRID, STANDARD, ZONES, modelOf, type CapRow } from "./model";
 import { Missing, longMonth } from "./nums";
 import { aboutTen, fleetCheck } from "@/lib/seller/fleetcheck";  // chain 1010, item GEN-01
+import { WAHA, WAHA_PLACES, gasLower } from "@/lib/seller/waha";  // chain 1010, item GEN-04
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { GENERATOR_DECISIONS } from "@/lib/decisions";
 import { internalRequest } from "@/lib/internalview";  // chain 800, session 14100: the internal view alone (GeneratorElection.tsx)
@@ -202,6 +203,8 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
     atHub ? <>{text}</> : <Num check={`ms|${key}|${span}|${stat}`} raw={stat === "energy" || stat === "rate" ? Math.round(v) : v}>{text}</Num>;
   // chain 1010, item GEN-01: the fleet's energy per MW against EIA's plant reports (ERCOT solar; lib/seller/fleetcheck.ts); M.ms1 is per MW
   const fleetGap = fuel ? fleetCheck(iso, x.asset, M.ms1, 1, s.twelve ? { from: s.twelve.from, to: s.twelve.to } : null) : null;
+  // chain 1010, item GEN-04: the peaker where gas is bought at Waha, with gas a stated gap below Henry Hub (lib/seller/waha.ts)
+  const waha = peaker && atHub && (WAHA_PLACES[iso] ?? []).includes(hub.id) ? gasLower(M.priced.isos[iso], x.hr, x.vom) : null;
   // session 264: a typed value outside its bounds is held at the bound, and the panel says so in one line
   const clamped = M.clampedWords;
   // session 264: the downloads, where the grid's prices may be redistributed (lib/license.ts; no verdict changed here)
@@ -342,6 +345,20 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
                 {" "}<Link href={`${ALGORITHM}#cannot-see`}>What else the model cannot see</Link>.
                 {fuel ? <> <span data-free-energy="1">Hours when power here was free or cost less than nothing: <Link href={freeEnergyHref(iso, hub.id)}>where free energy is, for {hubAt(hub.id)}</Link>.</span></> : null}
               </p>
+              {/* chain 1010, item GEN-04: a peaker at the West hub or the West load zone buys its gas at Waha, and the page
+                  prices it at Henry Hub. What the page's own rule gives for the year with gas a stated gap lower
+                  (lib/seller/waha.ts; both figures worked out here, at the reader's heat rate and variable O&M). No Waha
+                  average is printed until a publisher's page for it is held */}
+              {waha ? (
+                <p className="mt-2 max-w-3xl text-sm" data-waha={hub.id} data-waha-lower={waha.lower.toFixed(2)} data-waha-as-is={waha.asIs.toFixed(2)}>
+                  A gas plant in West Texas buys at Waha, not at Henry Hub.{" "}
+                  {waha.sourced && WAHA.average !== null && WAHA.url
+                    ? <>Waha averaged USD {two(WAHA.average)} per MMBtu in {waha.year} against {two(waha.henry)} (<a className="underline" href={WAHA.url}>{WAHA.source}</a>). At that gap this rule gives</>
+                    : <>This page holds no Waha price, so it prices the plant&apos;s gas at Henry Hub, which averaged USD {two(waha.henry)} per MMBtu in {waha.year}. With gas USD {two(waha.gap)} cheaper in every hour, this rule gives</>}
+                  {" "}USD {whole(waha.lower)} per kW for {waha.year}, not {whole(waha.asIs)}.{" "}
+                  <Link href={`${ALGORITHM}#waha`}>How this was measured</Link>.
+                </p>
+              ) : null}
 
               {/* session 235: the capture price, one chart and one table (model.ts, capView; the download's own functions) */}
               {held.length || capView.chart.length ? (

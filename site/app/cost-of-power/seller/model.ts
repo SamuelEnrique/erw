@@ -466,7 +466,7 @@ export async function modelOf(q: Record<string, string | undefined>) {
 
   return {
     clampedWords,
-    q, snap, open, iso, asked, costsOf, A, x, scenarioParams, g, a, cg, hub, mainHub, he, atHub, at, key, k, D, sizeLabel, fuel, peaker, money, bmw, dur, strat,
+    q, snap, priced, open, iso, asked, costsOf, A, x, scenarioParams, g, a, cg, hub, mainHub, he, atHub, at, key, k, D, sizeLabel, fuel, peaker, money, bmw, dur, strat,
     ms, sm, st, held, monthRows, annual, ms1, ms1Main, s, ys, line, belowZero, cap, mk, other, why, mine, yearRows, capCut, capHubs, capHub, capSpan, capWords, capView, plant, hybrid, bg, batt, battWhy, plantTotal, both, COMBINED,
     hf, pair, pairSpan, fromPlant, plantName, DA_PLANT, DA_BATTERY, DA_PAIR, DA_ADDED, above, KEPT, grids, defaults, threeWhy, everyWhy, twelveWhy, facts,
     pyWs, pyShown, pyRead: pyRead?.ok ?? false, pyOffered: !!pyConfig, win,
