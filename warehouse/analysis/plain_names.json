@@ -248,7 +248,7 @@
    "table": "storage_daily_cycle",
    "entity": "eia930:US48",
    "variable": "mwh_discharged",
-   "name": "Lower 48 battery discharge, daily mean of the week",
+   "name": "Battery discharge without California, New York and PJM, daily mean of the week",
    "unit": "MWh a day",
    "from": "warehouse/analysis/watch.py (WATCH, label)",
    "status": "label"
