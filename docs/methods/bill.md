@@ -67,7 +67,7 @@ figures and the tariffs as posted on 16 November 2026, a decisions fold on the p
 |---|---|
 | PG&E (`CA`) | kWh (600); share of use from 4 to 9 p.m. (20 percent); season (winter); baseline territory (T, San Francisco); income tier (3); the climate credit box (off) |
 | SCE (`SCE`) | kWh (600); share from 4 to 9 p.m. (20 percent); share in super off-peak hours (33.33 percent); season (winter); baseline region (9); the climate credit box (off) |
-| SDG&E (`SDGE`) | kWh (600); share from 4 to 9 p.m. (20 percent); share in super off-peak hours (34.52 percent); season (winter); the reader's baseline allowance (0 kWh) |
+| SDG&E (`SDGE`) | kWh (600); share from 4 to 9 p.m. (20 percent); share in super off-peak hours (46.43 percent); season (winter); the climate zone of the baseline allowance (coastal); the reader's own allowance (empty: the zone's) |
 | Oncor (`TX`), CenterPoint (`TXC`) | kWh (600); the plan's energy charge (USD 0.0907 and 0.0853 per kWh) |
 
 The days (30) and SCE's share of weekdays (5 of 7) are not fields. The two shares of a time-of-use bill hold at most 100
@@ -91,7 +91,8 @@ summer has none, so the share moves nothing until the season is winter.
   share, the rest off-peak. A per-period component is the sum over periods of kWh x share x the period's rate (SCE's
   delivery and generation lines; SDG&E's one total line); SCE's Fixed Recovery Charge is kWh x its rate. The baseline
   credit: SCE's region's daily quantity (Preliminary Statement Part H) for the season times the days, no more than the
-  use; SDG&E's 130 percent of the reader's allowance, no more than the use; times the credit rate. Then the Base
+  use; SDG&E's 130 percent of the allowance, no more than the use (the allowance is the climate zone's daily quantity
+  times the days, Schedule DR, Special Condition 3, or the reader's own when entered); times the credit rate. Then the Base
   Services Charge, days x the rate a day, and SCE's climate credit when chosen.
 - **Oncor and CenterPoint.** kWh x the plan's energy charge; each fixed monthly charge; kWh x each per-kWh charge and
   rider.
@@ -108,7 +109,7 @@ summer has none, so the share moves nothing until the season is winter.
 ### The choices that move a figure
 
 The fold's 14 lines, by their keys in `Decisions.tsx`: `kwh` (600 kWh), `peak-share` (20 percent), `super-share` (SCE
-33.33, SDG&E 34.52 percent), `weekdays` (5 of 7), `season` (winter), `baseline` (PG&E T, SCE 9, SDG&E 0 kWh),
+33.33, SDG&E 46.43 percent), `weekdays` (5 of 7), `season` (winter), `baseline` (PG&E T, SCE 9, SDG&E coastal),
 `income-tier` (3), `days` (30), `climate-credit` (off), `texas-energy` (USD 0.0907 and 0.0853 per kWh), `wholesale-zone`
 (NP15; SP15; ERCOT's hub average), `wholesale-month` (the latest complete month), `wholesale-energy` (metered kWh times
 the price, no losses) and `left-out` (taxes, local fees, SCE's Modified Cost Allocation Mechanism charge, SCE's Regions
@@ -128,7 +129,7 @@ session). No figure of the page was adjusted.
 |---|---|---|---|---|
 | PG&E default bill, all in | 38.27 cents/kWh (229.63 USD, 600 kWh, winter) | 39.62: EIA, Electric Sales, Revenue, and Average Price 2024, Table 6, PG&E bundled residential (released October 2025) | -1.35 | Ours is one winter month on today's rates; EIA's is 2024's revenue over sales, all seasons, CARE households included |
 | SCE default bill, all in | 37.46 | 32.43: the same table, SCE | +5.03 | The same: one winter month on the rates of June 2026 against 2024 revenue over sales; its average home used 506 kWh, not 600 |
-| SDG&E default bill, all in | 55.48 | 43.63: the same table, SDG&E | +11.85 | Mostly the baseline credit: the default allowance is 0 (SDG&E's allowances were not read), so the default bill carries no credit; a 240 kWh credit alone is USD 25.68 (4.28 cents at 600 kWh) |
+| SDG&E default bill, all in | 47.97 (55.48 until 29 December 2026) | 43.63: the same table, SDG&E | +4.34 (was +11.85) | Until 29 December 2026 the default allowance was 0 kWh, so the default bill carried no baseline credit; it now carries the coastal zone's (see "San Diego's allowance and hours" below). What is left: 600 kWh against the utility's average month of 365, and rates of August 2026 against a 2024 average |
 | California default bills, all in | 37.46 to 55.48 | 29.75: EIA, Electric Power Monthly, Table 5.6.A, California residential, August 2026 (released October 23, 2026) | +7.71 to +25.73 | EIA's state average includes the municipal utilities (Los Angeles, Sacramento) and the CARE and FERA households |
 | PG&E bill at EIA's 2024 California average month, 503 kWh | 193.39 USD | 160.86: EIA, ESRAP 2024, Table 5A, California average monthly residential bill | +32.53 | The same reasons; at PG&E's own 2024 price (39.62 cents) 503 kWh is USD 199.29 |
 | Oncor and CenterPoint default bills, all in | 15.88 cents/kWh | 15.91: EIA EPM Table 5.6.A, Texas residential, August 2026 | -0.03 | By construction: the default energy charges are set so the 600 kWh bill equals EIA's July 2026 Texas average (158.8 USD/MWh); August's is 159.1 |
@@ -147,17 +148,56 @@ rows of `cost_of_power_monthly` the page reads, from the live set with the anon 
 reads another copy of the table) and recomputes every figure the page prints: the page as it opens (the five cards,
 the calculator on PG&E, the option lists) and the calculator for 19 cases (`cases.json`: the five defaults, EIA's 2024
 average month in California and Texas, and cases that move each field). The page's figures are read off the page drawn
-to HTML (`site/scripts/bill-figures.mjs`, into `page_figures.json` and `.csv`). **669 of 669** figures inside half the
+to HTML (`site/scripts/bill-figures.mjs`, into `page_figures.json` and `.csv`). Since 29 December 2026 (chain 1010) the
+cases are 20, with SDG&E's inland zone, and 683 of 683 figures are inside. On 16 November 2026: **669 of 669** figures inside half the
 page's last shown digit, the numbers inside each line's words included, and the PG&E lines equal Sheet 2's totals in
 every PG&E case. On the page as origin/main drew it the same morning, 652 of 669: the 15 card figures printed "license
 needed" and two lines printed floating-point kWh (`replicate_on_origin_main.txt`). `replicate.do` rebuilds the five
-default bills (229.63, 224.76, 332.91, 95.27, 95.28 USD) and their shares (11.72, 10.28, 6.94, 24.88, 24.88 percent).
+default bills (229.63, 224.76, 287.84, 95.27, 95.28 USD) and their shares (11.72, 10.28, 8.03, 24.88, 24.88 percent);
+SDG&E's were 332.91 USD and 6.94 percent until 29 December 2026.
+
+### San Diego's allowance and hours (chain 1010, 29 December 2026)
+
+Two things on the SDG&E bill were not the tariff's as it stands, and both made the bill too high.
+
+- **The baseline allowance.** The bill opened with an allowance of 0 kWh, so with no baseline credit. It now opens with
+  SDG&E's basic allowance for the coastal zone, and the calculator offers the four zones: coastal 9.0 kWh a day in
+  summer and 9.2 in winter, inland 10.4 and 9.6, mountain 13.6 and 12.9, desert 15.9 and 10.9 (Schedule DR, Special
+  Condition 3, "Baseline Allowance For Climatic Zones", summer June 1 to October 31 and winter November 1 to May 31, on
+  the sheet SDG&E posts, dated effective Dec 1, 2017:
+  <https://www.sdge.com/sites/default/files/elec_elec-scheds_dr.pdf>). The allowance is the daily quantity times the
+  bill's days; the credit is on use up to 130 percent of it. A reader's own allowance, entered, is used instead. The
+  all-electric allowances on the same sheet are not offered.
+- **The super off-peak hours.** The share of use in those hours was 58 of the week's 168 hours (midnight to 6 a.m. on
+  weekdays, midnight to 2 p.m. on weekends), the hours of the TOU-DR1 sheet as posted, dated 2018, which gives the
+  weekday hours of 10 a.m. to 2 p.m. for March and April only. SDG&E's page on the extended hours says: "Weekdays: 12
+  a.m. to 6 a.m. 10 a.m. to 2 p.m. Weekends: 12 a.m. to 2 p.m.", the midday hours "previously only available in March
+  and April" (<https://www.sdge.com/super-off-peak-residential>); its pricing plans page gives the same hours for
+  TOU-DR1. The change took effect on 1 April 2026: "Pursuant to D.25-09-006, the change to SDG&E's super off-peak
+  hours will be implemented on April 1, 2026" (SDG&E's response of 27 February 2026 to the California commission's
+  energy division, 2026 SB 695 report). The share is now 78 of 168 hours, 0.4643: an assumption as before, use spread
+  evenly over the hours.
+
+The default bill: 600 x (0.2 x 0.61471 + 0.4643 x 0.43719 + 0.3357 x 0.53060) - 358.8 x 0.10702 + 30 x 0.79343 = USD
+287.84, where 358.8 kWh is 130 percent of 9.2 x 30. It was USD 332.91. The hours alone bring it to 326.23; the credit
+is the rest. Not changed: the rates, which are SDG&E's total rates effective August 1, 2026. SDG&E's pricing plans
+page showed prices "effective November 1, 2026" on the day of the read; the rules file has not been re-read against
+a later total rates table.
+
+The read, on 29 December 2026: `www.sdge.com`'s robots file first (it closes its administrative and search paths, not
+the tariff files or these pages), then the two tariff files, the total rates table, the two pages, and its terms of
+use: eight requests and one redirect. The terms were read after the tariff files; they should have been read first.
+They allow the site's content "solely for your personal, internal, noncommercial use" and no republication without
+written permission, and say nothing of automated reading. What this page takes from SDG&E is what it has taken since
+session 52: the figures of tariffs filed with the state commission, each with a short passage and a link. Whether the
+quoted passages stay is put to the owner in the chain's report. Two requests to `www.cpuc.ca.gov`: its robots file
+(the answer was 404, so it sets no rule) and the one document.
 
 ### What the tool does not hold
 
 No tax, franchise fee or local charge; no community choice aggregator's generation rate (every California bill is
 bundled); no tiered (non-time-of-use) California rate; no all-electric baseline; SCE's Regions 15 and 16; SDG&E's
-baseline allowances by climate zone, its climate credit and its season dates; any Texas retail plan's price (the energy
+climate credit and its total rates after August 1, 2026 (its baseline allowances by climate zone are held since 29 December 2026); any Texas retail plan's price (the energy
 charge is the reader's to type); ERCOT's load-zone prices (the wholesale reference is the hub average); line losses in
 the wholesale share; a demand charge (none of the five tariffs has one for a home); any bill after the rates read
 (PG&E and Oncor 2026-09-30; SCE, SDG&E and CenterPoint 2026-10-01).

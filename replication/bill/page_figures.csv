@@ -11,10 +11,10 @@ page,card|SCE|wholesale_usd,SCE card: wholesale energy (USD),23.11,23.11,0.005,
 page,card|SCE|share_pct,SCE card: wholesale share (percent),10.28,10.28,0.005,
 page,card|SCE|price,SCE card: wholesale price (USD/MWh),38.52,38.52,0.005,
 page,card|SCE|month,SCE card: the price's month,2026-09,2026-09,,
-page,card|SDGE|total,SDGE card: total (USD),332.91,332.91,0.005,
+page,card|SDGE|total,SDGE card: total (USD),287.84,287.84,0.005,
 page,card|SDGE|kwh,SDGE card: kWh,600,600,0.5,
 page,card|SDGE|wholesale_usd,SDGE card: wholesale energy (USD),23.11,23.11,0.005,
-page,card|SDGE|share_pct,SDGE card: wholesale share (percent),6.94,6.94,0.005,
+page,card|SDGE|share_pct,SDGE card: wholesale share (percent),8.03,8.03,0.005,
 page,card|SDGE|price,SDGE card: wholesale price (USD/MWh),38.52,38.52,0.005,
 page,card|SDGE|month,SDGE card: the price's month,2026-09,2026-09,,
 page,card|TX|total,TX card: total (USD),95.27,95.27,0.005,
@@ -117,17 +117,17 @@ sce_default,bar|kwh,The bar: the kWh,600,600,0.5,
 sce_default,bar|price,The bar: the wholesale price (USD/MWh),38.52,38.52,0.005,
 sce_default,bar|month,The bar: the wholesale price's month,2026-09,2026-09,,
 sce_default,bar|rest_usd,The bar: everything else (USD),$201.65,201.65,0.005,
-sdge_default,"line|Energy charge (delivery and commodity, total)","Energy and delivery: Energy charge (delivery and commodity, total) (USD)",$309.11,309.11,0.005,"120 kWh on-peak at $0.61471, 207.1 kWh super off-peak at $0.43719, 272.9 kWh off-peak at $0.5306"
-sdge_default,line|Baseline credit,Credits: Baseline credit (USD),$0.00,0,0.005,0 kWh (up to 130 percent of your 0 kWh allowance) at -$0.10702
+sdge_default,"line|Energy charge (delivery and commodity, total)","Energy and delivery: Energy charge (delivery and commodity, total) (USD)",$302.43,302.43,0.005,"120 kWh on-peak at $0.61471, 278.6 kWh super off-peak at $0.43719, 201.4 kWh off-peak at $0.5306"
+sdge_default,line|Baseline credit,Credits: Baseline credit (USD),-$38.40,-38.4,0.005,"358.8 kWh (up to 130 percent of the coastal zone's 276 kWh allowance, 9.2 kWh a day for 30 days) at -$0.10702"
 sdge_default,line|Base Services Charge,Fixed: Base Services Charge (USD),$23.80,23.8,0.005,30 days at $0.79343 a day
-sdge_default,total,Total (USD),$332.91,332.91,0.005,
-sdge_default,per_kwh,"Per kWh, all in (USD)",$0.55,0.55,0.005,
+sdge_default,total,Total (USD),$287.84,287.84,0.005,
+sdge_default,per_kwh,"Per kWh, all in (USD)",$0.48,0.48,0.005,
 sdge_default,bar|wholesale_usd,The bar: wholesale energy (USD),$23.11,23.11,0.005,
-sdge_default,bar|share_pct,The bar: wholesale energy's share of the bill (percent),7,7,0.5,
+sdge_default,bar|share_pct,The bar: wholesale energy's share of the bill (percent),8,8,0.5,
 sdge_default,bar|kwh,The bar: the kWh,600,600,0.5,
 sdge_default,bar|price,The bar: the wholesale price (USD/MWh),38.52,38.52,0.005,
 sdge_default,bar|month,The bar: the wholesale price's month,2026-09,2026-09,,
-sdge_default,bar|rest_usd,The bar: everything else (USD),$309.80,309.8,0.005,
+sdge_default,bar|rest_usd,The bar: everything else (USD),$264.72,264.72,0.005,
 tx_default,line|Energy charge (your retail electric provider),Energy: Energy charge (your retail electric provider) (USD),$54.42,54.42,0.005,600 kWh at $0.0907
 tx_default,line|Customer Charge,Delivery (Oncor): Customer Charge (USD),$1.48,1.48,0.005,per month
 tx_default,line|Metering Charge,Delivery (Oncor): Metering Charge (USD),$2.58,2.58,0.005,per month
@@ -331,17 +331,28 @@ sce_winter_6,bar|kwh,The bar: the kWh,450,450,0.5,
 sce_winter_6,bar|price,The bar: the wholesale price (USD/MWh),38.52,38.52,0.005,
 sce_winter_6,bar|month,The bar: the wholesale price's month,2026-09,2026-09,,
 sce_winter_6,bar|rest_usd,The bar: everything else (USD),$159.60,159.6,0.005,
-sdge_allow_333,"line|Energy charge (delivery and commodity, total)","Energy and delivery: Energy charge (delivery and commodity, total) (USD)",$309.11,309.11,0.005,"120 kWh on-peak at $0.61471, 207.1 kWh super off-peak at $0.43719, 272.9 kWh off-peak at $0.5306"
+sdge_allow_333,"line|Energy charge (delivery and commodity, total)","Energy and delivery: Energy charge (delivery and commodity, total) (USD)",$302.43,302.43,0.005,"120 kWh on-peak at $0.61471, 278.6 kWh super off-peak at $0.43719, 201.4 kWh off-peak at $0.5306"
 sdge_allow_333,line|Baseline credit,Credits: Baseline credit (USD),-$46.33,-46.33,0.005,432.9 kWh (up to 130 percent of your 333 kWh allowance) at -$0.10702
 sdge_allow_333,line|Base Services Charge,Fixed: Base Services Charge (USD),$23.80,23.8,0.005,30 days at $0.79343 a day
-sdge_allow_333,total,Total (USD),$286.58,286.58,0.005,
-sdge_allow_333,per_kwh,"Per kWh, all in (USD)",$0.48,0.48,0.005,
+sdge_allow_333,total,Total (USD),$279.90,279.9,0.005,
+sdge_allow_333,per_kwh,"Per kWh, all in (USD)",$0.47,0.47,0.005,
 sdge_allow_333,bar|wholesale_usd,The bar: wholesale energy (USD),$23.11,23.11,0.005,
 sdge_allow_333,bar|share_pct,The bar: wholesale energy's share of the bill (percent),8,8,0.5,
 sdge_allow_333,bar|kwh,The bar: the kWh,600,600,0.5,
 sdge_allow_333,bar|price,The bar: the wholesale price (USD/MWh),38.52,38.52,0.005,
 sdge_allow_333,bar|month,The bar: the wholesale price's month,2026-09,2026-09,,
-sdge_allow_333,bar|rest_usd,The bar: everything else (USD),$263.47,263.47,0.005,
+sdge_allow_333,bar|rest_usd,The bar: everything else (USD),$256.79,256.79,0.005,
+sdge_inland,"line|Energy charge (delivery and commodity, total)","Energy and delivery: Energy charge (delivery and commodity, total) (USD)",$302.43,302.43,0.005,"120 kWh on-peak at $0.61471, 278.6 kWh super off-peak at $0.43719, 201.4 kWh off-peak at $0.5306"
+sdge_inland,line|Baseline credit,Credits: Baseline credit (USD),-$40.07,-40.07,0.005,"374.4 kWh (up to 130 percent of the inland zone's 288 kWh allowance, 9.6 kWh a day for 30 days) at -$0.10702"
+sdge_inland,line|Base Services Charge,Fixed: Base Services Charge (USD),$23.80,23.8,0.005,30 days at $0.79343 a day
+sdge_inland,total,Total (USD),$286.17,286.17,0.005,
+sdge_inland,per_kwh,"Per kWh, all in (USD)",$0.48,0.48,0.005,
+sdge_inland,bar|wholesale_usd,The bar: wholesale energy (USD),$23.11,23.11,0.005,
+sdge_inland,bar|share_pct,The bar: wholesale energy's share of the bill (percent),8,8,0.5,
+sdge_inland,bar|kwh,The bar: the kWh,600,600,0.5,
+sdge_inland,bar|price,The bar: the wholesale price (USD/MWh),38.52,38.52,0.005,
+sdge_inland,bar|month,The bar: the wholesale price's month,2026-09,2026-09,,
+sdge_inland,bar|rest_usd,The bar: everything else (USD),$263.05,263.05,0.005,
 sdge_summer,"line|Energy charge (delivery and commodity, total)","Energy and delivery: Energy charge (delivery and commodity, total) (USD)",$222.31,222.31,0.005,"112.5 kWh on-peak at $0.69135, 135 kWh super off-peak at $0.37433, 202.5 kWh off-peak at $0.46421"
 sdge_summer,line|Baseline credit,Credits: Baseline credit (USD),-$34.78,-34.78,0.005,325 kWh (up to 130 percent of your 250 kWh allowance) at -$0.10702
 sdge_summer,line|Base Services Charge,Fixed: Base Services Charge (USD),$23.80,23.8,0.005,30 days at $0.79343 a day

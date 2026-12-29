@@ -121,7 +121,25 @@ export function touBaselineKwh(rules: Rules, key: string, x: TOUInput): number {
     const q = b.baseline_quantities.basic[x.region ?? b.defaults.region];
     return Math.min(x.kwh, q[x.season === "summer" ? 0 : 1] * x.days);
   }
-  return Math.min(x.kwh, (x.baselineKwh ?? 0) * (b.baseline_credit.share ?? 1));
+  return Math.min(x.kwh, touAllowanceKwh(rules, key, x) * (b.baseline_credit.share ?? 1));
+}
+
+/** Chain 1010 (BIL-04): SDG&E's baseline allowance for the bill, kWh: the reader's own when entered, else the climate
+ * zone's daily quantity (Schedule DR, Special Condition 3; coastal by default) times the bill's days. Until then the
+ * default was a typed 0 kWh, so the bill as it opened carried no baseline credit. */
+export function touAllowanceKwh(rules: Rules, key: string, x: TOUInput): number {
+  if (x.baselineKwh !== undefined && x.baselineKwh !== null) return x.baselineKwh;
+  const b = rules.bills[key];
+  const q = b.baseline_quantities?.basic?.[x.region ?? b.defaults.region];
+  return q ? q[x.season === "summer" ? 0 : 1] * x.days : 0;
+}
+
+/** The allowance as the credit's line says it: the reader's own, or the zone's with its daily quantity and the days. */
+function allowanceWords(rules: Rules, key: string, x: TOUInput): string {
+  const b = rules.bills[key], zone = x.region ?? b.defaults.region;
+  const q = b.baseline_quantities?.basic?.[zone];
+  if ((x.baselineKwh !== undefined && x.baselineKwh !== null) || !q) return `up to 130 percent of your ${x.baselineKwh ?? 0} kWh allowance`;
+  return `up to 130 percent of the ${zone} zone's ${kwhs(touAllowanceKwh(rules, key, x))} kWh allowance, ${q[x.season === "summer" ? 0 : 1]} kWh a day for ${x.days} days`;
 }
 
 export function billTOU(rules: Rules, key: string, x: TOUInput): Bill {
@@ -142,7 +160,7 @@ export function billTOU(rules: Rules, key: string, x: TOUInput): Bill {
   const bc = b.baseline_credit;
   lines.push({ id: `${key.toLowerCase()}_baseline`, name: "Baseline credit", group: "Credits", what: bc.what, why: bc.why, amount: base * bc.rate,
     cite: bc.cite, quote: bc.quote, effective: bc.effective,
-    detail: b.kind === "sce" ? `${kwhs(base)} kWh within the Region ${x.region ?? b.defaults.region} baseline at ${rate(bc.rate)}` : `${kwhs(base)} kWh (up to 130 percent of your ${x.baselineKwh ?? 0} kWh allowance) at ${rate(bc.rate)}` });
+    detail: b.kind === "sce" ? `${kwhs(base)} kWh within the Region ${x.region ?? b.defaults.region} baseline at ${rate(bc.rate)}` : `${kwhs(base)} kWh (${allowanceWords(rules, key, x)}) at ${rate(bc.rate)}` });
   const bs = b.base_services;
   lines.push({ id: `${key.toLowerCase()}_bsc`, name: "Base Services Charge", group: "Fixed", what: bs.what, why: bs.why, amount: x.days * bs.rate,
     cite: bs.cite, quote: bs.quote, effective: bs.effective, detail: `${x.days} days at ${rate(bs.rate)} a day` });

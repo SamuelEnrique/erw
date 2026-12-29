@@ -87,13 +87,22 @@ check(draw(rules, "TXC").includes("Delivery (CenterPoint)"), "first=TXC opens on
   check((html.match(/data-decision="/g) ?? []).length === BILL_DECISIONS.length && BILL_DECISIONS.length === 14, `14 choices (${BILL_DECISIONS.length})`);
   check(BILL_DECISIONS.every((d) => html.includes(`data-decision-default="${d.key}"`) && html.includes(`data-decision-source="${d.key}"`)), "each choice has its default and its source in a tip");
   check(html.includes('href="/data/methods/bill"'), "the fold links the method note");
-  check(!/—/.test(html), "no em dash in the fold");
+  check(!html.includes(String.fromCharCode(0x2014)), "no em dash in the fold");  // chain 1010: the dash by its code, so this file holds none
   for (const d of BILL_DECISIONS.filter((x) => /Change it in the field "([^"]+)"/.test(x.text))) {
     const field = d.text.match(/Change it in the field "([^"]+)"/)[1];
     const any = lib.BILL_KEYS.some((k) => draw(rules, k).includes(field.replace(/'/g, "&#x27;")));
     check(any, `the field "${field}" the fold names is on the calculator`);
   }
 }
+// chain 1010 (BIL-04): SDG&E opens on the coastal zone's allowance and the hours in force since 1 April 2026
+{
+  const html = draw(clone(rules), "SDGE");
+  check(html.includes("358.8 kWh (up to 130 percent of the coastal zone&#x27;s 276 kWh allowance, 9.2 kWh a day for 30 days)"), "SDG&E as it opens: the coastal zone's allowance");
+  check(html.includes('data-sdge-zone="1"') && ["Coastal: 9 kWh a day in summer, 9.2 in winter", "Inland: 10.4", "Mountain: 13.6", "Desert: 15.9"].every((w) => html.includes(w)), "SDG&E: the four climate zones are offered");
+  check(html.includes("287.84") && !html.includes("332.91"), "SDG&E as it opens: 287.84");
+  check(noisy(html).length === 0, `SDG&E as it opens: no floating-point noise (${noisy(html).join(", ")})`);
+}
+
 const page = fs.readFileSync(new URL("../app/learn/bill/page.tsx", import.meta.url), "utf-8");
 check(/<BillDecisions \/>\s*\n\s*<TableDownloads/.test(page), "the page mounts the fold above the downloads");
 

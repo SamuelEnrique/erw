@@ -534,7 +534,7 @@ async function truth(check) {
         : { on: p, super: sp, off: 1 - p - sp };
       const perPeriod = {};
       for (const comp of c.components) for (const [k, v] of Object.entries(comp.basis === "per_kWh_period" ? comp.rate[d.season] : Object.fromEntries(Object.keys(sh).map((k) => [k, comp.rate])))) perPeriod[k] = (perPeriod[k] ?? 0) + v;
-      const base = c.kind === "sce" ? Math.min(kwh, c.baseline_quantities.basic[d.region][d.season === "summer" ? 0 : 1] * d.days) : Math.min(kwh, (d.baseline_kwh ?? 0) * c.baseline_credit.share);
+      const base = c.kind === "sce" ? Math.min(kwh, c.baseline_quantities.basic[d.region][d.season === "summer" ? 0 : 1] * d.days) : Math.min(kwh, (d.baseline_kwh ?? (c.baseline_quantities?.basic?.[d.region]?.[d.season === "summer" ? 0 : 1] ?? 0) * d.days) * c.baseline_credit.share);  // chain 1010 (BIL-04): SDG&E's allowance by zone
       total = Object.entries(sh).reduce((a, [k, x]) => a + kwh * x * perPeriod[k], 0) + base * c.baseline_credit.rate + d.days * c.base_services.rate
         + (d.climate_credit && c.climate_credit ? c.climate_credit.rate : 0);
     } else {

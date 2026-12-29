@@ -15,6 +15,7 @@
     { "id": "sce_summer_13", "name": "SCE, summer, Region 13, 1,200 kWh, 30 percent from 4 to 9 p.m., the climate credit", "bill": "SCE", "typed": { "season": "summer", "region": "13", "kwh": 1200, "peakShare": 0.3, "climateCredit": true } },
     { "id": "sce_winter_6", "name": "SCE, winter, Region 6, 450 kWh, 30 percent from 4 to 9 p.m., 20 percent super off-peak", "bill": "SCE", "typed": { "region": "6", "kwh": 450, "peakShare": 0.3, "superShare": 0.2 } },
     { "id": "sdge_allow_333", "name": "SDG&E, winter, a 333 kWh allowance (130 percent is 432.9 kWh)", "bill": "SDGE", "typed": { "baselineKwh": 333 } },
+    { "id": "sdge_inland", "name": "SDG&E, winter, the inland zone (9.6 kWh a day)", "bill": "SDGE", "typed": { "region": "inland" } },
     { "id": "sdge_summer", "name": "SDG&E, summer, 450 kWh, a 250 kWh allowance, 25 percent from 4 to 9 p.m., 30 percent super off-peak", "bill": "SDGE", "typed": { "season": "summer", "kwh": 450, "baselineKwh": 250, "peakShare": 0.25, "superShare": 0.3 } },
     { "id": "tx_1000_efl", "name": "Oncor, 1,000 kWh, an energy charge of USD 0.1399 per kWh", "bill": "TX", "typed": { "kwh": 1000, "energyRate": 0.1399 } },
     { "id": "tx_2000", "name": "Oncor, 2,000 kWh, the default energy charge", "bill": "TX", "typed": { "kwh": 2000 } },

@@ -144,8 +144,14 @@ def bill_tou(rules, key, x):
         base = min(x["kwh"], q * x["days"])
         nums = [base, float(x["region"]), bc["rate"]]
     else:
-        base = min(x["kwh"], (x["baselineKwh"] or 0) * bc.get("share", 1))
-        nums = [base, 130, x["baselineKwh"] or 0, bc["rate"]]
+        if x.get("baselineKwh") is not None:  # the reader's own allowance, entered
+            allowance, said = x["baselineKwh"], [x["baselineKwh"]]
+        else:  # chain 1010 (BIL-04): the climate zone's daily quantity times the days (coastal by default)
+            q = b["baseline_quantities"]["basic"][x["region"]][0 if x["season"] == "summer" else 1]
+            allowance = q * x["days"]
+            said = [round(allowance * 10) / 10, q, x["days"]]
+        base = min(x["kwh"], allowance * bc.get("share", 1))
+        nums = [base, 130, *said, bc["rate"]]
     lines.append(("Baseline credit", base * bc["rate"], nums))
     lines.append(("Base Services Charge", x["days"] * b["base_services"]["rate"], [x["days"], b["base_services"]["rate"]]))
     if x.get("climateCredit") and b.get("climate_credit"):

@@ -77,7 +77,8 @@ class TheReplication(unittest.TestCase):
         do = src("replication", "bill", "replicate.do")
         for line in out.strip().splitlines():
             self.assertIn(line, do)
-        for v in ("229.63", "224.76", "332.91", "95.27", "95.28"):
+        # chain 1010 (BIL-04): SDG&E's default bill carries its baseline credit and the hours in force since 1 April 2026 (332.91 until then)
+        for v in ("229.63", "224.76", "287.84", "95.27", "95.28"):
             self.assertIn(v, out)
 
     def test_texas_defaults_derive_from_eia(self):

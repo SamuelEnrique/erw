@@ -66,7 +66,8 @@ export default async function LearnBill() {
   const note: Record<BillKey, string> = {
     CA: "Winter (the season on 2026-10-01, when the tariffs were read), 20 percent in peak hours, territory T (San Francisco), Income Tier 3, 30 days.",
     SCE: "Winter (the season on 2026-10-01), 20 percent from 4 to 9 p.m., a third in 8 a.m. to 4 p.m., Baseline Region 9, 30 days.",
-    SDGE: "Winter (the season on 2026-10-01, as the other two), 20 percent from 4 to 9 p.m., 34.5 percent in super off-peak hours, 30 days; no baseline credit until you enter your allowance.",
+    // chain 1010 (BIL-04): the share and the allowance are the rules file's (the hours in force since 1 April 2026; SDG&E's allowance by climate zone)
+    SDGE: `Winter (the season on 2026-10-01, as the other two), 20 percent from 4 to 9 p.m., ${Math.round(rules.bills.SDGE.defaults.super_share * 1000) / 10} percent in super off-peak hours (the hours in force since 1 April 2026), 30 days; the baseline credit on the ${rules.bills.SDGE.defaults.region} zone's allowance, ${rules.bills.SDGE.baseline_quantities.basic[rules.bills.SDGE.defaults.region][1]} kWh a day in winter, until you pick your zone or enter your own.`,
     TX: `Energy charge $${rules.bills.TX.energy_default.rate} per kWh (the labelled default).`,
     TXC: `Energy charge $${rules.bills.TXC.energy_default.rate} per kWh (the labelled default).`,
   };

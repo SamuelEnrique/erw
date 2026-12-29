@@ -7,7 +7,7 @@
 // under the super off-peak share: SCE's summer has no super off-peak hours, so the share is billed in winter only.
 import { Fragment, useMemo, useState } from "react";
 import {
-  BILL_KEYS, billCA, billTDSP, billTOU, billTX, clampShares, defaultsCA, defaultsTDSP, defaultsTOU, defaultsTX, type BillKey, type CAInput, type Line, type TOUInput, type TXInput,
+  BILL_KEYS, billCA, billTDSP, billTOU, billTX, clampShares, defaultsCA, defaultsTDSP, defaultsTOU, defaultsTX, kwhs, touAllowanceKwh, type BillKey, type CAInput, type Line, type TOUInput, type TXInput,
 } from "@/lib/bill";
 
 const usd = (v: number) => `${v < 0 ? "-" : ""}$${Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
@@ -115,9 +115,17 @@ export function BillCalc({ rules, wholesale, first = "CA" }: { rules: any; whole
                   <label className="block"><input type="checkbox" checked={!!t.climateCredit} onChange={(e) => setT({ climateCredit: e.target.checked })} /> This bill carries the California Climate Credit</label>
                 </>
               ) : (
-                <label className="flex flex-col">Your baseline allowance for this bill, kWh (on your SDG&amp;E bill; default 0, so no credit)
-                  <input type="number" min={0} step={10} value={t.baselineKwh ?? 0} onChange={(e) => setT({ baselineKwh: Math.max(0, Number(e.target.value)) })} className={field} />
-                </label>
+                <>
+                  {/* chain 1010 (BIL-04): SDG&E's allowance by climate zone, coastal by default; the reader's own, entered, wins */}
+                  <label className="flex flex-col">Climate zone, for the baseline allowance ({b.defaults.labels.region})
+                    <select value={t.region ?? b.defaults.region} onChange={(e) => setT({ region: e.target.value, baselineKwh: undefined })} className={field} data-sdge-zone="1">
+                      {Object.entries(b.baseline_quantities.basic).map(([k, q]) => <option key={k} value={k}>{k[0].toUpperCase() + k.slice(1)}: {(q as number[])[0]} kWh a day in summer, {(q as number[])[1]} in winter</option>)}
+                    </select>
+                  </label>
+                  <label className="flex flex-col">Your baseline allowance for this bill, kWh (on your SDG&amp;E bill; left empty, the zone&apos;s: {kwhs(touAllowanceKwh(rules, "SDGE", { ...t, baselineKwh: undefined }))} kWh for these {t.days} days)
+                    <input type="number" min={0} step={10} value={t.baselineKwh ?? ""} onChange={(e) => setT({ baselineKwh: e.target.value === "" ? undefined : Math.max(0, Number(e.target.value)) })} className={field} data-sdge-own-allowance="1" />
+                  </label>
+                </>
               )}
             </>
           ) : (

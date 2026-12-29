@@ -33,7 +33,7 @@
    "entity": "ercot:HB_HUBAVG"
   }
  },
- "figures": 439,
+ "figures": 450,
  "cases": [
   {
    "id": "page",
@@ -128,8 +128,8 @@
     {
      "key": "card|SDGE|total",
      "name": "SDGE card: total (USD)",
-     "shown": "332.91",
-     "value": 332.91,
+     "shown": "287.84",
+     "value": 287.84,
      "tolerance": 0.005
     },
     {
@@ -149,8 +149,8 @@
     {
      "key": "card|SDGE|share_pct",
      "name": "SDGE card: wholesale share (percent)",
-     "shown": "6.94",
-     "value": 6.94,
+     "shown": "8.03",
+     "value": 8.03,
      "tolerance": 0.005
     },
     {
@@ -933,18 +933,18 @@
     {
      "key": "line|Energy charge (delivery and commodity, total)",
      "name": "Energy and delivery: Energy charge (delivery and commodity, total) (USD)",
-     "shown": "$309.11",
-     "value": 309.11,
+     "shown": "$302.43",
+     "value": 302.43,
      "tolerance": 0.005,
-     "detail": "120 kWh on-peak at $0.61471, 207.1 kWh super off-peak at $0.43719, 272.9 kWh off-peak at $0.5306"
+     "detail": "120 kWh on-peak at $0.61471, 278.6 kWh super off-peak at $0.43719, 201.4 kWh off-peak at $0.5306"
     },
     {
      "key": "line|Baseline credit",
      "name": "Credits: Baseline credit (USD)",
-     "shown": "$0.00",
-     "value": 0,
+     "shown": "-$38.40",
+     "value": -38.4,
      "tolerance": 0.005,
-     "detail": "0 kWh (up to 130 percent of your 0 kWh allowance) at -$0.10702"
+     "detail": "358.8 kWh (up to 130 percent of the coastal zone's 276 kWh allowance, 9.2 kWh a day for 30 days) at -$0.10702"
     },
     {
      "key": "line|Base Services Charge",
@@ -957,15 +957,15 @@
     {
      "key": "total",
      "name": "Total (USD)",
-     "shown": "$332.91",
-     "value": 332.91,
+     "shown": "$287.84",
+     "value": 287.84,
      "tolerance": 0.005
     },
     {
      "key": "per_kwh",
      "name": "Per kWh, all in (USD)",
-     "shown": "$0.55",
-     "value": 0.55,
+     "shown": "$0.48",
+     "value": 0.48,
      "tolerance": 0.005
     },
     {
@@ -978,8 +978,8 @@
     {
      "key": "bar|share_pct",
      "name": "The bar: wholesale energy's share of the bill (percent)",
-     "shown": "7",
-     "value": 7,
+     "shown": "8",
+     "value": 8,
      "tolerance": 0.5
     },
     {
@@ -1006,8 +1006,8 @@
     {
      "key": "bar|rest_usd",
      "name": "The bar: everything else (USD)",
-     "shown": "$309.80",
-     "value": 309.8,
+     "shown": "$264.72",
+     "value": 264.72,
      "tolerance": 0.005
     }
    ]
@@ -2678,10 +2678,10 @@
     {
      "key": "line|Energy charge (delivery and commodity, total)",
      "name": "Energy and delivery: Energy charge (delivery and commodity, total) (USD)",
-     "shown": "$309.11",
-     "value": 309.11,
+     "shown": "$302.43",
+     "value": 302.43,
      "tolerance": 0.005,
-     "detail": "120 kWh on-peak at $0.61471, 207.1 kWh super off-peak at $0.43719, 272.9 kWh off-peak at $0.5306"
+     "detail": "120 kWh on-peak at $0.61471, 278.6 kWh super off-peak at $0.43719, 201.4 kWh off-peak at $0.5306"
     },
     {
      "key": "line|Baseline credit",
@@ -2702,8 +2702,98 @@
     {
      "key": "total",
      "name": "Total (USD)",
-     "shown": "$286.58",
-     "value": 286.58,
+     "shown": "$279.90",
+     "value": 279.9,
+     "tolerance": 0.005
+    },
+    {
+     "key": "per_kwh",
+     "name": "Per kWh, all in (USD)",
+     "shown": "$0.47",
+     "value": 0.47,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|wholesale_usd",
+     "name": "The bar: wholesale energy (USD)",
+     "shown": "$23.11",
+     "value": 23.11,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|share_pct",
+     "name": "The bar: wholesale energy's share of the bill (percent)",
+     "shown": "8",
+     "value": 8,
+     "tolerance": 0.5
+    },
+    {
+     "key": "bar|kwh",
+     "name": "The bar: the kWh",
+     "shown": "600",
+     "value": 600,
+     "tolerance": 0.5
+    },
+    {
+     "key": "bar|price",
+     "name": "The bar: the wholesale price (USD/MWh)",
+     "shown": "38.52",
+     "value": 38.52,
+     "tolerance": 0.005
+    },
+    {
+     "key": "bar|month",
+     "name": "The bar: the wholesale price's month",
+     "shown": "2026-09",
+     "value": "2026-09",
+     "tolerance": null
+    },
+    {
+     "key": "bar|rest_usd",
+     "name": "The bar: everything else (USD)",
+     "shown": "$256.79",
+     "value": 256.79,
+     "tolerance": 0.005
+    }
+   ]
+  },
+  {
+   "id": "sdge_inland",
+   "name": "SDG&E, winter, the inland zone (9.6 kWh a day)",
+   "bill": "SDGE",
+   "typed": {
+    "region": "inland"
+   },
+   "figures": [
+    {
+     "key": "line|Energy charge (delivery and commodity, total)",
+     "name": "Energy and delivery: Energy charge (delivery and commodity, total) (USD)",
+     "shown": "$302.43",
+     "value": 302.43,
+     "tolerance": 0.005,
+     "detail": "120 kWh on-peak at $0.61471, 278.6 kWh super off-peak at $0.43719, 201.4 kWh off-peak at $0.5306"
+    },
+    {
+     "key": "line|Baseline credit",
+     "name": "Credits: Baseline credit (USD)",
+     "shown": "-$40.07",
+     "value": -40.07,
+     "tolerance": 0.005,
+     "detail": "374.4 kWh (up to 130 percent of the inland zone's 288 kWh allowance, 9.6 kWh a day for 30 days) at -$0.10702"
+    },
+    {
+     "key": "line|Base Services Charge",
+     "name": "Fixed: Base Services Charge (USD)",
+     "shown": "$23.80",
+     "value": 23.8,
+     "tolerance": 0.005,
+     "detail": "30 days at $0.79343 a day"
+    },
+    {
+     "key": "total",
+     "name": "Total (USD)",
+     "shown": "$286.17",
+     "value": 286.17,
      "tolerance": 0.005
     },
     {
@@ -2751,8 +2841,8 @@
     {
      "key": "bar|rest_usd",
      "name": "The bar: everything else (USD)",
-     "shown": "$263.47",
-     "value": 263.47,
+     "shown": "$263.05",
+     "value": 263.05,
      "tolerance": 0.005
     }
    ]

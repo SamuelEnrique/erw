@@ -46,6 +46,21 @@
       "publisher": "CenterPoint Energy Houston Electric, LLC",
       "title": "Tariff for Retail Delivery Service",
       "url": "https://assets.centerpointenergy.com/api/public/content/houston-electric-tariff-for-retail-delivery-service.pdf"
+    },
+    "sdge_dr_sheet": {
+      "publisher": "San Diego Gas & Electric (SDG&E)",
+      "title": "Schedule DR, Residential Service, tariff sheets as posted on sdge.com (Special Condition 3, Baseline Usage: the allowances by climatic zone, sheet dated effective Dec 1, 2017)",
+      "url": "https://www.sdge.com/sites/default/files/elec_elec-scheds_dr.pdf"
+    },
+    "sdge_super_offpeak": {
+      "publisher": "San Diego Gas & Electric (SDG&E)",
+      "title": "Extended Super Off-Peak Hours (residential), as read on 2026-12-29",
+      "url": "https://www.sdge.com/super-off-peak-residential"
+    },
+    "cpuc_sb695_sdge": {
+      "publisher": "California Public Utilities Commission, Energy Division (SDG&E's response of February 27, 2026)",
+      "title": "2026 SB 695 Report, Electric Cost and Rate Data (Part II), IOU Recommendations: SDG&E Response (Electric)",
+      "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/electric-costs/sb-695-reports/sdge-2026-sb-695-report-part-ii-response.pdf"
     }
   },
   "bills": {
@@ -740,13 +755,18 @@
       "wholesale_entity": "caiso:TH_SP15_GEN-APND",
       "wholesale_label": "CAISO's SP15 zone, weighted by CAISO's whole demand",
       "kind": "sdge",
-      "note": "SDG&E's standard residential schedule, TOU-DR1, bundled service, at the total rates effective August 1, 2026 (UDC, the DWR and wildfire charges, and the EECC commodity rate together, as SDG&E's own table gives them). The baseline adjustment credit applies to use up to 130 percent of the home's baseline allowance, which SDG&E prints on the bill: enter it. SDG&E's baseline allowances by climate zone were not found as text (its calculator is a script), so the default bill has no baseline credit and is that much too high. The time periods are read from the tariff sheet SDG&E posts on its site, which is dated 2018; its old rates are not used.",
+      "note": "SDG&E's standard residential schedule, TOU-DR1, bundled service, at the total rates effective August 1, 2026 (UDC, the DWR and wildfire charges, and the EECC commodity rate together, as SDG&E's own table gives them). The baseline adjustment credit applies to use up to 130 percent of the home's baseline allowance. The allowance is SDG&E's basic one by climate zone (Schedule DR, Special Condition 3: a daily quantity, times the bill's days), coastal by default; SDG&E prints a home's own on the bill, and a reader can enter it instead. The time periods are those in force since April 1, 2026, when the weekday super off-peak hours of 10 a.m. to 2 p.m. became year-round (SDG&E's page on the extended hours). The tariff sheet SDG&E posts on its site is dated 2018 and gives those midday hours for March and April only; its old rates are not used.",
       "periods": {
         "rule": "On-Peak 4:00 p.m. – 9:00 p.m. 4:00 p.m. – 9:00 p.m. Off-Peak 6:00 a.m. – 4:00 p.m.; 9:00 p.m. - midnight",
         "super": "Super Off-Peak Midnight – 6:00 a.m. Midnight – 6:00 a.m.",
         "weekend": "Super Off-Peak Midnight – 2:00 p.m. Midnight – 2:00 p.m.",
         "cite": "sdge_toudr1_sheet",
-        "effective": "the sheet's Time Periods (dated effective Jan 1, 2018)"
+        "effective": "the sheet's Time Periods (dated effective Jan 1, 2018)",
+        "now": "Weekdays: 12 a.m. to 6 a.m. 10 a.m. to 2 p.m. Weekends: 12 a.m. to 2 p.m.",
+        "now_cite": "sdge_super_offpeak",
+        "since": "2026-04-01",
+        "since_cite": "cpuc_sb695_sdge",
+        "since_quote": "Pursuant to D.25-09-006, the change to SDG&E's super off-peak hours will be implemented on April 1, 2026."
       },
       "seasons": {
         "summer": {
@@ -788,6 +808,31 @@
         "Off-Peak 0.09096 0.15348 0.01515 0.00000 (0.00007) 0.00000 0.00005 0.06644 0.32601 0.00591 0.19868 0.53060",
         "Super Off-Peak 0.09096 0.15348 0.01515 0.00000 (0.00007) 0.00000 0.00005 0.06644 0.32601 0.00591 0.10527 0.43719"
       ],
+      "baseline_quantities": {
+        "basic": {
+          "coastal": [
+            9.0,
+            9.2
+          ],
+          "inland": [
+            10.4,
+            9.6
+          ],
+          "mountain": [
+            13.6,
+            12.9
+          ],
+          "desert": [
+            15.9,
+            10.9
+          ]
+        },
+        "cite": "sdge_dr_sheet",
+        "effective": "Schedule DR, Special Condition 3, Baseline Usage (the sheet SDG&E posts, dated effective Dec 1, 2017; read on 2026-12-29)",
+        "quote": "Summer (June 1 to October 31) 9.0 10.4 13.6 15.9 T Winter (November 1 to May 31) 9.2 9.6 12.9 10.9 T",
+        "order": "Each zone: kWh a day in summer, then in winter. The sheet's columns are Coastal, Inland, Mountain, Desert.",
+        "left_out": "The all-electric allowances on the same sheet (summer 8.3, 10.1, 16.5, 18.5 and winter 13.5, 15.8, 26.0, 20.0 kWh a day) are not offered: the sheet gives them on application to homes with permanently installed electric heating. The medical allowance is not offered either."
+      },
       "baseline_credit": {
         "rate": -0.10702,
         "share": 1.3,
@@ -808,15 +853,15 @@
       "defaults": {
         "kwh": 600,
         "peak_share": 0.2,
-        "super_share": 0.3452,
+        "super_share": 0.4643,
         "season": "winter",
-        "baseline_kwh": 0,
+        "region": "coastal",
         "days": 30,
         "labels": {
           "peak_share": "20 percent in 4 to 9 p.m., the same assumption as the PG&E bill",
-          "super_share": "34.5 percent in super off-peak hours: use spread evenly over the week's hours (midnight to 6 a.m. on weekdays, midnight to 2 p.m. on weekends; March and April weekday middays ignored): an assumption",
+          "super_share": "46.4 percent in super off-peak hours: use spread evenly over the week's hours (midnight to 6 a.m. and 10 a.m. to 2 p.m. on weekdays, midnight to 2 p.m. on weekends: 78 of 168, the hours in force since 1 April 2026): an assumption",
           "season": "winter, as the PG&E and SCE defaults (Samuel's ruling of 14 October 2026: every California default in the season of 1 October 2026, when the tariffs were read). SDG&E's own change of season falls in June and October (its baseline calculator page) and was not read as a date; summer until then",
-          "baseline_kwh": "0: enter your baseline allowance from your SDG&E bill; the default bill has no baseline credit"
+          "region": "coastal by default: SDG&E's basic allowance, a daily quantity times the bill's days"
         }
       }
     },

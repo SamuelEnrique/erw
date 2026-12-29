@@ -58,7 +58,9 @@ check(near(sce1000.total, sceHand(1000)), `SCE winter 1,000 kWh: $${sceHand(1000
   check(near(c.total, hand), `SCE summer 600 kWh: on ${on.toFixed(2)}, mid ${mid.toFixed(2)}, off ${off} kWh; baseline 507 kWh: $${hand.toFixed(4)} | calculator ${c.total.toFixed(4)}`);
 }
 // SDG&E, summer, 20% on-peak, 34.52% super off-peak, total rates; no baseline allowance entered; 30 x $0.79343 = $23.8029
-const sdgeD = { ...defaultsTOU(rules, "SDGE"), season: "summer" };  // session 288: named (the default is winter)
+// chain 1010 (BIL-04): the default is now 46.43 percent and the coastal zone's allowance; the hand sums below were
+// written for 34.52 percent and no allowance, so both are named here as a reader would type them
+const sdgeD = { ...defaultsTOU(rules, "SDGE"), season: "summer", superShare: 0.3452, baselineKwh: 0 };  // session 288: named (the default is winter)
 const sdgeHand = (k, allowance = 0) => 0.2 * k * 0.69135 + 0.3452 * k * 0.37433 + (1 - 0.2 - 0.3452) * k * 0.46421 + Math.min(k, allowance * 1.3) * -0.10702 + 30 * 0.79343;
 const sdge600 = billTOU(rules, "SDGE", { ...sdgeD, kwh: 600 }), sdge1000 = billTOU(rules, "SDGE", { ...sdgeD, kwh: 1000 });
 check(near(sdge600.total, sdgeHand(600)), `SDG&E summer 600 kWh: 120 x $0.69135 + 207.12 x $0.37433 + 272.88 x $0.46421 + $23.8029 = $${sdgeHand(600).toFixed(4)} | calculator ${sdge600.total.toFixed(4)}`);
@@ -78,7 +80,8 @@ check(near(cnp1000.total, 1000 * 0.0853 + 1000 * cnpPer + 4.90), `CenterPoint 1,
 for (const k of ["CA", "SCE", "SDGE"]) check(rules.bills[k].defaults.season === "winter", `${k}: the default season is winter`);
 // SDG&E winter, 600 kWh (the default bill): 120 x $0.61471 + 207.12 x $0.43719 + 272.88 x $0.5306 + $23.8029
 {
-  const d = defaultsTOU(rules, "SDGE"), hand = 0.2 * 600 * 0.61471 + 0.3452 * 600 * 0.43719 + (1 - 0.2 - 0.3452) * 600 * 0.5306 + 30 * 0.79343;
+  // chain 1010 (BIL-04): 78 of 168 hours super off-peak, and the credit on 130 percent of the coastal zone's 9.2 kWh a day
+  const d = defaultsTOU(rules, "SDGE"), hand = 0.2 * 600 * 0.61471 + 0.4643 * 600 * 0.43719 + (1 - 0.2 - 0.4643) * 600 * 0.5306 - Math.min(600, 1.3 * 9.2 * 30) * 0.10702 + 30 * 0.79343;
   check(d.season === "winter" && near(billTOU(rules, "SDGE", d).total, hand), `SDG&E default (winter) 600 kWh: $${hand.toFixed(4)} | calculator ${billTOU(rules, "SDGE", d).total.toFixed(4)}`);
   const pw = defaultsCA(rules);
   check(pw.season === "winter" && near(billCA(rules, pw).total, 224.142 - 225 * 0.0814 + 23.8029), `PG&E default (winter) 600 kWh: $229.6299 | calculator ${billCA(rules, pw).total.toFixed(4)}`);
