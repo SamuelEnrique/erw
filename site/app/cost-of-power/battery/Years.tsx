@@ -22,7 +22,7 @@ export function YearsLine({ ws, size }: { ws: PriceYear[]; size: string }) {
   );
   return (
     <p className="mt-3 max-w-3xl text-sm" data-years-line="1">
-      The same {size} battery, at the model&apos;s efficiency and one cycle a day, earned {one(bw.high)} in its highest whole year held and {one(bw.low)} in its
+      The same {size} battery, at the model&apos;s efficiency and one cycle a day, would have earned {one(bw.high)} in its highest whole year held and {one(bw.low)} in its
       lowest. The &quot;Price years&quot; choice in the box prices the page on any of them.
     </p>
   );

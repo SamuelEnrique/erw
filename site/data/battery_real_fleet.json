@@ -1,0 +1,86 @@
+{
+ "what": "ERW: what ERCOT's storage fleet made by month in its day-ahead and real-time markets (real time at the hub average's price), per MW of the fleet's power, for the months its table holds whole; and the battery model's revenue for the same months, per MW, for each strategy and duration, where the model holds the month whole. Rows copied from the two tables by warehouse/derived/battery_real_fleet.py; nothing is computed or filled.",
+ "unit": "USD per MW of power and month",
+ "fleet_table": "ercot_storage_rt_monthly",
+ "fleet_entity": "ercot:esr_fleet",
+ "fleet_variable": "revenue_market_hub_usd_per_mw",
+ "model_table": "battery_stack_monthly",
+ "model_entity": "ercot:HB_HUBAVG",
+ "model_variable": "<strategy>_<N>h_revenue_total_usd_per_mw",
+ "months": [
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05",
+  "2026-06",
+  "2026-07"
+ ],
+ "partial": {
+  "2026-08": "27 of 31 days"
+ },
+ "fleet": {
+  "2026-02": 857.3676,
+  "2026-03": 1326.8501,
+  "2026-04": 2124.6116,
+  "2026-05": 1069.7042,
+  "2026-06": 666.5357,
+  "2026-07": 1123.6897
+ },
+ "model": {
+  "foresight_2h": {
+   "2026-02": 2765.878,
+   "2026-03": 3980.0092,
+   "2026-04": 6327.9747,
+   "2026-05": 3669.1363,
+   "2026-06": 2558.3953,
+   "2026-07": 2688.6509
+  },
+  "foresight_4h": {
+   "2026-02": 4116.2707,
+   "2026-03": 5673.7221,
+   "2026-04": 8870.1106,
+   "2026-05": 4993.1631,
+   "2026-06": 3596.9053,
+   "2026-07": 3937.163
+  },
+  "foresight_8h": {
+   "2026-02": 5427.7012,
+   "2026-03": 6931.4311,
+   "2026-04": 10760.7484,
+   "2026-05": 5823.6124,
+   "2026-06": 4250.6147,
+   "2026-07": 4777.6087
+  },
+  "dayahead_2h": {
+   "2026-02": 2199.2104,
+   "2026-03": 2800.1354,
+   "2026-04": 5118.0426,
+   "2026-05": 3529.6884,
+   "2026-06": 2286.7254,
+   "2026-07": 2874.3123
+  },
+  "dayahead_4h": {
+   "2026-02": 3277.2318,
+   "2026-03": 4303.7755,
+   "2026-04": 7536.328,
+   "2026-05": 4946.9054,
+   "2026-06": 3257.1336,
+   "2026-07": 4446.9471
+  },
+  "dayahead_8h": {
+   "2026-02": 4375.5479,
+   "2026-03": 5568.9995,
+   "2026-04": 9304.262,
+   "2026-05": 5742.569,
+   "2026-06": 3686.3273,
+   "2026-07": 5338.4711
+  }
+ },
+ "fleet_said": [
+  "Operating days: 208 matched, 2026-02-01 to 2026-08-27. Resource-intervals valued: 6,551,000 of 6,551,000 (the rest have no hub price and are not valued).",
+  "Retrieved: 20261222T195740Z (UTC) by warehouse/derived/ercot_storage_realtime.py"
+ ],
+ "model_said": [
+  "Retrieved: 20261229T014030Z (UTC) by warehouse/derived/battery_stack.py"
+ ]
+}
