@@ -1046,6 +1046,7 @@ where-energy-goes,ix,total,,3976.0,site/data/industry.json,industries/industries
 where-energy-goes,i1,total,,2665.341,site/data/industry.json,monthly/by_source/total/644
 where-energy-goes,i1,end,,2245.743,site/data/industry.json,monthly/by_source/end_use_total/644
 where-energy-goes,i1,losses,,419.598,site/data/industry.json,monthly/by_source/electrical_system_losses/644
+where-energy-goes,i1,electricity,,309.482,site/data/industry.json,monthly/by_source/electricity_retail_sales/644
 where-energy-goes,i2,now,,2665.341,site/data/industry.json,monthly/by_source/total/644
 where-energy-goes,i2,before,,2671.896,site/data/industry.json,monthly/by_source/total/632
 where-energy-goes,i3,first,,3976.0,site/data/industry.json,industries/industries/325/by_region/us/total
