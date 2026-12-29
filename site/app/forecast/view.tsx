@@ -47,6 +47,8 @@ import { predictPriceHubs } from "@/lib/predictfiles";
 // chain 1010 (FOR-01, FOR-02): where the operator's forecast is not set beside the ERW's, and why
 import { NOT_COMPARED_WHY, NOT_COMPARED_WORDS, notCompared, type NotCompared } from "@/lib/predict";
 import { predictDir } from "@/lib/predictfiles";
+// chain 1010 (FOR-12): a price whose own method is the day before's price says so, and its line is named so
+import { DAY_BEFORE_LINE, DAY_BEFORE_WORDS, dayBeforeDrawn, dayBeforeWhy, methodOn } from "@/lib/predict";
 // chain 1010 (FOR-04): the days of the last 30 on which a forecast was issued, counted from the rows' kind
 import { issuedDays, issuedWords } from "@/lib/predict";
 // chain 1010 (FOR-14): a filed forecast stamped an hour early has no score of its peak's hour
@@ -121,8 +123,10 @@ function PlaceHead({ slot, s, index, tip }: { slot: Slot; s: SeriesKey; index: P
 function hourNotes(hours: Hour[], unit: string, tz: string): string[] {
   return hours.map((h) => `Hour beginning ${localWords(h.ts, tz)}.${h.lo !== null && h.hi !== null ? ` Band: ${valueWords(h.lo, unit)} to ${valueWords(h.hi, unit)} ${unit}.` : ""}${h.made ? ` Made ${localWords(h.made, tz)}${h.kind ? `, ${h.kind === "live" ? "on the day" : "by the backtest"}` : ""}.` : ""}`);
 }
-function chartSeries(hours: Hour[], withActual: boolean): CatSeries[] {
-  const out: CatSeries[] = [{ name: LABEL, color: "accent", kind: "line", values: hours.map((h) => h.erw) }];
+/** `name`: the name of the first line. It is the ERW forecast's, but for a price whose method is the day before's price
+ *  the line is named for what it is (chain 1010, FOR-12). */
+function chartSeries(hours: Hour[], withActual: boolean, name: string = LABEL): CatSeries[] {
+  const out: CatSeries[] = [{ name, color: "accent", kind: "line", values: hours.map((h) => h.erw) }];
   if (hours.some((h) => h.operator !== null)) out.push({ name: OPERATOR, color: "series-3", kind: "line", dash: "dashed", values: hours.map((h) => h.operator) });
   if (withActual && hours.some((h) => h.actual !== null)) out.push({ name: ACTUAL, color: "ink", kind: "line", values: hours.map((h) => h.actual) });
   return out;
@@ -186,7 +190,7 @@ function Tomorrow({ slot, s, index, scores }: { slot: Slot; s: SeriesKey; index:
       </div>
       <ChartFrame title={`${LABEL} of ${SERIES_WORDS[s].toLowerCase()}: ${dayWords(ser.target_day)}`} legend={band ? [BAND] : undefined}
         tip={<> <Hint words="source" why={src} />{band ? <>, <Hint words="band" why={`${ser.band ?? index.band_rule ?? "The band's rule is not in the file."}${ser.band_coverage_pct !== null && ser.band_coverage_pct !== undefined ? ` Of the past hours scored, ${ser.band_coverage_pct}% fell inside their band.` : ""}`} /></> : null}{hasOp ? null : <>, <Hint words={`operator: ${shortHeld(ser.operator_held)}`} why={opWhy} /></>}</>}>
-        <CategoryChart id={`fc-tomorrow-${slot.mark}`} x={hours.map((h) => h.label)} series={chartSeries(hours, false)} unit={unit} zero={false} height={280} every={6} band={band} notes={hourNotes(hours, unit, tz)}
+        <CategoryChart id={`fc-tomorrow-${slot.mark}`} x={hours.map((h) => h.label)} series={chartSeries(hours, false, s === "price" && dayBeforeDrawn(ser) ? DAY_BEFORE_LINE : LABEL)} unit={unit} zero={false} height={280} every={6} band={band} notes={hourNotes(hours, unit, tz)}
           label={`${LABEL} of ${SERIES_WORDS[s].toLowerCase()} for ${placeWords(slot.place)}, ${dayWords(ser.target_day)}, by the hour of the place's clock (${tz})${hasOp ? `, with the operator's own forecast` : ""}`} />
       </ChartFrame>
       <details className="mb-6 border-b border-rule py-2" data-fc-hours-fold={slot.mark}>
@@ -311,7 +315,7 @@ function PastDay({ slot, s, index, scores, asked }: { slot: Slot; s: SeriesKey; 
     <div className="min-w-0" data-fc-day={slot.mark} data-fc-day-of={day} data-fc-hours={hours.length}>
       <PlaceHead slot={slot} s={s} index={index} />
       <ChartFrame title={`${dayWords(day)}: ${LABEL} and what happened`} legend={band ? [BAND] : undefined} tip={<> <Hint words="source" why={`${madeWords} ${src}`} /></>}>
-        <CategoryChart id={`fc-day-${slot.mark}`} x={hours.map((h) => h.label)} series={chartSeries(hours, true)} unit={unit} zero={false} height={280} every={6} band={band} notes={hourNotes(hours, unit, tz)}
+        <CategoryChart id={`fc-day-${slot.mark}`} x={hours.map((h) => h.label)} series={chartSeries(hours, true, s === "price" && dayBeforeDrawn(ser) && methodOn(ser, day) === "yesterday" ? DAY_BEFORE_LINE : LABEL)} unit={unit} zero={false} height={280} every={6} band={band} notes={hourNotes(hours, unit, tz)}
           label={`${LABEL} of ${SERIES_WORDS[s].toLowerCase()} for ${placeWords(slot.place)} on ${dayWords(day)}, beside what happened, by the hour of the place's clock (${tz})`} />
       </ChartFrame>
       <ToolTable minWidth={360} caption={`${placeWords(slot.place)}, ${dayWords(day)}: each method's mean absolute error over the day, ${unit}`}
@@ -366,6 +370,17 @@ function Verdict({ slots, s, metric }: { slots: Slot[]; s: SeriesKey; metric: Me
     // the day; the sentence says so, and counts the days a forecast was issued on from the rows' kind
     const made = issuedDays(ser);
     const lead = made?.backtest ? "In a backtest of the last 30 days" : "Over the last 30 days";
+    // chain 1010 (FOR-12): a price whose own method is the day before's price is not a forecast set beside itself
+    // ("The two did equally well."): the paragraph says what the line is, then how far it and the week before missed
+    if (s === "price" && dayBeforeDrawn(ser)) {
+      return [
+        <p key={slot.mark} className="mb-2 max-w-3xl text-base" data-fc-verdict={slot.mark} data-fc-rival={w !== null ? "week_ago" : "none"} data-fc-closer="day-before" data-fc-day-before={slot.mark}>
+          <span className="cursor-help" title={dayBeforeWhy(ser, ser.unit, fileOf(slot))}>{DAY_BEFORE_WORDS}</span>{" "}
+          {lead} it missed by {cell("erw", erw)} {u} on average{w !== null ? <>, and simply repeating the week before by {cell("week_ago", w)} {u}</> : null}.
+          {made ? <> <span data-fc-issued-verdict={made.issued} title="Counted by the page from the file's rows of those days: a row made on the day carries the kind live, a row the walk-forward backtest made afterwards the kind backtest.">{issuedWords(made)}</span></> : null}
+        </p>,
+      ];
+    }
     return [
       <p key={slot.mark} className="mb-2 max-w-3xl text-base" data-fc-verdict={slot.mark} data-fc-rival={rival} data-fc-closer={words(erw) === words(other) ? "neither" : erw < other ? "erw" : rival} {...(aside ? { "data-fc-not-compared": aside } : {})}>
         {lead} the ERW&apos;s forecast of {SERIES_WORDS[s].toLowerCase()} for {placeWords(slot.place)} missed by {cell("erw", erw)} {u} on average, and {name} by {cell(rival, other)} {u}. {end}

@@ -161,6 +161,32 @@ export const plainMethods = (words: string) => words.replace(/\b[a-z]+(?:_[a-z0-
 /** A method's name at the head of a table's column, where its full name is on hover. The model's keeps its two words. */
 export const METHOD_SHORT: Record<string, string> = { erw: LABEL, operator: "Operator", yesterday: "Yesterday", week_ago: "Week ago", regression: "Regression", flexible: "Flexible", regression_recent: "Regression, recent" };
 export const methodShort = (id: string, series?: string) => (twoDaysBefore(id, series) ? TWO_DAYS_SHORT : METHOD_SHORT[id] ?? methodWords(id, series));
+/** Chain 1010 (FOR-12): a day-ahead price whose chosen method is the plain rule, the day before's price, is not an ERW
+ *  forecast set beside a rival: the line drawn is the day before's price, and the page says so and names the line so.
+ *  True where the entry's own method is `yesterday` and none of the methods the rule reads has a lower mean absolute
+ *  error over the two years (the entry's method_mae_last_2_years); a place file's price series and a hub of the hubs
+ *  file are judged alike, each by its own method. */
+export function dayBeforeDrawn(x: { method?: string | null; method_mae_last_2_years?: Record<string, number | null> | null } | null | undefined): boolean {
+  if (!x || x.method !== "yesterday") return false;
+  const two = x.method_mae_last_2_years ?? {}, y = two.yesterday;
+  return typeof y === "number" && Object.entries(two).every(([m, v]) => m === "yesterday" || typeof v !== "number" || v >= y);
+}
+export const DAY_BEFORE_WORDS = "At this hub no ERW method has beaten the day before's price over two years, so the line drawn is the day before's price.";
+export const DAY_BEFORE_LINE = "The day before's price";
+/** The hover of that sentence: each method's two year error, from the entry. */
+export function dayBeforeWhy(x: { method_mae_last_2_years?: Record<string, number | null> | null }, unit: string, file: string): string {
+  const two = Object.entries(x.method_mae_last_2_years ?? {}).filter((e): e is [string, number] => typeof e[1] === "number");
+  return `Mean absolute error over the two years the rule reads, ${unit}: ${two.map(([m, v]) => `${m === "yesterday" ? "the day before's price" : methodWords(m, "price").toLowerCase()} ${v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`).join(", ")}. The rule draws the method with the lowest. site/data/${file}, method_mae_last_2_years.`;
+}
+/** The method of one scored day, from the entry's runs of days (first day, last day, method); null where no run holds
+ *  the day or the file carries none. */
+export function methodOn(x: Chosen | null | undefined, day: string | null | undefined): string | null {
+  const cols = x?.method_runs_columns ?? [], at = (n: string) => cols.indexOf(n);
+  if (!day || at("method") < 0) return null;
+  const run = (x?.method_runs ?? []).find((r) => String(r[at("first_day")] ?? "") <= day && day <= String(r[at("last_day")] ?? ""));
+  return run ? String(run[at("method")]) : null;
+}
+
 /** The four methods the page sets side by side everywhere (the chain's list), then any other the score file names and
  *  scores for the series (a method with no row at all for a series has no column there: the flexible model of price
  *  is not a column of demand's tables). */

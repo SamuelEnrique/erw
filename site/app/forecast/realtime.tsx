@@ -24,6 +24,8 @@ import {
   type BandCoverage, type LineHour, type LineScore, type LongBacktest, type MethodWords, type PriceHubsFile, type RtPriceFile,
 } from "@/lib/predictlines";
 import type { Slot } from "./lines";
+// chain 1010 (FOR-12): a hub whose own day-ahead method is the day before's price says so, and its line is named so
+import { DAY_BEFORE_LINE, DAY_BEFORE_WORDS, dayBeforeDrawn, dayBeforeWhy, methodOn } from "@/lib/predict";
 
 const RT_FILE = "predict/rt_price.json";
 const HUBS_FILE = "predict/price_hubs.json";
@@ -61,6 +63,8 @@ type HubShape = {
   tomorrow_columns?: string[]; tomorrow?: Cell[][] | null; tomorrow_held?: string | null;
   history_columns?: string[]; history?: Cell[][] | null; summary?: Record<string, SummaryPart | null | undefined> | null;
   long_backtest?: LongBacktest | null;
+  /** each method's mean absolute error over the two years the choice rule reads (chain 1010, FOR-12, reads it) */
+  method_mae_last_2_years?: Record<string, number | null> | null;
 } & Chosen;
 /** `rt`: the real-time price, beside the hub's day-ahead price. `dah`: the day-ahead price at one more hub. The word is
  *  also the block's mark in the page's data attributes. */
@@ -101,8 +105,11 @@ function PriceBlock({ market, k, title, h, file, hi, rowsColumns, rows, rowsPlac
   const top = withErw.length ? withErw.reduce((a, b) => ((b.erw as number) > (a.erw as number) ? b : a)) : null;
   const low = withErw.length ? withErw.reduce((a, b) => ((b.erw as number) < (a.erw as number) ? b : a)) : null;
   const none = (why: string, words?: string) => <span className="font-sans text-base"><NotHeld words={words} why={why} /></span>;
-  const lines = (hours: LineHour[], withActual: boolean): CatSeries[] => [
-    { name: LABEL, color: "accent", kind: "line", values: hours.map((x) => x.erw) },
+  // chain 1010 (FOR-12): a hub's day-ahead price whose own method is the day before's price: the block says so and the
+  // line is named so (each hub by its own method; the real-time price is not judged here)
+  const plain = market === "dah" && dayBeforeDrawn(h);
+  const lines = (hours: LineHour[], withActual: boolean, name: string = LABEL): CatSeries[] => [
+    { name, color: "accent", kind: "line", values: hours.map((x) => x.erw) },
     ...(M.other && hours.some((x) => x.other !== null) ? [{ name: M.otherName, color: "series-3", kind: "line" as const, dash: "dashed" as const, values: hours.map((x) => x.other) }] : []),
     ...(withActual && hours.some((x) => x.actual !== null) ? [{ name: ACTUAL, color: "ink", kind: "line" as const, values: hours.map((x) => x.actual) }] : []),
   ];
@@ -161,6 +168,7 @@ function PriceBlock({ market, k, title, h, file, hi, rowsColumns, rows, rowsPlac
   return (
     <div className="mb-8 min-w-0" {...mark("", k)} {...mark("hub", h.hub)} {...mark("hours", withErw.length)}>
       <h3 className="mb-2 text-sm font-semibold"><span className="cursor-help" title={made}>{title}</span></h3>
+      {plain ? <p className="mb-2 max-w-3xl text-sm" {...mark("day-before", k)}><span className="cursor-help" title={dayBeforeWhy(h, UNIT, file)}>{DAY_BEFORE_WORDS}</span></p> : null}
       {top && low ? (
         <>
           <div className="mb-4 grid gap-4 sm:grid-cols-3">
@@ -170,7 +178,7 @@ function PriceBlock({ market, k, title, h, file, hi, rowsColumns, rows, rowsPlac
           </div>
           <ChartFrame title={`${LABEL} of ${M.what}: ${dayWords(h.target_day)}`} legend={bandOf(tomorrow) ? [BAND] : undefined}
             tip={<> <Hint words="source" why={made} />{bandOf(tomorrow) ? <>, <Hint words="band" why={`${h.band ?? "The band's rule is not in the file."}${typeof h.band_coverage_pct === "number" ? ` Of the past hours scored, ${h.band_coverage_pct}% fell inside their band.` : ""}`} /></> : null}</>}>
-            <CategoryChart id={`fc-${market}-${k}`} x={tomorrow.map((x) => hourWords(x.hour))} series={lines(tomorrow, false)} unit={UNIT} zero={false} height={280} every={6} band={bandOf(tomorrow)} notes={notes(tomorrow)}
+            <CategoryChart id={`fc-${market}-${k}`} x={tomorrow.map((x) => hourWords(x.hour))} series={lines(tomorrow, false, plain ? DAY_BEFORE_LINE : LABEL)} unit={UNIT} zero={false} height={280} every={6} band={bandOf(tomorrow)} notes={notes(tomorrow)}
               label={`${LABEL} of ${M.what} at ${h.hub} for ${dayWords(h.target_day)}${M.other ? ", with the hub's day-ahead price" : ""}, by the hour of the hub's clock (${tz})`} />
           </ChartFrame>
         </>
@@ -179,7 +187,7 @@ function PriceBlock({ market, k, title, h, file, hi, rowsColumns, rows, rowsPlac
         <div className="mt-4" {...mark("day", k)} {...mark("day-of", day)} data-fc-hours={past.length}>
           <ChartFrame title={`${dayWords(day)}: ${LABEL} of ${M.what} and what happened`} legend={bandOf(past) ? [BAND] : undefined}
             tip={<> <Hint words="source" why={`${made} The file holds ${days[days.length - 1]} to ${days[0]} of the hub's clock${asked && asked !== day ? `; ${asked} is not among them, so the newest day held is drawn` : ""}.`} /></>}>
-            <CategoryChart id={`fc-${market}-day-${k}`} x={past.map((x) => hourWords(x.hour))} series={lines(past, true)} unit={UNIT} zero={false} height={260} every={6} band={bandOf(past)} notes={notes(past)}
+            <CategoryChart id={`fc-${market}-day-${k}`} x={past.map((x) => hourWords(x.hour))} series={lines(past, true, plain && methodOn(h, day) === "yesterday" ? DAY_BEFORE_LINE : LABEL)} unit={UNIT} zero={false} height={260} every={6} band={bandOf(past)} notes={notes(past)}
               label={`${LABEL} of ${M.what} at ${h.hub} on ${dayWords(day)}, beside ${M.other ? "the hub's day-ahead price and " : ""}what happened, by the hour of the hub's clock (${tz})`} />
           </ChartFrame>
         </div>

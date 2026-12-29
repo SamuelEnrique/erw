@@ -116,7 +116,12 @@ class EveryPlace(unittest.TestCase):
             self.assertGreater(back, 0)
             self.assertTrue(0 < n < 30, n)
             w = self.drawn[("region-tex", s)]["words"]
-            self.assertTrue(w.startswith("In a backtest of the last 30 days the ERW's forecast of "), w)
+            if s == "demand":
+                self.assertTrue(w.startswith("In a backtest of the last 30 days the ERW's forecast of "), w)
+            else:
+                # FOR-12 (the same chain): Texas's price line is the day before's price, and the paragraph says that
+                # first; the 30 days are still called a backtest and the days issued are still counted
+                self.assertIn("In a backtest of the last 30 days it missed by ", w)
             self.assertIn(f"{n} of those 30 days", w)
 
     def test_the_report_card_says_it_too(self):
