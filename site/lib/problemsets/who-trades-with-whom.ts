@@ -169,7 +169,8 @@ export async function build(): Promise<Built> {
     line: ["a_report_mwh = ", ca, "; hours_a = ", cha, "; hours_b = ", chb],
     steps: [[`In region_pairs, the row with a CAL, b MEX, year ${cy}. Above zero: power from California to Mexico.`],
       ["a_report_mwh, California's report: ", ca, ", over hours_a, ", cha, "."], ["hours_b: ", chb, ". b_report_mwh and gap_mwh are empty: Mexico's operators file nothing with EIA's Form EIA-930."]],
-    why: "Flows across the borders with Canada and Mexico are known from the United States side only, so they cannot be checked against a second report.",
+    // chain 1010 (TEA-16): the flow is not unknown on the other side, it is only not in EIA's file
+    why: "EIA's form is filed by United States operators, so its file holds one side. For a second report look to the neighbour: Ontario's operator publishes the flow on each of its interties.",
   };
 
   // ---------------------------------------------------------------- t7: a month reported over part of its hours
