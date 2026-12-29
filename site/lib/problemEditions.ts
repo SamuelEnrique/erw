@@ -41,5 +41,35 @@ export function editionHolds(slug: string, date: string): boolean {
 }
 export const editionPath =(slug: string, date: string) => `/learn/problems/${slug}/${date}`;
 export const teacherPath = (slug: string, date: string) => `/learn/problems/${slug}/${date}/teacher`;
+/** Chain 1010 (TEA-17): the questions of an edition whose data file still holds the answer. An edition's students' copy
+ *  shows no answer, but each question comes with a file of the rows it needs, and for a figure the page computes by a
+ *  rule or a model (a bill's lines, a severance tax, a plant's revenue, the network's flows) the file's row IS that
+ *  figure, under its check key. A question counts when its file has a row with no entity whose name is the key of a
+ *  figure of its answer. Not counted: a figure read from a page file (pf|...: an input, as a table's row is), and the
+ *  assumed round trip of the game's battery, which the question states and does not ask for. Returns the titles of
+ *  the sets in which every question counts, and how many other questions do; null when a file cannot be read. */
+const ASSUMED = new Set(["battery|round_trip_pct"]);
+export function answersInFiles(date: string): { whole: string[]; others: number; ids: string[] } | null {
+  const e = edition(date);
+  if (!e) return null;
+  try {
+    const whole: string[] = [], ids: string[] = [];
+    let others = 0;
+    for (const s of e.sets) {
+      const held = s.questions.filter((q) => {
+        if (!/^\/problems\/\d{4}-\d{2}-\d{2}\/[a-z0-9-]+\.csv$/.test(q.csv)) return false;
+        const keys = q.answer.flatMap((p) => (typeof p === "string" ? [] : [p.k])).filter((k) => !k.startsWith("pf|") && !k.startsWith("calc|") && !ASSUMED.has(k));
+        if (!keys.length) return false;
+        const lines = fs.readFileSync(path.join(process.cwd(), "public", ...q.csv.split("/").filter(Boolean)), "utf-8").split(/\r?\n/).filter((ln) => !ln.startsWith("#"));
+        return keys.some((k) => lines.some((ln) => ln.includes(`,,${k},`) || ln.includes(`,,"${k}",`)));
+      });
+      ids.push(...held.map((q) => `${s.slug}-${q.id}`));
+      if (held.length && held.length === s.questions.length) whole.push(s.title); else others += held.length;
+    }
+    return { whole, others, ids };
+  } catch { return null; }
+}
+/** "four" for 4: a count in a sentence, in words up to twelve. */
+export const countWord = (n: number) => ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"][n] ?? String(n);
 /** "15 October 2026" for 2026-10-15. */
 export const longDate = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
