@@ -72,6 +72,17 @@ export const CAPACITY_WORDS: Record<string, string> = {
   nyiso: "Not shown: New York's capacity prices are held and their license is under review",
   spp: "None: SPP has no capacity market",
 };
+/** Chain 1010, item BAT-07: the grids whose page says, beside NPV, what leaving the capacity payment out means for the
+ * battery shown, and the published benchmark the sentence is priced at. California's resource adequacy is the one: the
+ * larger part of a California battery's income is not on the page. The owner's list of chain 1010 names the state
+ * regulator's 2026 benchmark, a price per kW-month; the repository holds no source for that figure, and a publisher's
+ * number is typed here only with its link, so the entry is null and the page states what each USD 1 per kW-month is
+ * worth instead. Fill the entry
+ * (the figure in USD per kW-month, who publishes it, the document and its address) and the page draws the list's
+ * sentence: "Leaves out resource adequacy, about USD ... per kW a year for this battery at the state regulator's 2026
+ * benchmark (... per kW-month on the ... MW it can hold for four hours). With it this battery's NPV would be USD ...". */
+export type CapacityBenchmark = { year: number; usdPerKwMonth: number; who: string; source: string; url: string };
+export const CAPACITY_BENCHMARK: Record<string, CapacityBenchmark | null> = { caiso: null };
 
 /** Lazard, "Levelized Cost of Energy+", June 2025, LCOS v10.0, utility-scale standalone storage, the midpoint of its low
  * and high: 100 MW / 200 MWh (capital 610 USD/kW, fixed O&M 11.2 USD/kW-yr) and 100 MW / 400 MWh (1,110 and 22), the

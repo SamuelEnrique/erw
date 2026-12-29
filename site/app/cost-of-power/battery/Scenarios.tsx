@@ -39,9 +39,9 @@ import { createContext, useCallback, useContext, useMemo, useState, type ReactNo
 import { ScenarioBlock, ScenarioPanel, ScenarioState, Sensitivity, useScenarios, type Bar as ChartBar, type Cell, type Chart, type Field, type Row, type Side, type Values, type View } from "@/components/decisions/ScenarioBlock";
 import { SeriesChart } from "@/components/tool/SeriesChart";
 import { HeadlineNumber, HeadlineRow, Tip } from "@/components/tool/ToolPage";
-import { STRATEGIES, badMonth, coverage, inputsKey, last36, lastThreeYears, lastTwelve, monthName, sumOf, usdShort, yearKw, type Inputs, type Month, type Year } from "@/lib/batterystack";
+import { CAPACITY_BENCHMARK, STRATEGIES, badMonth, coverage, inputsKey, last36, lastThreeYears, lastTwelve, monthName, sumOf, usdShort, yearKw, type Inputs, type Month, type Year } from "@/lib/batterystack";
 import {
-  KEYS, MODEL, OPTIONS, REVENUE_KEY, SPECS, type YearRevenue, bound, cellTotals, clampWords, contractYear, coverage as coverageOf, debtUsd, defaultsOf, differenceWords, differing, equityIn, flows, isOldParam, isScenarioParam, merchantShare, npvPerEquity, parseScenarios, paybackYear,
+  KEYS, MODEL, OPTIONS, REVENUE_KEY, SPECS, type YearRevenue, bound, capacityAt, heldMw, cellTotals, clampWords, contractYear, coverage as coverageOf, debtUsd, defaultsOf, differenceWords, differing, equityIn, flows, isOldParam, isScenarioParam, merchantShare, npvPerEquity, parseScenarios, paybackYear,
   irrWords, noRangeOf, projection, rangesOf, resultOf, scenarioQuery, sensitivityIn, sensitivityKeys, stepState, stepsOffered, type Assumptions, type Ctx, type Key, type Mode, type Scenarios as Both, type StepCase, type StepState, type Steps,
   debtYears,
 } from "@/lib/battery/finance";
@@ -167,6 +167,31 @@ function useA(x: Inputs, ms: Month[]) {
   return { a, model, contracted, y, ctx, months: model ? ms : revenue(a.rte, a.cycles)?.months ?? ms, win };
 }
 
+/** Chain 1010, item BAT-07: beside NPV, for a grid whose capacity payment the page leaves out (lib/batterystack.ts,
+ * CAPACITY_BENCHMARK: California's resource adequacy), what that payment comes to for the battery shown and what it does
+ * to scenario A's NPV. `kw` is the revenue per kW the NPV beside it was worked out on. With a published benchmark held
+ * (the figure and its link) it is the owner's sentence; with none, what each USD 1 per kW-month comes to. No sign is
+ * stated: the NPV, or the move, is a number. Nothing is drawn for a grid outside the list. */
+function CapacityLeftOut({ x, where, a, kw, ctx }: { x: Inputs; where: "headline" | "sentence"; a: Assumptions; kw: number | null; ctx: Ctx }) {
+  if (!(x.grid in CAPACITY_BENCHMARK)) return null;
+  if (kw === null) return null;
+  const b = CAPACITY_BENCHMARK[x.grid];
+  const scale = 1000 * x.mw, held = heldMw(a.rte, x.dur);
+  const npvWith = (cap: number) => resultOf(a, kw, { ...ctx, capacity: cap }).npv;
+  if (b) {
+    const cap = capacityAt(b.usdPerKwMonth, a.rte, x.dur);
+    return (
+      <span data-capacity-left-out={where} data-capacity-kw={cap}> Leaves out resource adequacy, about USD {num(cap, 0)} per kW a year for this battery at {b.who}&apos;s {b.year} benchmark
+        ({plain(b.usdPerKwMonth)} per kW-month on the {num(held, 3)} MW it can hold for four hours; <a href={b.url}>{b.source}</a>). With it this battery&apos;s NPV would be {usd(npvWith(cap) * scale)}.</span>
+    );
+  }
+  const one = capacityAt(1, a.rte, x.dur);
+  return (
+    <span data-capacity-left-out={where} data-capacity-kw=""> Leaves out resource adequacy, and this page holds no price of it. Full, this battery can hold {num(held, 3)} MW of each MW of its power for four hours.
+      Each USD 1 per kW-month paid on that is USD {num(one)} per kW a year and moves this battery&apos;s NPV by {usd((npvWith(one) - npvWith(0)) * scale)}.</span>
+  );
+}
+
 /** The summary sentence and the headline numbers, computed from scenario A. At the model's own efficiency and
  * cycle limit, with no contract, every figure carries the check key the page always wrote (bs|<inputs>|<stat>, the
  * inputs with A's fixed O&M and debt payments), so scripts/check-values.mjs recomputes it from the table. With a
@@ -209,7 +234,7 @@ export function BatteryHeadline({ ms, x, gridName, gridFrom }: { ms: Month[]; x:
     cover: <HeadlineNumber key="cover" label="Debt coverage, last twelve months" value={noDebt ? <span data-no-debt="2">No debt</span> : <><V pre={key} s="cover" v={cover} keyed={keyed} /><span className="ml-1 font-sans text-sm text-muted">times</span></>}
       note={l12 ? <>{monthName(l12[0].m)} to {monthName(l12[11].m)}: {contracted ? <span data-headline-contract="2">scenario A&apos;s contract ({plain(a.cshare)} percent at USD {plain(a.cprice)} per kW-month) plus the market on the rest, </span> : "revenue "}less fixed O&amp;M, over debt payments of USD <U pre={key} s="ds" v={y.ds} /> a year: scenario A&apos;s debt, {plain(a.share)} percent of the cost at {plain(a.rate)} percent over {plain(debtYears(a))} years.</> : <>No twelve consecutive months are held.</>} />,
     npv: <HeadlineNumber key="npv" label="NPV at the hurdle rate" value={r ? <span data-headline-raw={r.npv}>{money(r.npv)}</span> : none}
-      note={r ? <>To equity, scenario A, at {plain(a.hurdle)} percent{afterTax(a, ", ")}: USD {num(r.npv)} per kW for {size}.</> : <>No twelve consecutive months are held.</>} />,
+      note={r ? <>To equity, scenario A, at {plain(a.hurdle)} percent{afterTax(a, ", ")}: USD {num(r.npv)} per kW for {size}.<CapacityLeftOut x={x} where="headline" a={a} kw={kw} ctx={ctx} /></> : <>No twelve consecutive months are held.</>} />,
     irr: <HeadlineNumber key="irr" label="IRR" value={r ? (r.irr === null || r.irrWhy.kind === "noequity" ? <span className="text-muted" data-headline-raw="">none</span> : <span data-headline-raw={r.irr}>{num(r.irr, 1)}<span className="ml-1 font-sans text-sm text-muted">percent</span></span>) : none}
       note={r ? (r.irrWhy.kind === "noequity" || r.irrWhy.kind === "several" ? <>To equity, scenario A{afterTax(a, ", ")}: {irrWords(r.irrWhy, (v) => num(v, 1))}.</> : r.irr === null ? <>To equity, scenario A{afterTax(a, ", ")}: no single rate from -99 to 1,000 percent sets NPV to zero.</> : <>To equity, scenario A, a year{afterTax(a, ", ")}.</>) : <>No twelve consecutive months are held.</>} />,
     toll: <HeadlineNumber key="toll" label="Toll for 1.25 times coverage" value={r ? (r.toll === null ? <span className="text-muted" data-headline-raw="">no debt</span> : <span data-headline-raw={r.toll}>USD {num(r.toll)}<span className="ml-1 font-sans text-sm text-muted">per kW-month</span></span>) : none}
@@ -462,6 +487,7 @@ export function Scenarios({ x, carbon = null, carbonMarginal = null, carbonOn = 
         sentence={cols.a.r ? (
           <p className="mt-3 max-w-3xl text-sm" data-npv-sentence="a">
             Scenario A, {size}: at a hurdle rate of {plain(s.a.hurdle)} percent{afterTax(s.a, " and ")}, NPV is {usd(cols.a.r.npv * scale)}.
+            <CapacityLeftOut x={x} where="sentence" a={s.a} kw={cols.a.rev?.l12 ?? null} ctx={ctx} />
           </p>
         ) : null}
         chart={null}

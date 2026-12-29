@@ -230,8 +230,24 @@ export const revenueInYear = (a: Assumptions, revKw: number, t: number, ctx: Ctx
 };
 /** Session 297: what a year's figures need beyond the assumptions: the grid's peak stress event's window revenue,
  * USD per kW (each repeat adds it once, spread evenly over the life's years), and the battery's hours (the
- * augmentation cost is per kWh added, and the library is per kW). Both 0 when absent, which moves nothing. */
-export type Ctx = { peak?: number; hours?: number };
+ * augmentation cost is per kWh added, and the library is per kW). Both 0 when absent, which moves nothing.
+ * `capacity` (chain 1010, item BAT-07): an income called capacity, USD per kW a year, 0 when absent. */
+export type Ctx = { peak?: number; hours?: number; capacity?: number };
+/** Chain 1010, item BAT-07: the income called capacity, USD per kW of the battery a year: 0 by default, so every
+ * figure of the page is what it was. Where it is given it is added to each year's income, the same in every year of
+ * the life (no degradation, no price path), beside the contract and the market, and is taxed as they are. The page
+ * gives it only to say what NPV would be with a capacity payment it does not hold (California's resource adequacy). */
+export const capacityYear = (ctx: Ctx = {}) => ctx.capacity ?? 0;
+/** The hours a capacity product is counted over here: four, California's resource adequacy as the owner's list of
+ * chain 1010 states it ("the 0.927 MW it can hold for four hours"). */
+export const RA_HOURS = 4;
+/** The power a full battery of `dur` hours can hold for `hours` hours, MW per MW of rated power: min(1, dur x eta /
+ * hours), eta the one-way efficiency (the square root of the round trip, `rte` percent), the cap section 3.3 of the
+ * method note puts on a product. 0.927 for 4 hours at 86 percent. */
+export const heldMw = (rte: number, dur: number, hours = RA_HOURS) => Math.min(1, (dur * Math.sqrt(rte / 100)) / hours);
+/** A capacity price in USD per kW-month, as income in USD per kW of the battery a year: twelve months on the power it
+ * can hold. */
+export const capacityAt = (usdPerKwMonth: number, rte: number, dur: number, hours = RA_HOURS) => usdPerKwMonth * 12 * heldMw(rte, dur, hours);
 /** Session 297: the augmentation paid in year t, USD per kW: under the fade method, every `aug` years but the last,
  * the capacity lost since the last restoration, times the hours, times the cost per kWh; 0 otherwise. */
 export const augmentationCost = (a: Assumptions, t: number, ctx: Ctx = {}) =>
@@ -242,9 +258,10 @@ export const contractYear = (a: Assumptions) => ((a.cshare ?? 0) / 100) * (a.cpr
 /** The uncontracted share of the battery, a fraction: 1 with no contract (an older set of assumptions, without the two keys, is read as one). */
 export const merchantShare = (a: Assumptions) => 1 - (a.cshare ?? 0) / 100;
 /** Income in year t, USD per kW: for the debt's years the contract plus the uncontracted share of the market revenue;
- * after them the whole battery in the market. At a contract share of 0 this is the market revenue in every year. */
+ * after them the whole battery in the market. At a contract share of 0 this is the market revenue in every year.
+ * Chain 1010, item BAT-07: plus the income called capacity, 0 unless the context gives one. */
 export const incomeInYear = (a: Assumptions, revKw: number, t: number, ctx: Ctx = {}) =>
-  t <= debtYears(a) ? contractYear(a) + merchantShare(a) * revenueInYear(a, revKw, t, ctx) : revenueInYear(a, revKw, t, ctx);
+  capacityYear(ctx) + (t <= debtYears(a) ? contractYear(a) + merchantShare(a) * revenueInYear(a, revKw, t, ctx) : revenueInYear(a, revKw, t, ctx));
 /** Session 11408, decided by chain 795 on 29 November 2026 (the battery audit's finding 8,
  * docs/reviews/battery-model-audit-2026-11-20.md): federal income tax at the scenario's rate (21 percent by default,
  * Internal Revenue Code section 11), on income less fixed O&M, augmentation, the debt's interest and depreciation;
@@ -364,7 +381,8 @@ export function breakevenToll(a: Assumptions, target = TARGET): number | null {
 export function merchantTail(a: Assumptions, revKw: number, ctx: Ctx = {}): { years: number; from: number; to: number; pv: number } {
   const dy = debtYears(a);
   let pv = 0;
-  for (let t = dy + 1; t <= a.life; t++) pv += (revenueInYear(a, revKw, t, ctx) - a.fom - augmentationCost(a, t, ctx) - taxInYear(a, revKw, t, ctx)) / (1 + a.hurdle / 100) ** t;
+  // chain 1010, BAT-07: the income called capacity (0 unless given) is in these years' income as in the flows
+  for (let t = dy + 1; t <= a.life; t++) pv += (capacityYear(ctx) + revenueInYear(a, revKw, t, ctx) - a.fom - augmentationCost(a, t, ctx) - taxInYear(a, revKw, t, ctx)) / (1 + a.hurdle / 100) ** t;
   return { years: Math.max(0, a.life - dy), from: dy + 1, to: a.life, pv };
 }
 
