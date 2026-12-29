@@ -38,7 +38,7 @@ export async function PeakPremiumView({ under }: { under?: ReactNode } = {}) {
       </p>
       <p className="mb-2 max-w-3xl text-sm text-muted">
         By hub and year: the spread of the 16:00 to 21:00 peak block against midday and
-        overnight, the tail of the distribution, and scarcity and negative-price intervals. Computed from every 15-minute settlement interval since
+        the other 15 hours, the tail of the distribution, and scarcity and negative-price intervals. Computed from every 15-minute settlement interval since
         2015, with no cap or exclusion. <Link href="/data/methods/ercot_peak_premium">Method</Link>.
       </p>
       {lastInput ? <p className="mb-6 text-xs text-muted">{lastInput}</p> : null}
@@ -51,7 +51,7 @@ export async function PeakPremiumView({ under }: { under?: ReactNode } = {}) {
           annual={compact(annual.data)}
           monthly={monthly.ok ? compact(monthly.data) : []}
           monthlyError={monthly.ok ? (monthly.data.length ? null : "the table returned no rows") : monthly.reason}
-          citeAnnual={<Cite tables={[ANNUAL]} note="Blocks by the local (America/Chicago) hour an interval starts: overnight 21:00 to 12:00, midday 12:00 to 16:00, peak 16:00 to 21:00" />}
+          citeAnnual={<Cite tables={[ANNUAL]} note="Blocks by the local (America/Chicago) hour an interval starts: the other 15 hours 21:00 to 12:00, midday 12:00 to 16:00, peak 16:00 to 21:00" />}
           citeMonthly={<Cite tables={[MONTHLY]} note="Calendar months in America/Chicago" />}
         />
       )}

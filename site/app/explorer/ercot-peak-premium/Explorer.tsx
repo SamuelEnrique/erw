@@ -13,7 +13,7 @@ import { sourceOf } from "@/lib/explore/source";
 export type Row = { e: string; v: string; t: string; x: number };
 
 const BLOCKS = [
-  { key: "overnight", label: "Overnight", hours: "21:00 to 12:00" },
+  { key: "overnight", label: "The other 15 hours", hours: "21:00 to 12:00" },
   { key: "midday", label: "Midday", hours: "12:00 to 16:00" },
   { key: "peak", label: "Peak", hours: "16:00 to 21:00" },
   { key: "all", label: "All intervals", hours: "24 hours" },
@@ -93,7 +93,7 @@ export function Explorer({
   const monthLines: Line[] = [
     { label: "Peak median", points: byMonth("peak_median"), color: "accent" },
     { label: "Midday median", points: byMonth("midday_median"), color: "muted" },
-    { label: "Overnight median", points: byMonth("overnight_median"), color: "ink" },
+    { label: "The other 15 hours, median", points: byMonth("overnight_median"), color: "ink" },
   ];
   const hubName = hub.split(":")[1];
 

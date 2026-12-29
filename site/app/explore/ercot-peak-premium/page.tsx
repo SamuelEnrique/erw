@@ -9,7 +9,7 @@ import { ChartFrame, HeadlineNumber, HeadlineRow, Tip, ToolSection, ToolTable } 
 import { headers } from "@/lib/data";
 import { MONTHS, choose, isoKey, longTime, type Params } from "@/lib/explore";
 import {
-  ANNUAL, BLOCKS, FIGURES, MEANS, MONTHLY, SIDE, STATS, THESIS_HUB, fullYear, lastInput, partialMonth, periodTs, valueOf, type Row,
+  ANNUAL, BLOCKS, FIGURES, MEANS, MONTHLY, SIDE, STATS, THESIS_HUB, dayShape, fullYear, lastInput, partialMonth, periodTs, spreadGap, tradedPremium, valueOf, type Row,
 } from "@/lib/explore/peakpremium";
 import { sourceOf } from "@/lib/explore/source";
 import { node, price } from "@/lib/format";
@@ -55,12 +55,14 @@ export default async function PeakPremiumExplorer({ searchParams }: { searchPara
       detail={input ? <>The newest 15-minute interval the tables were computed from starts {longTime(input)} (the tables&apos; header); the year and the month it falls in are partial, and are marked so below.</> : null}
     />
   );
-  const frame = (filters: React.ReactNode, body: React.ReactNode, rows?: DrawnRows) => (
+  // chain 1010, item PRI-17: `shape`, the sentence after the definition (what the premium is not, with the traded
+  // block's own premium of the periods chosen, lib/explore/peakpremium.ts); with no rows it ends at "block"
+  const frame = (filters: React.ReactNode, body: React.ReactNode, rows?: DrawnRows, shape: string = dayShape([])) => (
     <ExploreFrame
       rows={rows}
       id="ercot-peak-premium"
       title="ERCOT peak premium"
-      definition={<>The peak premium is how much higher and how much wider ERCOT&apos;s real-time price runs from 16:00 to 21:00 than at midday: the peak median minus the midday median, and the peak block&apos;s interquartile range (Q3 minus Q1), for each hub and each year or month since 2015.</>}
+      definition={<>The peak premium is how much higher and how much wider ERCOT&apos;s real-time price runs from 16:00 to 21:00 than at midday: the peak median minus the midday median, and the peak block&apos;s interquartile range (Q3 minus Q1), for each hub and each year or month since 2015.{" "}<span data-day-shape="1">{shape}</span></>}
       fresh={fresh}
       filters={filters}
       method={{ href: "/data/methods/ercot_peak_premium", label: "ERCOT peak premium" }}
@@ -161,6 +163,13 @@ export default async function PeakPremiumExplorer({ searchParams }: { searchPara
     .filter((r) => r.variable === variable)
     .map((r) => ({ t: new Date(r.ts_utc).getTime() / 1000, v: r.value }));
   const lastHeld = heldYears[heldYears.length - 1];
+  // chain 1010, item TEA-22: the fourth headline figure of one year, or "not held" when one of its three rows is missing
+  const Gap = ({ y }: { y: number }) => {
+    const x = spreadGap(rows, y, month);
+    return x === undefined ? <span data-computed-not-held={y} className="text-muted">not held</span> : <span data-spread-gap={y} data-raw={x} title={`${table}, ${name}, ${when(y)}: peak_iqr less (midday_q3 less midday_q1)`}>{price(x)}</span>;
+  };
+  // chain 1010, item PRI-17: the traded on-peak block's premium over off-peak in each period chosen, from three rows
+  const shape = dayShape(pair.map((y) => ({ when: when(y), usd: tradedPremium(rows, y, month) })));
 
   const body = (
     <>
@@ -170,6 +179,17 @@ export default async function PeakPremiumExplorer({ searchParams }: { searchPara
             tip={<Tip id={`source-${v}`} label={`where ${label.toLowerCase()} comes from`}>{sourceOf(key(v, to), name)}</Tip>}
             note={from !== to ? <>{mark(from)}: <N v={v} y={from} unit="USD/MWh" />{has(v, from) ? " USD/MWh" : null}</> : undefined} />
         ))}
+        {/* chain 1010, item TEA-22: a fourth figure, how much wider the peak block spreads than the midday block: the
+            peak block's IQR less the midday block's, three rows of the table (spreadGap). It is no row, so it carries
+            no check key; its hover says what it is made of. It is drawn in HeadlineNumber's own look but with marks of
+            its own (data-computed-...): scripts/peak-premium-figures.mjs and the replication count the figures that are
+            rows of the tables by HeadlineNumber's markup and by the words "not held", and this one is not theirs to
+            count; tests/test_c1010_pri17.py holds it. */}
+        <div className="border-t-2 border-accent pt-2" data-computed-figure="spread-gap">
+          <div data-computed-label="1" className="text-xs uppercase tracking-wide text-muted">{`Peak-block IQR minus midday-block IQR, ${name}, ${mark(to)}`}<span className="normal-case tracking-normal" data-tip-open="above"><Tip id="source-spread-gap" label="where peak-block IQR minus midday-block IQR comes from">Worked out on this page from three rows of {table} for {name}: the peak block&apos;s interquartile range (peak_iqr) less the midday block&apos;s (midday_q3 less midday_q1). It says how much wider prices spread from 16:00 to 21:00 than from 12:00 to 16:00.</Tip></span></div>
+          <div className="mt-1 font-serif text-3xl tabular-nums text-ink"><Gap y={to} />{spreadGap(rows, to, month) !== undefined ? <span className="ml-1 font-sans text-sm text-muted">USD/MWh</span> : null}</div>
+          {from !== to ? <div data-computed-under="1" className="mt-1 text-xs leading-snug text-muted">{mark(from)}: <Gap y={from} />{spreadGap(rows, from, month) !== undefined ? " USD/MWh" : null}</div> : null}
+        </div>
       </HeadlineRow>
 
       <ChartFrame title={`The thesis chart: ${name}, ${when(from)}${from !== to ? ` against ${when(to)}` : ""}`}
@@ -248,7 +268,7 @@ export default async function PeakPremiumExplorer({ searchParams }: { searchPara
             lines={[
               { label: "Peak median", points: byMonth("peak_median"), color: "accent" },
               { label: "Midday median", points: byMonth("midday_median"), color: "muted" },
-              { label: "Overnight median", points: byMonth("overnight_median"), color: "ink" },
+              { label: "The other 15 hours, median", points: byMonth("overnight_median"), color: "ink" },
             ]} />
         )}
       </ChartFrame>
@@ -266,5 +286,5 @@ export default async function PeakPremiumExplorer({ searchParams }: { searchPara
   return frame(filters, body, {
     table, entity: hub, start: `${Math.min(from, to)}-01-01`, end: `${Math.max(from, to) + 1}-01-01`,
     words: `${table}, ${node(hub)}, ${Math.min(from, to)} to ${Math.max(from, to)}${month ? " (every month of those years: the download does not filter by month)" : ""}`,
-  });
+  }, shape);
 }

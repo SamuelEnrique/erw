@@ -12,7 +12,7 @@ export type PeakPremiumDecision = { key: string; text: string; def: string; sour
 
 export const PEAK_PREMIUM_DECISIONS: PeakPremiumDecision[] = [
   { key: "blocks",
-    text: "The day is cut into three blocks by the local clock hour in which a 15-minute interval starts: overnight from 21:00 to 12:00, midday from 12:00 to 16:00, peak from 16:00 to 21:00.",
+    text: "The day is cut into three blocks by the local clock hour in which a 15-minute interval starts: the other 15 hours from 21:00 to 12:00, midday from 12:00 to 16:00, peak from 16:00 to 21:00.",
     def: "These hours on every day of the year, weekends and holidays included. It is not the industry's on-peak block (the 16 hours from 06:00 to 22:00 on weekdays), so no traded on-peak price compares with the blocks' figures. The median and the mean of those 16 weekday hours, at these real-time prices and with holidays left in, stand in the section \"Means and the traded block beside the medians\" (decided by chain 795 on 29 November 2026).",
     source: "The thesis the chart was built for; docs/methods/ercot_peak_premium.md, \"Time-of-day blocks\". ERCOT's market monitor places the tightest hours at about 4 to 5 p.m. in the past and at 7 to 9 p.m. now (Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity Markets, May 2026, page 5): both are inside the peak block." },
   { key: "premium",
@@ -37,7 +37,7 @@ export const PEAK_PREMIUM_DECISIONS: PeakPremiumDecision[] = [
     source: "Session 403; the hubs are the entities of ercot_peak_premium_annual." },
   { key: "local-time",
     text: "A year and a month are ERCOT's own: the local (America/Chicago) year and calendar month in which an interval starts, daylight saving included.",
-    def: "Central time. The day the clocks go forward has 92 intervals and the day they go back 100; only the overnight block changes.",
+    def: "Central time. The day the clocks go forward has 92 intervals and the day they go back 100; only the block of the other 15 hours changes.",
     source: "docs/methods/ercot_peak_premium.md, \"Input\" and \"Time-of-day blocks\"." },
   { key: "years",
     text: "With no year named the page sets the first year held against the newest complete one; a year or a month not yet over is marked partial and is never the default second year.",

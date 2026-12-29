@@ -1,7 +1,11 @@
 // Energy Research Warehouse (ERW) site, session 403: the ERCOT peak premium explorer's own parts
 // (/explore/ercot-peak-premium; the frame is components/explore/Explore.tsx). It reads the two derived tables
 // ercot_peak_premium_annual and ercot_peak_premium_monthly (docs/methods/ercot_peak_premium.md) as they stand, and
-// computes nothing: every figure it shows is a row of one of them, with that row's check key.
+// computes nothing: every figure it shows is a row of one of them, with that row's check key. Chain 1010 (items PRI-17
+// and TEA-22): but two, the traded block's premium over off-peak and the peak spread less the midday spread, each made
+// of three rows here (tradedPremium and spreadGap below) and drawn with no check key, since neither is a row.
+// The block of 21:00 to 12:00 is "The other 15 hours" on the page (its label was the one word overnight: it is the night and the whole
+// morning); the tables' columns keep the name overnight.
 
 export const ANNUAL = "ercot_peak_premium_annual";
 export const MONTHLY = "ercot_peak_premium_monthly";
@@ -11,7 +15,7 @@ export type Row = { entity: string; variable: string; ts_utc: string; value: num
 
 /** The four time-of-day blocks, by the local (America/Chicago) hour an interval starts (the method note's table). */
 export const BLOCKS = [
-  { key: "overnight", label: "Overnight", hours: "21:00 to 12:00" },
+  { key: "overnight", label: "The other 15 hours", hours: "21:00 to 12:00" },
   { key: "midday", label: "Midday", hours: "12:00 to 16:00" },
   { key: "peak", label: "Peak", hours: "16:00 to 21:00" },
   { key: "all", label: "All intervals", hours: "24 hours" },
@@ -54,7 +58,7 @@ export const SIDE = [
   { v: "peak_iqr", label: "Peak-block IQR (Q3 minus Q1)", unit: "USD/MWh" },
   { v: "midday_median", label: "Midday median (12:00 to 16:00)", unit: "USD/MWh" },
   { v: "peak_minus_midday_median", label: "Peak median minus midday median", unit: "USD/MWh" },
-  { v: "overnight_median", label: "Overnight median (21:00 to 12:00)", unit: "USD/MWh" },
+  { v: "overnight_median", label: "The other 15 hours, median (21:00 to 12:00)", unit: "USD/MWh" },
   { v: "all_median", label: "Median, all intervals", unit: "USD/MWh" },
   { v: "all_p999", label: "99.9th percentile, all intervals", unit: "USD/MWh" },
   { v: "all_max", label: "Maximum, all intervals", unit: "USD/MWh" },
@@ -93,6 +97,60 @@ export function periodTs(year: number, month: number | null): string {
 export function valueOf(rows: Row[], variable: string, ts: string): number | undefined {
   const t = new Date(ts).getTime();
   return rows.find((r) => r.variable === variable && new Date(r.ts_utc).getTime() === t)?.value;
+}
+
+// ---- chain 1010, items PRI-17 and TEA-22: the two figures the page works out from rows of the table ----------------
+// Until this chain the page computed nothing. These two are each made of three rows of the table for one hub and one
+// period, on the page, so that they follow the hub, the years and the month the filters choose; neither is typed.
+
+/** Weekdays (Monday to Friday) of a year, or of one calendar month of it. */
+export function weekdays(y: number, month: number | null): number {
+  const first = Date.UTC(y, month ? month - 1 : 0, 1), end = month ? Date.UTC(y, month, 1) : Date.UTC(y + 1, 0, 1);
+  let n = 0;
+  for (let t = first; t < end; t += 86_400_000) {
+    const d = new Date(t).getUTCDay();
+    if (d !== 0 && d !== 6) n++;
+  }
+  return n;
+}
+
+/** PRI-17: the premium of the traded on-peak block, USD/MWh: the mean price of the 06:00 to 22:00 weekday block
+ *  (`traded_mean`) less the mean of every other interval of the period ("off-peak"). The table holds no off-peak mean;
+ *  it follows from three rows: off-peak = (all_mean x n_intervals less traded_mean x k) / (n_intervals less k), where
+ *  k is the block's count of intervals, 64 on each weekday (the clocks change on a Sunday at 02:00, so no weekday gains
+ *  or loses one; holidays are left in, as the builder leaves them). Only for a period that is over: a year or a month
+ *  short of its intervals has no k the calendar can give, and no figure. */
+export function tradedPremium(rows: Row[], y: number, month: number | null): number | undefined {
+  const ts = periodTs(y, month);
+  const all = valueOf(rows, "all_mean", ts), traded = valueOf(rows, "traded_mean", ts), n = valueOf(rows, "n_intervals", ts);
+  if (all === undefined || traded === undefined || n === undefined) return undefined;
+  if (n !== (month ? fullMonth(y, month) : fullYear(y))) return undefined;
+  const k = weekdays(y, month) * 64;
+  return k > 0 && n > k ? traded - (all * n - traded * k) / (n - k) : undefined;
+}
+
+/** PRI-17: the sentence under the page's definition. The premium of each period named is rounded to the dollar; a
+ *  period with no figure (not over, or not held) is left out, and with none the sentence ends at "block". */
+export const DAY_SHAPE = "It is a measure of the day's shape, not the premium of the traded on-peak block";
+export function dayShape(parts: { when: string; usd: number | undefined }[]): string {
+  const held = parts.filter((p): p is { when: string; usd: number } => p.usd !== undefined)
+    .map((p) => { const r = Math.round(p.usd) || 0; return { when: p.when, usd: Math.abs(r), over: r >= 0 }; });
+  if (held.length === 0) return `${DAY_SHAPE}.`;
+  const [a, b] = held;
+  const first = `${DAY_SHAPE}, which averaged about USD ${a.usd} per MWh ${a.over ? "over" : "under"} off-peak in ${a.when}`;
+  if (!b) return `${first}.`;
+  if (a.over === b.over) return a.usd === b.usd ? `${first} and in ${b.when}.` : `${first} and about USD ${b.usd} in ${b.when}.`;
+  return `${first} and about USD ${b.usd} ${b.over ? "over" : "under"} it in ${b.when}.`;
+}
+
+/** TEA-22: the peak block's spread less the midday block's, USD/MWh: `peak_iqr` less (`midday_q3` less `midday_q1`),
+ *  three rows of the table (it holds no midday IQR of its own). To the cent, a half rounded up after the sum is cleaned
+ *  of binary noise at its fourth decimal (the quartiles carry four): 34.12 less 14.345 is 19.775 and reads 19.78. */
+export function spreadGap(rows: Row[], y: number, month: number | null): number | undefined {
+  const ts = periodTs(y, month);
+  const p = valueOf(rows, "peak_iqr", ts), q1 = valueOf(rows, "midday_q1", ts), q3 = valueOf(rows, "midday_q3", ts);
+  if (p === undefined || q1 === undefined || q3 === undefined) return undefined;
+  return Math.round(Math.round((p - (q3 - q1)) * 1e4) / 100) / 100;
 }
 
 /** The "Last input interval" of a table's header (the newest interval the tables were computed from), or null. */
