@@ -286,3 +286,111 @@ Everything git may carry is on origin. Still only here: `Desktop\erw-laptop-keep
 `runs\` folders above and in section 4; `erw-c303`'s 11 held replication rows (1,745,813 bytes, not for redistribution);
 `erw-c915`'s 10 rebuilt `.pyc` files; the ignored build output, `.env` files and `.erw\` markers; and Claude Code's own
 session records in `~\.claude\projects\`.
+
+## The repaired laptop (session 34100)
+
+Run on the repaired laptop itself (`portable-laptop`, Windows user `samen`, an ARM64 machine, Windows 11 Home) from
+09:27 to about 10:50 UTC on 29 December 2026 (01:27 to 02:50 Pacific), unattended. Model spend USD 0. Landed nothing,
+deleted nothing, pushed neither `main` nor a `task/` branch, printed no secret value, and left no tracked file under
+`site/` changed (one was rewritten by a script and put back; see "The type check"). Session numbers 34100 to 34199: no
+report in `archive/sessions/`, no branch and no mention in the repository at 09:55 UTC; this session took 34100.
+
+**The laptop is not ready for a chain, for one reason: `.env` is not on it.** Everything that runs without the keys is
+installed and passes.
+
+### Three things found that the checklist did not expect
+
+- **The laptop's clock is 16 hours fast.** At 09:27 UTC it read 01:26 UTC on 30 December; the time here is from the
+  `Date` header of github.com and microsoft.com. The Windows Time service is stopped and setting the clock needs an
+  administrator, so it was left. Until it is set, anything this laptop stamps is a day ahead: the precheck's report is
+  named `20261230T021430Z`. This session's commits carry the true time, given by hand.
+- **The laptop is ARM64, and the pinned Python packages are not all built for it.** `pandas==2.3.3`,
+  `psycopg-binary==3.3.6`, `pyarrow==25.0.1`, `pyogrio==0.13.0` and `shapely==2.1.2` have no Windows ARM64 wheel; pip
+  tried to compile pandas, which needs Visual Studio (an administrator's install), and installed nothing. Python
+  3.14.11 x64 was installed beside the ARM64 one, for this user only, from python.org (signature valid, Python Software
+  Foundation), at `%LOCALAPPDATA%\Programs\Python\Python314-amd64`, not on PATH. `.venv` was made from it; every pin
+  then installed as a wheel (123 packages). `python` on PATH is still the ARM64 build, and `scripts\setup.ps1` makes a
+  missing `.venv` with `python`: **on this laptop a new `.venv` is made with `py -3.14 -m venv .venv`** (the launcher's
+  default is now the x64 build), before setup runs.
+- **Impeccable publishes no Windows ARM64 engine.** The pinned installer stopped with "no binary for windows-arm64".
+  Its own x64 engine (`@impeccable/cli-windows-x64@0.1.14`, from npm) was put where the installer's message says it
+  looks (`~\.impeccable\bin\0.1.14\impeccable.exe`); the same command then ran, exit 0, and fetched its x64 engine
+  0.1.57. It runs under Windows' x64 emulation.
+
+### The checklist of section 5, on this laptop
+
+| Item | Result |
+|---|---|
+| 1. Clone and branches | **Pass.** `Documents\erw`, `main` at `f6e758a518`, 18,487 commits, 1,812 branches on origin, not shallow: `wip/handoff-portable`, the four `wip/handoff-erw*` and the 13 `wip/handoff-local-*` among them. Two whole clones were cut by a connection reset; the clone was made shallow and deepened in steps until complete |
+| 2. Tools | **Pass.** git 2.56.1.windows.2; Node v22.24.0 (npm 10.9.9), the official ARM64 zip from nodejs.org, SHA-256 equal to the published one, at `%USERPROFILE%\tools\node-v22.24.0-win-arm64` and on the user PATH (winget's Node is an installer that asks for an administrator); Python 3.14.11 (ARM64 on PATH, x64 for `.venv`, above); Claude Code 2.1.358, signed in |
+| 3. `.env` | **Not done: needs Samuel.** Not on this laptop, and `erw-laptop-keep\env-portable-laptop.txt` is not on the Stanford Drive. None was made up |
+| 4. `scripts\setup.ps1 -Role code -Name portable-laptop` | **Exit 1, for `.env` only**: "not ready: .env is missing". Its other steps passed: tools, `.venv`, `npm ci` in `site/` (337 packages), the role, the git hooks (`core.hooksPath = scripts/githooks`, set by setup), `sync.py --check` (git part) |
+| 5. `warehouse\lock.py role` | **Pass.** `{"name": "portable-laptop", "role": "code"}`, exit 0 |
+| 6. `scripts\sync.py`; `scripts\precheck.py` | **Exit 1 each, for the keys.** Sync: `main` 0 new commits, then "REDIVIS_API_TOKEN is not set; nothing uploaded". Precheck: 4 of 6 pass (GitHub credentials, the push dry run, Claude signed in, the role file); `env_keys` and `daily_cap` fail for want of `.env`; no line was recorded in `erw_health` |
+| 7. `scripts\freeze.py status` | **Read**, exit 0: no freeze (no `REVIEW_FREEZE` in the root) |
+| 8. `warehouse\held_public.py` on fresh `main` | **Pass**, exit 0: 5,649 public files read, "nothing new" |
+| 9. The tools of section 3 | **Pass**, all seven, one small proof each (next table) |
+| 10. `wip/handoff-erw-c915` into `wip/c915-private-data` | **Not done: Samuel's.** Still unmerged (origin's branch is 6 commits ahead, the handoff 1). A trial merge that wrote nothing conflicts in `package/src/erw/private/seal.py` and `docs/methods/private_data.md`; the three seal test files merge clean. Which seal code stands is not a choice for an unattended session |
+| 11. The `wip/handoff-local-*` branches and `wip/handoff-erw-c305-r` | **Not done: Samuel's decision.** All are on this clone |
+| 12. The project memory | **Not verified.** The copy by hand is on the Stanford Drive (`erw-laptop-keep\claude-memory`); whether the account's cloud memory shows in a Claude Code window opened in `Documents\erw` is for Samuel to look at (`/memory`) |
+| 13. `runs\` folders | Not on this laptop and not on the Stanford Drive's `erw-laptop-keep`; only wanted "if wanted" |
+| 14, 15. The retired laptop's wipe; `erw-laptop-keep` copied off it | `erw-laptop-keep` is on the Stanford Drive (mounted here as `G:`), and `ado` is back at `%USERPROFILE%\ado`: 37 files, 3,029,538 bytes, the count and size of the rerun's table |
+
+### The seven tools, by session 201's commands (`archive/sessions/SESSION_5100_REPORT.md`)
+
+| Tool | Version here | Proof |
+|---|---|---|
+| Impeccable | installer 4.5.2; skill 4.13.22, engine 0.1.57 (x64); five agents in `~\.claude\agents` (the four of section 3 and `impeccable-motion-reviewer`); `--no-hooks` | `impeccable detect --json` on `site/components/Usage.tsx`, `site/proxy.ts`, `site/lib/guard.ts`: exit 0, `[]` |
+| frontend-design | `anthropics/skills`, by `skills@1.7.2` | installed, `SKILL.md` present; no checker exists |
+| web-design-guidelines | `vercel-labs/agent-skills` | installed; its rules file answers HTTP 200, 8,055 bytes (the size session 201 kept) |
+| vercel-react-best-practices | `vercel-labs/agent-skills` | installed, 72 rule files |
+| UI/UX Pro Max | plugin 2.15.0, scope user, enabled | `search.py "privacy consent analytics no tracking" --domain ux -n 3`: exit 0, one result ("Gaze Hover", as session 5100 found) |
+| AccessLint | plugin 0.10.3, scope user, enabled | its server over stdio: 4 tools, `list_rules` 94 rules, `audit_html` on a static sample page: 7 violations, the planted ones among them. It left a headless Chrome on port 9222, as `docs/tooling.md` warns; that one process was stopped, Samuel's own Chrome was not touched |
+| chrome-devtools-mcp | 1.10.1, user level in `~\.claude.json`, `cmd /c npx -y chrome-devtools-mcp@1.10.1 --headless --isolated --no-usage-statistics --no-performance-crux`; `claude mcp get`: Connected | driven over stdio: 30 tools, six calls answered (`list_pages`, `navigate_page` to a static sample page, `take_snapshot`, `evaluate_script`, `list_console_messages`, `list_network_requests`); 0 headless browsers left |
+
+The first `claude plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill` failed on the network and passed on the
+second try. `~\.claude\settings.json` gained `enabledPlugins` and `extraKnownMarketplaces`; it holds no `hooks` key.
+Not verified: that a Claude Code window started after the installs lists the plugins' skills. No tool opened a page of
+the site.
+
+### What ran without the keys
+
+- **The thesis tests: 961 passed, 5 skipped, exit 0** in 50 seconds, on `main` at `f6e758a518`: the 28 files of
+  `docs/state/c950/thesis_test_files.txt` and the five `tests/test_session2800*.py`. The retired laptop had 957 passed
+  and 9 skipped on 18 December: the same 966 tests, four of which skipped there and ran here.
+- **The type check: `tsc --noEmit` exit 0** (TypeScript 5.9.3), after `npm run content` and `next typegen`. Run bare it
+  exits 2: it wants the route types and `site/content/waits.json`, which a build writes. No build was run.
+  `npm run content` rewrote one tracked file, `site/data/policy/paused.json`, with other line endings and the same
+  content; it was restored with `git restore`, and `git status` was clean after.
+- **Could not run, for want of `.env`:** the cloud half of `sync.py`, the precheck's `env_keys` and `daily_cap`, and
+  anything that reads Supabase, Redivis or a paid key. **Not run, by choice:** the whole test suite (the gate's), a
+  build of the site.
+
+### The laptop itself
+
+| Program | Installed |
+|---|---|
+| Chrome | yes, 159.0.8154.113 |
+| Google Drive for desktop | yes, 135.0.1.0; three accounts mounted (`G:` Stanford, `H:`, `I:`). No folder backup is set (its list of backed-up folders is empty) and none was turned on; OneDrive's backup of Documents is not on either |
+| Zoom | yes, Zoom Workplace (ARM64) 7.3.55624 |
+| Slack | yes, 4.53.304.0 (the Store app) |
+| Claude desktop app | yes, 20.3155.2.0 |
+| Stata | **no** |
+| Word, Excel, PowerPoint, OneNote | yes, Microsoft 365 16.0.19231.20098 |
+| Outlook | the new Outlook for Windows (1.2026.1201.200) is installed; classic Outlook (`OUTLOOK.EXE`) is not |
+| Chrome Remote Desktop | **no** host installed (its installer asks for an administrator). Reaching the desktop from here needs only Chrome |
+
+Whether each program is signed in or licensed was not checked. Copied from the Stanford Drive, never moved, sizes equal
+and the sources still there: `erw-laptop-keep\ado` to `C:\Users\samen\ado` (37 files, 3,029,538 bytes) and
+`erw-laptop-keep\My Notebook` to `Desktop\My Notebook` (11 files, 44,914,600 bytes).
+
+### Decisions made without Samuel
+
+- A second Python (x64) and `.venv` made from it, rather than leaving the tests unrun. Undo: uninstall "Python 3.14.11
+  (64-bit)" in Settings, Apps; `.venv` is rebuilt by setup.
+- Impeccable on its x64 engine, rather than no Impeccable. Undo: remove `~\.claude\skills\impeccable`, its five agents
+  and `~\.impeccable`.
+- A worktree `Documents\erw-handoff` for this page, so `Documents\erw` stays a clean `main`.
+- This machine has no git identity (`~\.gitconfig` does not exist). This page's commits carry the name and address of
+  the page's earlier commits, given on the command line; no git configuration was written for it.
+- Item 10's merge left alone.
