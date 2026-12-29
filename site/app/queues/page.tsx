@@ -35,7 +35,23 @@ const STORAGE_SUMMARY = { gw: 749, edition: "2026", url: "https://eta-publicatio
 // request rows each half of an ERCOT solar and battery plant is a row of its own with its own MW; the summary joins
 // the halves, so its count is lower than the rows this page counts. The 2026 edition's: no other edition draws it.
 const OWN_SUMMARY = { edition: "2026", url: "https://eta-publications.lbl.gov/sites/default/files/2026-05/lbnl_ix_queue_data_file_thru2025.xlsx", kept: "22 December 2026",
-  ercot_active: { requests: 1527, sheet: "02. Data Sample by Region" } };
+  ercot_active: { requests: 1527, sheet: "02. Data Sample by Region" },
+  // Chain 1010, SIT-06: Berkeley Lab's own active capacity at the end of 2025, GW, as its two bars of 2025 (requests
+  // that entered earlier, and in 2025), and its storage (in hybrids, where it estimates the part the queue gives no MW,
+  // and standing alone). The data file says the estimates are left out of the request rows this page sums.
+  active_gw: { earlier: 1556.914, entered: 504.414, sheet: "07. Active Capacity by Year" },
+  storage_gw: { hybrid: 357.856, standalone: 391.451, sheet: "14. Hybrid Capacity" } };
+/** Chain 1010, SIT-06: why the page's total for the United States is below Berkeley Lab's own. The publisher's total is
+ *  typed with its link; the difference is computed here from it and the page's own active capacity. */
+function OwnTotal() {
+  const w = viewOf(file, "us", "all")?.whole;
+  if (!w || !file.vintage.startsWith(OWN_SUMMARY.edition)) return null;
+  const own = OWN_SUMMARY.active_gw.earlier + OWN_SUMMARY.active_gw.entered, s = OWN_SUMMARY.storage_gw;
+  return (
+    <span data-own-total={own.toFixed(3)} data-own-difference={(own - w.total_active_mw / 1000).toFixed(3)}>Berkeley Lab estimates the battery of a hybrid where the queue gives it no MW. ERW adds no estimate. That is the whole difference, {whole(own - w.total_active_mw / 1000)} GW: its own total is{" "}
+      <a href={OWN_SUMMARY.url} className="underline" rel="noopener" title={`Berkeley Lab's Queued Up data file, ${OWN_SUMMARY.edition} edition, in the copy kept on ${OWN_SUMMARY.kept}. Its sheet "${OWN_SUMMARY.active_gw.sheet}" gives the active capacity at the end of 2025; its sheet "${s.sheet}" gives storage as ${s.standalone.toFixed(1)} GW standing alone and ${s.hybrid.toFixed(1)} GW in hybrids, and says "Hybrid storage capacity is estimated for some projects"; its codebook says the estimates are left out of the request rows, which this page sums.`}>{whole(own)}</a> GW.</span>
+  );
+}
 /** Chain 1010, SIT-05: how ERCOT's solar and battery plants stand in the file, wherever the page speaks of a hybrid's parts. */
 function Halves() {
   const rows = viewOf(file, "ercot", "all")?.whole.total_active_requests;
@@ -246,7 +262,7 @@ export default async function Queues({ searchParams }: { searchParams: Promise<R
               </p>
               <HeadlineRow>
                 <HeadlineNumber label="Active capacity" value={<N k="head|active_mw">{whole(w.total_active_mw)}</N>} unit="MW"
-                  note={<><N k="head|active_requests">{whole(w.total_active_requests)}</N> {w.total_active_requests === 1 ? "request" : "requests"}. Suspended, and not counted here: <N k="head|suspended_requests">{whole(w.total_suspended_requests)}</N> {w.total_suspended_requests === 1 ? "request" : "requests"}, <N k="head|suspended_mw">{whole(w.total_suspended_mw)}</N> MW.{peak ? <> More of it entered in {peak.year} than in any other year (by the MW still active; the year in which the most MW or the most requests entered can be another).</> : null}</>} />
+                  note={<><N k="head|active_requests">{whole(w.total_active_requests)}</N> {w.total_active_requests === 1 ? "request" : "requests"}. Suspended, and not counted here: <N k="head|suspended_requests">{whole(w.total_suspended_requests)}</N> {w.total_suspended_requests === 1 ? "request" : "requests"}, <N k="head|suspended_mw">{whole(w.total_suspended_mw)}</N> MW.{peak ? <> More of it entered in {peak.year} than in any other year (by the MW still active; the year in which the most MW or the most requests entered can be another).</> : null}{grid.slug === "us" && tech.slug === "all" ? <> <OwnTotal /></> : null}</>} />
                 <HeadlineNumber label={`Reached operation, of ${p0} to ${p1}`} value={share(w.past_operating_share_pct, "head|operating")} unit={w.past_operating_share_pct !== undefined ? "percent" : undefined}
                   note={w.past_operating_share_pct !== undefined ? <>Of <N k="head|past_requests">{whole(w.past_requests)}</N> requests. By capacity: {share(w.past_mw_operating_share_pct, "head|operating_mw")} percent of <N k="head|past_mw">{whole(w.past_mw)}</N> MW.</> : <>Fewer than {file.min_share} requests entered in those years: no share is given.</>} />
                 <HeadlineNumber label="Withdrawn" value={<Withdrawn v={view} k="head|withdrawn" grid={grid} tech={tech} />} unit={w.past_withdrawn_share_pct !== undefined ? "percent" : undefined}
@@ -300,7 +316,7 @@ export default async function Queues({ searchParams }: { searchParams: Promise<R
               const x = viewOf(file, "us", "all")!.whole as unknown as Record<string, number>, parts = (x.active_mw_parts_battery ?? 0) + (x.active_mw_parts_other_storage ?? 0);
               return <p className="mt-2 max-w-3xl text-sm" data-storage-summary={STORAGE_SUMMARY.gw}>Storage in the queue, every part: <strong>about {STORAGE_SUMMARY.gw} GW</strong> in Berkeley Lab&apos;s own summary of the {STORAGE_SUMMARY.edition} edition
                 (<a href={STORAGE_SUMMARY.url} className="underline" rel="noopener">Queued Up: {STORAGE_SUMMARY.edition} Edition, Characteristics of Power Plants Seeking Transmission Interconnection</a>, read {STORAGE_SUMMARY.read}), and {(parts / 1000).toFixed(1)} GW
-                in the data file&apos;s active parts (batteries alone, and the storage part of each hybrid). The summary does not say how its figure is built, and the two are not reconciled. A likely part of the difference, not an established one:
+                in the data file&apos;s active parts (batteries alone, and the storage part of each hybrid). <OwnTotal />
                 {" "}{whole(STORAGE_SUMMARY.unsized.requests)} active requests have a battery part that carries no MW in the file, {STORAGE_SUMMARY.unsized.gw} GW of capacity in all, the other part&apos;s. <span data-unsized-ercot="1">ERCOT&apos;s among them are halves: the battery is a request of its own, with its own MW, and nothing of it is missing.</span> The summary gives no split by grid or by year.</p>;
             })() : null}
           </ToolSection>
