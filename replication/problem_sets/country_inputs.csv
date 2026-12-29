@@ -1016,10 +1016,11 @@ storm-across-the-country,s4,natural_gas,,43798,site/data/regions/events/uri_2021
 storm-across-the-country,s4,natural_gas_base,,16616,site/data/regions/events/uri_2021.json,regions/TEX/baseline/gen/natural_gas/188
 storm-across-the-country,s5,imports,,5807,site/data/regions/events/elliott_2022.json,regions/TEN/net_imports_mw/116
 storm-across-the-country,s5,imports_base,,392,site/data/regions/events/elliott_2022.json,regions/TEN/baseline/net_imports_mw/116
-storm-across-the-country,s5,CAR-TEN,,57,site/data/regions/events/elliott_2022.json,pairs/CAR-TEN/flow_mw/116
-storm-across-the-country,s5,MIDA-TEN,,2561,site/data/regions/events/elliott_2022.json,pairs/MIDA-TEN/flow_mw/116
-storm-across-the-country,s5,MIDW-TEN,,4827,site/data/regions/events/elliott_2022.json,pairs/MIDW-TEN/flow_mw/116
-storm-across-the-country,s5,SE-TEN,,-52,site/data/regions/events/elliott_2022.json,pairs/SE-TEN/flow_mw/116
+storm-across-the-country,s5,CAR-TEN,,57,site/data/regions/events/elliott_2022.json,pairs/CAR-TEN/flow_mw_b/116
+storm-across-the-country,s5,MIDA-TEN,,732,site/data/regions/events/elliott_2022.json,pairs/MIDA-TEN/flow_mw_b/116
+storm-across-the-country,s5,MIDW-TEN,,5070,site/data/regions/events/elliott_2022.json,pairs/MIDW-TEN/flow_mw_b/116
+storm-across-the-country,s5,SE-TEN,,-52,site/data/regions/events/elliott_2022.json,pairs/SE-TEN/flow_mw_b/116
+storm-across-the-country,s5,MIDA-TEN_own,,2561,site/data/regions/events/elliott_2022.json,pairs/MIDA-TEN/flow_mw_a/116
 storm-across-the-country,s6,tex_imports,,1194,site/data/regions/events/uri_2021.json,regions/TEX/net_imports_mw/188
 storm-across-the-country,s6,ten_imports,,5807,site/data/regions/events/elliott_2022.json,regions/TEN/net_imports_mw/116
 storm-across-the-country,s6,tex_demand,,69215,site/data/regions/events/uri_2021.json,regions/TEX/demand_mw/188
