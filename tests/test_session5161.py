@@ -135,7 +135,17 @@ CLIENT_DATA = {"data/license_status.json": "the license status of each table: pu
                # rows of the research tables and the held rows' ids and utilities, as the tables' headers name them
                "data/siting/large_load_rules.json": "the large-load rules, laws and changes the All grids tab and the monitor draw: public rows",
                # chain 795 (30 November 2026): the Comptroller's and EIA's published totals the hover on /severance gives, public
-               "data/severance_collections.json": "Texas's oil tax collections beside the base rate: published totals"}
+               "data/severance_collections.json": "Texas's oil tax collections beside the base rate: published totals",
+               # chain 1010 (29 December 2026), each file read whole before it was listed: no held grid's id, no address
+               # BAT-04: counts and sums of ERCOT's public clearing prices in the storm of February 2021, and two published caps
+               "data/battery_storm_reserve.json": "ERCOT's reserve prices in February 2021 beside the offer caps: public prices, published caps",
+               "data/battery_storm_capped.json": "the battery model's storm income as cleared and at the cap: computed from ERCOT's public prices",
+               # the /severance sentences (TAX-02 and after): the calculator turns a gas price into USD per Mcf with EIA's heat content
+               "data/forecast/gas.json": "the gas plant's fuel figures and EIA's heat content of gas: published figures with their links",
+               # IMP-02: which states the JEDI wind model gives local property taxes by default, read from the model's workbook
+               "data/forecast/jedi_wind_property_tax.json": "the JEDI wind model's default property taxes by state: the public model's own cells",
+               # ECO-12: each side's own report of one tie in EIA's Form EIA-930, the mean over each event's days
+               "data/tie_two_reports.json": "the two reports of one tie in EIA-930 over each event: EIA's public figures"}
 IMPORT = re.compile(r"""(?:^|\n)\s*(?:import|export)\s+(?!type\b)(?:[^'";]*?\sfrom\s+)?['"]([^'"]+)['"]|\bimport\(\s*['"]([^'"]+)['"]\s*\)""")
 
 

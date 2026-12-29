@@ -185,7 +185,10 @@ class APhone(unittest.TestCase):
         self.assertEqual(v.count('<div className="overflow-x-auto" {...scrollRegion('), 3)
         # the pair of tables stands in a grid: an item of a grid takes the width of its content, so the frame scrolls only
         # when the item may be narrower (measured on the build before this line: 448 px of page in a window of 390)
-        self.assertIn('<div key={sec} className="min-w-0">', v)
+        # chain 1010 (BIL-03): the pair of one-class tables became one table of the two classes together, and it stands in
+        # no grid, so no grid item is left to hold narrow (the min-w-0 this line asked for went with the grid)
+        self.assertNotIn("lg:grid-cols-2", v[:v.index('data-fastest="together"')].rsplit("return (", 1)[-1])
+        self.assertIn('<div className="overflow-x-auto" {...scrollRegion("Commercial plus industrial load growing fastest")}>', v)
         self.assertIn(".brand-a .overflow-x-auto {", src("site", "app", "tokens.css"))   # the brand's rule for a wide table is written for this frame
 
 

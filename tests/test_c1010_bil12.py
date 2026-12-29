@@ -41,7 +41,9 @@ class BIL12(unittest.TestCase):
         for words in ("Electric Schedule EV2", "effective June 1, 2026", "$0.22558 a kWh", "is midnight to 3 p.m.", "read on 29 December 2026"):
             self.assertIn(words, n, words)
 
-    @unittest.skipUnless(shutil.which("node"), "node is not here")
+    # the whole suite's clean copy holds no site/node_modules (the suite runs before npm ci there, as on GitHub), and the
+    # loader needs the site's packages: this test then skips, as the chain's other drawn tests do
+    @unittest.skipUnless(shutil.which("node") and os.path.isdir(os.path.join(SITE, "node_modules")), "node or site/node_modules is not on this copy")
     def test_a_visitor_is_shown_it(self):
         js = ("const { EV_DECISIONS } = await import('./app/play/ev/Decisions.tsx'); const { publicSource } = await import('./lib/publicwords.ts');"
               "console.log(JSON.stringify(publicSource(EV_DECISIONS.find((d) => d.key === 'home-price').source)));")
