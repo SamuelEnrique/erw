@@ -1,0 +1,46 @@
+{
+ "what": "ERW: the battery model's income for the local days of the stress window uri_2021 (Winter Storm Uri), solved by the model's own day solver twice: at ERCOT's prices as they cleared, and with every hour's energy price and every reserve's price held to the offer cap in force since 2022-01-01. A flat cap in every hour: no rule that lowers the cap further is applied. Written by warehouse/derived/battery_storm_capped.py; the cap is a publisher's figure (site/data/battery_storm_reserve.json holds its document).",
+ "event": "uri_2021",
+ "from": "2021-02-07",
+ "to": "2021-02-24",
+ "unit": "USD/MW",
+ "cap_usd_per_mwh": 5000,
+ "cap_since_day": "2022-01-01",
+ "tables": [
+  "ercot_as_prices",
+  "iso_rtm_hub_prices and ercot_all_hub_prices_history",
+  "iso_dam_hub_prices and ercot_all_hub_prices_history"
+ ],
+ "cases": {
+  "foresight_2h": {
+   "as_cleared": 3093175.84,
+   "capped": 1264290.06,
+   "days": 18
+  },
+  "foresight_4h": {
+   "as_cleared": 3105514.55,
+   "capped": 1274463.74,
+   "days": 18
+  },
+  "foresight_8h": {
+   "as_cleared": 3110893.3,
+   "capped": 1279812.76,
+   "days": 18
+  },
+  "dayahead_2h": {
+   "as_cleared": 3096119.15,
+   "capped": 1259659.15,
+   "days": 18
+  },
+  "dayahead_4h": {
+   "as_cleared": 3100596.76,
+   "capped": 1262286.13,
+   "days": 18
+  },
+  "dayahead_8h": {
+   "as_cleared": 3100599.49,
+   "capped": 1262288.86,
+   "days": 18
+  }
+ }
+}

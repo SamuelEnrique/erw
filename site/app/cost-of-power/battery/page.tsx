@@ -179,7 +179,8 @@ export default async function Battery({ searchParams }: { searchParams: Promise<
   const em = stressRead?.ok ? eventMonths(stressRead.data, x.strat, x.dur) : {};
   // session 297: the grid's peak stress event, by its window's revenue, for the stress repeats (USD per kW)
   const peakEvent = events.length ? events.reduce((a, e) => (e.total > a.total ? e : a)) : null;
-  const peak = peakEvent ? { kw: peakEvent.total / 1000, label: peakEvent.label, event: peakEvent.event } : null;
+  // chain 1010, BAT-04: the strategy and duration go with it, for the storm window solved under the cap (Storm.tsx)
+  const peak = peakEvent ? { kw: peakEvent.total / 1000, label: peakEvent.label, event: peakEvent.event, strat: x.strat, dur: x.dur } : null;
   // session 257: the published real-fleet figures beside the model's own case (CAISO: a 4-hour battery, day-ahead, 2025).
   // The case's months are the page's own rows when it is the battery shown, else one more read of the same table
   const fleet = g.review || !read.ok ? null : fleetBeside(x.grid);

@@ -48,7 +48,7 @@ import {
 import { CHARTS, HEADS, isViewParam, viewQuery, type View as PageView } from "@/lib/battery/view";
 import { U, V } from "./nums";
 import { ViewCtx } from "./ViewState";
-import { StormCap } from "./Storm";
+import { StormCap, StormCapped } from "./Storm";
 import { STORM_EVENT } from "@/lib/battery/storm";
 import { Num } from "@/components/Num";
 import { chosen, windowWords, type PriceYear } from "@/lib/priceyears";
@@ -71,7 +71,7 @@ type Revenue = { l12: number | null; first: string | null; last: string | null; 
 export type StepMeta = { built: string; rte_steps: number[]; cycle_steps: number[] };
 type Costs = { capex: number; fom: number; note: string; source?: string };
 /** Session 297: the grid's peak stress event (its window revenue, USD per kW, and its name), for the stress repeats. */
-export type Peak = { kw: number; label: string; event?: string } | null;
+export type Peak = { kw: number; label: string; event?: string; strat?: string; dur?: number } | null;
 // session 352: `ws` the price years held for the battery shown (price_years_by_window), `win` the one the view chose (null: the
 // page's own last twelve months, the default)
 type Held = { d: Assumptions; steps: Steps; state: StepState; revenue: (rte: number, cycles: number) => Revenue | null; ctx: Ctx; peak: Peak; ws: PriceYear[]; win: PriceYear | null };
@@ -372,7 +372,7 @@ function StressRepeats({ peak }: { peak: Peak }) {
       <button type="button" data-reset="stress" aria-label="Reset repeats of the peak stress event" disabled={a.stress === d.stress} className="border border-rule bg-white px-2 py-1 text-xs text-accent disabled:text-muted" onClick={() => set(d.stress)}>Reset</button>
       <span className="text-xs text-muted">Default 0. USD {num(peak.kw)} per kW a repeat, {peak.label}.</span>
       {/* chain 1010, BAT-04: the storm's prices cleared above the cap of the time, and a repeat is paid at them as they were */}
-      {peak.event === STORM_EVENT ? <span className="basis-full text-xs" data-storm-repeat="1">A repeat pays the prices of February 2021 as they cleared, with no cap applied. <StormCap /></span> : null}
+      {peak.event === STORM_EVENT ? <span className="basis-full text-xs" data-storm-repeat="1">A repeat pays the prices of February 2021 as they cleared, with no cap applied. <StormCap />{peak.strat && peak.dur ? <> <StormCapped strat={peak.strat} dur={peak.dur} /></> : null}</span> : null}
     </div>
   );
 }
