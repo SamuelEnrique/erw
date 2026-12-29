@@ -148,7 +148,14 @@ def main():
         r["growth"] = {"since": g["base"], "through": g["ytd_through"], "pct": g["years"].get(new, {}).get(f"ytd_avg_demand_growth_since_{g['base']}_pct"), "gw": g["years"].get(new, {}).get("ytd_avg_demand_mw")}
         r["use"] = {y: round(v["ytd_avg_demand_mw"]) for y, v in g["years"].items() if v.get("ytd_avg_demand_mw")}   # each year's average use, January to the month the newest year holds
         # the power its batteries took to charge, a year's average over the months of `use`: what storage and other fall below zero in each month's average day, so a floor
-        low = lambda k: monthrange(int(k[:4]), int(k[5:]))[1] * sum(-min(0, (a or 0) + (b or 0)) for a, b in zip(*(mix["months"][k]["avg"].get(s) or [0] * 24 for s in ("storage", "other")))) / 24
+        # session 43509: where a month's "other" falls below zero, batteries are filed there beside other plants. Those plants are taken as level at the band's
+        # average over the day, as the page takes them over the week (the batteries then give back all they took), and charging is what the band falls below that
+        def low(k):
+            a = mix["months"][k]["avg"]
+            ot = a.get("other") or [0] * 24
+            band = [(x or 0) + (y or 0) for x, y in zip(a.get("storage") or [0] * 24, ot)]
+            level = sum(band) / 24 if min(v or 0 for v in ot) < 0 else 0
+            return monthrange(int(k[:4]), int(k[5:]))[1] * sum(max(0, level - v) for v in band) / 24
         r["charged"] = {y: round(sum(map(low, ks)) / sum(monthrange(int(k[:4]), int(k[5:]))[1] for k in ks)) for y in r["use"] if (ks := [k for k in mix["months"] if k[:4] == y and k <= f"{y}-{g['ytd_through'][5:]}"])}
         r["bas"] = [[b["code"], b["name"]] for b in index["bas"] if b["region"] == c and b.get("active") and not b.get("generation_only")]
         out["regions"][c] = r

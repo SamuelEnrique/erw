@@ -221,3 +221,27 @@ To mend first, in this order:
 3. **"Taken in, net"** split by neighbor, hour by hour; yearly averages of power taken in hang down, as the hourly strip does.
 
 Also named: the opening chart shows an ordinary December week while the yearly fall from 4.8 to 2.8 is in small type; the records chart does not say which year held the record before; peak hours and steepest rises for every region side by side; the Northwest's 2.1 GW gap needs a mark on its row; the table of larger borders could fold; "Press a region's name" belongs under its heading.
+
+## Pass 10
+
+Before: `stills/grid_p9_1440.jpg`, `stills/grid_p9_390.jpg`. After: `stills/grid_p10_1440.jpg`, `stills/grid_p10_390.jpg`.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | California's highest and lowest hours leave charging out; the line beside them does not | No |
+| Trader | The country's batteries are netted across regions: its charging equals California's alone | Yes |
+| Designer | On the phone, six fuel bars of one length: 5% sun is as long as 40% gas | (not asked) |
+
+Mended (session 43509, 29 December):
+
+1. **The country's storage is added up, not netted.** Each region's giving and taking, hour by hour: 5.6 GW given and 5.6 taken, where pass 9 showed 1.9 taken, EIA's national figure, in which one region's charging cancels another's giving. Tennessee, the Mid-Atlantic and New York do not list storage; they are counted together, as the national figure less the other regions', and note 4 says so (pass 9 named only two of the three). The country's chart draws both what was given and what was taken.
+2. **California's batteries give back what they took: 2.2 GW and 2.2**, not 2.9 and 1.9. The other plants filed in the same band are taken as a level 1.0 GW, the band's average over the week, not the 0.8 of 2019. That assumes the batteries gave back all they took; note 4 says so, and that the batteries gave a little less if they lose some. With it: batteries met up to 25% of use (8.4 GW at 5 pm Monday), not 26% (8.6); use without charging 28.8 GW, not 29.1; less wind and sun 21.1, not 21.4; lowest hour 20.2, not 21.2; fastest three-hour rise 23.8, not 22.8. The highest hour stays 33.9. The test of pass 8 holds better: in the 49 hours they took more than 2 GW the reports miss by 7.3 while they took 7.4 (pass 9: 7.4 against 6.5). By the same rule on each month's average day, charging was 1.9 GW in 2026, not 1.5, so use has grown about 2% since 2019, not 4% (reported: 9%). The lead says the gap of 1.9 is close to the 2.2 taken, not that it equals it.
+3. **Use is drawn twice where charging is counted as use**: dashed as reported, solid with charging left out, each named. Every region's week marks its highest and lowest hour with a dot and its figure.
+4. **The country's bar is one bar in proportion at every width**, with a key under it, and a seventh part, "Other" 3% (what storage gave, 1%, and everything else, 2%), so that it adds up. A trial measures the phone's bar. The shares of a region's table are rounded so that they add up to 100 (California's came to 102 on the first try).
+5. **The borders hour by hour, by neighbor**: the three largest each in a color, the rest together; power sent stands on the line and power taken hangs from it. California took from the Southwest in every hour (up to 6.3 GW) and sent the Northwest power in 39 hours, up to 2.1 GW, which the net strip hid. Each year's average hangs from the line too where power was taken.
+
+Two new trials: storage gives no more than it takes in the country's table and in California's, and the shares add up; the phone's bar is in proportion.
+
+Not changed: the Lower 48's hours were read again from the live set, where EIA had revised a few (made 495.4 GW, was 495.3; no share moved). The average day of a month (2019 beside 2026) still draws batteries and other as one band.
+
+Not done, from "Also named": the opening chart's ordinary week against the yearly fall; which year held each record before; peak hours and steepest rises side by side; a mark on the Northwest's gap; folding the table of larger borders; "Press a region's name" under its heading.
