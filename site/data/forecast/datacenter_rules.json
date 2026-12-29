@@ -110,7 +110,9 @@
  "refresh": {
   "cite": "jlarc_598", "years": 5,
   "quote": "Data center equipment is typically replaced every five years",
-  "words": "JLARC, Data Centers in Virginia 2024, page 18: \"Data center equipment is typically replaced every five years, which resets the depreciation schedule.\" The tool buys the equipment again at its first cost, in 2025 dollars, every that many operating years."
+  "words": "JLARC, Data Centers in Virginia 2024, page 18: \"Data center equipment is typically replaced every five years, which resets the depreciation schedule.\" The tool buys the equipment again at its first cost, in 2025 dollars, every that many operating years.",
+  "share_pct": 100, "share_cite": "va_58_1_609_3",
+  "share_words": "The share of the equipment that each refresh cycle buys again. Default 100: the whole of it at its first cost, an upper reading. The equipment here is what a datacenter exemption covers, and Virginia's (Code 58.1-609.3(18)) names \"chillers and backup generators\" beside the servers; those are not replaced every five years. No public document read gives the share that is replaced, so the reader types it. In the property tax schedule the part bought again starts its age again and the part kept goes on aging."
  },
  "build": {
   "cite": "jlarc_598", "months": 18,

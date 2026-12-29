@@ -46,7 +46,8 @@ export type DcParams = {
   announced: { defaults: Record<"mw_stated" | "investment_per_mw" | "permanent_jobs_per_mw" | "permanent_jobs_per_billion" | "construction_jobs_per_billion", Stat>; computed?: string; left_out?: { rows: string[]; why: string } };
   rules: {
     split: { land_pct: number; building_pct: number; equipment_pct: number; other_pct: number; words: string };
-    refresh: { years: number; words: string }; build: { months: number; words: string }; life: { years: number; words: string };
+    /** chain 1010, IMP-06: share_pct is the default share of the equipment bought again at each refresh (absent: 100, the whole) */
+    refresh: { years: number; words: string; share_pct?: number; share_words?: string }; build: { months: number; words: string }; life: { years: number; words: string };
     multipliers: Record<string, { words: string; construction: Record<"direct" | "indirect" | "induced", Part>; operations: Record<"direct" | "indirect" | "induced", Part> }>;
     states: Record<string, DcRule>;
   };
@@ -91,6 +92,10 @@ export type DcInputs = {
   mwh: number | null;
   /** real discount rate, percent */
   rate: number;
+  /** chain 1010, IMP-06: the share of the equipment bought again at each refresh, percent (100: the whole of it). The
+   *  equipment of JLARC's split holds chillers, generators and electrical gear beside the servers. The part bought
+   *  again starts its age again in the property tax schedule; the part kept goes on aging. */
+  eqagain: number;
 };
 
 export type DcYear = {
@@ -162,6 +167,7 @@ export function dcDefaults(P: DcParams, state: string, set: Partial<DcInputs> = 
     opwage: dcRound(dcWage(P, state, "operations") ?? NaN, 0), conswage: dcRound(dcWage(P, state, "construction") ?? NaN, 0),
     sales: st ? dcRound((st.state_rate + st.avg_local_rate) * 100, 4) : 0, matshare: null, dcex: true,
     brate: null, erate: null, bldyears: null, abate: 0, abateyears: null, mwh: null, rate: 7, eqv1: 100, eqstep: 0, eqfloor: 0,
+    eqagain: R.refresh.share_pct ?? 100,
     ...set, state,
   };
 }
@@ -237,6 +243,9 @@ export function dcRun(x: DcInputs, P: DcParams): DcResult {
   const ok = (v: number, lo: number) => Number.isFinite(v) && v >= lo;
   if (!ok(x.mw, 0.001) || !ok(x.invest, 0) || !ok(x.build, 1) || !ok(x.life, 1) || !ok(x.perm, 0) || !ok(x.cons, 0) || !ok(x.rate, 0)
     || !ok(x.bld, 0) || !ok(x.eq, 0) || !ok(x.land, 0) || x.bld + x.eq + x.land > 100 || !ok(x.refresh, 0)) return { ...empty, why: "an input is out of range" };
+  // IMP-06: a scenario written before the field existed has none, and buys the whole again as it did
+  const again = x.eqagain === undefined || x.eqagain === null ? 100 : x.eqagain;
+  if (!ok(again, 0) || again > 100) return { ...empty, why: "an input is out of range" };
   if (!ok(x.opwage, 0) || !ok(x.conswage, 0)) return { ...empty, why: "no wage is held for this state: type one" };
   const usd = x.invest * 1e6;
   const bldCost = usd * x.bld / 100, eqCost = usd * x.eq / 100;
@@ -280,15 +289,17 @@ export function dcRun(x: DcInputs, P: DcParams): DcResult {
   }
   for (let i = 0; i < x.life; i++) {
     const year = x.start + x.build + i;
-    const equipment = x.refresh > 0 && i > 0 && i % x.refresh === 0 ? eqCost : 0;
+    const equipment = x.refresh > 0 && i > 0 && i % x.refresh === 0 ? eqCost * again / 100 : 0;
     const t = tax(equipment, 0, year);
     const bval = bldCost * (x.bldyears !== null && x.bldyears > 0 ? Math.max(0, 1 - i / x.bldyears) : 1);
     const br = prop?.building_ratio ?? 1, er = prop?.equipment_ratio ?? 1;
     const ab = x.abate > 0 && (x.abateyears === null || i < x.abateyears) ? 1 - x.abate / 100 : 1;
     const propb = x.brate === null ? null : bval * br * (x.brate / 100) * ab;
     // the equipment's age in its cycle: bought in the build (age 0 in the first operating year) or again every refresh cycle
+    // IMP-06: the part bought again is of that age; the part kept is as old as the datacenter's operation
     const age = x.refresh > 0 ? i % x.refresh : i;
-    const eqval = eqCost * Math.max(x.eqfloor, x.eqv1 - x.eqstep * age) / 100;
+    const valueAt = (a: number) => Math.max(x.eqfloor, x.eqv1 - x.eqstep * a) / 100;
+    const eqval = eqCost * (again / 100 * valueAt(age) + (1 - again / 100) * valueAt(i));
     const prope = x.erate === null ? null : eqval * er * (x.erate / 100) * ab;
     const value = x.brate === null && x.erate === null ? null : (x.brate === null ? 0 : bval * br) + (x.erate === null ? 0 : eqval * er);
     years.push({ year, phase: "operations", jobs: { ...o.jobs }, earnings: { ...o.earnings }, equipment, building: 0,
@@ -340,7 +351,7 @@ export function dcDisplay(figure: string, v: number): string {
 
 // ---- check keys ------------------------------------------------------------------------------------------------------
 export const DC_KEY_ORDER: (keyof DcInputs)[] = ["state", "mw", "invest", "start", "build", "life", "bld", "eq", "land", "refresh", "perm", "cons",
-  "opwage", "conswage", "sales", "matshare", "dcex", "brate", "erate", "bldyears", "abate", "abateyears", "mwh", "rate", "eqv1", "eqstep", "eqfloor"];
+  "opwage", "conswage", "sales", "matshare", "dcex", "brate", "erate", "bldyears", "abate", "abateyears", "mwh", "rate", "eqv1", "eqstep", "eqfloor", "eqagain"];
 export function dcKey(x: DcInputs): string {
   return ["datacenter", ...DC_KEY_ORDER.map((k) => { const v = x[k]; return v === null ? "-" : typeof v === "boolean" ? (v ? "1" : "0") : String(v); })].join("|");
 }

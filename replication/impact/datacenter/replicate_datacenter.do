@@ -18,14 +18,16 @@ set more off
 
 program define dc_sales
     * args: invest (USD), equipment share, rate, build, life, start, refresh, exempt (1/0), last exempt year (or 9999), term years (or 999)
-    args invest eqshare rate build life start refresh exempt lastyear term
+    * chain 1010, IMP-06: an eleventh argument, the share of the equipment bought again at each refresh (not given: 1, the whole)
+    args invest eqshare rate build life start refresh exempt lastyear term again
+    if "`again'" == "" local again 1
     clear
     quietly set obs `= `build' + `life''
     gen i = _n - 1
     gen year = `start' + i
     gen build = i < `build'
     gen op = i - `build'
-    gen equipment = cond(build, `invest' * `eqshare' / `build', cond(`refresh' > 0 & op > 0 & mod(op, `refresh') == 0, `invest' * `eqshare', 0))
+    gen equipment = cond(build, `invest' * `eqshare' / `build', cond(`refresh' > 0 & op > 0 & mod(op, `refresh') == 0, `invest' * `eqshare' * `again', 0))
     gen before = equipment * `rate'
     gen runs = year <= `lastyear' & year < `start' + `term'
     gen forgone = `exempt' * runs * before
@@ -72,3 +74,9 @@ display "GA before " %18.2f s_before "  forgone " %18.2f s_forgone "  paid " %18
 dc_sales 2000000000 0.682 0.065 2 20 2027 5 1 9999 999
 display "AR equipment forgone at the state rate " %18.2f s_forgone
 display "AR with the building's taxable 40 percent " %18.2f s_forgone + 392000000 * 0.40 * 0.065
+
+* ---- Texas, the default datacenter, with 68.8 percent of the equipment bought again at each refresh (chain 1010, IMP-06) ----
+* USD 12 billion from 2027 at 8.2 percent, no rule of Texas's exemption held: the first purchase bears 671,088,000 and each of
+* three refreshes 68.8 percent of it, expected before 2,056,213,632 (with the whole bought again, the default: 2,684,352,000).
+dc_sales 12000000000 0.682 0.082 2 20 2027 5 0 9999 999 0.688
+display "TX before, 68.8 percent bought again " %18.2f s_before

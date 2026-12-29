@@ -159,7 +159,9 @@ def run(d):
     oj, oe = chain(x["perm"], x["opwage"], "operations")
     for i in range(x["life"]):
         y = x["start"] + x["build"] + i
-        equipment = eq if x["refresh"] > 0 and i > 0 and i % x["refresh"] == 0 else 0.0
+        # the share of the equipment bought again at each refresh (100: the whole of it)
+        again = x["eqagain"] / 100
+        equipment = eq * again if x["refresh"] > 0 and i > 0 and i % x["refresh"] == 0 else 0.0
         before, forgone = sales(equipment, 0.0, y)
         bval = bld * (max(0.0, 1 - i / x["bldyears"]) if x["bldyears"] else 1.0)
         ab = 1 - x["abate"] / 100 if x["abate"] > 0 and (x["abateyears"] is None or i < x["abateyears"]) else 1.0
@@ -167,7 +169,9 @@ def run(d):
         er = prop["equipment_ratio"] if prop else 1.0
         pb = None if x["brate"] is None else bval * br * x["brate"] / 100 * ab
         age = i % x["refresh"] if x["refresh"] > 0 else i
-        eqval = eq * max(x["eqfloor"], x["eqv1"] - x["eqstep"] * age) / 100
+        # the part bought again is of that age; the part kept is as old as the operation
+        value_at = lambda a: max(x["eqfloor"], x["eqv1"] - x["eqstep"] * a) / 100
+        eqval = eq * (again * value_at(age) + (1 - again) * value_at(i))
         pe = None if x["erate"] is None else eqval * er * x["erate"] / 100 * ab
         p = pb + pe if pb is not None and pe is not None else None
         if p is None:
@@ -221,7 +225,8 @@ export function dcStata(P: DcParams, sc: Record<View, Scenario>): string {
     out.push("", `* ---- scenario ${p.toUpperCase()}: datacenter, ${x.state}, ${x.mw} MW, USD ${x.invest} million ----`, "clear",
       `set obs ${x.build + x.life}`, "gen i = _n - 1", `gen year = ${x.start} + i`, `gen build = i < ${x.build}`, `gen op = i - ${x.build}`,
       `scalar rate = ${x.sales / 100}`, `scalar eq = ${eq}`, `scalar bld = ${bld}`,
-      `gen equipment = cond(build, eq / ${x.build}, cond(${x.refresh} > 0 & op > 0 & mod(op, ${x.refresh}) == 0, eq, 0))`,
+      // chain 1010, IMP-06: each refresh buys again the scenario's share of the equipment
+      `gen equipment = cond(build, eq / ${x.build}, cond(${x.refresh} > 0 & op > 0 & mod(op, ${x.refresh}) == 0, eq * ${x.eqagain / 100}, 0))`,
       `gen building = cond(build, bld / ${x.build}, 0)`,
       `gen salesbefore = equipment * rate${x.matshare === null ? "" : ` + building * ${x.matshare / 100} * rate`}`,
       `gen interm = ${!ex ? 0 : `(${ex.last_year === null ? 1 : `year <= ${ex.last_year}`}) & (${term === null ? 1 : `year < ${x.start + term}`})`}`,
@@ -240,7 +245,7 @@ export function dcStata(P: DcParams, sc: Record<View, Scenario>): string {
       out.push(`gen ab = cond(${x.abate} > 0 & (${x.abateyears === null ? 1 : `op < ${x.abateyears}`}), 1 - ${x.abate / 100}, 1)`,
         `gen bval = bld * ${x.bldyears === null ? 1 : `max(0, 1 - op / ${x.bldyears})`}`,
         `gen age = cond(${x.refresh} > 0, mod(op, ${x.refresh}), op)`,
-        `gen eqval = eq * max(${x.eqfloor}, ${x.eqv1} - ${x.eqstep} * age) / 100`,
+        `gen eqval = eq * (${x.eqagain / 100} * max(${x.eqfloor}, ${x.eqv1} - ${x.eqstep} * age) / 100 + (1 - ${x.eqagain / 100}) * max(${x.eqfloor}, ${x.eqv1} - ${x.eqstep} * op) / 100)`,
         `gen property = cond(build, ., bval * ${pr?.building_ratio ?? 1} * ${x.brate / 100} * ab + eqval * ${pr?.equipment_ratio ?? 1} * ${x.erate / 100} * ab)`,
         "quietly summarize property", `display "property tax over the life: " %18.2f r(sum) "   tool: " %18.2f ${s.r.sums.property ?? 0}`);
     }
