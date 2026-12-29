@@ -70,6 +70,24 @@ function pick(rows: SeriesRow[], variable: string, years: string[], how: "max" |
   return xs.reduce((a, b) => (how === "max" ? (b.value > a.value ? b : a) : b.value < a.value ? b : a));
 }
 
+// Chain 1010 (ECO-10, 29 December 2026): the day of the largest shortfall beside its weekday. Uri's baseline is the same
+// calendar day of 2019 and 2020, which is another day of the week; the same weekday is the day 364 and 728 days before
+// (the rule of every later event page). This is the one value the page computes: the day's net generation less the mean
+// of those two days, three rows of the table it already reads. Nothing is typed: the weekdays are the dates' own.
+const weekday = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString("en-GB", { weekday: "long", timeZone: "UTC" });
+const daysBefore = (d: string, n: number) => new Date(Date.parse(`${d}T00:00:00Z`) - n * 86_400_000).toISOString().slice(0, 10);
+
+function sameWeekday(rows: SeriesRow[], short: SeriesRow | undefined, baseYears: string[]) {
+  if (!short) return null;
+  const d = short.ts_utc.slice(0, 10);
+  const net = (x: string) => rows.find((r) => r.entity === short.entity && r.variable === "net_generation_mwh" && r.ts_utc.slice(0, 10) === x)?.value;
+  const same = [364, 728].map((n) => daysBefore(d, n));
+  const [a, b, c] = [net(d), net(same[0]), net(same[1])].map((v) => (v == null ? NaN : Number(v)));
+  const base = baseYears.map((y) => weekday(`${y}${d.slice(4)}`));
+  if (![a, b, c].every(Number.isFinite) || base.length !== 2 || base.every((w) => w === weekday(d))) return null;
+  return { on: weekday(d), base, same, gap: a - (b + c) / 2 };
+}
+
 export default async function Uri({ searchParams }: PageProps = {}) {
   const got = await attempt(() => series(T, { event: "uri_2021" })); // session 36C: the table holds other events too
   const rows = got.ok ? got.data : [];
@@ -79,6 +97,7 @@ export default async function Uri({ searchParams }: PageProps = {}) {
   const low15 = rows.find((r) => r.variable === "demand_min_mw" && r.ts_utc.slice(0, 10) === "2021-02-15");
   const fall = pick(rows, "net_generation_mwh_day_change", ev, "min");
   const short = pick(rows, "net_generation_mwh_vs_baseline", ev, "min");
+  const wk = sameWeekday(rows, short, base);
   const ciPeak = pick(rows, "intensity_generation", ev, "max");
   const chart = (variable: string, unit: string, aria: string) => <LineChart lines={lines(rows, variable)} unit={unit} height={240} x="minute" ariaLabel={aria} />;
   return (
@@ -137,9 +156,18 @@ export default async function Uri({ searchParams }: PageProps = {}) {
             {chart("net_generation_mwh", "MWh", "ERCOT net generation per day, February 7 to 24 of 2019, 2020 and 2021")}
             <p className="mt-1 text-sm">
               Largest day-to-day fall: <N r={fall} u=" MWh" /> on {day(fall)}. Largest shortfall against the 2019 and 2020 average for the same day:{" "}
-              <N r={short} u=" MWh" /> on {day(short)}, after the storm; during the outages net generation stayed above that average.
+              <N r={short} u=" MWh" /> on {day(short)}; during the outages net generation stayed above that average.
+              {wk ? (
+                <>
+                  {" "}
+                  <span data-uri-weekday={wk.same.join(",")}>
+                    It fell on a {wk.on}, set against a {wk.base[0]} and a {wk.base[1]}. Against the {wk.on}s of those years{" "}
+                    {wk.gap < 0 ? <>the gap is {shown(Math.abs(wk.gap))} MWh</> : "there is no shortfall"}.
+                  </span>
+                </>
+              ) : null}
             </p>
-            <Cite tables={[T]} note="EIA-930 hourly net generation of ERCO, summed per operating day; the fall is the day minus the day before, the shortfall the day minus the mean of 2019 and 2020" />
+            <Cite tables={[T]} note="EIA-930 hourly net generation of ERCO, summed per operating day; the fall is the day minus the day before, the shortfall the day minus the mean of 2019 and 2020; the gap against the same weekday is the day minus the mean of the days 364 and 728 days before it" />
           </Section>
 
           <Section title="Carbon intensity of generation" aside={<Tier />}>

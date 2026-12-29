@@ -49,7 +49,7 @@ export const EVENT_DECISIONS: EventDecision[] = [
     def: "demand_max_pct_vs_baseline; a day needs the event day and at least one baseline day complete.",
     source: "docs/methods/events.md, \"Session 39\", the variables max_vs." },
   { key: "pick", session: "session 39",
-    text: "A figure under a chart is a row of the table picked by the rule its sentence states (the highest, the lowest, or a named day); of two equal values the earlier day is taken. The page computes no value of its own outside the estimates.",
+    text: "A figure under a chart is a row of the table picked by the rule its sentence states (the highest, the lowest, or a named day); of two equal values the earlier day is taken. The page computes no value of its own outside the estimates, but for one on the Winter Storm Uri page: the day of the largest shortfall of net generation against its own weekday, that day less the mean of the days 364 and 728 days before it.",
     def: "The first of equal values in day order.",
     source: "site/app/events/EventWindow.tsx; replication/events/replicate.py recomputes each pick from the rule (docs/methods/events.md, \"The figures on the pages\")." },
   { key: "intensity", session: "session 36B",
