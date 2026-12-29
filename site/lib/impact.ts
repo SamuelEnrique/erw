@@ -50,7 +50,8 @@ export const TECHS: Tech[] = [
     url: `${NLR}jedi-pv-model.xlsm?sfvrsn=837efebd_2`, page: "https://www.nlr.gov/analysis/jedi/pv", sheet: "SummaryResults",
     rows: { construction: { onsite: 30, supply_chain: 38, induced: 39, total: 40 }, operations: { onsite: 46, supply_chain: 47, induced: 48, total: 49 } }, basis: "MW of DC nameplate",
     setting: "the model's System Application set to its own Utility option (the workbook is saved with a residential project)" },
-  { key: "natural_gas", label: "Natural gas", model: "JEDI Natural Gas Model", version: "NG4.17.17", file: "01d-jedi-ngas-model_rel-ng4-17-17.xlsm",
+  // chain 1010, IMP-08: JEDI's natural gas model is a combined cycle plant, and the choice says so
+  { key: "natural_gas", label: "Natural gas, combined cycle", model: "JEDI Natural Gas Model", version: "NG4.17.17", file: "01d-jedi-ngas-model_rel-ng4-17-17.xlsm",
     url: `${NLR}01d-jedi-ngas-model_rel-ng4-17-17.xlsm?sfvrsn=d9ff898_2`, page: "https://www.nlr.gov/analysis/jedi/natural-gas", sheet: "SummaryResults",
     rows: { construction: { onsite: 27, supply_chain: 30, induced: 31, total: 32 }, operations: { onsite: 35, supply_chain: 36, induced: 37, total: 38 } }, basis: "nameplate MW" },
   { key: "geothermal", label: "Geothermal", model: "JEDI Geothermal Model", version: "GT12.23.16", file: "01d-jedi-geothermal-model-rel-gt12-23-16.xlsm",

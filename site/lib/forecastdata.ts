@@ -22,7 +22,7 @@ import wages from "@/data/forecast/datacenter_wages.json";
 import { withDistrictAverage, type Params } from "./forecast";
 import type { DcParams } from "./dcimpact";
 import { dcProjects, type DcProject } from "./dcui";
-export { pack, unpack, PACK, groupPlanned, type Packed, type Planned } from "./forecast";
+export { pack, unpack, PACK, groupPlanned, plannedLeftOut, type Packed, type Planned } from "./forecast";
 
 export function params(): Params {
   const ec = eiaCapex.technologies as unknown as Params["eiaCapex"]["technologies"];
