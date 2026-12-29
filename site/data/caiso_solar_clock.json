@@ -1,0 +1,110 @@
+{
+ "file": "caiso_solar_clock",
+ "what": "How many minutes early EIA's hourly solar for California stands against CAISO's own supply, by Pacific day: the shift at which CAISO's hour, moved, stands closest to EIA's value; the last day of the early span, the median shift up to it and after it.",
+ "built": "2026-12-29T12:03:49Z",
+ "by": "warehouse/derived/caiso_solar_clock.py",
+ "tz": "America/Los_Angeles",
+ "rule": {
+  "shifts_minutes": [
+   -60,
+   120,
+   5
+  ],
+  "floor_mw": 200.0,
+  "hours_needed": 8,
+  "early_from_minutes": 20
+ },
+ "early": {
+  "first_day": "2018-07-02",
+  "last_day": "2022-06-13",
+  "days": 1406,
+  "days_early": 1400,
+  "median_minutes": 40.0,
+  "commonest_minutes": [
+   [
+    40,
+    1017
+   ],
+   [
+    45,
+    247
+   ],
+   [
+    35,
+    109
+   ]
+  ],
+  "reading_minutes_after_hour": 10.0
+ },
+ "early_days_after": [
+  {
+   "day": "2022-06-15",
+   "minutes": 40
+  }
+ ],
+ "other_days_within": [
+  {
+   "day": "2019-10-02",
+   "minutes": 0
+  },
+  {
+   "day": "2019-10-03",
+   "minutes": -45
+  },
+  {
+   "day": "2019-10-04",
+   "minutes": -60
+  },
+  {
+   "day": "2019-10-05",
+   "minutes": -25
+  },
+  {
+   "day": "2019-10-06",
+   "minutes": -15
+  },
+  {
+   "day": "2022-03-23",
+   "minutes": 5
+  }
+ ],
+ "then": {
+  "first_day": "2022-06-14",
+  "last_day": "2023-10-31",
+  "days": 503,
+  "days_early": 1,
+  "median_minutes": 10,
+  "commonest_minutes": [
+   [
+    10,
+    272
+   ],
+   [
+    5,
+    175
+   ],
+   [
+    15,
+    54
+   ]
+  ]
+ },
+ "tables": [
+  {
+   "table": "eia930_ba_wind_solar_hourly",
+   "series": "eia930:CISO,net_generation_solar_mw",
+   "said": [
+    "Retrieved: 20261228T213813Z (UTC) by warehouse/connectors/eia930_ba_wind_solar_hourly.py, from the saved six-month files:",
+    "Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about"
+   ]
+  },
+  {
+   "table": "caiso_fuel_supply_history",
+   "series": "caiso:ISO,solar_mw",
+   "said": [
+    "Retrieved: 20261006T091710Z (UTC) by warehouse/connectors/caiso_fuel_supply_history.py",
+    "Source: caiso:todays_outlook_fuelsource_history California ISO, Today's Outlook, supply by fuel source history files (https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv)"
+   ]
+  }
+ ]
+}

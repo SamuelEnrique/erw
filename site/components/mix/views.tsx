@@ -9,6 +9,7 @@
 // the Method note (docs/methods/generation_mix_hourly.md).
 import { caisoRebuiltWords } from "@/lib/caisoJoin";
 import { caisoGasWords } from "@/lib/caisogas";
+import { caisoYearsWords } from "@/lib/caisosolarclock";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Bars, Heat, HourStack, Lines, type Series } from "@/components/mix/Charts";
@@ -148,6 +149,7 @@ export function DuckView({ c }: { c: Choice }) {
   const year = c.year && common.has(c.year) ? c.year : [...common].sort().at(-1) ?? null;
   const unit = c.norm === "peak" ? "% of peak demand" : "MW";
   const peakFor = (g: Slug, y: string) => peakOf(mix.periodOf(MIX[g], `${y}-${cal}`)?.avg.demand);
+  const clock = c.grids.includes("caiso") ? caisoYearsWords(MIX.caiso.months) : null;
   return (
     <>
       {per.length > 1 ? (
@@ -169,6 +171,12 @@ export function DuckView({ c }: { c: Choice }) {
                   series={[...ys.map((y, i) => ({ name: y.year, color: yearShade(i, ys.length), values: c.norm === "peak" ? ofPeak(y.net, peakFor(g, y.year)) : y.net, width: i === ys.length - 1 ? 2.4 : 1.3 })),
                     ...fl.lines.map((l) => ({ ...l, name: `${l.name}, ${last.year}` }))]} />
                 {fl.missing ? <p className="mt-1 text-xs">Factor: <NH why={fl.missing.why} words={fl.missing.words} /></p> : null}
+                {/* chain 1010 (LIB-10): California's years do not all come from one source, and EIA's early hours stand
+                    early. The day, the minutes and the months are read from data/caiso_solar_clock.json and from the page
+                    file's own marks (lib/caisosolarclock.ts); the chart keeps the hours as they are held. */}
+                {clock && g === "caiso" ? (
+                  <p className="mt-2 max-w-3xl text-sm" data-mix-caiso-clock={clock.lastDay}><span title={clock.why} className="cursor-help">{clock.words}</span></p>
+                ) : null}
               </Card>
             );
           })}

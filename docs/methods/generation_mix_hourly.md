@@ -77,6 +77,35 @@ Why each test, from what the workbooks hold:
 A day is complete when every hour of the local day is held (23 or 25 on the days the clocks change). A month is
 written when at least 90 percent of its days are complete, as the average over those days. Never filled.
 
+### California's years under the year after year chart (chain 1010, 29 December 2026)
+
+The year after year view draws one calendar month across the years, and California's years do not all come from one
+source. Under California's chart the page says: "To 13 June 2022 California's generation is EIA's reading taken about
+ten minutes after each hour, so its solar stands about 40 minutes early. October 2019 to August 2020 and 2026 are
+CAISO's own data." The day, the minutes and the months are read from files, not typed:
+
+- **The months** are the ones the page's own file marks as built on CAISO's own supply by fuel: the months of
+  California's hydro gap, and every month from the join.
+- **The minutes and the day** come from a small file a script writes from two tables, EIA's hourly solar for CISO
+  (`eia930_ba_wind_solar_hourly`) and CAISO's own hourly solar (`caiso_fuel_supply_history`, the mean of the hour's
+  twelve five-minute values). For each Pacific day, CAISO's hour is moved by 5 minutes at a time, from an hour back
+  to two hours on, and the day's shift is the move at which it stands closest to EIA's value, over the hours EIA's
+  solar is above 200 MW (at least 8 such hours). A day is early at 20 minutes or more. From 2 July 2018 to 13 June
+  2022, 1,400 of 1,406 days are early: 1,017 by 40 minutes, 247 by 45, 109 by 35; the median is 40. The six that are
+  not are 2 to 6 October 2019 and 23 March 2022. 15 June 2022 is early once more (40 minutes). From 14 June 2022 to
+  31 October 2023 the median day stands 10 minutes early, and from November 2023 EIA's hours stand an hour late (the
+  register of known data faults).
+- **Ten minutes after each hour.** What EIA's value holds is centred half an hour after the moved hour's start: for
+  40 minutes, ten minutes after the end of the hour EIA stamps. Hourly means cannot say whether that is one reading
+  or a mean. Against CAISO's five-minute files (1,417 days to 13 June 2022) a single reading fits best 70 minutes
+  after the hour's start on 882 days and 65 minutes after on 474; an hour's mean fits best from 40 minutes after on
+  1,083 days. The two fit as closely as each other (a median gap of 338 MW a day for each, against 1,167 MW for the
+  hour's own mean), so "a reading" is the owner's word and the 40 minutes holds either way.
+- **10 June 2022 is not reproduced.** The owner's sentence had that day; on the tables 11, 12 and 13 June 2022 are
+  early like the days before them, so the page prints the day its file holds.
+- Measured on solar, the one source the sun gives a clock for; the other sources come in the same file. No hour is
+  moved in the tables or on the chart: setting California's early years right waits for a rebuild.
+
 ## `generation_mix_hourly_profile`
 
 Entity `iso:<grid>`; `ts_utc` the first day of the local month at 00:00:00Z; freq `P1M`.
