@@ -749,7 +749,7 @@ def build_fuels(b, log):
                         ("Houston Ship Channel", "Texas Gulf Coast"), ("Transco Zone 6 New York", "New York City"), ("Eastern Gas South", "Appalachia, formerly Dominion South")):
         b.grey("gas", f"gashub|{name}", name, "licensed", "Source that would supply it: S&P Global Commodity Insights (Platts) or Natural Gas Intelligence, daily indices.", at=where, unit="USD/MMBtu")
     b.grey("gas", "ttf", "TTF, the Dutch gas benchmark", "licensed", "Source that would supply the daily price: ICE Endex or LSEG. The World Bank's monthly average for Europe is under World energy benchmarks, monthly.", at="Netherlands, daily", unit="EUR/MWh")
-    b.grey("gas", "jkm", "JKM, the Japan-Korea LNG marker", "licensed", "Source that would supply the daily price: S&P Global Commodity Insights (Platts). The World Bank's monthly price of LNG in Japan is under World energy benchmarks, monthly.", at="Northeast Asia, daily", unit="USD/MMBtu")
+    b.grey("gas", "jkm", "JKM, the Japan-Korea LNG marker", "licensed", "Source that would supply the daily price: S&P Global Commodity Insights (Platts). The World Bank's monthly price of LNG in Japan, a customs average of mostly oil-linked contracts and not the JKM spot price, is under World energy benchmarks, monthly.", at="Northeast Asia, daily", unit="USD/MMBtu")
     # crude
     wti, brent = fuels.get("eia:wti_cushing", {}), fuels.get("eia:brent", {})
     b.add("crude", "eia:wti_cushing|spot", "WTI crude oil", "USD/bbl", "D", wti, at="Cushing, Oklahoma, spot", code="RWTC", tags=dict(kind="daily"), source=spot, curve=CURVE)
@@ -898,7 +898,8 @@ def area_name(code):
 
 def build_world(b, log):
     """The World Bank's monthly energy benchmarks: crude oil, coal, natural gas and LNG, the prices the world trades
-    against (the daily TTF and JKM rows stay "licensed source needed": these are their months, published openly)."""
+    against (the daily TTF and JKM rows stay "licensed source needed". Chain 1010, TAX-04: this said "these are their
+    months, published openly". The Europe price is TTF's month. The price of LNG in Japan is a customs average of what Japan imports, not the JKM spot price)."""
     if not here("wb_commodity_prices_monthly"):
         log("  the World Bank's monthly prices: wb_commodity_prices_monthly not on this machine, skipped (page_keep.py keeps the held rows)")
         return
@@ -1175,9 +1176,15 @@ def build_hubspreads(b, daily):
 
 # Session 1607 (chain 165): the gas spreads the world trades on, by the month (the World Bank's monthly averages: the
 # daily TTF and JKM are licensed), and the cracks by product (each product's barrel less the crude's).
-GAS_SPREADS = [("natural_gas_europe", "natural_gas_us", "Europe less United States", "the TTF-to-Henry Hub spread, by the month"),
-               ("liquefied_natural_gas_japan", "natural_gas_us", "Japan LNG less United States", "the JKM-to-Henry Hub spread, by the month"),
-               ("liquefied_natural_gas_japan", "natural_gas_europe", "Japan LNG less Europe", "Asia against Europe, by the month")]
+# Chain 1010, item TAX-04: the World Bank's "Liquefied natural gas, Japan" is the average price of the LNG the country
+# imports, as its customs record it, mostly cargoes on oil-linked contracts. The first of its two rows was called a
+# spread to Henry Hub of the spot marker, which it is not. Each tuple now holds the row's whole label and its words.
+JAPAN_LNG_WORDS = "a customs average, mostly oil-linked contracts, not the JKM spot price"
+JAPAN_LNG_BASIS = ("Japan's average LNG import price is the World Bank's \"Liquefied natural gas, Japan\": the average price of the LNG Japan imports, "
+                   "as its customs record it, mostly cargoes on oil-linked contracts. It is not the JKM spot price, which is licensed and not held. ")
+GAS_SPREADS = [("natural_gas_europe", "natural_gas_us", "Natural gas, Europe less United States", "the TTF-to-Henry Hub spread, by the month"),
+               ("liquefied_natural_gas_japan", "natural_gas_us", "Japan's average LNG import price less Henry Hub", JAPAN_LNG_WORDS),
+               ("liquefied_natural_gas_japan", "natural_gas_europe", "Japan's average LNG import price less Europe (TTF)", JAPAN_LNG_WORDS)]
 PRODUCT_CRACKS = [("eia:EER_EPMRU_PF4_RGC_DPG", "eia:wti_cushing", "Gasoline crack", "Gulf Coast conventional gasoline, WTI"),
                   ("eia:EER_EPD2DXL0_PF4_RGC_DPG", "eia:wti_cushing", "Diesel crack", "Gulf Coast ultra-low sulfur diesel, WTI"),
                   ("eia:EER_EPJK_PF4_RGC_DPG", "eia:wti_cushing", "Jet fuel crack", "Gulf Coast kerosene-type jet fuel, WTI"),
@@ -1201,9 +1208,9 @@ def build_fuel_spreads(b, fuels, log):
         s, _ = table_daily("wb_commodity_prices_monthly")
         for a, z, label, at in GAS_SPREADS:
             sa, sz = s.get((f"wb_pink:{a}", "price"), {}), s.get((f"wb_pink:{z}", "price"), {})
-            b.add("gasspreads", f"erw:wb:{a}|less|{z}", f"Natural gas, {label}", "USD/MMBtu", "M", minus(sa, sz), at=f"{at}, monthly",
+            b.add("gasspreads", f"erw:wb:{a}|less|{z}", label, "USD/MMBtu", "M", minus(sa, sz), at=f"{at}, monthly",
                   formula=f"the World Bank's monthly average price of {a.replace('_', ' ')} - its {z.replace('_', ' ')}, the same month", source=WB_SOURCE,
-                  extra=dict(basis="Two monthly averages of the World Bank's Commodity Price Data (the Pink Sheet), the same month, in USD per MMBtu."))
+                  extra=dict(basis=(JAPAN_LNG_BASIS if "japan" in a else "") + "Two monthly averages of the World Bank's Commodity Price Data (the Pink Sheet), the same month, in USD per MMBtu."))
     else:
         log("  the gas spreads: wb_commodity_prices_monthly not on this machine, skipped (page_keep.py keeps the held rows)")
     b.grey("gasspreads", "gasbasis|regional", "Regional gas basis to Henry Hub", "licensed", BASIS_NOTE, at="Waha, SoCal, Algonquin, Chicago and the rest, daily", unit="USD/MMBtu")
