@@ -49,7 +49,8 @@ import { CHARTS, HEADS, isViewParam, viewQuery, type View as PageView } from "@/
 import { U, V } from "./nums";
 import { ViewCtx } from "./ViewState";
 import { Num } from "@/components/Num";
-import { highLow, chosen, windowWords, type PriceYear } from "@/lib/priceyears";
+import { chosen, windowWords, type PriceYear } from "@/lib/priceyears";
+import { YearsLine } from "./Years";
 import { carbonAt, tons, type CarbonAt, type CarbonCaseView } from "@/lib/battery/carbon";
 import { addRecord, newId, type Option as DecisionOption, type TableRead } from "@/lib/decisionrecord";  // chain 820, session 15003
 
@@ -492,7 +493,7 @@ export function Scenarios({ x, carbon = null, carbonMarginal = null, carbonOn = 
         </p>
       ) : null}
       <ContractLine cols={[cols.a, cols.b]} />
-      <YearsLine ws={ws} a={s.a} ctx={ctx} size={size} scale={scale} />
+      <YearsLine ws={ws} size={size} />
     </>
   );
 }
@@ -528,22 +529,8 @@ function ContractLine({ cols }: { cols: { p: View; y: Assumptions; rev: Revenue 
   );
 }
 
-/** Session 352: what the same project earns in the highest and the lowest whole year held, at the model's own step, with
- * scenario A's NPV in each; said only when two whole years are held. */
-function YearsLine({ ws, a, ctx, size, scale }: { ws: PriceYear[]; a: Assumptions; ctx: Ctx; size: string; scale: number }) {
-  const bw = highLow(ws);
-  if (!bw) return null;
-  const one = (w: PriceYear) => {
-    const r = resultOf(a, w.value, ctx);
-    return <>USD <Num check={`series|price_years_by_window|${w.entity}|${w.variable}|${w.ts}`} raw={w.value}>{num(w.value)}</Num> per kW in {w.id.slice(5)} (scenario A&apos;s NPV {usd(r.npv * scale)})</>;
-  };
-  return (
-    <p className="mt-3 max-w-3xl text-sm" data-years-line="1">
-      The same {size} battery, at the model&apos;s efficiency and one cycle a day, earned {one(bw.high)} in its highest whole year held and {one(bw.low)} in its
-      lowest. The &quot;Price years&quot; choice in the box prices the page on any of them.
-    </p>
-  );
-}
+// Session 352's line on the highest and the lowest whole year held is ./Years.tsx since chain 1010 (BAT-03): it carries
+// no NPV now, and names Winter Storm Uri beside 2021.
 
 /** Session 352: the summary and the first figures when the page is priced on a window of price years other than the
  * last twelve months: the table's figure, at the model's own step, scenario A's coverage and NPV on it. */
