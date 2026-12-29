@@ -49,8 +49,11 @@ class TheLibraryCards(unittest.TestCase):
     def test_L4_the_impact_card_draws_no_conclusion_from_a_control_the_storm_struck(self):
         c = card("impact_study")
         self.assertNotIn("no difference beyond the error", c["why"])
-        self.assertIn("The control moved too", c["why"])
-        self.assertIn("real-time price and the control a day-ahead price", c["why"])
+        # chain 1010 (ECO-11, 29 December 2026): a second series the storm struck too is not called a control, so the
+        # same two sentences name it "the second series" (tests/test_c1010_eco11.py); until then "The control moved too"
+        # and "real-time price and the control a day-ahead price"
+        self.assertIn("The second series moved too", c["why"])
+        self.assertIn("real-time price and the second a day-ahead price", c["why"])
         self.assertEqual(c["why"], c["effect_table"]["in_words"])
 
     def test_L5_the_peak_hour_card_is_three_grids_without_nyiso_or_batteries(self):

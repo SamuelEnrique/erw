@@ -36,6 +36,12 @@ storm missed is held for those days (the other USD/MWh series are ERCOT's own hu
 ZP26 from 2023), so the conclusion is dropped, not the card: when the control's own change is more than 1.96 of its
 own Newey-West standard errors from zero, the card says the control moved too and draws no verdict from the
 difference; and when one series is a real-time price and the other a day-ahead price, the card says so.
+
+Chain 1010 (item ECO-11, 29 December 2026): that card was still titled "WINTER STORM URI: ERCOT AGAINST A CONTROL" and
+called SPP "the control" in every label, while saying it had moved too. A control is a series the event left alone.
+When the card's own test says the second series moved (control_moved), the card is titled by both grids, "WINTER
+STORM URI: ERCOT AND SPP, BOTH STRUCK", and no word a reader reads says "control": the second series goes by its
+name, or "the second series". The download's column (control_value) and its file names are identifiers and stay.
 """
 
 import datetime as dt
@@ -370,48 +376,64 @@ def in_words(n, meta):
     beyond = abs(n["reg_did"]) > 1.96 * n["reg_did_se"]
     ms, mc = market_of(meta.get("series", "")), market_of(meta.get("control", ""))
     why_moved = control_moved({**n, "_unit": u})
+    # chain 1010 (ECO-11): a second series that moved too is not called a control, here or anywhere a reader reads
     if why_moved:
-        verdict = (f"The control moved too: {why_moved}, so whatever struck the series in these days may have struck the control as well, "
+        verdict = (f"The second series moved too: {why_moved}, so whatever struck the first in these days may have struck the second as well, "
                    "and the card draws no conclusion from the difference. ")
     elif beyond:
         verdict = "That difference is more than 1.96 standard errors from zero. "
     else:
         verdict = "That difference is within 1.96 standard errors of zero: no difference beyond the error. "
-    markets = (f"The series is a {ms} price and the control a {mc} price: the two markets settle differently, so part of any difference may be the market's. "
+    one, two = ("The first series", "the second") if why_moved else ("The series", "the control")
+    markets = (f"{one} is a {ms} price and {two} a {mc} price: the two markets settle differently, so part of any difference may be the market's. "
                if ms and mc and ms != mc else "")
     return (f"In the {W} days from {day_words(meta['date'])}, {meta['series_words']} averaged {money(n['series_post'], u)} against {money(n['series_pre'], u)} in the {W} days before, "
-            f"{moved(n['series_change'], u)}. The control, {meta['control_words']}, went from {money(n['control_pre'], u)} to {money(n['control_post'], u)}, {moved(n['control_change'], u)}. "
+            f"{moved(n['series_change'], u)}. {'The second series' if why_moved else 'The control'}, {meta['control_words']}, went from {money(n['control_pre'], u)} to {money(n['control_post'], u)}, {moved(n['control_change'], u)}. "
             f"The difference between the two changes is {money(n['did'], u)}, standard error {money(n['reg_did_se'], u)} (Newey-West, {n['reg_lags']} lags, {n['reg_n']} days). "
             + verdict + markets
             + "This is the difference between two changes over these days and its error; it does not say what produced it.")
 
 
-def chart(rows, meta):
+def chart(rows, meta, struck=False):
     win = [r for r in rows if r["in_window"] == 1]
     return {"kind": "flag_line", "x": [r["day"] for r in win], "x_label": f"day; the {meta['window']} days from {day_words(meta['date'])} are marked",
             "series": [{"name": meta["series_words"], "type": "line", "unit": meta["unit"], "values": [r["series_value"] for r in win]},
-                       {"name": f"control: {meta['control_words']}", "type": "line", "unit": meta["unit"], "values": [r["control_value"] for r in win]}],
+                       {"name": meta["control_words"] if struck else f"control: {meta['control_words']}", "type": "line", "unit": meta["unit"], "values": [r["control_value"] for r in win]}],
             "mark_area": {"from": meta["date"], "to": win[-1]["day"], "label": "after"}, "y_left_label": meta["unit"], "decimals": 2}
 
 
-def pre_chart(rows, meta, n):
+def pre_chart(rows, meta, n, struck=False):
     lead = [r for r in rows if r["after"] == 0]
-    return {"kind": "flag_line", "x": [r["day"] for r in lead], "x_label": f"the {LEAD * meta['window']} days before {day_words(meta['date'])}: the series minus the control",
+    gap = "the first series minus the second" if struck else "the series minus the control"
+    return {"kind": "flag_line", "x": [r["day"] for r in lead], "x_label": f"the {LEAD * meta['window']} days before {day_words(meta['date'])}: {gap}",
             "series": [{"name": f"{meta['series_words']} minus {meta['control_words']}", "type": "line", "unit": meta["unit"], "values": [r["diff"] for r in lead]}],
             "ref_lines": [{"name": f"mean of the {meta['window']} days before", "value": round(n["reg_const"], 6)}], "y_left_label": meta["unit"], "decimals": 2}
 
 
-def card_title(params):
+def grid_of(series):
+    """The grid a series' plain name begins with ("ERCOT", "SPP"), or its first two words in capitals."""
+    first = series["words"].split()[0]
+    return first if first.isupper() else " ".join(series["words"].split()[:2]).upper()
+
+
+def card_title(params, struck=False):
     """Session 13506 (first-visit /research FR27): a card asked for one of the events is titled by that event and the
     series' grid ("WINTER STORM URI: ERCOT AGAINST A CONTROL"); a card for a date picked by hand keeps TITLE, the
-    analysis's name, which also heads the CSV, the do-file and the catalogue."""
+    analysis's name, which also heads the CSV, the do-file and the catalogue.
+
+    Chain 1010 (ECO-11, 29 December 2026): a control is a series the event left alone. When the card's own test says
+    the second series moved too (`struck`: control_moved is not empty), the title names both and says so, "WINTER
+    STORM URI: ERCOT AND SPP, BOTH STRUCK", and no word of the card a reader reads says "control" (card, in_words)."""
     event = str(params.get("event", INPUTS["event"]["default"]))
     series = SERIES.get(str(params.get("series", INPUTS["series"]["default"])))
     if event not in EVENTS or not series:
         return TITLE
-    first = series["words"].split()[0]
-    grid = first if first.isupper() else " ".join(series["words"].split()[:2]).upper()
+    grid = grid_of(series)
     name = re.sub(r"^the ", "", EVENTS[event][0]).upper()
+    second = SERIES.get(str(params.get("control", INPUTS["control"]["default"])))
+    if struck and second:
+        other = grid_of(second)
+        return f"{name}: {grid}, BOTH SERIES STRUCK" if other == grid else f"{name}: {grid} AND {other}, BOTH STRUCK"
     return f"{name}: {grid} AGAINST A CONTROL"
 
 
@@ -431,32 +453,40 @@ def card(rows, params, meta):
                 "callouts": [], "why": "", "footnote": f"Nothing was drawn and no number was computed. The rule: at least {MIN_OBS} days held by both series on each side of the date, "
                 "a control that is another series in the same unit, a date inside what both hold. Method: docs/methods/automated_analysis_findings.md, the impact study.", "numbers": {}}
     n = numbers_from_rows(rows, params)
-    sub = f"{meta['series_words']}: {moved(n['series_change'], u)} around {day_words(meta['date'])}; the control: {moved(n['control_change'], u)}"
+    # chain 1010 (ECO-11): the card's own test of the second series. When it moved too it is called by its name or "the
+    # second series" in every word a reader reads; the download's columns and file names are identifiers and stay
+    struck = bool(control_moved({**n, "_unit": u}))
+    if struck:
+        base["title"] = card_title(params, True)
+        base["inputs_words"] = {("second_series" if k == "control" else k): v for k, v in words.items()}
+    sub = f"{meta['series_words']}: {moved(n['series_change'], u)} around {day_words(meta['date'])}; {meta['control_words'] if struck else 'the control'}: {moved(n['control_change'], u)}"
     side = lambda v: "higher" if v >= 0 else "lower"  # noqa: E731
     pre_words = (f"Before the date, over the {n['n_lead']} days before it (the card's second chart on the site), the gap between the two moved by {fmt(n['pre_slope'], 4)} {u} a day "
                  f"(Newey-West standard error {fmt(n['pre_slope_se'], 4)}, {n['pre_lags']} lags): the chart shows whether they moved in parallel, the card does not assert it. "
                  if n["pre_slope"] is not None else "Too few days are held before the date to fit the gap's slope; the second chart shows what is held. ")
     foot = (f"Data: {meta['series_words']} from {meta['series_table']} and {meta['control_words']} from {meta['control_table']}, daily (a daily table's own days; an hourly "
             f"table's UTC days with at least {MIN_HOURS} hours, as their mean). Window: the {W} days before {meta['date']} and the {W} days from it; {n['n_pre']} and {n['n_post']} "
-            f"days are held by both series. Before and after are means over those days. The difference against the control is a difference in differences: the series' change "
-            f"minus the control's. Regression, on the {n['reg_n']} days: (series minus control) = a + b * after + e, by least squares; b = {fmt(n['reg_did'], 4)}, "
+            f"days are held by both series. Before and after are means over those days. "
+            + ("The difference between the two changes is a difference in differences: the first series' change minus the second's. " if struck else
+               "The difference against the control is a difference in differences: the series' change minus the control's. ")
+            + f"Regression, on the {n['reg_n']} days: ({'first minus second' if struck else 'series minus control'}) = a + b * after + e, by least squares; b = {fmt(n['reg_did'], 4)}, "
             f"standard error {fmt(n['reg_did_se'], 4)}, Newey-West (heteroskedasticity- and autocorrelation-consistent, Bartlett kernel) with L = floor(4 * (n / 100)^(2/9)) = "
             f"{n['reg_lags']} lags over the days in their order and the factor n / (n - 2), as Stata's newey; p = {fmt(n['reg_did_p'], 4)} from Student's t on {n['reg_n'] - 2} "
             f"degrees of freedom; 95 percent interval {fmt(n['did_low'], 2)} to {fmt(n['did_high'], 2)}. {pre_words}"
             "The design carries a difference and its error over these days, not a cause: anything else that changed for one series and not the other in the window is inside b.")
     table = {"columns": ["Term", f"Coefficient, {u}", "SE (Newey-West)", "p", "Days", "R2"],
              "rows": [{"measure": "After the date: the difference in differences (b)", "coef_per_gw": n["reg_did"], "se": n["reg_did_se"], "p": n["reg_did_p"], "n": n["reg_n"], "r2": n["reg_r2"]},
-                      {"measure": "Constant: series minus control before the date (a)", "coef_per_gw": n["reg_const"], "se": n["reg_const_se"], "p": n["reg_const_p"], "n": n["reg_n"], "r2": n["reg_r2"]}],
+                      {"measure": f"Constant: {'the first series minus the second' if struck else 'series minus control'} before the date (a)", "coef_per_gw": n["reg_const"], "se": n["reg_const_se"], "p": n["reg_const_p"], "n": n["reg_n"], "r2": n["reg_r2"]}],
              "in_words": in_words(n, meta)}
     if n["pre_slope"] is not None:
         table["rows"].append({"measure": f"Before the date only: the gap's slope per day over {n['n_lead']} days", "coef_per_gw": n["pre_slope"], "se": n["pre_slope_se"],
                               "p": n["pre_slope_p"], "n": n["n_lead"], "r2": n["pre_r2"]})
     return {**base, "subtitle": sub,
-            "chart": chart(rows, meta),
-            "more_charts": [{"title": "Before the date: did the two move in parallel?", "spec": pre_chart(rows, meta, n)}],
+            "chart": chart(rows, meta, struck),
+            "more_charts": [{"title": "Before the date: did the two move in parallel?", "spec": pre_chart(rows, meta, n, struck)}],
             "callouts": [callout(f"{meta['series_words']}, {u}", f"{W} days before", fmt(n["series_pre"], 2), f"{W} days from {meta['date']}", fmt(n["series_post"], 2)),
-                         callout(f"Control: {meta['control_words']}, {u}", f"{W} days before", fmt(n["control_pre"], 2), f"{W} days from {meta['date']}", fmt(n["control_post"], 2)),
-                         callout(f"Difference against the control, {u}", "difference in differences", f"{fmt(n['did_abs'], 2)} {side(n['did'])}", "standard error (Newey-West)", fmt(n["reg_did_se"], 2))],
+                         callout(f"{'' if struck else 'Control: '}{meta['control_words']}, {u}", f"{W} days before", fmt(n["control_pre"], 2), f"{W} days from {meta['date']}", fmt(n["control_post"], 2)),
+                         callout(f"{'Difference between the two changes' if struck else 'Difference against the control'}, {u}", "difference in differences", f"{fmt(n['did_abs'], 2)} {side(n['did'])}", "standard error (Newey-West)", fmt(n["reg_did_se"], 2))],
             "why": in_words(n, meta), "effect_table": table, "footnote": foot, "numbers": n,
             # the CSV's rows and the do-file ride in the card: a card asked for on the site is read from its queue row,
             # where no file is, and its downloads are made from these

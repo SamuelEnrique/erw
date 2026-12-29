@@ -1,6 +1,6 @@
 {
  "id": "impact_study",
- "title": "WINTER STORM URI: ERCOT AGAINST A CONTROL",
+ "title": "WINTER STORM URI: ERCOT AND SPP, BOTH STRUCK",
  "kind": "econometric",
  "params": {
   "series": "ercot_north_rt",
@@ -13,7 +13,7 @@
  },
  "inputs_words": {
   "series": "ERCOT North Hub real-time price",
-  "control": "SPP South Hub day-ahead price",
+  "second_series": "SPP South Hub day-ahead price",
   "date": "7 February 2021, the first day of Winter Storm Uri",
   "window": "14 days before and after"
  },
@@ -30,7 +30,7 @@
   "Series: ERCOT North Hub real-time price (ercot_hub_prices_daily); control: SPP South Hub day-ahead price (iso_zone_prices_history); date 2021-02-07; window 14 days"
  ],
  "source_line": "Source: ERW tables ercot_hub_prices_daily and iso_zone_prices_history.",
- "subtitle": "ERCOT North Hub real-time price: a rise of USD 3,025.91 per MWh around 7 February 2021; the control: a rise of USD 1,006.23 per MWh",
+ "subtitle": "ERCOT North Hub real-time price: a rise of USD 3,025.91 per MWh around 7 February 2021; SPP South Hub day-ahead price: a rise of USD 1,006.23 per MWh",
  "chart": {
   "kind": "flag_line",
   "x": [
@@ -101,7 +101,7 @@
     ]
    },
    {
-    "name": "control: SPP South Hub day-ahead price",
+    "name": "SPP South Hub day-ahead price",
     "type": "line",
     "unit": "USD/MWh",
     "values": [
@@ -193,7 +193,7 @@
      "2021-02-05",
      "2021-02-06"
     ],
-    "x_label": "the 42 days before 7 February 2021: the series minus the control",
+    "x_label": "the 42 days before 7 February 2021: the first series minus the second",
     "series": [
      {
       "name": "ERCOT North Hub real-time price minus SPP South Hub day-ahead price",
@@ -270,7 +270,7 @@
    "unit": ""
   },
   {
-   "label": "Control: SPP South Hub day-ahead price, USD/MWh",
+   "label": "SPP South Hub day-ahead price, USD/MWh",
    "before": {
     "period": "14 days before",
     "text": "20.85"
@@ -282,7 +282,7 @@
    "unit": ""
   },
   {
-   "label": "Difference against the control, USD/MWh",
+   "label": "Difference between the two changes, USD/MWh",
    "before": {
     "period": "difference in differences",
     "text": "2,019.68 higher"
@@ -294,7 +294,7 @@
    "unit": ""
   }
  ],
- "why": "In the 14 days from 7 February 2021, ERCOT North Hub real-time price averaged USD 3,047.37 per MWh against USD 21.46 per MWh in the 14 days before, a rise of USD 3,025.91 per MWh. The control, SPP South Hub day-ahead price, went from USD 20.85 per MWh to USD 1,027.08 per MWh, a rise of USD 1,006.23 per MWh. The difference between the two changes is USD 2,019.68 per MWh, standard error USD 1,059.69 per MWh (Newey-West, 3 lags, 28 days). The control moved too: its mean from the date, USD 1,027.08 per MWh, is above every daily value it held in the 42 days before (at most USD 30.98 per MWh), so whatever struck the series in these days may have struck the control as well, and the card draws no conclusion from the difference. The series is a real-time price and the control a day-ahead price: the two markets settle differently, so part of any difference may be the market's. This is the difference between two changes over these days and its error; it does not say what produced it.",
+ "why": "In the 14 days from 7 February 2021, ERCOT North Hub real-time price averaged USD 3,047.37 per MWh against USD 21.46 per MWh in the 14 days before, a rise of USD 3,025.91 per MWh. The second series, SPP South Hub day-ahead price, went from USD 20.85 per MWh to USD 1,027.08 per MWh, a rise of USD 1,006.23 per MWh. The difference between the two changes is USD 2,019.68 per MWh, standard error USD 1,059.69 per MWh (Newey-West, 3 lags, 28 days). The second series moved too: its mean from the date, USD 1,027.08 per MWh, is above every daily value it held in the 42 days before (at most USD 30.98 per MWh), so whatever struck the first in these days may have struck the second as well, and the card draws no conclusion from the difference. The first series is a real-time price and the second a day-ahead price: the two markets settle differently, so part of any difference may be the market's. This is the difference between two changes over these days and its error; it does not say what produced it.",
  "effect_table": {
   "columns": [
    "Term",
@@ -314,7 +314,7 @@
     "r2": 0.25875070176758497
    },
    {
-    "measure": "Constant: series minus control before the date (a)",
+    "measure": "Constant: the first series minus the second before the date (a)",
     "coef_per_gw": 0.609328273809524,
     "se": 3.060142533562313,
     "p": 0.8437197148716833,
@@ -330,9 +330,9 @@
     "r2": 0.11235885651682964
    }
   ],
-  "in_words": "In the 14 days from 7 February 2021, ERCOT North Hub real-time price averaged USD 3,047.37 per MWh against USD 21.46 per MWh in the 14 days before, a rise of USD 3,025.91 per MWh. The control, SPP South Hub day-ahead price, went from USD 20.85 per MWh to USD 1,027.08 per MWh, a rise of USD 1,006.23 per MWh. The difference between the two changes is USD 2,019.68 per MWh, standard error USD 1,059.69 per MWh (Newey-West, 3 lags, 28 days). The control moved too: its mean from the date, USD 1,027.08 per MWh, is above every daily value it held in the 42 days before (at most USD 30.98 per MWh), so whatever struck the series in these days may have struck the control as well, and the card draws no conclusion from the difference. The series is a real-time price and the control a day-ahead price: the two markets settle differently, so part of any difference may be the market's. This is the difference between two changes over these days and its error; it does not say what produced it."
+  "in_words": "In the 14 days from 7 February 2021, ERCOT North Hub real-time price averaged USD 3,047.37 per MWh against USD 21.46 per MWh in the 14 days before, a rise of USD 3,025.91 per MWh. The second series, SPP South Hub day-ahead price, went from USD 20.85 per MWh to USD 1,027.08 per MWh, a rise of USD 1,006.23 per MWh. The difference between the two changes is USD 2,019.68 per MWh, standard error USD 1,059.69 per MWh (Newey-West, 3 lags, 28 days). The second series moved too: its mean from the date, USD 1,027.08 per MWh, is above every daily value it held in the 42 days before (at most USD 30.98 per MWh), so whatever struck the first in these days may have struck the second as well, and the card draws no conclusion from the difference. The first series is a real-time price and the second a day-ahead price: the two markets settle differently, so part of any difference may be the market's. This is the difference between two changes over these days and its error; it does not say what produced it."
  },
- "footnote": "Data: ERCOT North Hub real-time price from ercot_hub_prices_daily and SPP South Hub day-ahead price from iso_zone_prices_history, daily (a daily table's own days; an hourly table's UTC days with at least 20 hours, as their mean). Window: the 14 days before 2021-02-07 and the 14 days from it; 14 and 14 days are held by both series. Before and after are means over those days. The difference against the control is a difference in differences: the series' change minus the control's. Regression, on the 28 days: (series minus control) = a + b * after + e, by least squares; b = 2,019.6766, standard error 1,059.6897, Newey-West (heteroskedasticity- and autocorrelation-consistent, Bartlett kernel) with L = floor(4 * (n / 100)^(2/9)) = 3 lags over the days in their order and the factor n / (n - 2), as Stata's newey; p = 0.0678 from Student's t on 26 degrees of freedom; 95 percent interval -57.32 to 4,096.67. Before the date, over the 42 days before it (the card's second chart on the site), the gap between the two moved by 0.2372 USD/MWh a day (Newey-West standard error 0.1145, 3 lags): the chart shows whether they moved in parallel, the card does not assert it. The design carries a difference and its error over these days, not a cause: anything else that changed for one series and not the other in the window is inside b.",
+ "footnote": "Data: ERCOT North Hub real-time price from ercot_hub_prices_daily and SPP South Hub day-ahead price from iso_zone_prices_history, daily (a daily table's own days; an hourly table's UTC days with at least 20 hours, as their mean). Window: the 14 days before 2021-02-07 and the 14 days from it; 14 and 14 days are held by both series. Before and after are means over those days. The difference between the two changes is a difference in differences: the first series' change minus the second's. Regression, on the 28 days: (first minus second) = a + b * after + e, by least squares; b = 2,019.6766, standard error 1,059.6897, Newey-West (heteroskedasticity- and autocorrelation-consistent, Bartlett kernel) with L = floor(4 * (n / 100)^(2/9)) = 3 lags over the days in their order and the factor n / (n - 2), as Stata's newey; p = 0.0678 from Student's t on 26 degrees of freedom; 95 percent interval -57.32 to 4,096.67. Before the date, over the 42 days before it (the card's second chart on the site), the gap between the two moved by 0.2372 USD/MWh a day (Newey-West standard error 0.1145, 3 lags): the chart shows whether they moved in parallel, the card does not assert it. The design carries a difference and its error over these days, not a cause: anything else that changed for one series and not the other in the window is inside b.",
  "numbers": {
   "n_pre": 14,
   "n_post": 14,

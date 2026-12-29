@@ -81,7 +81,10 @@ class ResearchFirstVisit(unittest.TestCase):
             self.assertIn(f"the median peak hour {med}, the most common peak hour {mod},", g, grid)
         self.assertIn('"axis_note": "One timeline for every grid; a year with fewer than 300 days is drawn as held (hover gives its days). '
                       'Left axis: one shared scale. Right axis (solar MW): one shared scale."', src("site", "data", "findings", "peak_hour_grids.json"))
-        self.assertEqual(card("impact_study")["title"], "WINTER STORM URI: ERCOT AGAINST A CONTROL")
+        # chain 1010 (ECO-11, 29 December 2026): the card is still titled by its event and its grid; since SPP was struck by
+        # the same storm it is no control, and the title names both ("... ERCOT AGAINST A CONTROL" until then, and still
+        # for a second series the card's test leaves alone: tests/test_c1010_eco11.py)
+        self.assertEqual(card("impact_study")["title"], "WINTER STORM URI: ERCOT AND SPP, BOTH STRUCK")
         self.assertIn('TITLE = "IMPACT OF AN EVENT ON A SERIES"', src("warehouse", "analysis", "findings", "impact_study.py"))
 
     def test_fr19_fr20_fr21_siting_cards(self):
