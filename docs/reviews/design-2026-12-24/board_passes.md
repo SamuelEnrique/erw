@@ -225,3 +225,32 @@ Found in the newer file, and mended:
 Trials: 0 faults (see 0, check 0, lint 0, types 0). Two looks before this one failed: the first on the two findings above and on percents printed over each other on the phone (the week's columns are wider now); the second because the browser did not start (memory was at 0.7 GB), and it ran when started again.
 
 Not mended, for pass 9: the dates under a price are 11 px; holes right of "Texas at its peaks", under "What refiners paid" and below "By region"; the history panel covers its row; which hours count as peak (Texas's off-peak is dearer than its on-peak on 24 December in real time too, $30.27 against $19.99, so the day-ahead figure is not alone); NP15's battery spread beside ZP26's; old figures (Texas's peaks of 2025, reserves of October).
+
+## Pass 9
+
+Session 43709, 29 December. Before: `stills/board_p8_1440.jpg`, `stills/board_p8_390.jpg`. After: `stills/board_p9_1440.jpg`, `stills/board_p9_390.jpg`.
+
+Three fresh readers read pass 8.
+
+| Who | What they named first | Would they run it, or keep it |
+|---|---|---|
+| Graphics editor | The power story's "$44.93" and "$48.20" are in no row of the table, which gives each hub a day of its own | Yes, after fixes |
+| Trader | The same: the lead is of 25 December and the table's first hub is of 28 December | Keeps the fuels half open; would not send it to a power desk yet |
+| Designer | One table template stamped about twenty times at one size and weight | (not asked) |
+
+Mended, in the readers' order:
+
+1. **One day a table.** The hub table's first figure is again of the day every hub holds (25 December), so the story's $44.93, $5.63 and $48.20 are in its rows; the three later prices held for 28 December are named in the line under the table. Real time is of the last day all of a grid's hubs hold (24 December for Texas, 25 December for California and the Plains), so no row carries a date of its own, an "n/a" or a second day. "On and off the peak" is of one day for all three hubs, day-ahead and real time: 24 December, the last on which all three had on-peak hours. Pass 8 had given each hub its newest day; both of its readers who check figures found that worse.
+2. **The lead's dates.** The kicker reads "The week to 22 December, the newest day EIA has given". The deck says "That $83.33 was its lowest since 16 July, when it cost $81.23", where "the last day it cost less" read as less than today's $93.05.
+3. **Old tables say so.** A table whose own date is old has ", old: nothing newer has been given" after the date in its caption, as its rows already had. The count of old prices stands once, in note 8.
+4. **A finger has something to see.** Where there is no pointer (a phone), a price keeps a quiet dotted line under it; with a pointer it is underlined when pointed at, as in pass 8.
+5. **The phone's history** takes at most 58% of the window, with a lower chart and two lines of source, and the price pressed is brought up under the page's bar, where it stays in sight (seen in `try/phone_panel.png`). On the desk the chart's last dot is no longer cut at the window's edge.
+6. **Units where the figures are.** Treasury yields' Week and Year are headed "points". The margin table's caption says the gas plant burns seven million Btu for each megawatt-hour. Gas storage is "7.5% more than a year before", as its table has it, where the text said 7%.
+7. **Differences.** The line under the hub table says a difference is taken before rounding, so it can stand a cent from the two prices printed ($27.88, $23.42 and $4.47). The differences are prices of their own, each with a history, and the history must show the same figure as the table.
+8. **The week's bars** are wider (7% is seen to be shorter than 12%). Every fold has the same drawn mark, "Tables and fine print" included. The lead's marked low is named at its left, clear of the dates under the chart; the oil chart's marks stand clear of its title on the phone. Dates under a figure are gone, so no 11 px type is left there.
+
+Trials: 0 faults (see 0, check 0, lint 0, types 0), on the first look.
+
+Not mended, for pass 10 or after: holes under "What refining adds" and "What refiners paid for crude"; the hub's name far from its price in the wide table; one table mould for twenty tables, and every section opening in one mould; the small lines of neighbouring rows near alike; "How much more gas costs abroad" and the world section's "Natural gas" both name Europe and Japan (one gives gaps, the other prices); pump figures without a dollar sign under "Dollars a gallon"; a tie left out of "Highest" (Louisiana's 13.5 cents with Missouri's); the masthead's nine links in three rows on the phone (the head is the front page's own); the state map wider than the phone's margins; the search list's "19 Oct old" and a cut option in the phone's list of state prices.
+
+For the review page, not for a pass (the warehouse, not the page): Treasury yields and EIA's spot prices stop at 22 December; world prices at September; state gas at July; heating at 19 October; Texas's peaks are of 2025; a day-ahead lead of Christmas Day, because that is the newest day every hub holds.

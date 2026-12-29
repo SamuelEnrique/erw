@@ -32,7 +32,9 @@ export function Desk({ children }: { children: ReactNode }) {
   const lines = useMemo<Line[] | null>(() => { if (!ready || !r) return null; const end = ready[ready.length - 1][0], q = ready.filter(([d]) => d >= end - days); return [{ name: r.l, fill: "#2E2D29", u, pts: q.length > 1 ? q : ready }]; }, [ready, r, u, days]);
   const save = () => { if (!ready || !r) return; const rows = ready.map(([d, v]) => `${new Date(d * 86_400_000).toISOString().slice(0, 10)},${v}`), b = new Blob([`# ${r.l}, ${r.a}. ${r.u}. ${all!.sources[r.s]}\ndate,value\n${rows.join("\n")}\n`], { type: "text/csv" }), a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = `${id}.csv`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); };
   return (
-    <div className="q-desk" onClick={(e) => { const b = (e.target as HTMLElement).closest<HTMLElement>("[data-price]"); if (b) { if (!b.closest(".q-found")) from.current = b; open(b.dataset.price!, b.dataset.on); } }}>
+    <div className="q-desk" onClick={(e) => { const b = (e.target as HTMLElement).closest<HTMLElement>("[data-price]"); if (b) { if (!b.closest(".q-found")) from.current = b; open(b.dataset.price!, b.dataset.on);
+      // pass 9: on a phone the history covers the lower half of the window, so the price pressed is brought up under the page's own bar, where it stays in sight
+      if (window.innerWidth < 700 && !b.closest(".q-found, .q-panel")) { const y = b.getBoundingClientRect().top; if (y > 190) window.scrollBy({ top: y - 150, behavior: "instant" }); } } }}>
       {id && <style>{`[data-price="${id.replace(/[^\w-]/g, "")}"]{background:var(--cardinal)!important;color:#fff!important}`}</style>}
       {children}
       {id && <aside className="q-panel" ref={panel} aria-label="A price and its history" aria-live="polite">

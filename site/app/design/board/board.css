@@ -138,6 +138,21 @@
 .front :is(.b-more, .t-ends details) > summary::before { content: ""; width: 7px; height: 7px; border-right: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); transform: translateY(-1px) rotate(-45deg); } .front :is(.b-more, .t-ends details)[open] > summary::before { transform: translateY(-3px) rotate(45deg); }
 /* every percent has a tenth, so the week's two columns of them are wider and its bar narrower */
 .b-week li { grid-template-columns: minmax(0, 1fr) 58px 62px 54px 54px; } @media (max-width: 900px) { .b-week li { grid-template-columns: minmax(0, 1fr) 54px 22px 52px 52px; column-gap: 6px; font-size: 14px; } }
+/* pass 9 */
+/* the week's bars have room to differ: 7% is seen to be shorter than 12% */
+.b-week li { grid-template-columns: minmax(0, 1fr) 58px 112px 54px 54px; } @media (max-width: 900px) { .b-week li { grid-template-columns: minmax(0, 1fr) 54px 40px 52px 52px; } }
+/* a finger cannot point, so where there is no pointer a price keeps a quiet dotted line under it */
+@media (hover: none) { .q-desk button[data-price], .t-ends button b { text-decoration: underline dotted #A39D8F 1px; text-underline-offset: 4px; } .q-desk :is(.t-map, .q-found, .t-ends) button[data-price] { text-decoration: none; } }
+/* the phone's history leaves the upper half of the window to the page; the desk's last dot is not cut at the window's edge */
+@media (max-width: 640px) { .q-panel { --tall: 120px; max-height: 58vh; } .q-panel .q-src { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; } } .q-panel .q-plot { padding-right: 7px; }
+.c-on { font-size: 12px; } .b-stock thead th small { display: block; font-weight: 400; font-size: 12px; } .b-stock caption em.is-old { font-style: normal; }
+/* the lead's marked low is named at its left, clear of the dates under the chart */
+.b-pair figure:first-child .q-pic q { left: auto; right: 8px; top: 3px; }
+/* every fold of the page has the same drawn mark */
+.front:has(.q-desk) details > summary { list-style: none; } .front:has(.q-desk) details > summary::-webkit-details-marker { display: none; }
+.front:has(.q-desk) details:not(.b-more):not(.t-ends details) > summary::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 9px; border-right: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); transform: translateY(-2px) rotate(-45deg); } .front:has(.q-desk) details[open]:not(.b-more):not(.t-ends details) > summary::before { transform: translateY(-3px) rotate(45deg); }
+/* the oil chart's marks stand clear of its title on the phone */
+@media (max-width: 640px) { .b-head .b-fig .q-plot { margin-top: 18px; } .b-head .b-trio .q-plot { margin-top: 0; } }
 /* on the phone the seventeen prices of the state map are one list to choose from */
 .t-choose { display: none; } .front .t-all h2 { hyphens: none; }
 @media (max-width: 640px) { .t-choose { display: grid; row-gap: 4px; font: 600 13px/1.3 var(--sans); } .t-choose select { font: 400 16px/1.3 var(--sans); color: var(--ink); background: var(--paper); border: 1px solid var(--ink); border-radius: 0; height: 44px; padding: 0 10px; width: 100%; } .t-all .t-pick { display: none; }

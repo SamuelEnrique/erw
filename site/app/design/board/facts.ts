@@ -51,33 +51,37 @@ const cell = (r: Row | undefined, t: string): Cell | undefined => { const v = t 
 /** Power: the hubs of the three grids whose prices may be shown, and everything the board holds of each. */
 const GRID = /^(ERCOT|CAISO|SPP) /;
 // day: the last day every hub holds a day-ahead price. real: the last day this hub holds a real-time price, with the day-ahead price of that same day, so that each half of a row is of one day and subtracts.
-const hub = (key: string) => {
-  // pass 8: real is the last day the hub holds both prices. Main's board of 28 December holds a real-time price and a difference for two hubs (California's ZP26, the southern Plains) on days
-  // their day-ahead rows do not reach; a difference whose day-ahead price cannot be shown is not printed, and the fault is named in the review page.
+const hub = (key: string, at?: string) => {
+  // real is the last day the hub holds both prices, or the day its grid's hubs all do (at). Main's board of 28 December holds a real-time price and a difference for two hubs (California's
+  // ZP26, the southern Plains) on days their day-ahead rows do not reach; a difference whose day-ahead price cannot be shown is not printed, and the fault is named in the review page.
   const da = id(`${key}-da`)!, rt = id(`${key}-rt`), day = da.on![0], back = (t: string, k: number) => new Date((dayOf(t) - k) * DAY).toISOString().slice(0, 10);
-  const real = rt ? ([0, 1, 2, 3, 4, 5, 6, 7].map((k) => back(rt.t, k)).find((t) => onDay(da, t) !== undefined && onDay(rt, t) !== undefined) ?? rt.t) : "";
-  // pass 8: the first figure of a row is the hub's own newest day-ahead price (t), which may be later than the day every hub holds; its seven-day mean is then worked out from the
-  // line's own last days, only where all seven are held, and the year before is given only for the day every hub holds (the file has no other)
-  const t = da.t, i7 = da.sp ? [0, 1, 2, 3, 4, 5, 6].map((k) => onDay(da, new Date((dayOf(t) - k) * DAY).toISOString().slice(0, 10))) : [], w7 = i7.length === 7 && i7.every((v) => v !== undefined) ? (i7 as number[]).reduce((a, b) => a + b, 0) / 7 : null;
-  const h = { key, name: da.l.replace(GRID, "").replace(/ load zone$/, "").replace(/ hub$/, "").replace(/ern California|(?<=Central) California/, ""), da, day, t, real, newer: da.t > day ? da : undefined, ahead: { v: t === day ? da.on![1] : da.v, w: t === day ? da.on![2] : w7, y: t === day ? da.on![3] : null, battery: cell(id(`${key}-da-battery`), day), gas: cell(id(`${key}-spark`), day) }, then: { da: cell(da, real), rt: cell(rt, real), gap: cell(id(`${key}-da-minus-rt`), real), battery: cell(id(`${key}-rt-battery`), real) } };
+  const real = at ?? (rt ? ([0, 1, 2, 3, 4, 5, 6, 7].map((k) => back(rt.t, k)).find((t) => onDay(da, t) !== undefined && onDay(rt, t) !== undefined) ?? rt.t) : "");
+  // pass 9: the first figure of a row is again of the day every hub holds (pass 8 gave each hub its newest, and its readers found the page's story in no row of the table)
+  const t = day;
+  const h = { key, name: da.l.replace(GRID, "").replace(/ load zone$/, "").replace(/ hub$/, "").replace(/ern California|(?<=Central) California/, ""), da, day, t, real, newer: da.t > day ? da : undefined, ahead: { v: da.on![1], w: da.on![2], y: da.on![3], battery: cell(id(`${key}-da-battery`), day), gas: cell(id(`${key}-spark`), day) }, then: { da: cell(da, real), rt: cell(rt, real), gap: cell(id(`${key}-da-minus-rt`), real), battery: cell(id(`${key}-rt-battery`), real) } };
   if (h.then.da && h.then.rt && h.then.gap && Math.abs(h.then.da.v - h.then.rt.v - h.then.gap.v) > 0.02) throw new Error(`${key}: day-ahead less real time does not subtract on ${real}`);
   return h;
 };
 export const power = (() => {
+  // pass 9: one day a grid. Where a grid's hubs stop on different days in real time, all of them show the last day every one of them holds, so that a table's half is of one day
+  const same = (keys: string[]) => { const a = keys.map((k) => hub(k)), r = a.map((x) => x.real).filter(Boolean).sort()[0]; return r && a.some((x) => x.real && x.real !== r) ? keys.map((k) => hub(k, r)) : a; };
   const hubs = [
-    { grid: "ERCOT", where: "Texas", hubs: ["ercot-hb-hubavg", "ercot-hb-north", "ercot-hb-houston", "ercot-hb-south", "ercot-hb-west"].map(hub) },
-    { grid: "CAISO", where: "California", hubs: ["caiso-th-np15-gen-apnd", "caiso-th-zp26-gen-apnd", "caiso-th-sp15-gen-apnd"].map(hub) },
-    { grid: "SPP", where: "The Plains", hubs: ["spp-sppnorth-hub", "spp-sppsouth-hub"].map(hub) },
+    { grid: "ERCOT", where: "Texas", hubs: same(["ercot-hb-hubavg", "ercot-hb-north", "ercot-hb-houston", "ercot-hb-south", "ercot-hb-west"]) },
+    { grid: "CAISO", where: "California", hubs: same(["caiso-th-np15-gen-apnd", "caiso-th-zp26-gen-apnd", "caiso-th-sp15-gen-apnd"]) },
+    { grid: "SPP", where: "The Plains", hubs: same(["spp-sppnorth-hub", "spp-sppsouth-hub"]) },
   ];
-  const zones = [...new Set(R.filter((r) => /^ercot-lz-\w+-(da|rt)$/.test(r.id)).map((r) => r.id.replace(/-(da|rt)$/, "")))].map(hub);
+  const zones = same([...new Set(R.filter((r) => /^ercot-lz-\w+-(da|rt)$/.test(r.id)).map((r) => r.id.replace(/-(da|rt)$/, "")))]);
   const wide = hub("ercot-hb-busavg");
   const near = [["ercot-hb-hubavg", "Texas", "ERCOT hub average"], ["caiso-th-sp15-gen-apnd", "Southern California", "CAISO SP15"], ["spp-sppnorth-hub", "The northern Plains", "SPP North hub"]] as const;
-  const day = hubs[0].hubs[0].day, real = near.map(([h]) => id(`${h}-rt-peak`)!.t), coal = near.map(([h]) => id(`${h}-dark`)!), some = (k: string, at: (i: number) => string) => near.map(([h], i) => cell(id(h + k), at(i)));
+  // pass 9: one day a table. The last day on which all three hubs hold an on-peak price, day-ahead and then real time (a holiday or a weekend day has none)
+  const allOn = (k: string) => { const rows = near.map(([h]) => id(h + k)!), t0 = rows.map((r) => r.t).sort()[0]; return [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => new Date((dayOf(t0) - n) * DAY).toISOString().slice(0, 10)).find((t) => rows.every((r) => onDay(r, t) !== undefined)) ?? t0; };
+  const dOn = allOn("-da-peak"), rOn = allOn("-rt-peak");
+  const day = hubs[0].hubs[0].day, coal = near.map(([h]) => id(`${h}-dark`)!), some = (k: string, at: (i: number) => string) => near.map(([h], i) => cell(id(h + k), at(i)));
   const close: { title: string; plant?: boolean; days?: string[]; monthly?: boolean; rows: { name: string; cells: (Cell | undefined)[] }[] }[] = [
     // pass 8: each hub's last day with on-peak hours (a holiday has none: 25 December had no on-peak price), so the three columns may be of different days, each printed
-    { title: "Day-ahead", days: near.map(([h]) => id(`${h}-da-peak`)!.t), rows: [["On-peak hours", "-da-peak"], ["Off-peak hours", "-da-offpeak"], ["On-peak less off-peak", "-da-peak-less-off"]].map(([name, k]) => ({ name, cells: some(k, (i) => id(`${near[i][0]}-da-peak`)!.t) })) },
+    { title: `Day-ahead, ${when(dOn, "D", built)}`, rows: [["On-peak hours", "-da-peak"], ["Off-peak hours", "-da-offpeak"], ["On-peak less off-peak", "-da-peak-less-off"]].map(([name, k]) => ({ name, cells: some(k, () => dOn) })) },
     { plant: true, title: `Heat rate: the day-ahead price of ${when(day, "D", built)} over Henry Hub\u2019s gas of ${when(lead.gas.r.t, "D", built)}`, rows: [{ name: "Million Btu a megawatt-hour", cells: some("-heat", () => day) }] },
-    { title: "Real time", days: real, rows: [["On-peak hours", "-rt-peak"], ["Off-peak hours", "-rt-offpeak"], ["On-peak less off-peak", "-rt-peak-less-off"]].map(([name, k]) => ({ name, cells: some(k, (i) => real[i]) })) },
+    { title: `Real time, ${when(rOn, "D", built)}`, rows: [["On-peak hours", "-rt-peak"], ["Off-peak hours", "-rt-offpeak"], ["On-peak less off-peak", "-rt-peak-less-off"]].map(([name, k]) => ({ name, cells: some(k, () => rOn) })) },
     { plant: true, title: "Coal plant margin", days: coal.map((r) => r.t), monthly: true, rows: [{ name: "A month\u2019s average", cells: coal.map((r) => ({ r, v: r.v, t: r.t }) as Cell | undefined) }] },
   ];
   const apart = [...new Set(R.filter((r) => r.g === "hubspread").map((r) => r.id.replace(/-(da|rt)$/, "")))].map((k) => { const da = id(`${k}-da`), rt = id(`${k}-rt`); return { name: (da ?? rt)!.l, da: cell(da, day), rt: rt && cell(rt, rt.t) }; });
