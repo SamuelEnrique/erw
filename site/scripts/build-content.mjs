@@ -17,6 +17,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { holdsFromRepo } from "./holds-content.mjs";  // session 587
+import { parseStatus } from "./warehouse-status.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const repo = path.resolve(here, "..", "..");
@@ -237,15 +238,7 @@ for (const line of read(path.join(docs, "platform-tools.md")).split("\n")) {
 function warehouseStatus() {
   const p = path.join(repo, "STATUS.md");
   if (!fs.existsSync(p)) return null;
-  const text = fs.readFileSync(p, "utf8");
-  const row = (label) => {
-    const m = text.match(new RegExp(`^\\| ${label} \\| ([0-9,]+) \\| ([0-9,]+) \\|`, "m"));
-    return m ? { tables: Number(m[1].replace(/,/g, "")), rows: Number(m[2].replace(/,/g, "")) } : null;
-  };
-  const gen = text.match(/^Generated (\d{4}-\d{2}-\d{2} \d{2}:\d{2}) UTC/m);
-  const all = row("All"), pub = row("Public");
-  if (!all || !pub || !gen) return null;
-  return { generated: `${gen[1]} UTC`, all, public: pub };
+  return parseStatus(fs.readFileSync(p, "utf8"));   // chain 1010, LIB-07: the rows are read in scripts/warehouse-status.mjs
 }
 
 // Session 35: the grid pages' written layer (docs/grids/<slug>.md) and their config (docs/grids/grids.json); every grid
