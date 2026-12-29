@@ -45,7 +45,11 @@ GENERATION = "eia923_plant_fuel_monthly"
 OPERATING = "eia860m_operating_generators"
 RETIRED = "eia860m_retired_generators"
 # the grids and fuels the page says this of: ERCOT solar (the item's own words name no other)
-CASES = {"ercot": {"solar": {"ba": "ERCO", "fuel": "SUN"}}}
+CASES = {"ercot": {"solar": {"ba": "ERCO", "fuel": "SUN"}},
+         # chain 1010, item GEN-15: SPP solar and California, where the grid total and the list of plants do not cover the same plants
+         "spp": {"solar": {"ba": "SWPP", "fuel": "SUN"}},
+         "caiso": {"solar": {"ba": "CISO", "fuel": "SUN"}, "wind": {"ba": "CISO", "fuel": "WND"}}}
+REQUIRED = ("ercot", "solar")
 SAID = ("Retrieved:", "Months ", "File holds")
 
 
@@ -173,18 +177,28 @@ def case(in_dir, ba, fuel):
 
 
 def build(in_dir):
-    cases, said = {}, []
+    cases, said, left_out = {}, [], []
     for grid, fuels in CASES.items():
         for asset, c in fuels.items():
-            cases.setdefault(grid, {})[asset], s = case(in_dir, c["ba"], c["fuel"])
+            # Texas solar is the case the file exists for (GEN-01): without it nothing is written. A case added by
+            # GEN-15 whose tables hold no twelve months is left out by name, and the page then says nothing of it.
+            try:
+                made, s = case(in_dir, c["ba"], c["fuel"])
+            except RuntimeError as err:
+                if (grid, asset) == REQUIRED:
+                    raise
+                left_out.append(f"{grid} {asset}: {err}")
+                continue
+            cases.setdefault(grid, {})[asset] = made
             said = said or s
     return {
-        "what": "ERW: for each run of twelve months EIA-923 holds, the solar plants of the grid's balancing authority that "
+        "what": "ERW: for each run of twelve months EIA-923 holds, the solar plants (for a wind case, the wind plants) of the grid's balancing authority that "
                 "EIA-860M lists as operating from before the run to after it and that report net generation in every "
                 "month of it: how many, their nameplate (MW) and their net generation over the run (MWh). And for each "
                 "whole calendar year, the net generation of every solar plant EIA-923 places there, with the part made "
                 "in months before EIA-860M lists the plant as operating. Written by "
                 "warehouse/derived/seller_fleet_check.py; nothing is scaled or filled.",
+        "left_out": left_out,
         "generation_table": GENERATION, "operating_table": OPERATING, "retired_table": RETIRED,
         "generation_source": "U.S. Energy Information Administration, Form EIA-923, https://www.eia.gov/electricity/data/eia923/",
         "operating_source": "U.S. Energy Information Administration, Form EIA-860M, https://www.eia.gov/electricity/data/eia860m/",
@@ -211,6 +225,8 @@ def main(argv=None):
     with open(target, "w", encoding="utf-8", newline="\n") as f:
         json.dump(out, f, indent=1)
         f.write("\n")
+    for line in out["left_out"]:
+        print(f"left out: {line}", file=sys.stderr)
     for grid, fuels in out["cases"].items():
         for asset, c in fuels.items():
             for w in c["windows"]:

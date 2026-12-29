@@ -1,5 +1,6 @@
 {
- "what": "ERW: for each run of twelve months EIA-923 holds, the solar plants of the grid's balancing authority that EIA-860M lists as operating from before the run to after it and that report net generation in every month of it: how many, their nameplate (MW) and their net generation over the run (MWh). And for each whole calendar year, the net generation of every solar plant EIA-923 places there, with the part made in months before EIA-860M lists the plant as operating. Written by warehouse/derived/seller_fleet_check.py; nothing is scaled or filled.",
+ "what": "ERW: for each run of twelve months EIA-923 holds, the solar plants (for a wind case, the wind plants) of the grid's balancing authority that EIA-860M lists as operating from before the run to after it and that report net generation in every month of it: how many, their nameplate (MW) and their net generation over the run (MWh). And for each whole calendar year, the net generation of every solar plant EIA-923 places there, with the part made in months before EIA-860M lists the plant as operating. Written by warehouse/derived/seller_fleet_check.py; nothing is scaled or filled.",
+ "left_out": [],
  "generation_table": "eia923_plant_fuel_monthly",
  "operating_table": "eia860m_operating_generators",
  "retired_table": "eia860m_retired_generators",
@@ -95,6 +96,283 @@
       "fleet_mwh": 64681455.4,
       "before_listing_mwh": 10189659.0,
       "before_listing_plants": 26
+     }
+    ]
+   }
+  },
+  "spp": {
+   "solar": {
+    "ba": "SWPP",
+    "fuel": "SUN",
+    "windows": [
+     {
+      "from": "2025-01",
+      "to": "2025-12",
+      "plants": 127,
+      "mw": 795.9,
+      "mwh": 1594190.4
+     },
+     {
+      "from": "2025-02",
+      "to": "2026-01",
+      "plants": 23,
+      "mw": 476.5,
+      "mwh": 980160.1
+     },
+     {
+      "from": "2025-03",
+      "to": "2026-02",
+      "plants": 23,
+      "mw": 476.5,
+      "mwh": 988682.1
+     },
+     {
+      "from": "2025-04",
+      "to": "2026-03",
+      "plants": 23,
+      "mw": 476.5,
+      "mwh": 989062.1
+     },
+     {
+      "from": "2025-05",
+      "to": "2026-04",
+      "plants": 23,
+      "mw": 476.5,
+      "mwh": 994766.6
+     },
+     {
+      "from": "2025-06",
+      "to": "2026-05",
+      "plants": 24,
+      "mw": 665.5,
+      "mwh": 1452242.2
+     },
+     {
+      "from": "2025-07",
+      "to": "2026-06",
+      "plants": 24,
+      "mw": 665.5,
+      "mwh": 1445483.7
+     },
+     {
+      "from": "2025-08",
+      "to": "2026-07",
+      "plants": 24,
+      "mw": 665.5,
+      "mwh": 1451926.3
+     },
+     {
+      "from": "2025-09",
+      "to": "2026-08",
+      "plants": 24,
+      "mw": 735.5,
+      "mwh": 1620729.3
+     },
+     {
+      "from": "2025-10",
+      "to": "2026-09",
+      "plants": 24,
+      "mw": 735.5,
+      "mwh": 1620687.9
+     },
+     {
+      "from": "2025-11",
+      "to": "2026-10",
+      "plants": 24,
+      "mw": 735.5,
+      "mwh": 1616708.8
+     }
+    ],
+    "years": [
+     {
+      "year": "2025",
+      "fleet_mwh": 2057415.4,
+      "before_listing_mwh": 59646.0,
+      "before_listing_plants": 2
+     }
+    ]
+   }
+  },
+  "caiso": {
+   "solar": {
+    "ba": "CISO",
+    "fuel": "SUN",
+    "windows": [
+     {
+      "from": "2025-01",
+      "to": "2025-12",
+      "plants": 746,
+      "mw": 22926.9,
+      "mwh": 54180660.8
+     },
+     {
+      "from": "2025-02",
+      "to": "2026-01",
+      "plants": 108,
+      "mw": 15372.0,
+      "mwh": 37503184.1
+     },
+     {
+      "from": "2025-03",
+      "to": "2026-02",
+      "plants": 109,
+      "mw": 15672.0,
+      "mwh": 38358579.1
+     },
+     {
+      "from": "2025-04",
+      "to": "2026-03",
+      "plants": 110,
+      "mw": 15702.2,
+      "mwh": 38899658.1
+     },
+     {
+      "from": "2025-05",
+      "to": "2026-04",
+      "plants": 112,
+      "mw": 15920.2,
+      "mwh": 38957273.1
+     },
+     {
+      "from": "2025-06",
+      "to": "2026-05",
+      "plants": 112,
+      "mw": 15920.2,
+      "mwh": 38596284.1
+     },
+     {
+      "from": "2025-07",
+      "to": "2026-06",
+      "plants": 112,
+      "mw": 15920.2,
+      "mwh": 38378130.1
+     },
+     {
+      "from": "2025-08",
+      "to": "2026-07",
+      "plants": 113,
+      "mw": 16070.2,
+      "mwh": 38331938.1
+     },
+     {
+      "from": "2025-09",
+      "to": "2026-08",
+      "plants": 114,
+      "mw": 16409.4,
+      "mwh": 38948009.1
+     },
+     {
+      "from": "2025-10",
+      "to": "2026-09",
+      "plants": 114,
+      "mw": 16409.4,
+      "mwh": 38814177.1
+     },
+     {
+      "from": "2025-11",
+      "to": "2026-10",
+      "plants": 114,
+      "mw": 16409.4,
+      "mwh": 38382159.1
+     }
+    ],
+    "years": [
+     {
+      "year": "2025",
+      "fleet_mwh": 56380801.7,
+      "before_listing_mwh": 88775.2,
+      "before_listing_plants": 14
+     }
+    ]
+   },
+   "wind": {
+    "ba": "CISO",
+    "fuel": "WND",
+    "windows": [
+     {
+      "from": "2025-01",
+      "to": "2025-12",
+      "plants": 105,
+      "mw": 6266.6,
+      "mwh": 14795802.2
+     },
+     {
+      "from": "2025-02",
+      "to": "2026-01",
+      "plants": 18,
+      "mw": 1488.7,
+      "mwh": 4039966.0
+     },
+     {
+      "from": "2025-03",
+      "to": "2026-02",
+      "plants": 18,
+      "mw": 1488.7,
+      "mwh": 3973726.0
+     },
+     {
+      "from": "2025-04",
+      "to": "2026-03",
+      "plants": 19,
+      "mw": 1515.7,
+      "mwh": 3942600.4
+     },
+     {
+      "from": "2025-05",
+      "to": "2026-04",
+      "plants": 19,
+      "mw": 1515.7,
+      "mwh": 3904990.0
+     },
+     {
+      "from": "2025-06",
+      "to": "2026-05",
+      "plants": 19,
+      "mw": 1515.7,
+      "mwh": 3856971.0
+     },
+     {
+      "from": "2025-07",
+      "to": "2026-06",
+      "plants": 19,
+      "mw": 1515.7,
+      "mwh": 3911158.0
+     },
+     {
+      "from": "2025-08",
+      "to": "2026-07",
+      "plants": 19,
+      "mw": 1515.7,
+      "mwh": 3870864.0
+     },
+     {
+      "from": "2025-09",
+      "to": "2026-08",
+      "plants": 19,
+      "mw": 1515.7,
+      "mwh": 3849095.0
+     },
+     {
+      "from": "2025-10",
+      "to": "2026-09",
+      "plants": 19,
+      "mw": 1515.7,
+      "mwh": 3898288.0
+     },
+     {
+      "from": "2025-11",
+      "to": "2026-10",
+      "plants": 19,
+      "mw": 1515.7,
+      "mwh": 3857344.0
+     }
+    ],
+    "years": [
+     {
+      "year": "2025",
+      "fleet_mwh": 15045489.3,
+      "before_listing_mwh": 118066.0,
+      "before_listing_plants": 2
      }
     ]
    }

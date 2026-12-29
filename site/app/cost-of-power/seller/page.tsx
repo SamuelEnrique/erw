@@ -20,9 +20,9 @@ import { highLow, windowWords } from "@/lib/priceyears";
 import { SellerForm } from "./SellerForm";
 import { SellerProfile } from "./SellerProfile";
 import { CoverHeadline, SellerDecisions, SellerScenarios, SellerSensitivity } from "./SellerScenarios";
-import { BATTERY_GRIDS, CAPTURE, HUBS, HYBRID, STANDARD, ZONES, modelOf, type CapRow } from "./model";
+import { BATTERY_GRIDS, CAPTURE, HUBS, HYBRID, STANDARD, ZONES, isZone, modelOf, type CapRow } from "./model";
 import { Missing, longMonth } from "./nums";
-import { aboutTen, fleetCheck } from "@/lib/seller/fleetcheck";  // chain 1010, item GEN-01
+import { aboutTen, fleetCheck, fleetCover } from "@/lib/seller/fleetcheck";  // chain 1010, items GEN-01 and GEN-15
 import { WAHA, WAHA_PLACES, gasLower } from "@/lib/seller/waha";  // chain 1010, item GEN-04
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { GENERATOR_DECISIONS } from "@/lib/decisions";
@@ -203,6 +203,10 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
     atHub ? <>{text}</> : <Num check={`ms|${key}|${span}|${stat}`} raw={stat === "energy" || stat === "rate" ? Math.round(v) : v}>{text}</Num>;
   // chain 1010, item GEN-01: the fleet's energy per MW against EIA's plant reports (ERCOT solar; lib/seller/fleetcheck.ts); M.ms1 is per MW
   const fleetGap = fuel ? fleetCheck(iso, x.asset, M.ms1, 1, s.twelve ? { from: s.twelve.from, to: s.twelve.to } : null) : null;
+  // chain 1010, item GEN-15: where the grid total and the list of plants do not cover the same plants (SPP solar, California)
+  const fleetApart = fuel ? fleetCover(iso, x.asset, M.ms1, 1, s.twelve ? { from: s.twelve.from, to: s.twelve.to } : null) : null;
+  // chain 1010, item GEN-20: the capture table holds a load zone (model.ts, isZone)
+  const zoneRows = capView.rows.some((r) => isZone(iso, r.id));
   // chain 1010, item GEN-04: the peaker where gas is bought at Waha, with gas a stated gap below Henry Hub (lib/seller/waha.ts)
   const waha = peaker && atHub && (WAHA_PLACES[iso] ?? []).includes(hub.id) ? gasLower(M.priced.isos[iso], x.hr, x.vom) : null;
   // session 264: a typed value outside its bounds is held at the bound, and the panel says so in one line
@@ -329,6 +333,28 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
                       {" "}<Link href={`${ALGORITHM}#fleet-check`}>How this was measured</Link>.
                     </p>
                   ) : null}
+                  {/* chain 1010, item GEN-15: SPP solar and California. The grid's total and the list of plants are two EIA
+                      sources that do not cover the same plants there; the plants' own figure for the same months is set
+                      beside the page's (lib/seller/fleetcheck.ts, fleetCover; both from files, none typed) */}
+                  {fleetApart ? (
+                    <p className="mt-2 max-w-3xl text-sm" data-fleet-cover={`${iso}|${x.asset}`} data-fleet-months={`${fleetApart.from}|${fleetApart.to}`} data-fleet-eia={fleetApart.eia.toFixed(1)} data-fleet-page={fleetApart.page.toFixed(1)}>
+                      Energy per MW is EIA&apos;s grid total over EIA&apos;s list of plants, and the two do not cover the same plants here.{" "}
+                      {fleetApart.same && s.twelve
+                        ? <>The reports of the {fleetApart.plants.toLocaleString("en-US")} plants that ran and reported in every one of these months give about {whole(aboutTen(fleetApart.eia))} MWh per MW for these months, where this page counts {spanNum("twelve", "energy", s.twelve.energy, whole(s.twelve.energy))}.</>
+                        : <>The reports of the {fleetApart.plants.toLocaleString("en-US")} plants that ran and reported in every month of {longMonth(fleetApart.from)} to {longMonth(fleetApart.to)}, the newest twelve months held on both sides, give about {whole(aboutTen(fleetApart.eia))} MWh per MW, where this page counts {whole(fleetApart.page)} for those months.</>}
+                      {" "}<Link href={`${ALGORITHM}#fleet-check`}>How this was measured</Link>.
+                    </p>
+                  ) : null}
+                  {/* chain 1010, item GEN-02: Texas's market monitor publishes what plants were paid at their own nodes; this
+                      page prices the fleet at a hub. The monitor's two figures are typed with their report (lib/seller/said.ts,
+                      MONITOR_CAPTURE); this page's are the capture file's own year at the grid's main hub (model.ts, monitor) */}
+                  {M.monitor ? (
+                    <p className="mt-2 max-w-3xl text-sm" data-monitor-capture={iso} data-monitor-solar={M.monitor.solar.toFixed(2)} data-monitor-wind={M.monitor.wind.toFixed(2)}>
+                      In {M.monitor.pub.year} {M.monitor.pub.who} put what plants were paid at their own nodes at USD {M.monitor.pub.solar} per MWh for solar and {M.monitor.pub.wind} for wind.
+                      This page&apos;s hub prices give {two(M.monitor.solar)} and {two(M.monitor.wind)}.{" "}
+                      <span className="text-xs text-muted">The same year at {M.monitor.at}; <a className="underline" href={M.monitor.pub.url}>{M.monitor.pub.source}</a>.</span>
+                    </p>
+                  ) : null}
                   {/* chain 795 (29 November 2026, the generator audit's finding 6): the merchant plant sells every hour, and in California
                       that is a fifth of its revenue; the audit's figures, their window named. No figure of the page reads them */}
                   {iso === "caiso" && x.asset === "solar" ? (
@@ -398,6 +424,8 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
                             title={`${r.name}, ${capView.years[i]}: ${capName.toLowerCase()} ${two(c.price)} USD per MWh against a hub average of ${two(c.flat)}${c.partial ? `; ${c.months} of 12 months counted, a partial year` : ""}`}>{capNum(r, capView.years[i], "rate", c.rate)}</span>
                         : <Missing key={capView.years[i]} why={c ? "The hub's average is not above zero, so there is no rate." : r.whyYears[i]} words="none" />)),
                     ] }))} />
+                  {/* chain 1010, item GEN-20: a zone's price is the buyers'; a plant of this size is settled at its node */}
+                  {zoneRows ? <p className="mt-2 max-w-3xl text-sm" data-zone-note="1">A large plant is paid at its own node, not at a load zone: a zone is what buyers pay.</p> : null}
                   <p className="mt-2 max-w-3xl text-xs text-muted" data-capture-note="1">
                     One row a hub or zone of {g.name}, each at the prices it is held in. {fuel
                       ? `Capture price: the hub's price weighted by ${g.name}'s ${fuel} generation hour by hour, the whole fleet and not one site. `

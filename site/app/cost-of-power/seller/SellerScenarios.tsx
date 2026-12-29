@@ -44,8 +44,10 @@
 import { useCallback, useMemo, type ReactNode } from "react";
 import { ScenarioBlock, ScenarioState, Sensitivity, useScenarios, type Bar as ChartBar, type Cell, type Chart, type Field, type Row, type Side, type Values, type View } from "@/components/decisions/ScenarioBlock";
 import { HeadlineNumber, Tip } from "@/components/tool/ToolPage";
-import { usdShort } from "@/lib/batterystack";
+import { CAPACITY_BENCHMARK, usdShort } from "@/lib/batterystack";
 import { ttm, type Month } from "@/lib/merchant";
+// chain 1010, the GENERATORS group of Part 2: what the block says beside its figures (lib/seller/said.ts)
+import { MERCHANT_COVER, PTC_SHOWN, USUAL_PPA_YEARS, WHOLE_FOM, creditCover, debtShareAt, npvOnAverage, npvWithCapacity, nthLowest } from "@/lib/seller/said";
 import {
   CREDIT_KEYS, KEYS, REVENUE_KEY, SPECS, TARGET, asPpa, bound, breakevenPpa, breakevenToll, contractPrice, contractUnits, contractYears, coverage as coverageOf, debtUsd, defaultsOf, ppaShare, differenceWords, differing, isOldParam, isScenarioParam, monthCoverage, parseScenarios, resultOf, scenarioQuery, sensitivity,
   type Assumptions, type Contract, type Key, type Scenarios as Both, type YearRevenue,
@@ -80,7 +82,12 @@ export type Facts = {
   /** the contract's form: a price for a share of the energy (solar, wind), or a toll on a share of the capacity */
   contract: "energy" | "toll";
   /** the co-optimized pair and the plant alone at day-ahead prices, USD for the reader's sizes */
-  battery: { withIt: number; without: number; words: string } | null; batteryWhy: string;
+  battery: { withIt: number; without: number; words: string; cost?: number } | null; batteryWhy: string;
+  /** chain 1010, the GENERATORS group of Part 2. `asset`: solar, wind, battery or peaker. `rank`: where the last twelve
+   * months stand among every run of twelve held months in a row, 1 the lowest (null when the scenarios are priced on
+   * another window or at a node). `capacityLeftOut`: the grid whose capacity payment the page leaves out for this asset
+   * (California, a gas peaker). `battery.cost`: what the battery beside the plant costs a year, USD */
+  asset?: string; rank?: { n: number; of: number } | null; capacityLeftOut?: string | null;
   /** session 353: the tax credits offered for the asset; the contract's shape; the hub's flat price a block settles at */
   credits?: Key[]; shape?: "generated" | "block"; flat?: number | null;
   /** chain 1010, item GEN-10: the last three whole years held at this price point, each year's revenue in USD per kW
@@ -214,7 +221,7 @@ function useBlock(f: Facts) {
 const tonsOf = (v: number) => Math.round(v).toLocaleString("en-US");
 
 export function SellerScenarios({ facts: f, carbon = null, carbonMarginal = null }: { facts: Facts; carbon?: SellerCarbon | null; carbonMarginal?: SellerCarbonMarginal | null }) {
-  const { s, d, scale, cols } = useBlock(f);
+  const { s, d, a: inView, scale, c: contract, cols } = useBlock(f);
   const { update } = useScenarios<Assumptions>();
   // session 235: scenario B as a PPA (a toll for a battery and a peaker): the whole plant at B's own breakeven price
   const ppa = f.twelve ? asPpa(s.b, f.twelve.revenueKw, contractOf(f)) : null;
@@ -222,13 +229,38 @@ export function SellerScenarios({ facts: f, carbon = null, carbonMarginal = null
   const u = contractUnits(f.contract);
   const sourceOf = (k: Key) => (k === "capex" ? `${SPECS[k].source}, ${f.costs.capexNote}` : k === "fom" ? `${SPECS[k].source}, ${f.costs.fomNote}` : k === "life" || k === "term" || k === "ppa" ? `${SPECS[k].source}, ${f.costs.lifeNote}` : k === "deg" && f.costs.degSource ? f.costs.degSource : SPECS[k].source);
 
+  // chain 1010, GEN-07 and GEN-18: what stands beside two defaults, worked out for the scenario in view.
+  // GEN-07, the fixed cost: Lazard's range is near the system's upkeep alone; a publisher's whole operating cost for the
+  // asset (lib/seller/said.ts, WHOLE_FOM: NREL's for solar) and the coverage it would give.
+  // GEN-18, the contract's length: the default is the asset's life; the breakeven price at 20 years beside it.
+  const said = (k: Key): ReactNode => {
+    if (!f.twelve) return null;
+    const w = k === "fom" && f.asset ? WHOLE_FOM[f.asset] : undefined;
+    if (w) {
+      const cv = coverageOf({ ...inView, fom: w.usdKw }, f.twelve.revenueKw, contract);
+      return <span data-said="fom"> It leaves out most property tax, insurance and land. {w.who}&apos;s whole operating cost for {f.asset} is USD {num(w.usdKw)} per kW a year{cv === null ? "" : `; coverage would then be ${num(cv)} times`}. Source: <a className="underline" href={w.url}>{w.source}</a>.</span>;
+    }
+    if (k === "ppa" && contractYears(inView) > USUAL_PPA_YEARS) {
+      const at = breakevenPpa({ ...inView, ppa: USUAL_PPA_YEARS }, f.twelve.revenueKw, contract), own = breakevenPpa(inView, f.twelve.revenueKw, contract);
+      if (at === null || own === null) return null;
+      return <span data-said="ppa-term"> Few contracts run this long. At {USUAL_PPA_YEARS} years the price is USD {num(at)} {u.priceUnit.replace("USD ", "")}: scenario {s.view.toUpperCase()}&apos;s breakeven {f.contract === "energy" ? "PPA price" : "toll"}, USD {num(own)} at {plain(contractYears(inView))} years.</span>;
+    }
+    return null;
+  };
   // session 353: a tax credit is a field only for an asset it is offered for
   const fields: Field[] = KEYS.filter((k) => !CREDIT_KEYS.includes(k) || (f.credits ?? CREDIT_KEYS).includes(k)).map((k) => {
     const sp = SPECS[k];
     // session 212: the contract's units are the asset's (a share of the energy at a price per MWh; a toll on the capacity)
     const unit = k === "cshare" ? u.shareUnit : k === "cprice" ? u.priceUnit : sp.unit;
-    return { key: k, label: sp.label, unit, min: sp.min, max: sp.max, whole: sp.whole, note: <>Default {plain(d[k])}. {sourceOf(k)}.{sp.hover ? <Tip id={`default-${k}`} label={sp.label.toLowerCase()}>{sp.hover}</Tip> : null}</> };
+    return { key: k, label: sp.label, unit, min: sp.min, max: sp.max, whole: sp.whole, note: <>Default {plain(d[k])}. {sourceOf(k)}.{sp.hover ? <Tip id={`default-${k}`} label={sp.label.toLowerCase()}>{sp.hover}</Tip> : null}{said(k)}</> };
   });
+  // chain 1010, the sentences under the table, each worked out for scenario A (lib/seller/said.ts)
+  const average = f.twelve ? npvOnAverage(s.a, contract, f.years) : null;
+  const bench = f.capacityLeftOut ? CAPACITY_BENCHMARK[f.capacityLeftOut] ?? null : null;
+  const withCapacity = (kwYear: number) => (f.twelve ? npvWithCapacity(s.a, f.twelve.revenueKw, contract, kwYear) * scale : 0);
+  const credit = f.twelve && (f.credits ?? []).includes("ptc") ? creditCover(s.a, f.twelve.revenueKw, contract) : null;
+  const bank = f.asset ? MERCHANT_COVER[f.asset] ?? null : null;
+  const bankShare = bank && f.twelve ? debtShareAt(s.a, f.twelve.revenueKw, contract, bank.times) : null;
   const none = (why: string, v = "not held"): Cell => ({ v, raw: null, why });
   const noDebt: Cell = { v: "no debt", raw: null };
   const row = (key: string, label: string, note: string, cell: (c: Col) => Cell): Row => ({ key, label, note, cell: (p) => cell(cols[p]) });
@@ -258,12 +290,13 @@ export function SellerScenarios({ facts: f, carbon = null, carbonMarginal = null
         return { v: usd(f.lowest.usd), raw: f.lowest.usd, note: `${f.lowest.month}, of ${f.lowest.months} months; ${cover === null ? "no debt" : `coverage that month ${num(cover)} times, in the market`}` };
       }),
     row("coverage", "Debt coverage", "last twelve months: the contract plus the market on the rest, less fixed O&M, over debt payments",
-      (c) => (c.r ? (c.r.coverage === null ? noDebt : { v: `${num(c.r.coverage)} times`, raw: c.r.coverage, note: `${contractNote(c)}debt payments ${usd(c.r.debt * scale)} a year${creditWords(c.y) ? "; tax credits not counted" : ""}` }) : none(f.twelveWhy))),
+      (c) => (c.r ? (c.r.coverage === null ? noDebt : { v: `${num(c.r.coverage)} times`, raw: c.r.coverage, note: `${contractNote(c)}debt payments ${usd(c.r.debt * scale)} a year${creditWords(c.y) ? "; tax credits not counted" : ". No tax credit is counted."}` }) : none(f.twelveWhy))),  // chain 1010, GEN-03
     row("npv", "NPV at the hurdle rate", `to equity, for ${f.size}`,
       (c) => (c.r ? { v: usd(c.r.npv * scale), raw: c.r.npv, note: `USD ${num(c.r.npv)} per kW at ${plain(c.y.hurdle)} percent${afterTax(c.y, ", ")}${creditWords(c.y) ? `, with the ${creditWords(c.y)}` : ""}` } : none(f.twelveWhy))),
     row("irr", "IRR", "to equity, percent a year",
       (c) => (c.r ? (c.r.irr === null ? { v: "none", raw: null, note: `no single rate from -99 to 1,000 percent sets NPV${afterTax(c.y, ", ", ",")} to zero` } : { v: `${num(c.r.irr, 1)} percent`, raw: c.r.irr, note: afterTax(c.y) || undefined }) : none(f.twelveWhy))),
-    row("contract", `Contract price at which coverage reaches ${TARGET} times`,
+    // chain 1010, GEN-09: the price is solved on the first year's energy and costs, and the row says so
+    row("contract", `Contract price at which coverage reaches ${TARGET} times in the first year`,
       f.contract === "energy" ? "a contract for the whole of the energy, USD per MWh" : "a toll on the whole of the capacity, USD per kW-month",
       (c) => {
         if (f.contract === "toll") { const t = breakevenToll(c.y); return t === null ? noDebt : { v: `USD ${num(t)}`, raw: t }; }
@@ -283,7 +316,8 @@ export function SellerScenarios({ facts: f, carbon = null, carbonMarginal = null
         return { v: `USD ${num(p)}`, raw: p, note: `${on}${c.y.cshare > 0 ? `; the scenario's own price is USD ${plain(c.y.cprice)}` : ""}` };
       }),
     row("battery", "Revenue with and without the battery beside it", "the co-optimized pair and the plant alone, energy at day-ahead prices",
-      () => (f.battery ? { v: `${usd(f.battery.withIt)} with`, raw: f.battery.withIt, note: `${usd(f.battery.without)} without; ${f.battery.words}` } : none(f.batteryWhy, "not modeled"))),
+      // chain 1010, GEN-16: the battery's own cost a year, which no figure of the table counts (model.ts, Facts.battery.cost)
+      () => (f.battery ? { v: `${usd(f.battery.withIt)} with`, raw: f.battery.withIt, note: `${usd(f.battery.without)} without; ${f.battery.words}${f.battery.cost === undefined ? "" : `. The battery's own cost is in no figure of this table: ${usd(f.battery.cost)} a year at this page's battery defaults (its fixed O&M and the payments on its debt; the equity's return is not in it)`}` } : none(f.batteryWhy, "not modeled"))),
     // chain 820, session 15005 (part A item 5): the CO2 row, the internal view only (page.tsx hands `carbon` only there,
     // and only for solar and wind). The output is the model's, the same in A and B, so B less A is 0 t
     ...(carbon ? [row("co2", "CO2 of its output, last twelve months", `metric tons, for ${f.size}, at the grid's average rate in each hour it produced; not the CO2 it displaces`,
@@ -311,10 +345,35 @@ export function SellerScenarios({ facts: f, carbon = null, carbonMarginal = null
       // session 298: the panel in a section that opens and closes, as the battery page's Financing (session 296); open to start
       fold={{ id: "financing", title: "Financing", summary: (a, view) => `Scenario ${view.toUpperCase()}: ${plain(a.share)}% debt at ${plain(a.rate)}%, ${plain(a.hurdle)}% hurdle, ${(a.tax ?? 0) > 0 ? `${plain(a.tax)}% tax, ` : ""}${a.cshare > 0 ? `${SPECS.cshare.short(a.cshare)}, ${SPECS.cprice.short(a.cprice)}` : "no contract"}${a.itc > 0 ? `, ${SPECS.itc.short(a.itc)}` : ""}${a.ptc > 0 ? `, ${SPECS.ptc.short(a.ptc)}` : ""}` }}
       differing={differing(s.a, s.b)} short={(k, v) => SPECS[k as Key].short(v)} differs={differenceWords(s.a, s.b)}
-      sentence={cols.a.r ? (
-        <p className="mt-3 max-w-3xl text-sm" data-npv-sentence="a">
-          Scenario A, {f.size}: at a hurdle rate of {plain(s.a.hurdle)} percent{afterTax(s.a, " and ")}, NPV is {usd(cols.a.r.npv * scale)}.
-        </p>
+      sentence={cols.a.r && f.twelve ? (
+        <>
+          <p className="mt-3 max-w-3xl text-sm" data-npv-sentence="a">
+            Scenario A, {f.size}: at a hurdle rate of {plain(s.a.hurdle)} percent{afterTax(s.a, " and ")}, NPV is {usd(cols.a.r.npv * scale)}.
+            {/* chain 1010, GEN-11: what the NPV repeats, where those twelve months stand among the runs of twelve held, and
+                the NPV on the mean of the last three whole years (lib/seller/said.ts) */}
+            {f.rank ? (
+              <span data-said="repeats" data-rank={`${f.rank.n}|${f.rank.of}`}> This repeats the last twelve months&apos; {f.money.toLowerCase()} for the whole life{s.a.deg > 0 ? ", less the fade," : ""} with no growth in prices.
+                Those months are the {nthLowest(f.rank.n, f.rank.of)} of the {f.rank.of} twelve month spans held.{average ? ` On the ${average.from} to ${average.to} average the NPV would be ${usd(average.npv * scale)}.` : ""}</span>
+            ) : null}
+            {/* chain 1010, GEN-17: the capacity payment the page leaves out, the sentence of the battery page (BAT-07) for a
+                plant whose capacity counts whole; priced only when a published benchmark is held with its link */}
+            {f.capacityLeftOut ? (bench
+              ? <span data-capacity-left-out="seller"> Leaves out resource adequacy, about USD {num(12 * bench.usdPerKwMonth, 0)} per kW a year for this plant at {bench.who}&apos;s {bench.year} benchmark ({plain(bench.usdPerKwMonth)} per kW-month on its whole capacity; <a className="underline" href={bench.url}>{bench.source}</a>). With it this plant&apos;s NPV would be {usd(withCapacity(12 * bench.usdPerKwMonth))}.</span>
+              : <span data-capacity-left-out="seller"> Leaves out resource adequacy, and this page holds no price of it. Each USD 1 per kW-month paid on its whole capacity is USD 12 per kW a year and moves this plant&apos;s NPV by {usd(withCapacity(12) - withCapacity(0))}.</span>) : null}
+          </p>
+          {/* chain 1010, GEN-03: the production credit beside the coverage that counts none */}
+          {credit ? (
+            <p className="mt-2 max-w-3xl text-sm" data-said="credit">
+              At the production credit the Annual Technology Baseline uses, USD {plain(PTC_SHOWN.usdMwh)} per MWh (<a className="underline" href={PTC_SHOWN.url}>{PTC_SHOWN.source}</a>), the federal credit would be
+              USD {num(credit.creditKw)} per kW in year one, against USD {num(f.twelve.revenueKw)} per kW of power sold; counted at {plain(PTC_SHOWN.counted * 100)} percent, coverage would be {num(credit.cover)} times.
+            </p>
+          ) : null}
+          {/* chain 1010, GEN-08: the debt share is a convention; the share a bank's coverage would carry, when one is held */}
+          <p className="mt-2 max-w-3xl text-sm" data-said="debt">
+            Sixty percent is Lazard&apos;s convention for comparing costs, not a loan on offer.
+            {bank && bankShare !== null ? <> At the {plain(bank.times)} times one bank asked in {bank.year} of {f.asset} with no contract, this revenue would carry debt of {Math.round(bankShare)} percent of the cost (<a className="underline" href={bank.url}>{bank.source}</a>).</> : null}
+          </p>
+        </>
       ) : null}
       chart={null}
       foot={(

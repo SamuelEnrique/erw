@@ -20,6 +20,7 @@ import {
   type Inputs, type Snapshot,
 } from "@/lib/merchant";
 import { BATTERY_DEG, BATTERY_DEG_SOURCE, KEYS as SCENARIO_KEYS, SOLAR_DEG, SOLAR_DEG_SOURCE, SPECS, debtUsd, defaultsOf, isOldParam, isScenarioParam, parseScenarios, type Key as ScenarioKey } from "@/lib/seller/finance";
+import { MONITOR_CAPTURE, batteryYearCost, twelveRank } from "@/lib/seller/said";  // chain 1010, the GENERATORS group of Part 2
 import { ASSETS, GRIDS, PAUSED, lastTwelve as modelTwelve, sentence, spanOf, spans, years } from "@/lib/seller2";
 import * as H from "@/lib/sellerhybrid";
 import * as HB from "@/lib/sellerhubs";
@@ -433,7 +434,10 @@ export async function modelOf(q: Record<string, string | undefined>) {
     // session 7523 (the read, row 6): the months held, so a scenario with an energy contract finds its own worst month
     heldMonths: fuel ? ms.filter((r) => r.held).map((r) => ({ m: r.m, usd: r.revenue, mwh: r.energy })) : undefined,
     contract: fuel ? "energy" : "toll",
-    battery: pair ? { withIt: Math.round(pair.pair), without: Math.round(pair.plant), words: `${pairSpan}, a ${bmw.toLocaleString("en-US")} MW, ${dur}-hour battery, priced at ${g.at}` } : null,
+    // chain 1010, GEN-16: `cost`, what that battery costs a year at the page's battery costs for its duration and the
+    // page's own debt (lib/seller/said.ts, batteryYearCost): in no figure of the results table
+    battery: pair ? { withIt: Math.round(pair.pair), without: Math.round(pair.plant), words: `${pairSpan}, a ${bmw.toLocaleString("en-US")} MW, ${dur}-hour battery, priced at ${g.at}`,
+      cost: batteryYearCost(B.COSTS[dur], DEFAULTS.battery_4h.life, DEBT, bmw) } : null,
     batteryWhy: !fuel ? "A battery beside the plant is modeled for a solar or a wind plant." : !BATTERY_GRIDS.includes(iso) ? battWhy
       : `No twelve months in a row hold ${g.name}'s day-ahead price and its ${plantName} fleet's output on at least 90 percent of their days.`,
     // session 353: the credits offered for this asset, the contract's shape and the flat price a block settles against
@@ -441,7 +445,21 @@ export async function modelOf(q: Record<string, string | undefined>) {
     // chain 1010, item GEN-10: the last three whole years the page holds at this price point, each year's own revenue
     // per kW (the yearly rows of the page, per MW, over 1,000): the sensitivity chart's revenue row
     years: s.threeYears ? s.threeYears.map((y) => ({ y, kw: ys.find((r) => r.y === y)!.revenue / 1000 })) : null,
+    // chain 1010, the GENERATORS group of Part 2: the asset (GEN-07's note is solar's), where the last twelve months
+    // stand among every run of twelve held (GEN-11; not when the scenarios are priced on another window or at a node,
+    // which do not repeat the last twelve months at the hub), and whether the grid pays for capacity the page leaves
+    // out (GEN-17: a peaker in a grid of lib/batterystack.ts's CAPACITY_BENCHMARK, California)
+    asset: x.asset,
+    rank: !win && !node && s.twelve ? twelveRank(ms1, s.twelve.to) : null,
+    capacityLeftOut: peaker && iso in B.CAPACITY_BENCHMARK ? iso : null,
   };
+  // chain 1010, GEN-02: the price the grid's market monitor puts on what plants were paid at their own nodes, beside
+  // this page's capture price at the grid's main hub for the same year, both fuels (the capture file's own year)
+  const monitorPub = fuel ? MONITOR_CAPTURE[iso] ?? null : null;
+  const monitorHub = monitorPub ? capHubs.find((h) => h.id === cg.main) ?? null : null;
+  const monitorOf = (fl: Fuel) => (monitorHub && monitorPub ? captureYears(monitorHub[marketOf(monitorHub)]?.[fl], NEAR).find((y) => y.y === String(monitorPub.year) && y.whole)?.f?.price ?? null : null);
+  const monitorSolar = monitorOf("solar"), monitorWind = monitorOf("wind");
+  const monitor = monitorPub && monitorSolar !== null && monitorWind !== null ? { pub: monitorPub, solar: monitorSolar, wind: monitorWind, at: hubAt(cg.main) } : null;
   // session 353: at a node, the twelve months' revenue moves by the basis on the plant's energy (scenarios A and B only)
   // chain 1010, GEN-10: the node's basis is held for the last twelve months alone, so the years are not offered there
   if (node && facts.twelve && !win) facts.twelve = { ...facts.twelve, revenueKw: facts.twelve.revenueKw + node.adjKw, at: `a node at the ${node.pct.slice(1)}th percentile of ${node.cls} nodes' basis to ${hubName(cg.main)}` };
@@ -475,7 +493,7 @@ export async function modelOf(q: Record<string, string | undefined>) {
     ms, sm, st, held, monthRows, annual, ms1, ms1Main, s, ys, line, belowZero, cap, mk, other, why, mine, yearRows, capCut, capHubs, capHub, capSpan, capWords, capView, plant, hybrid, bg, batt, battWhy, plantTotal, both, COMBINED,
     hf, pair, pairSpan, fromPlant, plantName, DA_PLANT, DA_BATTERY, DA_PAIR, DA_ADDED, above, KEPT, grids, defaults, threeWhy, everyWhy, twelveWhy, facts,
     pyWs, pyShown, pyRead: pyRead?.ok ?? false, pyOffered: !!pyConfig, win,
-    node, nodeOffered, nodeWhy, nodeReadWhy, nbAsked, shape,
+    node, nodeOffered, nodeWhy, nodeReadWhy, nbAsked, shape, monitor,
   };
 }
 export type Model = Awaited<ReturnType<typeof modelOf>>;

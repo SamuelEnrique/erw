@@ -68,6 +68,20 @@ export function fleetCheck(
   grid: string, asset: string, months: { m: string; held: boolean; energy: number }[], mw: number,
   twelve: { from: string; to: string } | null, file: FleetCheckFile = FLEET_CHECK,
 ): FleetCheck | null {
+  // chain 1010, GEN-15: Texas's sentence names its cause, plants not yet listed as operating; it is said of the cases
+  // that cause is measured for and of no other
+  if (causeOf(grid, asset) !== "listing") return null;
+  const v = compare(grid, asset, months, mw, twelve, file);
+  if (!v || !(v.over >= FLEET_CHECK_FLOOR)) return null;
+  return v;
+}
+
+/** The two figures side by side for a case of the file, whatever the gap: null when the file holds no twelve months the
+ * page holds too. */
+function compare(
+  grid: string, asset: string, months: { m: string; held: boolean; energy: number }[], mw: number,
+  twelve: { from: string; to: string } | null, file: FleetCheckFile,
+): FleetCheck | null {
   const windows = file.cases[grid]?.[asset]?.windows;
   if (!windows || !windows.length || !(mw > 0)) return null;
   const by = new Map(months.filter((r) => r.held).map((r) => [r.m, r.energy / mw]));
@@ -78,8 +92,26 @@ export function fleetCheck(
   const page = monthsOf(w.from, w.to).reduce((a, m) => a + by.get(m)!, 0);
   const eia = w.mwh / w.mw;
   const over = page / eia - 1;
-  if (!(over >= FLEET_CHECK_FLOOR)) return null;
-  return { from: w.from, to: w.to, same: Boolean(own), plants: w.plants, eia, page, over, howMuch: howMuchWords(over) };
+  return { from: w.from, to: w.to, same: Boolean(own), plants: w.plants, eia, page, over, howMuch: howMuchWords(Math.abs(over)) };
+}
+
+/** Chain 1010, item GEN-15: why a case's two figures differ, as the page says it. "listing": the grid's output counts
+ * plants EIA does not yet list as operating (Texas solar, where a sixth of 2025's output was made before listing:
+ * GEN-01's sentence). "cover": the grid total (EIA-930, a balancing authority's hourly report; California from CAISO's
+ * own supply by fuel) and the list of plants (EIA-860M, by the balancing authority each plant names) do not cover the
+ * same plants, and output before listing is a small part of the gap (SPP solar 2.9 percent of 2025, California's solar
+ * 0.2 and wind 0.8). The page's figure stands above the plants' own in SPP and below it for California's solar. */
+export const FLEET_CAUSE: Record<string, "listing" | "cover"> = { "ercot|solar": "listing", "spp|solar": "cover", "caiso|solar": "cover", "caiso|wind": "cover" };
+export const causeOf = (grid: string, asset: string): "listing" | "cover" | null => FLEET_CAUSE[`${grid}|${asset}`] ?? null;
+
+/** GEN-15: the plants' own figure beside the page's, for a case whose two sources do not cover the same plants. No
+ * floor: the sentence states no direction and gives both figures. Null for Texas (its own sentence) and for a case the
+ * file does not hold. */
+export function fleetCover(
+  grid: string, asset: string, months: { m: string; held: boolean; energy: number }[], mw: number,
+  twelve: { from: string; to: string } | null, file: FleetCheckFile = FLEET_CHECK,
+): FleetCheck | null {
+  return causeOf(grid, asset) === "cover" ? compare(grid, asset, months, mw, twelve, file) : null;
 }
 
 /** What the cause rests on, for the newest whole year the file holds: the share of the fleet's output in EIA's plant
