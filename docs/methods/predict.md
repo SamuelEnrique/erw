@@ -927,3 +927,34 @@ the operator: PacifiCorp East (4.51 against 5.90 percent). The Western Area Powe
 region (13.27 against 18.87) is set aside on those files, because its December 2026 reads 105.0 percent of the demand
 and is flagged; in a month its filing passes it would be the second. Test: `tests/test_c1010_for01.py`, which works the
 rule out again from the files without the site's code and compares it with every place as drawn.
+
+## 32. No forecast where the demand printed has stopped behaving like demand (chain 1010, 29 December 2026)
+
+A forecast of demand rests on demand repeating itself: the same hour two days before is a fair guess of an hour, and
+how far that guess misses changes little from one year to the next. Where it stops being so, the series is no longer
+one a forecast can be made of, whatever method is chosen. The rule (`notLikeDemand` in `site/lib/predict.ts`): when the
+plain rule's percent error over the last 30 days scored is above 2.5 times its mean over the last two years, the page
+writes no forecast of the place's demand. It writes the reason in its place: "No forecast: the demand EIA prints for
+this utility has not behaved like demand since April 2026." The month is the first of the unbroken run of months the
+check of section 18 flags, up to the newest month held; it is read from the place's file, not typed. A region whose sum
+includes such an authority is held with the reason, and the page's two downloads leave the demand line out the same
+way. Price, wind and solar are not touched.
+
+On the files of 25 December 2026 the rule flags one place of 64, Salt River Project: the plain rule misses its demand
+by 44.03 percent over the last 30 days against 12.86 percent over two years, 3.4 times. The next place stands at 1.8
+times. So Salt River Project has no forecast, and the Southwest, whose sum includes it, is held: "No forecast: the
+Southwest's demand includes that of Salt River Project Agricultural Improvement and Power District, and the demand EIA
+prints for that utility has not behaved like demand since April 2026."
+
+What EIA's hours show, by local month, as read on 28 December 2026: the day-ahead forecast the utility files is 96.0 to
+99.6 percent of the demand in every month of 2025 and 115.1 percent in April 2026, 123.1 in May, 119.6 in October and
+117.8 in November; an hour differs from the same hour two days before by 4.3 to 11.1 percent in every month of 2025 and
+by 40.2 percent in November 2026; the lowest hour of 2025 is 2,128 MW, and 2026 holds hours of 1,262 MW in May and 826
+MW in December. The filed forecast keeps the level and the shape the demand had in 2025, so the demand printed is the
+series that moved. EIA has not said what changed. The fault is in the register of known faults
+(`eia930_srp_demand_not_like_demand`).
+
+The rule is the page's, applied to the files as they are: the forecast build still makes and scores a forecast for
+both places, and the files, the score table and the tables of every place keep their figures. The build is to apply
+the same rule and write no forecast itself (needs rebuild). Test: `tests/test_c1010_for17.py`, which works the rule out
+again from the files without the site's code.

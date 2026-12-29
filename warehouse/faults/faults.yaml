@@ -947,3 +947,45 @@ faults:
       correction applied.
     recorded_in: >-
       session 7022 (chain 301); docs/methods/demand_growth.md; docs/state/data_requests_done_line.md, row 38
+
+  - id: eia930_srp_demand_not_like_demand
+    title: >-
+      EIA's demand for Salt River Project has not behaved like demand since April 2026
+    publisher: >-
+      U.S. Energy Information Administration (EIA), Form EIA-930
+    source: eia:gridmonitor/sixMonthFiles
+    first: "2026-04-01"
+    last: ""
+    dates_note: >-
+      April 2026 is the first month the filing check flags; the day within it is not recorded, and it continues
+    status: held_as_published
+    resolution: open
+    resolution_reason: >-
+      The forecast page writes no forecast of demand for Salt River Project and holds the Southwest, whose sum
+      includes it, each with the reason (chain 1010). The forecast build still makes and scores a forecast from
+      these hours: it is to apply the same rule and write none, and that waits for a rebuild. The hours stay in
+      eia930_ba_demand_hourly as EIA prints them.
+    evidence: >-
+      EIA-930's demand for Salt River Project (SRP), from the six-month files as read on 28 December 2026, by local
+      month. The day-ahead forecast the utility files, as a percent of the demand over the same hours, is 96.0 to
+      99.6 in every month of 2025, 99.2 in January 2026, 96.6 in February and 103.0 in March; then 115.1 in April,
+      123.1 in May, 105.3 in June, 105.9 in July, 107.9 in August, 110.7 in September, 119.6 in October and 117.8
+      in November. The mean change of an hour from the same hour two days before is 4.3 to 11.1 percent of the hour
+      in every month of 2025; it is 17.9 percent in April 2026, 23.6 in May, 25.9 in October and 40.2 in November.
+      The lowest hour of 2025 is 2,128 MW; 2026 holds hours of 1,749 MW in April, 1,262 in May, 1,151 in November
+      and 826 in December. November's mean is 3,428 MW in 2025 and 2,994 in 2026, while the filed forecast's mean
+      for November 2026 is 3,527. On the forecast's page files of 25 December 2026 the plain rule (the same hour two
+      days before) misses by 44.03 percent over the last 30 days against 12.86 over two years, 3.4 times; no other of
+      the 64 places is above 1.8 times.
+    tables: >-
+      eia930_ba_demand_hourly
+    erw_does: >-
+      Holds the hours as EIA prints them. Where the plain rule's percent error over the last 30 days is above 2.5
+      times its mean over two years, the forecast page writes no forecast of the place's demand and says why, and
+      holds a region whose sum includes the place; the page's downloads leave the demand line out the same way.
+    open: >-
+      EIA has not said what changed, and the cause is not known: the filed forecast keeps the level and the daily
+      shape the demand had in 2025, so the demand printed is the series that moved. Whether the Southwest's sum and
+      the other tables that read these hours should leave them out is not ruled.
+    recorded_in: >-
+      session 49101 (chain 1010, item FOR-17); docs/methods/predict.md, section 32

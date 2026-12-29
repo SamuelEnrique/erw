@@ -47,6 +47,9 @@ import { predictPriceHubs } from "@/lib/predictfiles";
 // chain 1010 (FOR-01, FOR-02): where the operator's forecast is not set beside the ERW's, and why
 import { NOT_COMPARED_WHY, NOT_COMPARED_WORDS, notCompared, type NotCompared } from "@/lib/predict";
 import { predictDir } from "@/lib/predictfiles";
+// chain 1010 (FOR-17): no forecast where the demand EIA prints has stopped behaving like demand
+import { NO_FORECAST } from "@/lib/predict";
+import { predictPlaceHeld } from "@/lib/predictfiles";
 // chain 1010 (FOR-12): a price whose own method is the day before's price says so, and its line is named so
 import { DAY_BEFORE_LINE, DAY_BEFORE_WORDS, dayBeforeDrawn, dayBeforeWhy, methodOn } from "@/lib/predict";
 // chain 1010 (FOR-04): the days of the last 30 on which a forecast was issued, counted from the rows' kind
@@ -706,7 +709,8 @@ export function ForecastView({ query }: { query: Raw }) {
   const places = index?.places ?? [];
   const slots: Slot[] = [q.a, q.b].map((id, i) => {
     const place = places.find((p) => p.place === id);
-    return place ? { mark: i ? "b" : "a", place, file: predictPlace(place) } as Slot : null;
+    // chain 1010 (FOR-17): a place whose printed demand has stopped behaving like demand is read with its demand held
+    return place ? { mark: i ? "b" : "a", place, file: predictPlaceHeld(place, index, scores) } as Slot : null;
   }).filter((x): x is Slot => x !== null);
   const two = slots.length > 1 ? "grid gap-6 xl:grid-cols-2" : "";
   const tables = [...new Set(slots.flatMap((x) => x.file?.tables ?? []))];
@@ -758,6 +762,10 @@ export function ForecastView({ query }: { query: Raw }) {
         </div>
         <div className="min-w-0">
           <ToolTabs label="Forecast of" items={SERIES.map((x) => ({ key: x, label: SERIES_WORDS[x], href: hrefOf(q, { s: x, m: null, day: null }), on: q.s === x }))} />
+          {/* chain 1010 (FOR-17): the sentence the page writes in place of a forecast, for each place it holds */}
+          {q.s === "demand" ? slots.filter((x) => x.file?.series?.demand?.status === NO_FORECAST).map((x) => (
+            <p key={x.mark} className="mb-2 max-w-3xl text-base" data-fc-no-forecast={x.mark}>{slots.length > 1 ? `${placeWords(x.place)}. ` : ""}{x.file?.series?.demand?.held}</p>
+          )) : null}
           <Verdict slots={slots} s={q.s} metric={metric} />
           <ToolSection title={dayTitle} id="tomorrow">
             <div className={two}>{slots.map((x) => <Tomorrow key={x.mark} slot={x} s={q.s} index={index} scores={scores} />)}</div>

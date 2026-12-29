@@ -218,4 +218,8 @@ for (const p of ["/demos", "/demos/*", "/demos/media/*"]) traced[p] = ["./data/d
 // against the output before curtailment, from the ERW forecast's wind and solar file (components/demand/CountryForecast.tsx)
 traced["/demand"] = [...(traced["/demand"] ?? []), "./data/predict/wind_solar.json"];
 
+// chain 1010 (FOR-17): /forecast and its two downloads of a place's hours hold a region's demand forecast when an
+// authority of its sum is held, and the regions' index names each region's authorities (lib/predictfiles.ts demandHolds)
+for (const p of ["/forecast", "/forecast/rows", "/forecast/net"]) traced[p] = [...(traced[p] ?? []), "./data/regions/index.json"];
+
 export default nextConfig;

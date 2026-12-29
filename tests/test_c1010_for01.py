@@ -103,6 +103,30 @@ class TheRuleAsDrawn(unittest.TestCase):
         cls.why = {k: rule(cls.places[k], s) for k, s in cls.series.items()}
         got = draw([{"a": k, "s": "demand"} for k in cls.series], "verdict")
         cls.drawn = {g["query"]["a"]: g for g in got}
+        # chain 1010, FOR-17: a place whose printed demand has stopped behaving like demand has no forecast and so no
+        # sentence above the charts; the rule of this test is held to every other place (test_c1010_for17 holds those)
+        cls.held = sorted(k for k, g in cls.drawn.items() if g["words"] is None)
+        cls.why_every = dict(cls.why)  # the tables of every place keep each place's row, a held place's too
+        for k in cls.held:
+            del cls.series[k], cls.why[k], cls.drawn[k]
+
+    def test_only_the_places_with_no_forecast_have_no_sentence(self):
+        # the plain rule's 30 day percent error above 2.5 times its two year mean, or a region (whose sum holds such a place)
+        sc = load("scores.json")
+        at = {c: i for i, c in enumerate(sc["rows_columns"])}
+        two = {r[at["place"]]: r[at["mape"]] for r in sc["rows"]
+               if r[at["series"]] == "demand" and r[at["cut"]] == "last_2_years" and r[at["method"]] == "yesterday"}
+        own = []
+        for p in self.index["places"]:
+            ser = load(p["file"])["series"].get("demand") or {}
+            now = (((ser.get("summary") or {}).get("last_30_days") or {}).get("mape") or {}).get("yesterday")
+            if now is not None and two.get(p["place"]) and now > 2.5 * two[p["place"]]:
+                own.append(p["place"])
+        self.assertLessEqual(len(self.held), 2 * len(own))
+        for k in self.held:
+            self.assertTrue(k in own or self.places[k]["kind"] == "region", k)
+        for k in own:
+            self.assertIn(k, self.held)
 
     def scores(self, k):
         got = self.series[k]["summary"]["last_30_days"]["mape"]
@@ -152,7 +176,7 @@ class TheRuleAsDrawn(unittest.TestCase):
     def test_the_tables_of_every_place(self):
         html = draw([{"a": "region-tex", "s": "demand"}, {"a": "region-tex", "s": "price"}], "html")
         demand, price = html[0]["html"], html[1]["html"]
-        aside = {k for k, v in self.why.items() if v is not None}
+        aside = {k for k, v in self.why_every.items() if v is not None}
         every = demand[demand.index("data-fc-all="):demand.index("data-fc-all-peak=")]
         peak = demand[demand.index("data-fc-all-peak="):]
         self.assertEqual(set(re.findall(r'data-fc-not-comparable="([^"]+)"', every)), aside)
