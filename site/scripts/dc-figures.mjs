@@ -83,6 +83,9 @@ export const CASES = [
   { id: "mn_chain", state: "mn", set: { invest: 1000, perm: 100, cons: 500 } },
   { id: "ky_450m", state: "ky", set: { invest: 600, perm: 30 } },
   { id: "in_words", state: "in", set: { invest: 2000, perm: 100 } },
+  // chain 1010, IMP-06: a share of the equipment bought again, alone and with a property tax schedule that falls by age
+  { id: "tx_equipment_share_again", state: "tx", set: { eqagain: 68.8 } },
+  { id: "va_equipment_share_schedule", state: "va", set: { invest: 2500, perm: 60, eqagain: 40, brate: 1.1, erate: 4.15, eqv1: 60, eqstep: 15, eqfloor: 10 } },
 ];
 const STREAMS = ["jobs", "earnings", "property", "propb", "prope", "salesbefore", "forgone", "sales", "income", "elec"];
 const out = CASES.map((c) => {

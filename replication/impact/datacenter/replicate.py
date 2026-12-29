@@ -132,7 +132,9 @@ def run(x):
     oj, oe = year_jobs(x["perm"], x["opwage"], ratios(st, "operations"))
     for i in range(x["life"]):
         y = x["start"] + x["build"] + i
-        bought = equipment if x["refresh"] > 0 and i > 0 and i % x["refresh"] == 0 else 0.0
+        # chain 1010, IMP-06: each refresh buys again the scenario's share of the equipment (100: the whole of it)
+        again = x["eqagain"] / 100
+        bought = equipment * again if x["refresh"] > 0 and i > 0 and i % x["refresh"] == 0 else 0.0
         sb, fg = sales(bought, 0.0, y)
         keep = max(0.0, 1 - i / x["bldyears"]) if x["bldyears"] else 1.0
         cut = 1 - x["abate"] / 100 if x["abate"] > 0 and (x["abateyears"] is None or i < x["abateyears"]) else 1.0
@@ -140,7 +142,9 @@ def run(x):
         er = prop["equipment_ratio"] if prop else 1.0
         pb = None if x["brate"] is None else building * keep * br * x["brate"] / 100 * cut
         age = i % x["refresh"] if x["refresh"] > 0 else i  # 13.1: the equipment's age restarts when it is bought again
-        eqval = equipment * max(x["eqfloor"], x["eqv1"] - x["eqstep"] * age) / 100
+        # the part bought again is of that age; the part kept is as old as the operation
+        value_at = lambda a: max(x["eqfloor"], x["eqv1"] - x["eqstep"] * a) / 100
+        eqval = equipment * (again * value_at(age) + (1 - again) * value_at(i))
         pe = None if x["erate"] is None else eqval * er * x["erate"] / 100 * cut
         years.append({"year": y, "phase": "operations", "jobs": oj, "earnings": oe,
                       "property": pb + pe if pb is not None and pe is not None else None, "propb": pb, "prope": pe,

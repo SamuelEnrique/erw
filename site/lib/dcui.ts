@@ -70,6 +70,9 @@ export const DC_FIELDS: DcField[] = [
     source: (_s, P) => `${P.rules.split.words} Land bears no sales tax and is not in the property tax base here (land is not modeled for a plant either).${SPLIT_PICKED}` },
   { name: "refresh", input: "refresh", label: "Equipment bought again every", unit: "years", min: 0, max: 30, whole: true, group: "spending",
     source: (_s, P) => `${P.rules.refresh.words} 0: bought once.` },
+  // chain 1010, IMP-06: how much of the equipment each refresh buys again (the default and its words: datacenter_rules.json, refresh)
+  { name: "eqagain", input: "eqagain", label: "Share of the equipment bought again", unit: "% of the equipment", min: 0, max: 100, whole: false, group: "spending",
+    source: (_s, P) => P.rules.refresh.share_words ?? "The share of the equipment that each refresh cycle buys again. Default 100: the whole of it." },
   { name: "perm", input: "perm", label: "Permanent jobs on site", unit: "jobs", min: 0, max: 50000, whole: false, group: "jobs",
     source: (_s, P) => `Default: the MW times ${range(P, "permanent_jobs_per_mw")} jobs a MW. By the investment instead, ${range(P, "permanent_jobs_per_billion", 1)} jobs a USD billion: the reader's choice. JLARC (Virginia, 2024): about half of a datacenter's workers are contractors.` },
   { name: "cons", input: "cons", label: "Construction workers on site", unit: "each construction year", min: 0, max: 100000, whole: false, group: "jobs",
@@ -113,6 +116,7 @@ const DC_LINKS: Record<string, (s: string, P: DcParams) => DcLink[]> = {
   bld: (_s, P) => cite(P, (P.rules.split as { cite?: string }).cite), eq: (_s, P) => cite(P, (P.rules.split as { cite?: string }).cite),
   land: (_s, P) => cite(P, (P.rules.split as { cite?: string }).cite),
   refresh: (_s, P) => cite(P, (P.rules.refresh as { cite?: string }).cite),
+  eqagain: (_s, P) => cite(P, (P.rules.refresh as { share_cite?: string }).share_cite),
   opwage: () => [CBP], conswage: () => [CBP], dsales: () => [TF],
   dcex: (s, P) => ruleCite(P, s, "sales_exemption"),
   brate: (s, P) => ruleCite(P, s, "property"), erate: (s, P) => ruleCite(P, s, "property"),
