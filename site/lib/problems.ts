@@ -93,42 +93,45 @@ function localMidnight(d: string, tz: string): number {
   throw new Error(`no local midnight for ${d}`);
 }
 
-// ---------------------------------------------------------------- set A: know your grid (ERCOT and CAISO)
+// ---------------------------------------------------------------- set A: know your grid (ERCOT, with SPP and CAISO)
 async function setA(): Promise<Built> {
   const D = "eia930_all_demand", G = "eia930_all_generation", S = "storage_daily_cycle", C = "carbon_intensity_daily";
-  const E = "eia930:ERCO", CA = "eia930:CISO";
+  // chain 1010 (TEA-02): questions 1 and 2 and the worked example ask of ERCOT and SPP (SP). Both run on Central time, so
+  // a UTC day cuts both at the same local hour; California is two hours behind, and a UTC day ends in the middle of
+  // its evening peak. Questions 3 and 4 still set ERCOT beside CAISO (CA).
+  const E = "eia930:ERCO", CA = "eia930:CISO", SP = KNOW_YOUR_GRID.entities[1];
   const since = iso(Date.now() - 6 * DAY);
-  const dem = await series(D, { variable: "demand_mw", entities: [E, CA], since });
+  const dem = await series(D, { variable: "demand_mw", entities: [E, SP], since });
   // session 369: questions 1 and 2 are asked of the newest UTC day both tables hold in full (every hour, both grids,
   // each variable asked), by lib/gridday.ts, which check-values.mjs runs too. Until then the day was the demand table's
   // alone; the generation table ends a day earlier, so from 19 October 2026 question 2 summed no rows and wrote 0.
   const [GV, GG] = KNOW_YOUR_GRID.tables[1].variables;
-  const gen = [...await series(G, { variable: GV, entities: [E, CA], since }), ...await series(G, { variable: GG, entities: [E, CA], since })];
+  const gen = [...await series(G, { variable: GV, entities: [E, SP], since }), ...await series(G, { variable: GG, entities: [E, SP], since })];
   const d0 = newestCommonFullDay([{ table: D, variables: ["demand_mw"], rows: dem }, { table: G, variables: [GV, GG], rows: gen }], KNOW_YOUR_GRID.entities);
-  if (!d0) throw new Error(`no UTC day since ${since} is held in full in both ${D} and ${G} for ERCOT and CAISO`);
+  if (!d0) throw new Error(`no UTC day since ${since} is held in full in both ${D} and ${G} for ERCOT and SPP`);
   const dayNote: Question["day"] = { d: d0, k: dayKey("know-your-grid", d0), note: `the newest UTC day both ${D} and ${G} hold in full (24 hours, both grids)` };
   const s0 = `${d0}T00:00:00Z`, s1 = iso(Date.parse(s0) + DAY);
   const peak = (e: string): V => ({ v: Math.max(...dem.filter((r) => r.entity === e && day(r.ts_utc) === d0).map((r) => r.value)), k: `series_max|${D}|demand_mw|${s0}|${s1}|${e}`, u: "MW" });
-  const pE = peak(E), pC = peak(CA);
+  const pE = peak(E), pC = peak(SP);
   const q1: Question = {
     id: "a1", tables: [D], day: dayNote,
-    q: `On ${d0} (UTC), the latest day both grids' demand and generation are held in full, what was the highest hour of demand in ERCOT and in CAISO? ERCOT's peak was how many times CAISO's?`,
-    answer: [`${d0}: ERCOT `, pE, `, CAISO `, pC, `; ERCOT's peak was `, calc("ratio", pE, pC, "times"), ` CAISO's.`],
+    q: `On ${d0} (UTC), the latest day both grids' demand and generation are held in full, what was the highest hour of demand in ERCOT and in SPP? ERCOT's peak was how many times SPP's?`,
+    answer: [`${d0}: ERCOT `, pE, `, SPP `, pC, `; ERCOT's peak was `, calc("ratio", pE, pC, "times"), ` SPP's.`],
     line: [pE, " / ", pC, " = ", calc("ratio", pE, pC, "times")],
-    steps: [[`Take the 24 hourly demand values of ${d0} (UTC) for each grid (entity eia930:ERCO and eia930:CISO, variable demand_mw).`],
-      ["The highest ERCOT hour is ", pE, "; the highest CAISO hour is ", pC, "."], ["Divide: ", pE, " / ", pC, " = ", calc("ratio", pE, pC, "times"), "."]],
+    steps: [[`Take the 24 hourly demand values of ${d0} (UTC) for each grid (entity eia930:ERCO and ${SP}, variable demand_mw). Both operators run on Central time, so the UTC day cuts both grids at the same local hour.`],
+      ["The highest ERCOT hour is ", pE, "; the highest SPP hour is ", pC, "."], ["Divide: ", pE, " / ", pC, " = ", calc("ratio", pE, pC, "times"), "."]],
     why: "Peak demand, not average demand, sets how much generation and wire a grid has to build.",
   };
   // session 46: compared parsed; Supabase's "+00:00" sorts before "Z", so a row at s1 itself passed the text test
   const sum = (e: string, v: string): V => ({ v: gen.filter((r) => r.entity === e && r.variable === v && Date.parse(r.ts_utc) >= Date.parse(s0) && Date.parse(r.ts_utc) < Date.parse(s1)).reduce((a, r) => a + r.value, 0), k: `series_sum|${G}|${v}|${s0}|${s1}|${e}`, u: "MWh" });
-  const gE = sum(E, "net_generation_natural_gas_mw"), tE = sum(E, "net_generation_mw"), gC = sum(CA, "net_generation_natural_gas_mw"), tC = sum(CA, "net_generation_mw");
+  const gE = sum(E, "net_generation_natural_gas_mw"), tE = sum(E, "net_generation_mw"), gC = sum(SP, "net_generation_natural_gas_mw"), tC = sum(SP, "net_generation_mw");
   const q2: Question = {
     id: "a2", tables: [G], day: dayNote,
-    q: `On the same day, ${d0} (UTC), what share of each grid's net generation came from natural gas?`,
-    answer: [`${d0}: ERCOT `, calc("pct", gE, tE, "%"), ", CAISO ", calc("pct", gC, tC, "%"), "."],
-    line: ["ERCOT ", gE, " / ", tE, " x 100 = ", calc("pct", gE, tE, "%"), "; CAISO ", gC, " / ", tC, " x 100 = ", calc("pct", gC, tC, "%")],
+    q: `On the same day, ${d0} (UTC), what share of ERCOT's and of SPP's net generation came from natural gas?`,
+    answer: [`${d0}: ERCOT `, calc("pct", gE, tE, "%"), ", SPP ", calc("pct", gC, tC, "%"), "."],
+    line: ["ERCOT ", gE, " / ", tE, " x 100 = ", calc("pct", gE, tE, "%"), "; SPP ", gC, " / ", tC, " x 100 = ", calc("pct", gC, tC, "%")],
     steps: [[`Add the 24 hourly values of net_generation_natural_gas_mw and of net_generation_mw for ${d0} (UTC).`],
-      ["ERCOT: ", gE, " from gas of ", tE, " in all: ", calc("pct", gE, tE, "%"), "."], ["CAISO: ", gC, " from gas of ", tC, " in all: ", calc("pct", gC, tC, "%"), "."]],
+      ["ERCOT: ", gE, " from gas of ", tE, " in all: ", calc("pct", gE, tE, "%"), "."], ["SPP: ", gC, " from gas of ", tC, " in all: ", calc("pct", gC, tC, "%"), "."]],
     // chain 1010, TEA-07: the price half was untrue (the last plant needed in an hour sets the price, whatever makes most of the power)
     why: "The fuel that makes most of the power sets much of a grid's emissions. The price is another matter: the last plant needed in each hour sets it.",
   };
@@ -210,17 +213,17 @@ async function setA(): Promise<Built> {
   // session 3650: the worked example, question 1's method on the day before (when both grids' demand holds its 24 hours)
   const prev = day(iso(Date.parse(s0) - DAY));
   const whole = (e: string, d: string) => new Set(dem.filter((r) => r.entity === e && day(r.ts_utc) === d).map((r) => r.ts_utc)).size === 24;
-  const dx = whole(E, prev) && whole(CA, prev) ? prev : d0;
+  const dx = whole(E, prev) && whole(SP, prev) ? prev : d0;
   const x0 = `${dx}T00:00:00Z`, x1 = iso(Date.parse(x0) + DAY);
   const peakOn = (e: string): V => ({ v: Math.max(...dem.filter((r) => r.entity === e && day(r.ts_utc) === dx).map((r) => r.value)), k: `series_max|${D}|demand_mw|${x0}|${x1}|${e}`, u: "MW" });
-  const xE = peakOn(E), xC = peakOn(CA);
+  const xE = peakOn(E), xC = peakOn(SP);
   const example: Question = {
     id: "ax", tables: [D],
-    q: `On ${dx} (UTC), what was the highest hour of demand in ERCOT and in CAISO, and ERCOT's peak was how many times CAISO's?`,
-    answer: [`${dx}: ERCOT `, xE, ", CAISO ", xC, "; ERCOT's peak was ", calc("ratio", xE, xC, "times"), " CAISO's."],
+    q: `On ${dx} (UTC), what was the highest hour of demand in ERCOT and in SPP, and ERCOT's peak was how many times SPP's?`,
+    answer: [`${dx}: ERCOT `, xE, ", SPP ", xC, "; ERCOT's peak was ", calc("ratio", xE, xC, "times"), " SPP's."],
     line: [xE, " / ", xC, " = ", calc("ratio", xE, xC, "times")],
-    steps: [[`Open ${D} and keep the rows of variable demand_mw for eia930:ERCO and eia930:CISO from ${x0} to ${x1}: 24 hours each.`],
-      ["Take the largest of each grid's 24 values: ERCOT ", xE, ", CAISO ", xC, "."], ["Divide the first by the second: ", xE, " / ", xC, " = ", calc("ratio", xE, xC, "times"), "."]],
+    steps: [[`Open ${D} and keep the rows of variable demand_mw for eia930:ERCO and ${SP} from ${x0} to ${x1}: 24 hours each.`],
+      ["Take the largest of each grid's 24 values: ERCOT ", xE, ", SPP ", xC, "."], ["Divide the first by the second: ", xE, " / ", xC, " = ", calc("ratio", xE, xC, "times"), "."]],
     why: "Every problem below is the same three moves: find the rows, reduce them to one figure (a maximum, a sum, a reading), then compare two figures.",
   };
   return { example, questions: [q1, q2, q3, q4, q5] };
@@ -659,8 +662,8 @@ async function setE(): Promise<Built> {
 }
 
 export const SETS: Omit<ProblemSet, "questions" | "example">[] = [
-  { slug: "know-your-grid", title: "Know your grid: ERCOT and CAISO side by side", line: "Peak demand, generation mix, the battery cycle and carbon intensity, from the latest data.",
-    teacher: "About 45 minutes. Prerequisites: MW against MWh, reading a daily and an hourly table. Students should open /grid/ercot, /grid/caiso, /mix, /storage and /emissions, and the tables linked under each question on /data.",
+  { slug: "know-your-grid", title: "Know your grid: ERCOT and CAISO side by side", line: "Peak demand and generation mix beside SPP, the battery cycle and carbon intensity beside CAISO, from the latest data.",
+    teacher: "About 45 minutes. Prerequisites: MW against MWh, reading a daily and an hourly table. Students should open /grid/ercot, /grid/spp, /grid/caiso, /mix, /storage and /emissions, and the tables linked under each question on /data.",
     pages: [{ href: "/grid?grid=ercot", label: "ERCOT" }, { href: "/grid?grid=caiso", label: "CAISO" }, { href: "/storage", label: "Storage" }, { href: "/grid?view=clean", label: "Emissions" }] },
   { slug: "prices-and-your-bill", title: "Prices and your bill", line: "Load-weighted against simple prices, the shape premium, the wholesale share of two real bills, and the cheapest and dearest hour.",
     teacher: "About 40 minutes. Prerequisites: a weighted average, USD per MWh against cents per kWh (divide by 10). Students should open /cost-of-power, /learn/bill and the method page for the cost of power.",

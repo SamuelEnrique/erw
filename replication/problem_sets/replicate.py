@@ -160,7 +160,9 @@ def latest_run(ok, n: int = THIRTY) -> list[str]:
 # ------------------------------------------------------------------ set A: know your grid
 def set_a(rows, o: Out):
     D, G, S, C = (Rows(rows, t) for t in ("eia930_all_demand", "eia930_all_generation", "storage_daily_cycle", "carbon_intensity_daily"))
-    E, CA = "eia930:ERCO", "eia930:CISO"
+    # chain 1010 (TEA-02): questions 1 and 2 and the worked example ask of ERCOT and SPP (both keep Central time);
+    # question 4 still sets ERCOT beside CAISO
+    E, CA, SP = "eia930:ERCO", "eia930:CISO", "eia930:SWPP"
 
     def hours_on(r: Rows, ent, var, d):
         return {ts: v for ts, v in r.get(ent, var).items() if day_of(iso(parse_ts(ts))) == d}
@@ -168,17 +170,17 @@ def set_a(rows, o: Out):
     days = sorted({day_of(iso(parse_ts(ts))) for (e, v), m in D.d.items() for ts in m}, reverse=True)
     whole = lambda r, ent, var, d: len(hours_on(r, ent, var, d)) == 24
     # questions 1 and 2: the newest UTC day both tables hold in full, both grids, every variable asked
-    d0 = next(d for d in days if all(whole(D, e, "demand_mw", d) for e in (E, CA))
-              and all(whole(G, e, v, d) for e in (E, CA) for v in ("net_generation_mw", "net_generation_natural_gas_mw")))
+    d0 = next(d for d in days if all(whole(D, e, "demand_mw", d) for e in (E, SP))
+              and all(whole(G, e, v, d) for e in (E, SP) for v in ("net_generation_mw", "net_generation_natural_gas_mw")))
     o.put(f"fullday|know-your-grid|{d0}", d0)
     s0 = f"{d0}T00:00:00Z"
     s1 = iso(parse_ts(s0) + DAY)
-    pk = {e: o.put(f"series_max|eia930_all_demand|demand_mw|{s0}|{s1}|{e}", max(hours_on(D, e, "demand_mw", d0).values())) for e in (E, CA)}
-    o.calc("ratio", pk[E], pk[CA])
+    pk = {e: o.put(f"series_max|eia930_all_demand|demand_mw|{s0}|{s1}|{e}", max(hours_on(D, e, "demand_mw", d0).values())) for e in (E, SP)}
+    o.calc("ratio", pk[E], pk[SP])
     o.words["a1"] += [d0]
     sm = {(e, v): o.put(f"series_sum|eia930_all_generation|{v}|{s0}|{s1}|{e}", sum(hours_on(G, e, v, d0).values()))
-          for e in (E, CA) for v in ("net_generation_mw", "net_generation_natural_gas_mw")}
-    for e in (E, CA):
+          for e in (E, SP) for v in ("net_generation_mw", "net_generation_natural_gas_mw")}
+    for e in (E, SP):
         o.calc("pct", sm[(e, "net_generation_natural_gas_mw")], sm[(e, "net_generation_mw")])
     # question 3 (chain 1010, TEA-01): the thirty latest days both grids' battery rows are held (ERCOT from EIA-930,
     # CAISO's own), added; one day, the latest both held, until then. The days are chosen as site/lib/problemdays.ts does.
@@ -224,11 +226,11 @@ def set_a(rows, o: Out):
                           f"over the {day_count(len(r5))} latest days in a row that are held whole ({r5[0]} to {r5[-1]}, Central time)"]
     # the worked example: question 1's method on the day before, when both grids' demand holds its 24 hours
     prev = day_of(iso(parse_ts(s0) - DAY))
-    dx = prev if all(whole(D, e, "demand_mw", prev) for e in (E, CA)) else d0
+    dx = prev if all(whole(D, e, "demand_mw", prev) for e in (E, SP)) else d0
     x0 = f"{dx}T00:00:00Z"
     x1 = iso(parse_ts(x0) + DAY)
-    xp = {e: o.put(f"series_max|eia930_all_demand|demand_mw|{x0}|{x1}|{e}", max(hours_on(D, e, "demand_mw", dx).values())) for e in (E, CA)}
-    o.calc("ratio", xp[E], xp[CA])
+    xp = {e: o.put(f"series_max|eia930_all_demand|demand_mw|{x0}|{x1}|{e}", max(hours_on(D, e, "demand_mw", dx).values())) for e in (E, SP)}
+    o.calc("ratio", xp[E], xp[SP])
     o.words["ax"] += [dx]
 
 

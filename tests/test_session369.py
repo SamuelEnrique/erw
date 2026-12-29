@@ -69,7 +69,9 @@ class TheDayBothTablesHold(unittest.TestCase):
         cls.out = node(
             "const fs = await import('node:fs'); const G = await import('./lib/gridday.ts');"
             " const held = JSON.parse(fs.readFileSync(" + path + ", 'utf-8')).held;"
-            "const E = G.KNOW_YOUR_GRID.entities;"
+            # chain 1010 (TEA-02): the question now asks of ERCOT and SPP. This fixture's rows are of ERCOT and CAISO, the
+            # pair asked of on the day they were read, and the rule under test takes whatever grids it is given.
+            "const E = ['eia930:ERCO', 'eia930:CISO'];"
             "const less = held.map((h) => h.table === 'eia930_all_generation' ? { ...h, rows: h.rows.filter((r) => !(r.entity === 'eia930:ERCO'"
             " && r.variable === 'net_generation_natural_gas_mw' && r.ts_utc.startsWith('2026-10-18T05'))) } : h);"
             "console.log(JSON.stringify({ both: G.newestCommonFullDay(held, E), demand: G.newestCommonFullDay([held[0]], E),"

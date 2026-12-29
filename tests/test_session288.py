@@ -88,7 +88,9 @@ class TheProblemSets(unittest.TestCase):
         self.assertIn("against as many normal days", e5)
 
     def test_ratio_questions_reworded(self):
-        for q in ("ERCOT's peak was how many times CAISO's?", "CAISO's discharge was how many times ERCOT's?",
+        # chain 1010 (TEA-02): question 1 asks of ERCOT and SPP, where it asked of ERCOT and CAISO; the order of the
+        # words that ruling 7a set (the first grid's figure was how many times the second's) stands
+        for q in ("ERCOT's peak was how many times SPP's?", "CAISO's discharge was how many times ERCOT's?",
                   "the highest 15-minute real-time price during the storm window was how many times the highest on the same days of 2019 and 2020?",
                   "Winter Storm Uri's highest 15-minute real-time price was how many times the summer 2023 heat's?"):
             self.assertIn(q, self.p)
