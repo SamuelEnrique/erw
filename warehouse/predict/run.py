@@ -330,7 +330,7 @@ def demand_place(place, dem, op, ref, made, evs, wx=None, wxf=None):
         # the separate line "with the weather known": scored on its own hours (the region's temperature is held to
         # its last observation), never the ERW forecast, never in the choice
         wm = ["with_weather_known", "regression", "operator"]
-        weather = {"what": f"the regression with the region's observed temperature added (region {wk.upper()}, region_weather_hourly): it reads the day's own weather, so it is not a forecast; it shows how much of the regression's error a perfect weather forecast could remove",
+        weather = {"what": f"the regression with the region's observed temperature added (region {wk.upper()}, region_weather_hourly): it reads the day's own weather, so it is not a forecast; it shows how far this one method gets when the weather is known; a better use of the weather gets further",
                    "region": wk.upper()}
         for cut, days in (("all", None), ("last_2_years", score.CHOICE_DAYS)):
             sm = score.summary(hr, wm, days=days)

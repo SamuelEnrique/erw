@@ -57,6 +57,11 @@ import { issuedDays, issuedWords, spanLead } from "@/lib/predict";
 // chain 1010 (FOR-14): a filed forecast stamped an hour early has no score of its peak's hour
 import { stampedEarly, stampedEarlyWords } from "@/lib/predictlines";
 import { MoreHubsSection } from "./realtime";
+// chain 1010, Part 2 (FOR-03, FOR-10, FOR-13, FOR-15, FOR-19): sentences in the open, their figures from the page's files
+import {
+  NO_WEATHER_WORDS, OPERATOR_CLOSER_WORDS, assumedPriceHour, closerWhy, ledgerIssued, ledgerIssuedWhy, ledgerIssuedWords, madeAtWords, operatorCloser, priceMadeLater, priceMadeWhy, priceMadeWords,
+  topTen, topTenWords, usuallyCloser, weatherKnownWhat,
+} from "@/lib/predictsentences";
 
 type Raw = Record<string, string | string[] | undefined>;
 type Slot = { mark: "a" | "b"; place: IndexPlace; file: PlaceFile | null };
@@ -174,11 +179,17 @@ function Tomorrow({ slot, s, index, scores }: { slot: Slot; s: SeriesKey; index:
   const band = bandOf(hours);
   const none = (why: string, words?: string) => <span className="font-sans text-base"><NotHeld words={words} why={why} /></span>;
   const newer = ser.target_day ? ledgerNewest(s, slot.place.place) : null;
+  const priceLater = s === "price" && index.example !== true ? priceMadeLater(predictLedger("price"), slot.place.place, assumedPriceHour(index.made_rule)) : null;
   return (
     <div className="min-w-0" data-fc-tomorrow={slot.mark} data-fc-shown="1" data-fc-hours={hours.length}>
       <PlaceHead slot={slot} s={s} index={index} tip={`fc-made-${slot.mark}`} />
       {newer && ser.target_day && newer > ser.target_day ? (
         <p className="mb-2 text-sm" data-fc-behind={slot.mark}>The ledger already holds a newer {LABEL} for this place, for {dayWords(newer)}: these files{index.built ? `, built ${index.built.slice(0, 10)},` : ""} are behind it, and the day drawn here, {dayWords(ser.target_day)}, is the newest they hold.</p>
+      ) : null}
+      {/* chain 1010 (FOR-19): beside the price line, the hour it was made, and how many of the place's live price
+          forecasts in the ledger were made later than the hour the scores take them as made at (the index's rule) */}
+      {s === "price" && index.example !== true && madeAtWords(ser.made_utc) ? (
+        <p className="mb-2 max-w-3xl text-sm" data-fc-price-made={slot.mark}>{madeAtWords(ser.made_utc)}{priceLater && priceLater.later > 0 ? <> <span title={priceMadeWhy(priceLater)} className="cursor-help">{priceMadeWords(priceLater)}</span></> : null}</p>
       ) : null}
       <div className="mb-4 grid gap-4 sm:grid-cols-3">
         <HeadlineNumber label="Highest hour" unit={top ? unit : undefined}
@@ -525,7 +536,8 @@ function ReportCard({ slots, s, index, scores, metric }: { slots: Slot[]; s: Ser
   // temperature, so it is not a forecast: it has a table of its own under those words, is in no chart and no other
   // table, and is never called the ERW forecast. Beside it, the regression and the operator on the same hours.
   const weathered = s === "demand" && info.some((x) => WEATHER_SPANS.some(([span]) => !!x.ser?.with_weather_known?.[span]));
-  const weatherWhat = info.map((x) => x.ser?.with_weather_known?.what).find(Boolean);
+  // chain 1010 (FOR-15): the line shows how far this one method gets when the weather is known, whatever the file's age
+  const weatherWhat = weatherKnownWhat(info.map((x) => x.ser?.with_weather_known?.what).find(Boolean));
   const weatherCells = (x: (typeof info)[number], span: (typeof WEATHER_SPANS)[number][0], words: string): ReactNode[] | null => {
     const p = x.ser?.with_weather_known?.[span];
     if (!x.ser || !p) return null;
@@ -576,6 +588,13 @@ function ReportCard({ slots, s, index, scores, metric }: { slots: Slot[]; s: Ser
           {info.filter((x) => x.ser && stampedEarly(x.ser.operator_filing)).map((x) => (
             <p key={x.slot.mark} className="mt-1 max-w-3xl text-sm" data-fc-peak-held={x.slot.place.place}>{stampedEarlyWords(x.slot.place.place)}</p>
           ))}
+          {/* chain 1010 (FOR-10): where the forecast lost to the plain rule on the place's ten highest-demand days, the
+              page says so under the peak table, from the score file's cut of those days (the operator's only where
+              its forecast is set beside the ERW's) */}
+          {info.map((x) => {
+            const w = x.ser ? topTenWords(topTen(scores, x.slot.place.place, !notCompared(x.slot.place, x.ser))) : null;
+            return w ? <p key={`t${x.slot.mark}`} className="mt-1 max-w-3xl text-sm" data-fc-top10={x.slot.place.place}>{slots.length > 1 ? `${placeWords(x.slot.place)}: ` : ""}{w}</p> : null;
+          })}
         </div>
       ) : null}
       {weathered ? (
@@ -715,12 +734,18 @@ export function ForecastView({ query }: { query: Raw }) {
   const two = slots.length > 1 ? "grid gap-6 xl:grid-cols-2" : "";
   const tables = [...new Set(slots.flatMap((x) => x.file?.tables ?? []))];
   const built = index?.built ? index.built.slice(0, 10) : null;
+  const closer = index && index.example !== true ? operatorCloser(scores, asideOf(index).keys()) : null;
   const lead = (
     <>The ERW&apos;s own day-ahead forecast of demand and price for each region and balancing authority, the operator&apos;s own forecast beside it, and how each has scored against what happened.{" "}
       <Hint words="What it is" why={`${LABEL} is a model's output (the warehouse's tier "derived"), never a published or official figure. The operator's forecast is the operator's own, as published. The page says what was forecast and how it scored, and nothing on what to do.`} />
       {index?.made_rule ? <>, <Hint words="when it is made" why={index.made_rule} /></> : null}
       {index?.band_rule ? <>, <Hint words="the band" why={index.band_rule} /></> : null}
-      {index?.choice_rule ? <>, <Hint words="how a method is chosen" why={index.choice_rule} /></> : null}.</>
+      {index?.choice_rule ? <>, <Hint words="how a method is chosen" why={index.choice_rule} /></> : null}.
+      {/* chain 1010 (FOR-03): what the forecast does not read, in the open after the lead; "usually closer" is counted
+          from the score file (the places where both are scored over the last two years and set side by side) */}
+      {index && index.example !== true ? (
+        <> <span data-fc-no-weather="1">{NO_WEATHER_WORDS}{usuallyCloser(closer) ? <> <span data-fc-operator-closer={`${closer.closer}/${closer.of}`} title={closerWhy(closer)} className="cursor-help">{OPERATOR_CLOSER_WORDS}</span></> : null}</span></>
+      ) : null}</>
   );
   const header = (
     <ToolHeader title={LABEL} lead={lead}
@@ -742,6 +767,7 @@ export function ForecastView({ query }: { query: Raw }) {
   const options = places.map((p) => ({ value: p.place, label: placeWords(p) }));
   const dflt = metricDefault(q.s), alt: Metric = dflt === "mape" ? "mae" : "mape";
   const metricLabel = (m: Metric) => (m === "mape" ? "Percent error (MAPE)" : `Error in ${q.s === "price" ? "USD/MWh" : "MW"} (MAE)`);
+  const ledgerMade = index.example === true ? null : ledgerIssued(predictLedger(q.s), q.s);
   return (
     <div data-forecast="1" data-fc-state={index.example === true ? "example" : "files"} data-fc-series={q.s} data-fc-metric={metric}>
       {header}
@@ -822,7 +848,9 @@ export function ForecastView({ query }: { query: Raw }) {
                 <li data-fc-download="ledger">The ledger of {SERIES_WORDS[q.s].toLowerCase()}, every place: each forecast as it was made on its day, never rewritten:{" "}
                   <a href={`/forecast/ledger?s=${q.s}`} download data-download="csv">CSV</a>,{" "}
                   <a href={`/forecast/ledger/python?s=${q.s}`} download data-download="python">Python</a>,{" "}
-                  <a href={`/forecast/ledger/stata?s=${q.s}`} download data-download="stata">Stata</a></li>
+                  <a href={`/forecast/ledger/stata?s=${q.s}`} download data-download="stata">Stata</a>
+                  {/* chain 1010 (FOR-13): both counts from the ledger itself, beside its download */}
+                  {ledgerMade ? <> <span data-fc-ledger-issued={`${ledgerMade.issued}/${ledgerMade.days}`} title={ledgerIssuedWhy(ledgerMade)} className="cursor-help">{ledgerIssuedWords(ledgerMade)}</span></> : null}</li>
               ) : null}
               {q.s === "demand" && ahead ? (
                 <li data-fc-download="ahead">The days after tomorrow, every place, hour by hour:{" "}

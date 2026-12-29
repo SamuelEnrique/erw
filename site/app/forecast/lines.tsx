@@ -28,6 +28,8 @@ import {
 } from "@/lib/predictlines";
 // chain 1010 (FOR-05): the hours the operator also forecast, scored against the output before curtailment (CAISO)
 import { availableLastDay, availableWords, hasAvailable } from "@/lib/predictlines";
+// chain 1010, Part 2 (FOR-11, FOR-20): the band on the coldest days, and that the wind line reads no weather
+import { WIND_NO_WEATHER_WORDS, bandColdWords, windReadsNoWeather } from "@/lib/predictsentences";
 
 export type Slot = { mark: "a" | "b"; place: IndexPlace; file: PlaceFile | null };
 const fileOf = (slot: Slot) => `predict/${slot.place.file}`;
@@ -197,6 +199,8 @@ function LineScores({ slot, ws, metric }: { slot: Slot; ws: WindSolarFile | null
       <ToolTable minWidth={560} caption={`${placeWords(slot.place)}: how the ${LABEL} ${net ? "of net demand, of wind and of solar output" : "of wind and of solar output"} has scored beside the operator's forecast and two plain rules, ${mu}`}
         head={[<span key="l" className="cursor-help" title={`${words[0].toUpperCase()}${words.slice(1)}.`}>{placeWords(slot.place)}: error, {mu}</span>, "Hours", ...FUEL_METHODS.map((m) => <Head key={m} m={m} what={wordsOfMethod(ws?.methods, m)} />)]}
         rows={rows} />
+      {/* chain 1010 (FOR-20): under the wind scores, in the open; said only where the file's own rule says it */}
+      {fuelShown(entry?.place.fuels?.wind) && windReadsNoWeather(ws?.made_rule) ? <p className="mt-1 max-w-3xl text-sm" data-fc-wind-no-weather={slot.mark}>{WIND_NO_WEATHER_WORDS}</p> : null}
       {/* chain 1010 (FOR-05): why the rows "curtailed output added back" are there, and the day the file holds them to */}
       {hasAvailable(entry?.place) ? <p className="mt-1 max-w-3xl text-sm" data-fc-available={slot.mark}>{availableWords(availableLastDay(entry?.place))}</p> : null}
     </div>
@@ -469,6 +473,8 @@ export function BandCheck({ slot, s, ws, rt = null }: { slot: Slot; s: SeriesKey
   if (hub && hub.hub.status === "shown" && hub.hub.band_coverage) rows.push({ name: `${LABEL} of the real-time price`, short: "Real-time price", rule: hub.hub.band, b: hub.hub.band_coverage, key: (...rest) => pfKey("predict/rt_price.json", ["hubs", hub.hi, "band_coverage", ...rest]), color: "series-3" });
   if (!rows.length) return <div className="min-w-0" data-fc-band={k} data-fc-band-rows="0" />;
   const nominal = rows.map((r) => r.b.nominal_pct).find((v): v is number => typeof v === "number") ?? null;
+  // said once, under the first place's table: the file is of Texas whatever the place chosen, and not of a test's folder
+  const cold = s === "demand" && k === "a" && slot.file?.example !== true && !process.env.ERW_PREDICT_DIR ? bandColdWords() : null;
   const byHour = rows.filter((r) => (r.b.by_local_hour_inside_pct ?? []).length === 24);
   const share = (r: BandRow, field: "inside_pct" | "below_pct" | "above_pct", what: string) => {
     const v = r.b[field];
@@ -481,6 +487,9 @@ export function BandCheck({ slot, s, ws, rt = null }: { slot: Slot; s: SeriesKey
         head={["Band of", "Hours scored", ...BAND_SHARES.map(([field, name, what]) => <span key={field} className="cursor-help" title={`${what[0].toUpperCase()}${what.slice(1)}, in percent.`}>{name}, %</span>)]}
         rows={rows.map((r) => ({ key: r.name, cells: [<span key="n" className={r.rule ? "cursor-help" : undefined} title={r.rule ? `The band: ${r.rule}.` : undefined}>{r.name}</span>,
           count(r.b.hours, r.key("hours"), "The past hours scored: those that hold a forecast, its band and what happened."), ...BAND_SHARES.map(([field, , what]) => share(r, field, what))] }))} />
+      {/* chain 1010 (FOR-11): the band is made from a year of misses at the same hour and reads no weather, so it is no
+          wider before a cold front; what that costs, from the small file the band script writes, exact figures on hover */}
+      {cold ? <p className="mt-1 max-w-3xl cursor-help text-sm" data-fc-band-cold={k} title={cold.why}>{cold.words}</p> : null}
       {byHour.length ? (
         <div className="mt-3">
           <ChartFrame title={`Inside the band of the ${LABEL}, by the hour of the day`} tip={<> <Hint words="source" why={`Of the past hours scored at each hour of the place's clock, the share on which what happened fell inside the band, in percent. ${rows.map((r) => (r.rule ? `${r.name}: ${r.rule}.` : "")).filter(Boolean).join(" ")}`} /></>}>

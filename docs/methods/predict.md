@@ -162,7 +162,7 @@ Built at 12:10 UTC on 26 November 2026: **all 145 place-horizons beat the week-a
 
 ## 13. With the weather known (session 10601)
 
-The chain allows one line that uses the weather as it turned out, labelled so and never the headline. `with_weather_known` is the regression of section 3 with three regressors added: the region's observed population-weighted temperature at the hour (`region_weather_hourly`), its square, and the day's mean temperature; an authority takes its EIA region's temperature. It reads the target day's own weather, so it is not a forecast: it measures how much of the regression's error a perfect weather forecast could remove. It is scored apart (`demand_weather_known` rows, and `series.demand.with_weather_known` in each file), on the hours where its weather, the regression, the operator and the actual are all held (the temperature table ends on 7 November 2026 and has gaps, hence the hour counts). It is never chosen and never shown as the ERW forecast (`tests/test_predict.py`).
+The chain allows one line that uses the weather as it turned out, labelled so and never the headline. `with_weather_known` is the regression of section 3 with three regressors added: the region's observed population-weighted temperature at the hour (`region_weather_hourly`), its square, and the day's mean temperature; an authority takes its EIA region's temperature. It reads the target day's own weather, so it is not a forecast: it shows how far this one method gets when the weather is known; a better use of the weather gets further (chain 1010, 29 December 2026: the note said it measures how much of the regression's error a perfect weather forecast could take away, which it does not; it measures this regression). It is scored apart (`demand_weather_known` rows, and `series.demand.with_weather_known` in each file), on the hours where its weather, the regression, the operator and the actual are all held (the temperature table ends on 7 November 2026 and has gaps, hence the hour counts). It is never chosen and never shown as the ERW forecast (`tests/test_predict.py`).
 
 The last two years (built 26 November 2026 at 12:58 UTC; `runs/c730/table_w.py`):
 
@@ -200,7 +200,7 @@ The last two years (built 26 November 2026 at 12:58 UTC; `runs/c730/table_w.py`)
 
 with the weather known beats the operator in 12 of 29
 
-What it says: with the weather known the regression would close more than the whole gap to the operator in MIDA and PJM, FLA and SW, and 70 percent or more of it in CAR, MIDW, TEN, CPLE, DUK, FPL and MISO; it closes less than half in TEX (43 percent), NE (37) and BPAT (9), so there the operator's forecast holds something beyond the weather that this regression lacks. With the weather known, the line beats the operator in 12 places; the operator stays ahead in 17.
+What it says: with the weather known the regression would close more than the whole gap to the operator in MIDA and PJM, FLA and SW, and 70 percent or more of it in CAR, MIDW, TEN, CPLE, DUK, FPL and MISO; it closes less than half in TEX (43 percent), NE (37) and BPAT (9), so there the operator's forecast holds something that this regression lacks, or uses the weather better than it does. Read the table with that in mind: it shows how far this one method gets when the weather is known; a better use of the weather gets further, so a gap that stays is no proof that the operator knows something beyond the weather (chain 1010, 29 December 2026). With the weather known, the line beats the operator in 12 places; the operator stays ahead in 17.
 
 ## 14. A fourth candidate: regression_recent (session 10601)
 
@@ -958,3 +958,48 @@ The rule is the page's, applied to the files as they are: the forecast build sti
 both places, and the files, the score table and the tables of every place keep their figures. The build is to apply
 the same rule and write no forecast itself (needs rebuild). Test: `tests/test_c1010_for17.py`, which works the rule out
 again from the files without the site's code.
+
+## 33. What the page says in the open about the forecast's limits (chain 1010, 29 December 2026)
+
+Seven sentences the page kept in hovers and notes, or did not say, now stand in the open. Each figure is worked out by
+the page from its own files when it is drawn; none is typed, and a sentence whose figure a file does not give is not
+drawn.
+
+- **After the lead:** "It reads no weather forecast, and its newest demand is two days old, so it misses cold fronts and
+  heat waves. The operator's own forecast reads the weather and is usually closer." "Usually" is counted from the score
+  table: over the last two years the operator's percent error is the lower in 37 of the 42 places where both are
+  scored and the two are set side by side (section 31 says which places are not). The count is on hover.
+- **Under the peak table,** only where the forecast lost: "On the ten highest-demand days this forecast missed by 4.0
+  percent, more than repeating the hour two days before (2.5); the operator's missed by 1.2." (Texas; the score table's
+  cut of the place's ten highest-demand days, mean absolute percent error; the operator's only where its forecast is
+  set beside the ERW's.) The cut is the score table's as it stands: the screen of impossible hours before the ten days
+  are chosen is not yet in the build (needs rebuild).
+- **Under the band table:** "The band is as wide on a calm day as before a cold front. From December 2024 to December
+  2026 it held about 80 percent of all hours in Texas, but 40 percent on the coldest twentieth of days." The band is
+  the 10th and 90th percentile of a year of the method's misses at the same hour (section 4), so it reads no weather.
+  A small script works the two shares out from the backtest table (`predict_demand_backtest`, the last 730 days), the
+  region's demand (`eia930_region_hourly`) and the region's temperature (`region_weather_hourly`): 79.9 percent of
+  17,398 hours, and 42.1 percent of the 480 hours of the 20 coldest days. A day is ranked when all 24 hours of the
+  region's temperature are held, by their mean, which is 395 of the 725 days (the temperature table is written only
+  for an hour every station holds, and most of autumn 2025 is missing). The band was 15.0 percent of the forecast wide
+  on the coldest days and 15.0 percent on the others. The share moves with the reading, and the hover says so: 44.0
+  percent by the day's lowest hour, 33.3 with days of 20 hours or more ranked, 36.6 with any day that holds an hour,
+  53.7 for a twentieth of all 725 days. The page prints both shares to the nearest ten and the exact ones on hover.
+- **Beside the ledger's download:** "Forecasts were issued on 12 of the 30 days since 27 November 2026. None was written
+  afterwards." Both counts are the ledger's own: the days a forecast is held for, of the days from its first to its
+  last, and the forecasts whose hour of making is not before the first hour of their day (none of 690 for demand).
+- **The line "with the weather known"** (section 13): it shows how far this one method gets when the weather is known; a
+  better use of the weather gets further. The files built before this date carry the older words, and the page prints
+  the newer ones whatever the file's age (needs rebuild for the files themselves).
+- **Beside the price line:** the hour it was made, and "So far 10 of 12 live price forecasts were made later than the
+  hour these scores assume." (Texas.) The hour the scores assume is read from the index's own rule, 14:00 UTC the day
+  before. The owner's list also asked for the count made after ERCOT had published the day's prices, as 5 of 11. It is
+  not printed: by the publication times the price table holds (18:32 to 18:52 UTC on these days) the count is 8 of
+  those 11, and 9 of the 12 held now; 5 is the count against 19:30 UTC. The page holds no file of publication times.
+- **Under the wind scores:** "The wind line reads no weather." The list's second sentence, that over two years the line
+  is no better than the average for the hour and season (Texas 40.2 against 39.8 percent of mean output), is not
+  printed: the 39.8 was not reproduced. On the hours the file's two plain rules hold (17,202; their scores come out at
+  49.4 and 42.6, as the file has them), the average of the same two years by season and hour of the place's clock
+  misses by 39.6 percent of mean output, by month and hour 38.4. Those averages are made from the two years they are
+  scored on. An average that could have been known beforehand does worse than the wind line's 40.3: 42.3 from the years
+  before, 41.7 from every day to two days before.

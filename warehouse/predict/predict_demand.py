@@ -190,8 +190,8 @@ def regression_recent(M, h, fit_days=FIT_DAYS, min_fit=MIN_FIT_DAYS):
 def regression_weather_known(M, temp, tz, h):
     """The regression of `regression` with the weather as it turned out added: the region's observed temperature at the
     target hour, its square, and the target day's mean temperature. NOT a forecast (it reads the target day's own
-    weather) and never the ERW forecast: it says how much of the regression's error a perfect weather forecast could
-    remove. temp: the region's hourly temperature (UTC Series)."""
+    weather) and never the ERW forecast: it shows how far this one method gets when the weather is known; a better use of
+    the weather gets further. temp: the region's hourly temperature (UTC Series)."""
     X, Y = features(M, h)
     f = local_frame(temp, tz)
     T = matrix(f).reindex(M.index).to_numpy(dtype=float)

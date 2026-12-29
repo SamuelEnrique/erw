@@ -56,7 +56,9 @@ const before = draw(FIX, {});
 {
   check(before.includes('data-fc-state="files"') && before.includes('data-fc-tomorrow="a" data-fc-shown="1"'), "the base fixture is not the one this test builds on");
   check(before.includes('data-fc-net="a" data-fc-net-hours="none"') && before.includes('data-fc-filing="a" data-fc-filing-months="none"') && before.includes('data-fc-wwf="a" data-fc-wwf-days="none"') && before.includes('data-fc-band="a" data-fc-band-rows="0"'), "a place whose file holds none of the new fields: each view's place is empty");
-  check(!/net demand|filed forecast|weather forecast|Inside the band/i.test(text(before)), "a page with none of the new fields says nothing of them");
+  // chain 1010 (FOR-03): the lead now says in the open "It reads no weather forecast", which is of the ERW forecast and
+  // not of the separate line; the separate line is told by its own label, "with the weather forecast"
+  check(!/net demand|filed forecast|with the weather forecast|Inside the band/i.test(text(before)), "a page with none of the new fields says nothing of them");
   check(!before.includes("wind_solar.json") && !before.includes("data-fc-blank=\"net|"), "no figure and no blank of a view the files do not hold");
 }
 

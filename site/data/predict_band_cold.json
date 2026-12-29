@@ -1,0 +1,76 @@
+{
+ "what": "how often what happened fell inside the band of the ERW forecast of demand: every hour, and the coldest twentieth of days",
+ "written_by": "warehouse/predict/band_cold_days.py (chain 1010, FOR-11)",
+ "tables": [
+  "predict_demand_backtest",
+  "eia930_region_hourly",
+  "region_weather_hourly"
+ ],
+ "source": "erw:predict the ERW's own forecast and band; U.S. Energy Information Administration, Form EIA-930 (demand); NOAA hourly observations weighted by county population (temperature)",
+ "license": "public",
+ "place": "region-tex",
+ "name": "Texas",
+ "time": "America/Chicago",
+ "method": "regression_recent",
+ "share": 0.05,
+ "first_day": "2024-12-28",
+ "last_day": "2026-12-27",
+ "all": {
+  "days": 725,
+  "hours": 17398,
+  "inside_pct": 79.9,
+  "width_pct": 15.0
+ },
+ "temperature": {
+  "ranked_days": 395,
+  "days": 725,
+  "rule": "a day is ranked when all 24 hours of the region's temperature are held, by their mean"
+ },
+ "cold": {
+  "days": 20,
+  "hours": 480,
+  "inside_pct": 42.1,
+  "width_pct": 15.0,
+  "warmest_mean_f": 44.9
+ },
+ "other_days": {
+  "days": 705,
+  "hours": 16918,
+  "inside_pct": 81.0,
+  "width_pct": 15.0
+ },
+ "readings": [
+  {
+   "reading": "the day's lowest hour in place of its mean",
+   "ranked_days": 395,
+   "days": 20,
+   "hours": 480,
+   "inside_pct": 44.0,
+   "width_pct": 15.0
+  },
+  {
+   "reading": "days with 20 hours of temperature or more",
+   "ranked_days": 428,
+   "days": 21,
+   "hours": 504,
+   "inside_pct": 33.3,
+   "width_pct": 15.0
+  },
+  {
+   "reading": "days with any hour of temperature",
+   "ranked_days": 532,
+   "days": 27,
+   "hours": 648,
+   "inside_pct": 36.6,
+   "width_pct": 15.0
+  },
+  {
+   "reading": "a twentieth of every day of the two years, the coldest ranked",
+   "ranked_days": 395,
+   "days": 36,
+   "hours": 864,
+   "inside_pct": 53.7,
+   "width_pct": 15.0
+  }
+ ]
+}
