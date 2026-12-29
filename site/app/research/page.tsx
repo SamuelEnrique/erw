@@ -29,6 +29,7 @@ import { FindPanel, ResearchPanels, ResearchTabs } from "@/components/research/V
 import { gridLabel } from "@/lib/researchrules";
 import { approvedFindings } from "@/lib/daily";
 import { BATTERY, todayPacific } from "@/lib/dailyrules";
+import { WATCH_WORDS, chartFrom } from "@/lib/chartfrom";
 // the motion frame's and the daily finding's styles: imported by the page, so the components draw in Node without them
 import "@/components/research/motion/motion.css";
 import "@/components/research/daily.css";
@@ -302,7 +303,8 @@ export default async function ResearchPage() {
                   ) : null}
                   <p className="lead-source text-xs text-muted" data-today-source="1">
                     Source: {today.source ? <>{today.source}, </> : null}ERW table <code className="font-mono">{today.table}</code>. The Digest&apos;s chart of the day, drawn by
-                    code from the scanner&apos;s strongest flag of the day ({today.rule ? `rule: ${today.rule}` : "rule not recorded"}); <Link href="/data/methods/automated_analysis_scanner">method</Link>.
+                    code{/* chain 1010, TEA-25: a watch-list day holds no flag and no rule, and says so */}
+                    {chartFrom(today) === "watch" ? <>: {WATCH_WORDS}</> : <> from the scanner&apos;s strongest flag of the day ({today.rule ? `rule: ${today.rule}` : "rule not recorded"})</>}; <Link href="/data/methods/automated_analysis_scanner">method</Link>.
                     {today.proof ? " This picture is a proof: it was drawn to show the form, and no Digest has carried it yet." : null}
                     {digests.has(today.date) ? <> <Link href={`/digest/${today.date}`}>The Digest of {day(today.date)}</Link>.</> : null}
                   </p>

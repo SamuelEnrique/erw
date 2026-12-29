@@ -13,6 +13,7 @@ import { GROUPS, NEWSLETTERS_PAUSED } from "@/lib/pages";
 import { named, namedLine, namedMenus } from "@/lib/openpages";
 import { label } from "@/lib/pricecompare";  // session 30037 (row C990-9): a hub as a reader names it
 import { HOURLY, required, rest } from "@/lib/supabase";
+import { WATCH_WORDS, chartFrom } from "@/lib/chartfrom";   // chain 1010, TEA-25: a watch-list day says so
 import findings from "@/data/findings/catalogue.json";
 import markets from "@/data/markets.json";
 
@@ -92,7 +93,7 @@ function TodayChart() {
             <h3>{today.title}</h3>
             <p className="lead-fact" data-today-fact="1">{today.fact}</p>
             <p className="lead-source text-xs text-muted" data-today-source="1">
-              Source: {today.source ? <>{today.source}, </> : null}ERW table <code className="font-mono">{today.table}</code>. Drawn by code from the scanner&apos;s strongest flag of the day{named("/research") ? <>; <Link href="/research">today&apos;s and every day&apos;s chart</Link></> : null}.
+              Source: {today.source ? <>{today.source}, </> : null}ERW table <code className="font-mono">{today.table}</code>. {chartFrom(today) === "watch" ? <>Drawn by code: {WATCH_WORDS}</> : <>Drawn by code from the scanner&apos;s strongest flag of the day</>}{named("/research") ? <>; <Link href="/research">today&apos;s and every day&apos;s chart</Link></> : null}.
             </p>
           </figcaption>
         </figure>
