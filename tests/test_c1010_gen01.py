@@ -176,7 +176,7 @@ class ThePage(unittest.TestCase):
         for typed in ("2,120", "2120", "2,538", "2538", "2,114", "2114"):
             self.assertNotIn(typed, lib, typed)
         # what the page had under the table stands
-        self.assertIn("nothing is curtailed", page + src("docs", "methods", "generator_earns_algorithm.md"))
+        self.assertIn("no capacity or ancillary payment is counted", page)  # chain 1010, GEN-12 replaced "nothing is curtailed" in this note
         self.assertIn('data-income-note="1"', page)
         self.assertIn('data-sells-below-zero="caiso"', page)
 
