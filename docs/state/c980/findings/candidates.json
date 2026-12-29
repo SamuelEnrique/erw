@@ -30,9 +30,9 @@
   },
   {
    "id": "prompt",
-   "sentence": "The average American home uses as much electricity in a day as 120,000 of Google's AI text prompts.",
+   "sentence": "The average American home uses as much electricity in a day as 120,000 typical Gemini text prompts.",
    "title": "A home uses as much power in a day<br>as 120,000 Gemini text prompts",
-   "source": "Source: Google, its median Gemini text prompt, 2025; EIA, the average home, 2025, via ERW. Pictures, video and the training of the models are not in it.",
+   "source": "Source: Google, its median Gemini text prompt, 2025; EIA, the average home, 2025, via ERW. Typical is the median. The average is higher, and Google does not print it. Pictures, video and the training of the models are not in it.",
    "size": 52
   },
   {
