@@ -59,7 +59,9 @@ class TheRule(unittest.TestCase):
     def test_the_page_and_the_note_say_it(self):
         s = src("site", "components", "EventStudy.tsx")
         self.assertIn("lead.o.colder.length + lead.o.hotter.length > 0", s)
-        self.assertIn("No share of the estimate is put down to weather<Tip", s)
+        # chain 1010 (ECO-06): the reason, with its counts, stood in a hover after these words; it is a line of its own under the estimate now
+        self.assertIn("No share of the estimate is put down to weather.</span>", s)
+        self.assertIn("data-weather-outside-why={`${lead.o.colder.length},${lead.o.hotter.length}`}>{outsideWords(lead.o)}</p>", s)
         self.assertIn("export function outsideBaseline", src("site", "lib", "eventstudy.ts"))
         n = src("docs", "methods", "event_study.md")
         self.assertIn("### No share outside the baseline's temperatures (chain 795, decided on 29 November 2026)", n)
