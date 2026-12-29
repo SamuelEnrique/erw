@@ -83,7 +83,26 @@ export type NetDemand = {
 export type MwMetric = "nmae_pct" | "mae_mw";
 /** The page's two scores, said for these lines: the percent is of the mean of the hours scored. */
 export const mwMetricOf = (metric: "mape" | "mae"): MwMetric => (metric === "mape" ? "nmae_pct" : "mae_mw");
-export const MW_SPANS: [string, string][] = [["last_2_years", "the last two years"], ["backtest", "the backtest"], ["with_operator", "the hours the operator also forecast"]];
+export const MW_SPANS: [string, string][] = [["last_2_years", "the last two years"], ["backtest", "the backtest"], ["with_operator", "the hours the operator also forecast"],
+  // chain 1010 (FOR-05): the wind and solar file's own row for CAISO (its cut with_operator_available), drawn at last
+  ["with_operator_available", "the same hours, curtailed output added back"]];
+/** Chain 1010 (FOR-05): CAISO's wind and solar forecast is of the output its plants could give, which is the output
+ *  before curtailment. The wind and solar file scores the hours the operator also forecast a second time, against the
+ *  output plus the curtailment CAISO reports (summary.with_operator_available, CAISO only, null elsewhere). */
+export const AVAILABLE_SPAN = "with_operator_available";
+const LONG_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+/** "5 July 2025" from "2025-07-05"; the day as written when it is not one. */
+export const longDay = (day: string): string => (/^\d{4}-\d{2}-\d{2}$/.test(day) ? `${Number(day.slice(8, 10))} ${LONG_MONTHS[Number(day.slice(5, 7)) - 1]} ${day.slice(0, 4)}` : day);
+/** The sentence under a table that draws that row; the day the row is held to is the file's (the part's last_day). */
+export const availableWords = (lastDay: string | null | undefined): string =>
+  `CAISO forecasts what its plants could give, so its forecast is scored against output plus what CAISO curtailed.${lastDay ? ` Held to ${longDay(lastDay)}.` : ""}`;
+/** The newest last day of the row over the fuels of an entry that hold it, or null when none holds it. */
+export function availableLastDay(place: WindSolarPlace | null | undefined): string | null {
+  const days = FUELS.map((fuel) => place?.fuels?.[fuel]?.summary?.[AVAILABLE_SPAN]?.last_day).filter((d): d is string => typeof d === "string");
+  return days.length ? days.sort()[days.length - 1] : null;
+}
+/** Whether any fuel of an entry holds the row. */
+export const hasAvailable = (place: WindSolarPlace | null | undefined): boolean => FUELS.some((fuel) => !!place?.fuels?.[fuel]?.summary?.[AVAILABLE_SPAN]);
 
 // ---- The band: how often what happened fell inside it (section 21) --------------------------------------------------
 
