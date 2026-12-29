@@ -16,6 +16,7 @@ import { EVENTS, ISO_NAMES, inputsKey, inputsOf, months, stat, stress, summary, 
 import { dayKey, KNOW_YOUR_GRID, newestCommonFullDay } from "@/lib/gridday";
 import { GUIDE, addGuide, inOrder } from "@/lib/problemkit";
 import { uriAfterShedWords, uriOrderWords } from "@/lib/uristorm";   // chain 1010, TEA-04
+import { dayCount, latestCommonDays, latestDays, latestRun } from "@/lib/problemdays";   // chain 1010, TEA-01
 // session 8901 (chain 507, part C): the four sets of the whole country, each in its own module, every figure a pf| key into
 // a committed page file (lib/pagefile.ts); registered after the five below (SETS, problemSet, and the guide)
 import * as TRADE from "@/lib/problemsets/who-trades-with-whom";
@@ -134,18 +135,26 @@ async function setA(): Promise<Built> {
   // session 4051: 45 days, not 10: "the latest day both are held" must survive a gap in either grid. The live set lacked
   // 5 to 8 November 2026 of EIA-930, and at midnight on 14 November the 10-day window lost 4 November, the last day both
   // grids held, so the find gave undefined and every build of the page printed an error
-  const LOOK = 45 * DAY;
+  // chain 1010 (TEA-01): 75 days, so that thirty days both grids hold are found when a table has a gap
+  const LOOK = 75 * DAY;
   const st = await series(S, { entities: [E, "caiso:ISO"], variable: "mwh_discharged", since: iso(Date.now() - LOOK) });
-  const sd = [...new Set(st.map((r) => day(r.ts_utc)))].sort().reverse().find((d) => st.some((r) => r.entity === E && day(r.ts_utc) === d) && st.some((r) => r.entity === "caiso:ISO" && day(r.ts_utc) === d))!;
-  const bE = row(S, st.find((r) => r.entity === E && day(r.ts_utc) === sd)!, "MWh"), bC = row(S, st.find((r) => r.entity === "caiso:ISO" && day(r.ts_utc) === sd)!, "MWh");
+  // chain 1010 (TEA-01): question 3 adds the thirty latest days both grids hold and names the first and the last
+  // (lib/problemdays.ts). Until then it compared one day with one day, "the latest day both are held", and one day of
+  // batteries is an odd day as often as not. Each sum is over one unbroken range, as the check adds it again.
+  const daysOf = (e: string) => st.filter((r) => r.entity === e).map((r) => day(r.ts_utc));
+  const d30 = latestCommonDays(daysOf(E), daysOf("caiso:ISO"));
+  if (!d30.length) throw new Error(`no day since ${iso(Date.now() - LOOK)} holds mwh_discharged for both ERCOT and CAISO in ${S}`);
+  const b0 = `${d30[0]}T00:00:00Z`, b1 = iso(Date.parse(`${d30.at(-1)}T00:00:00Z`) + DAY), n30 = dayCount(d30.length);
+  const discharged = (e: string, from: string, to: string): V => ({ v: st.filter((r) => r.entity === e && Date.parse(r.ts_utc) >= Date.parse(from) && Date.parse(r.ts_utc) < Date.parse(to)).reduce((a, r) => a + r.value, 0), k: `series_sum|${S}|mwh_discharged|${from}|${to}|${e}`, u: "MWh" });
+  const bE = discharged(E, b0, b1), bC = discharged("caiso:ISO", b0, b1);
   const q3: Question = {
     id: "a3", tables: [S],
-    q: "On the latest day both are held, how many MWh did batteries discharge in ERCOT and in CAISO? CAISO's discharge was how many times ERCOT's?",
-    answer: [`${sd}: ERCOT `, bE, ", CAISO ", bC, "; CAISO's was ", calc("ratio", bC, bE, "times"), " ERCOT's."],
+    q: `Over the ${n30} latest days both are held (${d30[0]} to ${d30.at(-1)}), how many MWh did batteries discharge in ERCOT and in CAISO? CAISO's discharge was how many times ERCOT's?`,
+    answer: [`${d30[0]} to ${d30.at(-1)}: ERCOT `, bE, ", CAISO ", bC, "; CAISO's was ", calc("ratio", bC, bE, "times"), " ERCOT's."],
     line: [bC, " / ", bE, " = ", calc("ratio", bC, bE, "times")],
-    steps: [[`Read mwh_discharged for ${sd} (each grid's local day): ERCOT (eia930:ERCO, EIA-930) `, bE, ", CAISO (caiso:ISO, CAISO's own data) ", bC, "."],
+    steps: [[`Add mwh_discharged over the ${n30} days from ${d30[0]} to ${d30.at(-1)} (each grid's local days): ERCOT (eia930:ERCO, EIA-930) `, bE, ", CAISO (caiso:ISO, CAISO's own data) ", bC, "."],
       ["Divide: ", bC, " / ", bE, " = ", calc("ratio", bC, bE, "times"), "."]],
-    why: "Batteries move solar power from midday into the evening peak; how much they discharge shows how far that shift has gone.",
+    why: "Batteries move solar power from midday into the evening peak; how much they discharge shows how far that shift has gone. One day is an odd day as often as not, so the days are added.",
   };
   const ci = await series(C, { entities: [E, CA], variable: "intensity_generation", since: iso(Date.now() - LOOK) });
   const cd = [...new Set(ci.map((r) => day(r.ts_utc)))].sort().reverse().find((d) => ci.some((r) => r.entity === E && day(r.ts_utc) === d) && ci.some((r) => r.entity === CA && day(r.ts_utc) === d))!;
@@ -165,29 +174,34 @@ async function setA(): Promise<Built> {
   // and the share as infinity. A sum over hours that are not held is not a number: with no such day the answer says so.
   const TZ = "America/Chicago";
   const eDays = [...new Set(st.filter((r) => r.entity === E).map((r) => day(r.ts_utc)))].sort().reverse();
-  const dem5 = eDays.length ? await series(D, { entity: E, variable: "demand_mw", since: iso(localMidnight(eDays[eDays.length - 1], TZ)) }) : [];
+  // chain 1010 (TEA-01): the hourly demand is read for the 45 newest battery days at most, as it was before LOOK grew
+  const dem5 = eDays.length ? await series(D, { entity: E, variable: "demand_mw", since: iso(localMidnight(eDays[Math.min(eDays.length, 45) - 1], TZ)) }) : [];
   const localDay = (d: string) => {
     const a = localMidnight(d, TZ), b = localMidnight(day(iso(a + 30 * 3_600_000)), TZ);
     const rows = dem5.filter((r) => Date.parse(r.ts_utc) >= a && Date.parse(r.ts_utc) < b);
     return { a, b, rows, whole: new Set(rows.map((r) => Date.parse(r.ts_utc))).size === (b - a) / 3_600_000 };
   };
-  const d5 = eDays.find((d) => localDay(d).whole);
-  // the answer's parts: the figures of the day when there is one, else the words that say it is not held
-  let asked = "a day", a5: Part[] = ["Not held yet: no day of the batteries' table has every hour of ERCOT's demand in the live set."];
+  // chain 1010 (TEA-01): not one day but the latest run of up to thirty days in a row, each held by the batteries'
+  // table and whole in demand (lib/problemdays.ts latestRun): the discharge of the run over the demand of the run
+  const r5 = latestRun(eDays.filter((d) => localDay(d).whole));
+  // the answer's parts: the figures of the days when there are any, else the words that say none is held
+  let asked = "on a day (Central time)", a5: Part[] = ["Not held yet: no day of the batteries' table has every hour of ERCOT's demand in the live set."];
   let s5: Part[][] = [["The batteries' table holds a day; the hourly demand of that day is not all held yet, so no sum is written."]];
   let l5: Part[] = ["No sum: the day's hours are not all held."];
-  if (d5) {
-    const { a: m0, b: m1, rows } = localDay(d5);
-    const b5 = row(S, st.find((r) => r.entity === E && day(r.ts_utc) === d5)!, "MWh");
-    const dd: V = { v: rows.reduce((a, r) => a + r.value, 0), k: `series_sum|${D}|demand_mw|${iso(m0)}|${iso(m1)}|${E}`, u: "MWh" };
-    asked = d5;
-    a5 = [calc("pct", b5, dd, "%"), " of the day's demand."];
+  if (r5.length) {
+    const first = r5[0], last = r5.at(-1)!, n5 = dayCount(r5.length);
+    const m0 = localDay(first).a, m1 = localDay(last).b;
+    const b5 = discharged(E, `${first}T00:00:00Z`, iso(Date.parse(`${last}T00:00:00Z`) + DAY));
+    const dd: V = { v: dem5.filter((r) => Date.parse(r.ts_utc) >= m0 && Date.parse(r.ts_utc) < m1).reduce((a, r) => a + r.value, 0), k: `series_sum|${D}|demand_mw|${iso(m0)}|${iso(m1)}|${E}`, u: "MWh" };
+    asked = r5.length === 1 ? `on ${first} (Central time)` : `over the ${n5} latest days in a row that are held whole (${first} to ${last}, Central time)`;
+    a5 = [calc("pct", b5, dd, "%"), r5.length === 1 ? " of the day's demand." : " of those days' demand."];
     l5 = [b5, " / ", dd, " x 100 = ", calc("pct", b5, dd, "%")];
-    s5 = [["ERCOT's batteries discharged ", b5, " on that local day."], [`Add ERCOT's hourly demand_mw from ${iso(m0)} to ${iso(m1)} (the Central-time day in UTC): `, dd, "."], ["Divide: ", b5, " / ", dd, " x 100 = ", calc("pct", b5, dd, "%"), "."]];
+    s5 = [[r5.length === 1 ? "ERCOT's batteries discharged " : `Add ERCOT's daily mwh_discharged from ${first} to ${last}: `, b5, r5.length === 1 ? " on that local day." : "."],
+      [`Add ERCOT's hourly demand_mw from ${iso(m0)} to ${iso(m1)} (${r5.length === 1 ? "the Central-time day" : "those Central-time days"} in UTC): `, dd, "."], ["Divide: ", b5, " / ", dd, " x 100 = ", calc("pct", b5, dd, "%"), "."]];
   }
   const q5: Question = {
     id: "a5", tables: [S, D],
-    q: `What share of ERCOT's demand on ${asked} (Central time) did its batteries' discharge equal?`,
+    q: `What share of ERCOT's demand ${asked} did its batteries' discharge equal?`,
     answer: a5,
     line: l5,
     steps: s5,
@@ -423,10 +437,12 @@ async function setD(): Promise<Built> {
   // session 7534 (chain 304): 45 days, not 12, so "the seven latest days held" are seven when the table has a gap. The
   // live set lacked 4 to 8 November 2026 of ERCOT's daily cycle, and on 16 November the 12-day window held six days
   // (9 to 14 November): the question said seven and summed six. With fewer than seven held, it says how many.
-  const cyc = await series(S, { entity: E, since: iso(Date.now() - 45 * DAY) });
+  // chain 1010 (TEA-01): thirty days in 75, not seven in 45 (lib/problemdays.ts); with fewer held, it says how many.
+  // last7 keeps its name: it is the days the question adds.
+  const cyc = await series(S, { entity: E, since: iso(Date.now() - 75 * DAY) });
   const days = [...new Set(cyc.filter((r) => r.variable === "mwh_discharged").map((r) => day(r.ts_utc)))].sort();
-  const last7 = days.slice(-7);
-  const howMany = last7.length === 7 ? "seven" : String(last7.length);
+  const last7 = latestDays(days);
+  const howMany = dayCount(last7.length);
   const s0 = `${last7[0]}T00:00:00Z`, s1 = iso(Date.parse(`${last7.at(-1)}T00:00:00Z`) + DAY);
   // times compared parsed: Supabase writes "+00:00", which sorts before "Z" as text and would drop the first day
   const t0 = Date.parse(s0), t1 = Date.parse(s1);
@@ -441,7 +457,7 @@ async function setD(): Promise<Built> {
     steps: [[`Add ERCOT's (eia930:ERCO) daily mwh_discharged and mwh_charged over ${last7[0]} to ${last7.at(-1)} (local days).`],
       ["Energy out over energy in: ", out, " / ", inn, " x 100 = ", calc("pct", out, inn, "%"), "."],
       ["The game's battery is an assumption: ", rt, " round trip (lib/battery.ts)."]],
-    why: "Every battery loses some energy in the round trip; a single day's ratio can even pass 100 percent when a charge and its discharge fall on different days, so a week is fairer.",
+    why: "Every battery loses some energy in the round trip; a single day's ratio can even pass 100 percent when a charge and its discharge fall on different days, so thirty days are fairer.",
   };
   const dayRows = (d: string) => cyc.filter((r) => day(r.ts_utc) === d);
   const dL = [...days].reverse().find((d) => ["peak_charge_hour", "peak_discharge_hour"].every((v) => dayRows(d).some((r) => r.variable === v)))!;
