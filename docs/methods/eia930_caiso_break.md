@@ -143,6 +143,30 @@ Session 80 saw that California's average day from EIA-930 sat one hour later tha
 
 **Not corrected, and why:** `eia930_all_emissions` keeps EIA's stamps for those months (the carbon tables, which kept them too at first, now read California's hours of that period one hour earlier). They are EIA's rows as EIA dates them, and each intensity is a ratio within one EIA row, so its value does not change; only its hour is one late. Daily and monthly sums by Eastern or UTC day (`ba_supply_monthly`, `ai_power_regions`, `event_window_daily`) move by one hour at a day's edge and were left.
 
+### The late hours by column (chain 1010, 29 December 2026)
+
+Session 82 measured generation, and the section above speaks of "every hourly value". The columns do not move together. EIA's demand for California sits one hour late on 14 June 2022 and from 16 June 2022 to 2 December 2025. Generation sits one hour late from 1 November 2023 to 2 December 2025. The demand forecast and total interchange are on time throughout.
+
+Measured on EIA's six-month files as the warehouse holds them, Pacific day by Pacific day: the shift, of two hours either way, at which a day of EIA's column correlates best with CAISO's own figure for the same hours.
+
+| EIA's column | Against | Days | Result |
+|---|---|---|---|
+| Demand | CAISO's own hourly load (held from 17 September 2021) | 17 September 2021 to 13 June 2022 | on time on 269 of 270 days (23 March 2022 one hour late) |
+| | | 14 and 15 June 2022 | one hour late on the 14th, on time on the 15th |
+| | | 16 June 2022 to 2 December 2025 | one hour late on 1,262 of 1,265 days (the other three are 1 November 2024, 8 March 2025 and 1 November 2025) |
+| | | 3 December 2025 to 20 December 2026 | on time on 380 of 382 days |
+| Solar | CAISO's own solar | 16 June 2022 to 31 October 2023 | on time on 497 of 497 days |
+| | | 1 November 2023 to 1 December 2025 | one hour late on 733 of 733 days |
+| | | 3 December 2025 to 20 December 2026 | on time on 370 of 370 days |
+| Total interchange | CAISO's imports, sign turned | July 2018 to 13 June 2022 | on time on 1,344 of 1,344 days |
+| | | 14 June 2022 to 31 October 2023 | on time on 498 of 499 days |
+| | | 1 November 2023 to 2 December 2025 | on time on 641 of 644 days |
+| | | 3 December 2025 to 20 December 2026 | on time on 362 of 368 days |
+
+In percent: EIA's demand stamped an hour misses CAISO's load of the hour before by 1.06 percent on average from 16 June 2022 to 31 October 2023 and by 0.45 percent from 1 November 2023 to 2 December 2025, and CAISO's load of the same hour by 4.17 and 3.48 percent; before June 2022 and after 2 December 2025 it is the same hour that fits (1.13 and 0.21 percent). The demand forecast is not a measurement, so a day's best match is loose; over each of the four periods it misses CAISO's own load least at the same hour (2.73, 3.77, 6.32 and 9.31 percent, against 3.91 to 10.69 percent an hour either side), so it does not step when the demand does.
+
+Two things follow. The correction above moves the hours of November 2023 to December 2025 for whatever it is given, so the demand of 14 June 2022 to 31 October 2023 is not set back in any table, and the tables behind the regions' files, the forecast error, the conditions page and the ERW forecast read California's demand as EIA stamps it. The mend is by column (demand from the hour starting 2022-06-16T07:00Z and the day 14 June 2022; generation and its CO2 from the bound above; the forecast and interchange never) and waits for a rebuild. And the earlier years: by the same measure EIA's solar sits one hour early on 1,335 of the 1,344 days from July 2018 to 13 June 2022, where session 82's centre of mass read about half an hour. That is seen and not corrected, and whether it is a fault of the stamps is not settled. The register's entry says all of this.
+
 ## The ruling
 
 For California from 2025-12-16, CAISO's own supply by fuel source (`caiso_fuel_supply`) is the source for generation, generation mix and the generation side of the carbon figures, with EIA-930 kept for interchange. EIA-930 stays before the break, and the join is stated on every page that crosses it. Session 73 recommended this; Samuel ruled for it; "The join" above is how session 78 built it.

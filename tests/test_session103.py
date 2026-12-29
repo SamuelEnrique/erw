@@ -106,7 +106,8 @@ class TheRegister(unittest.TestCase):
             self.assertIn(want, ids)
         by = {f["id"]: f for f in self.faults}
         self.assertEqual((by["eia930_ciso_generation_break"]["first"], by["eia930_ciso_generation_break"]["last"]), ("2025-12-16", ""))
-        self.assertEqual((by["eia930_ciso_hours_one_hour_late"]["first"], by["eia930_ciso_hours_one_hour_late"]["last"]), ("2023-11-01", "2025-12-02"))
+        # chain 1010 (LIB-01): the fault starts with the demand's first late day, 14 June 2022; generation follows in November 2023
+        self.assertEqual((by["eia930_ciso_hours_one_hour_late"]["first"], by["eia930_ciso_hours_one_hour_late"]["last"]), ("2022-06-14", "2025-12-02"))
         self.assertIn("2,159,056 MWh on 2026-07-21", " ".join(by["eia930_interchange_impossible_pair_days"]["evidence"].split()))
         self.assertIn("none in 2020", by["eia930_nyiso_zero_demand_hours"]["dates_note"])
 
@@ -124,7 +125,7 @@ class TheRegister(unittest.TestCase):
         self.assertEqual(len(t), len(self.faults))
         self.assertTrue(t["event_id"].is_unique)
         r = t.set_index("event_id").loc["data_fault:eia930_ciso_hours_one_hour_late"]
-        self.assertEqual((r["event_date"], r["x_first"], r["x_last"], r["status"], r["event_type"]), ("2023-11-01", "2023-11-01", "2025-12-02", "corrected", "data_fault"))
+        self.assertEqual((r["event_date"], r["x_first"], r["x_last"], r["status"], r["event_type"]), ("2022-06-14", "2022-06-14", "2025-12-02", "corrected", "data_fault"))
         self.assertIn("shoulder_hours_monthly", r["entity_ids"].split(";"))
         undated = t[t["x_first"] == ""]
         self.assertTrue((undated["event_date"] == "2026-10-04").all())       # the day the register recorded it

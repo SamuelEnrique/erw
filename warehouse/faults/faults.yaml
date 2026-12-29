@@ -62,42 +62,67 @@ faults:
 
   - id: eia930_ciso_hours_one_hour_late
     title: >-
-      EIA's California hours sit one hour late from 1 November 2023 to 2 December 2025
+      EIA's California demand sits one hour late from June 2022 and its generation from November 2023, both to 2 December 2025
     publisher: >-
       U.S. Energy Information Administration (EIA), Form EIA-930
     source: eia:gridmonitor/knownissues/xls
-    first: "2023-11-01"
+    first: "2022-06-14"
     last: "2025-12-02"
     dates_note: >-
-      rows stamped 2023-11-01T00:00 UTC to 2025-12-02T23:00 UTC (the hour's end)
+      Pacific days. Demand: 14 June 2022, then every day from 16 June 2022 to 2 December 2025. Generation, by fuel
+      and in total: rows stamped 2023-11-01T00:00 UTC to 2025-12-02T23:00 UTC (the hour's end), 1 November 2023 to
+      2 December 2025. The demand forecast and total interchange: no day
     status: corrected
-    resolution: fixed
+    resolution: open
     resolution_reason: >-
-      The carbon intensity tables read those hours one hour earlier (17 monthly and 743 daily values of each
-      intensity move, the largest month by 0.14 kg CO2/MWh), from their next build since Samuel approved it on 30
-      November 2026. Not built: ba_supply_monthly, ai_power_regions and
+      Open since chain 1010 (29 December 2026). The correction is one rule for every column, the hours of 1
+      November 2023 to 2 December 2025, so the demand of 14 June 2022 to 31 October 2023 is not set back in any
+      table, and the tables behind the regions' files, the forecast error, the conditions page and the ERW
+      forecast read California's demand as EIA stamps it. The mend is by column (demand from June 2022, generation
+      from November 2023, the forecast and interchange never) and waits for a rebuild. What was done before
+      stands: the carbon intensity tables read the hours of November 2023 to December 2025 one hour earlier (17
+      monthly and 743 daily values of each intensity move, the largest month by 0.14 kg CO2/MWh), from their next
+      build since Samuel approved it on 30 November 2026. Not built: ba_supply_monthly, ai_power_regions and
       event_window_daily add up whole days, where one hour moved across midnight changes a day by a
       twenty-fourth at most; and eia930_all_emissions is the source table, which holds EIA's stamps as
       published.
     evidence: >-
-      In EIA's CISO workbook every hourly value from the row stamped 2023-11-01T00:00 UTC to the row stamped
+      EIA's demand for California sits one hour late on 14 June 2022 and from 16 June 2022 to 2 December 2025.
+      Generation sits one hour late from 1 November 2023 to 2 December 2025. The demand forecast and total
+      interchange are on time throughout. Measured on 29 December 2026 on EIA's six-month files as the warehouse
+      holds them, Pacific day by Pacific day, as the shift of an hour or two at which a day of EIA's column
+      correlates best with CAISO's own figure. Demand against CAISO's own load (held from 17 September 2021): on
+      time on 269 of the 270 days to 13 June 2022, one hour late on 14 June, on time on 15 June, one hour late on
+      1,262 of the 1,265 days from 16 June 2022 to 2 December 2025, on time on 380 of the 382 days from 3 December
+      2025 to 20 December 2026. EIA's demand misses CAISO's load of the hour before by 1.06 percent on average from
+      16 June 2022 to 31 October 2023 and by 0.45 percent from 1 November 2023 to 2 December 2025, and CAISO's
+      load of the same hour by 4.17 and 3.48 percent. Solar against CAISO's own solar: on time on 497 of 497 days
+      from 16 June 2022 to 31 October 2023, one hour late on 733 of 733 days from 1 November 2023 to 1 December
+      2025, on time on 370 of 370 days from 3 December 2025. Total interchange against CAISO's imports: on time on
+      1,344 of 1,344 days from July 2018 to 13 June 2022, on 498 of 499 to 31 October 2023, on 641 of 644 to 2
+      December 2025 and on 362 of 368 since. The demand forecast misses CAISO's own load least at the same hour
+      in each of those four periods (2.73, 3.77, 6.32 and 9.31 percent, against 3.91 to 10.69 an hour either
+      side). Session 82's evidence, on generation: in EIA's CISO workbook every hourly value from the row stamped 2023-11-01T00:00 UTC to the row stamped
       2025-12-02T23:00 UTC belongs to the hour before; before and after, the stamps are right. Set beside CAISO's own
       data, the best match is at a shift of one hour on 182 of 182 days from 2025-06-02 to 2025-12-02 and at no shift
       on 298 of 298 days from 2025-12-03. The two solar profiles correlate at 0.946 as they stand and at 0.9998 with
       EIA's moved one hour earlier.
     tables: >-
-      merchant_revenue_monthly; cost_of_power_monthly; cost_of_power_carbon; shoulder_hours_monthly; eia930_demand_growth; generation_mix_hourly_profile; generation_mix_records; eia930_all_emissions; carbon_intensity_hourly; carbon_intensity_daily; carbon_intensity_monthly; ba_supply_monthly; ai_power_regions; event_window_daily
+      merchant_revenue_monthly; cost_of_power_monthly; cost_of_power_carbon; shoulder_hours_monthly; eia930_demand_growth; generation_mix_hourly_profile; generation_mix_records; eia930_all_emissions; carbon_intensity_hourly; carbon_intensity_daily; carbon_intensity_monthly; ba_supply_monthly; ai_power_regions; event_window_daily; eia930_ba_demand_hourly; eia930_forecast_error_hourly
     erw_does: >-
-      Those hours are moved one hour earlier where they are read (caiso_join.true_hours) in merchant_revenue_monthly,
+      The hours of 1 November 2023 to 2 December 2025 are moved one hour earlier where they are read (caiso_join.true_hours) in merchant_revenue_monthly,
       cost_of_power_monthly, cost_of_power_carbon, shoulder_hours_monthly, eia930_demand_growth and the two energy mix
       tables. The hour 2025-12-02T22:00Z is then empty and is not filled. The correction made California solar revenue
       10.3 percent lower over the 16 months measured (USD 45,617 to 40,916 per MW).
     open: >-
       Why is not known. Not corrected: eia930_all_emissions, the carbon intensity tables, ba_supply_monthly,
-      ai_power_regions and event_window_daily hold the hours as EIA stamped them. From July 2018 to mid June 2022 the
-      same measure sits about half an hour early; that is seen and not corrected.
+      ai_power_regions and event_window_daily hold the hours as EIA stamped them. Not corrected either: the demand
+      of 14 June 2022 to 31 October 2023, in any table (chain 1010; needs rebuild). From July 2018 to mid June 2022
+      session 82 saw the generation about half an hour early; by the day's best match, measured on 29 December
+      2026, EIA's solar sits one hour early on 1,335 of the 1,344 days from July 2018 to 13 June 2022. That is
+      seen and not corrected, and whether it is a fault of the stamps is not settled.
     recorded_in: >-
-      sessions 80 and 82; docs/methods/eia930_caiso_break.md
+      sessions 80 and 82; chain 1010 (session 49101, item LIB-01); docs/methods/eia930_caiso_break.md
 
   - id: eia930_ciso_no_hydro
     title: >-
