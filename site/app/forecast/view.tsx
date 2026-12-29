@@ -47,6 +47,8 @@ import { predictPriceHubs } from "@/lib/predictfiles";
 // chain 1010 (FOR-01, FOR-02): where the operator's forecast is not set beside the ERW's, and why
 import { NOT_COMPARED_WHY, NOT_COMPARED_WORDS, notCompared, type NotCompared } from "@/lib/predict";
 import { predictDir } from "@/lib/predictfiles";
+// chain 1010 (FOR-04): the days of the last 30 on which a forecast was issued, counted from the rows' kind
+import { issuedDays, issuedWords } from "@/lib/predict";
 // chain 1010 (FOR-14): a filed forecast stamped an hour early has no score of its peak's hour
 import { stampedEarly, stampedEarlyWords } from "@/lib/predictlines";
 import { MoreHubsSection } from "./realtime";
@@ -356,9 +358,14 @@ function Verdict({ slots, s, metric }: { slots: Slot[]; s: SeriesKey; metric: Me
     const name = rival === "operator" ? "the operator's own" : rival === "yesterday" ? "simply repeating the day before" : "simply repeating the week before";
     const other = num(rival)!, u = metricUnit(metric, ser.unit);
     const end = words(erw) === words(other) ? "The two did equally well." : erw < other ? "The ERW's was closer." : rival === "operator" ? "The operator's was closer." : "The simple guess was closer.";
+    // chain 1010 (FOR-04): the 30 days are scored on forecasts the backtest made afterwards wherever none was issued on
+    // the day; the sentence says so, and counts the days a forecast was issued on from the rows' kind
+    const made = issuedDays(ser);
+    const lead = made?.backtest ? "In a backtest of the last 30 days" : "Over the last 30 days";
     return [
       <p key={slot.mark} className="mb-2 max-w-3xl text-base" data-fc-verdict={slot.mark} data-fc-rival={rival} data-fc-closer={words(erw) === words(other) ? "neither" : erw < other ? "erw" : rival} {...(aside ? { "data-fc-not-compared": aside } : {})}>
-        Over the last 30 days the ERW&apos;s forecast of {SERIES_WORDS[s].toLowerCase()} for {placeWords(slot.place)} missed by {cell("erw", erw)} {u} on average, and {name} by {cell(rival, other)} {u}. {end}
+        {lead} the ERW&apos;s forecast of {SERIES_WORDS[s].toLowerCase()} for {placeWords(slot.place)} missed by {cell("erw", erw)} {u} on average, and {name} by {cell(rival, other)} {u}. {end}
+        {made ? <> <span data-fc-issued-verdict={made.issued} title="Counted by the page from the file's rows of those days: a row made on the day carries the kind live, a row the walk-forward backtest made afterwards the kind backtest.">{issuedWords(made)}</span></> : null}
         {aside ? <> <span className="cursor-help" title={NOT_COMPARED_WHY[aside]}>{NOT_COMPARED_WORDS[aside]}</span></> : null}
       </p>,
     ];
@@ -463,7 +470,11 @@ function ReportCard({ slots, s, index, scores, metric }: { slots: Slot[]; s: Ser
   const cutWhy = (cut: string): string | undefined => (s === "price" ? scores?.cuts_price?.[cut] ?? (cut === "top10" || cut === "spike" ? undefined : scores?.cuts?.[cut]) : scores?.cuts?.[cut]);
   const other = OTHER_CUTS.flatMap((cut) => keysOf(cut).map((key) => ({ cut: cut as string, key, words: cut === "event" ? eventWords(key) : cutWords(cut) })));
   const otherMethods = methodsIn(OTHER_CUTS);
-  const parts: [string, string][] = [["last_30_days", "The last 30 days"], ["backtest", "The backtest"]];
+  // chain 1010 (FOR-04): the last 30 days are a backtest wherever a day's forecast was not issued on the day; the row
+  // and the heading say so, and a line under the table counts the days a forecast was issued on, place by place
+  const issued = info.map((x) => ({ x, made: x.ser ? issuedDays(x.ser) : null })).filter((y): y is { x: (typeof info)[number]; made: NonNullable<ReturnType<typeof issuedDays>> } => !!y.made);
+  const backtested = issued.some((y) => y.made.backtest);
+  const parts: [string, string][] = [["last_30_days", backtested ? "A backtest of the last 30 days" : "The last 30 days"], ["backtest", "The backtest"]];
   // session 10405 (chain 720, part E): the day's peak (a place file's series.demand.peak; the contract's change of
   // session 10601). One table in the form of the others: the size of each method's miss of the day's highest hour (the
   // score chosen), and how often its highest hour was the day's, exactly and within one. Every method the same weight.
@@ -510,7 +521,7 @@ function ReportCard({ slots, s, index, scores, metric }: { slots: Slot[]; s: Ser
   return (
     <div data-fc-record={slots.map((x) => x.mark).join("")}>
       <div className="mb-5" data-fc-summary="1">
-        <h4 className="mb-1 text-sm font-semibold">The last 30 days and the whole backtest, {mu}</h4>
+        <h4 className="mb-1 text-sm font-semibold">{backtested ? "A backtest of the last 30 days, and the whole backtest" : "The last 30 days and the whole backtest"}, {mu}</h4>
         <ScoreTable k="summary" first="Span" groups={groups(FOUR)} caption={`${names}${METRIC_WORDS[metric].toLowerCase()} of each method's forecast of ${SERIES_WORDS[s].toLowerCase()} over the last 30 days and over the backtest, ${mu}`}
           rows={parts.map(([part, words]) => ({ key: part, name: words, cells: info.map((x) => {
             if (!x.ser) return null;
@@ -524,6 +535,9 @@ function ReportCard({ slots, s, index, scores, metric }: { slots: Slot[]; s: Ser
                   : <Num key={m} check={pfKey(file, ["series", s, "summary", part, metric, m])} raw={v} source={`${methodWords(m)}, ${placeWords(x.slot.place)}, ${words.toLowerCase()} (${span}): ${METRIC_WORDS[metric].toLowerCase()}, ${mu}. site/data/${file}.`}>{scoreWords(v, metric, unit)}</Num>;
               })];
           }) }))} />
+        {issued.map(({ x, made }) => (
+          <p key={x.slot.mark} className="mt-1 max-w-3xl text-sm" data-fc-issued={x.slot.mark} data-fc-issued-days={made.issued}>{slots.length > 1 ? `${placeWords(x.slot.place)}: ` : ""}{issuedWords(made)}{made.backtest ? " On the other days the forecast scored was made afterwards by the backtest, from a model fit only on days before each." : ""}</p>
+        ))}
       </div>
       {peaked ? (
         <div className="mb-5" data-fc-peak="1">

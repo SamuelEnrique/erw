@@ -305,6 +305,23 @@ export function defaultDay(s: PlaceSeries): string | null {
   return days.length ? days[0] : null;
 }
 
+/** Chain 1010 (FOR-04): of the days the last 30 days' scores cover, on how many the ERW issued its forecast on the day
+ *  (the rows' kind "live"); the rest were made afterwards by the walk-forward backtest (kind "backtest"). `days` is
+ *  the span's own count, first day to last; `backtest` says whether any row of the span was made by the backtest. Null
+ *  when the file names no span, or no row of the span carries a kind (a file from before the ledgers). */
+export function issuedDays(s: PlaceSeries): { issued: number; days: number; backtest: boolean } | null {
+  const first = s.summary?.last_30_days?.first_day, last = s.summary?.last_30_days?.last_day;
+  if (!first || !last) return null;
+  const a = Date.parse(`${first}T00:00:00Z`), b = Date.parse(`${last}T00:00:00Z`);
+  if (!Number.isFinite(a) || !Number.isFinite(b) || b < a) return null;
+  const rows = historyOf(s).filter((h) => h.day !== null && h.day >= first && h.day <= last && h.erw !== null && h.kind !== null);
+  if (!rows.length) return null;
+  return { issued: new Set(rows.filter((h) => h.kind === "live").map((h) => h.day)).size, days: Math.round((b - a) / 86_400_000) + 1, backtest: rows.some((h) => h.kind === "backtest") };
+}
+/** The sentence that says it: "ERW issued a forecast on 10 of those 30 days." */
+export const issuedWords = (x: { issued: number; days: number }): string =>
+  `ERW issued a forecast on ${x.issued === x.days ? "each" : x.issued.toLocaleString("en-US")} of those ${x.days.toLocaleString("en-US")} days.`;
+
 export type Extreme = { v: number; hour: Hour };
 /** The highest (or lowest) held value of one column over some hours, and its hour; the first such hour on a tie. */
 export function extreme(hours: Hour[], key: "erw" | "operator" | "actual", lowest = false): Extreme | null {
