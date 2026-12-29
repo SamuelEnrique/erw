@@ -1081,8 +1081,6 @@ your-own-balancing-authority,b6,caiso,,127.2,site/data/regions/authority/ciso.js
 your-own-balancing-authority,b7,peak,,35086.0,site/data/regions/authority/tva.json,size/peak_mw
 your-own-balancing-authority,b7,growth_tva,,7.15,site/data/regions/authority/tva.json,size/growth_since_2019_pct
 your-own-balancing-authority,b7,growth_ercot,,27.22,site/data/regions/authority/erco.json,size/growth_since_2019_pct
-your-own-balancing-authority,b7,ll_tva,,0,site/data/regions/authority/tva.json,large_loads/count
-your-own-balancing-authority,b7,ll_ercot,,67,site/data/regions/authority/erco.json,large_loads/count
 a-forecasts-report-card,fx,erw,,5.49,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=all+key=/mape
 a-forecasts-report-card,fx,operator,,2.376,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=operator+cut=all+key=/mape
 a-forecasts-report-card,f1,erw,,2868.08,site/data/predict/scores.json,rows/@place=region-tex+series=demand+method=erw+cut=last_2_years+key=/mae

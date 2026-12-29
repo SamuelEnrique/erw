@@ -288,7 +288,7 @@ def authority(sh):
     sh.calc(S, "b6", "ratio", "ratio", "ercot", "caiso")
     sh.read(S, "b7", "peak", A, "size/peak_mw", a["size"]["peak_mw"]); sh.read(S, "b7", "growth_tva", A, "size/growth_since_2019_pct", a["size"]["growth_since_2019_pct"])
     sh.read(S, "b7", "growth_ercot", E, "size/growth_since_2019_pct", e["size"]["growth_since_2019_pct"]); sh.calc(S, "b7", "diff", "diff", "growth_ercot", "growth_tva")
-    sh.read(S, "b7", "ll_tva", A, "large_loads/count", a["large_loads"]["count"]); sh.read(S, "b7", "ll_ercot", E, "large_loads/count", e["large_loads"]["count"])
+    # chain 1010 (TEA-19): the two counts of public large-load rows are no longer asked, so they are no longer read
 
 
 def card(sh):
