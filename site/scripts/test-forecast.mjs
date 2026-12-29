@@ -138,7 +138,7 @@ add("region-tex", "price", "spike", "", 87, { erw: [310.4, 61.2], yesterday: [40
 rows.push(["region-mida", "price", "erw", "all", "", null, null, null, "license needed"]);
 const scores = { ...head, method_notes: NOTES, span: { demand: { first_day: "2025-11-26", last_day: "2026-11-25" }, price: { first_day: "2025-11-26", last_day: "2026-11-25" } },
   methods: [{ id: "erw", what: "the method chosen for the place by the rule of the method note" }, { id: "operator", what: "the operator's own day-ahead forecast, as EIA-930 prints it" },
-    { id: "yesterday", what: "the same hour of the day before" }, { id: "week_ago", what: "the same hour seven days before" }, { id: "regression", what: "the regression of the method note" }, { id: "flexible", what: "the flexible model of the method note" }],
+    { id: "yesterday", what: "the same hour of the latest whole day held" }, { id: "week_ago", what: "the same hour seven days before" }, { id: "regression", what: "the regression of the method note" }, { id: "flexible", what: "the flexible model of the method note" }],
   metrics: { mae: "mean absolute error, in the series' unit", mape: "mean absolute percent error, in percent" }, mape_rule: "A percent error is not written for an hour whose price is within 1 USD/MWh of zero.",
   cuts: { all: "every hour scored", month: "key YYYY-MM", hour: "key 0 to 23, the place's clock", top10: "the place's ten highest-demand days of the backtest", event: "key: the event id of /events", spike: "price only: the hours above the grid's 99th percentile" },
   rows_columns: ["place", "series", "method", "cut", "key", "hours", "mae", "mape", "held"], rows };
@@ -195,7 +195,9 @@ try {
   check(html.includes('data-check="pf|predict/scores.json|rows/0/7" data-raw="1.81"'), "a score carries its key into the score file");
   check(html.includes('data-check="pf|predict/region-tex.json|series/demand/summary/backtest/mape/erw" data-raw="1.81"'), "the backtest's figure carries its key into the place's file");
   check(month.includes(">Regression<") && !month.includes(">Flexible<"), "a method the score file scores for the series has its column; one it does not score for it has none");
-  check(/title="Same hour yesterday: the same hour of the day before"[^>]*>Yesterday</.test(month), "a column's short name carries its full name and the file's words on hover");
+  // chain 1010 (FOR-08): demand's plain rule repeats the latest whole day held, two days before the day forecast, and is
+  // named so (it read "Same hour yesterday" and "Yesterday"); the day-ahead price keeps "Yesterday" (below, `pm`)
+  check(/title="Same hour two days before: the same hour of the latest whole day held"[^>]*>Two days before</.test(month) && !month.includes(">Yesterday<"), "a column's short name carries its full name and the file's words on hover");
   check(!html.includes("data-fc-group="), "one place: no row of place names over the columns");
   // every place at once, in the index's own order, the held one as any other row
   const all = html.slice(html.indexOf("data-fc-all="));
@@ -266,7 +268,7 @@ try {
   // its reason) over every hour scored and none by month
   const pm = two.slice(two.indexOf('data-fc-cut="month"'), two.indexOf('data-fc-cut="other"'));
   const po = two.slice(two.indexOf('data-fc-cut="other"'), two.indexOf("data-fc-all="));
-  check(!pm.includes(">Operator<") && pm.includes(">Yesterday<") && po.includes(">Operator<"), "price: the operator is no column by month, where the file has no row of it, and is one over every hour, where it has");
+  check(!pm.includes(">Operator<") && pm.includes(">Yesterday<") && !pm.includes(">Two days before<") && po.includes(">Operator<"), "price: the operator is no column by month, where the file has no row of it, and is one over every hour, where it has");
   const noTomorrow = draw(FIX, { a: "ba-erco" });
   check(noTomorrow.includes('data-fc-tomorrow="a" data-fc-shown="0"') && text(noTomorrow).includes("ERW forecast of demand, Electric Reliability Council of Texas, Inc. (ERCO), Friday 27 Nov 2026: no data") && noTomorrow.includes("the place&#x27;s demand for the last whole day is not in the warehouse yet"), "a target day with no forecast is a blank that says why");
   check(noTomorrow.includes('data-fc-day-of="2026-11-25"') && noTomorrow.includes('data-fc-cut="month"'), "a place with no forecast for tomorrow still has its past days and its record");

@@ -87,13 +87,15 @@ function ledgerNewest(series: SeriesKey, place: string): string | null {
 }
 const NotHeld = ({ words = "not held", why }: { words?: string; why: string }) => <span className="cursor-help text-muted" title={why} data-not-held="1">{words}</span>;
 /** A method's name at the head of a column: short, with what the score file says of it on hover. */
-const MethodHead = ({ m, scores }: { m: string; scores: ScoresFile | null }) => <span title={`${methodWords(m)}${methodWhat(scores, m) ? `: ${methodWhat(scores, m)}` : ""}`} className="cursor-help">{methodShort(m)}</span>;
+// chain 1010 (FOR-08): `s` is the series of the table; the day-ahead price's plain rule keeps the name "Yesterday", every
+// other line's is "Two days before" (lib/predict.ts methodWords)
+const MethodHead = ({ m, scores, s }: { m: string; scores: ScoresFile | null; s?: SeriesKey }) => <span title={`${methodWords(m, s)}${methodWhat(scores, m) ? `: ${methodWhat(scores, m)}` : ""}`} className="cursor-help">{methodShort(m, s)}</span>;
 
 /** Where the model's line and the operator's come from, for a chart's hover. */
 function sourceWords(slot: Slot, ser: PlaceSeries, s: SeriesKey, scores: ScoresFile | null): string {
   const made = ser.made_utc ? `made ${localWords(ser.made_utc, slot.place.time)} (${utcWords(ser.made_utc)})` : "the hour it was made is not in the file";
   const op = s === "price" ? "No operator publishes a price forecast." : `${OPERATOR}: ${methodWhat(scores, "operator") || "the operator's own day-ahead forecast, as the warehouse holds it"}.`;
-  return `${LABEL}: a model's output (tier derived), not a published figure; ${made}; method: ${methodWords(ser.method ?? "not said")}${methodDayWords(ser)}. ${op} Built from the ERW's tables ${(slot.file?.tables ?? []).join(", ") || "(none named)"}; method note ${ser.method_note}.`;
+  return `${LABEL}: a model's output (tier derived), not a published figure; ${made}; method: ${methodWords(ser.method ?? "not said", s)}${methodDayWords(ser)}. ${op} Built from the ERW's tables ${(slot.file?.tables ?? []).join(", ") || "(none named)"}; method note ${ser.method_note}.`;
 }
 
 /** The place's heading: its name, and on hover the hour the forecast was made and the method the place uses. */
@@ -313,10 +315,10 @@ function PastDay({ slot, s, index, scores, asked }: { slot: Slot; s: SeriesKey; 
           label={`${LABEL} of ${SERIES_WORDS[s].toLowerCase()} for ${placeWords(slot.place)} on ${dayWords(day)}, beside what happened, by the hour of the place's clock (${tz})`} />
       </ChartFrame>
       <ToolTable minWidth={360} caption={`${placeWords(slot.place)}, ${dayWords(day)}: each method's mean absolute error over the day, ${unit}`}
-        head={[<span key="d" className="cursor-help" title={sc ? `The mean of each hour's absolute miss, over the ${sc.hours} hours of the day where what happened and every method drawn here are held (the same hours for all, as the report card is made). Computed by the page from the file's rows of ${day}.` : "No hour of the day holds what happened and a forecast."}>Error on the day, {unit}</span>, ...FOUR.map((m) => <MethodHead key={m} m={m} scores={scores} />)]}
+        head={[<span key="d" className="cursor-help" title={sc ? `The mean of each hour's absolute miss, over the ${sc.hours} hours of the day where what happened and every method drawn here are held (the same hours for all, as the report card is made). Computed by the page from the file's rows of ${day}.` : "No hour of the day holds what happened and a forecast."}>Error on the day, {unit}</span>, ...FOUR.map((m) => <MethodHead key={m} m={m} scores={scores} s={s} />)]}
         rows={[{ key: "mae", cells: [day,
           ...FOUR.map((m) => (sc && sc.mae[m] !== undefined
-            ? <span key={m} data-n={`fc|${k}|day|${m}`} data-fc-day-hours={sc.hours} title={`${methodWords(m)}: the mean absolute error over ${sc.hours} hours of ${day}.`}>{valueWords(sc.mae[m], unit)}</span>
+            ? <span key={m} data-n={`fc|${k}|day|${m}`} data-fc-day-hours={sc.hours} title={`${methodWords(m, s)}: the mean absolute error over ${sc.hours} hours of ${day}.`}>{valueWords(sc.mae[m], unit)}</span>
             : <NotHeld key={m} words={m === "operator" ? shortHeld(ser.operator_held) : "not held"} why={m === "operator" && ser.operator_held ? `${OPERATOR}: ${ser.operator_held}.` : "No forecast of this method is held for the day, or what happened is not held."} />))] }]} />
     </div>
   );
@@ -354,8 +356,10 @@ function Verdict({ slots, s, metric }: { slots: Slot[]; s: SeriesKey; metric: Me
     const erw = num("erw");
     if (erw === null || !rival) return [];
     const words = (v: number) => scoreWords(v, metric, ser.unit);
-    const cell = (m: string, v: number) => <Num check={pfKey(fileOf(slot), ["series", s, "summary", "last_30_days", metric, m])} raw={v} source={`${methodWords(m)}, ${placeWords(slot.place)}: ${METRIC_WORDS[metric].toLowerCase()} over the last 30 days. site/data/${fileOf(slot)}.`}>{words(v)}</Num>;
-    const name = rival === "operator" ? "the operator's own" : rival === "yesterday" ? "simply repeating the day before" : "simply repeating the week before";
+    const cell = (m: string, v: number) => <Num check={pfKey(fileOf(slot), ["series", s, "summary", "last_30_days", metric, m])} raw={v} source={`${methodWords(m, s)}, ${placeWords(slot.place)}: ${METRIC_WORDS[metric].toLowerCase()} over the last 30 days. site/data/${fileOf(slot)}.`}>{words(v)}</Num>;
+    // chain 1010 (FOR-08): the plain rule repeats the latest whole day held, which is two days before the day forecast
+    // for demand and the day before for the day-ahead price
+    const name = rival === "operator" ? "the operator's own" : rival === "yesterday" ? (s === "price" ? "simply repeating the day before" : "simply repeating the hour two days before") : "simply repeating the week before";
     const other = num(rival)!, u = metricUnit(metric, ser.unit);
     const end = words(erw) === words(other) ? "The two did equally well." : erw < other ? "The ERW's was closer." : rival === "operator" ? "The operator's was closer." : "The simple guess was closer.";
     // chain 1010 (FOR-04): the 30 days are scored on forecasts the backtest made afterwards wherever none was issued on
@@ -437,7 +441,7 @@ function ReportCard({ slots, s, index, scores, metric }: { slots: Slot[]; s: Ser
   const methods = methodsOf(scores, s);
   const mcol = scores ? scores.rows_columns.indexOf(metric) : -1;
   const names = slots.length > 1 ? "" : `${placeWords(slots[0].place)}: `;
-  const groups = (ms: readonly string[]): Group[] => info.map((x) => ({ key: x.slot.mark, name: placeWords(x.slot.place), held: x.held, heads: ["Hours", ...ms.map((m) => <MethodHead key={m} m={m} scores={scores} />)] }));
+  const groups = (ms: readonly string[]): Group[] => info.map((x) => ({ key: x.slot.mark, name: placeWords(x.slot.place), held: x.held, heads: ["Hours", ...ms.map((m) => <MethodHead key={m} m={m} scores={scores} s={s} />)] }));
   const hoursCell = (n: number | null) => (n !== null ? n.toLocaleString("en-US") : <NotHeld why="No count of hours is in the file for this row." />);
   // a table's columns are the methods the score file holds a row of in that table's cuts, for a place chosen: a method
   // with no row there (the operator in a price's months and hours: no operator publishes a price forecast, which the
@@ -446,7 +450,7 @@ function ReportCard({ slots, s, index, scores, metric }: { slots: Slot[]; s: Ser
   const cutCells = (x: (typeof info)[number], cut: string, key: string, words: string, ms: readonly string[]): ReactNode[] | null => {
     const g = x.cuts.get(cut);
     if (!x.ser || !g || !g.keys.includes(key)) return null;
-    return [hoursCell(rowHours(g.cells, key, ms)), ...ms.map((m) => <ScoreCell key={m} c={g.cells.get(`${key}|${m}`)} metric={metric} unit={unit} mcol={mcol} what={`${methodWords(m)}, ${placeWords(x.slot.place)}, ${words}`} />)];
+    return [hoursCell(rowHours(g.cells, key, ms)), ...ms.map((m) => <ScoreCell key={m} c={g.cells.get(`${key}|${m}`)} metric={metric} unit={unit} mcol={mcol} what={`${methodWords(m, s)}, ${placeWords(x.slot.place)}, ${words}`} />)];
   };
   const keysOf = (cut: string) => orderedKeys(cut, [...new Set(info.flatMap((x) => x.cuts.get(cut)?.keys ?? []))]);
   const table = (cut: string, first: string, name: (key: string) => ReactNode, title: string, words: (key: string) => string, each: string) => {
@@ -532,7 +536,7 @@ function ReportCard({ slots, s, index, scores, metric }: { slots: Slot[]; s: Ser
                 const v = p?.[metric]?.[m];
                 return v === null || v === undefined
                   ? <NotHeld key={m} words={m === "operator" ? shortHeld(x.ser!.operator_held) : "not held"} why={m === "operator" && x.ser!.operator_held ? `${OPERATOR}: ${x.ser!.operator_held}.` : "No score is in the file for this method and span."} />
-                  : <Num key={m} check={pfKey(file, ["series", s, "summary", part, metric, m])} raw={v} source={`${methodWords(m)}, ${placeWords(x.slot.place)}, ${words.toLowerCase()} (${span}): ${METRIC_WORDS[metric].toLowerCase()}, ${mu}. site/data/${file}.`}>{scoreWords(v, metric, unit)}</Num>;
+                  : <Num key={m} check={pfKey(file, ["series", s, "summary", part, metric, m])} raw={v} source={`${methodWords(m, s)}, ${placeWords(x.slot.place)}, ${words.toLowerCase()} (${span}): ${METRIC_WORDS[metric].toLowerCase()}, ${mu}. site/data/${file}.`}>{scoreWords(v, metric, unit)}</Num>;
               })];
           }) }))} />
         {issued.map(({ x, made }) => (
@@ -615,7 +619,7 @@ function AllPlaces({ index, scores, s, metric, chosen }: { index: PredictIndex; 
   return (
     <div data-fc-all={index.places.length}>
       <ToolTable minWidth={560} caption={`Every place: ${METRIC_WORDS[metric].toLowerCase()} of each method's forecast of ${SERIES_WORDS[s].toLowerCase()} over every hour scored, ${mu}`}
-        head={[`Place (${mu})`, "Hours", ...methods.map((m) => <MethodHead key={m} m={m} scores={scores} />)]}
+        head={[`Place (${mu})`, "Hours", ...methods.map((m) => <MethodHead key={m} m={m} scores={scores} s={s} />)]}
         rows={index.places.map((p) => {
           const ix = p.series?.[s];
           const name = <SiteLink key="n" href={hrefOf({ a: p.place, b: null, s, day: null, m: null })} className="inline-block py-1 -my-1">{placeWords(p)}</SiteLink>;
@@ -625,7 +629,7 @@ function AllPlaces({ index, scores, s, metric, chosen }: { index: PredictIndex; 
           return { key: p.place, highlight: chosen.includes(p.place), cells: [name, hrs !== null ? hrs.toLocaleString("en-US") : <NotHeld key="h" why="No score over every hour is in the file for this place." />,
             ...methods.map((m) => (m === "operator" && aside?.has(p.place)
               ? <NotComparable key={m} place={p.place} why={aside.get(p.place)!} />
-              : <ScoreCell key={m} c={g?.cells.get(`|${m}`)} metric={metric} unit={unit} mcol={mcol} what={`${methodWords(m)}, ${placeWords(p)}, every hour scored`} />))] };
+              : <ScoreCell key={m} c={g?.cells.get(`|${m}`)} metric={metric} unit={unit} mcol={mcol} what={`${methodWords(m, s)}, ${placeWords(p)}, every hour scored`} />))] };
         })} />
     </div>
   );
