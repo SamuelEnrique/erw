@@ -1,7 +1,7 @@
 # Chain 1010: the January 4 method fixes (progress)
 
 <!-- stop start -->
-**If this window stops here:** (written 29 December 2026, 08:50 UTC, after group M) The list is readable now: Samuel sent it again and put it on this machine as a file, and session 49101 read it whole from disk and carries on with it in its order on this branch. Group M (the connector and Ask) is done, all six items. Three lanes are in their first groups in the one worktree: forecast (group A, then B), the batteries left half made by session 49100 and then congestion, the board and the generators (C, D), and local impact (F, then H and I). Nothing is landed. Drive C is under 14 GB, so only W items and the W part of "W, then B" items are worked; every B part reads "needs rebuild". Counted from the lanes' results when this line was written: 15 of the list's 224 ids are committed (FOR-01, FOR-02, FOR-14, BAT-03, BAT-04, IMP-04, IMP-08, IMP-14, IMP-06, AIE-01, AIE-08, AIE-07, AIE-09, AIE-02, AIE-13), and 1 lines read "needs rebuild". To go on: read the list from `C:/Users/Shared/Desktop/chain_1010_desktop.txt`, read the table of items below for what is done, and take the first item not done in each group, on this branch.
+**If this window stops here:** (written 29 December 2026, 08:50 UTC, after group M) The list is readable now: Samuel sent it again and put it on this machine as a file, and session 49101 read it whole from disk and carries on with it in its order on this branch. Group M (the connector and Ask) is done, all six items. Three lanes are in their first groups in the one worktree: forecast (group A, then B), the batteries left half made by session 49100 and then congestion, the board and the generators (C, D), and local impact (F, then H and I). Nothing is landed. Drive C is under 14 GB, so only W items and the W part of "W, then B" items are worked; every B part reads "needs rebuild". Counted from the lanes' results when this line was written: 47 of the list's 224 ids are committed (FOR-01, FOR-02, FOR-14, FOR-06, FOR-04, FOR-05, FOR-07, FOR-08, FOR-12, FOR-16, PRI-01, PRI-02, TAX-04, PRI-03, PRI-14, BAT-01, BAT-03, BAT-04, IMP-04, IMP-08, IMP-14, IMP-06, IMP-07, IMP-09, IMP-11, AST-01, AST-07, AST-04, AST-06, SIT-02, SIT-05, SIT-06, AIE-14, TEA-05, TEA-25, TEA-23, LIB-07, LIB-06, LIB-05, LIB-08, LIB-13, AIE-01, AIE-08, AIE-07, AIE-09, AIE-02, AIE-13), and 10 lines read "needs rebuild". To go on: read the list from `C:/Users/Shared/Desktop/chain_1010_desktop.txt`, read the table of items below for what is done, and take the first item not done in each group, on this branch.
 <!-- stop end -->
 
 Energy Research Warehouse (ERW). Machine: lab-desktop, window 1. Session 49100 (checked free on 29 December 2026: no file and no mention of sessions 49001 to 49999 on main or on any remote branch). Branch `wip/c1010-methods`, cut from origin/main at `f6e758a518`. The window ends at 02:00 UTC on 30 December 2026 or when the list is done. Nothing is landed, loaded, released or deployed by this chain, and no model is called.
@@ -11,7 +11,7 @@ Energy Research Warehouse (ERW). Machine: lab-desktop, window 1. Session 49100 (
 <!-- owner start -->
 | id | commit | what Samuel is asked to rule on |
 |---|---|---|
-| | | none made yet |
+| LIB-08 | cd6a0df22d | Not made: taking the seven tables that are not public out of the files git tracks, because the night's rule "Delete no file that git tracks" wins over the list. Made, deleting nothing: the README's line no longer says "never", and a guard test. To rule: make the step or leave the files tracked. To make it, in one commit on this branch: `git rm --cached` the seven files of `warehouse/output` (news_stories, news_index, datacenter_projects, datacenter_projects_evidence, datacenter_facilities, datacenter_operator_sites, datacenter_queue_positions); add them to `.gitignore` 12-28; restore them in `warehouse/run_daily.sh` as lines 313-320 do for the deals; take them out of the commit step of `.github/workflows/daily-prices.yml` 334-345; mend the digests' links, the two copies in `warehouse/datacenters/history/`, the five files in `site/public/attention/stories/` and PUBLIC in `warehouse/held_public.py`; then the list's test: every table git tracks in `warehouse/output` has the verdict public. Before the main checkout pulls that commit, copy the seven files aside: the pull deletes them there, as it did for the deals' tables on 30 November 2026. History is not rewritten, so older commits still hold the rows |
 <!-- owner end -->
 
 Decisions session 49101 made without a person (29 December, 08:26 to 08:32 UTC), each the safe answer:
@@ -67,14 +67,14 @@ The table is written by `runs/c1010/compile.py` from the lanes' results, in the 
 |---|---|---|---|---:|---:|---|
 | FOR-01, FOR-02 | W | 3257b55fb3 | tests/test_c1010_for01.py | 1 | 0 | /forecast names the operator as the rival only where its filed forecast and the demand measure the same thing; elsewhere the rival is the better simple guess, the paragraph says why, and the tables of every place print "not comparable". |
 | FOR-14 | W, then B | 308f1485ae | tests/test_c1010_for14.py | 1 | 0 | For ba-pjm and region-mida the operator's rows of the peak's hour read "not scored", with "PJM's forecast is stamped an hour early in EIA's file, so its peak hour is not scored here." under the table; needs rebuild for the B part (run.py demand_place moves the hours). |
-| FOR-06 | W, then B | | | | | not started |
-| FOR-04 | W | | | | | not started |
-| FOR-05 | W | | | | | not started |
-| FOR-07 | W | | | | | not started |
-| FOR-08 | W | | | | | not started |
+| FOR-06 | W, then B | 82bfe3a323 | tests/test_c1010_for06.py | 1 | 0 | /demand's country view prints "Not compared." with EIA's reason for the eight authorities in place of their charts and scores, and the charging sentence stands above California's table and under California's demand chart on /conditions; needs rebuild for the B part (siting_regions.py holds operator_mape_pct for the eight and CISO). |
+| FOR-04 | W | 2bc2d9cf86 | tests/test_c1010_for04.py | 1 | 0 | /forecast's sentence begins "In a backtest of the last 30 days" wherever a row of those days was made by the backtest and says "ERW issued a forecast on N of those 30 days.", N counted from the rows' kind; the report card's table is headed and labelled the same way and counts the days for each place. |
+| FOR-05 | W | ddefe492ce | tests/test_c1010_for05.py | 1 | 0 | /forecast draws the file's rows "the same hours, curtailed output added back" for CAISO's wind and solar (solar 6.62 for CAISO, 16.54 for the ERW) with the sentence and "Held to 3 December 2026." read from the file; the same sentence and the two figures stand under CAISO's table in /demand's country view. |
+| FOR-07 | W | 03385b7b90 | tests/test_c1010_for07.py | 1 | 0 | /forecast says of a flagged month "In those months the two do not measure the same demand, or demand was cut." and, for Texas, "In February 2021 ERCOT cut up to 20,000 MW of load." with ERCOT's deck linked. |
+| FOR-08 | W | f513cea040 | tests/test_c1010_for08.py | 1 | 0 | /forecast names the plain rule "Two days before" ("Same hour two days before", "simply repeating the hour two days before") for demand, wind, solar, net demand and the real-time price; the day-ahead price keeps "Yesterday"; no figure for a real yesterday is printed. |
 | FOR-09 | B | | | | | not started |
-| FOR-12 | W | | | | | not started |
-| FOR-16 | W | | | | | not started |
+| FOR-12 | W | 0976e665a9 | tests/test_c1010_for12.py | 1 | 0 | Where a hub's own price method is the day before's price, /forecast says "At this hub no ERW method has beaten the day before's price over two years, so the line drawn is the day before's price." and names the line so; California's SP15 and NP15 and SPP's North hub keep their forecast. |
+| FOR-16 | W | a4621dc1b7 | tests/test_c1010_for16.py | 1 | 0 | Under 600 scored hours the sentence above the charts reads "over the N hours scored from <first> to <last>" from the file's own count and days; the Carolinas read 120 hours from 27 November 2026 to 1 December 2026. |
 | FOR-17 | B, or W in the page | | | | | not started |
 | FOR-18 | W | | | | | not started |
 | FOR-21 | W | | | | | not started |
@@ -89,12 +89,12 @@ The table is written by `runs/c1010/compile.py` from the lanes' results, in the 
 | ECO-03 | W | | | | | not started |
 | ECO-06 | W | | | | | not started |
 | ECO-09 | W | | | | | not started |
-| PRI-01 | W | | | | | not started |
-| PRI-02 | W, then B | | | | | not started |
-| TAX-04 | W and B | | | | | not started |
-| PRI-03 | W | | | | | not started |
-| PRI-14 | W | | | | | not started |
-| GEN-05 | W | | | | | not started |
+| PRI-01 | W | 38aa2c0044 | tests/test_c1010_pri01.py | 1 | 0 | /congestion opens "the limit with the highest average shadow price was the line from RUSSETT to SBROWN: 38.45 USD per MWh over every hour of the period, 123.79 over the 2,676 hours it bound"; the summed column is headed "Summed, USD per MW"; "costliest" and "summed to" are gone. needs rebuild (the file's cost_rule words on hover) |
+| PRI-02 (words part) | W, then B | 439ff172ad | tests/test_c1010_pri02.py | 1 | 0 | The builder labels the three CAISO rows "spark spread before the carbon allowance, indicative" and their hover says the allowance is "about 12 USD per MWh at this heat rate (32.88 USD per tonne at the California Air Resources Board's current auction of November 2026, x 0.05306 tonnes of CO2 per MMBtu x 7 MMBtu/MWh)"; the same words in the page's decision and the method note. needs rebuild (the label and hover are in the board file); the second row is the builder part, not made |
+| TAX-04 (words part) | W and B | 73306058b6 | tests/test_c1010_tax04.py | 1 | 0 | The builder labels the two rows "Japan's average LNG import price less Henry Hub" and "Japan's average LNG import price less Europe (TTF)", each with "a customs average, mostly oil-linked contracts, not the JKM spot price"; the JKM placeholder's note and the method note say the same. needs rebuild (the labels are in the board file) |
+| PRI-03 | W | 81f22d6d7a | tests/test_c1010_pri03.py (runs site/scripts/test-c1010-pri03.mjs) | 1 | 0 | The trend of hours below zero draws one line for each stretch of years counted on one market, labelled "day-ahead" or "real time", with a sentence under the chart naming the years of each; the ranking has a Market column |
+| PRI-14 | W | 648729ab97 | tests/test_c1010_pri14.py | 1 | 0 | The method note and the cross-check give the monitor's top ten by shadow price in its order (third TMP336_31246) and "63.24, 55 and 38 USD per MWh for OSAWEBCLESOO, TMP128_29363 and TMP311_30771, against 63.25, 55.40 and 38.25 here" |
+| GEN-05 | W | no commit | none | none | none | NOT DONE: Lazard's PDF could not be read, so none of its numbers is typed (not reproduced). The page is as it was |
 | GEN-01 | B; reuse C1003-19 | | | | | not started |
 | GEN-13 | W, with GEN-01 | | | | | not started |
 | GEN-04 | W | | | | | not started |
@@ -103,9 +103,9 @@ The table is written by `runs/c1010/compile.py` from the lanes' results, in the 
 | GEN-12 | W | | | | | not started |
 | GEN-14 | W | | | | | not started |
 | BAT-07 | W, after GEN-05 | | | | | not started |
-| BAT-01 | W | | | | | not started |
+| BAT-01 | W | 1bc823fdbe | tests/test_c1010_bat01.py (runs site/scripts/test-c1010-bat01.mjs) | 1 | 0 | The lead, the bad month's note, the largest month's sentence and the line of the years say "would have earned", and under the headline for ERCOT: "Real batteries earned far less. From February to July 2026 this battery would have earned USD 31.19 per kW; Texas's whole fleet, which holds 1.83 hours on average, earned 7.17." |
 | BAT-03 | W; reuse C1003-25 | 745925a046 | tests/test_c1010_bat03.py (runs site/scripts/test-c1010-bat03.mjs) | 1 | 0 | The line of the highest and lowest whole year gives each year's USD per kW with no NPV, and 2021 at an ERCOT price point reads "2021, the year of Winter Storm Uri,". |
-| BAT-04 | W; reuse C1003-24 | f3379f6391 | tests/test_c1010_bat04.py | 1 | 0 | The storm week's reserve prices cleared far above the cap of the day, and both caps are named (made from row C1003-24 before the list was readable; lane gen sets it beside the list's own words) |
+| BAT-04 (second commit; the first is f3379f6391) | W; reuse C1003-24 | f5abe3d3d7 | tests/test_c1010_bat04b.py | 1 | 0 | Beside the stress test's repeats: "With every hour's price for energy and for each reserve held to that cap of USD 5,000, the model gives this battery USD 1,274 per kW for the 18 days of the storm (7 to 24 February 2021) at its own settings, not 3,106. That is a flat cap and nothing more, and the repeats on this page are not held to it." 936 and the 2,000 rule: not reproduced, not on the page |
 | BAT-14 | W | | | | | not started |
 | TAX-01 | W | | | | | not started |
 | TAX-06 | W, OWNER: it reverses his landing of 29 November | | | | | not started |
@@ -120,9 +120,9 @@ The table is written by `runs/c1010/compile.py` from the lanes' results, in the 
 | IMP-04 | W | 4945c1f429 | tests/test_c1010_imp04.py | 1 | 0 | On /impact a datacenter's "Taxes, present value" cell now reads "before any exemption", with the reason on hover, whenever its sales cell does (Texas, the default, and every state whose relief is held as words only). Also: not done: not reproduced. Texas's rule is not typed into site/data/forecast/datacenter_rules.json. The item asks for it cited to the statute; on 29 December 2026 statutes.capitol.texas.gov answered its robots address and chapter 151's address with one script page (250,874 bytes each, kept in runs/c1010/raw/sit/), the legislature's other host disallows its bill texts, and the item rules out the Comptroller's site. No further request was made. The list's rule as a test fixture gives the list's figure through the page's model (375,131,671.96 against 1,577,476,774.40 today), so the model needs no change: a person who reads the statute enters the rule. Note for Samuel: the list names section 151.359; docs/methods/forecast.md:153 gives USD 500 million, 40 jobs and 20 years to section 151.3595, and USD 200 million, 20 jobs and 10 or 15 years to 151.359. |
 | IMP-08, IMP-14 | W | 409fc2f32f | tests/test_c1010_imp08.py | 1 | 0 | /impact's list of planned projects leaves out offshore wind plants and gas plants with no combined cycle generator, says beside the list how many it left out in the state and in all states, labels the gas choice "Natural gas, combined cycle", and writes no "County" where EIA gives none. |
 | IMP-06 | W | a9a981ac6e | tests/test_c1010_imp06.py | 1 | 0 | /impact's datacenter has a field "Share of the equipment bought again" (default 100, the whole, said to be an upper reading); each refresh buys that share, and the property tax schedule, the check key, the downloads and replication/impact/datacenter follow it. Also: not done: not reproduced. The list's default of 68.8 percent has no source in the repository or in the documents chain 740 kept (JLARC's report was searched), so it is not typed and today's figures stand. For Samuel: name the document and the default is one value and one citation in site/data/forecast/datacenter_rules.json (refresh.share_pct, share_cite). |
-| IMP-07 | W | | | | | not started |
-| IMP-09 | W | | | | | not started |
-| IMP-11 | W | | | | | not started |
+| IMP-07 | W | 40b5f98b09 | tests/test_c1010_imp07.py | 1 | 0 | /impact's solar plant starts its operating spending at 42 percent of JEDI's (EIA's case 16 running cost without the land lease over JEDI's USD 19.93 a kW DC of 2010, computed by the page as 0.4209); 150 MW in Texas has 24.8 operating jobs a year. needs rebuild: the table forecast_tool_parameters does not hold the new file site/data/forecast/solar_om.json until its builder runs. |
+| IMP-09 | W | 2b54f6e53e | tests/test_c1010_imp09.py | 1 | 0 | /impact's income tax row says the tax on the whole of the earnings (wages, salaries and benefits) is an upper reading; the model, the downloads and the replication can tax the wages' share once one is typed in site/data/forecast/earnings_wages.json. With 0.70 the list's test holds: 300 MW of solar in Virginia at JEDI's own operating spending, USD 14.53 million. Also: not done: not reproduced. BLS's share of wages in compensation is in no document the ERW holds and could not be read (www.bls.gov answers an automated reader with HTTP 403; the robots file of api.bls.gov disallows every path; two requests, both kept in runs/c1010/raw/sit). For Samuel: a person types the share, its source and its address in site/data/forecast/earnings_wages.json; the pins then move (at 0.70 and the default operating spending, Virginia's 300 MW pays 9.00 million, not the list's 14.53, which is at JEDI's own operating spending). |
+| IMP-11 | W | f459202f38 | tests/test_c1010_imp11.py | 1 | 0 | /impact's construction rows are labeled "Construction job-years" and "Construction job-years on site", and under a build longer than a year the cell adds "about N a year for M years" (a gas plant in Texas: about 1,001 a year for 2 years). |
 | BIL-01 | B once, after EIA's release of 29 December | | | | | not started |
 | BIL-10 | B once, after EIA's release of 29 December | | | | | not started |
 | BIL-12 | W | | | | | not started |
@@ -130,16 +130,16 @@ The table is written by `runs/c1010/compile.py` from the lanes' results, in the 
 | BIL-07 | W | | | | | not started |
 | BIL-08 | W, after BIL-07 | | | | | not started |
 | BIL-09 | W | | | | | not started |
-| AST-02 | B | | | | | not started |
-| AST-01 | W | | | | | not started |
-| AST-07 | W | | | | | not started |
-| AST-03 | B | | | | | not started |
-| AST-04 | W, then B | | | | | not started |
-| AST-09 | B | | | | | not started |
-| AST-06 | W | | | | | not started |
-| SIT-02 | W | | | | | not started |
-| SIT-05 | W | | | | | not started |
-| SIT-06 | W | | | | | not started |
+| AST-02 | B | none | none | - | - | needs rebuild |
+| AST-01 | W | 5d86ef2837 | tests/test_c1010_ast01.py | 1 | 0 | A company's page says it "files with EIA as the operator of N MW of power plants" and "Other companies of its group file under their own names and are not counted here."; /companies says above its table that a row is a name that files with EIA, not a corporate group. |
+| AST-07 | W | 75c365ac9f | tests/test_c1010_ast07.py | 1 | 0 | A company's parent line reads "Parent, as the NRC listed it in 2022" where the NRC's dataset is the source (15 of 18 companies with a parent); 2022 is that dataset's own year of update on each of the 93 rows that name a parent. |
+| AST-03 | B | none | none | - | - | needs rebuild |
+| AST-04 | W, then B | 1914dcde99 | tests/test_c1010_ast04.py | 1 | 0 | /policy's monitor gives a withdrawn record no next step, no line in the month ahead and no next step in the download (the AP1000 withdrawal read "takes effect" on 28 December 2026); four DOE rules whose effective date was delayed print "effective date delayed, not read again" and no date. needs rebuild: the builder's part (warehouse/policy/fields.py, site/data/policy/monitor.json). |
+| AST-09 | B | none | none | - | - | needs rebuild |
+| AST-06 | W | 3dfa322d7a | tests/test_c1010_ast06.py | 1 | 0 | /map's sentence prints the operating units and the planned units apart, each with its own MW, from the sums the page already made; one kind chosen reads as it did. Not from this item and failing before it: tests/test_session7601_map.py (116 views in the replication's file, 123 expected) and five checks of site/scripts/test-map-read.mjs that type figures of the inventory of 2026-09. |
+| SIT-02 | W | 75fbbb73ce | tests/test_c1010_sit02.py | 1 | 0 | A queue's median wait is drawn only for an entry year with at least 5 waits and as many positions operating as waiting, on /explore/interconnection and on /map's Queues tab; any other year reads "not settled: N operating, M still waiting". CAISO ends at 2016 with 7.95. SPP ends at 2016; the list's 4.72 is not reproduced (the table held on 29 December gives 4.75, which the page prints from its row). |
+| SIT-05 | W | d8b8c535a6 | tests/test_c1010_sit05.py | 1 | 0 | /queues says "In ERCOT each half of a solar and battery plant is a request of its own with its own MW. Berkeley Lab, which joins the halves, counts 1,527." beside the chart and above the technology table, with the file's own 1,796 rows beside it; "in no other grid" is gone. 1,527 reproduced from the publisher's own sheet (02. Data Sample by Region) in the kept copy of its data file. |
+| SIT-06 | W | a844598cfb | tests/test_c1010_sit06.py | 1 | 0 | /queues, for the United States, says under the active capacity and under the storage figures: "Berkeley Lab estimates the battery of a hybrid where the queue gives it no MW. ERW adds no estimate. That is the whole difference, 196 GW: its own total is 2,061 GW." 2,061 reproduced from the publisher's sheet 07 (1,556.914 + 504.414); 196 computed by the page; the storage sheets bear out "whole" (391.451 alone on both sides, 357.856 against 161.298 in hybrids). |
 | SIT-01 | W, OWNER: his open question 8 of 21 December | | | | | not started |
 | SIT-03 | W | | | | | not started |
 | SIT-04 | W | | | | | not started |
@@ -147,18 +147,16 @@ The table is written by `runs/c1010/compile.py` from the lanes' results, in the 
 | SIT-10 | W | | | | | not started |
 | SIT-12 | W | | | | | not started |
 | SIT-11 | W, OWNER: his open question 5 of 21 December | | | | | not started |
-| QRY-01 | B | | | | | not started |
-| QRY-02 | B | | | | | not started |
-| QRY-04 | B | | | | | not started |
-| AIE-14 | W | | | | | not started |
-| TEA-05 | W | | | | | not started |
-| TEA-25 | W | | | | | not started |
-| TEA-23 | W | | | | | not started |
-| LIB-07 | W | | | | | not started |
-| LIB-06 | W | | | | | not started |
-| LIB-05 | W | | | | | not started |
-| LIB-08 | OWNER | | | | | not started |
-| LIB-13 | a list, no change to any table | | | | | not started |
+| QRY-01, QRY-02, QRY-04 | B | none | none | not run | not run | Needs rebuild (B): new rows of `warehouse/sources/ai_energy_published/rows.csv` from OpenAI's paper of 9 December 2026 and the other publications, each to be found in a saved copy, then the table's build. Not started: drive C is under 14 GB, and the build is a connector's run, which this chain may not make |
+| AIE-14 | W | 827b469f1c | tests/test_c1010_aie14.py | 1 | 0 | /ai-energy's decision "no-pair" and the hover "what it measures" add: "Google's authors, who ran the search, say in two papers listed here that the 2019 estimate took a small trial task for the full one: 18.7 times too high in energy for an average organization, and 88 times in emissions for Google." Both figures read in both papers' saved copies |
+| TEA-05 | W | acf037e0e8 | tests/test_c1010_tea05.py | 1 | 0 | The watch list's battery line is titled "Batteries discharging, without California, New York and PJM", and its label says the same. Needs rebuild: stored weeks and docs/analysis/templates.json keep the old title until the weekly run writes them again |
+| TEA-25 | W | 0507a4fcef | tests/test_c1010_tea25.py | 1 | 0 | On a watch-list day the home page and Research print "the scanner had no new flag, so this is the largest change on a fixed watch list" under the daily chart; a scanner day reads as it did |
+| TEA-23 | W | 1a94220c5a | tests/test_c1010_tea23.py | 1 | 0 | The tour lists, counts and times only the stops whose page is open once the site opens, and stop 7 reads "The weekday brief, an archive, paused since 12 November 2026" while the newsletters are paused |
+| LIB-07 | W | 3981d82338 | tests/test_c1010_lib07.py | 1 | 0 | The status file's builder counts "Public" by the license verdict (557 tables on 29 December 2026, where the flag counted 616) and the counts part prints "59 more wait for a publisher's permission and are not shown (9 of them for the publisher's terms to be read)", every figure counted. Needs rebuild: STATUS.md is written by the daily run, so the pages show the old row until its next run after this lands |
+| LIB-06 | W | d6d3afb937 | tests/test_c1010_lib06.py | 1 | 0 | CITATION.cff reads version v1.0 and "Hourly demand of the seven US ISOs, 2019 to 2025 (ERW starter table)", with an abstract that says what v1.0 holds; the hover on /data says datapages.erw has one released version, v1.0, which holds one table. "Citable record" is left |
+| LIB-05 | W | 0f036a9fb0 | tests/test_c1010_lib05.py | 1 | 0 | The starter table's README says "California (ba = CISO): demand from 16 June 2022 to 2 December 2025 Pacific, and on 14 June 2022, belongs to the hour before utc_hour_start.", that nothing is moved in the file, and how it was checked (1,262 of 1,265 days scored in the span). The Redivis description is Samuel's to edit: the words are in the last message |
+| LIB-08 | OWNER | cd6a0df22d | tests/test_c1010_lib08.py | 1 | 0 | OWNER. The README's license rule no longer says internal tables are "never shown on the site or redistributed"; it says seven tables that are not public are still files of the repository. The seven are NOT taken out of git: the night's rule "Delete no file that git tracks" wins over the list. A guard test keeps any further such table out |
+| LIB-13 | a list, no change to any table | 07652b2258 | tests/test_c1010_lib13.py | 1 | 0 | A list, no table changed: `warehouse/redivis/staged_vs_built.py` sets each of the 73 staged tables rebuilt from the archive beside its writer's own file, row by row, and `docs/state/staged_vs_built_c1010.md` holds the result on this machine: 1 same, 0 differ, 72 not compared (67 because this machine holds only a rebuilt copy). Needs rebuild: the 72 can be compared only on the machine that has just run the writers, with `--from-bucket |
 | TEA-04 | W | | | | | not started |
 | TEA-07 | W | | | | | not started |
 | TEA-01 | W | | | | | not started |
