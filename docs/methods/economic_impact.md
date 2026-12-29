@@ -203,8 +203,23 @@ the three states, and the four programs). Such a row states no rate, no abatemen
 rule held" where a tax figure would stand, and its abatement scenario, which stays off by default, has nothing to
 apply until a statute is held.
 
-JEDI's own property-tax line is not used in its place: JEDI's wind workbook says it "does not currently have default
-data for taxes per MW", and a tax figure on this page comes from a statute or does not appear.
+JEDI's own property-tax line is not used in its place: a tax figure on this page comes from a statute or does not
+appear.
+
+Corrected on 29 December 2026 (chain 1010, item IMP-02). This paragraph said that JEDI's wind workbook "does not
+currently have default data for taxes per MW", as if that held for every state. The workbook shows those words only
+for a location where it holds no taxes per MW. By its own defaults and formulas (sheet DefaultData: taxes per MW by
+location in row 138, the assessment ratio and the average millage rate in rows 154 and 155, the local taxes formula in
+D100) it has local property taxes for 33 states and none for 17, nor for the District of Columbia. A state with a
+ratio and a millage above 0 is taxed by them (12 states have only these, 6 have both); a state whose ratio reads "NA"
+is taxed by its taxes per MW (15 states); a state with taxes per MW and a ratio of 0 gets none, because the formula
+takes the ratio's branch (11 states); 6 states and the District have neither. Where the workbook has local property
+taxes, its operating results count the jobs their spending supports ("impacts from these payments are not currently
+included in results" is what it says where it has none). So the wind jobs of `/impact`, which are JEDI's by state, are
+not on the same footing in every state: in 33 they hold those jobs and in 17 they do not. The operating jobs hover of
+`/impact` says so for a wind plant and names the group the scenario's state is in; the count is made from the
+workbook's defaults, kept state by state in `site/data/forecast/jedi_wind_property_tax.json`. The tax figures of the
+page are still the statute's or absent: only the jobs carry this difference.
 
 ### Datacenter rules in the table (26 November 2026)
 

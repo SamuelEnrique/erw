@@ -1,0 +1,368 @@
+{
+ "about": "Which states get local property taxes by default in the JEDI land-based wind model, the model behind /impact's wind jobs. Where the model has them, its results count the jobs their spending supports; where it has none, it counts none (the model's own words, quoted). So a wind plant's operating jobs are not on the same footing in every state.",
+ "source": "National Laboratory of the Rockies (NLR, formerly NREL), JEDI Land-based Wind Model, release W9.14.18 (workbook 01d-jedi-land-based-wind-model-rel-w6-28-19.xlsm), sheet DefaultData: rows 137 and 138 (taxes per MW by location), rows 153 to 155 (property assessment ratio and average millage rate by location), cells D95 to D100 and D141 (the formulas); sheet ProjectData, cell D13 (the words quoted)",
+ "source_url": "https://www.nlr.gov/docs/libraries/analysis/01d-jedi-land-based-wind-model-rel-w6-28-19.xlsm?sfvrsn=e1d95728_2",
+ "read": "2026-12-29, chain 1010 (item IMP-02), from the copy of the workbook the warehouse's connector kept on 2026-11-26; no request made",
+ "rule": "Local taxes (DefaultData D100) = IF(assessment ratio = \"NA\", IF(taxes per MW = \"NA\", \"NA\", taxes per MW x MW), taxable value / 1000 x millage rate); a 0 or an empty taxes per MW reads \"NA\" (D141). A state has local property taxes by default when its ratio and millage are numbers above 0, or when its ratio is \"NA\" and it has taxes per MW. A state with taxes per MW and a ratio of 0 gets none: the formula takes the ratio's branch.",
+ "quote": "JEDI does not currently have default data for taxes per MW; impacts from these payments are not currently included in results",
+ "quote_cell": "ProjectData D13, shown when the taxes per MW of the location picked read \"NA\"",
+ "states": {
+  "AK": {
+   "name": "Alaska",
+   "taxes_per_mw_usd": 15651,
+   "assessment_ratio": 0,
+   "millage_per_1000": 0,
+   "local_taxes_by": null
+  },
+  "AL": {
+   "name": "Alabama",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": 0.3,
+   "millage_per_1000": 42.5,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "AR": {
+   "name": "Arkansas",
+   "taxes_per_mw_usd": 9266,
+   "assessment_ratio": 0.2,
+   "millage_per_1000": 46.69,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "AZ": {
+   "name": "Arizona",
+   "taxes_per_mw_usd": 6173,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": "taxes_per_mw"
+  },
+  "CA": {
+   "name": "California",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": null
+  },
+  "CO": {
+   "name": "Colorado",
+   "taxes_per_mw_usd": 5675.9,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": "taxes_per_mw"
+  },
+  "CT": {
+   "name": "Connecticut",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": 1,
+   "millage_per_1000": 19.44,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "DC": {
+   "name": "District of Columbia",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": null
+  },
+  "DE": {
+   "name": "Delaware",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": 1,
+   "millage_per_1000": 23.4,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "FL": {
+   "name": "Florida",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": 1,
+   "millage_per_1000": 17.33,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "GA": {
+   "name": "Georgia",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": 0.4,
+   "millage_per_1000": 30,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "HI": {
+   "name": "Hawaii",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": null
+  },
+  "IA": {
+   "name": "Iowa",
+   "taxes_per_mw_usd": 4500,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": "taxes_per_mw"
+  },
+  "ID": {
+   "name": "Idaho",
+   "taxes_per_mw_usd": 3842,
+   "assessment_ratio": 0,
+   "millage_per_1000": 0,
+   "local_taxes_by": null
+  },
+  "IL": {
+   "name": "Illinois",
+   "taxes_per_mw_usd": 6900,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": "taxes_per_mw"
+  },
+  "IN": {
+   "name": "Indiana",
+   "taxes_per_mw_usd": 15798,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": "taxes_per_mw"
+  },
+  "KS": {
+   "name": "Kansas",
+   "taxes_per_mw_usd": 2900,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": "taxes_per_mw"
+  },
+  "KY": {
+   "name": "Kentucky",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": 1,
+   "millage_per_1000": 11.4,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "LA": {
+   "name": "Louisiana",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": 0.1,
+   "millage_per_1000": 151,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "MA": {
+   "name": "Massachusetts",
+   "taxes_per_mw_usd": 16680,
+   "assessment_ratio": 0,
+   "millage_per_1000": 0,
+   "local_taxes_by": null
+  },
+  "MD": {
+   "name": "Maryland",
+   "taxes_per_mw_usd": 8727,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": "taxes_per_mw"
+  },
+  "ME": {
+   "name": "Maine",
+   "taxes_per_mw_usd": 14542,
+   "assessment_ratio": 1,
+   "millage_per_1000": 14.72,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "MI": {
+   "name": "Michigan",
+   "taxes_per_mw_usd": 18586,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": "taxes_per_mw"
+  },
+  "MN": {
+   "name": "Minnesota",
+   "taxes_per_mw_usd": 2800,
+   "assessment_ratio": 0,
+   "millage_per_1000": 0,
+   "local_taxes_by": null
+  },
+  "MO": {
+   "name": "Missouri",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": null
+  },
+  "MS": {
+   "name": "Mississippi",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": 0.15,
+   "millage_per_1000": 112.57,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "MT": {
+   "name": "Montana",
+   "taxes_per_mw_usd": 14857,
+   "assessment_ratio": 0.03,
+   "millage_per_1000": 435,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "NC": {
+   "name": "North Carolina",
+   "taxes_per_mw_usd": 10708,
+   "assessment_ratio": 1,
+   "millage_per_1000": 6.52,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "ND": {
+   "name": "North Dakota",
+   "taxes_per_mw_usd": 2813,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": "taxes_per_mw"
+  },
+  "NE": {
+   "name": "Nebraska",
+   "taxes_per_mw_usd": 3942,
+   "assessment_ratio": 0,
+   "millage_per_1000": 0,
+   "local_taxes_by": null
+  },
+  "NH": {
+   "name": "New Hampshire",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": null
+  },
+  "NJ": {
+   "name": "New Jersey",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": 1,
+   "millage_per_1000": 23.51,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "NM": {
+   "name": "New Mexico",
+   "taxes_per_mw_usd": 10152,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": "taxes_per_mw"
+  },
+  "NV": {
+   "name": "Nevada",
+   "taxes_per_mw_usd": 7279,
+   "assessment_ratio": 0.35,
+   "millage_per_1000": 31.6,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "NY": {
+   "name": "New York",
+   "taxes_per_mw_usd": 7575,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": "taxes_per_mw"
+  },
+  "OH": {
+   "name": "Ohio",
+   "taxes_per_mw_usd": 21968,
+   "assessment_ratio": 0,
+   "millage_per_1000": 0,
+   "local_taxes_by": null
+  },
+  "OK": {
+   "name": "Oklahoma",
+   "taxes_per_mw_usd": 6435,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": "taxes_per_mw"
+  },
+  "OR": {
+   "name": "Oregon",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": null
+  },
+  "PA": {
+   "name": "Pennsylvania",
+   "taxes_per_mw_usd": 1750,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": "taxes_per_mw"
+  },
+  "RI": {
+   "name": "Rhode Island",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": 1,
+   "millage_per_1000": 27.62,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "SC": {
+   "name": "South Carolina",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": 0.11,
+   "millage_per_1000": 467,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "SD": {
+   "name": "South Dakota",
+   "taxes_per_mw_usd": 4878,
+   "assessment_ratio": 0,
+   "millage_per_1000": 0,
+   "local_taxes_by": null
+  },
+  "TN": {
+   "name": "Tennessee",
+   "taxes_per_mw_usd": 6864,
+   "assessment_ratio": 0.55,
+   "millage_per_1000": 34,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "TX": {
+   "name": "Texas",
+   "taxes_per_mw_usd": 10986,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": "taxes_per_mw"
+  },
+  "UT": {
+   "name": "Utah",
+   "taxes_per_mw_usd": 11120,
+   "assessment_ratio": 0,
+   "millage_per_1000": 0,
+   "local_taxes_by": null
+  },
+  "VA": {
+   "name": "Virginia",
+   "taxes_per_mw_usd": 9900,
+   "assessment_ratio": 0,
+   "millage_per_1000": 0,
+   "local_taxes_by": null
+  },
+  "VT": {
+   "name": "Vermont",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": 1,
+   "millage_per_1000": 6.68,
+   "local_taxes_by": "ratio_and_millage"
+  },
+  "WA": {
+   "name": "Washington",
+   "taxes_per_mw_usd": null,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": null
+  },
+  "WI": {
+   "name": "Wisconsin",
+   "taxes_per_mw_usd": 1939,
+   "assessment_ratio": 0,
+   "millage_per_1000": 0,
+   "local_taxes_by": null
+  },
+  "WV": {
+   "name": "West Virginia",
+   "taxes_per_mw_usd": 1515,
+   "assessment_ratio": 0,
+   "millage_per_1000": 0,
+   "local_taxes_by": null
+  },
+  "WY": {
+   "name": "Wyoming",
+   "taxes_per_mw_usd": 7519,
+   "assessment_ratio": "NA",
+   "millage_per_1000": "NA",
+   "local_taxes_by": "taxes_per_mw"
+  }
+ }
+}

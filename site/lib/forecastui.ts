@@ -3,7 +3,8 @@
 // STATES, a switch as 0 or 1, and NaN for a field the reader has not set, which then follows its default for the
 // technology and state in view (so a new state brings its own capital cost, capacity factor and tax rates). The address
 // carries only what the reader set: scenario A under plain names, B under the same names after "b", and view=b.
-import { STATES, TECHS } from "./impact";
+import windTax from "@/data/forecast/jedi_wind_property_tax.json";
+import { STATES, TECHS, stateName } from "./impact";
 import { capexDefault, cfDefault, defaults, ilrDefault, omDefault, solarOmShare, type Inputs, type Params, type TechKey } from "./forecast";
 import { DC_FIELDS, DC_IX, dcClamp } from "./dcui";
 
@@ -67,6 +68,29 @@ const EXEMPT_WORDS: Record<string, string> = {
   "nd:land_based_wind": "North Dakota Century Code 57-39.2-04.2 counts a wind facility only if it was completed before 1 January 2017: a new wind plant has no exemption (0).",
   "ia:utility_pv": "Iowa Code 423.3(90) exempts solar energy equipment, equipment primarily used to collect and convert solar radiation or carry it to a point of use: the modules and inverters, 67.2 percent of the tax on JEDI's materials and equipment. Racking and wiring are not named.",
 };
+
+/** Chain 1010, IMP-03 (29 December 2026): the words under a plant's sales tax figure where the state exempts generating
+ *  equipment and the page holds no exempt share for it (Texas, by its words above), while the exemption field stands at
+ *  0: the figure is before that exemption. `tip` is the state's words, for the hover. A typed share takes the words away. */
+export function salesBefore(tech: TechKey, state: string, exempt: number): { words: string; tip: string } | null {
+  const tip = EXEMPT_WORDS[`${state}:${tech}`];
+  if (exempt !== 0 || !tip || !tip.includes("upper bound before that exemption")) return null;
+  return { words: `before ${stateName(state)}'s exemption of generating equipment`, tip };
+}
+
+/** Chain 1010, IMP-02 (29 December 2026): the states whose property tax JEDI's land-based wind model spends by default,
+ *  counted from the model's own defaults (jedi_wind_property_tax.json, the 50 states; the District of Columbia has none
+ *  and is not a state). A wind plant's operating jobs hold the jobs that spending supports in the first group only. */
+export function windPropertyTax(state?: string): { withTax: number; none: number; words: string; here: string; quote: string; url: string } {
+  const all = Object.entries(windTax.states as Record<string, { name: string; local_taxes_by: string | null }>);
+  const states = all.filter(([k]) => k !== "DC");
+  const withTax = states.filter(([, v]) => v.local_taxes_by).length, none = states.length - withTax;
+  const mine = state ? all.find(([k]) => k === state.toUpperCase()) : undefined;
+  const here = !mine ? "" : mine[0] === "DC" ? "The model has none for the District of Columbia."
+    : `${mine[1].name} is one of the ${mine[1].local_taxes_by ? withTax : none}.`;
+  return { withTax, none, here, quote: windTax.quote, url: windTax.source_url,
+    words: `In ${withTax} states the model also counts jobs from spending a property tax, in ${none} it counts none, so do not compare states.` };
+}
 
 /** fault 7: a statute's capacity or production tax is held for this technology and state (Iowa's valuation is optional, so
  *  the reader's own rate stays offered there) */

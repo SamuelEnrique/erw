@@ -13,7 +13,7 @@ import { Num } from "@/components/Num";
 import { TECHS, stateName } from "@/lib/impact";
 import { compute, type Rules } from "@/lib/severance";
 import { displayOf, inputsKey, jobsText, run, stat, unpack, usdText, wageShare, type Inputs, type Packed, type Params, type Result, type TechKey } from "@/lib/forecast";
-import { FIELDS, GROUPS, STATE_LIST, clampTo, dropParam, queryWithProjects, resolve, stateOfIx, techOfIx, type Both, type FieldDef, type Values } from "@/lib/forecastui";
+import { FIELDS, GROUPS, STATE_LIST, clampTo, dropParam, queryWithProjects, resolve, salesBefore, stateOfIx, techOfIx, windPropertyTax, type Both, type FieldDef, type Values } from "@/lib/forecastui";
 import type { Planned } from "@/lib/forecast";
 import { csvOf, pythonOf, stataOf } from "@/lib/forecastfiles";
 import { StateChart } from "./StateChart";
@@ -168,7 +168,7 @@ function Panel({ P, P2, dcList, s, update, planned, leftOut }: { P: Params; P2: 
                       <option value="">{mine.length ? "None: the inputs below" : "None planned in EIA-860M"}</option>
                       {mine.map(({ p, i }) => <option key={p.id} value={i}>{p.name}, {plain(p.mw, 1)} MW{p.year ? `, ${p.year}` : ""}</option>)}
                     </select>
-                    <p className="mt-1 text-xs leading-snug text-muted" data-default="proj">{Number.isFinite(cur) ? `${countyWords(planned[cur].county) ? `${countyWords(planned[cur].county)}. ` : ""}Sets the size and the first construction year.` : `${mine.length} planned in this state`}{outHere > 0 ? <span data-left-out-plants={outHere}> {leftOutWords(tech, outHere, outAll)}</span> : null}<Tip id="f-proj" label="the planned project">EIA-860M&apos;s planned generators of this technology in this state (the ERW&apos;s energy_projects, from eia860m_planned_generators), a plant&apos;s generators added; the year is its earliest planned operation date. Picking one sets the size and the first construction year; every other input stays the scenario&apos;s.</Tip></p>
+                    <p className="mt-1 text-xs leading-snug text-muted" data-default="proj">{Number.isFinite(cur) ? `${countyWords(planned[cur].county) ? `${countyWords(planned[cur].county)}. ` : ""}Sets the size and the first construction year.` : `${mine.length} planned in this state`}{Number.isFinite(cur) ? <span data-whole-state="proj"> {WHOLE_STATE}</span> : null}{outHere > 0 ? <span data-left-out-plants={outHere}> {leftOutWords(tech, outHere, outAll)}</span> : null}<Tip id="f-proj" label="the planned project">EIA-860M&apos;s planned generators of this technology in this state (the ERW&apos;s energy_projects, from eia860m_planned_generators), a plant&apos;s generators added; the year is its earliest planned operation date. Picking one sets the size and the first construction year; every other input stays the scenario&apos;s.</Tip></p>
                   </div>
                 )];
               })}
@@ -302,6 +302,34 @@ function incomeWords(states: string[], P: Params): string {
   return [...new Set(states)].map((s) => P.income.states[s]?.tip).filter(Boolean).map((t) => ` ${t}`).join("");
 }
 
+/** Chain 1010, IMP-01 (29 December 2026): under a picked plant's name. The plant is in a county, and every figure of the
+ *  page is the state's: JEDI's effects are statewide, and the tax rates are the state's and its average local rate. */
+const WHOLE_STATE = "All figures: the whole state, not the county.";
+
+/** Chain 1010, IMP-05 (29 December 2026): a Virginia datacenter's operating jobs if half of the jobs on site are
+ *  contractors (JLARC, Data Centers in Virginia 2024: about half of a datacenter's workers are), so that the state's
+ *  ratios, which are per direct job, apply to half of them: half of the cell's figure. Null for any other scenario. */
+function halfContractors(s: { dc: boolean; x: { state: string }; r: unknown }): number | null {
+  if (!s.dc || s.x.state.toLowerCase() !== "va") return null;
+  const r = s.r as DcResult;
+  if (!r.ok || !r.chain.held) return null;
+  const v = dcStat(r, "o:jobs:total");
+  return v === null ? null : v / 2;
+}
+
+/** Chain 1010, IMP-02 and IMP-05: the words the operating jobs row's hover adds for a wind plant (the states whose
+ *  property tax JEDI's wind model spends by default, counted from its own defaults) and for a Virginia datacenter */
+function ojobsWords(vs: { p: View; dc: boolean; tech: string; state: string; half: number | null }[]): ReactNode {
+  const wind = vs.filter((v) => !v.dc && v.tech === "land_based_wind");
+  const w = wind.length ? windPropertyTax() : null;
+  return (
+    <>
+      {w ? <span data-wind-property-tax={`${w.withTax}|${w.none}`}> For a wind plant: {w.words}{wind.map((v) => ` ${v.p.toUpperCase()}: ${windPropertyTax(v.state).here}`).join("")} The model&apos;s own words for a place where it holds no taxes per MW: &quot;{w.quote}&quot;. Source: <a href={w.url}>NLR, JEDI Land-based Wind Model, its default data</a>.</span> : null}
+      {vs.map((v) => (v.half === null ? null : <span key={v.p} data-contractors-half={v.half}> {v.p.toUpperCase()}: {jobs(v.half)} if half of the jobs on site are contractors, as the state&apos;s auditor found.</span>))}
+    </>
+  );
+}
+
 function scenarioWords(x: Inputs): string {
   return `${TECHS.find((t) => t.key === x.tech)?.label}, ${stateName(x.state)}, ${plain(x.mw, 1)} MW`;
 }
@@ -407,7 +435,7 @@ function Compare({ sc, names, dcNames, P, P2 }: { sc: Record<View, Scn>; names: 
                 <th key={p} scope="col" className="px-3 py-1.5 text-right font-normal sm:table-cell" data-head={p}>
                   <span className="font-semibold">{p.toUpperCase()}</span>
                   <span className="block text-xs opacity-90">{sc[p].dc ? dcWords(sc[p].x as DcInputs) : scenarioWords(x[p])}</span>
-                  {names[p] ? <span className="block text-xs opacity-90" data-project={names[p]!.id}>{names[p]!.name}{countyWords(names[p]!.county) ? `, ${countyWords(names[p]!.county)}` : ""}</span> : null}
+                  {names[p] ? <span className="block text-xs opacity-90" data-project={names[p]!.id}>{names[p]!.name}{countyWords(names[p]!.county) ? `, ${countyWords(names[p]!.county)}` : ""}<span className="block" data-whole-state="head">{WHOLE_STATE}</span></span> : null}
                   {dcNames[p] ? <span className="block text-xs opacity-90" data-project={dcNames[p]!.id}>{dcNames[p]!.name}{dcNames[p]!.where ? `, ${dcNames[p]!.where}` : ""}</span> : null}
                   <span className="block text-xs opacity-90">rate {plain(x[p].rate)}%, {x[p].start} to {x[p].start + x[p].build + x[p].life - 1}</span>
                 </th>
@@ -420,7 +448,7 @@ function Compare({ sc, names, dcNames, P, P2 }: { sc: Record<View, Scn>; names: 
                 <th scope="row" className="col-span-2 px-3 pb-0 pt-1.5 font-normal sm:table-cell sm:pb-1.5">{l.label}<Tip id={`l-${l.key}`} label={l.label}>{
                   !anyDc ? (l.tipFor ? `${l.tip} ${l.tipFor(x, P)}` : l.tip)
                     : `${l.tip}${l.key === "prop1" ? ` ${views.map((p) => dcPropTip(p) ?? (l.tipFor ? l.tipFor({ a: x[p], b: x[p] }, P).split(" B: ")[0].replace(/^A: /, `${p.toUpperCase()}: `) : "")).join(" ")}` : ""}${DC_TIP[l.key] ? ` ${DC_TIP[l.key]}` : ""}${l.key === "pvtax" ? views.map((p) => { const s = sc[p]; if (!s.dc || !s.r.ok) return ""; const left = dcLeftOut(s.r, s.x as DcInputs); return left.length ? ` ${p.toUpperCase()} leaves out ${left.map((l) => l.words).join(" and ")} (not held in this run).` : ""; }).join("") : ""}`
-                }{l.key === "income" && views.some((p) => !sc[p].dc) ? <span data-wages-share={wageShare(P)}> {anyDc ? `For a plant: ${wagesWords(P).replace(/^T/, "t")}` : wagesWords(P)}</span> : null}{l.key === "income" ? incomeWords(views.map((p) => sc[p].x.state), P) : ""}</Tip></th>
+                }{l.key === "income" && views.some((p) => !sc[p].dc) ? <span data-wages-share={wageShare(P)}> {anyDc ? `For a plant: ${wagesWords(P).replace(/^T/, "t")}` : wagesWords(P)}</span> : null}{l.key === "income" ? incomeWords(views.map((p) => sc[p].x.state), P) : ""}{l.key === "ojobs" ? ojobsWords(views.map((p) => ({ p, dc: sc[p].dc, tech: x[p].tech, state: sc[p].x.state, half: halfContractors(sc[p]) }))) : null}</Tip></th>
                 {views.map((p) => {
                   const res = r[p];
                   const cls = "px-3 py-1.5 text-right sm:table-cell";
@@ -430,10 +458,15 @@ function Compare({ sc, names, dcNames, P, P2 }: { sc: Record<View, Scn>; names: 
                   const why = l.why?.(res, x[p]) ?? null;
                   // fault 11: a short word in the cell, the reason in its hover (a long reason widened the table past its column)
                   if (v === null) return <td key={p} className={`${cls} italic text-muted`} data-cell={`${p}|${l.key}`}><span className="cursor-help border-b border-dotted border-muted" title={why ?? "not held"}>{l.key === "sev" && x[p].tech !== "natural_gas" ? "none" : "not held"}</span></td>;
+                  // chain 1010, IMP-03: a Texas plant's sales tax is before the state's exemption of generating equipment (no
+                  // exempt share is held), and the cell and the total that adds it say so while the exemption field is at 0
+                  const before = (l.key === "sales" || l.key === "pvtax") && v !== 0 ? salesBefore(x[p].tech, x[p].state, x[p].exempt) : null;
                   return <td key={p} className={cls} data-cell={`${p}|${l.key}`}><Num check={`${inputsKey(x[p])}|${l.figure}`} raw={v}>{displayOf(l.figure, v)}</Num>
                     {perYear(l.key, v, x[p].build)}
+                    {before && l.key === "sales" ? <span className="block whitespace-normal text-xs italic text-muted" data-before-exemption="plant" title={before.tip}>{before.words}</span> : null}
                     {/* session 30033 (row C990-17): a plant's total said nothing of the tax it leaves out; the datacenter's cell did */}
-                    {l.key === "pvtax" && !res.property.held ? <span className="block whitespace-normal text-xs italic text-muted" data-left-out="property" title="Property tax is not included: its rates are each locality's. Type the locality's own rate to add it.">without property tax</span> : null}</td>;
+                    {l.key === "pvtax" && !res.property.held ? <span className="block whitespace-normal text-xs italic text-muted" data-left-out="property" title="Property tax is not included: its rates are each locality's. Type the locality's own rate to add it.">without property tax</span> : null}
+                    {before && l.key === "pvtax" ? <span className="block whitespace-normal text-xs italic text-muted" data-before-exemption="plant" title={before.tip}>{before.words}</span> : null}</td>;
                 })}
               </tr>
             ))}
