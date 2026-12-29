@@ -85,6 +85,7 @@ export const DOCS = docs as unknown as Docs;
 /** Session 238: one day's chart of the Digest, as warehouse/analysis/findings/daily_chart.py recorded it. */
 export type DigestChart = { date: string; title: string; fact: string; table: string; source: string; unit: string; rule: string; rendered_at: string; image: string; proof: boolean;
   numbers: Record<string, number | string>;   // session 315: the record's own figures
+  from?: string;   // chain 1010, TEA-25: the record's own source, "watch" or "scanner" (absent in a bundle built before)
   width?: number; height?: number;   // session 411: the picture's own size in pixels (absent in a bundle built before)
   image_600?: string;   // session 815: the phone picture (<date>-600.png), when the day has one
   points?: ChartPoints };   // session 1461: the plotted series, when the record keeps it (charts drawn since that session)

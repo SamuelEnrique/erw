@@ -203,7 +203,7 @@ if (fs.existsSync(digestCharts)) {
     const m = f.match(/^(\d{4}-\d{2}-\d{2})\.json$/);
     if (!m || !fs.existsSync(path.join(digestCharts, `${m[1]}.png`))) continue;
     const r = JSON.parse(read(path.join(digestCharts, f)));
-    digestChartRecords[m[1]] = { date: r.date ?? m[1], title: r.title ?? "", fact: r.fact ?? "", table: r.table ?? "", source: r.flag?.source ?? "", unit: r.flag?.unit ?? "",
+    digestChartRecords[m[1]] = { date: r.date ?? m[1], title: r.title ?? "", fact: r.fact ?? "", table: r.table ?? "", source: r.flag?.source ?? "", from: r.source ?? "", unit: r.flag?.unit ?? "",   // chain 1010, TEA-25: "from" is the record's own source, "watch" or "scanner"
       rule: r.flag?.rule ?? "", rendered_at: r.rendered_at ?? "", image: `${m[1]}.png`, proof: r.proof === true,
       numbers: r.numbers && typeof r.numbers === "object" ? r.numbers : {} };   // session 315: the record's own figures, each a Num on /research
     // session 1461 (fault 41): the plotted series, when the record keeps it, so the page draws the chart with a hover on each point
