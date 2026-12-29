@@ -12,6 +12,7 @@ import { TableDownloads } from "@/components/tool/TableDownloads";
 import { FILES, INDEX, OP_IDS, col, toMs, windowOf, type OperatorFile, type Strip } from "@/lib/conditions";
 import { ConditionsDecisions } from "./Decisions";
 import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
+import { CALIFORNIA_CHARGING_WORDS } from "@/lib/predict";  // chain 1010 (FOR-06): EIA's demand for California counts battery charging
 
 // Session 9000 (chain 601, part G): "Grid conditions", a new page. For a chosen operator, now and through its history:
 // demand against the day-ahead forecast, megawatts out of service, the constraints binding, the scarcity adder, the
@@ -198,6 +199,8 @@ function Operator({ f, event, day, tag }: { f: OperatorFile; event?: string; day
               <LineChart lines={hDemand} unit="MW" ariaLabel={`${f.name} demand and forecast by hour`} />
             </ChartFrame>
           ) : <NoneHeld title="Demand and the day-ahead forecast" f={f} c="forecast_peak" w={w} k={`${tag}-demand`} />}
+          {/* chain 1010 (FOR-06): what the gap between California's two lines is, in sight under the chart */}
+          {f.op === "caiso" && hDemand.length ? <p className="mb-3 max-w-3xl text-sm" data-demand-charging={tag}>{CALIFORNIA_CHARGING_WORDS}</p> : null}
           {st.out.status === "shown" ? (hOut.length ? (
             <ChartFrame title="Out of service, MW" tip={<Hint words=" (source)" why={`${src("out")}${f.op === "caiso" ? `. ${CAISO_OUT_WORDS}` : ""}`} />}>
               <LineChart lines={hOut} unit="MW" ariaLabel={`${f.name} megawatts out of service by hour`} />
@@ -220,6 +223,8 @@ function Operator({ f, event, day, tag }: { f: OperatorFile; event?: string; day
           <TimeChart series={dDemand} unit="MW" x="day" ariaLabel={`${f.name} peak demand by day`} />
         </ChartFrame>
       ) : <NoneHeld title="Peak demand and the forecast's peak" f={f} c="forecast_peak" w={w} k={`${tag}-demand-d`} />}
+      {/* chain 1010 (FOR-06): a window with no hourly figures draws the daily chart alone, and the sentence stands under it */}
+      {f.op === "caiso" && dDemand.length && !(hourly.length && hDemand.length) ? <p className="mb-3 max-w-3xl text-sm" data-demand-charging={tag}>{CALIFORNIA_CHARGING_WORDS}</p> : null}
       {st.out.status === "shown" ? (dOut.length ? (
         <ChartFrame title="Out of service: the day's mean and highest hour, MW" tip={<Hint words=" (source)" why={`${src("out")}${f.op === "caiso" ? `. ${CAISO_OUT_WORDS}` : ""}`} />}>
           <TimeChart series={dOut} unit="MW" x="day" ariaLabel={`${f.name} out of service by day`} />

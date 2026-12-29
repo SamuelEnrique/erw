@@ -480,7 +480,7 @@ function ReportCard({ slots, s, index, scores, metric }: { slots: Slot[]; s: Ser
       ...FOUR.map((m) => {
         const v = p.methods?.[m]?.[field];
         // chain 1010 (FOR-14): the hour of the operator's peak is not scored while its forecast is stamped an hour early
-        if (m === "operator" && (field === "hour_exact_pct" || field === "hour_within_1_pct") && stampedEarly(x.ser.operator_filing)) return <NotHeld key={m} words="not scored" why={stampedEarlyWords(x.slot.place.place)} />;
+        if (m === "operator" && (field === "hour_exact_pct" || field === "hour_within_1_pct") && stampedEarly(x.ser?.operator_filing)) return <NotHeld key={m} words="not scored" why={stampedEarlyWords(x.slot.place.place)} />;
         return v === null || v === undefined
           ? <NotHeld key={m} words={m === "operator" ? shortHeld(x.ser!.operator_held) : "not held"} why={m === "operator" && x.ser!.operator_held ? `${OPERATOR}: ${x.ser!.operator_held}.` : "No score of the peak is in the file for this method and span."} />
           : <Num key={m} check={pfKey(file, ["series", "demand", "peak", span, "methods", m, field])} raw={v} source={`${methodWords(m)}, ${placeWords(x.slot.place)}, ${words.toLowerCase()} (${when}): ${what}. site/data/${file}.`}>{field === "mae" || field === "mape" ? scoreWords(v, field, unit) : pctWords(v)}</Num>;
