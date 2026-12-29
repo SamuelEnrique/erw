@@ -641,8 +641,10 @@ What the longer record says, plainly:
   good as the plain regression and better than yesterday's hour over the whole span at every place.
 - **The operator wins year after year where its filing is sound.** In 19 of the 29 large places the ERW beats the
   operator in no year it holds. Where it does, most are the filing breaks of section 18: FPC in every year, CAL and CISO
-  from 2023, SWPP, CENT and PSCO in 2025 and 2026. The ERW is ahead outright in the Northwest (all eight years) and
-  PACE (all nine), and in Florida and the Southwest in some years. Among the 35 authorities the ERW is ahead in more
+  from 2023, SWPP, CENT and PSCO in 2025 and 2026. The ERW is ahead of a filing that passes the check in PACE (all nine
+  years). In the Northwest (all eight years), and in Florida and the Southwest in some years, the ERW's score is the
+  lower one too, but those regions' filings fail the check of section 18 in the months that count, so the two are not
+  set against each other there (chain 1010, section 31). Among the 35 authorities the ERW is ahead in more
   years, often where
   their filings fail the check (LDWP and SPA in every year).
 - **A longer record does not change the verdict of the last two years;** it shows it was not a run of luck either way.
@@ -891,3 +893,31 @@ finding 60; the section said four).
 Replication: `replication/predict/replicate_long_ahead.py`, written from this section and the tables alone, refits
 every window and compares every figure of the file (`figures_long_ahead.csv`); its count is in the progress file and
 the landing row.
+
+## 31. Where the operator's forecast is set beside the ERW's, and where it is not (chain 1010, 29 December 2026)
+
+The page's sentence above the charts named the operator as the rival wherever a file held an operator's figure. On the
+files of 25 December 2026 it then said "The ERW's was closer" in 18 of the 64 places, and in 17 of them the forecast
+filed on Form EIA-930 does not cover the demand it was scored against. The rule since chain 1010 (`notCompared` in
+`site/lib/predict.ts`): the operator is the rival only if
+
+- the check of section 18 flags no month that the last 30 days scored fall in (the place file's `operator_filing`);
+- the authority is not one of AVA, FPC, GVL, LGEE, PSEI, SEC, SPA and TEPC, of which EIA says that setting the forecast
+  beside the demand is not very meaningful, because much of the demand they serve lies outside their lines or others
+  serve demand inside them;
+- the place is not California (`ba-ciso`, `region-cal`): EIA's demand for California counts the power the grid's
+  batteries take to charge, and CAISO's forecast does not, so the gap is charging, not forecast error.
+
+Otherwise the rival is the better of the two simple guesses, the paragraph ends "The forecast this operator files with
+EIA does not cover the same demand in these weeks, so the two are not set against each other." (for California,
+"CAISO's own forecast is not set beside it. EIA's demand for California counts the power the grid's batteries take to
+charge, and CAISO's forecast does not."), and the two tables of every place print "not comparable" in the operator's
+cell, with the reason on hover. The rule is applied where the operator's figure is the lower one as well (AVA and TEPC,
+for instance). The place's own report card and the check's own table keep every figure of the file: nothing is taken
+out of a file, a download or a table of months.
+
+On the files of 25 December 2026 the rule sets 22 places aside and leaves one place where the ERW is called closer than
+the operator: PacifiCorp East (4.51 against 5.90 percent). The Western Area Power Administration's Desert Southwest
+region (13.27 against 18.87) is set aside on those files, because its December 2026 reads 105.0 percent of the demand
+and is flagged; in a month its filing passes it would be the second. Test: `tests/test_c1010_for01.py`, which works the
+rule out again from the files without the site's code and compares it with every place as drawn.

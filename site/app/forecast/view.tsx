@@ -44,6 +44,9 @@ import { rtOf } from "./realtime";
 // session 10411 (the contract's lines of session 10603): the place a wind and solar entry is shown for
 import { PRICE_CUT_WORDS, windSolarFor } from "@/lib/predictlines";
 import { predictPriceHubs } from "@/lib/predictfiles";
+// chain 1010 (FOR-01, FOR-02): where the operator's forecast is not set beside the ERW's, and why
+import { NOT_COMPARED_WHY, NOT_COMPARED_WORDS, notCompared, type NotCompared } from "@/lib/predict";
+import { predictDir } from "@/lib/predictfiles";
 import { MoreHubsSection } from "./realtime";
 
 type Raw = Record<string, string | string[] | undefined>;
@@ -339,7 +342,11 @@ function Verdict({ slots, s, metric }: { slots: Slot[]; s: SeriesKey; metric: Me
     const num = (m: string) => { const v = got?.[m]; return typeof v === "number" ? v : null; };
     const y = num("yesterday"), w = num("week_ago");
     const simple = y !== null && (w === null || y <= w) ? "yesterday" : w !== null ? "week_ago" : null;
-    const rival = num("operator") !== null ? "operator" : simple;
+    // chain 1010 (FOR-01, FOR-02): the operator is the rival only where its filed forecast and the demand it is scored
+    // against measure the same thing (lib/predict.ts notCompared). Elsewhere the rival is the better simple guess, and
+    // the paragraph ends by saying why the operator's forecast is not set beside the ERW's
+    const aside = s === "demand" && num("operator") !== null ? notCompared(slot.place, ser) : null;
+    const rival = num("operator") !== null && !aside ? "operator" : simple;
     const erw = num("erw");
     if (erw === null || !rival) return [];
     const words = (v: number) => scoreWords(v, metric, ser.unit);
@@ -348,8 +355,9 @@ function Verdict({ slots, s, metric }: { slots: Slot[]; s: SeriesKey; metric: Me
     const other = num(rival)!, u = metricUnit(metric, ser.unit);
     const end = words(erw) === words(other) ? "The two did equally well." : erw < other ? "The ERW's was closer." : rival === "operator" ? "The operator's was closer." : "The simple guess was closer.";
     return [
-      <p key={slot.mark} className="mb-2 max-w-3xl text-base" data-fc-verdict={slot.mark} data-fc-closer={words(erw) === words(other) ? "neither" : erw < other ? "erw" : rival}>
+      <p key={slot.mark} className="mb-2 max-w-3xl text-base" data-fc-verdict={slot.mark} data-fc-rival={rival} data-fc-closer={words(erw) === words(other) ? "neither" : erw < other ? "erw" : rival} {...(aside ? { "data-fc-not-compared": aside } : {})}>
         Over the last 30 days the ERW&apos;s forecast of {SERIES_WORDS[s].toLowerCase()} for {placeWords(slot.place)} missed by {cell("erw", erw)} {u} on average, and {name} by {cell(rival, other)} {u}. {end}
+        {aside ? <> <span className="cursor-help" title={NOT_COMPARED_WHY[aside]}>{NOT_COMPARED_WORDS[aside]}</span></> : null}
       </p>,
     ];
   });
@@ -551,9 +559,34 @@ function ReportCard({ slots, s, index, scores, metric }: { slots: Slot[]; s: Ser
   );
 }
 
+/** Chain 1010 (FOR-01, FOR-02): the places whose operator's forecast is not set beside the ERW's, with the reason, for
+ *  the tables of every place. The rule reads each place's own file (its check of the filing), so the files are read
+ *  once for a build of them and kept: the tables are drawn on every request. */
+const asideKept = new Map<string, Map<string, NotCompared>>();
+function asideOf(index: PredictIndex): Map<string, NotCompared> {
+  const key = `${predictDir()}|${index.built ?? ""}|${index.places.length}`;
+  // a test's folder (ERW_PREDICT_DIR) is rewritten between two draws, so nothing of it is kept
+  const kept = process.env.ERW_PREDICT_DIR ? undefined : asideKept.get(key);
+  if (kept) return kept;
+  const out = new Map<string, NotCompared>();
+  for (const p of index.places) {
+    if (p.series?.demand?.status !== "shown") continue;
+    const why = notCompared(p, predictPlace(p)?.series?.demand);
+    if (why) out.set(p.place, why);
+  }
+  asideKept.clear();
+  asideKept.set(key, out);
+  return out;
+}
+/** The operator's cell of a place whose forecast is not set beside the ERW's: the words, the reason on hover. */
+const NotComparable = ({ place, why }: { place: string; why: NotCompared }) => (
+  <span className="cursor-help text-muted" title={`${NOT_COMPARED_WORDS[why]} ${NOT_COMPARED_WHY[why]}`} data-fc-not-comparable={place}>not comparable</span>
+);
+
 /** Every place at once: one row a place in the index's own order, every method, over every hour scored. */
 function AllPlaces({ index, scores, s, metric, chosen }: { index: PredictIndex; scores: ScoresFile | null; s: SeriesKey; metric: Metric; chosen: string[] }) {
   const methods = methodsOf(scores, s);
+  const aside = s === "demand" && index.example !== true ? asideOf(index) : null;
   const mcol = scores ? scores.rows_columns.indexOf(metric) : -1;
   const unit = s === "price" ? "USD/MWh" : "MW";
   const mu = metricUnit(metric, unit);
@@ -569,7 +602,9 @@ function AllPlaces({ index, scores, s, metric, chosen }: { index: PredictIndex; 
           const g = scoresOf(scores, p.place, s).get("all");
           const hrs = g ? rowHours(g.cells, "", methods) : null;
           return { key: p.place, highlight: chosen.includes(p.place), cells: [name, hrs !== null ? hrs.toLocaleString("en-US") : <NotHeld key="h" why="No score over every hour is in the file for this place." />,
-            ...methods.map((m) => <ScoreCell key={m} c={g?.cells.get(`|${m}`)} metric={metric} unit={unit} mcol={mcol} what={`${methodWords(m)}, ${placeWords(p)}, every hour scored`} />)] };
+            ...methods.map((m) => (m === "operator" && aside?.has(p.place)
+              ? <NotComparable key={m} place={p.place} why={aside.get(p.place)!} />
+              : <ScoreCell key={m} c={g?.cells.get(`|${m}`)} metric={metric} unit={unit} mcol={mcol} what={`${methodWords(m)}, ${placeWords(p)}, every hour scored`} />))] };
         })} />
     </div>
   );
@@ -583,6 +618,7 @@ function AllPlacesPeak({ index, scores, metric, chosen }: { index: PredictIndex;
   if (!peaks) return <p className="mt-5 text-sm" data-fc-all-peak="0">The day&apos;s peak, every place: <NotHeld words="not built yet" why="The score file (site/data/predict/scores.json) holds no row of the day's peak over the last two years." /></p>;
   const hcol = scores!.rows_columns.indexOf("hours"), mcol = scores!.rows_columns.indexOf(metric);
   const unit = "MW", mu = metricUnit(metric, unit);
+  const aside = asideOf(index);
   return (
     <div className="mt-5" data-fc-all-peak={index.places.length}>
       <ToolTable minWidth={560} caption={`Every place, the day's peak over the last two years: ${METRIC_WORDS[metric].toLowerCase()} of each method's own highest hour of a day against the day's highest hour of demand, ${mu}`}
@@ -598,6 +634,7 @@ function AllPlacesPeak({ index, scores, metric, chosen }: { index: PredictIndex;
             d && d.hours !== null ? <Num key="d" check={pfKey("predict/scores.json", ["rows", d.i, hcol])} raw={d.hours} source="The days scored: those whose every hour is held by every method.">{d.hours.toLocaleString("en-US")}</Num> : <NotHeld key="d" why="No count of days is in the file." />,
             ...FOUR.map((m) => {
               const c = g.get(m), v = c ? c[metric] : null;
+              if (m === "operator" && aside.has(p.place)) return <NotComparable key={m} place={p.place} why={aside.get(p.place)!} />;
               return !c || v === null ? <NotHeld key={m} words={shortHeld(c?.held ?? null)} why={c?.held ? `${methodWords(m)}: ${c.held}.` : "No score of the peak is in the file for this method."} />
                 : <Num key={m} check={pfKey("predict/scores.json", ["rows", c.i, mcol])} raw={v} source={`${methodWords(m)}, ${placeWords(p)}, the day's peak over the last two years: ${METRIC_WORDS[metric].toLowerCase()} of the method's highest hour of a day, ${mu}${m === "erw" ? walkForward(scores) ? "; each day by the method whose peaks missed least over the two years before it, as the place's own table says" : "; the method whose peaks missed least in those days, chosen as the place's own table says" : ""}. site/data/predict/scores.json, row ${c.i}.`}>{scoreWords(v, metric, unit)}</Num>;
             })] };
