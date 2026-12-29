@@ -39,6 +39,13 @@ check(/-\$<span data-check="ev\|HI\|npv" data-raw="-2720">2,720</.test(hi), "fau
 check(open.indexOf('data-ev-answer="yes"') > 0 && open.indexOf("data-ev-answer") < open.indexOf("data-ev-inputs") && /Yes, on the cars' prices and their fuel alone\. Over 8 years the EV leaves you \$3,887 better off/.test(text(open)), "the answer comes first and says yes, $3,887 better off");
 check(/data-ev-answer="no"/.test(hi) && /No, on the cars' prices and their fuel alone\. Over 8 years the EV leaves you \$2,720 worse off/.test(text(hi)), "in Hawaii the answer is no, $2,720 worse off");
 check(!/data-ev-answer/.test(draw({ code: "US", v: { homeShare: 50 } })), "no answer while a price is missing");
+// chain 1010 (BIL-02): the yearly road fee is in the answer's own list of what is not counted, and no fold holds it
+{
+  const at = open.indexOf("data-ev-not-counted"), before = open.slice(0, Math.max(0, at));
+  check(at > open.indexOf("data-ev-answer") && at < open.indexOf("data-ev-inputs") && before.lastIndexOf("<details") <= before.lastIndexOf("</details>")
+    && /Repairs, insurance, a home charger, state incentives, the yearly road fee a state may charge an EV and what each car sells for are not counted\./.test(text(open)),
+    "the answer's sentence names the yearly road fee among what is not counted, outside a fold");
+}
 
 // fault 4: a state without a held price says which price is missing, not that a public charger's price is wanted
 const noPower = D.states.map((s) => (s.code === "VT" ? { ...s, power: null } : s));

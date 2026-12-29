@@ -104,6 +104,15 @@ prices, so a rebuilt file no longer unworks them.
 - **Left out, and the page says so in a hover:** maintenance and repairs, insurance, a home charger, state and utility
   incentives, registration fees, what each car is worth when sold, and any change in prices over the years (today's
   prices are held for every year).
+- **The road fee (chain 1010, 29 December 2026).** The sentence beside the answer and the decisions row now also name
+  the yearly road fee a state may charge an EV: a sum added to an EV's registration each year. Two are given as
+  examples, as the Energy Department's Alternative Fuels Data Center described them on that day: North Carolina's,
+  USD 214.50 (`afdc.energy.gov/laws/11265`), and Mississippi's, set at USD 150 and raised with inflation each year
+  since 1 July 2021 (`afdc.energy.gov/laws/12141`). The review asked for "most states" and "about $50 to $275": both
+  are not reproduced. The two publishers that count the states (the National Conference of State Legislatures and the
+  Congressional Research Service on congress.gov) refuse this reader by name in their robots files, so neither page
+  was opened, and a search summary of the second gave another range. The page prints no count and no range. The
+  read: the data center's robots file (no rule), its disclaimer (no limit on reuse), then the two law pages.
 
 ### Every input, its default and its source
 

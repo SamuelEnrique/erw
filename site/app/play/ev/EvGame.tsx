@@ -153,7 +153,7 @@ export function EvGame({ states, us, built, start }: { states: StatePrices[]; us
         <p className="m-0 max-w-3xl font-serif text-xl leading-snug text-ink lg:col-span-2" data-ev-answer={r.npv > 0 ? "yes" : "no"} aria-live="polite">
           <strong>{r.npv > 0 ? "Yes" : "No"}, on the cars&apos; prices and their fuel alone.</strong>{" "}
           Over {x.years} year{x.years === 1 ? "" : "s"} the EV leaves you {usd(Math.abs(r.npv))} {r.npv > 0 ? "better" : "worse"} off, in today&apos;s money.{" "}
-          <span className="font-sans text-sm text-muted">Repairs, insurance, a home charger, state incentives and what each car sells for are not counted.</span>
+          <span className="font-sans text-sm text-muted" data-ev-not-counted>Repairs, insurance, a home charger, state incentives, the yearly road fee a state may charge an EV and what each car sells for are not counted.</span>
         </p>
       ) : null}
       {/* the household, on the left */}

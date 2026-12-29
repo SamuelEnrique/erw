@@ -55,9 +55,9 @@ export const EV_DECISIONS: EvDecision[] = [
     def: "Off; $7,500 when switched on.",
     source: "The IRS, Credits for new clean vehicles purchased in 2023 or after (reviewed 13 July 2026): no credit for a vehicle acquired after 30 September 2025; $7,500 was its most." },
   { key: "left-out",
-    text: "Only the price of each car and its fuel are counted. Repairs and maintenance, insurance, a home charger, state and utility incentives, registration fees and what each car is worth when sold are not.",
+    text: "Only the price of each car and its fuel are counted. Repairs and maintenance, insurance, a home charger, state and utility incentives, registration fees, the yearly road fee a state may charge an EV and what each car is worth when sold are not.",
     def: "Left out.",
-    source: "A choice of the game, said on the page in the net present value's hover and in the method note." },
+    source: "A choice of the game, said on the page beside the answer, in the net present value's hover and in the method note. The road fee is a yearly sum a state adds to an EV's registration: North Carolina's is $214.50 (https://afdc.energy.gov/laws/11265), and Mississippi's was set at $150 and rises with inflation each year since 1 July 2021 (https://afdc.energy.gov/laws/12141), as the Energy Department's Alternative Fuels Data Center described both on 29 December 2026. The page gives no count of the states that charge one and no range: neither was read at a source." },
 ];
 
 export function EvDecisions() {
