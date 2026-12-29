@@ -30,8 +30,10 @@ export const NEAR = 0.95;
 export const ORDER = ["ercot", "caiso", "nyiso", "isone", "spp", "miso", "pjm"] as const;
 export const RUNS = {
   flat: "Flat: the same in every hour",
-  hours: "Flexible: off in the most expensive hours of each year",
-  share: "Flexible: off in a share of hours",
+  // chain 1010, SIT-04: the load the page prices follows a rule decided the day before (ruleWeights); it does not know
+  // the year's dearest hours, which is the figure "if perfectly foreseen" beside it
+  hours: "Flexible: may turn off in a number of hours a year, chosen the day before",
+  share: "Flexible: may turn off in a share of the year's hours, chosen the day before",
   shift: "Shifting: off in each day's dearest hours, the same energy spread over the others",
 } as const;
 export type Run = keyof typeof RUNS;
@@ -116,13 +118,13 @@ export function flatMean(p: (number | null)[]): { mean: number | null; hours: nu
 /** The load in each hour of a year as a multiple of its size: 1 in an ordinary hour, 0 in an hour it is turned down,
  * between 0 and 2 where a day's energy is shifted (0 to 1.25 at the default 20 percent; chain 1010, SIT-03); 0 where the
  * price is not held (the hour is left out).
- *   hours  off in the n most expensive hours held of the year;
- *   share  off in the most expensive pct percent of the year's hours;
+ *   hours  off in the n dearest hours held of the year;
+ *   share  off in the dearest pct percent of the year's hours;
  *          in both, the number of hours is the rule's budget for the year (shedBudget below), never more than the
  *          hours held. Session 5003 (chain 233), the owner's ruling of 12 October 2026: "if perfectly foreseen" takes
  *          the rule's hour budget in a partial year. Until then a year held in part took the same share of its hours
  *          (session 138), which gave the foreseen load fewer hours than the rule (note, section 10, item 15);
- *   shift  each whole day, shift percent of the day's energy leaves its most expensive hours (24 x shift / 100 of
+ *   shift  each whole day, shift percent of the day's energy leaves its dearest hours (24 x shift / 100 of
  *          them, the last one in part) and is spread over the day's other hours at one level (shiftOf below), so the
  *          day's energy is unchanged. A day with an hour missing is not shifted. Until chain 1010 the energy was
  *          added to the day's cheapest hours alone.
@@ -295,8 +297,9 @@ export const shortMonth = (m: string) => new Date(`${m}-15T12:00:00Z`).toLocaleS
 /** The load in words, for the summary sentence. */
 export function loadWords(x: Inputs): string {
   const size = `${x.mw.toLocaleString("en-US")} MW`;
-  if (x.run === "hours") return `A ${size} load that turns off in the ${x.n.toLocaleString("en-US")} most expensive hours of each year`;
-  if (x.run === "share") return `A ${size} load that turns off in the most expensive ${x.pct} percent of hours`;
+  // chain 1010, SIT-04: what the load does under the rule the page prices, not the hours hindsight would choose
+  if (x.run === "hours") return `A ${size} load that may turn off in up to ${x.n.toLocaleString("en-US")} hours a year, chosen the day before`;
+  if (x.run === "share") return `A ${size} load that may turn off in up to ${x.pct} percent of the year's hours, chosen the day before`;
   // chain 1010, SIT-03: the energy goes to the day's other hours at one level, and the sentence says what that asks of the connection
   if (x.run === "shift") return `A ${size} load that moves ${x.shift} percent of each day's energy out of the day's dearest hours and spreads it over the others (it ${connectionWords(x)})`;
   return `A flat ${size} load`;

@@ -327,7 +327,7 @@ export function statOf(a: Answers, stat: string): number | null | undefined {
 // caller hands over `rows`, a function that reads one Supabase table with PostgREST parameters, so that each reads the
 // live set its own way and the arithmetic is one. The ways of running are the page's own (lib/datacenter.ts,
 // monthsRuled): a flat load; the load's own flexible way when "Your load" is flexible, else the form's default of a
-// load off in the 100 most expensive hours of each year; and a load that shifts its energy within each day, the form's
+// load that may turn off in up to 100 hours a year, chosen the day before; and a load that shifts its energy within each day, the form's
 // default share when "Your load" does not shift.
 // ---------------------------------------------------------------------------------------------------------------------
 // No import of lib/datacenter.ts here, so that Node runs this file as it is (scripts/check-values.mjs,

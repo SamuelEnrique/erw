@@ -58,7 +58,8 @@ class Datacenters(unittest.TestCase):
         load = src("site", "app", "cost-of-power", "LoadForm.tsx")
         self.assertIn(">How it runs</legend>", load)
         self.assertIn(">Show</button>", load)
-        self.assertIn('"Flexible: off in', src("site", "lib", "datacenter.ts"))
+        # chain 1010, SIT-04: the flexible choices say what the load does ("may turn off in ..., chosen the day before")
+        self.assertIn('"Flexible: may turn off in', src("site", "lib", "datacenter.ts"))
 
 
 class About(unittest.TestCase):

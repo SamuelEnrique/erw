@@ -26,7 +26,7 @@ scenario, and the folds are the two CSV downloads.
 | Grid | ERCOT, CAISO, SPP (next paragraph) | ERCOT |
 | Region | every hub and zone of that grid whose public price the warehouse holds; in ERCOT the load zones first, then the trading hubs | the grid's main hub; in ERCOT the North load zone |
 | Size | megawatts of load at the meter | 100 |
-| How it runs | flat; off in a number of the most expensive hours of each year; off in a share of hours; or a share of each day's energy moved out of the day's dearest hours and spread over the others. A load that is not flat is judged on a rule it could follow (below), with the same load "if perfectly foreseen" beside it | flat |
+| How it runs | flat; flexible, a load that "may turn off in up to 100 hours a year, chosen the day before" (the number is the reader's; the hours are chosen by the rule below, on day-ahead prices, and are not the year's dearest, which no load knows ahead); the same for a share of the year's hours; or a share of each day's energy moved out of the day's dearest hours and spread over the others. A load that is not flat is judged on a rule it could follow (below), with the same load "if perfectly foreseen" beside it | flat |
 | How it buys | real time, or day-ahead; and, in the browser only, a contract for a share of the energy at a typed price | real time |
 | Power per GPU | kW | 1.275 |
 | Facility overhead ratio | facility power over IT power (PUE) | 1.56 |

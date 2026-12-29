@@ -174,7 +174,7 @@ const code = await withBrowser(async ({ go, evaluate, unlock, send, requests, sl
   check(/NVIDIA DGX H100/.test(s.fields[1].source) && /Uptime Institute, Global Data Center Survey 2024/.test(s.fields[2].source), "the power per GPU and the overhead ratio cite the page's two sources");
   check(s.fields.filter((f) => /No cited/.test(f.source)).map((f) => f.key).join() === "growth,upfront,life", "the three defaults with no source say so", s.fields.filter((f) => /No cited/.test(f.source)).map((f) => f.key).join());
   check(/Lazard, Levelized Cost of Energy\+, June 2025: "60% debt at an 8% interest rate and 40% equity at a 12% cost"\. The default is that weighted cost, 0\.6 x 8 \+ 0\.4 x 12 = 9\.6 percent/.test(s.fields[7].source) && Number(s.fields[7].value) === 9.6, "the hurdle rate is Lazard's weighted cost, with the sentence it comes from (session 196)", s.fields[7].source);
-  check(s.fields[0].options.length === 2 && /^Flat: the same in every hour$/.test(s.fields[0].options[0].text) && /^Flexible: off in the 100 most expensive hours of each year$/.test(s.fields[0].options[1].text) && s.fields[0].options.every((o) => !o.off),
+  check(s.fields[0].options.length === 2 && /^Flat: the same in every hour$/.test(s.fields[0].options[0].text) && /^Flexible: may turn off in up to 100 hours a year, chosen the day before$/.test(s.fields[0].options[1].text) && s.fields[0].options.every((o) => !o.off),
     "how the load runs offers the two ways the page computed", s.fields[0].options.map((o) => o.text).join(" | "));
   check(s.resetAll === "Reset all of A" && s.copy === "Copy A to B", "one Reset for all, and Copy A to B", `${s.resetAll}; ${s.copy}`);
   check(JSON.stringify(s.rows) === JSON.stringify(["price", "bill", "gpu", "bad", "off", "pv", "level", "allin", "differs", "against"]), "eight rows in order, then the row in words and B against A", s.rows.join(", "));
@@ -234,7 +234,7 @@ const code = await withBrowser(async ({ go, evaluate, unlock, send, requests, sl
   await noRequest("pointing at a bar", () => send("Input.dispatchMouseEvent", { type: "mouseMoved", x: box.x, y: box.y }));
   const hover = await evaluate(STATE);
   check(/moved by .+: levelized power per GPU-hour is USD [\d.]+ at [\d,.-]+ and USD [\d.]+ at [\d,.-]+; USD [\d.]+ at /.test(hover.readout) && hover.readout === first.title, "pointing at a bar states the two values and the step", hover.readout);
-  check(/^How the load runs, the other way \(the same in every hour\): USD [\d.]+ per GPU-hour; USD [\d.]+ as it is \(off in the 100 most expensive hours of each year\)\.$/.test(s.bars.find((b) => b.key === "run").title), "the way of running has one step, the other way, stated with both figures", s.bars.find((b) => b.key === "run").title);
+  check(/^How the load runs, the other way \(the same in every hour\): USD [\d.]+ per GPU-hour; USD [\d.]+ as it is \(may turn off in up to 100 hours a year, chosen the day before\)\.$/.test(s.bars.find((b) => b.key === "run").title), "the way of running has one step, the other way, stated with both figures", s.bars.find((b) => b.key === "run").title);
   await shot("datacenter-scenarios-compared-desktop", 1280);
 
   // 7: no word of recommendation. "A bad month" is the page's own headline: the top tenth of 36 months, a rank.
