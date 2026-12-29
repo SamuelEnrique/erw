@@ -64,6 +64,11 @@ gatherers' notes (`store/g1_note.md` to `g4_note.md`, `a_notes.md`).
 | tikr.com | its terms page could not be read, so nothing was opened | g18 |
 | nasdaq.com | its robots file timed out, so nothing was asked | g18 |
 | congress.gov | its robots file shuts ClaudeBot out by name; nothing was taken (25 December) | g21 |
+| blade-energy.com, weatherford.com | their terms bar "any robot, spider or other automatic device, process or means to access the Website for any purpose" (29 December) | g22 |
+| halliburton.com | its terms bar any page scrape, robot, spider or other automatic script (29 December) | g22 |
+| energyconnects.com | its robots file shuts ClaudeBot out by name (29 December) | g22 |
+| nov.com, assets.nov.com | the terms page shows the reader a title and menus and no text, so its terms could not be read: held closed. One specification sheet was opened before that was seen; no row is made of it (29 December) | g22 |
+| breakthroughenergy.org | the terms address gives the reader only the home page's text, so its terms could not be read: held closed, nothing opened (29 December) | g23 |
 
 Terms that allow reading and bar reproducing: goodwinlaw.com (g12), dcvc.com and justclimate.com (g15). Their
 pages were read; the fact stands in our words, the page's own words are copied into no file of this chain, and
