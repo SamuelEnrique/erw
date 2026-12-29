@@ -121,7 +121,7 @@ Inside "What did it earn?", under the income table. Both are `capView` in `site/
 **What the model cannot see** (the one sentence under the income table says the first of these; the page's hover reasons and `cost_of_power.md` say the rest):
 
 - The plant is the grid's whole fleet by the hour, scaled to the reader's size, not one site (3.2); it is paid the hub's price, not its own node's, and no basis is modeled.
-- Nothing is curtailed, no clipped energy is recovered, and no negative-price clause applies: in an hour priced below zero the fleet still sells (3.1, 3.2).
+- The output is what the fleet sold after curtailment (EIA-930's generation holds no curtailed energy), and the model stops nothing more: no clipped energy is recovered, and no negative-price clause applies: in an hour priced below zero the fleet still sells (3.1, 3.2). (Chain 1010, item GEN-12: the page and this line said "nothing is curtailed", which read as if the fleet's output were uncurtailed.)
 - No capacity payment, no ancillary service, no renewable energy certificate, no tax credit: energy at the hub price alone (a battery's ancillary revenue is on What a battery earns).
 - The peaker has no start cost, no minimum run and no outage; it runs in every hour the price is above fuel plus variable O&M (3.4).
 - A contract (11.1) is a share of the energy at a fixed price (or a toll on a share of the capacity): no shape, no settlement point, no credit.
