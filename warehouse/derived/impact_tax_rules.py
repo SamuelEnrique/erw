@@ -112,8 +112,14 @@ def severance_rows(d):
             for v in p.get("variants", []):
                 base = p["base"][0]
                 cite = src[base["cite"]]
+                # chain 1010, TAX-01: Louisiana condensate now holds the oil product's two variants under the same ids, so a
+                # variant id already given to another product of the state takes its own product in front (the oil rows keep
+                # the ids they had): erw_tax:la:la_oil_post2025 for oil, erw_tax:la:condensate_la_oil_post2025 for condensate
+                vid = f"erw_tax:{st.lower()}:{v['id']}"
+                if any(o["event_id"] == vid for o in out):
+                    vid = f"erw_tax:{st.lower()}:{product}_{v['id']}"
                 out.append(dict(
-                    event_id=f"erw_tax:{st.lower()}:{v['id']}", event_date=READ_ON, event_type="severance_tax",
+                    event_id=vid, event_date=READ_ON, event_type="severance_tax",
                     parties=cite["publisher"], entity_ids="", mw="", price="", currency="", status="held",
                     source=f"{NAMESPACE[cite['publisher']]}:{base['cite']}", source_url=cite["url"],
                     x_state=st, x_tax="severance", x_product=product, x_rule=v["id"], x_rule_name=v["label"],

@@ -29,7 +29,7 @@ export const COLUMN_HELP: Record<(typeof COLUMNS)[number], string> = {
   oil_price: "USD per bbl; blank: the month's WTI Cushing mean from the warehouse",
   gas_price: "USD per Mcf; blank: the month's Henry Hub mean (USD per MMBtu, times 1.034 MMBtu per Mcf)",
   condensate_price: "USD per bbl; blank: the month's WTI Cushing mean",
-  completion_date: "YYYY-MM-DD; Louisiana's oil rate, and the windows of the horizontal, deep and high-cost gas rules",
+  completion_date: "YYYY-MM-DD; Louisiana's oil and condensate rate, and the windows of the horizontal, deep and high-cost gas rules",
   depth_ft: "true vertical depth, feet (Louisiana deep wells)",
   horizontal: "yes or no (Louisiana horizontal wells)",
   days_produced: "producing days in the month (Louisiana stripper and incapable oil wells); blank: the calendar days",
@@ -260,8 +260,10 @@ function notHeld(o: Option, month: string): string {
 /** The calculator's input for one well-month and product at the base rate (no option). */
 export function baseInput(rules: Rules, r: WellMonth, product: Product, price: number): Input {
   const x: Input = { state: r.state, product, volume: r.vol[product] ?? 0, price };
-  if (r.state === "LA" && product === "oil") {
-    // La. R.S. 47:633: 6.5 percent for a well completed on or after July 1, 2025, else 12.5 percent
+  if (r.state === "LA" && rules.states.LA.products[product]?.variants?.length) {
+    // La. R.S. 47:633: 6.5 percent for a well completed on or after July 1, 2025, else 12.5 percent. Chain 1010, TAX-01:
+    // condensate too, by the Department of Revenue's return (one rate code, 1N, for oil and condensate), so the
+    // completion is passed for every Louisiana product that has variants
     x.variant = r.facts.completion && r.facts.completion >= "2025-07-01" ? "la_oil_post2025" : "la_oil_pre2025";
   }
   if (r.state === "LA") x.transport = r.facts.transport ?? 0;
@@ -477,7 +479,7 @@ export function analyzeLease(rules: Rules, engine: Engine, rows: WellMonth[], op
       const res = engine.compute(rules, x);
       line.base = res.baseTotal;
       line.fees = res.fees.reduce((a, f) => a + f.amount, 0);
-      if (r.state === "LA" && product === "oil") line.notes.push(r.facts.completion ? `completed ${r.facts.completion}: ${pctTxt(res.base[0].rate)}` : `completion_date not given: ${pctTxt(res.base[0].rate)}, the rate for wells completed before July 1, 2025`);
+      if (r.state === "LA" && prod.variants?.length) line.notes.push(r.facts.completion ? `completed ${r.facts.completion}: ${pctTxt(res.base[0].rate)}` : `completion_date not given: ${pctTxt(res.base[0].rate)}, the rate for wells completed before July 1, 2025`);
       // the reader's ticks: one rate-group option per product, and the credit (Texas oil)
       const own = ticks.map((id) => optionOf(rules, r.state, product, id)).filter((o): o is Option => !!o);
       const rate = own.filter((o) => o.group === "rate"), credit = own.find((o) => o.group === "credit");

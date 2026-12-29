@@ -340,7 +340,8 @@ def analyse(rules, rows, book, ticks=None):
                     continue
                 price = held[0]
             kw = dict(transport=r["transport"] if r["state"] == "LA" else 0.0)
-            if r["state"] == "LA" and product == "oil":
+            # chain 1010, TAX-01: condensate too, since the rules file gives it the oil product's two variants
+            if r["state"] == "LA" and rules.product("LA", product).get("variants"):
                 kw["variant"] = "la_oil_post2025" if r["completion"] and r["completion"] >= "2025-07-01" else "la_oil_pre2025"
             if r["state"] == "NM":
                 kw.update(district_rate=r["district"]["rate"] if r["district"] else 0.0, royalty_pct=r["royalty"], trucking=r["trucking"])

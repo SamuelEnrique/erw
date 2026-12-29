@@ -112,6 +112,8 @@ async function CalculatorView() {
                       : b.rate === "choice" ? b.choices!.map((c) => c.label).join("; ") : "your production unit's rate (by county, district and suffix)"}
                     {b.effective ? `; effective ${b.effective}` : ""}. <a href={rules.sources[b.cite].url}>{rules.sources[b.cite].title}</a>
                     {b.code ? <>; <a href={rules.sources[b.code.cite].url}>{b.code.section}</a></> : null}
+                    {/* chain 1010, TAX-01: a product whose rate follows a return and not its statute's paragraph says so here too */}
+                    {b.rate === "variant" && pr.variant_note ? <span data-variant-note={p}> {pr.variant_note}{pr.variant_note_cite ? <> <a href={rules.sources[pr.variant_note_cite].url}>{rules.sources[pr.variant_note_cite].title}</a>.</> : null}</span> : null}
                   </li>
                 )),
                 ...pr.options.map((o) => (
