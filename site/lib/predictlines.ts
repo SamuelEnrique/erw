@@ -34,6 +34,18 @@ export function filingMonths(f: OperatorFiling | null | undefined): FilingMonth[
 /** The filing's hours fit best moved by this many hours; null when the file does not say or says none. */
 export const filingShift = (f: OperatorFiling | null | undefined): number | null => (typeof f?.best_shift_hours === "number" && f.best_shift_hours !== 0 ? f.best_shift_hours : null);
 
+/** Chain 1010 (FOR-14): the filed forecast is stamped an hour early when it fits the demand best moved by one hour and
+ *  its error so moved is under 0.8 of the unmoved one (PJM's, in the Mid-Atlantic and PJM's own place). Its highest hour
+ *  is then an hour off by the stamp, not by the forecaster, and the page does not score the hour of its peak. The
+ *  forecast build is to move those hours by the same rule; once it has, the file's best shift is 0 and this is false. */
+export function stampedEarly(f: OperatorFiling | null | undefined): boolean {
+  const moved = f?.shift_mape_last_2_years?.["1"], as_filed = f?.shift_mape_last_2_years?.["0"];
+  return f?.best_shift_hours === 1 && typeof moved === "number" && typeof as_filed === "number" && as_filed > 0 && moved < 0.8 * as_filed;
+}
+/** The sentence the peak's table carries for such a place: the operator's name where the place is PJM's. */
+export const stampedEarlyWords = (place: string): string =>
+  `${place === "ba-pjm" || place === "region-mida" ? "PJM's" : "This operator's"} forecast is stamped an hour early in EIA's file, so its peak hour is not scored here.`;
+
 // ---- The separate line "with the weather forecast" (section 19) -----------------------------------------------------
 
 export type WeatherForecast = {
