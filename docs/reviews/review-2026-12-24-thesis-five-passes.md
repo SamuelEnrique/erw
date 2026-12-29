@@ -77,6 +77,25 @@ are in `thesis/figures_v6/`.
     right only as the page prints it", written for one company, made one reader refuse nine rows of the leader's
     prospectus for "USD" where the filing prints "$". The convention is now stated on page 2 (a "$" in a filing
     made with the SEC by a company of the United States is written USD) and the rows were read again.
+12. **Pass 5 (29 December), the desks.** The seed and map desk opened one specification sheet on nov.com before
+    that host's terms could be read; no row was made from it and the host is now held closed. It read two or
+    three kept pages in one command about six times. Some of its rows rest on kept copies of five hosts whose
+    terms nobody had read (khoslaventures.com, gtcanalytics.com, esgtoday.com, isra-tech.net, calgary.tech); a
+    second reader then read them, and asked khoslaventures.com once for its policy: three show a privacy policy
+    and no terms, gtcanalytics.com shows no link to any, and ESG Today's license viewing for personal,
+    non-commercial use and bar copying. The growth desk read three pages of geoexpro.com, a host with no terms,
+    against two allowed: my brief to it said one of the two had been used, which was wrong. It asked one exhibit
+    on sec.gov at an address taken from a search result, and did not read the clock every ten minutes.
+13. **ESG Today's sentences were copied.** Two rows of pass 5's gather copied that paper's sentences and were
+    committed (bf13e32021) before a second reader read its terms. The rows now describe the passages and copy
+    nothing, but the words stay in that commit on this branch. Three rows of earlier passes (Q2, Q11, ZW3 of the
+    store) copy its words too and are left as they are. Version 8 copies no word of it. For your ruling 18.
+14. **Version 8 does not do all of its directions.** Its editor fitted 26,000 words by leaving out parts of
+    three of the seven points of argument (the reported investors' names as a column; "where" and "whom to
+    call" as tables; the incumbents' purchases since 2020 and the Gulf's wells a year). It also wrote, and then
+    took out itself, a line on XGS Energy's purchase that rested on the titles of search results alone.
+15. **A clock time again.** I wrote the editor's start as 08:55 without a clock read after its launch, and
+    corrected it before the commit to what the clock had shown before.
 
 ## For your ruling
 
@@ -125,6 +144,27 @@ are in `thesis/figures_v6/`.
 17. **The figures.** The chart maker's open points: four figures taller than 2,000 pixels, and the colour of the
     reference lines (`thesis/v6_chart_note.md`). Chain 1002's drawings for three keys read megawatts by list
     position and must be brought to 1,054 before they draw version 6's pages file.
+18. **ESG Today (new, 29 December).** It has stood in the reported tier since version 2. Its terms, first read
+    on 29 December, license viewing for personal, non-commercial use, bar copying and say nothing of automated
+    reading. Answer taken: no word of it is copied, its two claims in version 8 (R4, R33) are described and
+    marked reported, and a check bars a quotation beside them. May it stand at all?
+19. **Hosts with no terms, again.** Version 8 newly cites gtcanalytics.com (S432). One row of geoexpro.com is
+    used, as the magazine's comment (R36), though three of its pages were read against two allowed. Keep?
+20. **Hosts closed in pass 5.** blade-energy.com, weatherford.com and halliburton.com (their terms bar robots),
+    energyconnects.com (its robots file names this reader), and two held closed because their terms pages gave
+    the reader no text: nov.com and breakthroughenergy.org. So the incumbents' tools of today rest on one
+    major's own page (S436) and a third party's list named as such; three majors' pages are "not readable by us".
+21. **A "$" on a Canadian agency's page.** Emissions Reduction Alberta's sums are printed as its page prints
+    them and read once as Canadian dollars, our reading, in no total; TerraFerno's "$15.5 million" likewise.
+22. **XGS Energy's purchase** is on no page read, so version 8 does not even say its price was not found.
+    Should a paper be opened for it?
+23. **Three choices of the editor of version 8.** A clause of the scope rule on established suppliers ("twenty
+    years in the trade"), its wording; page 18's check, which reads every table row of that page as a supplier,
+    left as it is, so two tables became lists; and the limit of 26,000 words kept against the content named
+    under item 14 above. Is the limit or the content to give way?
+24. **Two sums stated two ways.** Blue Mountain's price is USD 4,435 a kilowatt on the buyer's 20 MW "facility"
+    and USD 4,032 on its 22 MW "generating capacity", both printed. The tax line shows the 5-year class beside
+    15 years straight line, as a second assumption of ours.
 
 ## What you asked for, point by point
 
