@@ -14,7 +14,9 @@ export type Held = { table: string; variables: string[]; rows: HourRow[] };
 
 /** The tables, variables and grids set A's questions 1 and 2 read; the check reads the same. */
 export const KNOW_YOUR_GRID = {
-  entities: ["eia930:ERCO", "eia930:CISO"],
+  // chain 1010 (TEA-02): ERCOT and SPP, where it was ERCOT and CAISO. Both operators run on Central time, so a UTC day cuts both at
+  // the same local hour; a UTC day ends in the middle of California's evening peak.
+  entities: ["eia930:ERCO", "eia930:SWPP"],
   tables: [
     { table: "eia930_all_demand", variables: ["demand_mw"] },
     { table: "eia930_all_generation", variables: ["net_generation_mw", "net_generation_natural_gas_mw"] },

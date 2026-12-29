@@ -24,7 +24,8 @@ export const PROBLEM_DECISIONS: ProblemDecision[] = [
     source: "docs/methods/problem_sets.md, \"How an answer is made\" and \"Dated editions\"; Samuel's ruling 8a of 14 October 2026.", session: "sessions 44 and 293" },
   { key: "full-day", sets: [A],
     text: "Questions 1 and 2 take the newest UTC day both the demand and the generation tables hold in full: 24 hours, both grids, every variable asked. The worked example takes the day before when both grids' demand holds its 24 hours.",
-    def: "The newest whole UTC day of both tables. A day with an hour missing in either grid is passed over, never filled.",
+    // chain 1010 (TEA-02): the two grids are ERCOT and SPP, where they were ERCOT and CAISO
+    def: "The newest whole UTC day of both tables, for ERCOT and SPP: both operators run on Central time, so a UTC day cuts both grids at the same local hour (ERCOT and CAISO until 29 December 2026). A day with an hour missing in either grid is passed over, never filled.",
     source: "EIA, Hourly Electric Grid Monitor (Form EIA-930), as eia930_all_demand and eia930_all_generation hold it; site/lib/gridday.ts.", session: "session 369" },
   { key: "battery-day", sets: [A, D],
     // chain 1010 (TEA-01): Know your grid's question 3 adds the thirty latest days both grids hold, where it took one

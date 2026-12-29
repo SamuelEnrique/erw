@@ -15,7 +15,7 @@ Energy Research Warehouse (ERW). Five sets of five questions for a class, writte
 - **All hubs, named and counted (ruling 4).** Set B question 2 names every hub of `cost_of_power_monthly` with its grid (two are CAISO's: NP15 and SP15) and says how many there are. No month is complete at all seven: ISO-NE's internal hub misses hours in most months (720 of 744 hours in August 2026, 576 of 720 in September; whole only in November and December 2024, January and March 2026). So the question takes the latest month in which every hub holds at least 95 percent of its hours, and the worked solution names each hub that is short with its hours, each a checked number. On 14 October 2026 that is August 2026. Until session 288 it read "all six ISO hubs" and listed seven.
 - **The storm's days against as many normal days (ruling 6a).** Set E question 5 sets what the solar plant earned over the event window (18 days for Uri) against the mean baseline day of the same event (the same dates of earlier years) times the window's days. The keys are `mrs|<inputs>|<event>|days`, `|base_mean` and `|base_window`, recomputed from `lib/merchant.ts`'s `stress()`. Until session 288 the window was set against one normal week, seven days, which made the ratio about 2.6 times too large.
 - **What the bill questions value (session 10229, the problems audit's finding 1).** B3 and B4 name the price their key uses: the kWh on the meter, with no losses added, at the load-weighted real-time price of the bill's hub (the CAISO NP15 for PG&E, the ERCOT hub average for Oncor) in the latest complete month, against the bill as /learn/bill builds it, without taxes and local fees. Until then the question asked "how many dollars are wholesale energy" alone; at the month's simple mean, or with the losses counted, the answer differs in its units digit.
-- **The ratio questions (ruling 7a)** ask in the order a student reads: "ERCOT's peak was how many times CAISO's?" (A1, A3, C1, C5).
+- **The ratio questions (ruling 7a)** ask in the order a student reads: "ERCOT's peak was how many times SPP's?" (A1, and in the same order A3, C1, C5).
 
 ## Dated editions, the teacher's copy and the rows (session 293, Samuel's ruling 8a)
 
@@ -71,9 +71,9 @@ such figures (`calc|<op>|<A>|<B>`). The rule picks the day, month or row; the wo
 
 | Set, question | Table(s) | The rule |
 |---|---|---|
-| A, example | `eia930_all_demand` | Question 1's method on the UTC day before (when both grids' demand holds 24 hours there; else the same day): the two peaks and their ratio |
-| A1 | `eia930_all_demand`, `eia930_all_generation` | The newest UTC day both tables hold in full (24 hours, ERCOT and CAISO, demand and both generation variables): each grid's highest hour, ERCOT's over CAISO's |
-| A2 | `eia930_all_generation` | The same day: the 24 hours of natural gas over the 24 hours of all net generation, each grid, in percent |
+| A, example | `eia930_all_demand` | Question 1's method on the UTC day before (when both grids' demand holds 24 hours there; else the same day): ERCOT's and SPP's peaks and their ratio |
+| A1 | `eia930_all_demand`, `eia930_all_generation` | The newest UTC day both tables hold in full (24 hours, ERCOT and SPP, demand and both generation variables): each grid's highest hour, ERCOT's over SPP's. ERCOT and CAISO until chain 1010 (29 December 2026): both operators of the pair now asked run on Central time, so the UTC day cuts both grids at the same local hour, where it ended in the middle of California's evening peak |
+| A2 | `eia930_all_generation` | The same day, ERCOT and SPP: the 24 hours of natural gas over the 24 hours of all net generation, each grid, in percent |
 | A3 | `storage_daily_cycle` | The thirty latest days both ERCOT (`eia930:ERCO`, EIA-930) and CAISO (`caiso:ISO`, CAISO's own) hold in the last 75 days, named by the first and the last (fewer when fewer are held, or when a day inside the range is held by one grid only: the range then starts after it): the sum of `mwh_discharged`, CAISO's over ERCOT's. One day, the latest both held, until chain 1010 (29 December 2026): one day of batteries is an odd day as often as not |
 | A4 | `carbon_intensity_daily` | The latest day both are held: `intensity_generation`, ERCOT's less CAISO's |
 | A5 | `storage_daily_cycle`, `eia930_all_demand` | The latest run of up to thirty days in a row, each an ERCOT battery day whose Central-time day of hourly demand is whole: the run's discharge over the run's demand, in percent. The newest such day alone until chain 1010 (29 December 2026) |
@@ -109,7 +109,7 @@ no input, so nothing is editable in place.
 | Key | The choice | Default | Source |
 |---|---|---|---|
 | `live` | Live sets ask of the newest rows; a dated edition keeps its day's | rebuilt at most hourly; the edition of 15 October 2026 | this note; ruling 8a |
-| `full-day` | Set A's day | the newest UTC day both tables hold whole | EIA-930; `site/lib/gridday.ts` |
+| `full-day` | Set A's day | the newest UTC day both tables hold whole, for ERCOT and SPP | EIA-930; `site/lib/gridday.ts` |
 | `battery-day` | A battery question's days | the latest days the daily cycle holds, whatever their hours: thirty that both grids hold for A3's sum, one for a day's hours | `storage_daily_cycle` (no hour count); `site/lib/problemdays.ts` |
 | `local-day` | A5's demand days | Central time, local midnight to local midnight, only whole days, up to thirty in a row | ERCOT's local day; `site/lib/problemdays.ts` |
 | `complete-month` | A month question's month | `rt_hours` equal to `hours_in_month` | ruling 5a |
