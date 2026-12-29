@@ -47,6 +47,8 @@ import { predictPriceHubs } from "@/lib/predictfiles";
 // chain 1010 (FOR-01, FOR-02): where the operator's forecast is not set beside the ERW's, and why
 import { NOT_COMPARED_WHY, NOT_COMPARED_WORDS, notCompared, type NotCompared } from "@/lib/predict";
 import { predictDir } from "@/lib/predictfiles";
+// chain 1010 (FOR-14): a filed forecast stamped an hour early has no score of its peak's hour
+import { stampedEarly, stampedEarlyWords } from "@/lib/predictlines";
 import { MoreHubsSection } from "./realtime";
 
 type Raw = Record<string, string | string[] | undefined>;
@@ -477,6 +479,8 @@ function ReportCard({ slots, s, index, scores, metric }: { slots: Slot[]; s: Ser
       : <NotHeld key="d" why="No count of days is in the file." />,
       ...FOUR.map((m) => {
         const v = p.methods?.[m]?.[field];
+        // chain 1010 (FOR-14): the hour of the operator's peak is not scored while its forecast is stamped an hour early
+        if (m === "operator" && (field === "hour_exact_pct" || field === "hour_within_1_pct") && stampedEarly(x.ser.operator_filing)) return <NotHeld key={m} words="not scored" why={stampedEarlyWords(x.slot.place.place)} />;
         return v === null || v === undefined
           ? <NotHeld key={m} words={m === "operator" ? shortHeld(x.ser!.operator_held) : "not held"} why={m === "operator" && x.ser!.operator_held ? `${OPERATOR}: ${x.ser!.operator_held}.` : "No score of the peak is in the file for this method and span."} />
           : <Num key={m} check={pfKey(file, ["series", "demand", "peak", span, "methods", m, field])} raw={v} source={`${methodWords(m)}, ${placeWords(x.slot.place)}, ${words.toLowerCase()} (${when}): ${what}. site/data/${file}.`}>{field === "mae" || field === "mape" ? scoreWords(v, field, unit) : pctWords(v)}</Num>;
@@ -532,6 +536,9 @@ function ReportCard({ slots, s, index, scores, metric }: { slots: Slot[]; s: Ser
               ...PEAK_HOURS.map(([field, name, what]) => ({ key: `${span}|${field}`, name: <span className="cursor-help" title={`${what[0].toUpperCase()}${what.slice(1)}.`}>{words}: {name}, %</span>,
                 cells: info.map((x) => peakCells(x, span, field, words, what)) })),
             ])} />
+          {info.filter((x) => x.ser && stampedEarly(x.ser.operator_filing)).map((x) => (
+            <p key={x.slot.mark} className="mt-1 max-w-3xl text-sm" data-fc-peak-held={x.slot.place.place}>{stampedEarlyWords(x.slot.place.place)}</p>
+          ))}
         </div>
       ) : null}
       {weathered ? (
