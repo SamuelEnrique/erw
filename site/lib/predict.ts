@@ -145,13 +145,22 @@ export const METHOD_WORDS: Record<string, string> = {
   // session 10405: the fourth candidate of the choice rule (the contract's change of session 10601)
   regression_recent: "Regression with the recent days",
 };
-export const methodWords = (id: string) => METHOD_WORDS[id] ?? id.replace(/_/g, " ");
+/** Chain 1010 (FOR-08): the plain rule the files call `yesterday` repeats the latest whole day held when the forecast is
+ *  made. For demand, wind, solar and the real-time price that day is two days before the day forecast (the forecast is
+ *  made the day before, from data through the day before that: on the files of 25 December 2026 the column equals what
+ *  happened 48 hours earlier in 792 of Texas's 816 hours held), so the rule is named by what it reads. Only the
+ *  day-ahead price's rule repeats the day before (its prices are published before the forecast is made): a caller
+ *  drawing the day-ahead price passes "price" and keeps the names above. */
+export const TWO_DAYS_WORDS = "Same hour two days before";
+export const TWO_DAYS_SHORT = "Two days before";
+const twoDaysBefore = (id: string, series?: string) => id === "yesterday" && series !== "price";
+export const methodWords = (id: string, series?: string) => (twoDaysBefore(id, series) ? TWO_DAYS_WORDS : METHOD_WORDS[id] ?? id.replace(/_/g, " "));
 /** Session 10409: a sentence of a file that names a method by its id ("the method chosen now is regression_recent"),
  *  with the id put in the page's words; anything that is not a method's id is left as the file wrote it. */
 export const plainMethods = (words: string) => words.replace(/\b[a-z]+(?:_[a-z0-9]+)+\b/g, (id) => (METHOD_WORDS[id] ? METHOD_WORDS[id].toLowerCase() : id));
 /** A method's name at the head of a table's column, where its full name is on hover. The model's keeps its two words. */
 export const METHOD_SHORT: Record<string, string> = { erw: LABEL, operator: "Operator", yesterday: "Yesterday", week_ago: "Week ago", regression: "Regression", flexible: "Flexible", regression_recent: "Regression, recent" };
-export const methodShort = (id: string) => METHOD_SHORT[id] ?? methodWords(id);
+export const methodShort = (id: string, series?: string) => (twoDaysBefore(id, series) ? TWO_DAYS_SHORT : METHOD_SHORT[id] ?? methodWords(id, series));
 /** The four methods the page sets side by side everywhere (the chain's list), then any other the score file names and
  *  scores for the series (a method with no row at all for a series has no column there: the flexible model of price
  *  is not a column of demand's tables). */

@@ -40,8 +40,10 @@ function Blank({ what, words, why, k }: { what: string; words: string; why: stri
   );
 }
 const NotHeld = ({ words = "not held", why }: { words?: string; why: string }) => <span className="cursor-help text-muted" title={why} data-not-held="1">{words}</span>;
-const lineWords = (id: string) => LINE_METHOD_WORDS[id] ?? methodWords(id);
-const lineShort = (id: string) => LINE_METHOD_SHORT[id] ?? methodShort(id);
+// chain 1010 (FOR-08): the plain rule of the real-time price repeats the hour two days before and is named so; the
+// day-ahead price at a hub repeats the day before and keeps "Yesterday" (lib/predict.ts methodWords: "price" keeps it)
+const wordsOfLine = (id: string, series?: string) => LINE_METHOD_WORDS[id] ?? methodWords(id, series);
+const shortOfLine = (id: string, series?: string) => LINE_METHOD_SHORT[id] ?? methodShort(id, series);
 const spanWords = (p: { first_day: string | null; last_day: string | null } | null | undefined) => (p?.first_day && p?.last_day ? `${p.first_day} to ${p.last_day}` : "days the file does not say");
 const bandOf = (hours: LineHour[]) => (hours.some((h) => h.lo !== null && h.hi !== null) ? { lo: hours.map((h) => h.lo), hi: hours.map((h) => h.hi), name: "" } : undefined);
 const real = <T,>(rows: (T | null)[]): T[] => rows.filter((r): r is T => r !== null);
@@ -82,6 +84,8 @@ const MARKET: Record<Market, { what: string; other: string | null; otherName: st
  *  backtest from 2016 by year. */
 function PriceBlock({ market, k, title, h, file, hi, rowsColumns, rows, rowsPlace, rowsSeries, methods, madeRule, methodNote, cuts: cutWords, metric, asked, tz, foot }: BlockProps) {
   const M = MARKET[market];
+  const lineWords = (id: string) => wordsOfLine(id, market === "dah" ? "price" : undefined);
+  const lineShort = (id: string) => shortOfLine(id, market === "dah" ? "price" : undefined);
   const mark = (name: string, value: string | number) => ({ [`data-fc-${market}${name ? `-${name}` : ""}`]: value });
   if (h.status !== "shown") {
     return <div className="min-w-0" {...mark("", k)} {...mark("hub", h.hub)}><h3 className="mb-1 text-sm font-semibold">{title}</h3><Blank what={`${LABEL} of ${M.what}, ${h.hub}`} words={h.status} why={h.tomorrow_held ?? `The file's status of this hub is "${h.status}".`} k={`${market}|${k}`} /></div>;
