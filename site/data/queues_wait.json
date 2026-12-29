@@ -1,0 +1,24 @@
+{
+ "about": "The requests of Berkeley Lab's Queued Up data file that carry an operation date in the file's last year, by the status the file gives them, and the median months from request to operation over the operational ones (what /queues draws) and over every one (how Berkeley Lab's own sheet counts). Counts and medians only.",
+ "table": "lbnl_interconnection_queue",
+ "vintage": "2026 edition (through 2025)",
+ "input_retrieved": "2026-10-02T09:16:25Z",
+ "built_by": "warehouse/derived/queue_wait_statuses.py",
+ "year": 2025,
+ "with_operation_date": 304,
+ "by_status": {
+  "active": 33,
+  "operating": 171,
+  "suspended": 4,
+  "withdrawn": 96
+ },
+ "not_operational": 133,
+ "operational": {
+  "dated_in_order": 163,
+  "median_months": 65.28
+ },
+ "every_status": {
+  "dated_in_order": 296,
+  "median_months": 60.83
+ }
+}
