@@ -36,6 +36,36 @@ export function priceCells(p: PricePlace, year: string): { negative: number[][];
   return { negative: neg, held, basis: [...bases].sort().join(" and ") };
 }
 
+/** Chain 1010, item PRI-03: a market's name in words ("rt" and "da" are the file's). */
+export const marketWords = (basis: string): string => (basis === "rt" ? "real time" : basis === "da" ? "day-ahead" : basis);
+
+export type Stretch = { basis: string; points: { y: string; v: number }[] };
+/** Chain 1010, item PRI-03: a price place's drawn years (those with a share: whole years) as stretches of one market
+ * each, in the order of the years. A year's hours below zero are counted on real-time prices where the place holds
+ * 95 percent of the year's hours and on day-ahead prices otherwise, so a place can change market from one year to the
+ * next, and a share counted on one is not a point of the other's series. A new stretch starts where the market changes;
+ * a year with no share adds no point and ends no stretch. */
+export function priceStretches(p: Pick<PricePlace, "years" | "by_year">): Stretch[] {
+  const out: Stretch[] = [];
+  for (const y of p.years) {
+    const r = p.by_year[y];
+    if (!r || r.share_negative_pct === null || r.share_negative_pct === undefined) continue;
+    const last = out[out.length - 1];
+    if (last && last.basis === r.basis) last.points.push({ y, v: r.share_negative_pct });
+    else out.push({ basis: r.basis, points: [{ y, v: r.share_negative_pct }] });
+  }
+  return out;
+}
+
+/** Chain 1010, item PRI-03: the trend chart's lines for one price place, one line a stretch, each labelled with its
+ * market. colors: the place's color for a real-time stretch, then for a day-ahead one. */
+export function priceTrendLines(name: string, p: Pick<PricePlace, "years" | "by_year">, colors: [string, string]): { label: string; color: string; basis: string; points: { t: number; v: number }[] }[] {
+  return priceStretches(p).map((s) => ({
+    label: `${name}, ${marketWords(s.basis)}`, color: s.basis === "rt" ? colors[0] : colors[1], basis: s.basis,
+    points: s.points.map((x) => ({ t: Date.UTC(Number(x.y), 0, 1) / 1000, v: x.v })),
+  }));
+}
+
 /** A cell's share of hours below zero, percent; null when no hour of it is held. */
 export const shareOf = (neg: number, held: number): number | null => (held > 0 ? (100 * neg) / held : null);
 
