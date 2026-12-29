@@ -325,6 +325,11 @@ def set_c(rows, o: Out):
     c14 = next(t for t in cai if day_of(t) == "2020-08-14")
     o.calc("diff", o.put(r.key("eia930:CISO", "demand_max_pct_vs_baseline", chi), cai[chi]), o.put(r.key("eia930:CISO", "demand_max_pct_vs_baseline", c14), cai[c14]))
     o.words["c2"] += [day_of(chi)]
+    # chain 1010 (TEA-03): the two days' highest hours in MW, printed in the steps
+    _, cmw = ev("caiso_heat_2020", "eia930:CISO", "demand_max_mw")
+    if chi in cmw and c14 in cmw:
+        o.put(r.key("eia930:CISO", "demand_max_mw", c14), cmw[c14])
+        o.put(r.key("eia930:CISO", "demand_max_mw", chi), cmw[chi])
     r, pj = ev("elliott_2022", "eia930:PJM", "demand_max_mw")
     ptop = max((t for t in pj if t >= "2022-12-19"), key=pj.get)
     o.put(r.key("eia930:PJM", "demand_max_mw", ptop), pj[ptop])

@@ -16,6 +16,7 @@ import { EVENTS, ISO_NAMES, inputsKey, inputsOf, months, stat, stress, summary, 
 import { dayKey, KNOW_YOUR_GRID, newestCommonFullDay } from "@/lib/gridday";
 import { GUIDE, addGuide, inOrder } from "@/lib/problemkit";
 import { uriAfterShedWords, uriOrderWords } from "@/lib/uristorm";   // chain 1010, TEA-04
+import { august2020Words } from "@/lib/caisoaugust";
 import { dayCount, latestCommonDays, latestDays, latestRun } from "@/lib/problemdays";   // chain 1010, TEA-01
 // session 8901 (chain 507, part C): the four sets of the whole country, each in its own module, every figure a pf| key into
 // a committed page file (lib/pagefile.ts); registered after the five below (SETS, problemSet, and the guide)
@@ -355,13 +356,20 @@ async function setC(): Promise<Built> {
   const cai = await ev("caiso_heat_2020", "eia930:CISO", "demand_max_pct_vs_baseline");
   const chi = pick(cai, "max"), c14 = cai.find((x) => day(x.ts_utc) === "2020-08-14")!;
   const CH = r(chi, "caiso_heat_2020", "%"), C14 = r(c14, "caiso_heat_2020", "%");
+  // chain 1010 (TEA-03): the two days' highest hours in MW, printed in the steps beside the percentages
+  const cmw = await ev("caiso_heat_2020", "eia930:CISO", "demand_max_mw");
+  const mwOn = (ts: string) => cmw.find((x) => x.ts_utc === ts);
+  const MH = mwOn(chi.ts_utc), M14 = mwOn(c14.ts_utc);
+  const peaks: Part[][] = MH && M14 ? [[`The highest hour of ${day(c14.ts_utc)} was `, r(M14, "caiso_heat_2020", "MW"), ` and of ${day(chi.ts_utc)} `, r(MH, "caiso_heat_2020", "MW"), " (demand_max_mw)."]] : [];
   const q2: Question = {
     id: "c2", tables: [T],
     q: "CAISO, August 2020: on which day was the peak hour furthest above the same weekdays of earlier years, and by how many percentage points did it exceed 2020-08-14, the first day of rotating outages?",
     answer: [`${day(chi.ts_utc)}, `, CH, "; ", calc("diff", CH, C14, "percentage points"), " above 2020-08-14 (", C14, ")."],
     line: [CH, " - ", C14, " = ", calc("diff", CH, C14, "percentage points")],
-    steps: [["Read demand_max_pct_vs_baseline (event caiso_heat_2020) for each day and find the highest: ", CH, "."], ["2020-08-14: ", C14, "."], ["Subtract: ", calc("diff", CH, C14, "percentage points"), "."]],
-    why: "The outages came before demand peaked: supply fell short, not demand alone.",
+    steps: [["Read demand_max_pct_vs_baseline (event caiso_heat_2020) for each day and find the highest: ", CH, "."], ["2020-08-14: ", C14, "."], ["Subtract: ", calc("diff", CH, C14, "percentage points"), "."], ...peaks],
+    // chain 1010, TEA-03: "The outages came before demand peaked: supply fell short, not demand alone." said less than
+    // the hours do: the first outage day had the higher demand less wind and solar (lib/caisoaugust.ts)
+    why: august2020Words(),
   };
   const pj = await ev("elliott_2022", "eia930:PJM", "demand_max_mw");
   const ptop = pick(pj.filter((x) => x.ts_utc >= "2022-12-19"), "max");
