@@ -14,6 +14,7 @@ const P = {
   jediCosts: data("jedi_costs.json"), eiaCapex: data("eia_capex.json"), deflator: data("deflator.json"), capacity: data("capacity_factors.json"),
   sales: data("sales_tax.json"), income: data("income_tax.json"), property: data("property_rules.json"), taxable: data("jedi_taxable.json"), gas: data("gas.json"),
   exemptions: data("sales_exemptions.json"), coal: data("coal.json"), biopower: data("biopower.json"), csp_trough: data("csp_trough.json"),
+  solarOm: data("solar_om.json"),   // chain 1010, IMP-07: solar's default operating spending, as the page reads it
 };
 const ROWS = JSON.parse(fs.readFileSync(path.join(here, "..", "..", "tests", "fixtures", "forecast", "jedi_rows.json"), "utf8")).rows;
 const near = (a, b, rel = 1e-9, msg = "") => assert.ok(Math.abs(a - b) <= rel * Math.max(1, Math.abs(b)), `${msg} ${a} is not ${b}`);
@@ -67,8 +68,12 @@ test("construction at JEDI's own spending gives JEDI's own figure, and scales wi
 });
 
 test("operations: JEDI per MW times MW (DC for PV) times local content, each year", () => {
-  const x = { ...F.defaults(P, "utility_pv", "ca"), mw: 100, ilr: 1.3 };
+  // chain 1010, IMP-07: solar's default operating spending is 42 percent of JEDI's (EIA's running cost without the land
+  // lease, solar_om.json); the formula is checked at JEDI's own, 100, and the default at its share
+  assert.equal(F.defaults(P, "utility_pv", "ca").om, 42);
+  const x = { ...F.defaults(P, "utility_pv", "ca"), mw: 100, ilr: 1.3, om: 100 };
   const r = F.run(x, ROWS, P);
+  near(F.run({ ...x, om: 42 }, ROWS, P).operations.jobs.total, per("utility_pv", "ca", "operations", "total", "jobs") * 130 * 0.42);
   near(r.operations.jobs.total, per("utility_pv", "ca", "operations", "total", "jobs") * 130);
   near(r.operations.earnings.induced, per("utility_pv", "ca", "operations", "induced", "earnings") * 130 * toNow(2010));
   // operating spending as a percent of JEDI's default scales the operating figures only

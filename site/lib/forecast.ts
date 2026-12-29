@@ -42,6 +42,10 @@ export type Params = {
   biopower?: { capacity_factor: number };
   /** session 10822: the CSP trough's capacity factor (csp_trough.json, JEDI's CSP trough model); absent in older callers */
   csp_trough?: { capacity_factor: number };
+  /** chain 1010, IMP-07: a solar plant's running cost in EIA's capital cost study and in JEDI's model (solar_om.json), each
+   *  figure the publisher's; absent in older callers, where solar's operating spending stays JEDI's own */
+  solarOm?: { eia: { fixed_om_usd_per_year: number; land_lease_usd_per_year: number; mw_ac: number; dc_ac_ratio: number; dollar_year: number; url?: string };
+    jedi: { om_usd_per_kw_dc: number; dollar_year: number; url?: string } };
   /** session 4218: sales tax exemptions read from statutes (sales_exemptions.json); absent in older callers */
   exemptions?: { states: Record<string, Partial<Record<TechKey, { exempt_pct: number; tip?: string; exempt_of?: string }>>> };
 };
@@ -200,6 +204,19 @@ export function ilrDefault(P: Params, state: string): { value: number; from: "st
   const c = P.capacity.utility_pv_ilr;
   return c.states[state] ? { value: c.states[state].median, from: "state" } : { value: c.us.median, from: "us" };
 }
+/** Chain 1010, IMP-07: EIA's fixed operation and maintenance cost of a solar plant without its land lease (which pays a
+ *  landowner and buys no labor, materials or services), over JEDI's own operating cost of 2010: both per kW of DC
+ *  nameplate (EIA's is per kW AC at its case's DC to AC ratio) and in the same year's dollars. 1 where the file is absent. */
+export function solarOmShare(P: Params): number {
+  const s = P.solarOm, d = P.deflator.index;
+  if (!s) return 1;
+  const eia = (s.eia.fixed_om_usd_per_year - s.eia.land_lease_usd_per_year) / (s.eia.mw_ac * 1000) / s.eia.dc_ac_ratio / d[String(s.eia.dollar_year)];
+  const jedi = s.jedi.om_usd_per_kw_dc / d[String(s.jedi.dollar_year)];
+  return eia / jedi;
+}
+/** the default of "Operating spending", percent of JEDI's: solar's is EIA's running cost without the land lease, every other technology's JEDI's own */
+export const omDefault = (P: Params, tech: TechKey): number => tech === "utility_pv" ? Math.round(100 * solarOmShare(P)) : 100;
+
 export function defaults(P: Params, tech: TechKey, state: string): Inputs {
   const e = P.eiaCapex.technologies[tech];
   const st = P.sales.states[state];
@@ -207,7 +224,7 @@ export function defaults(P: Params, tech: TechKey, state: string): Inputs {
   return {
     tech, state, mw: e.case_mw, capex: round(capexDefault(P, tech, state).usdPerKw, 2),
     start: DEFAULT_START, build: Math.ceil(e.construction_months / 12), life: e.operating_life_years,
-    local: 100, om: 100, rate: 7, cf: round(cfDefault(P, tech, state).value, 4), ilr: tech === "utility_pv" ? round(ilrDefault(P, state).value, 4) : 1,
+    local: 100, om: omDefault(P, tech), rate: 7, cf: round(cfDefault(P, tech, state).value, 4), ilr: tech === "utility_pv" ? round(ilrDefault(P, state).value, 4) : 1,
     sales: st ? round((st.state_rate + st.avg_local_rate) * 100, 4) : 0, taxable: share === null || share === undefined ? null : round(share * 100, 4),
     exempt: P.exemptions?.states[state]?.[tech]?.exempt_pct ?? 0, iaval: false,
     optrate: P.property.states[state]?.rules.find((r) => r.kind === "capacity_option" && r.technologies.includes(tech))?.default_usd_per_mw ?? null,

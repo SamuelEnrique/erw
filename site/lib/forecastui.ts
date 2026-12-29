@@ -4,7 +4,7 @@
 // technology and state in view (so a new state brings its own capital cost, capacity factor and tax rates). The address
 // carries only what the reader set: scenario A under plain names, B under the same names after "b", and view=b.
 import { STATES, TECHS } from "./impact";
-import { capexDefault, cfDefault, defaults, ilrDefault, type Inputs, type Params, type TechKey } from "./forecast";
+import { capexDefault, cfDefault, defaults, ilrDefault, omDefault, solarOmShare, type Inputs, type Params, type TechKey } from "./forecast";
 import { DC_FIELDS, DC_IX, dcClamp } from "./dcui";
 
 export type Values = Record<string, number>;
@@ -25,6 +25,8 @@ export type FieldDef = {
   applies?: (tech: TechKey, state: string, P: Params) => boolean;
   /** the source of its default, said in the field's hover tip */
   source: (tech: TechKey, state: string, P: Params) => string;
+  /** chain 1010, IMP-07: the documents a publisher's figure in the hover was typed from, drawn as links after the words */
+  links?: (tech: TechKey, state: string, P: Params) => { href: string; text: string }[];
   /** a field whose default is "not given" may be emptied back to it */
   nullable?: boolean;
 };
@@ -99,7 +101,11 @@ export const FIELDS: FieldDef[] = [
     source: () => "JEDI's default share of each line of spending bought in the state. 100 is JEDI's own; a project's spending plan moves it." },
   { key: "om", label: "Operating spending", unit: "% of JEDI's", min: 0, max: 300, whole: true, group: "spending",
     // session 11412 (changes since the audits, /impact finding 2): the years follow each model's dollars (the CSP trough's are 2009)
-    source: (t, _s, P) => `JEDI's default operating and maintenance spending, in this model's ${P.jediCosts.technologies[t]?.dollar_year ?? "own"} dollars (JEDI's models' costs are of 2009 to 2017). 100 is JEDI's own.` },
+    source: (t, _s, P) => `JEDI's default operating and maintenance spending, in this model's ${P.jediCosts.technologies[t]?.dollar_year ?? "own"} dollars (JEDI's models' costs are of 2009 to 2017). 100 is JEDI's own.`
+      // chain 1010, IMP-07: solar's default is EIA's later running cost, the land lease taken out, over the model's own
+      + (t === "utility_pv" && P.solarOm ? ` Default ${omDefault(P, t)}: EIA's running cost without the land lease, ${Math.round(100 * solarOmShare(P))} percent of the model's ${P.solarOm.jedi.dollar_year} figure. EIA's capital cost study for ${aeo(t, P)} puts a ${P.solarOm.eia.mw_ac} MW plant's fixed operation and maintenance at USD ${P.solarOm.eia.fixed_om_usd_per_year.toLocaleString("en-US")} a year, of which USD ${P.solarOm.eia.land_lease_usd_per_year.toLocaleString("en-US")} is the land lease, which pays a landowner and hires nobody; the model's own figure is USD ${P.solarOm.jedi.om_usd_per_kw_dc} a kW of DC nameplate. Both are taken per kW DC (EIA's case has ${P.solarOm.eia.dc_ac_ratio} kW DC a kW AC) in the same year's dollars.` : ""),
+    links: (t, _s, P) => t === "utility_pv" && P.solarOm?.eia.url && P.solarOm.jedi.url ? [
+      { href: P.solarOm.eia.url, text: `EIA, capital cost study for ${aeo(t, P)}, Table 16-2` }, { href: P.solarOm.jedi.url, text: "NLR, JEDI Photovoltaics Model" }] : [] },
   { key: "sales", label: "Sales tax rate", unit: "%", min: 0, max: 15, whole: false, group: "taxes",
     source: () => "The state's rate plus its population-weighted average local rate, midyear 2026. Tax Foundation (CC BY-NC 4.0)." },
   { key: "taxable", label: "Taxable share of spending", unit: "%", min: 0, max: 100, whole: false, group: "taxes", nullable: true,
