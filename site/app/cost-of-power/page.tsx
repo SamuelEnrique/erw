@@ -9,7 +9,7 @@ import { highLow, windowWords } from "@/lib/priceyears";
 import { SiteLink as Link } from "@/components/SiteLink";
 import { SourceLine, Tip, ToolHeader, ToolPage, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import { CostTable, Fold, HeadlineFigure, ViewTabs, YearBars, type CostColumn, type CostRow } from "@/components/look";
-import { ASSUMED, LIMITS, connectionWords, hrefOf, loadWords, monthName, two, usdShort, whole, type Inputs } from "@/lib/datacenter";
+import { ASSUMED, CONTROLLABLE_LOAD_WORDS, GPU_HOUR_LABEL, LIMITS, connectionWords, hrefOf, loadWords, monthName, two, usdShort, whole, type Inputs } from "@/lib/datacenter";
 import { KINDS, KIND_LABELS, conditionOf, deliveryStat, kindOf, slugOf, type UtilityDelivery } from "@/lib/datacenter/delivery";
 import { KEYS as SCENARIO_KEYS, SPECS, held as heldWays } from "@/lib/datacenter/finance";
 import { DELIVERY, INDEX, type MatrixRow } from "@/lib/datacenterdata";
@@ -28,7 +28,8 @@ import { DATACENTER_DECISIONS } from "@/lib/decisions";
 import { largeLoadStatements } from "@/lib/largeloadpublic";
 import { GRID_STATE, listsOf, statedOf, type Stated, type Statement } from "@/lib/datacenter/statements";
 import { RULES_ANCHOR, lines } from "@/lib/largeloadrules";
-import { LARGE_LOAD } from "@/lib/sitingdata";
+import { LARGE_LOAD, SITING_FILES } from "@/lib/sitingdata";
+import { UTILITY_ZONE_WORDS, utilityZone } from "@/lib/siting";  // chain 1010, Part 2 (SIT-15): the four zones of a city or cooperative utility
 import { TxRuleNote } from "./TxRuleNote";  // chain 1010, SIT-01: Texas's rule for a large new load, drawn only once its figures are typed
 import { crossChecks, crossWords } from "@/lib/datacenter/crosschecks";
 import { DOCS } from "@/lib/markdown";
@@ -277,9 +278,12 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                     <HeadlineFigure value={two(s12.per)} stat="l12_per" unit="USD/MWh" label={`Wholesale energy only, last twelve months, ${place}`}
                       secondary={[
                         { value: badPer !== null ? (M.badNote ? <Hover why={`${monthName(M.badNote.m)}. ${M.badNote.n} of the ${M.badNote.of} months held from ${monthName(M.badNote.first)} to ${monthName(M.badNote.to)} cost this or more.`}><span data-bad-count={M.badNote.n}>{two(badPer)}</span></Hover> : two(badPer)) : <Missing why={noYear} />, unit: "USD/MWh", label: bad ? `A bad month, ${monthName(bad.m)}` : "A bad month" },
-                        { value: <>USD <span data-stat="gpu_hour"><GpuHourOfA per={s12.per} /></span></>, label: "Power per GPU-hour" },
+                        { value: <>USD <span data-stat="gpu_hour"><GpuHourOfA per={s12.per} /></span></>, label: GPU_HOUR_LABEL },
                       ]}
                       sentence={<span data-summary="1">{loadWords(x)} at {place}, buying {market}: USD <span data-stat="l12_cost">{usdShort(s12.cost * x.mw)}</span> over the last twelve months, <span data-energy-only="1">{ENERGY_ONLY}</span>{flex && saved !== null ? <>, USD <span data-stat="l12_saved">{two(saved)}</span> per MWh less than a flat load{savedH !== null ? <> (<Hover why={FORESEEN_WHY}>USD <span data-stat="l12_saved_foreseen">{two(savedH)}</span> {FORESEEN}</Hover>)</> : null}</> : null}{flex && sh12?.per != null ? <>; <Hover why={FORESEEN_WHY}><span data-stat="l12_per_foreseen">USD {two(sh12.per)}</span> per MWh {FORESEEN}</Hover></> : null}.</span>} />
+                    {/* chain 1010, Part 2 (SIT-14, SIT-15): beside the headline, what delivery adds on Oncor's lines for a load
+                        this size (the fold's own total), or, in a city or cooperative utility's zone, that the utility's own rate is paid */}
+                    <DeliveredLine grid={x.grid} region={x.region} parts={deliveryParts} />
                   </div>
                 ) : (
                   <p className="mb-6 max-w-[68ch] font-serif text-xl leading-snug" data-summary="1">{loadWords(x)} at {place}, buying {market}: last twelve months <Missing why={noYear} />.</p>
@@ -357,7 +361,7 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                   <div className="mt-2 max-w-3xl text-xs text-muted" data-node-band="1">
                     {/* session 354: the band of a node's day-ahead basis to the hub, ERCOT, each month with its keys */}
                     <p>
-                      At a node<Tip label="at a node" id="dc-node">A load settles at its load zone ({x.region}); a site behind a generator&apos;s meter is paid and charged at that generator&apos;s node. Over the same twelve months, ERCOT&apos;s resource nodes&apos;
+                      At a node<Tip label="at a node" id="dc-node">A load settles at its load zone ({x.region}), <span data-controllable-load="1">{CONTROLLABLE_LOAD_WORDS}</span>; a site behind a generator&apos;s meter is paid and charged at that generator&apos;s node. Over the same twelve months, ERCOT&apos;s resource nodes&apos;
                       day-ahead basis to the hub average averaged USD {two(M.nodeBand.p10)} per MWh at the 10th percentile, {two(M.nodeBand.p50)} at the median and {two(M.nodeBand.p90)} at the 90th (node_basis_summary).
                       Not added to any figure.</Tip>
                     </p>
@@ -491,6 +495,20 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
  * no line rests on one; the second total, labelled conditional, is session 236's (dcd|<mw>|<utility>:total). A line the
  * tariff applies only to some loads is in neither total, and the note names it. Each figure's hover names the tariff
  * lines it sums, with their schedule, page, date and document (linesTip, after the table). */
+/** Chain 1010, Part 2 (SIT-14, SIT-15): one line beside the headline of an ERCOT load, outside every fold. The headline
+ * is wholesale energy alone, so the line says what delivery adds: Oncor's total for a load this size, the lines with no
+ * condition, as the fold "Delivery charges" draws it (deliveryOf, the same rows; the fold's figure carries the check
+ * key). In one of the four zones of a city-owned or cooperative utility (data/siting/tx_wires_rule.json) no wires
+ * utility's tariff applies, and the line says whose rate is paid instead. */
+function DeliveredLine({ grid, region, parts }: { grid: string; region: string; parts: UtilityDelivery[] }): ReactNode {
+  if (grid !== "ercot") return null;
+  const by = utilityZone(SITING_FILES, region);
+  if (by) return <p className="mt-3 max-w-[68ch] text-sm" role="note" data-utility-zone={region}>{region}: {UTILITY_ZONE_WORDS}</p>;
+  const o = parts.find((p) => /^Oncor/.test(p.utility));
+  if (!o || !(o.held > 0) || o.unread > 0 || o.assumed > 0) return null;  // only a total that rests on no condition and no unread line
+  return <p className="mt-3 max-w-[68ch] text-sm" role="note" data-delivered="oncor">Delivered, a load this size on Oncor&apos;s lines pays about USD <span data-delivered-usd={two(o.held)}>{Math.round(o.held)}</span> more per MWh. See the fold.</p>;
+}
+
 function DeliveryTable({ parts, mw, size, href }: { parts: UtilityDelivery[]; mw: number; size: string; href: string }): ReactNode {
   const fig = (u: string, what: string) => {
     const v = deliveryStat(DELIVERY.rows, mw, `${slugOf(u)}:${what}`);

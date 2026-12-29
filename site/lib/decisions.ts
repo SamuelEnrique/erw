@@ -51,7 +51,7 @@ export const DATACENTER_DECISIONS: Decision[] = [
   { key: "four-peaks", session: "session 354",
     text: "ERCOT's four summer peaks are shown for the flexible way and not counted by default, at the Commission's newest approved transmission rate and the newest summer held." },
   { key: "node-band", session: "session 354",
-    text: "A node's band (the resource nodes' day-ahead basis to the hub) is shown under the cost table and added to no figure: a load settles at its load zone." },
+    text: "A node's band (the resource nodes' day-ahead basis to the hub) is shown under the cost table and added to no figure: a load settles at its load zone, unless it registers with ERCOT as a controllable load, which is planned to be priced at its own node (ERCOT's rule change NPRR1188, approved by the Commission on 21 November 2024, https://www.ercot.com/mktrules/issues/NPRR1188; the day it starts is not held)." },
   { key: "capacity", session: "session 354",
     text: "Capacity charges: none in ERCOT, an energy-only market; elsewhere \"no public figure\", because the auction results are held only in an internal table." },
 ];

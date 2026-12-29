@@ -507,7 +507,7 @@ Session 462, 21 October 2026 (chain 019). The page lists, at its foot, every mod
 17. The public statements on large loads are facts with a link to the document, with no quoted text. (session 265; the owner's ruling of 14 October 2026)
 18. The scenarios are priced on the page's own last twelve months by default; another window is read from price_years_by_window, and a window a table does not hold is said, never computed. (session 352)
 19. ERCOT's four summer peaks are shown for the flexible way and not counted by default, at the Commission's newest approved transmission rate and the newest summer held. (session 354)
-20. A node's band (the resource nodes' day-ahead basis to the hub) is shown under the cost table and added to no figure: a load settles at its load zone. (session 354)
+20. A node's band (the resource nodes' day-ahead basis to the hub) is shown under the cost table and added to no figure: a load settles at its load zone, unless it registers with ERCOT as a controllable load, which is planned to be priced at its own node (ERCOT's rule change NPRR1188, approved by the Commission on 21 November 2024, https://www.ercot.com/mktrules/issues/NPRR1188; the day it starts is not held). (session 354)
 21. Capacity charges: none in ERCOT, an energy-only market; elsewhere "no public figure", because the auction results are held only in an internal table. (session 354)
 
 Open choices stay in section 10; none of the lines above is a ruling this session made. Line 7 is the owner's ruling of 12 October 2026 on item 15, applied in session 5003.

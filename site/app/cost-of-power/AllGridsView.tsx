@@ -4,7 +4,7 @@ import { InlineSpark } from "@/components/InlineSpark";
 import { LineChart } from "@/components/LineChart";
 import { InputPanel, Tip } from "@/components/tool/ToolPage";
 import type { ReactNode } from "react";
-import { columnWords, nodeColumns, zoneGrowth, SERVICE_WORDS, UTILITY_KINDS_LINE, utilityKind, nodeShortMonths, shortMonthsWords, CAPACITY_RULE, COLUMNS, CURTAIL_WORDS, GRID_NAMES, GRID_ORDER, NODE_HUB, PROFILES, NODE_SORTS, SORT_WORDS, allInCell, capacityCell, capacityOverPeak, reserveMargin, reserveReport, signedGeneration, forecastRevision, wiresUtility, queueCell, columnValue, nodeTable, rowOf, yearKey, yearOf, carbonCell, connectCell, cpCharge, demandGrowth, utilityCell, energyCell, hubRows, nodeRows, pricedRows, heldGridRows, shownRows, tableRows, profileCell, profileKey, sitingHref, sitingInputs, type EnergyCell, type NodeSort, type Row, type SitingInputs, type Twelve } from "@/lib/siting";
+import { UTILITY_ZONE_WORDS, utilityZone, columnWords, nodeColumns, zoneGrowth, SERVICE_WORDS, UTILITY_KINDS_LINE, utilityKind, nodeShortMonths, shortMonthsWords, CAPACITY_RULE, COLUMNS, CURTAIL_WORDS, GRID_NAMES, GRID_ORDER, NODE_HUB, PROFILES, NODE_SORTS, SORT_WORDS, allInCell, capacityCell, capacityOverPeak, reserveMargin, reserveReport, signedGeneration, forecastRevision, wiresUtility, queueCell, columnValue, nodeTable, rowOf, yearKey, yearOf, carbonCell, connectCell, cpCharge, demandGrowth, utilityCell, energyCell, hubRows, nodeRows, pricedRows, heldGridRows, shownRows, tableRows, profileCell, profileKey, sitingHref, sitingInputs, type EnergyCell, type NodeSort, type Row, type SitingInputs, type Twelve } from "@/lib/siting";
 import { CP, NODES, SITING_DC, SITING_FILES } from "@/lib/sitingdata";
 import { DELIVERY } from "@/lib/datacenterdata";
 import { deliveryStat, slugOf } from "@/lib/datacenter/delivery";
@@ -385,6 +385,8 @@ function RowHead({ r }: { r: Row }) {
     <th scope="row" className="px-3 py-1.5 text-left font-normal" data-row={r.id}>
       <span className="text-xs text-muted">{GRID_NAMES[r.grid]}</span>{" "}
       {r.blank ? <Tp tip={r.blank.why}>{r.label}</Tp> : r.label}
+      {/* chain 1010, Part 2 (SIT-15): the four ERCOT zones of a city-owned or cooperative utility say so on their row */}
+      {r.grid === "ercot" && r.kind !== "node" && utilityZone(SITING_FILES, r.region) ? <span className="block max-w-[34ch] whitespace-normal text-xs text-muted" data-utility-zone={r.region}>{UTILITY_ZONE_WORDS}</span> : null}
     </th>
   );
 }
@@ -717,6 +719,14 @@ export function AllGridsView({ q }: { q: Record<string, string | undefined> }) {
           One row a hub, zone or node; one column a question. Each column is computed from the warehouse&apos;s own tables, by the same arithmetic as &quot;Your load&quot;.
           {" "}<Link href="/data/methods/siting">Method note</Link>.
         </p>
+        {/* chain 1010, Part 2 (QRY-11): the tab holds two carbon rates that are not the same measure, and says so between
+            them: the table above draws EPA's (the plants of the area, the year of data/siting/carbon.json), the section
+            below the ERW's (CO2 of the power consumed over demand, EIA's hourly estimates, the regions files' period) */}
+        {SITING_FILES.carbon ? (
+          <p className="mt-2 max-w-3xl text-sm" role="note" data-two-carbon={SITING_FILES.carbon.data_year}>
+            Two carbon rates stand on this page. The one above is EPA&apos;s for the area&apos;s plants in {SITING_FILES.carbon.data_year}. The one below is ERW&apos;s for the power used there in the last twelve months, imports included.
+          </p>
+        ) : null}
       </div>
       {/* chain 780 (session 11600): the places side by side, a row a region, an operator or a large balancing authority and a
           column a count, from the data machine's regions files (docs/state/page_files_siting_regions.md) */}

@@ -28,6 +28,9 @@ import { RegionsDownload } from "./RegionsDownload";
 import { repoHref } from "@/lib/repolinks";   // chain 800, session 13012 (P8)
 
 export const REGIONS_TITLE = "Where the next gigawatts can go";
+/** Chain 1010, Part 2 (SIT-17): under the title. The owner's list went on to count the loads waiting for a study in
+ * Texas; no file of the page and no table held states that count, so it is not printed. */
+export const REGIONS_STUDY_WORDS = "None of these says that a gigawatt can connect at a place. That takes a study.";
 type Q = Record<string, string | undefined>;
 type Sources = Record<string, Source>;
 
@@ -484,6 +487,8 @@ export function RegionsSection({ q }: { q: Q }) {
     // every hover's trigger and every blank is a target 24 px high (WCAG 2.2, target size), as the tab's own cells are
     <section className="mt-4 min-w-0 lg:col-span-2 [&_button[data-tip-trigger]]:min-h-6 [&_button[data-tip-trigger]]:min-w-6 [&_[data-llr-blank]_button]:h-6 [&_[data-sr-downloads]_button]:inline-block [&_[data-sr-downloads]_button]:py-0.5" id={ANCHOR} aria-label={REGIONS_TITLE} data-llr="regions" data-sr="1" data-sr-state={state}>
       <h2 className="mb-2 border-b border-rule pb-1 font-serif text-xl text-accent">{REGIONS_TITLE}</h2>
+      {/* chain 1010, Part 2 (SIT-17): the title asks where; no column here is a study of a connection, and the section says so */}
+      <p className="mb-3 max-w-3xl text-sm" role="note" data-sr-study="1">{REGIONS_STUDY_WORDS}</p>
       {body}
     </section>
   );

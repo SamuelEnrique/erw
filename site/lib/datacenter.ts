@@ -42,10 +42,30 @@ export type Buy = keyof typeof BUYS;
 export type View = "load" | "grids" | "allgrids";  // session 700: "allgrids", the All grids tab (lib/siting.ts)
 export type Inputs = { view: View; grid: string; region: string; mw: number; run: Run; n: number; pct: number; shift: number; buy: Buy; gpu: number; pue: number };
 
+/** Chain 1010, Part 2 (QRY-10): the server behind the default power per GPU, as rated and as measured. `rated_kw` is
+ * NVIDIA's maximum system power. `measured_kw` is a publisher's figure, typed with its address: the median node power
+ * of a node of 8 H100 GPUs while it trained a language model (Llama2-13b), in Latif and others, "Empirical Measurements
+ * of AI Training Power Demand on a GPU-Accelerated Node" (2024), read on 29 December 2026: "The median node power
+ * consumption was 7.92 kW". The percent the words print is worked out here from the two. */
+export const GPU_SERVER = { rated_kw: 10.2, gpus: 8, measured_kw: 7.92, measured_url: "https://arxiv.org/abs/2412.08602" } as const;
+export const RATED_MAX_WORDS = "at the server's rated maximum";
+/** Chain 1010, Part 2 (SIT-14): the headline's figure per GPU-hour prices wholesale energy alone, and its label says so. */
+export const GPU_HOUR_LABEL = "Power per GPU-hour, energy only";
+/** Chain 1010, Part 2 (SIT-16): a load settles at its load zone, with one exception ERCOT has approved and not yet
+ * started. Read on 29 December 2026 on ERCOT's page of Nodal Protocol Revision Request 1188, "Implement Nodal Dispatch
+ * and Energy Settlement for Controllable Load Resources": such loads are "settled for their energy consumption at a
+ * nodal price"; the Commission approved it on 21 November 2024. The page states no day on which it starts, so none is
+ * printed. lib/decisions.ts (the line "node-band") and section 12 of the method note carry the same words. */
+export const CONTROLLABLE_LOAD = { nprr: "NPRR1188", approved: "21 November 2024", url: "https://www.ercot.com/mktrules/issues/NPRR1188" } as const;
+export const CONTROLLABLE_LOAD_WORDS = `unless it registers with ERCOT as a controllable load, which is planned to be priced at its own node (ERCOT's rule change ${CONTROLLABLE_LOAD.nprr}, approved by the Commission on ${CONTROLLABLE_LOAD.approved}, ${CONTROLLABLE_LOAD.url}; the day it starts is not held)`;
+const measuredLess = Math.round((1 - GPU_SERVER.measured_kw / GPU_SERVER.rated_kw) * 100);
+/** QRY-10's two sentences, the second with whose measurement it is and where it is printed. */
+export const RATED_AND_MEASURED = `That is the most the server is rated to draw. Measured in language-model training it draws ${GPU_SERVER.measured_kw} kW, ${measuredLess} percent less (the median of a training run on a node of 8 H100 GPUs: Latif and others, 2024, ${GPU_SERVER.measured_url}).`;
+
 /** The two stated defaults a reader can change, each with its source (shown on hover). */
 export const ASSUMED = {
-  gpu: { value: 1.275, unit: "kW per GPU", source: "NVIDIA DGX H100 system: 8 H100 GPUs and a maximum system power of 10.2 kW, so 1.275 kW per GPU with its share of the server (NVIDIA DGX H100 datasheet). A GPU alone is rated up to 700 W." },
-  pue: { value: 1.56, unit: "facility power over IT power", source: "Uptime Institute, Global Data Center Survey 2024: the industry's average power usage effectiveness, 1.56. Large operators report lower: Google reports 1.09 for its fleet over twelve months." },
+  gpu: { value: 1.275, unit: "kW per GPU", source: "NVIDIA DGX H100 system: 8 H100 GPUs and a maximum system power of 10.2 kW, so 1.275 kW per GPU with its share of the server (NVIDIA DGX H100 datasheet). " + RATED_AND_MEASURED + " A GPU alone is rated up to 700 W." },
+  pue: { value: 1.56, unit: "facility power over IT power", source: "Uptime Institute, Global Data Center Survey 2024: the industry's average power usage effectiveness, 1.56. That is an average of sites of every age. Large operators report lower: Google reports 1.09 for its fleet over twelve months." },
 } as const;
 export const DEFAULTS = { mw: 100, n: 100, pct: 5, shift: 20, gpu: ASSUMED.gpu.value, pue: ASSUMED.pue.value };
 export const LIMITS = { mw: [0.1, 10000], n: [0, 8784], pct: [0, 100], shift: [0, 50], gpu: [0.05, 20], pue: [1, 3] } as const;

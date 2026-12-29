@@ -479,6 +479,11 @@ export type CpCharge = { year: number; rate: Rate; hours: number; share: number 
 export type TxWiresRule = { project: string; adopted: string | null; effective: string | null; min_mw: number | null; floor_share: number | null; url: string | null;
   not_read?: string; utility_set?: Record<string, string> };
 export const UTILITY_SET_WORDS = "set by the city or cooperative utility";
+/** Chain 1010, Part 2 (SIT-15): what a reader is told of each of those four zones, on its row of the All grids tab and
+ * beside the headline of "Your load" when the load is in one. */
+export const UTILITY_ZONE_WORDS = "A city or cooperative utility's zone. It is not open to retail choice: a load there pays the utility's own rate.";
+/** The city-owned or cooperative utility whose load zone an ERCOT region is, or null. */
+export const utilityZone = (f: Pick<Files, "txRule">, region: string): string | null => f.txRule?.utility_set?.[region] ?? null;
 /** The rule as typed, when it is typed whole: the four figures and the order's address. */
 export function txRuleOn(f: Pick<Files, "txRule">): { project: string; adopted: string; effective: string; minMw: number; floor: number; url: string } | null {
   const t = f.txRule;
