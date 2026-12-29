@@ -1248,7 +1248,7 @@ The questions are in `questions_t.md`, committed before any table was opened for
 ## The findings kept from Part T: three, for films
 
 **T1 (kept). In 2024 Ireland's data centres used 21% of its electricity, 83% as much as all its homes (q356, mended).**
-- **Finding:** In 2024, the newest year Eurostat gives, Ireland's data centres used 6.97 million MWh, 21.2% of the electricity the country used (final consumption), up from 10.5% in 2020, and 83% as much as all of Ireland's homes together (8.37 million). Of the 27 European countries that report it for 2024, the next is the Netherlands at 4.7%, then Germany at 4.2%.
+- **Finding:** In 2024, the newest year Eurostat gives, Ireland's data centres used 6.97 million MWh, 21.2% of the electricity the country used (final consumption), up from 10.5% in 2020, and 83% as much as all of Ireland's homes together (8.37 million). Of the 27 European countries that report it for 2024, the next is the Netherlands at 4.7%, then Germany at 4.2%. Ireland's own statistics office puts 2025 at 23 percent. (Added by chain 1010, item QRY-12, 29 December 2026. The Central Statistics Office, "Data Centres Metered Electricity Consumption 2025", its release of 7 July 2026, https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/: "% of metered electricity consumed by data centres, 5% in 2015, 22% in 2024, 23% in 2025". The office's figure is typed from its page; no ERW table holds it.)
 - **The one number:** 21%.
 - **Why now:** the year's AI and data-centre build; Europe's first counts of it.
 - **Source line:** "Source: Eurostat (isoc_env_ict_nrg; nrg_cb_e) via ERW (eurostat_data_centre_electricity_annual, eurostat_electricity_consumption_annual). Data centres' electricity over the country's final consumption of electricity."
@@ -1257,8 +1257,9 @@ The questions are in `questions_t.md`, committed before any table was opened for
   - 27 countries report it for 2024, 5 for 2020 (I d2, E d1, E d2): name the count.
   - Eurostat counts data centres by their industry code; a centre inside another firm may be counted with that firm.
   - Ireland, not the US: the warehouse's AI lens abroad.
+  - The statistics office's 23 percent for 2025 is of metered electricity, its own measure, and its 2024 is 22 percent where Eurostat's rows give 21.2 of final consumption: say whose figure each is, and set neither on the other's line (chain 1010, QRY-12).
 - **Readers:** round Y18, T1: survived R0 (the fourteenth of the chain) and R4 3 of 3; all nine stopped; three pass-ons, all investors ("to our European data centre and grid deal team", I d1).
-- **Stills and films:** `ie_run` (Ireland's share each year, 2020 to 2024) and `ie_bars` (the eight largest shares of 2024).
+- **Stills and films:** `ie_run` (Ireland's share each year, 2020 to 2024) and `ie_bars` (the eight largest shares of 2024). Neither draws the office's 2025 figure: a film's words change only with a render and its layout check, which chain 1010 did not run (QRY-12: the sentence stands in the finding above, for the post's words).
 
 **T2 (kept). One American home in nine is on an electricity price that changes with the time of day (q348, mended).**
 - **Finding:** In 2025, 16.4 million American homes, 11.3% of the country's 144.8 million home accounts, were at utilities whose programs include a price that changes with the time of day or on peak days (time of use, real-time, variable or critical peak pricing), against 4.4 million (3.4%) in 2015. Colorado 58%, Missouri 53%, California 49%, Michigan 39%, Arizona 38%, Oklahoma 33%; under 1% in 21 states. Another 2.0 million homes were in peak-time rebates only, which pay a credit and leave the price unchanged: nearly all of Maryland's 69% and Delaware's 55%.
