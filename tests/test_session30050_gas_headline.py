@@ -16,7 +16,9 @@ def rows(**by):
 class TheHeadline(unittest.TestCase):
     def test_the_swing_between_two_like_ends_is_told(self):
         got = g.swing_words(rows(y2019=38.8, y2020=33.4, y2021=52.0, y2022=51.3, y2023=33.2, y2024=32.7, y2025=40.9, y2026=5.0), 7.0, 2025)
-        self.assertEqual(got, "In ERCOT the share rose to 52 percent in 2021, fell to 33 in 2024 and stood at 41 in 2025")
+        # chain 1010 (PRI-07) moved this pin: the same three figures, now said as what they count. "The share" alone,
+        # under the title "GAS SETS THE PRICE LESS OFTEN?", read as the hours in which gas set the price
+        self.assertEqual(got, "ERCOT's price sat below a gas plant's fuel cost in 52 percent of hours in 2021, 33 in 2024 and 41 in 2025")
 
     def test_a_flat_run_says_so_and_another_shape_gives_its_range(self):
         self.assertEqual(g.swing_words(rows(y2019=38, y2020=40, y2021=39), 7.0, 2021), "In ERCOT the share barely moved")
