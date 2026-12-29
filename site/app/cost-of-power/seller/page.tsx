@@ -21,7 +21,8 @@ import { SellerForm } from "./SellerForm";
 import { SellerProfile } from "./SellerProfile";
 import { CoverHeadline, SellerDecisions, SellerScenarios, SellerSensitivity } from "./SellerScenarios";
 import { BATTERY_GRIDS, CAPTURE, HUBS, HYBRID, STANDARD, ZONES, modelOf, type CapRow } from "./model";
-import { Missing } from "./nums";
+import { Missing, longMonth } from "./nums";
+import { aboutTen, fleetCheck } from "@/lib/seller/fleetcheck";  // chain 1010, item GEN-01
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { GENERATOR_DECISIONS } from "@/lib/decisions";
 import { internalRequest } from "@/lib/internalview";  // chain 800, session 14100: the internal view alone (GeneratorElection.tsx)
@@ -199,6 +200,8 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
   // session 264: the model's spans carry ms|<inputs>|<span>|<stat> at the main hub (the inputs name the grid, iso=)
   const spanNum = (span: "twelve" | "three" | "every", stat: string, v: number, text: string) =>
     atHub ? <>{text}</> : <Num check={`ms|${key}|${span}|${stat}`} raw={stat === "energy" || stat === "rate" ? Math.round(v) : v}>{text}</Num>;
+  // chain 1010, item GEN-01: the fleet's energy per MW against EIA's plant reports (ERCOT solar; lib/seller/fleetcheck.ts); M.ms1 is per MW
+  const fleetGap = fuel ? fleetCheck(iso, x.asset, M.ms1, 1, s.twelve ? { from: s.twelve.from, to: s.twelve.to } : null) : null;
   // session 264: a typed value outside its bounds is held at the bound, and the panel says so in one line
   const clamped = M.clampedWords;
   // session 264: the downloads, where the grid's prices may be redistributed (lib/license.ts; no verdict changed here)
@@ -306,6 +309,19 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
                       weighs each hour by the generation itself and every hour the same, so over the same twelve months the two read USD {spanNum("twelve", "capture", s.twelve.capture, usd(s.twelve.capture))} and{" "}
                       <Num check={capKey("price")} raw={mine.price}>{two(mine.price)}</Num> per MWh for the price received, and {spanNum("twelve", "flat", s.twelve.flat, usd(s.twelve.flat))} and{" "}
                       <Num check={capKey("flat")} raw={mine.flat}>{two(mine.flat)}</Num> for every hour.
+                    </p>
+                  ) : null}
+                  {/* chain 1010, item GEN-01: the fleet's energy per MW beside EIA's plant reports for the same twelve months
+                      (lib/seller/fleetcheck.ts; both figures worked out from files, none typed). Drawn while the page's figure
+                      stands 5 percent or more above EIA's; the page's own figure carries the table's check key when the months
+                      are the table's */}
+                  {fleetGap ? (
+                    <p className="mt-2 max-w-3xl text-sm" data-fleet-gap={`${iso}|${x.asset}`} data-fleet-months={`${fleetGap.from}|${fleetGap.to}`} data-fleet-eia={fleetGap.eia.toFixed(1)} data-fleet-page={fleetGap.page.toFixed(1)}>
+                      Energy per MW is {fleetGap.howMuch} too high here. The fleet&apos;s output counts plants that EIA does not yet list as operating, and the megawatts do not.{" "}
+                      {fleetGap.same && s.twelve
+                        ? <>EIA&apos;s plant reports give about {whole(aboutTen(fleetGap.eia))} MWh per MW for these months, not {spanNum("twelve", "energy", s.twelve.energy, whole(s.twelve.energy))}.</>
+                        : <>EIA&apos;s plant reports give about {whole(aboutTen(fleetGap.eia))} MWh per MW for {longMonth(fleetGap.from)} to {longMonth(fleetGap.to)}, the newest twelve months they hold, not the {whole(fleetGap.page)} this page counts for those months.</>}
+                      {" "}<Link href={`${ALGORITHM}#fleet-check`}>How this was measured</Link>.
                     </p>
                   ) : null}
                   {/* chain 795 (29 November 2026, the generator audit's finding 6): the merchant plant sells every hour, and in California

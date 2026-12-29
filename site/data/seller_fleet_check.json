@@ -1,0 +1,108 @@
+{
+ "what": "ERW: for each run of twelve months EIA-923 holds, the solar plants of the grid's balancing authority that EIA-860M lists as operating from before the run to after it and that report net generation in every month of it: how many, their nameplate (MW) and their net generation over the run (MWh). And for each whole calendar year, the net generation of every solar plant EIA-923 places there, with the part made in months before EIA-860M lists the plant as operating. Written by warehouse/derived/seller_fleet_check.py; nothing is scaled or filled.",
+ "generation_table": "eia923_plant_fuel_monthly",
+ "operating_table": "eia860m_operating_generators",
+ "retired_table": "eia860m_retired_generators",
+ "generation_source": "U.S. Energy Information Administration, Form EIA-923, https://www.eia.gov/electricity/data/eia923/",
+ "operating_source": "U.S. Energy Information Administration, Form EIA-860M, https://www.eia.gov/electricity/data/eia860m/",
+ "cases": {
+  "ercot": {
+   "solar": {
+    "ba": "ERCO",
+    "fuel": "SUN",
+    "windows": [
+     {
+      "from": "2025-01",
+      "to": "2025-12",
+      "plants": 169,
+      "mw": 22193.4,
+      "mwh": 46907466.4
+     },
+     {
+      "from": "2025-02",
+      "to": "2026-01",
+      "plants": 114,
+      "mw": 22126.4,
+      "mwh": 47219472.0
+     },
+     {
+      "from": "2025-03",
+      "to": "2026-02",
+      "plants": 117,
+      "mw": 22516.4,
+      "mwh": 48357608.0
+     },
+     {
+      "from": "2025-04",
+      "to": "2026-03",
+      "plants": 119,
+      "mw": 22916.4,
+      "mwh": 49144178.0
+     },
+     {
+      "from": "2025-05",
+      "to": "2026-04",
+      "plants": 121,
+      "mw": 23661.4,
+      "mwh": 50523038.0
+     },
+     {
+      "from": "2025-06",
+      "to": "2026-05",
+      "plants": 122,
+      "mw": 23961.4,
+      "mwh": 50775980.0
+     },
+     {
+      "from": "2025-07",
+      "to": "2026-06",
+      "plants": 125,
+      "mw": 24705.8,
+      "mwh": 51847443.0
+     },
+     {
+      "from": "2025-08",
+      "to": "2026-07",
+      "plants": 126,
+      "mw": 24773.0,
+      "mwh": 52353537.0
+     },
+     {
+      "from": "2025-09",
+      "to": "2026-08",
+      "plants": 128,
+      "mw": 25468.0,
+      "mwh": 54580339.0
+     },
+     {
+      "from": "2025-10",
+      "to": "2026-09",
+      "plants": 131,
+      "mw": 26313.0,
+      "mwh": 56464188.0
+     },
+     {
+      "from": "2025-11",
+      "to": "2026-10",
+      "plants": 134,
+      "mw": 26778.5,
+      "mwh": 56865217.0
+     }
+    ],
+    "years": [
+     {
+      "year": "2025",
+      "fleet_mwh": 64681455.4,
+      "before_listing_mwh": 10189659.0,
+      "before_listing_plants": 26
+     }
+    ]
+   }
+  }
+ },
+ "said": [
+  "eia860m_operating_generators: Retrieved: 20261228T153347Z (UTC) by warehouse/connectors/eia860.py; File holds 28927 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.",
+  "eia860m_retired_generators: Retrieved: 20261228T153347Z (UTC) by warehouse/connectors/eia860.py; File holds 268 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.",
+  "eia923_plant_fuel_monthly: Months 2025-01 to 2026-10 (workbooks EIA923_Schedules_2_3_4_5_M_12_2025_Final.xlsx, EIA923_Schedules_2_3_4_5_M_10_2026_18DEC2026.xlsx); 843,669 rows, 14,325 plants. A month EIA has not reported ('.') has no row; nothing is filled. EIA's state-level increments (plant 99999) left out. Physical quantities, heat content per unit and the energy storage sheet not taken.; Retrieved: 20261225T221133Z (UTC) by warehouse/connectors/eia923_monthly.py; File holds 843669 rows, one snapshot; the previous file held 660531 rows. Per row, source, source_url and retrieved_at say where it came from."
+ ]
+}
