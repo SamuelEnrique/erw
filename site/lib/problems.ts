@@ -380,13 +380,22 @@ async function setC(): Promise<Built> {
   const pj = await ev("elliott_2022", "eia930:PJM", "demand_max_mw");
   const ptop = pick(pj.filter((x) => x.ts_utc >= "2022-12-19"), "max");
   const ppct = (await ev("elliott_2022", "eia930:PJM", "demand_max_pct_vs_baseline")).find((x) => x.ts_utc === ptop.ts_utc)!;
+  // chain 1010 (TEA-14): the baseline days of the peak day are named. An event's baseline is the same weekday 364 and 728
+  // days earlier (warehouse/derived/event_window.py; baseline_offsets_days in the event's page file), which for a peak two
+  // days before Christmas falls on Christmas Eve and Christmas Day. The days are worked out from the peak day, not typed
+  const backDay = (d: string, n: number) => new Date(Date.parse(`${d}T00:00:00Z`) - n * 86_400_000).toISOString().slice(0, 10);
+  const MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  const dateWords = (d: string) => `${Number(d.slice(8, 10))} ${MONTH[Number(d.slice(5, 7)) - 1]} ${d.slice(0, 4)}`;
+  const pBase = [364, 728].map((n) => backDay(day(ptop.ts_utc), n));
+  const pShut = pBase.every((d) => d.slice(5) === "12-24" || d.slice(5) === "12-25");
   const q3: Question = {
     id: "c3", tables: [T],
     q: "Winter Storm Elliott (December 2022): what was PJM's highest hour of demand served in the window, on which day, and how far above the same weekdays of 2021 and 2020 was that day's peak?",
     answer: [`${day(ptop.ts_utc)}: `, r(ptop, "elliott_2022", "MW"), ", ", r(ppct, "elliott_2022", "%"), " above the baseline."],
     line: ["max of demand_max_mw from 2022-12-19 = ", r(ptop, "elliott_2022", "MW"), `, on ${day(ptop.ts_utc)}; that day's demand_max_pct_vs_baseline = `, r(ppct, "elliott_2022", "%")],
-    steps: [["Read demand_max_mw (event elliott_2022, eia930:PJM) from 2022-12-19 on and find the highest: ", r(ptop, "elliott_2022", "MW"), "."], ["Read demand_max_pct_vs_baseline for that day: ", r(ppct, "elliott_2022", "%"), "."]],
-    why: "Winter peaks can rival summer ones when a cold snap meets electric heating and failing plants.",
+    steps: [["Read demand_max_mw (event elliott_2022, eia930:PJM) from 2022-12-19 on and find the highest: ", r(ptop, "elliott_2022", "MW"), "."], ["Read demand_max_pct_vs_baseline for that day: ", r(ppct, "elliott_2022", "%"), "."],
+      [`The baseline of ${day(ptop.ts_utc)} is the same weekday 364 and 728 days earlier: ${pBase[0]} and ${pBase[1]}.`]],
+    why: `Winter peaks can rival summer ones when a cold snap meets electric heating and failing plants. The two baseline days are ${dateWords(pBase[0])} and ${dateWords(pBase[1])}${pShut ? ", when offices and factories were shut" : ""}.`,
   };
   const e23 = await ev("ercot_heat_2023", "ercot:HB_HUBAVG", "rt_max");
   const etop = pick(e23.filter((x) => x.ts_utc >= "2023-08-01"), "max");
@@ -400,13 +409,20 @@ async function setC(): Promise<Built> {
     why: "Prices spike when supply is short, which is not always when demand is highest: wind and the solar ramp at sunset matter too.",
   };
   const U2: V = r(etop, "ercot_heat_2023", "USD/MWh");
+  // chain 1010 (TEA-13): ERCOT's system-wide offer cap, a publisher's number typed from its sources (the links stand in
+  // docs/methods/problem_sets.md, row C5): 9,000 USD per MWh in February 2021, 5,000 from 1 January 2022. The sentence
+  // is said only while each event's highest price is at or above the cap of its day
+  const CAP_2021 = 9000, CAP_2022 = 5000;
+  const atCaps = U.v >= CAP_2021 && U2.v >= CAP_2022;
   const q5: Question = {
     id: "c5", tables: [T],
     q: "Compare two ERCOT events: Winter Storm Uri's highest 15-minute real-time price was how many times the summer 2023 heat's?",
     answer: [U, " (Uri) / ", U2, " (2023) = ", calc("ratio", U, U2, "times"), "."],
     line: [U, " / ", U2, " = ", calc("ratio", U, U2, "times")],
-    steps: [["Uri's highest rt_max: ", U, "."], ["The 2023 heat's highest rt_max: ", U2, "."], ["Divide: ", calc("ratio", U, U2, "times"), "."]],
-    why: "Both hit the price cap's neighborhood, but Uri held prices there for days and cut power to millions.",
+    steps: [["Uri's highest rt_max: ", U, "."], ["The 2023 heat's highest rt_max: ", U2, "."], ["Divide: ", calc("ratio", U, U2, "times"), "."],
+      ["ERCOT's offer cap was 9,000 USD per MWh in February 2021 (EIA, Today in Energy, 7 May 2021) and has been 5,000 USD per MWh since 1 January 2022 (ERCOT's Independent Market Monitor, 2021 State of the Market Report, page 18). A settlement point price can pass the cap by a little."]],
+    why: atCaps ? "Each reached the cap of its day: 9,000 dollars in 2021, and 5,000 since 1 January 2022. So the ratio compares two caps. Uri held prices there for days and cut power to millions."
+      : "Both hit the price cap's neighborhood, but Uri held prices there for days and cut power to millions.",
   };
   // session 3650: the worked example, question 1's method on Uri's demand instead of its price (the window's highest day
   // in 2021 against the highest of the same days of 2019 and 2020), so it gives none of the five answers away

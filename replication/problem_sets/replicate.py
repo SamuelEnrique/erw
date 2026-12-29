@@ -346,7 +346,9 @@ def set_c(rows, o: Out):
     o.put(r.key("eia930:PJM", "demand_max_mw", ptop), pj[ptop])
     _, pp = ev("elliott_2022", "eia930:PJM", "demand_max_pct_vs_baseline")
     o.put(r.key("eia930:PJM", "demand_max_pct_vs_baseline", ptop), pp[ptop])
-    o.words["c3"] += [day_of(ptop)]
+    # chain 1010 (TEA-14): the peak day's two baseline days, the same weekday 364 and 728 days earlier
+    from datetime import date, timedelta
+    o.words["c3"] += [day_of(ptop)] + [(date.fromisoformat(day_of(ptop)) - timedelta(days=n)).isoformat() for n in (364, 728)]
     r, e23 = ev("ercot_heat_2023", "ercot:HB_HUBAVG", "rt_max")
     etop = max((t for t in e23 if t >= "2023-08-01"), key=e23.get)
     U2 = o.put(r.key("ercot:HB_HUBAVG", "rt_max", etop), e23[etop])
