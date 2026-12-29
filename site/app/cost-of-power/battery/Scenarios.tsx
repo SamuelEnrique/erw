@@ -39,9 +39,9 @@ import { createContext, useCallback, useContext, useMemo, useState, type ReactNo
 import { ScenarioBlock, ScenarioPanel, ScenarioState, Sensitivity, useScenarios, type Bar as ChartBar, type Cell, type Chart, type Field, type Row, type Side, type Values, type View } from "@/components/decisions/ScenarioBlock";
 import { SeriesChart } from "@/components/tool/SeriesChart";
 import { HeadlineNumber, HeadlineRow, Tip } from "@/components/tool/ToolPage";
-import { STRATEGIES, badMonth, coverage, inputsKey, last36, lastTwelve, monthName, sumOf, usdShort, type Inputs, type Month, type Year } from "@/lib/batterystack";
+import { STRATEGIES, badMonth, coverage, inputsKey, last36, lastThreeYears, lastTwelve, monthName, sumOf, usdShort, yearKw, type Inputs, type Month, type Year } from "@/lib/batterystack";
 import {
-  KEYS, MODEL, OPTIONS, SPECS, bound, cellTotals, clampWords, contractYear, coverage as coverageOf, debtUsd, defaultsOf, differenceWords, differing, equityIn, flows, isOldParam, isScenarioParam, merchantShare, npvPerEquity, parseScenarios, paybackYear,
+  KEYS, MODEL, OPTIONS, REVENUE_KEY, SPECS, type YearRevenue, bound, cellTotals, clampWords, contractYear, coverage as coverageOf, debtUsd, defaultsOf, differenceWords, differing, equityIn, flows, isOldParam, isScenarioParam, merchantShare, npvPerEquity, parseScenarios, paybackYear,
   irrWords, noRangeOf, projection, rangesOf, resultOf, scenarioQuery, sensitivityIn, sensitivityKeys, stepState, stepsOffered, type Assumptions, type Ctx, type Key, type Mode, type Scenarios as Both, type StepCase, type StepState, type Steps,
   debtYears,
 } from "@/lib/battery/finance";
@@ -74,7 +74,9 @@ type Costs = { capex: number; fom: number; note: string; source?: string };
 export type Peak = { kw: number; label: string; event?: string; strat?: string; dur?: number } | null;
 // session 352: `ws` the price years held for the battery shown (price_years_by_window), `win` the one the view chose (null: the
 // page's own last twelve months, the default)
-type Held = { d: Assumptions; steps: Steps; state: StepState; revenue: (rte: number, cycles: number) => Revenue | null; ctx: Ctx; peak: Peak; ws: PriceYear[]; win: PriceYear | null };
+// chain 1010, item GEN-10: `yrs` the last three whole years of the page's own months, each year's revenue in USD per kW
+// (the sensitivity chart's revenue row); null where three are not held
+type Held = { d: Assumptions; steps: Steps; state: StepState; revenue: (rte: number, cycles: number) => Revenue | null; ctx: Ctx; peak: Peak; ws: PriceYear[]; win: PriceYear | null; yrs: YearRevenue[] | null };
 const Battery = createContext<Held | null>(null);
 // chain 800, session 14100: exported for the internal view's after-tax panel (AfterTax.tsx), which reads the same revenue and context
 export const useBattery = () => useContext(Battery)!;
@@ -134,7 +136,14 @@ export function BatteryDecisions({ ms, mw, costs, stepCase, stepMeta, initial, v
   const set = useCallback((p: Partial<PageView>) => setV((cur) => ({ ...cur, ...p })), []);
   const query = useCallback((s: { a: Values; b: Values; view: View }) => [...scenarioQuery(s as unknown as Both, d), ...viewQuery(v)], [d, v]);
   const ctx = useMemo<Ctx>(() => ({ peak: peak?.kw ?? 0, hours }), [peak, hours]);
-  const held = useMemo(() => ({ d, steps, state, revenue, ctx, peak, ws: years, win }), [d, steps, state, revenue, ctx, peak, years, win]);
+  // chain 1010, item GEN-10: the last three whole years of the page's own months (the model's run), USD per kW
+  const yrs = useMemo<YearRevenue[] | null>(() => {
+    const t = lastThreeYears(ms);
+    if (!t) return null;
+    const out = t.map((y) => ({ y, kw: yearKw(ms, y, "total") }));
+    return out.every((r) => r.kw !== null) ? (out as YearRevenue[]) : null;
+  }, [ms]);
+  const held = useMemo(() => ({ d, steps, state, revenue, ctx, peak, ws: years, win, yrs }), [d, steps, state, revenue, ctx, peak, years, win, yrs]);
   const heldView = useMemo(() => ({ v, set }), [v, set]);
   return (
     <Battery.Provider value={held}>
@@ -290,9 +299,12 @@ export function CoverOfA({ total, x }: { total: number; x: Inputs }) {
 /** What the block and the chart both read: the fields, the two columns and the bars of the scenario in view. */
 function useBlock(x: Inputs) {
   const { s } = useScenarios<Assumptions>();
-  const { d, steps, state, revenue, ctx, peak } = useBattery();
+  const { d, steps, state, revenue, ctx, peak, yrs } = useBattery();
   const { v } = useContext(ViewCtx)!;
   const a = s[s.view];
+  // chain 1010, item GEN-10: the years are the model's own run, so the revenue row is drawn at the model's efficiency
+  // and cycle limit alone (at another step the page holds the last 36 months, not three whole years)
+  const atModel = a.rte === MODEL.rte && a.cycles === MODEL.cycles;
   const size = `${x.mw.toLocaleString("en-US")} MW, ${x.dur}-hour`;
   const scale = 1000 * x.mw;
   const col = (p: View) => {
@@ -305,19 +317,26 @@ function useBlock(x: Inputs) {
   const ranges = rangesOf(x.dur);
   const mode: Mode = v.mode === "range" ? { kind: "range", ranges } : { kind: "pct", pct: v.pct };
   const irr = v.measure === "irr";
-  const bars = inView.r ? sensitivityIn(a, (rte, cycles) => revenue(rte, cycles)?.l12 ?? null, steps, mode, v.measure, ctx) : [];
+  const bars = inView.r ? sensitivityIn(a, (rte, cycles) => revenue(rte, cycles)?.l12 ?? null, steps, mode, v.measure, ctx, atModel ? yrs : null) : [];
+  const rev = bars.find((b) => b.key === REVENUE_KEY) ?? null;
   const fmt = irr ? (t: number) => `${num(t, 1)} percent` : usd;
   const side = (t: Side | null) => (t ? `${fmt(t.v)} at ${plain(t.value)}` : v.mode === "range" ? "no published case" : "no step held");
+  // a side of the revenue row names its year: "USD -52.1 million on 2025 (USD 87.44 per kW)"
+  const yearSide = (t: Side | null, y: string | undefined) => (t ? `${fmt(t.v)} on ${y} (USD ${num(t.value)} per kW)` : "no single rate of return");
+  const lineOn = inView.rev && inView.rev.l12 !== null && inView.rev.first && inView.rev.last ? `${monthName(inView.rev.first)} to ${monthName(inView.rev.last)} (USD ${num(inView.rev.l12)} per kW)` : "the scenario's own revenue";
   const chartBars: ChartBar[] = bars.map((b) => ({ key: b.key, label: b.label, step: b.step, base: irr ? b.base : b.base * scale, size: irr ? b.size : b.size * scale,
     down: b.down ? { value: b.down.value, v: irr ? b.down.npv : b.down.npv * scale } : null, up: b.up ? { value: b.up.value, v: irr ? b.up.npv : b.up.npv * scale } : null }));
   const what = irr ? "IRR" : "NPV";
   const low = v.mode === "range" ? "at its published low case" : `lowered by ${plain(v.pct)} percent`, high = v.mode === "range" ? "at its published high case" : `raised by ${plain(v.pct)} percent`;
   const chart: Chart | null = chartBars.length ? { bars: chartBars, moves: what, axis: irr ? "IRR, percent" : "NPV", fmt, pad: irr ? 0.1 : 1,
-    says: (b) => `${b.label}, ${low}: ${what} is ${side(b.down)}; ${high}: ${side(b.up)}; ${fmt(b.base)} at ${plain(a[b.key as Key])}.${v.mode === "range" ? ` ${ranges[b.key as Key]?.source ?? ""}.` : ""}`,
-    sizeWords: (b) => (b.down || b.up ? fmt(b.size) : "no case held"), stepWords: () => (v.mode === "range" ? "low and high case" : `by ${plain(v.pct)} percent`),
-    heads: v.mode === "range" ? [`${what}, low case`, `${what}, high case`] : [`${what}, lowered`, `${what}, raised`], side: (_, t) => side(t),
+    says: (b) => (b.key === REVENUE_KEY && rev
+      ? `${b.label}: ${what} is ${yearSide(b.down, rev.down?.year)} and ${yearSide(b.up, rev.up?.year)}; ${fmt(b.base)} on ${lineOn}. Every assumption is held.`
+      : `${b.label}, ${low}: ${what} is ${side(b.down)}; ${high}: ${side(b.up)}; ${fmt(b.base)} at ${plain(a[b.key as Key])}.${v.mode === "range" ? ` ${ranges[b.key as Key]?.source ?? ""}.` : ""}`),
+    sizeWords: (b) => (b.down || b.up ? fmt(b.size) : "no case held"), stepWords: (b) => (b.key === REVENUE_KEY ? `(${b.step})` : v.mode === "range" ? "low and high case" : `by ${plain(v.pct)} percent`),
+    heads: v.mode === "range" ? [`${what}, low case`, `${what}, high case`] : [`${what}, lowered`, `${what}, raised`],
+    side: (b, t) => (b.key === REVENUE_KEY && rev ? yearSide(t, t === b.down ? rev.down?.year : rev.up?.year) : side(t)),
     legend: v.mode === "range" ? ["Low case", "High case"] : [`Lowered by ${plain(v.pct)} percent`, `Raised by ${plain(v.pct)} percent`] } : null;
-  return { s, d, steps, state, a, size, scale, cols, chart, v, peak };
+  return { s, d, steps, state, a, size, scale, cols, chart, v, peak, rev, lineOn, atModel, yrs };
 }
 
 /** Session 296: the twelve assumptions of the scenario in view, in the left box under "Financing": the panel the
@@ -570,7 +589,7 @@ function WindowHeadline({ x, gridName }: { x: Inputs; gridName: string }) {
 /** Session 208: the sensitivity chart of the scenario in view, in the page's third section, with one line on how to
  * read it. Drawn only when the scenario has a result. Session 296: in the mode and measure the reader chose. */
 export function BatterySensitivity({ x }: { x: Inputs }) {
-  const { s, chart, v, cols } = useBlock(x);
+  const { s, chart, v, cols, rev, lineOn, atModel, yrs } = useBlock(x);
   // chain 795: at the defaults after tax no single rate sets NPV to zero, so there is no IRR to move; said as it is
   if (!chart && v.measure === "irr" && cols[s.view].r) return <p className="max-w-3xl text-sm text-muted" data-sensitivity-none="irr">Scenario {s.view.toUpperCase()} has no single rate of return (from -99 to 1,000 percent), so there is no IRR to move.</p>;
   if (!chart) return <p className="max-w-3xl text-sm text-muted" data-sensitivity-none="1">No twelve consecutive months are held, so there is no NPV to move.</p>;
@@ -586,6 +605,15 @@ export function BatterySensitivity({ x }: { x: Inputs }) {
         {v.mode === "range"
           ? <>Each row moves one assumption of scenario {s.view.toUpperCase()} to its published low case and its published high case (Lazard, Levelized Cost of Energy+, June 2025, and NREL&apos;s Annual Technology Baseline 2025; the source is in the row&apos;s hover), holds the others, and draws where {measure} lands from the scenario&apos;s own {measure} (the line); the longest bars are the assumptions that matter most.</>
           : <>Each row moves one assumption of scenario {s.view.toUpperCase()} down and up by {plain(v.pct)} percent of its value, holds the others, and draws where {measure} lands from the scenario&apos;s own {measure} (the line); the longest bars are the assumptions that matter most. Round-trip efficiency and cycles a day move to the nearest step the model was run at, within their limits.</>}
+        {rev && (rev.down || rev.up) ? (
+          <span data-revenue-row={`${rev.down?.year ?? ""}|${rev.up?.year ?? ""}`}> The revenue row is not a step: it holds every assumption and prices the scenario on the lowest and
+            on the highest of the last three whole years held{rev.down && rev.up ? <>, {rev.down.year} (USD {num(rev.down.value)} per kW) and {rev.up.year} (USD {num(rev.up.value)} per kW),</> : null} where
+            the line is priced on {lineOn}.</span>
+        ) : !yrs ? (
+          <span data-revenue-row="none"> No revenue row is drawn: three whole years in a row are not held here.</span>
+        ) : !atModel ? (
+          <span data-revenue-row="step"> No revenue row is drawn at this efficiency and cycle limit: the whole years are held at the model&apos;s own, {MODEL.rte} percent and {plain(MODEL.cycles)} a day.</span>
+        ) : null}
       </p>
       <Sensitivity c={chart} view={s.view} />
       {v.mode === "range" && missing.length ? (

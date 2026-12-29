@@ -47,8 +47,8 @@ import { HeadlineNumber, Tip } from "@/components/tool/ToolPage";
 import { usdShort } from "@/lib/batterystack";
 import { ttm, type Month } from "@/lib/merchant";
 import {
-  CREDIT_KEYS, KEYS, SPECS, TARGET, asPpa, bound, breakevenPpa, breakevenToll, contractPrice, contractUnits, contractYears, coverage as coverageOf, debtUsd, defaultsOf, ppaShare, differenceWords, differing, isOldParam, isScenarioParam, monthCoverage, parseScenarios, resultOf, scenarioQuery, sensitivity,
-  type Assumptions, type Contract, type Key, type Scenarios as Both,
+  CREDIT_KEYS, KEYS, REVENUE_KEY, SPECS, TARGET, asPpa, bound, breakevenPpa, breakevenToll, contractPrice, contractUnits, contractYears, coverage as coverageOf, debtUsd, defaultsOf, ppaShare, differenceWords, differing, isOldParam, isScenarioParam, monthCoverage, parseScenarios, resultOf, scenarioQuery, sensitivity,
+  type Assumptions, type Contract, type Key, type Scenarios as Both, type YearRevenue,
 } from "@/lib/seller/finance";
 import type { SellerCarbon, SellerCarbonMarginal } from "@/lib/seller/carbon";
 import { CoverageLine, MonthlyRevenue } from "./SellerCharts";
@@ -83,6 +83,10 @@ export type Facts = {
   battery: { withIt: number; without: number; words: string } | null; batteryWhy: string;
   /** session 353: the tax credits offered for the asset; the contract's shape; the hub's flat price a block settles at */
   credits?: Key[]; shape?: "generated" | "block"; flat?: number | null;
+  /** chain 1010, item GEN-10: the last three whole years held at this price point, each year's revenue in USD per kW
+   * (the sensitivity chart's revenue row); null where three are not held, or (`yearsWhy` "node") at a node, whose basis
+   * is held for the last twelve months alone */
+  years?: YearRevenue[] | null; yearsWhy?: "node";
 };
 /** The contract the arithmetic reads: the page's form of it and the last twelve months' energy (session 212); session
  * 353: its shape, and the flat price a block is settled against. */
@@ -190,15 +194,21 @@ function useBlock(f: Facts) {
   const c = contractOf(f);
   const col = (p: View) => ({ p, y: s[p], r: f.twelve ? resultOf(s[p], f.twelve.revenueKw, c) : null });
   const cols = { a: col("a"), b: col("b") };
-  const bars = f.twelve ? sensitivity(a, f.twelve.revenueKw, c) : [];
+  // chain 1010, item GEN-10: the revenue row, from the last three whole years the page holds (absent where they are not)
+  const bars = f.twelve ? sensitivity(a, f.twelve.revenueKw, c, f.years ?? null) : [];
+  const rev = bars.find((b) => b.key === REVENUE_KEY) ?? null;
   const side = (t: Side | null) => (t ? `${usd(t.v)} at ${plain(t.value)}` : "no step inside its bounds");
+  // a side of the revenue row names its year: "USD -52.1 million on 2023 (USD 44.83 per kW)"
+  const yearSide = (t: Side | null, y: string | undefined) => (t ? `${usd(t.v)} on ${y} (USD ${num(t.value)} per kW)` : "not held");
   const chartBars: ChartBar[] = bars.map((b) => ({ key: b.key, label: b.label, step: b.key === "cprice" ? contractUnits(f.contract).priceStep : b.step, base: b.base * scale, size: b.size * scale,
     down: b.down ? { value: b.down.value, v: b.down.npv * scale } : null, up: b.up ? { value: b.up.value, v: b.up.npv * scale } : null }));
   const chart: Chart | null = chartBars.length ? { bars: chartBars, moves: "NPV", axis: "NPV", fmt: usd, pad: 1,
-    says: (b) => `${b.label}, moved by ${b.step}: NPV is ${side(b.down)} and ${side(b.up)}; ${usd(b.base)} at ${plain(a[b.key as Key])}.`,
-    sizeWords: (b) => usd(b.size), stepWords: (b) => `by ${b.step}`,
-    heads: ["NPV, lowered", "NPV, raised"], side: (_, t) => side(t) } : null;
-  return { s, d, a, scale, c, cols, chart };
+    says: (b) => (b.key === REVENUE_KEY && rev
+      ? `${b.label}: NPV is ${yearSide(b.down, rev.down?.year)} and ${yearSide(b.up, rev.up?.year)}; ${usd(b.base)} on ${f.twelve ? `${f.twelve.span} (USD ${num(f.twelve.revenueKw)} per kW)` : "the scenario's own revenue"}. Every assumption is held.`
+      : `${b.label}, moved by ${b.step}: NPV is ${side(b.down)} and ${side(b.up)}; ${usd(b.base)} at ${plain(a[b.key as Key])}.`),
+    sizeWords: (b) => usd(b.size), stepWords: (b) => (b.key === REVENUE_KEY ? `(${b.step})` : `by ${b.step}`),
+    heads: ["NPV, lowered", "NPV, raised"], side: (b, t) => (b.key === REVENUE_KEY && rev ? yearSide(t, t === b.down ? rev.down?.year : rev.up?.year) : side(t)) } : null;
+  return { s, d, a, scale, c, cols, chart, rev };
 }
 
 const tonsOf = (v: number) => Math.round(v).toLocaleString("en-US");
@@ -333,13 +343,22 @@ export function SellerScenarios({ facts: f, carbon = null, carbonMarginal = null
 /** Session 212: the sensitivity chart of the scenario in view, in the page's third section, with one line on how to
  * read it (the battery page's BatterySensitivity). Drawn only when the scenario has a result. */
 export function SellerSensitivity({ facts: f }: { facts: Facts }) {
-  const { s, chart } = useBlock(f);
+  const { s, chart, rev } = useBlock(f);
   if (!chart) return <p className="max-w-3xl text-sm text-muted" data-sensitivity-none="1">No twelve consecutive months are held, so there is no NPV to move.</p>;
   return (
     <>
       <p className="mb-2 max-w-3xl text-sm" data-how-to-read="1">
         Each row moves one assumption of scenario {s.view.toUpperCase()} down and up by the step named, holds the others, and draws where NPV lands from the
         scenario&apos;s own NPV (the line); the longest bars are the assumptions that matter most.
+        {rev && rev.down && rev.up && f.twelve ? (
+          <span data-revenue-row={`${rev.down.year}|${rev.up.year}`}> The revenue row is not a step: it holds every assumption and prices the scenario on the lowest and
+            on the highest of the last three whole years held, {rev.down.year} (USD {num(rev.down.value)} per kW) and {rev.up.year} (USD {num(rev.up.value)} per kW),
+            where the line is priced on {f.twelve.span} (USD {num(f.twelve.revenueKw)} per kW).</span>
+        ) : f.yearsWhy === "node" ? (
+          <span data-revenue-row="node"> No revenue row is drawn at a node: the node&apos;s basis is held for the last twelve months alone.</span>
+        ) : (
+          <span data-revenue-row="none"> No revenue row is drawn: three whole years in a row are not held here.</span>
+        )}
       </p>
       <Sensitivity c={chart} view={s.view} />
     </>

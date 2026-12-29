@@ -438,9 +438,14 @@ export async function modelOf(q: Record<string, string | undefined>) {
       : `No twelve months in a row hold ${g.name}'s day-ahead price and its ${plantName} fleet's output on at least 90 percent of their days.`,
     // session 353: the credits offered for this asset, the contract's shape and the flat price a block settles against
     credits: CREDITS_OF(x.asset), shape, flat: win && winSpan ? winSpan.flat : s.twelve ? s.twelve.flat : null,
+    // chain 1010, item GEN-10: the last three whole years the page holds at this price point, each year's own revenue
+    // per kW (the yearly rows of the page, per MW, over 1,000): the sensitivity chart's revenue row
+    years: s.threeYears ? s.threeYears.map((y) => ({ y, kw: ys.find((r) => r.y === y)!.revenue / 1000 })) : null,
   };
   // session 353: at a node, the twelve months' revenue moves by the basis on the plant's energy (scenarios A and B only)
+  // chain 1010, GEN-10: the node's basis is held for the last twelve months alone, so the years are not offered there
   if (node && facts.twelve && !win) facts.twelve = { ...facts.twelve, revenueKw: facts.twelve.revenueKw + node.adjKw, at: `a node at the ${node.pct.slice(1)}th percentile of ${node.cls} nodes' basis to ${hubName(cg.main)}` };
+  if (node && facts.twelve && !win) { facts.years = null; facts.yearsWhy = "node"; }
 
   // session 264: a typed value outside its bounds is held at the bound (lib/merchant.ts inputsOf, lib/seller/finance.ts
   // bound); the page says so in one line under "Your plant", value by value. A value that is not a number takes the default.

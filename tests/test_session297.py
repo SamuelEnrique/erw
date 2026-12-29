@@ -98,7 +98,8 @@ class ThePage(unittest.TestCase):
         self.assertIn('data-stress-repeats={s.view}', sc)
         self.assertIn('data-assumption="stress"', sc)
         self.assertIn("<StressRepeats peak={peak} />", sc)
-        for words in ("resultOf(a, kw, ctx)", "flows(a, kw, ctx)", "projection(a, kw, ctx)", "resultOf(y, rev.l12, ctx)", "v.measure, ctx)"):
+        # chain 1010, item GEN-10: the sensitivity takes the page's three whole years after the context ("v.measure, ctx)" until then)
+        for words in ("resultOf(a, kw, ctx)", "flows(a, kw, ctx)", "projection(a, kw, ctx)", "resultOf(y, rev.l12, ctx)", "v.measure, ctx, atModel ? yrs : null)"):
             self.assertIn(words, sc, words)
         page = src("site", "app", "cost-of-power", "battery", "page.tsx")
         self.assertIn("const peakEvent = events.length ? events.reduce((a, e) => (e.total > a.total ? e : a)) : null;", page)

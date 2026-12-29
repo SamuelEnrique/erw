@@ -379,12 +379,31 @@ export function resultOf(a: Assumptions, revKw: number, c: Contract = NO_CONTRAC
   return { debt: debtService(a), coverage: coverage(a, revKw, c), npv: npv(a.hurdle, fl), irr: irr(fl) };
 }
 
-export type Side = { value: number; npv: number };
-export type Bar = { key: Key; label: string; step: string; base: number; down: Side | null; up: Side | null; size: number };
+/** Chain 1010, item GEN-10: the one row of the chart that is not a step of an assumption. The chart moved each
+ * assumption by a step and held the revenue at the last twelve months, so the price year, the largest unknown of a
+ * merchant plant, had no row. This row prices the scenario on the lowest and on the highest of the last three whole
+ * calendar years the page holds, each year's own revenue per kW (a peaker's: its margin over fuel), and holds every
+ * assumption. An energy contract keeps the last twelve months' energy. */
+export const REVENUE_KEY = "revenue";
+export const REVENUE_LABEL = "Revenue, lowest to highest of the last three whole years";
+/** One whole calendar year the page holds and its revenue, USD per kW. */
+export type YearRevenue = { y: string; kw: number };
+/** The lowest and the highest of the last three whole years. Null unless exactly three years are given, each with a
+ * number: the row is then not drawn (a grid held for less than three whole years has none). A tie keeps the older year. */
+export function lowHigh(years: YearRevenue[] | null | undefined): { low: YearRevenue; high: YearRevenue } | null {
+  if (!years || years.length !== 3 || years.some((v) => !Number.isFinite(v.kw))) return null;
+  const s = [...years].sort((x, y) => x.kw - y.kw || x.y.localeCompare(y.y));
+  return { low: s[0], high: s[2] };
+}
+
+/** `year` (chain 1010, GEN-10): the calendar year a side of the revenue row is priced on; absent on every other row. */
+export type Side = { value: number; npv: number; year?: string };
+export type Bar = { key: Key | typeof REVENUE_KEY; label: string; step: string; base: number; down: Side | null; up: Side | null; size: number };
 /** The sensitivity of the net present value: each assumption moved by its stated step down and up, the others held. A
  * side is null when the moved value leaves the assumption's bounds. Sorted by the larger of the two moves, largest
- * first; ties keep the page's order. */
-export function sensitivity(a: Assumptions, revKw: number, c: Contract = NO_CONTRACT): Bar[] {
+ * first; ties keep the page's order. `years` (chain 1010, GEN-10): the last three whole years' revenue per kW, which
+ * add the revenue row; without them the rows are the ones before. */
+export function sensitivity(a: Assumptions, revKw: number, c: Contract = NO_CONTRACT, years: YearRevenue[] | null = null): Bar[] {
   const at = (x: Assumptions) => npv(x.hurdle, flows(x, revKw, c));
   const base = at(a);
   // session 212 (as session 211 on the battery): the contract's two rows only when the scenario holds a contract;
@@ -401,5 +420,11 @@ export function sensitivity(a: Assumptions, revKw: number, c: Contract = NO_CONT
     const down = side(-1), up = side(1);
     return { key: k, label: s.label, step: s.swingWords, base, down, up, size: Math.max(down ? Math.abs(down.npv - base) : 0, up ? Math.abs(up.npv - base) : 0) };
   });
+  const lh = lowHigh(years);
+  if (lh) {
+    const on = (v: YearRevenue): Side => ({ value: v.kw, npv: npv(a.hurdle, flows(a, v.kw, c)), year: v.y });
+    const down = on(lh.low), up = on(lh.high);
+    bars.push({ key: REVENUE_KEY, label: REVENUE_LABEL, step: `lowest ${lh.low.y}, highest ${lh.high.y}`, base, down, up, size: Math.max(Math.abs(down.npv - base), Math.abs(up.npv - base)) });
+  }
   return bars.map((b, i) => ({ b, i })).sort((x, y) => y.b.size - x.b.size || x.i - y.i).map((x) => x.b);
 }

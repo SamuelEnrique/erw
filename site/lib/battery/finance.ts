@@ -384,8 +384,24 @@ export function resultOf(a: Assumptions, revKw: number, ctx: Ctx = {}): Result {
 export const sensitivityKeys = (a: Assumptions): Key[] => KEYS
   .filter((k) => !(k === "cshare" || k === "cprice") || (a.cshare ?? 0) > 0)
   .filter((k) => k !== "method" && (k !== "tax" || (a.tax ?? 0) > 0) && (k !== "itc" || (a.itc ?? 0) > 0) && (k !== "stress" || (a.stress ?? 0) > 0) && (!["fade", "aug", "augcost"].includes(k) || (a.method ?? 0) === 1));
-export type Side = { value: number; npv: number };
-export type Bar = { key: Key; label: string; step: string; base: number; down: Side | null; up: Side | null; size: number };
+/** Chain 1010, item GEN-10 (as lib/seller/finance.ts holds it for the generator): the one row of the chart that is not
+ * a step of an assumption. It prices the scenario on the lowest and on the highest of the last three whole calendar
+ * years the page holds, each year's own revenue per kW at the model's efficiency and cycle limit, and holds every
+ * assumption. */
+export const REVENUE_KEY = "revenue";
+export const REVENUE_LABEL = "Revenue, lowest to highest of the last three whole years";
+/** One whole calendar year the page holds and its revenue, USD per kW. */
+export type YearRevenue = { y: string; kw: number };
+/** The lowest and the highest of the last three whole years. Null unless exactly three years are given, each with a
+ * number: the row is then not drawn. A tie keeps the older year. */
+export function lowHigh(years: YearRevenue[] | null | undefined): { low: YearRevenue; high: YearRevenue } | null {
+  if (!years || years.length !== 3 || years.some((v) => !Number.isFinite(v.kw))) return null;
+  const s = [...years].sort((x, y) => x.kw - y.kw || x.y.localeCompare(y.y));
+  return { low: s[0], high: s[2] };
+}
+/** `year` (chain 1010, GEN-10): the calendar year a side of the revenue row is priced on; absent on every other row. */
+export type Side = { value: number; npv: number; year?: string };
+export type Bar = { key: Key | typeof REVENUE_KEY; label: string; step: string; base: number; down: Side | null; up: Side | null; size: number };
 /** The sensitivity of the net present value: each assumption moved by its stated step down and up, the others held
  * (the contract's two rows only when the scenario holds a contract, session 211).
  * `revOf` gives the last twelve months' revenue per kW at an efficiency and a cycle limit, or null when that step is
@@ -556,8 +572,9 @@ export function movedValue(k: Key, a: Assumptions, dir: -1 | 1, mode: Mode, step
 /** The sensitivity in a mode and a measure (session 296): each assumption moved down and up as `movedValue` says, the
  * others held, and the NPV or the IRR recomputed; `size` and the sort are in the measure's unit. A row whose assumption
  * cannot move either way is left out (no published range in the sourced mode). The contract's two rows only when the
- * scenario holds a contract, as before. */
-export function sensitivityIn(a: Assumptions, revOf: (rte: number, cycles: number) => number | null, steps: Steps, mode: Mode, measure: Measure, ctx: Ctx = {}): Bar[] {
+ * scenario holds a contract, as before. `years` (chain 1010, GEN-10): the last three whole years' revenue per kW, which
+ * add the revenue row, the same in either mode; without them the rows are the ones before. */
+export function sensitivityIn(a: Assumptions, revOf: (rte: number, cycles: number) => number | null, steps: Steps, mode: Mode, measure: Measure, ctx: Ctx = {}, years: YearRevenue[] | null = null): Bar[] {
   const at = (x: Assumptions): number | null => {
     const rev = revOf(x.rte, x.cycles);
     if (rev === null) return null;
@@ -580,6 +597,16 @@ export function sensitivityIn(a: Assumptions, revOf: (rte: number, cycles: numbe
     if (!down && !up) continue;
     const step = mode.kind === "range" ? "the published low and high case" : `${n(mode.pct)} percent`;
     bars.push({ key: k, label: s.label, step, base, down, up, size: Math.max(down ? Math.abs(down.npv - base) : 0, up ? Math.abs(up.npv - base) : 0) });
+  }
+  const lh = lowHigh(years);
+  if (lh) {
+    const on = (v: YearRevenue): Side | null => {
+      const fl = flows(a, v.kw, ctx);
+      const y = measure === "irr" ? irr(fl) : npv(a.hurdle, fl);
+      return y === null ? null : { value: v.kw, npv: y, year: v.y };
+    };
+    const down = on(lh.low), up = on(lh.high);
+    if (down || up) bars.push({ key: REVENUE_KEY, label: REVENUE_LABEL, step: `lowest ${lh.low.y}, highest ${lh.high.y}`, base, down, up, size: Math.max(down ? Math.abs(down.npv - base) : 0, up ? Math.abs(up.npv - base) : 0) });
   }
   return bars.map((b, i) => ({ b, i })).sort((x, y) => y.b.size - x.b.size || x.i - y.i).map((x) => x.b);
 }
