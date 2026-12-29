@@ -7,7 +7,7 @@ import { Hint } from "@/components/demand/Hint";
 import { LineChart, type Line } from "@/components/LineChart";
 import { ChartFrame, SourceLine, ToolHeader, ToolPage, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import { TableDownloads } from "@/components/tool/TableDownloads";
-import { ALL, MONTHS, curtailCells, maxOf, newestYear, priceCells, shareOf, type CurtailmentPlace, type PricePlace, type WhereWhen } from "@/lib/wherewhen";
+import { ALL, MONTHS, curtailCells, marketWords, maxOf, newestYear, priceCells, priceStretches, priceTrendLines, shareOf, type CurtailmentPlace, type PricePlace, type Stretch, type WhereWhen } from "@/lib/wherewhen";
 import raw from "@/data/curtailment/where_when.json";
 import { WhereWhenDecisions } from "./Decisions";
 import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
@@ -130,7 +130,20 @@ export default async function WhereWhenPage({ searchParams }: { searchParams: Pr
   ];
   const keep = (omit: string[]) => Object.fromEntries(Object.entries({ a, b, year, fuel }).filter(([k]) => !omit.includes(k)));
   const places = [A, ...(B ? [B] : [])];
-  const priceTrend: Line[] = places.filter((p) => p.kind === "price").map((p, i) => ({ label: nameOf(p), color: i ? "series-3" : "accent", points: trend(p, fuel) }));
+  // chain 1010, PRI-03: one line for each stretch of years counted on one market. A place's years are counted on
+  // real-time prices where it holds 95 percent of the year's hours and on day-ahead prices otherwise, and the chart
+  // joined them: the SPP South hub ran from a day-ahead 2023 to a real-time 2024 as one series. Each line now names its
+  // market, and a sentence under the chart says where a place's line breaks
+  const pricePlaces = places.filter((p) => p.kind === "price");
+  const priceTrend: (Line & { basis: string })[] = pricePlaces.flatMap((p, i) => (p.kind === "price" ? priceTrendLines(nameOf(p), p.p, i ? ["series-3", "series-4"] : ["accent", "series-2"]) : []));
+  const breaks = pricePlaces.flatMap((p) => {
+    if (p.kind !== "price") return [];
+    const st = priceStretches(p.p);
+    const span = (s: Stretch) => (s.points.length > 1 ? `${s.points[0].y} to ${s.points[s.points.length - 1].y}` : s.points[0].y);
+    return st.length > 1 ? [{ id: p.p.id, name: `${p.p.grid_name} ${p.p.name}`, parts: st.map((s) => ({ basis: s.basis, span: span(s) })) }] : [];
+  });
+  const marketOf = (id: string, y: string) => F.prices.find((p) => p.id === id)?.by_year[y]?.basis ?? null;
+  const Market = (b: string | null) => (b === null ? "not held" : `${marketWords(b).charAt(0).toUpperCase()}${marketWords(b).slice(1)}`);
   // session 9203 (chain 620): the line's label names the fuel it sums, as the chart's title does; its table's column read
   // "CAISO, the whole system: curtailment, GWh" over solar alone (3,482 GWh in 2025, where /curtailment gives 3,765.6
   // for wind and solar together)
@@ -164,9 +177,17 @@ export default async function WhereWhenPage({ searchParams }: { searchParams: Pr
 
       <ToolSection title="The trend by year" id="trend">
         {priceTrend.length ? (
+          <div data-trend-lines={priceTrend.map((l) => l.basis).join(",")}>
           <ChartFrame title="Share of hours priced below zero, by whole year" tip={<Hint words=" (source)" why={`${F.whole_year_rule} ${F.hour_rule}`} />}>
-            <LineChart lines={priceTrend} unit="%" x="year" ariaLabel="Share of hours priced below zero by year" />
+            <LineChart lines={priceTrend} unit="%" x="year" ariaLabel="Share of hours priced below zero by year, one line for each market a place's years are counted on" />
           </ChartFrame>
+          {breaks.map((k) => (
+            <p key={k.id} className="mt-1 max-w-3xl text-sm text-muted" data-trend-markets={k.id}>
+              The line of {k.name} breaks where its market changes: its years {k.parts.map((s, i) => `${i ? (i === k.parts.length - 1 ? " and " : ", ") : ""}${s.span}${i ? "" : " are counted"} on ${s.basis === "rt" ? "real-time" : s.basis === "da" ? "day-ahead" : s.basis} prices`).join("")}.
+              The two are not one series: a step at the break may be the change of market and not a change in the place.
+            </p>
+          ))}
+          </div>
         ) : null}
         {curtTrend.length ? (
           <ChartFrame title={`${fuel === "both" ? "Wind and solar" : fuel === "solar" ? "Solar" : "Wind"} curtailed, GWh a whole year`} tip={<Hint words=" (source)" why={`${F.whole_year_rule} ${F.curtailment.map((c) => c.source).join("; ")}.`} />}>
@@ -179,9 +200,9 @@ export default async function WhereWhenPage({ searchParams }: { searchParams: Pr
         <ToolTable
           minWidth={560}
           caption="Hubs and zones by the share of hours priced below zero, in each one's newest whole year"
-          head={["Place", "Grid", "Year", "Hours below zero", "Share"]}
+          head={["Place", "Grid", "Year", "Market", "Hours below zero", "Share"]}
           rows={F.ranked_negative.map((r, i) => ({ key: r.id, highlight: r.id === a || r.id === b, cells: [<a key="n" className="underline" href={`/curtailment/where-when?a=${encodeURIComponent(r.id)}&year=${r.year}`} data-rank={i + 1}>{i + 1}. {r.name}</a>,
-            r.grid.toUpperCase(), r.year, <Fig key="n2" v={r.negative} src={`of ${whole(r.hours_held)} hours held.`} k={`rk-${r.id}-n`} fmt={whole} />,
+            r.grid.toUpperCase(), r.year, <span key="m" data-rank-market={marketOf(r.id, r.year) ?? "none"}>{Market(marketOf(r.id, r.year))}</span>, <Fig key="n2" v={r.negative} src={`of ${whole(r.hours_held)} hours held.`} k={`rk-${r.id}-n`} fmt={whole} />,
             <Fig key="s" v={r.share_negative_pct} src={`${r.negative} of ${r.hours_held} hours held. ${F.hour_rule}`} k={`rk-${r.id}-s`} fmt={pct} />] }))}
         />
         <ToolTable
