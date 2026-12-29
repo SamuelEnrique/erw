@@ -269,7 +269,7 @@
   {
    "key": "queue.withdrawn_share_pct",
    "section": "queue",
-   "label": "Share withdrawn, historically",
+   "label": "Withdrawn, of the MW whose request ended",
    "unit": "pct",
    "period": "2026",
    "src": "queue"
