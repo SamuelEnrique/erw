@@ -17,11 +17,23 @@
 *   Louisiana oil, 1,000 bbl, well completed before July 1, 2025 (USD): 12758.75
 *   New Mexico oil, 1,000 bbl, no district chosen (USD): 7287.80
 *
-* The page is drawn on a day; the month below is the latest complete month held on 16 November 2026. For another day,
+* Chain 1010, 29 December 2026: the mirror printed these lines for a page drawn that day (the latest complete month
+* held was November 2026, 20 trading days of each series), and page_figures.json and page_figures.csv hold that day's
+* figures on rules version 2026-12-29.1:
+*
+*   default oil price, WTI Cushing, mean of 2026-11 (USD per bbl): 89.38
+*   default gas price, Henry Hub, mean of 2026-11 (USD per MMBtu): 3.03
+*   Texas oil, 1,000 bbl, tax at the base rate (USD): 4111.48
+*   Texas gas, 10,000 Mcf, tax at the base rate (USD): 2349.76 (2349.765, half a cent on the line)
+*   Louisiana oil, 1,000 bbl, well completed before July 1, 2025 (USD): 11172.50
+*   New Mexico oil, 1,000 bbl, no district chosen (USD): 6381.73
+*
+* The page is drawn on a day; the month below is the latest complete month held on 29 December 2026 (it was "2026-10",
+* the latest complete month held on 16 November 2026, until chain 1010). For another day,
 * set the local `month' to the month before the latest month the file holds.
 
 clear all
-local month "2026-10"
+local month "2026-11"
 
 import delimited using "rows/spot_slim.csv", varnames(1) stringcols(1 3) clear
 

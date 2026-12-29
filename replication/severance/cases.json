@@ -1,6 +1,6 @@
 {
  "note": "The named cases of the severance calculator's replication (session 7502). price 'default' is the page's default price: the mean of the latest complete month of EIA's daily spot price, WTI Cushing for oil and condensate, Henry Hub for gas. Each case is what a reader sets on /severance; an option or a credit with no param or period takes the page's default (the parameter's default; the latest certified report period).",
- "rules_version": "2026-09-30.2",
+ "rules_version": "2026-12-29.1",
  "cases": [
   {
    "id": "default",
