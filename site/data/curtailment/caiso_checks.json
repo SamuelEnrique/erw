@@ -1,0 +1,159 @@
+{
+ "what": "ERW: two checks on California's curtailment figures. report_share: the share of available wind and solar output curtailed when the output is the Daily Renewable Report's own, over the days of each whole month from 2026-01 on which the report's output is held. small_hours: of the hours with any curtailment in CAISO's hourly file, how many hold under 1 MWh. Written by warehouse/derived/curtailment_caiso_checks.py; nothing is scaled or filled.",
+ "daily_table": "caiso_curtailment_daily",
+ "hourly_table": "caiso_curtailment_intervals",
+ "source": "California ISO, Daily Renewable Report, https://www.caiso.com/library/daily-renewable-reports",
+ "report_share": {
+  "months": {
+   "2026-01": {
+    "days_held": 29,
+    "days_in_month": 31,
+    "curtailed_mwh": 22289.412,
+    "output_mwh": 3646256.691,
+    "share_pct": 0.61
+   },
+   "2026-02": {
+    "days_held": 26,
+    "days_in_month": 28,
+    "curtailed_mwh": 241102.92,
+    "output_mwh": 4175696.662,
+    "share_pct": 5.46
+   },
+   "2026-03": {
+    "days_held": 27,
+    "days_in_month": 31,
+    "curtailed_mwh": 677865.217,
+    "output_mwh": 5521089.47,
+    "share_pct": 10.94
+   },
+   "2026-04": {
+    "days_held": 25,
+    "days_in_month": 30,
+    "curtailed_mwh": 1248441.981,
+    "output_mwh": 5333697.123,
+    "share_pct": 18.97
+   },
+   "2026-05": {
+    "days_held": 25,
+    "days_in_month": 31,
+    "curtailed_mwh": 1254330.322,
+    "output_mwh": 6095993.224,
+    "share_pct": 17.06
+   },
+   "2026-06": {
+    "days_held": 20,
+    "days_in_month": 30,
+    "curtailed_mwh": 444077.959,
+    "output_mwh": 5977720.493,
+    "share_pct": 6.92
+   },
+   "2026-07": {
+    "days_held": 9,
+    "days_in_month": 31,
+    "curtailed_mwh": 55108.957,
+    "output_mwh": 2466559.772,
+    "share_pct": 2.19
+   },
+   "2026-08": {
+    "days_held": 28,
+    "days_in_month": 31,
+    "curtailed_mwh": 141321.156,
+    "output_mwh": 7359820.978,
+    "share_pct": 1.88
+   },
+   "2026-09": {
+    "days_held": 25,
+    "days_in_month": 30,
+    "curtailed_mwh": 139750.78,
+    "output_mwh": 6024876.546,
+    "share_pct": 2.27
+   },
+   "2026-10": {
+    "days_held": 28,
+    "days_in_month": 31,
+    "curtailed_mwh": 132429.042,
+    "output_mwh": 5106512.906,
+    "share_pct": 2.53
+   },
+   "2026-11": {
+    "days_held": 25,
+    "days_in_month": 30,
+    "curtailed_mwh": 193278.879,
+    "output_mwh": 4167123.6,
+    "share_pct": 4.43
+   }
+  },
+  "years": {
+   "2026": {
+    "months": 11,
+    "first_month": "2026-01",
+    "last_month": "2026-11",
+    "days_held": 267,
+    "days_in_period": 334,
+    "share_pct": 7.53
+   }
+  }
+ },
+ "small_hours": {
+  "small_mwh": 1.0,
+  "months": {
+   "2026-01": {
+    "hours_any": 586,
+    "hours_small": 217
+   },
+   "2026-02": {
+    "hours_any": 363,
+    "hours_small": 88
+   },
+   "2026-03": {
+    "hours_any": 446,
+    "hours_small": 72
+   },
+   "2026-04": {
+    "hours_any": 502,
+    "hours_small": 53
+   },
+   "2026-05": {
+    "hours_any": 595,
+    "hours_small": 156
+   },
+   "2026-06": {
+    "hours_any": 679,
+    "hours_small": 127
+   },
+   "2026-07": {
+    "hours_any": 728,
+    "hours_small": 98
+   },
+   "2026-08": {
+    "hours_any": 717,
+    "hours_small": 144
+   },
+   "2026-09": {
+    "hours_any": 637,
+    "hours_small": 160
+   },
+   "2026-10": {
+    "hours_any": 623,
+    "hours_small": 252
+   },
+   "2026-11": {
+    "hours_any": 590,
+    "hours_small": 233
+   }
+  },
+  "years": {
+   "2026": {
+    "months": 11,
+    "first_month": "2026-01",
+    "last_month": "2026-11",
+    "hours_any": 6466,
+    "hours_small": 1600
+   }
+  }
+ },
+ "said": [
+  "caiso_curtailment_daily: Retrieved: 20261228T153133Z (UTC) by warehouse/connectors/curtailment.py; File holds 25634 rows, 2014-05-01T00:00:00Z to 2026-12-26T00:00:00Z. This run wrote 100 rows: 8 new, 92 replacing earlier rows with the same (entity, variable, ts_utc); 25534 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.",
+  "caiso_curtailment_intervals: Retrieved: 20261225T224041Z (UTC) by warehouse/connectors/caiso_curtailment_intervals.py; File holds 488938 rows, 2019-01-01T00:00:00Z to 2026-12-25T07:00:00Z. This run wrote 20658 rows: 1005 new, 19653 replacing earlier rows with the same (entity, variable, ts_utc); 468280 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+ ]
+}

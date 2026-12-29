@@ -197,6 +197,42 @@ export function curtailedOf(side: Side | undefined, p: string): number | null {
   return ms.length && ms.every((v) => v.curtailed_mwh !== undefined) ? ms.reduce((a, v) => a + (v.curtailed_mwh ?? 0), 0) : null;
 }
 
+// chain 1010, Part 2 (PRI-13 and PRI-04): data/curtailment/caiso_checks.json, written by
+// warehouse/derived/curtailment_caiso_checks.py from the daily and the hourly curtailment tables. report_share: the
+// share a month of 2026 would read on the Daily Renewable Report's own output, over the days that output is held.
+// small_hours: of the hours with any curtailment in CAISO's hourly file, how many hold under 1 MWh.
+type ReportMonth = { days_held: number; days_in_month: number; curtailed_mwh: number; output_mwh: number; share_pct: number };
+type SmallHours = { months?: number; hours_any: number; hours_small: number };
+export type ChecksFile = { report_share: { months: Record<string, ReportMonth> }; small_hours: { months: Record<string, SmallHours>; years: Record<string, SmallHours> } };
+/** PRI-13: beside California's share of a period from January 2026, what it would read on the report's own output. A
+ * year is summed over the months the page's own share of the year covers (`months`), and drawn only when the file
+ * holds every one of them. */
+export function ReportShare({ file, period, months }: { file: ChecksFile; period: string; months: string[] }) {
+  const lead = "From January 2026 the output here is CAISO's Today's Outlook. On its Daily Renewable Report, held for";
+  const m = period.length === 7 ? file.report_share.months[period] : undefined;
+  if (m) return <span data-report-share={period}> {lead} {whole(m.days_held)} of the month&apos;s {m.days_in_month} days, {monthName(period)} would read {two(m.share_pct)} percent.</span>;
+  const ms = [...months].sort(), rs = ms.map((k) => file.report_share.months[k]);
+  if (period.length !== 4 || !ms.length || rs.some((r) => !r)) return null;
+  const sum = (f: (r: ReportMonth) => number) => rs.reduce((a, r) => a + f(r), 0);
+  const cur = sum((r) => r.curtailed_mwh), out = sum((r) => r.output_mwh);
+  return <span data-report-share={period}> {lead} {whole(sum((r) => r.days_held))} of the {whole(sum((r) => r.days_in_month))} days of {monthName(ms[0])} to {monthName(ms[ms.length - 1])}, {period} would read {two((100 * cur) / (cur + out))} percent.</span>;
+}
+/** PRI-04: the flat load's price is the mean of "the hours with any curtailment". How many of the period's hours that
+ * is, and the price weighted by the energy curtailed, both from the worth file; "hourly" and "often under 1 MWh" only
+ * for a period the hourly file's count covers, and "often" only when a fifth or more of its hours are that small. */
+function AnyHours({ v, p, checks }: { v: Val; p: string; checks?: ChecksFile }) {
+  if (!v.hours_priced) return null;
+  const pct = Math.round((100 * v.hours_curtailed_priced) / v.hours_priced);
+  const sm = p.length === 7 ? checks?.small_hours.months[p] : checks?.small_hours.years[p];
+  const covers = sm !== undefined && (p.length === 7 || sm.months === v.months);
+  const often = covers && sm.hours_small * 5 >= sm.hours_any;
+  return (
+    <span data-any-hours={p}> CAISO&apos;s {covers ? "hourly " : ""}file shows some curtailment{often
+      ? <>, <span className="cursor-help underline decoration-dotted" title={`${whole(sm.hours_small)} of the ${whole(sm.hours_any)} hours with any curtailment held under 1 MWh`}>often under 1 MWh</span>,</> : null} in {pct} percent of the hours of {periodWords(p)}{pct >= 75
+      ? ", so this is close to the price of every hour" : ""}. Weighted by the energy curtailed it is {two(v.usd_per_mwh_curtailed)}.</span>
+  );
+}
+
 function HubTable({ g, grid, pick, caption }: { g: WorthGrid; grid: string; pick: (s: Side) => Val | null; caption: string }) {
   const rows = Object.entries(g.hubs ?? {}).flatMap(([hub, sides]) => Object.entries(sides).map(([mk, side]) => ({ hub, mk, v: pick(side), side })));
   return (
@@ -213,7 +249,7 @@ function HubTable({ g, grid, pick, caption }: { g: WorthGrid; grid: string; pick
   );
 }
 
-export function Worth({ file, c, estimate }: { file: WorthFile; c: Choice; estimate: string }) {
+export function Worth({ file, c, estimate, checks }: { file: WorthFile; c: Choice; estimate: string; checks?: ChecksFile }) {
   const g = file.grids[c.grid];
   const dur = String(c.dur);
   const durLinks = <span className="flex gap-x-3 text-xs">{file.durations_hours.map((d) => <Link key={d} href={link({ ...c, dur: d as 2 | 4 | 8 }, "worth")} scroll={false} aria-current={d === c.dur ? "true" : undefined} className={item(d === c.dur)} data-dur={d}>{d} hours</Link>)}</span>;
@@ -253,7 +289,7 @@ export function Worth({ file, c, estimate }: { file: WorthFile; c: Choice; estim
           <HeadlineNumber label="Curtailed in hours priced below zero" value={<N k="worth|neg">{two(v.share_mwh_negative_pct)}</N>} unit="percent"
             note={<><N k="worth|under5">{two(v.share_mwh_under5_pct)}</N> percent in hours under USD 5, the hours below zero among them.</>} />
           <HeadlineNumber label="A flat load in those hours paid" value={<N k="worth|flat">{two(v.price_curtailed_hours_mean)}</N>} unit="USD per MWh"
-            note={<>Against <N k="worth|all">{two(v.price_all_hours_mean)}</N> in every hour of {periodWords(p)}: the mean price of the <N k="worth|hours">{whole(v.hours_curtailed_priced)}</N> hours with any curtailment.</>} />
+            note={<>Against <N k="worth|all">{two(v.price_all_hours_mean)}</N> in every hour of {periodWords(p)}: the mean price of the <N k="worth|hours">{whole(v.hours_curtailed_priced)}</N> hours with any curtailment.<AnyHours v={v} p={p} checks={checks} /></>} />
         </HeadlineRow>
         <p className="-mt-4 mb-8 max-w-3xl text-sm" data-worth-words="1">{WORTH_WORDS}</p>
         <ChartFrame title={`Value of curtailed energy by month, at ${placeName(g.main_hub ?? "")} real-time prices`} legend={[{ label: "Value, USD", color: "var(--color-accent)" }, { label: "USD per MWh curtailed", color: "var(--color-ink)" }]}>
@@ -300,7 +336,10 @@ export function Worth({ file, c, estimate }: { file: WorthFile; c: Choice; estim
         <p className="mb-4 max-w-3xl text-sm" data-estimate="1">{estimate}{g.first_hour && g.last_hour ? ` The ${whole(g.hours_held ?? 0)} hours held, ${dayName(g.first_hour.slice(0, 10))} to ${dayName(g.last_hour.slice(0, 10))}.` : ""}</p>
         <HeadlineRow>
           <HeadlineNumber label={`Output below the limit at ${placeName(g.main_hub ?? "")} prices`} value={v ? <>USD <N k="worth|value">{usd(v.value_usd)}</N></> : <Blank why="no price is held for these hours" />}
-            note={v ? <>USD <N k="worth|per">{two(v.usd_per_mwh_curtailed)}</N> per MWh over the <N k="worth|hours">{whole(v.hours_priced)}</N> of {whole(v.hours ?? 0)} hours with a real-time price{HUB_WORDS[g.main_hub ?? ""] ? <>, at <span data-hub-words="1" className="cursor-help underline decoration-dotted" title={HUB_WORDS[g.main_hub ?? ""]}>{placeName(g.main_hub ?? "")}</span></> : null}.</> : undefined} />
+            note={v ? <>USD <N k="worth|per">{two(v.usd_per_mwh_curtailed)}</N> per MWh over the <N k="worth|hours">{whole(v.hours_priced)}</N> of {whole(v.hours ?? 0)} hours with a real-time price{HUB_WORDS[g.main_hub ?? ""] ? <>, at <span data-hub-words="1" className="cursor-help underline decoration-dotted" title={HUB_WORDS[g.main_hub ?? ""]}>{placeName(g.main_hub ?? "")}</span></> : null}.{(() => {
+              // chain 1010, PRI-10: the hub average stands for the whole state; the West hub's price of the same hours is in the file
+              const west = g.main_hub === "HB_WEST" ? null : g.hubs?.HB_WEST?.rt?.window ?? null;
+              return west && west.hours_priced === v.hours_priced ? <span data-west-hub="1"> At the West hub, nearer to where most of it was, the same hours are worth USD {usd(west.value_usd)}.</span> : null; })()}</> : undefined} />
           <HeadlineNumber label="A month's worth" value={<Blank why={g.months_missing ?? "no whole month is held"} />} />
           <HeadlineNumber label={`${An(dur)} ${dur}-hour battery could have taken in`} value={bw ? <N k="bat|per_mw">{whole(bw.absorb_mwh_per_mw[dur])}</N> : <Blank why="no whole day is held" />} unit={bw ? "MWh per MW" : undefined}
             note={bw ? <>Over the <N k="bat|days">{whole(bw.days)}</N> whole days held. Against what the fleet charged: <Blank why={g.battery?.fleet_missing ?? "no fleet figure is held"} />.</> : undefined} />
@@ -346,8 +385,36 @@ export const ercotWholeMonths = (f: Pick<ErcotFile, "months">): string[] => Obje
 const twh = (mwh: number) => (mwh / 1e6).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const WIND = "var(--color-fuel-wind)", SOLAR = "var(--color-fuel-solar)";
 
+// chain 1010, PRI-09: solar's hourly output stands above its hourly limit every morning and below it by about as much
+// every evening, as two series read some minutes apart would. The limit is slid by a part of an hour (a straight line
+// between neighbouring hours; an hour with no neighbour keeps its own), over the hours of the whole days held, to the
+// slide at which limit and output agree most closely (least squares, minute by minute to half an hour either way).
+type Hour = ErcotFile["hours"][number];
+function slid(file: Pick<ErcotFile, "hours" | "days">, at: number[], fuel: "wind" | "solar", tau: number) {
+  let below = 0, limit = 0, sq = 0;
+  file.hours.forEach((h, i) => {
+    if (file.days[h.local.slice(0, 10)]?.whole !== true) return;
+    const j = tau >= 0 ? i + 1 : i - 1, a = Math.abs(tau);
+    const o: Hour = file.hours[j] && Math.abs(at[j] - at[i]) === 3600000 ? file.hours[j] : h;
+    const l = (1 - a) * h[`${fuel}_hsl`] + a * o[`${fuel}_hsl`], gap = l - h[`${fuel}_gen`];
+    below += Math.max(0, gap); limit += l; sq += gap * gap;
+  });
+  return { share: limit > 0 ? (100 * below) / limit : null, sq };
+}
+/** For each fuel: the slide in minutes at which limit and output agree most closely, and the share below the limit there. */
+export function linedUp(file: Pick<ErcotFile, "hours" | "days">) {
+  const at = file.hours.map((h) => Date.parse(h.ts));
+  const one = (fuel: "wind" | "solar") => {
+    let minutes = 0, least = Infinity;
+    for (let m = -30; m <= 30; m++) { const { sq } = slid(file, at, fuel, m / 60); if (sq < least) { least = sq; minutes = m; } }
+    return { minutes, share: slid(file, at, fuel, minutes / 60).share };
+  };
+  return { solar: one("solar"), wind: one("wind") };
+}
+
 export function Texas({ file, estimate }: { file: ErcotFile; estimate: string }) {
   const days = Object.keys(file.days).sort();
+  const lined = linedUp(file), solarAs = file.window.solar.share_pct, windAs = file.window.wind.share_pct;
   return (
     <ToolSection title="Texas, hour by hour: the days held" id="texas">
       <p className="mb-4 max-w-3xl text-sm" data-estimate="1">{estimate}</p>
@@ -359,7 +426,10 @@ export function Texas({ file, estimate }: { file: ErcotFile; estimate: string })
           notes={file.hours.map((h) => `Below the limit: wind ${whole(Math.max(0, h.wind_hsl - h.wind_gen))} MW, solar ${whole(Math.max(0, h.solar_hsl - h.solar_gen))} MW`)} />
       </ChartFrame>
       <ChartFrame title="Below and above the limit, by hour of the day, MWh over the whole days held"
-        legend={[{ label: "Wind below", color: WIND }, { label: "Solar below", color: SOLAR }, { label: "Solar above", color: "var(--color-not-reported)" }]}>
+        legend={[{ label: "Wind below", color: WIND }, { label: "Solar below", color: SOLAR }, { label: "Solar above", color: "var(--color-not-reported)" }]}
+        note={lined.solar.minutes !== 0 && lined.solar.share !== null && lined.wind.share !== null && solarAs !== null && windAs !== null
+          ? <span data-lined-up="1">Solar cannot run above its limit. The two series look about {Math.abs(lined.solar.minutes)} minutes apart. Lined up, solar held back is {two(lined.solar.share)} percent of the limit, not {two(solarAs)}; wind {Math.abs(lined.wind.share - windAs) >= 0.05
+            ? `reads ${two(lined.wind.share)}, not ${two(windAs)}` : "does not move"}.</span> : undefined}>
         <XY id="texas-pattern" x={file.by_hour_of_day.map((r) => hourName(r.hour))} unit="MWh" label="ERCOT: wind and solar output below and above the High Sustained Limit by hour of the day, over the whole days held"
           series={[{ name: "Wind below the limit", color: WIND, stack: "below", values: file.by_hour_of_day.map((r) => r.wind_below_mwh) }, { name: "Solar below the limit", color: SOLAR, stack: "below", values: file.by_hour_of_day.map((r) => r.solar_below_mwh) },
             { name: "Solar above the limit", color: "var(--color-not-reported)", stack: "above", values: file.by_hour_of_day.map((r) => r.solar_above_mwh) }]}
