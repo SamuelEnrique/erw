@@ -5,7 +5,7 @@ ERCOT and leaves out that its Independent Market Monitor prints one each year. T
 site/lib/freeenergy.ts) and the method note of the zone table (docs/methods/ercot_sced_curtailment.md) now add: "Its
 market monitor does once a year: 4.7 percent of wind and about 6 percent of solar in 2025." The two figures are the
 publisher's, typed with the report's link (Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity
-Markets, June 2026, pages 13, 17 and 18, read on 29 December 2026); they are no figure of the ERW and stand in no chart.
+Markets, May 2026 on its cover, pages 13, 17 and 18, read on 29 December 2026); they are no figure of the ERW and stand in no chart.
 
     python -m unittest tests.test_c1010_pri16 -v
 """
@@ -50,6 +50,8 @@ class TheLine(unittest.TestCase):
         line = next(x for x in note.split("\n") if SAID in x)
         self.assertIn(URL, line)
         self.assertIn("pages 13, 17 and 18", line)
+        self.assertIn("May 2026", line, "the month on the report's cover")
+        self.assertIn("May 2026, pages 13, 17 and 18", src("site", "lib", "freeenergy.ts"))
         self.assertNotIn(EM, note)
 
 

@@ -35,7 +35,7 @@ export type WindowName = "month" | "year";
 // of wind generation was curtailed in 2025", "Roughly 6% of solar generation was curtailed in 2025", pages 17 and 18;
 // page 13 says the same), read on 29 December 2026. They are the monitor's, not the ERW's, and stand in no chart.
 export const FACE_SOURCE: Record<string, { label: string; url: string }> = {
-  ercot: { label: "Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity Markets, June 2026, pages 13, 17 and 18",
+  ercot: { label: "Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity Markets, May 2026, pages 13, 17 and 18",
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf" },
 };
 
