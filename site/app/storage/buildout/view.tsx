@@ -3,7 +3,7 @@ import { SiteLink as Link } from "@/components/SiteLink";
 import { ChartFrame, Fold, HeadlineNumber, HeadlineRow, InputPanel, SourceLine, ToolHeader, ToolSection } from "@/components/tool/ToolPage";
 import { attempt } from "@/lib/supabase";
 import { BUCKETS, choices, direction, monthName, MEASURES, NOT_REPORTED, TABLE, view } from "@/lib/buildout";
-import { DurationBars, GREY, GridTable, Panel, RAMP, SolarLine, V, YearTable } from "./parts";
+import { DurationBars, GREY, GridTable, MonitorFleet, Panel, RAMP, SolarLine, V, YearTable } from "./parts";
 import { buildoutRows } from "./read";
 
 // Session 69: the storage build-out tracker, "How much storage has been built". How much battery storage operates on
@@ -61,6 +61,8 @@ export async function BuildoutView({ sp }: { sp: Record<string, string | undefin
                 )}
               </p>
               <p className="mb-6 text-xs text-muted">As of {monthName(v.newest)}, the newest inventory held; a year ago is {monthName(v.before)}.</p>
+              {/* chain 1010, item BAT-20: the market monitor's count beside EIA's, for a grid with one held (ERCOT) */}
+              <MonitorFleet v={v} />
 
               <HeadlineRow>
                 <HeadlineNumber label="Operating power" value={<V row={v.mw} />} unit="MW" note={<><V row={v.units} /> battery units</>} />

@@ -104,6 +104,21 @@ export type View = {
   years: YearPoint[];
   plannedYears: string[];
   table: GridLine[];
+  /** chain 1010, BAT-20: a market monitor's count of the grid's batteries at a year's end, and EIA's two rows for the
+   * December of that year (null for a grid with no such count held) */
+  monitor: { pub: MonitorFleet; mw: Row | undefined; mwh: Row | undefined } | null;
+};
+
+/** Chain 1010, item BAT-20. A market monitor's count of a grid's batteries at the end of a year, typed once with its
+ * report. ERCOT: Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity Markets (May 2026), page
+ * ii: "The installed capacity of ESRs increased to more than 17,000 MW and 31,500 MWh by the end of 2025" (read in the
+ * report on 29 December 2026, after its host's robots file). ERCOT counts an energy storage resource once it is
+ * registered and can be dispatched; EIA-860M counts a unit from the month its owner reports it operating. */
+export type MonitorFleet = { year: number; mw: number; mwh: number; who: string; place: string; source: string; url: string };
+export const MONITOR_FLEET: Record<string, MonitorFleet> = {
+  ercot: { year: 2025, mw: 17000, mwh: 31500, who: "ERCOT's market monitor", place: "Texas",
+    source: "Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity Markets, May 2026, page ii",
+    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf" },
 };
 
 export type GridLine = {
@@ -166,6 +181,10 @@ export function view(rows: Row[], grid: Grid, measure: Measure): View | null {
     years,
     plannedYears,
     table: [...GRIDS.slice(1), OUTSIDE, GRIDS[0]].map(line),
+    // chain 1010, BAT-20: the December of the monitor's year is one of the months the page already reads (monthsNeeded)
+    monitor: MONITOR_FLEET[grid.slug]
+      ? { pub: MONITOR_FLEET[grid.slug], mw: get(e, "battery_operating_mw", `${MONITOR_FLEET[grid.slug].year}-12`), mwh: get(e, "battery_operating_mwh", `${MONITOR_FLEET[grid.slug].year}-12`) }
+      : null,
   };
 }
 
