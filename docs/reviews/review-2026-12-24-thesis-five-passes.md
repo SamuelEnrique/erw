@@ -27,11 +27,12 @@ them right, and still scored under version 4's, on faults version 4 also had.
 The scale is the first window's: 8 means "I would pay, and forward it with no note of caution". The chain stops
 when all three give 8 or more on two versions running, or after version 8.
 
-**Read this one:** `docs/state/c996/thesis/geothermal_thesis_v7.md` (24 pages in five parts, 23,958 words before
-the references, 23 figures under `thesis/figures/`). The same version in chain 1002's pages format:
-`docs/state/c996/pages/geothermal_thesis_v7.pages.json` (24 keys, two of them new pages; its note says what
-chain 1002's drawings must change). Versions 4 to 6 and their pages files stay beside them; version 6's figures
-are in `thesis/figures_v6/`.
+**Read this one:** `docs/state/c996/thesis/geothermal_thesis_v8.md` (24 pages in five parts, 26,397 words before
+the references, 235 sources and 26 papers, 25 figures under `thesis/figures/`). The same version in chain 1002's
+pages format: `docs/state/c996/pages/geothermal_thesis_v8.pages.json` (24 keys as in version 7's file, twelve new
+sub-keys; `pages_check.py` exit 0; its note `pages/v8_pages_note.md` says what chain 1002's drawings must
+change). Versions 4 to 7 and their pages files stay beside them; version 7's figures and program are in
+`thesis/figures_v7/`, version 7's data in `thesis/charts_v7/`.
 
 ## Not meant, and reported first
 
@@ -203,8 +204,11 @@ across all rounds; the structured capital as one table.
 
 Agents of this session only, no model API: about 1.7 million tokens to the end of version 4's making (two
 gatherers, four second readers, the editor, the chart maker, the pages writer), before its readers. Passes 2
-and 3 were larger (three desks and eight second readers in pass 3, three readings of the added rows); the
-total at the chain's end is written here then.
+and 3 were larger (three desks and eight second readers in pass 3, three readings of the added rows). No
+total was kept across the windows. Pass 5, on 29 December from 08:20 to about 11:30 UTC: two desks and five
+second readers of their rows (their token counts were not kept), then about 2.9 million tokens in thirteen
+agents whose counts I hold (the editor twice, 0.72 million; the cold proof; three readers of the added rows;
+the chart maker; the pages writer; three readers of the thesis). Model API spend USD 0 throughout.
 
 ## Where everything is
 
@@ -216,7 +220,8 @@ total at the chain's end is written here then.
 | Data files and the sums | `thesis/charts/`, `thesis/sums.py` |
 | Figures and their script | `thesis/figures/`, `thesis/figures.py`, `thesis/v<N>_chart_note.md` |
 | The pages format | `pages/` |
-| Facts gathered and their marks | `store/` (`facts_checked_p4.md`, `reported_checked_p4.md`) |
+| Facts gathered and their marks | `store/` (`facts_checked_p4.md` to `facts_checked_p8.md`, `reported_checked_p4.md` to `_p8.md`) |
+| Version 8's proof, its three readings and its chart note | `thesis/v8_proof.md`, `thesis/v8_added_marks.md`, `_b.md`, `_c.md`, `thesis/v8_chart_note.md` |
 | Readers' verdicts | `readers/p<N>_seed.md`, `p<N>_growth.md`, `p<N>_map.md` |
 | Closed hosts | `hosts_closed.md` |
 
