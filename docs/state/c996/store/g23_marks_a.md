@@ -1,0 +1,32 @@
+# Marks of second reader r49 on the sheet runs/c996/r49/sheet.md (rows G1 to G22), 29 December 2026
+
+How I read: only the sheet and the four pages it names, all filings on sec.gov (not a closed host), each opened once with `warehouse/thesis/read_page.py` and served from the kept copy read on 24 December 2026, so no host was asked anew.
+The three releases were read whole; the quarterly report's whole text was written to `runs/c996/r49/p_10q.txt` and searched with a script of my own (`runs/c996/r49/find.py`) that joins broken lines and prints each hit with the text around it; every table figure was read under its own column heading.
+Arithmetic redone: G8 (656,022 less 305,184 is 350,838, the page's $350.8 million) and G22 (the six years add to 237,583). The last clause of G9 compares two pages; I checked it on both.
+
+| Id | Mark | What the page says (its words, at most 300 characters) | If wrong: the right wording |
+|---|---|---|---|
+| G1 | right | Release dated November 9, 2026, financial highlights: "Reported Q3 2026 capital expenditures of $256.7 million, compared to $226.5 million in Q2 2026, primarily related to activities at Cape Station." | |
+| G2 | right | "Expect fourth quarter 2026 capital expenditures of approximately $450.0 million to $500.0 million" | |
+| G3 | right | "bringing expectations for the second half of 2026 to $700.0 million to $750.0 million, compared to prior expectations of $850.0 million to $900.0 million." | |
+| G4 | right | Release dated August 12, 2026: "Reported Q2 2026 capital expenditures of $226.5 million, compared to $108.0 million in Q2 2025, reflecting continued investment in Cape Station development and construction activities." | |
+| G5 | right | "Expect total capital expenditures of approximately $850.0 to $900.0 million in the second half of 2026, in line with previously disclosed expectations, reflecting continued construction activity at Cape Station as well as broader pipeline development activities" | |
+| G6 | right | Release dated June 22, 2026: "Reported Q1 2026 capital expenditures of $172.8 million, compared to $105.4 million in the first quarter of 2025, reflecting continued investment in Cape Station development and construction activities." | |
+| G7 | right | "Expects total capital expenditures of approximately $1.2 billion from Q2 2026 through Q1 2027, primarily allocated to Cape Station Phase I and Phase II construction and the development of other GeoClusters." | |
+| G8 | right | Statements of cash flows, "Nine Months Ended September 30, 2026 2025": "Capital expenditures (656,022) (305,184)". Discussion: "related entirely to capital expenditures, which increased by $350.8 million during the nine months ended September 30, 2026 compared to the prior year period." | |
+| G9 | right | Risk factors: "As of September 30, 2026, we currently estimate capital expenditures of approximately $450.0 million to $500.0 million for the remainder of 2026, a majority of which relates to our facilities at Cape Station." The release of 9 November gives the same range for the fourth quarter. | |
+| G10 | right | Supplemental disclosure of cash flow information, nine months ended September 30, 2026 and 2025: "Capital expenditures included in accounts payable and accrued capital expenditures 181,392 109,045" | |
+| G11 | right | "Cape Google 400, which is expected to fulfill Fervo's approximately 400-megawatt power purchase agreement with Google, continues to advance on both the surface and subsurface. ... In the subsurface, drilling for these GeoBlocks is approximately 18 percent complete." | |
+| G12 | right | "On the surface, the first set of 50-megawatt turbines has passed factory acceptance testing, and major equipment, including recuperators and over 60 percent of air-cooled condensers, has been delivered to site." | |
+| G13 | right | "Reported Q3 2026 operating loss of $43.7 million, including general and administrative expense of $39.4 million compared to $27.4 million in Q2 2026, reflecting higher stock-based compensation, public company costs, and headcount growth." | |
+| G14 | right | Statements of operations (dollars in thousands), three months ended September 30, 2026, first column: "Operation and maintenance 1,486", "General and administrative expense 39,350", "Operating lease expense 2,607", "Depreciation and amortization 346", "Operating loss (43,746)" | |
+| G15 | right | Statements of operations (dollars in thousands), three months ended June 30, 2026, first column: Operation and maintenance 306; General and administrative expense 27,427; Operating lease expense 1,490; Operating loss (28,742) | |
+| G16 | right | Statements of operations, three months ended March 31, 2026: Operation and maintenance 482; General and administrative expense 16,990; Operating lease expense 2,620; Operating loss (20,052). Highlights: "Reported Q1 2026 operating loss of $20.1 million and net loss of $31.8 million." | |
+| G17 | right | "The Company recorded stock-based compensation expense, excluding the ESPP, of $13.8 million and $24.1 million for the three and nine months ended September 30, 2026, respectively, ... in General and administrative expense in the Condensed Consolidated Statements of Operations." | |
+| G18 | right | Statements of cash flows, "Nine Months Ended September 30, 2026 2025": "Net cash used in operating activities (55,449) (12,407)" | |
+| G19 | right | Note 3, as of September 30, 2026 (dollars in thousands): "Project Granite Facility $ 287,483", "Mercuria Credit Facility 30,000", "Principal amount of total debt 317,483", "Less: Current portion of long-term debt 18,686" | |
+| G20 | right | Note 3, Project Granite Facility: "Following conversion, the term loans will amortize on a quarterly basis beginning in 2027, with the remaining outstanding principal due at maturity. The stated maturity date of the term loans is March 31, 2031." | |
+| G21 | right | "As of September 30, 2026, Fervo HoldCo LLC had drawn $30.0 million under the Mercuria Credit Facility and $44.2 million under the Mercuria Letter of Credit Facility. The Mercuria Credit Facility matures on November 20, 2027" | |
+| G22 | right | Note 8, future minimum lease payments of the operating leases, as of September 30, 2026 (dollars in thousands): "2026 $ 9,238 2027 34,874 2028 13,859 2029 14,084 2030 14,868 Thereafter 150,660 Total minimum lease payments 237,583" | |
+
+Counts: 22 rows; right 22, wrong 0, not found 0, closed 0.
