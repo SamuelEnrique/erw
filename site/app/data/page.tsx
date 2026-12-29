@@ -345,7 +345,9 @@ export default async function Data() {
           {gh("docs/redivis/release-v1/tables.csv", "table list")}. The packages below write another
           dataset&apos;s name, <code className="font-mono">datapages.erw</code>, the copy prepared under the Stanford organization (its own{" "}
           {gh("docs/redivis/release-v1-stanford/tables.csv", "table list")}); this page links and cites{" "}
-          <code className="font-mono">energy_research_warehouse</code>. Neither is released, so a citation names the dataset the table was read from.
+          <code className="font-mono">energy_research_warehouse</code>. {/* chain 1010, LIB-06: the hover said neither dataset is released; one table of datapages.erw is (docs/redivis/doi_record.json) */}
+          <code className="font-mono">datapages.erw</code> has one released version, v1.0, which holds one table: the hourly demand of the seven US
+          ISOs for 2019 to 2025 (DOI 10.57761/4f55-6d55). Every other table is in a draft, so a citation names the dataset the table was read from.
         </Tip>
         .</p>
       </Section>

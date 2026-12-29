@@ -45,7 +45,11 @@ class TwoDatasetsToCite(unittest.TestCase):
         page = flat(src("site", "app", "data", "page.tsx"))
         self.assertIn("The packages below write another dataset&apos;s name, <code className=\"font-mono\">datapages.erw</code>, the copy prepared under the Stanford organization", page)
         self.assertIn("docs/redivis/release-v1-stanford/tables.csv", page)
-        self.assertIn("Neither is released, so a citation names the dataset the table was read from.", page)
+        # chain 1010, LIB-06: "Neither is released" was untrue: datapages.erw has one released version, v1.0, holding one
+        # table (the DOI's record, docs/redivis/doi_record.json). The hover's conclusion stands for every other table.
+        self.assertNotIn("Neither is released", page)
+        self.assertIn("has one released version, v1.0, which holds one table", page)
+        self.assertIn("so a citation names the dataset the table was read from.", page)
 
 
 if __name__ == "__main__":
