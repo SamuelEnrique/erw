@@ -116,6 +116,13 @@ These are the Grid Monitor's "download data by balancing authority" files. The a
 
 **Against EIA's own intensities.** EIA's workbooks divide by positive generation and by "consumed electricity" (generation by source plus imports minus exports), in lbs/kWh. These divide by the reported net generation and demand, in kg/MWh (1 lb/kWh = 453.59237 kg/MWh), so the two can differ slightly. EIA's intensity columns are not in the warehouse.
 
+**California's rate of demand, the ERW's way and EIA's (chain 1010, 29 December 2026).** ERW divides by EIA's demand, which in California counts the power batteries draw to charge. EIA divides by electricity consumed. Beside California's rate of demand the Grid tool says so, and by how much EIA's own rate stands apart in the newest year: about 5 percent more in 2026. The figure is read from a small file and is not typed. A script writes the file from two things: the ERW's table `carbon_intensity_hourly` (California's `intensity_demand`, which fixes the hours), and the saved copy of EIA's workbook for California that the emissions connector downloaded on 22 December 2026 (`https://www.eia.gov/electricity/gridmonitor/knownissues/xls/CISO.xlsx`; no request was made for this).
+
+- **The measure.** Over the 7,656 hours of 2026 the table holds, to 29 November: EIA's CO2 consumed over EIA's adjusted demand is 128.4 kg per MWh, and over EIA's `Consumed Electricity` 134.6, which is 4.8 percent more. The CO2 is the same on both sides and the hours are weighted by their energy.
+- **The check that the ERW divides by EIA's demand.** The table's own hourly value equals the workbook's CO2 over the workbook's demand to 0.001 kg per MWh on average.
+- **It moves within the year.** By the month EIA's rate stands from 1.4 percent above the ERW's (October and November) to 7.3 percent above (May). Over every hour of 2026 the workbook holds, to 21 December, it is 4.4 percent; in December's 485 hours EIA's rate stands 1.9 percent below. Over 2025 it stood 4.8 percent below.
+- **Not claimed: that battery charging is the whole of the gap.** In the workbook consumed electricity is positive generation less total interchange (7,379 of 8,395 hours of 2026 to the MWh). EIA's sources for California have read below CAISO's own supply since the join ([the note on California's break](eia930_caiso_break.md)), which lowers consumed electricity as well, and the gap changes sign within the year. The page states the two denominators and the size of the difference, and no cause beyond the owner's sentence.
+
 ## On /emissions
 
 Three blocks, and nothing is computed on the page:

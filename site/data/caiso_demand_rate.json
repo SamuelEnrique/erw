@@ -1,0 +1,117 @@
+{
+ "file": "caiso_demand_rate",
+ "what": "California's CO2 rate of demand for the newest year of the ERW's table, two ways: EIA's CO2 consumed over EIA's demand (the ERW's rate) and over EIA's consumed electricity (EIA's own rate in its workbook), kg CO2 per MWh, the hours weighted by their energy, and by how many percent EIA's stands above the ERW's; the same by month.",
+ "built": "2026-12-29T12:10:50Z",
+ "by": "warehouse/derived/caiso_demand_rate.py",
+ "entity": "eia930:CISO",
+ "year": 2026,
+ "first_hour": "2026-01-01T00:00:00Z",
+ "last_hour": "2026-11-29T23:00:00Z",
+ "hours": 7656,
+ "erw_kg_per_mwh": 128.36,
+ "eia_kg_per_mwh": 134.55,
+ "eia_more_pct": 4.82,
+ "table_gap_kg_per_mwh": 0.001,
+ "months": [
+  {
+   "month": "2026-01",
+   "hours": 696,
+   "erw_kg_per_mwh": 136.0,
+   "eia_kg_per_mwh": 143.12,
+   "eia_more_pct": 5.24
+  },
+  {
+   "month": "2026-02",
+   "hours": 600,
+   "erw_kg_per_mwh": 127.64,
+   "eia_kg_per_mwh": 135.34,
+   "eia_more_pct": 6.04
+  },
+  {
+   "month": "2026-03",
+   "hours": 672,
+   "erw_kg_per_mwh": 94.23,
+   "eia_kg_per_mwh": 98.91,
+   "eia_more_pct": 4.97
+  },
+  {
+   "month": "2026-04",
+   "hours": 696,
+   "erw_kg_per_mwh": 72.21,
+   "eia_kg_per_mwh": 76.81,
+   "eia_more_pct": 6.36
+  },
+  {
+   "month": "2026-05",
+   "hours": 744,
+   "erw_kg_per_mwh": 62.26,
+   "eia_kg_per_mwh": 66.79,
+   "eia_more_pct": 7.29
+  },
+  {
+   "month": "2026-06",
+   "hours": 720,
+   "erw_kg_per_mwh": 70.45,
+   "eia_kg_per_mwh": 75.07,
+   "eia_more_pct": 6.56
+  },
+  {
+   "month": "2026-07",
+   "hours": 744,
+   "erw_kg_per_mwh": 135.69,
+   "eia_kg_per_mwh": 142.65,
+   "eia_more_pct": 5.13
+  },
+  {
+   "month": "2026-08",
+   "hours": 744,
+   "erw_kg_per_mwh": 165.39,
+   "eia_kg_per_mwh": 174.11,
+   "eia_more_pct": 5.28
+  },
+  {
+   "month": "2026-09",
+   "hours": 720,
+   "erw_kg_per_mwh": 149.89,
+   "eia_kg_per_mwh": 155.55,
+   "eia_more_pct": 3.77
+  },
+  {
+   "month": "2026-10",
+   "hours": 696,
+   "erw_kg_per_mwh": 197.64,
+   "eia_kg_per_mwh": 200.31,
+   "eia_more_pct": 1.35
+  },
+  {
+   "month": "2026-11",
+   "hours": 624,
+   "erw_kg_per_mwh": 179.44,
+   "eia_kg_per_mwh": 181.92,
+   "eia_more_pct": 1.38
+  }
+ ],
+ "workbook_every_hour": {
+  "last_hour": "2026-12-21T04:00:00Z",
+  "hours": 8394,
+  "erw_kg_per_mwh": 131.81,
+  "eia_kg_per_mwh": 137.58,
+  "eia_more_pct": 4.38
+ },
+ "workbook": {
+  "url": "https://www.eia.gov/electricity/gridmonitor/knownissues/xls/CISO.xlsx",
+  "sheet": "Published Hourly Data",
+  "bytes": 99403301,
+  "retrieved_at": "2026-12-22T20:01:18Z",
+  "last_modified": "Tue, 22 Dec 2026 17:12:17 GMT",
+  "sha256": "4c7aedb33be901645385bc095e0508e10c7179d4e05f3e69d5fbbcd44b94469c"
+ },
+ "table": {
+  "table": "carbon_intensity_hourly",
+  "series": "eia930:CISO,intensity_demand",
+  "said": [
+   "Retrieved: 20261202T131906Z (UTC) by warehouse/derived/carbon_intensity.py",
+   "Derived from: eia930_all_emissions"
+  ]
+ }
+}

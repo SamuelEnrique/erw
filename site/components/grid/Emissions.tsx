@@ -12,6 +12,7 @@ import { shown, utc } from "@/lib/format";
 import { attempt } from "@/lib/supabase";
 import { TIER_LABEL, TIER_TITLE } from "@/lib/tiers";
 import { CaisoBreakNote } from "@/components/CaisoBreakNote";  // session 73
+import { CaisoDemandRate } from "@/components/grid/CaisoDemandRate";  // chain 1010 (LIB-15)
 import { CAISO_JOIN, caisoJoinDay, caisoRebuiltWords } from "@/lib/caisoJoin";  // chain 800, hostile read G6
 
 /** Chain 800, hostile read G6, Samuel's word of 4 December 2026: the first whole month of California's intensity of
@@ -170,6 +171,8 @@ export async function EmissionsParts({ focus = null, grid }: { focus?: string | 
                 ))}
               </tbody>
             </table>
+            {/* chain 1010 (LIB-15): beside California's rate of demand, what the ERW divides by and what EIA does (lib/caisodemandrate.ts) */}
+            {latest.some((x) => x.entity === "eia930:CISO" && x.d) ? <CaisoDemandRate /> : null}
             <Note label="Of generation, of demand: how each is counted" mark="latest">
               Of generation: the CO2 EIA estimates for the power made in the ISO (each fuel&apos;s generation in the hour times one emission factor for that fuel, so which plant ran does not enter), over its net generation; from {caisoJoinDay()} California&apos;s is over CAISO&apos;s own supply, imports excluded. Of demand: the CO2 of
               the power used there, imports counted at EIA&apos;s own estimate of their CO2 and exports taken out, over its demand; the two differ by trade. Both are averages over all the power of the hour, not the CO2 an added MWh of load would cause, which can be half the average or half as much again. EIA

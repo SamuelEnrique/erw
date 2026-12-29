@@ -20,6 +20,7 @@ import { TIER_LABEL, TIER_TITLE } from "@/lib/tiers";
 import { Reliability } from "./Reliability";
 import { InternalOnly } from "./InternalOnly";   // chain 800, hostile read G1; session 12213: a server wrapper
 import { CaisoBreakNote } from "@/components/CaisoBreakNote";  // session 73
+import { CaisoDemandRate } from "./CaisoDemandRate";  // chain 1010 (LIB-15)
 import { CaisoMixWithheld } from "@/components/CaisoMixWithheld";  // session 118
 import { carbonLeftOut, carbonLeftOutMonths, monthRuns } from "@/lib/carbonLeftOut";  // session 118
 // chain 800, session 13090 (the laptop's audit rows LA15 to LA17, LA19, LA32, LA35 to LA37, LA43, LA44): the storage group
@@ -265,6 +266,8 @@ function Clean({ g, d, reviewer }: { g: GridConfig; d: GridData; reviewer: boole
           {dem
             ? <div className="tabular-nums"><N t={T} r={dem} /> <span className="text-xs text-muted">kg CO2 per MWh used here (imports counted at EIA&apos;s estimate)</span></div>
             : <div className="text-xs text-muted" data-no-demand-intensity="1">EIA has no estimate yet for the power used here in that hour, imports counted.</div>}
+          {/* chain 1010 (LIB-15): beside California's rate of demand, what the ERW divides by and what EIA does */}
+          {dem && g.entity === "eia930:CISO" ? <CaisoDemandRate /> : null}
         </div>
         <div className="min-w-0">
           <LineChart lines={[{ label: "Of generation", color: "accent", points: gen.filter((r) => Date.parse(r.ts_utc) > lt - 24 * H).map((r) => ({ t: Date.parse(r.ts_utc) / 1000, v: r.value })) }]}

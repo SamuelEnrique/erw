@@ -31,6 +31,7 @@ import { attempt } from "@/lib/supabase";
 // on the server, in the bar and in the rows; the source line's method into a Fold
 import { internalRequest } from "@/lib/internalview";
 import { foldRows, foldedKey, groupsFor } from "@/lib/reviewerfuels";
+import { CaisoDemandRate } from "./CaisoDemandRate";  // chain 1010 (LIB-15)
 import { GridYesterday } from "./Conditions";
 import { GridNowParts } from "./YourGrid";
 
@@ -153,7 +154,9 @@ export async function NowView({ grid, cfg, data }: { grid: GridChoice; /** the g
                   : grid.slug === "us48" ? <>Trade between its grids cancels inside the Lower 48; its own exchange is with Canada and Mexico. <Link href={gridHref(grid.slug, "gravity")}>The exchange of each grid</Link>.</>
                     : <>No tie of {grid.label} reported in the hour starting {hourOf(xHour, tz)}, the newest hour every reporting pair holds; nothing stands in for it.</>}</dd></div>
               <div data-now-note="carbon"><dt className="font-medium">Carbon intensity</dt>
-                <dd className="m-0">{cg ? <>Of generation, hour starting {hourOf(cg.ts_utc, tz)}: an average over all the power made, not what an added MWh would emit.{cd ? <> Of the power used here, imports counted at EIA&apos;s estimate: <N t={CARBON} r={cd} />.</> : null}</> : ci.ok ? "No hour in the last seven days." : ci.reason}</dd></div>
+                <dd className="m-0">{cg ? <>Of generation, hour starting {hourOf(cg.ts_utc, tz)}: an average over all the power made, not what an added MWh would emit.{cd ? <> Of the power used here, imports counted at EIA&apos;s estimate: <N t={CARBON} r={cd} />.</> : null}</> : ci.ok ? "No hour in the last seven days." : ci.reason}
+                  {/* chain 1010 (LIB-15): beside California's rate of demand, what the ERW divides by and what EIA does */}
+                  {cg && cd && grid.slug === "caiso" ? <CaisoDemandRate className="mb-0 mt-1" /> : null}</dd></div>
             </dl>
           </Fold>
         </div>
