@@ -157,4 +157,74 @@ the last mend.
 
 ## Part 6. After the gather
 
-Written by the orchestrating session once the second readers have marked the two desks.
+Written on 29 December 2026 (the desks were made again that day: neither had handed over on 25 December).
+
+**What is in hand.** `store/facts_checked_p8.md`: 85 first-tier rows kept of 95 (F: 33 of 39; G: 52 of 56).
+`store/reported_checked_p8.md`: 18 press rows kept of 20 (FW: 9 of 9; GW: 9 of 11). Five second readers, each
+alone on a sheet: `store/g22_marks_a.md`, `_b.md`, `store/g23_marks_a.md`, `_b.md`, `_c.md`. The desks' own
+sections "Sums and readings that are mine" and "Not found" (`store/g22_facts.md`, `store/g23_facts.md`) are read
+with the rows: a sum there is ours and is printed only as ours, through `sums.py`.
+
+**The twelve refused rows.** Each may come back only in its second reader's wording (the last column of its
+marks file), through `thesis/v8_added.md` under its own id, with the page's address:
+
+| Row | What was wrong | Where the right wording is |
+|---|---|---|
+| F2, F5, F6 | a project entry's "Location" line written as the company's seat | `g22_marks_a.md` |
+| F21 | "employers" for the paper's printed affiliations | `g22_marks_a.md` |
+| F27 | "no round" where the investor's page sets the tag "Early" above the entry | `g22_marks_b.md` |
+| F31 | one title ("VP R&D" on the page) | `g22_marks_b.md` |
+| G34 | "says only this" where a risk factor also speaks of depreciation regimes | `g23_marks_b.md` |
+| G39 | a silence of the Form 8-K rested on the release alone | `g23_marks_b.md` (the 8-K's own silence is the desk's "Not found", task 4) |
+| G48 | "senior" for units the prospectus calls "project-level preferred equity" | `g23_marks_c.md` |
+| G49 | "not a preferred unit", which the report does not say | `g23_marks_c.md` |
+| GW10 | 550 gpm written as the injection rate; it is the production rate | `g23_marks_c.md` |
+| GW11 | "Fervo announced" for "the headline used to announce" | `g23_marks_c.md` |
+
+**Notes on rows marked right.** F13: the firm's name stands only in the address of a link on its page. F15: the
+page writes "Nabors". F30: the page's word is "environmental issues". FW9: the article names no currency, and a
+headline beside it writes "US$" for another deal, so its "$15.5 million" is not read as US dollars and enters no
+total. G9: its last clause compares two pages (checked on both). G44, G45: "junior" and "senior" are the report's
+words elsewhere (a risk factor; "senior secured credit agreement"). GW1: the USD 206 million is what the company
+announced, by the paper. GW7: the page's words are "tends to average about 1.5 F".
+
+**Ruled here without a person** (each is also on Samuel's page):
+
+1. NOV's specification sheet stays out of the thesis; nov.com is held closed (its terms page shows the reader no
+   text). Page 20 has Baker Hughes's present rating on its own page (F23 to F25) and the third party's list (F22,
+   named as a third party's); Halliburton and Weatherford are closed by their terms and the thesis says so.
+2. ESG Today's terms allow reading and bar copying and commercial use: version 8 copies no word of that paper
+   (rows FW6, FW7, GW1 are described), cites it as before in the reported tier, and the question whether it may
+   stand at all goes to Samuel.
+3. Rows on hosts that show no terms (khoslaventures.com, isra-tech.net, calgary.tech, gtcanalytics.com, and those
+   the desk lists) stand, as such rows stood in earlier passes; listed for Samuel's ruling.
+4. geoexpro.com shows no terms and three of its pages were read against two allowed (the brief's fault): rows
+   GW6 to GW9 stand, in the reported tier, each saying who says it; reported to Samuel as not meant.
+5. A "$" on Emissions Reduction Alberta's page names no currency. The thesis writes the sums as the page does
+   and adds once "which we read as Canadian dollars, the agency being Alberta's"; they enter no total in US
+   dollars and no converted total. The same for TerraFerno's "$15.5 million" (no reading offered).
+6. Mazama's earlier round was found on no page that may be opened: the cell stays "not readable by us". Its
+   place, year and chief executive are reported cells (FW1 to FW4).
+7. "Breakthrough Energy Catalyst" as the holder of the project's preferred equity stands only in the reported
+   tier (GW1); the filings name Granite Energy InvestCo, LLC and call it Catalyst (G48 in its reader's wording);
+   that the two are one investor is said by no page read, and the thesis says so in a clause.
+8. Blue Mountain: three figures of three things (G26 to G33). The price a kilowatt is given on the buyer's two
+   figures, each named in the buyer's word (USD 4,435 on the 20 MW "facility", USD 4,032 on 22 MW of "generating
+   capacity"), ours; the generators' nameplate from the EIA's inventory is named once and divides nothing.
+9. Tax depreciation: no filing names the company's class. The 15 years by straight line stay as one assumption;
+   beside it the returns on the 5-year class that Publication 946 gives for "certain geothermal property", said
+   as our reading that the plant is such property, with the publication's own table of yearly rates (read from
+   the kept copy and listed in `v8_added.md`) and without the 100% special allowance unless a second column
+   names it as a further assumption.
+10. The scope tests are run on the desk's rows for the six untested companies and Canopus exactly as on
+    TerraFerno; the count is what the rule gives, and if it changes, every count is remade through `sums.py`.
+11. What the desks did not find is said where it bears, in one line each: a day rate or rental for any tool, a
+    yearly count of hot wells for the country (only the Gulf of Mexico set of F26), a price for XGS Energy's
+    purchase, debt due by year, proceeds received from credits sold, a priced preferred investment in a comparable
+    project company (two sums with no return: G49 to G51, G53), the company's reply to the short seller on a page
+    that may be opened.
+
+**For the editor.** Version 8 is `thesis/geothermal_thesis_v8.md`, made from version 7 by a build script of exact
+replacements that fail loudly, as version 7 was made from version 6 (`runs/c996/editor7/tov7.py`); its checker is
+version 7's brought to version 8 and may only be stricter. At most 26 pages and 26,000 words before the
+references. At most ten pages opened and ten searches (the desks gathered; kept copies ask no host).
