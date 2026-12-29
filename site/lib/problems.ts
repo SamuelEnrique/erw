@@ -256,7 +256,12 @@ async function setB(): Promise<Built> {
   // month is the latest in which each hub holds at least 95 percent of its hours, and the worked solution names any hub
   // that is short, with its hours. Until then the question counted six hubs, listed seven with two named
   // "CAISO", took a month that had only begun, and gave each hub a step of its own.
-  const ents = [...new Set(all.map((r) => r.entity))].sort();
+  // chain 1010 (TEA-08): California's hubs are left out of the ranking. EIA's demand for California counts the power
+  // batteries draw to charge, most of it in the middle of the day when prices are lowest, so a price weighted by that
+  // demand reads low: in November 2026 SP15's premium is -0.84 on EIA's demand and about +1.10 with the charging taken
+  // out of the weights (8.7 percent of the demand of the hours CAISO's own battery output is held for).
+  const pub = [...new Set(all.map((r) => r.entity))].sort();
+  const california = pub.filter((e) => e.startsWith("caiso:")), ents = pub.filter((e) => !e.startsWith("caiso:"));
   const held = (e: string, t: string) => ({ h: loadHours(all, e).get(day(t)), n: by(e, "hours_in_month").find((r) => r.ts_utc === t) });
   const near = (e: string, t: string) => { const { h, n } = held(e, t); return !!h && !!n && h.value >= NEAR_FULL * n.value; };
   const common = [...new Set(by(ents[0], "hours_in_month").map((r) => r.ts_utc))].sort().filter((t) => ents.every((e) => near(e, t))).at(-1)!;
@@ -267,10 +272,11 @@ async function setB(): Promise<Built> {
     id: "b2", tables: [M],
     // session 7534 (chain 304): the rows a license holds (ISO-NE's, MISO's and NYISO's) never reach the page, so the count
     // is of the public rows' hubs; until then it read "The table holds 4 hubs" of a table that holds seven
-    q: `The table's public rows hold ${ents.length} hubs: ${ents.map(hubName).join(", ")}. In the latest month all ${ents.length} hold at least 95 percent of their hours, which had the largest shape premium, and which the smallest?`,
+    q: `The table's public rows hold ${ents.length} hubs outside California: ${ents.map(hubName).join(", ")}. In the latest month all ${ents.length} hold at least 95 percent of their hours, which had the largest shape premium, and which the smallest?`,
     answer: [`${common.slice(0, 7)}: largest ${hubName(top.entity)}, `, row(M, top, "USD/MWh"), `; smallest ${hubName(low.entity)}, `, row(M, low, "USD/MWh"), "."],
     line: [`max over the ${ents.length} hubs = `, row(M, top, "USD/MWh"), ` (${hubName(top.entity)}); min = `, row(M, low, "USD/MWh"), ` (${hubName(low.entity)})`],
-    steps: [[`Find the latest month in which every hub's ${LH} is at least 95 percent of its hours_in_month: ${common.slice(0, 7)}. `,
+    steps: [...(california.length ? [[`Leave out California's ${california.length === 1 ? "hub" : "hubs"} (${california.map(hubName).join(" and ")}). EIA's demand for California counts the power batteries draw to charge, most of it in the middle of the day when prices are lowest, so a price weighted by that demand reads low and its premium cannot be set beside the others.`] as Part[]] : []),
+      [`Find the latest month in which every hub's ${LH} is at least 95 percent of its hours_in_month: ${common.slice(0, 7)}. `,
       ...(short.length ? short.flatMap((e, i) => [`${i ? "; " : ""}${hubName(e)} holds `, row(M, held(e, common).h!, ""), " of ", row(M, held(e, common).n!, "hours")] as Part[]) : ["Every hub holds every hour"]),
       short.length ? `; the other ${ents.length - short.length} hold every hour.` : "."],
       ["Read rt_shape_premium of each hub for that month: ", ...prem.flatMap((r, i) => [`${i ? "; " : ""}${hubName(r.entity)} `, row(M, r, "USD/MWh")] as Part[]), "."], ["Rank them."]],

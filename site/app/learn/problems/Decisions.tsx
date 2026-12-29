@@ -42,8 +42,9 @@ export const PROBLEM_DECISIONS: ProblemDecision[] = [
     def: "rt_load_hours (the hours with a price and demand; rt_hours in a table built before 4 December 2026) equal to hours_in_month in cost_of_power_monthly; the worked example takes the complete month before.",
     source: "docs/methods/problem_sets.md, ruling 5a of 14 October 2026; docs/methods/cost_of_power.md.", session: "session 288" },
   { key: "public-hubs", sets: [B],
-    text: "Question 2 ranks the hubs whose rows are public, in the latest month each holds at least 95 percent of its hours, and names any hub short of its hours with them.",
-    def: "The public rows' hubs (ISO-NE's, MISO's and NYISO's rows are held for a license and never reach the page); 95 percent.",
+    // chain 1010 (TEA-08): California's two hubs are left out, with the reason
+    text: "Question 2 ranks the hubs outside California whose rows are public, in the latest month each holds at least 95 percent of its hours, and names any hub short of its hours with them. California's hubs are left out: EIA's demand for California counts the power batteries draw to charge, most of it in the middle of the day when prices are lowest, so a price weighted by that demand reads low.",
+    def: "The public rows' hubs outside California (ISO-NE's, MISO's and NYISO's rows are held for a license and never reach the page); 95 percent.",
     source: "docs/methods/problem_sets.md, ruling 4 of 14 October 2026; the hold: site/lib/license.ts.", session: "sessions 288 and 7534" },
   { key: "bill", sets: [B],
     text: "Questions 3 and 4 take the default bills of /learn/bill as they stand, and value their kWh at the latest complete month's load-weighted real-time price of the bill's own hub.",
