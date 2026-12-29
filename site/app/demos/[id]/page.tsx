@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Brand } from "@/components/Brand";
 import { SiteLink as Link } from "@/components/SiteLink";
-import { demoOf } from "@/lib/demos";
-import { untilLive } from "@/lib/release";
+import { allDemosWords, demoOf, shownDemos } from "@/lib/demos";
+import { statusOf, untilLive } from "@/lib/release";
 import { DemoVideo } from "../DemoVideo";
 import { ToolLink } from "../ToolLink";
 
@@ -24,7 +24,7 @@ export default async function OneDemo({ params }: { params: Promise<{ id: string
         <h1 className="mb-2 text-2xl">{d.title}</h1>
         <DemoVideo demo={d} />
         <p className="mt-3 text-base">{d.line}</p>
-        <p className="mt-2 text-base"><ToolLink href={d.href}>Open the tool</ToolLink> <Link href="/demos">All three demos</Link></p>
+        <p className="mt-2 text-base"><ToolLink href={d.href}>Open the tool</ToolLink> <Link href="/demos">{allDemosWords(shownDemos(statusOf).length)}</Link></p>
       </div>
     </Brand>
   );

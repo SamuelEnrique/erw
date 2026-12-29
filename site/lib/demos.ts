@@ -13,10 +13,23 @@ export const DEMOS: Demo[] = [
     note: "A model, not a real battery; the first two results know every price ahead. Debt is 20 percent of cost. Over 20 years at these revenues, all three lose money.", href: "/cost-of-power/battery" },
   { id: "network", title: "The power grid as a network", line: "Who sends power to whom, hour by hour: California's evening on the map, then Texas during Uri in three dimensions.",
     note: "California's net imports here use some neighbors' reports. The California operator's own report to EIA is higher: 6,931 MW at 17:00 and 7,434 MW at 18:00 (31.46 percent of demand).", href: "/network" },
-  { id: "datacenter", title: "What a datacenter pays", line: "Describe a load and what it pays changes: when it turns off, then its size; then the hubs of two grids side by side.",
+  // chain 1010, SIT-11 (for the owner's ruling on his question 5 of 21 December 2026): the film shows wholesale energy
+  // alone, with no delivery, transmission or fees, so its line says "its wholesale energy cost", not "what it pays"
+  { id: "datacenter", title: "What a datacenter pays", line: "Describe a load and its wholesale energy cost changes: when it turns off, then its size; then the hubs of two grids side by side.",
     note: "The load follows a rule using day-ahead prices; it caught 38 of the 100 dearest hours. Avoiding all 100 would give USD 30.10. The foreseen figure turns off 125 hours.", href: "/cost-of-power" },
 ];
 export const demoOf = (id: string): Demo | null => DEMOS.find((d) => d.id === id) ?? null;
+/** Chain 1010, SIT-11: the films /demos draws. A film has its page's status (lib/release.ts: /demos/media/<id> reads as
+ * /demos/<id>). Were one film's page put back in review, a visitor's player on /demos would ask for a film the curtain
+ * refuses and stand empty, so /demos draws only the films whose own page is open. `status` is lib/release.ts's
+ * statusOf, passed in so that this file imports nothing more. With all three pages open, all three are drawn. An
+ * internal reader opens a shut film at its own address, /demos/<id>. */
+export const shownDemos = (status: (path: string) => string): Demo[] => DEMOS.filter((d) => status(`/demos/${d.id}`) === "live");
+const NUMBER_WORDS = ["No", "One", "Two", "Three"];
+/** The count of /demos's first line, of the films it draws: "Three tools", "Two tools", "One tool". */
+export const toolsWords = (n: number): string => `${NUMBER_WORDS[n] ?? String(n)} tool${n === 1 ? "" : "s"}`;
+/** The words of one film's link back to /demos, in the same count: "All three demos", "Both demos", "The demos page". */
+export const allDemosWords = (n: number): string => (n >= 3 ? `All ${(NUMBER_WORDS[n] ?? String(n)).toLowerCase()} demos` : n === 2 ? "Both demos" : "The demos page");
 
 const DIR = path.join(process.cwd(), "data", "demos");
 /** The recording's file, or null while it is not made. Only a name of the list is ever read. */
