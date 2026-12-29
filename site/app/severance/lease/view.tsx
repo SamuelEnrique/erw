@@ -45,7 +45,7 @@ export async function LeaseView() {
           A Louisiana month is taxed at the rates of its own period: the gas rate and the horizontal well shares of its fiscal year (July to June),
           from July 2022 to June 2027, and the inactive and orphan well rates on each side of 1 October 2024. A Louisiana gas month outside those
           years shows no dollars. Texas&apos;s certified prices are read month by month too. Every New Mexico month is taxed on the one table the rules
-          file holds, for April to August 2026: a month outside it may have owed at another rate.
+          file holds, for September 2026 to August 2027: a month outside it may have owed at another rate.
         </p>
         <p className="mb-2 border-l-2 border-accent pl-2">
           <strong>Your file stays on your computer.</strong> It is read and computed in this browser tab. Nothing in it is sent to this site&apos;s server

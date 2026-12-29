@@ -25,7 +25,8 @@ Built in session 40 for the severance tax engine v0 (`/severance`): Texas, Louis
 | `nm_trd_rates` | TRD, New Mexico Oil and Gas Production tax rates for 11/01/2021 through 08/31/2022 by county and suffix (spreadsheet) |
 | `nm_trd_calc` | TRD, OGT Return Tax Due Calculation Method (Rev. 1, 2017-10-06) |
 | `tx_code_201`, `tx_code_202` | Texas Tax Code chapters 201 (gas) and 202 (oil), https://statutes.capitol.texas.gov/Docs/TX/htm/TX.201.htm and TX.202.htm (session 41). The site's pages are a script viewer; the text is the file it loads, https://tcss.legis.texas.gov/resources/TX/htm/TX.201.htm and TX.202.htm |
-| `nm_trd_rates_2026` | TRD, New Mexico Oil and Gas Production tax rates for 04/01/2026 through 08/31/2026 by county and suffix (spreadsheet, revised; session 41) |
+| `nm_trd_rates_2026` | TRD, New Mexico Oil and Gas Production tax rates for 09/01/2026 through 08/31/2027 by county and suffix (spreadsheet, https://www.tax.newmexico.gov/businesses/wp-content/uploads/sites/4/2026/10/2026-2027-OG-Ad-ValoremTRT-Effective-09-01-2026-08-31-2027.xlsx, kept on 26 November 2026; chain 1010). Until 29 December 2026 this was the table for 04/01/2026 through 08/31/2026 (session 41) |
+| `la_faq_gas_rate`, `la_r9036i_2026` | Louisiana Department of Revenue, "What is the severance tax rate for natural gas?" (https://revenue.louisiana.gov/tax-education-and-faqs/faqs/severance-taxes/what-is-the-severance-tax-rate-for-natural-gas/, kept on 26 November 2026), and Form R-9036i (7/26), the instructions for its gas severance return, https://dam.ldr.la.gov/taxforms/9036i-7-26.pdf (read 29 December 2026): the gas rates by period (chain 1010) |
 | `la_r9015i_2026` | Louisiana Department of Revenue, Form R-9015i (7/26), the instructions for its oil and condensate severance return, https://dam.ldr.la.gov/taxforms/9015i-7-26.pdf (read 29 December 2026, chain 1010) |
 
 **The Texas Tax Code itself** (chapters 201 and 202) could not be read in session 40, because the statute site is a script viewer. Session 41 read the files it loads. Each Texas rule now cites its section beside the Comptroller's page (`code` in the JSON).
@@ -164,16 +165,18 @@ Built in session 40 for the severance tax engine v0 (`/severance`): Texas, Louis
 
 **The base.** All four are levied on taxable value: the price at the production unit, less royalties paid the United States, New Mexico or a tribe or pueblo, and less reasonable trucking to the first place of market (`nm_trd_taxes`). The calculator subtracts the royalty share and trucking the user enters.
 
-**The rates** come from TRD's latest published table, effective April 1, 2026 through August 31, 2026 (`nm_trd_rates_2026`, session 41). Session 40's link filter missed it and used the 2021-22 table. TRD had not published a table from September 2026 when it was read on 2026-09-30.
+**The rates** come from TRD's latest published table, effective September 1, 2026 through August 31, 2027 (`nm_trd_rates_2026`, the workbook for 09/01/2026 through 08/31/2027, which TRD published in October 2026). Chain 1010 put it in on 29 December 2026, from the copy kept on 26 November 2026. Until then the file held the table for April 1 through August 31, 2026 (session 41), and said no later one was found when TRD's page was read on 2026-09-30. Session 40's link filter missed that one and used the 2021-22 table. Eleven of the 35 district rates differ between the two tables: Rio Arriba district 53 (suffix 3920) is 1.4652 percent, where the file held 1.2395, and Roosevelt district 02 is 0.6855, where it held 0.7855. Every month of a lease file is taxed on this one table, so a month before September 2026 may have owed at another district rate.
 
 | Tax | Oil | Gas |
 |---|---|---|
 | Severance | 3.75 percent | 3.75 percent |
 | Emergency school | 3.15 percent | 4 percent |
-| Conservation | 0.24 percent (from 2026-04-01) | 0.19 percent (2025-09-01 to 2026-08-31) |
-| Ad valorem production | the district's rate, 0.7105 to 1.7249 percent (35 county, district and suffix rows) | the same |
+| Conservation | 0.24 percent | 0.19 percent |
+| Ad valorem production | the district's rate, 0.6855 to 1.7247 percent (35 county, district and suffix rows) | the same |
 
-- **Why AD /2 is the production rate.** The table's "AD /2" column is the ad valorem production rate: SEV + SCHOOL + CONS + AD /2 equals its Total Rate on every oil and gas row. Its "AD VAL", twice that, is the equipment tax.
+The three rates that do not vary by district are the same in the two tables. The range was 0.7105 to 1.7249 percent on the table before.
+
+- **Why AD /2 is the production rate.** The table's "AD /2" column is the ad valorem production rate: SEV + SCHOOL + CONS + AD /2 equals its Total Rate on every oil and gas row. Its "AD VAL" is twice that on every row: the full ad valorem rate, of which the production tax comes to half on taxable value. AD VAL is not the equipment tax on the value of production, which this note said until chain 1010. TRD's page says the equipment tax is on the assessed value of the equipment, and that "the assessed value of the equipment is a percentage of its value as established under the Ad Valorem Production Tax multiplied by the uniform assessment ratio"; the table does not give that percentage, and no figure for the equipment tax beside the production tax is printed here.
 - **The reader picks the district** from the table's list.
 - **The TRD calculation note** (`nm_trd_calc`) shows the same oil rates in a 2017 example, and says each tax is rounded to the cent separately. The calculator does not round per tax.
 - **The Oil and Gas Production Equipment Ad Valorem Tax** is annual (due November 30) and is not computed.
@@ -201,7 +204,7 @@ Built in session 40 for the severance tax engine v0 (`/severance`): Texas, Louis
 
 **Per well, month and product:** the base tax (Louisiana's oil rate from the completion date: 6.5 percent on or after July 1, 2025, else 12.5 percent, and 12.5 percent when no date is given; New Mexico's ad valorem rate from the district), the tax with the rules the reader ticks (one reduced rate per well and product, and the Texas low-producing oil credit beside it, as the calculator allows), and the regulatory fees apart.
 
-**Which month's rates.** A Louisiana month is taxed at the rates of its own period since chain 1010 (29 December 2026): the gas rate (17.7 cents per Mcf in fiscal 2023, 25.1, 9.8, 10.52, then 15.14 for July 2026 to June 2027), the horizontal well shares of its fiscal year, and the inactive and orphan well rates on each side of October 2024 (the table under Louisiana above). A Louisiana gas month outside July 2022 to June 2027 shows no dollars. Every New Mexico month is still taxed on the one table the rules file holds, for April to August 2026, and a month outside it may have owed at another rate; the tab's lead says both. The month also sets the default price and the Texas certified price. Until that day every month of a file was taxed at the rates the rules file held for July 2026 to June 2027, whatever the month (session 10207, `docs/reviews/severance-model-audit-2026-11-26.md`, finding 3): a January 2024 month of 10,000 Mcf showed $1,514.00 where $2,510.00 was owed.
+**Which month's rates.** A Louisiana month is taxed at the rates of its own period since chain 1010 (29 December 2026): the gas rate (17.7 cents per Mcf in fiscal 2023, 25.1, 9.8, 10.52, then 15.14 for July 2026 to June 2027), the horizontal well shares of its fiscal year, and the inactive and orphan well rates on each side of October 2024 (the table under Louisiana above). A Louisiana gas month outside July 2022 to June 2027 shows no dollars. Every New Mexico month is still taxed on the one table the rules file holds, for September 2026 to August 2027, and a month outside it may have owed at another rate; the tab's lead says both. The month also sets the default price and the Texas certified price. Until that day every month of a file was taxed at the rates the rules file held for July 2026 to June 2027, whatever the month (session 10207, `docs/reviews/severance-model-audit-2026-11-26.md`, finding 3): a January 2024 month of 10,000 Mcf showed $1,514.00 where $2,510.00 was owed.
 
 **"May qualify" flags.** A flag means the well's own numbers meet the rule's thresholds. The state still certifies or designates the well; the flag says so. Each flag cites its rule and states the numbers:
 
@@ -389,7 +392,7 @@ The page's fold "Decisions on this page" lists these 14, each with its default a
 | Louisiana oil by completion date | before July 1, 2025: 12.5 percent | La. R.S. 47:633 | the completion list; `completion_date` |
 | Louisiana gas by volume at the year's rate | 15.14 cents per Mcf, fiscal 2027 | RIB No. 26-013, RIB No. 26-014 | not a setting |
 | Deductions only where the rule states them | 0 | La. R.S. 47:633; TRD | the deduction boxes |
-| New Mexico's ad valorem rate by district | not chosen: left out | TRD's table, April to August 2026 | the district list; `nm_district` |
+| New Mexico's ad valorem rate by district | not chosen: left out | TRD's table, September 2026 to August 2027 | the district list; `nm_district` |
 | No tax rounded on its own | none | TRD's calculation note says New Mexico rounds each | not a setting |
 | Texas's two fees apart | apart | the Comptroller's pages | not a setting |
 | A flag is the file's numbers meeting a threshold; the best one a line | nothing ticked | each rule's cited page | the ticks under a well |

@@ -123,7 +123,9 @@ ok(words(adv).includes("Oil and Gas Ad Valorem Production Tax, 1.4863% $3,982.30
 ok(words(jal).includes("$267,933.75") && words(jal).includes("$23,112.77"), "case 3: taxable value $267,933.75 after the royalty; four taxes $23,112.77");
 const none = calc({ state: "NM", product: "oil", volume: 3000, price: 102.07, royaltyPct: 12.5 });
 const [tr, cells] = line(none, "nm_adval");
-ok(tr.includes('data-left-out="1"') && words(cells).includes("no district chosen: left out of the total (0.7105% to 1.7249% by district) left out") && !cells.includes("$0.00") && !words(cells).includes(", 0%"), "row 6: with no district the ad valorem line says left out, with the districts' range, not 0% and $0.00");
+// chain 1010, TAX-12 (29 December 2026): the range is that of TRD's table for September 2026 to August 2027; the line held
+// 0.7105% to 1.7249%, the range of the table for April to August 2026
+ok(tr.includes('data-left-out="1"') && words(cells).includes("no district chosen: left out of the total (0.6855% to 1.7247% by district) left out") && !cells.includes("$0.00") && !words(cells).includes(", 0%"), "row 6: with no district the ad valorem line says left out, with the districts' range, not 0% and $0.00");
 // chain 795, 29 November 2026: a hover stands between the row's name and its figure
 ok(/Tax at the base rate i .*Source: Texas Comptroller[^$]* \$19,130\.47/.test(words(none)), "row 6: the total is the other three taxes, $19,130.47, as before (the collections hover between the name and the figure)");
 ok(!line(jal, "nm_adval")[0].includes("data-left-out"), "row 6: a district chosen draws its rate and its tax");

@@ -68,7 +68,9 @@ class ThePage(unittest.TestCase):
         self.assertIn('setDistrict("");', c)                 # Reset puts the district back too
         rules = json.loads(src("site", "data", "severance_rules.json"))
         rates = [d["rate"] for d in next(b for b in rules["states"]["NM"]["products"]["oil"]["base"] if b["rate"] == "district")["districts"]["list"]]
-        self.assertEqual((len(rates), len(set(rates))), (35, 32))     # three pairs share a rate: the reason a rate cannot be the key
+        # chain 1010, TAX-12 (29 December 2026): 34 different rates on TRD's table for September 2026 to August 2027, where
+        # the table for April to August 2026 had 32 (three pairs shared a rate; one pair still does)
+        self.assertEqual((len(rates), len(set(rates))), (35, 34))     # a pair shares a rate: the reason a rate cannot be the key
 
     def test_the_block_is_the_tools_own_file_and_no_grey_note(self):
         d = src("site", "app", "severance", "Decisions.tsx")

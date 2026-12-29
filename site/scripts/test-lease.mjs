@@ -151,7 +151,7 @@ const nm = lease("NM lease", [
   const a = line(nm, "NM-A", "2026-07", "oil").flags.find((f) => f.id === "nm_district");
   const c = line(nm, "NM-C", "2026-07", "oil").flags.find((f) => f.id === "nm_district");
   check(a?.info && a.test.includes("LEA, district 01, suffix 2510") && a.test.includes("1.6342%"), "NM district flag names the district and its rate", a?.test);
-  check(c?.info && c.test.includes("left out") && c.test.includes("0.7105%") && c.test.includes("1.7249%"), "NM without a district: ad valorem left out, the range stated", c?.test);
+  check(c?.info && c.test.includes("left out") && c.test.includes("0.6855%") && c.test.includes("1.7247%"), "NM without a district: ad valorem left out, the range stated", c?.test);   // chain 1010, TAX-12: the table for September 2026 to August 2027 (was 0.7105% and 1.7249%)
 }
 
 // --- 2. the flags at each threshold ---------------------------------------------------------------------------------

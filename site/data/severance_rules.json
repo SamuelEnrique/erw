@@ -5,6 +5,7 @@
     "2026-12-29.1 (chain 1010, session 49101), each from a document read on 29 December 2026 and named in its rule: Louisiana condensate takes the oil product's two rates by the well's completion, as the Department of Revenue's return has them (TAX-01).",
     "The same day (TAX-10): Louisiana's gas rate, its horizontal well shares and its inactive and orphan well rates are held by period from July 2022 (\"periods\"), from the Department's rate page and the instructions of its two returns; the lease tool takes the row that covers the month.",
     "The same day (TAX-11): the Texas certified prices of September, October and November 2026 are added from the Comptroller's two pages (gas 1.23, 1.24, 1.36 per Mcf, a 100 percent credit; oil 48.59, 50.29, 53.83 per barrel, no credit); the lists ended at August 2026.",
+    "The same day (TAX-12, TAX-22): New Mexico's 35 district rates are those of TRD's table for 1 September 2026 to 31 August 2027 (11 differ from the table for April to August 2026; the range is 0.006855 to 0.017247), and the district note no longer calls the table's AD VAL column the equipment tax.",
     "The same day (TAX-09): Texas oil and condensate hold the restimulation exemption the gas product held (tx_oil_restim, tx_cond_restim), by Sec. 202.062(c)."
   ],
   "sources": {
@@ -82,8 +83,10 @@
     },
     "nm_trd_rates_2026": {
       "publisher": "New Mexico Taxation and Revenue Department",
-      "title": "New Mexico Oil and Gas Production tax rates for 04/01/2026 through 08/31/2026 by county and appropriate suffix (spreadsheet, revised)",
-      "url": "https://www.tax.newmexico.gov/businesses/wp-content/uploads/sites/4/2026/04/2025-2026-OG-Ad-ValoremTRT-Effective-04-01-2026-08-31-2026-Revised.xlsx"
+      "title": "New Mexico Oil and Gas Production tax rates for 09/01/2026 through 08/31/2027 by county and appropriate suffix (spreadsheet)",
+      "url": "https://www.tax.newmexico.gov/businesses/wp-content/uploads/sites/4/2026/10/2026-2027-OG-Ad-ValoremTRT-Effective-09-01-2026-08-31-2027.xlsx",
+      "read_on": "2026-11-26",
+      "before": "Until chain 1010 (29 December 2026) this source was the table for 04/01/2026 through 08/31/2026: https://www.tax.newmexico.gov/businesses/wp-content/uploads/sites/4/2026/04/2025-2026-OG-Ad-ValoremTRT-Effective-04-01-2026-08-31-2026-Revised.xlsx"
     },
     "la_r9015i_2026": {
       "publisher": "Louisiana Department of Revenue",
@@ -1077,8 +1080,8 @@
     },
     "NM": {
       "name": "New Mexico",
-      "basis_note": "New Mexico's four production taxes, as the Taxation and Revenue Department names them, are levied on taxable value: in general the price at the production unit less royalties paid the United States, New Mexico or an Indian tribe or pueblo, and less reasonable trucking to the first place of market. The rates are TRD's latest published table, effective April 1, 2026 through August 31, 2026 (session 41); TRD had not published a table from September 2026 when it was read on 2026-09-30. The Oil and Gas Production Equipment Ad Valorem Tax is annual (due November 30) and is not computed.",
-      "rates_as_of": "TRD rate table effective 2026-04-01 through 2026-08-31 (the latest TRD has published; no table from September 2026 was found)",
+      "basis_note": "New Mexico's four production taxes, as the Taxation and Revenue Department names them, are levied on taxable value: in general the price at the production unit less royalties paid the United States, New Mexico or an Indian tribe or pueblo, and less reasonable trucking to the first place of market. The rates are TRD's latest published table, effective September 1, 2026 through August 31, 2027 (chain 1010, 29 December 2026, from the workbook TRD published in October 2026; the file held the table for April 1 through August 31, 2026 until then). The Oil and Gas Production Equipment Ad Valorem Tax is annual (due November 30) and is not computed.",
+      "rates_as_of": "TRD rate table effective 2026-09-01 through 2027-08-31, published in October 2026 (chain 1010, 29 December 2026; until then the file held the table for 2026-04-01 through 2026-08-31). Every month is taxed on this one table: a month before September 2026 may have owed at another district rate",
       "value_deduction": {
         "products": [
           "oil",
@@ -1098,16 +1101,16 @@
               "name": "Oil and Gas Severance Tax",
               "basis": "pct_value",
               "rate": 0.0375,
-              "effective": "2026-04-01 to 2026-08-31 (TRD table)",
+              "effective": "2026-09-01 to 2027-08-31 (TRD table)",
               "cite": "nm_trd_rates_2026",
-              "quote": "KIND O, SEV 0.0375 (every county and suffix, 04/01/2026 to 08/31/2026)"
+              "quote": "KIND O, SEV 0.0375 (every county and suffix, 09/01/2026 to 08/31/2027)"
             },
             {
               "id": "nm_school_oil",
               "name": "Oil and Gas Emergency School Tax",
               "basis": "pct_value",
               "rate": 0.0315,
-              "effective": "2026-04-01 to 2026-08-31 (TRD table)",
+              "effective": "2026-09-01 to 2027-08-31 (TRD table)",
               "cite": "nm_trd_rates_2026",
               "quote": "KIND O, SCHOOL 0.0315"
             },
@@ -1116,7 +1119,7 @@
               "name": "Oil and Gas Conservation Tax",
               "basis": "pct_value",
               "rate": 0.0024,
-              "effective": "2026-04-01 to 2026-08-31 (TRD table)",
+              "effective": "2026-09-01 to 2027-08-31 (TRD table)",
               "cite": "nm_trd_rates_2026",
               "quote": "KIND O, CONS 0.0024"
             },
@@ -1129,12 +1132,12 @@
                 "label": "Your production unit's county, district and suffix",
                 "default": 0
               },
-              "effective": "2026-04-01 to 2026-08-31 (TRD table)",
+              "effective": "2026-09-01 to 2027-08-31 (TRD table)",
               "cite": "nm_trd_taxes",
               "quote": "This is an ad valorem tax on the assessed value of products severed and sold from each production unit. The assessed value is determined by applying the uniform assessment ratio to the taxable value of products.",
               "districts": {
                 "cite": "nm_trd_rates_2026",
-                "note": "The column AD /2 of TRD's table: SEV + SCHOOL + CONS + AD /2 equals its Total Rate on every row, so AD /2 is the production ad valorem rate (the table's AD VAL, twice it, is the equipment tax)",
+                "note": "The column AD /2 of TRD's table: SEV + SCHOOL + CONS + AD /2 equals its Total Rate on every row, so AD /2 is the production ad valorem rate. The table's AD VAL, twice it on every row, is the full ad valorem rate, of which the production tax comes to half on taxable value (hence AD /2). AD VAL is not the equipment tax on the value of production: TRD's page says that tax is on the assessed value of the equipment, 'a percentage of its value as established under the Ad Valorem Production Tax multiplied by the uniform assessment ratio', and the table does not give that percentage (chain 1010, TAX-22: this note said AD VAL is the equipment tax)",
                 "list": [
                   {
                     "label": "CHAVES, district 01, suffix 0510",
@@ -1162,11 +1165,11 @@
                   },
                   {
                     "label": "COLFAX, district 03, suffix 0710",
-                    "rate": 0.011974
+                    "rate": 0.011983
                   },
                   {
                     "label": "COLFAX, district 11, suffix 720",
-                    "rate": 0.011962
+                    "rate": 0.011953
                   },
                   {
                     "label": "EDDY, district 00C, suffix 1510",
@@ -1178,7 +1181,7 @@
                   },
                   {
                     "label": "EDDY, district 10, suffix 1520",
-                    "rate": 0.007426
+                    "rate": 0.007441
                   },
                   {
                     "label": "EDDY, district 16, suffix 1530",
@@ -1194,19 +1197,19 @@
                   },
                   {
                     "label": "LEA, district 08, suffix 2520",
-                    "rate": 0.012537
+                    "rate": 0.012429
                   },
                   {
                     "label": "LEA EUNICE, district 08, suffix 2521",
-                    "rate": 0.016362
+                    "rate": 0.016254
                   },
                   {
                     "label": "LEA, district 16, suffix 2530",
-                    "rate": 0.014471
+                    "rate": 0.01447
                   },
                   {
                     "label": "LEA HOBBS, district 16, suffix 2531",
-                    "rate": 0.017249
+                    "rate": 0.017247
                   },
                   {
                     "label": "LEA, district 19, suffix 2540",
@@ -1230,11 +1233,11 @@
                   },
                   {
                     "label": "RIO ARRIBA, district 53, suffix 3920",
-                    "rate": 0.012395
+                    "rate": 0.014652
                   },
                   {
                     "label": "ROOSEVELT, district 02, suffix 4110",
-                    "rate": 0.007855
+                    "rate": 0.006855
                   },
                   {
                     "label": "ROOSEVELT, district 39, suffix 4120",
@@ -1246,7 +1249,7 @@
                   },
                   {
                     "label": "SANDOVAL, district 20, suffix 4310",
-                    "rate": 0.013319
+                    "rate": 0.013281
                   },
                   {
                     "label": "SAN JUAN, district 02, suffix 4510",
@@ -1274,7 +1277,7 @@
                   },
                   {
                     "label": "SAN JUAN, district 22, suffix 4540",
-                    "rate": 0.012569
+                    "rate": 0.012574
                   }
                 ]
               }
@@ -1291,16 +1294,16 @@
               "name": "Oil and Gas Severance Tax",
               "basis": "pct_value",
               "rate": 0.0375,
-              "effective": "2025-09-01 to 2026-08-31 (TRD table)",
+              "effective": "2026-09-01 to 2027-08-31 (TRD table)",
               "cite": "nm_trd_rates_2026",
-              "quote": "KIND G, SEV 0.0375 (09/01/2025 to 08/31/2026)"
+              "quote": "KIND G, SEV 0.0375 (every county and suffix, 09/01/2026 to 08/31/2027)"
             },
             {
               "id": "nm_school_gas",
               "name": "Oil and Gas Emergency School Tax",
               "basis": "pct_value",
               "rate": 0.04,
-              "effective": "2025-09-01 to 2026-08-31 (TRD table)",
+              "effective": "2026-09-01 to 2027-08-31 (TRD table)",
               "cite": "nm_trd_rates_2026",
               "quote": "KIND G, SCHOOL 0.04"
             },
@@ -1309,7 +1312,7 @@
               "name": "Oil and Gas Conservation Tax",
               "basis": "pct_value",
               "rate": 0.0019,
-              "effective": "2025-09-01 to 2026-08-31 (TRD table)",
+              "effective": "2026-09-01 to 2027-08-31 (TRD table)",
               "cite": "nm_trd_rates_2026",
               "quote": "KIND G, CONS 0.0019"
             },
@@ -1322,12 +1325,12 @@
                 "label": "Your production unit's county, district and suffix",
                 "default": 0
               },
-              "effective": "2026-04-01 to 2026-08-31 (TRD table)",
+              "effective": "2026-09-01 to 2027-08-31 (TRD table)",
               "cite": "nm_trd_taxes",
               "quote": "This is an ad valorem tax on the assessed value of products severed and sold from each production unit.",
               "districts": {
                 "cite": "nm_trd_rates_2026",
-                "note": "The column AD /2 of TRD's table: SEV + SCHOOL + CONS + AD /2 equals its Total Rate on every row, so AD /2 is the production ad valorem rate (the table's AD VAL, twice it, is the equipment tax)",
+                "note": "The column AD /2 of TRD's table: SEV + SCHOOL + CONS + AD /2 equals its Total Rate on every row, so AD /2 is the production ad valorem rate. The table's AD VAL, twice it on every row, is the full ad valorem rate, of which the production tax comes to half on taxable value (hence AD /2). AD VAL is not the equipment tax on the value of production: TRD's page says that tax is on the assessed value of the equipment, 'a percentage of its value as established under the Ad Valorem Production Tax multiplied by the uniform assessment ratio', and the table does not give that percentage (chain 1010, TAX-22: this note said AD VAL is the equipment tax)",
                 "list": [
                   {
                     "label": "CHAVES, district 01, suffix 0510",
@@ -1355,11 +1358,11 @@
                   },
                   {
                     "label": "COLFAX, district 03, suffix 0710",
-                    "rate": 0.011974
+                    "rate": 0.011983
                   },
                   {
                     "label": "COLFAX, district 11, suffix 720",
-                    "rate": 0.011962
+                    "rate": 0.011953
                   },
                   {
                     "label": "EDDY, district 00C, suffix 1510",
@@ -1371,7 +1374,7 @@
                   },
                   {
                     "label": "EDDY, district 10, suffix 1520",
-                    "rate": 0.007426
+                    "rate": 0.007441
                   },
                   {
                     "label": "EDDY, district 16, suffix 1530",
@@ -1387,19 +1390,19 @@
                   },
                   {
                     "label": "LEA, district 08, suffix 2520",
-                    "rate": 0.012537
+                    "rate": 0.012429
                   },
                   {
                     "label": "LEA EUNICE, district 08, suffix 2521",
-                    "rate": 0.016362
+                    "rate": 0.016254
                   },
                   {
                     "label": "LEA, district 16, suffix 2530",
-                    "rate": 0.014471
+                    "rate": 0.01447
                   },
                   {
                     "label": "LEA HOBBS, district 16, suffix 2531",
-                    "rate": 0.017249
+                    "rate": 0.017247
                   },
                   {
                     "label": "LEA, district 19, suffix 2540",
@@ -1423,11 +1426,11 @@
                   },
                   {
                     "label": "RIO ARRIBA, district 53, suffix 3920",
-                    "rate": 0.012395
+                    "rate": 0.014652
                   },
                   {
                     "label": "ROOSEVELT, district 02, suffix 4110",
-                    "rate": 0.007855
+                    "rate": 0.006855
                   },
                   {
                     "label": "ROOSEVELT, district 39, suffix 4120",
@@ -1439,7 +1442,7 @@
                   },
                   {
                     "label": "SANDOVAL, district 20, suffix 4310",
-                    "rate": 0.013319
+                    "rate": 0.013281
                   },
                   {
                     "label": "SAN JUAN, district 02, suffix 4510",
@@ -1467,7 +1470,7 @@
                   },
                   {
                     "label": "SAN JUAN, district 22, suffix 4540",
-                    "rate": 0.012569
+                    "rate": 0.012574
                   }
                 ]
               }
