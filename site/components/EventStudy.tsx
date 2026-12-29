@@ -9,7 +9,6 @@ import { NoData } from "@/components/NoData";
 import { Num, heldBy } from "@/components/Num";
 import { Section } from "@/components/Section";
 import { series } from "@/lib/data";
-import { Tip } from "@/components/tool/ToolPage";
 import { ENTITY_BA, gridWeather, outsideBaseline, STATION_BA, studyOf, type Outside, type Study } from "@/lib/eventstudy";
 import { shown } from "@/lib/format";
 import { attempt } from "@/lib/supabase";
@@ -122,7 +121,7 @@ export async function EventStudy({ event, grids, primary, price }: { event: stri
           <strong><E ev={event} r={lead} term="pooled_temp" field="est" v={lead.t.pooled.estimate} /></strong>{heldWord(event, lead, "pooled_temp", "est") ? "" : " MWh a day"} (95 percent interval{" "}
           <E ev={event} r={lead} term="pooled_temp" field="lo" v={lead.t.pooled.lo} /> to <E ev={event} r={lead} term="pooled_temp" field="hi" v={lead.t.pooled.hi} />).{" "}
           {Math.sign(lead.t.pooled.estimate) === Math.sign(p.estimate) && Math.abs(lead.t.pooled.estimate) <= Math.abs(p.estimate) ? (lead.o && lead.o.colder.length + lead.o.hotter.length > 0 ? (
-            <span data-weather-outside={`${lead.o.colder.length},${lead.o.hotter.length}`}>No share of the estimate is put down to weather<Tip id={`weather-outside-${event}`} label="why no share is given">{outsideWords(lead.o)}</Tip>.</span>
+            <span data-weather-outside={`${lead.o.colder.length},${lead.o.hotter.length}`}>No share of the estimate is put down to weather.</span>
           ) : (
             <>The weather terms account for <E ev={event} r={lead} term="weather_share" field="pct" v={(1 - lead.t.pooled.estimate / p.estimate) * 100} u=" percent" /> of the estimate without them.</>
           )) : (
@@ -133,6 +132,11 @@ export async function EventStudy({ event, grids, primary, price }: { event: stri
       ) : (
         <p className="mb-2 max-w-3xl text-sm text-muted">No weather station is held for {name}, so there is no temperature-controlled estimate.</p>
       )}
+      {/* chain 1010 (ECO-06): why no share is given, with its counts, stood in a hover beside "No share of the estimate
+          is put down to weather"; it stands here in the open, in a line of its own under the estimate */}
+      {lead.t && lead.o && lead.o.colder.length + lead.o.hotter.length > 0 ? (
+        <p className="mb-2 max-w-3xl text-sm" data-weather-outside-why={`${lead.o.colder.length},${lead.o.hotter.length}`}>{outsideWords(lead.o)}</p>
+      ) : null}
       <p className="mb-3 max-w-3xl text-xs text-muted">
         A regression of each day&apos;s value on the event days, the day of the week and the year, fitted to the baseline days (the same days of earlier
         years); robust standard errors. The first estimate does not control for temperature; the second adds the day&apos;s heating and cooling degree days

@@ -70,7 +70,14 @@ export const EVENT_DECISIONS: EventDecision[] = [
     source: "docs/methods/event_study.md, \"Inference\"." },
   { key: "temperature", session: "session 49",
     text: "The second estimate adds the day's heating and cooling degree days at 65 F and their squares, the mean over the grid's airports, the day's mean taken as (max + min) / 2; days without weather are left out of it. Events with no station held have no second estimate.",
-    def: "ERCOT DFW and IAH, CAISO SAC and LAX, PJM PHL and ORD, MISO MSP, NYISO JFK, ISO-NE BOS, SPP OKC; none for the Lower 48, the January 2025 cold, the June 2025 heat and the January 2026 cold.",
+    // chain 1010 (ECO-06): the line named DFW and IAH for ERCOT on every page; the rows of the 2023 heat and of COVID-19
+    // hold DFW alone (and PHL alone for PJM in COVID-19, LAX from May), so those two pages say what their rows hold and
+    // the line of the others names the exception (tests/test_c1010_eco06.py reads the stations from the public rows)
+    def: {
+      ercot_heat_2023: "ERCOT DFW alone: Houston's station (IAH) is not held for this window, so the 2023 estimate rests on Dallas-Fort Worth's temperatures.",
+      covid_2020: "ERCOT DFW alone and PJM PHL alone (IAH and ORD are not held for this window); CAISO SAC, with LAX from May; MISO MSP, NYISO JFK, ISO-NE BOS, SPP OKC; none for the Lower 48.",
+      "": "ERCOT DFW and IAH, CAISO SAC and LAX, PJM PHL and ORD, MISO MSP, NYISO JFK, ISO-NE BOS, SPP OKC; ERCOT's 2023 heat and COVID-19 rest on DFW alone; none for the Lower 48, the January 2025 cold, the June 2025 heat and the January 2026 cold.",
+    },
     source: "docs/methods/event_study.md, \"Temperature-controlled specification\"; NOAA NCEI ISD (noaa_isd_hourly)." },
   { key: "weather-share", session: "session 49, chain 795",
     text: "The share the weather terms account for, 1 minus the controlled estimate over the first, is printed only when the two share a sign, the controlled one is no larger in size, and no event day was colder or hotter than every baseline day; otherwise the page gives no share. The last condition was decided by chain 795 on 29 November 2026: four windows print none by it (Uri, CAISO 2020, Elliott in PJM, ERCOT 2023).",
