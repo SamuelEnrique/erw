@@ -500,7 +500,11 @@ exemptions, a renewal and a transfer) and a document number make no record. A do
 only a repeat of its own title from its own body within 45 days. The record keeps every source of every document (the
 Register's pages, the releases folded into them, the linked news stories) and a history in which a repeated notice is
 one step with every date (the NRC's four weekly notices of one application). Its status is its newest document's; its
-next step the first dated step of any document on or after that document's date; its significance the highest. On
+next step the first dated step of any document on or after that document's date; its significance the highest. A withdrawn record has no next step and no line in the month ahead on the page (chain
+1010): the dated steps the file holds for it are those of the document it withdrew, as with the NRC's withdrawal of
+the AP1000 design certification renewal on 4 December 2026. For four DOE direct final rules whose effective date
+later notices delayed, the page prints no date and no line in the month ahead until those notices are read again: the
+dates held for them are the Federal Register's record dates of the notices. On
 the archive's copy of 6 November: 2,020 documents, 1,495 records, 301 of them with more than one document.
 
 **The file and the page.** `warehouse/policy/monitor_site.py` writes `site/data/policy/monitor.json` (a daily soft
