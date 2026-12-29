@@ -87,6 +87,7 @@ def compute(params, in_dir=None):
     first_year = int(params.get("first_year", 2019))
     hh = henry_hub_monthly(in_dir)
     rows, meta = [], {"first_year": first_year, "spans": {}, "missing": []}
+    whole = {}
     this_year = pd.Timestamp.now(tz="UTC").year
     for grid, words, tz, how in GRIDS:
         try:
@@ -110,6 +111,7 @@ def compute(params, in_dir=None):
         if whole_from > first_year:
             meta["spans"][grid]["part_year_left_out"] = start.year
         by_year = {y: g for y, g in h.groupby("year") if y >= whole_from}
+        whole[grid] = by_year.get(this_year - 1)       # chain 1010 (PRI-08): the last whole year's hours, for own_cost
         for y in range(first_year, this_year + 1):
             g = by_year.get(y)
             r = {"grid": grid, "year": y, "n_hours": int(len(g)) if g is not None else None,
@@ -119,7 +121,74 @@ def compute(params, in_dir=None):
                 k = f"share_below_hr{hr:g}".replace(".", "p")
                 r[k] = float((g["value"] < hr * g["hh"]).mean() * 100) if g is not None and len(g) else None
             rows.append(r)
+    # chain 1010 (PRI-08): the last whole year again on each grid's own cost of gas, where the warehouse holds one. It
+    # adds a sentence to the card's paragraph and no row to its chart or its download; with a table missing, nothing
+    try:
+        o = own_cost(whole.get("ercot"), whole.get("caiso"), this_year - 1, texas_gas_monthly(in_dir), allowance_auctions(in_dir), OWN_COST_HEAT_RATE)
+        if "ercot_texas_gas" in o or "caiso_with_allowance" in o:
+            meta["own_cost"] = o
+    except NoData as exc:
+        meta["own_cost_not_held"] = str(exc)
     return rows, meta
+
+
+# ---- chain 1010, item PRI-08: the share on each grid's own cost of gas ------------------------------------------------
+# The card sets every grid's price against Henry Hub. Texas plants paid less than Henry Hub in 2025 (the gas of the
+# Permian sells below it), so on what they paid fewer of ERCOT's hours sit below fuel cost; a California plant also buys
+# a carbon allowance for the CO2 it emits, so with it more of California's hours do. One sentence says both, for the
+# last whole year, at the card's own heat rate of 7.0.
+OWN_COST_TABLES = ["eia_power_plant_fuel_costs", "carb_auction_allowance_prices"]
+OWN_COST_HEAT_RATE = 7.0
+CO2_PER_MMBTU = 0.05306   # tonnes of CO2 per MMBtu of natural gas (EPA, 40 CFR part 98, Table C-1), as warehouse/derived/board_page.py holds it
+
+
+def texas_gas_monthly(in_dir):
+    """{month: USD per MMBtu}: EIA's cost of natural gas delivered to Texas power plants (Form EIA-923), by month."""
+    g = read_table("eia_power_plant_fuel_costs", in_dir, usecols=["entity", "variable", "ts_utc", "value"],
+                   keep=lambda c: (c["entity"] == "eia:plant_fuel_cost:TX:NG") & (c["variable"] == "cost_per_mmbtu"))
+    return {t[:7]: float(v) for t, v in zip(g["ts_utc"], g["value"]) if v != ""}
+
+
+def allowance_auctions(in_dir):
+    """[(day, USD per tonne of CO2)], oldest first: the settlement price of California's current auctions."""
+    a = read_table("carb_auction_allowance_prices", in_dir, usecols=["entity", "variable", "ts_utc", "value"],
+                   keep=lambda c: (c["entity"] == "carb:current_auction") & (c["variable"] == "settlement_price"))
+    return sorted((t[:10], float(v)) for t, v in zip(a["ts_utc"], a["value"]) if v != "")
+
+
+def own_cost(ercot_year, caiso_year, year, texas, auctions, hr=OWN_COST_HEAT_RATE):
+    """The share of one whole year's hours below a gas plant's fuel cost, percent, with the plant's own cost of gas:
+    ercot_texas_gas: ERCOT's hours against hr x the month's cost of gas to Texas plants (texas: {month: USD/MMBtu});
+    caiso_with_allowance: California's hours against hr x Henry Hub plus the allowance of the newest auction at or
+    before the hour's day x CO2_PER_MMBTU x hr (auctions: [(day, USD per tonne)]).
+    ercot_year and caiso_year are the builder's frames of local hours (hour, value, month, hh), or None. A year with a
+    month of Texas cost missing, or with an hour before the first auction held, has no figure: never a part of a year."""
+    out = {"year": int(year), "heat_rate": float(hr)}
+    if ercot_year is not None and len(ercot_year):
+        cost = ercot_year["month"].map(texas)
+        if cost.notna().all():
+            out["ercot_texas_gas"] = float((ercot_year["value"] < hr * cost).mean() * 100)
+    if caiso_year is not None and len(caiso_year) and auctions:
+        days = caiso_year["hour"].dt.strftime("%Y-%m-%d")
+        price = {d: next((p for a, p in reversed(auctions) if a <= d), None) for d in days.unique()}
+        allowance = days.map(price).astype(float)
+        if allowance.notna().all():
+            out["caiso_with_allowance"] = float((caiso_year["value"] < hr * caiso_year["hh"] + allowance * CO2_PER_MMBTU * hr).mean() * 100)
+    return out
+
+
+def own_cost_words(o):
+    """The sentence the card's paragraph ends with, from own_cost's figures; "" with none. Whole percents."""
+    if not o:
+        return ""
+    y, e, c = o.get("year"), o.get("ercot_texas_gas"), o.get("caiso_with_allowance")
+    if e is not None and c is not None:
+        return f"On the gas Texas plants bought, ERCOT's {y} share is about {fmt(e, 0)}, and with the carbon allowance California's is {fmt(c, 0)}."
+    if e is not None:
+        return f"On the gas Texas plants bought, ERCOT's {y} share is about {fmt(e, 0)}."
+    if c is not None:
+        return f"With the carbon allowance California's {y} share is {fmt(c, 0)}."
+    return ""
 
 
 def key(hr):
@@ -218,6 +287,21 @@ def card(rows, params, meta):
             f"below heat rate x Henry Hub; shares are percent of the year's held hours; {hr:g} MMBtu/MWh on the card, 6.5 and 8.0 in the hover. "
             f"A year a grid's history does not hold from its first hour is not held and not filled; {n['this_year']} is the year to date. "
             "MISO paused, PJM licensed: placeholders.")
+    # chain 1010 (PRI-08): the last whole year on each grid's own cost of gas, when compute() worked it out for this
+    # year and at this heat rate. The paragraph keeps what it said and ends with one sentence more
+    o = meta.get("own_cost")
+    said = own_cost_words(o) if o and o.get("year") == y1 and abs(float(o.get("heat_rate", hr)) - hr) < 1e-9 else ""
+    if said:
+        why += " " + said
+        n["own_cost_year"] = o["year"]
+        if o.get("ercot_texas_gas") is not None:
+            n["ercot_last_texas_gas"] = o["ercot_texas_gas"]
+            foot += (" Texas's own gas: EIA's cost of natural gas delivered to Texas power plants (Form EIA-923, eia_power_plant_fuel_costs), "
+                     "each month's cost applied to every hour of the month in place of Henry Hub.")
+        if o.get("caiso_with_allowance") is not None:
+            n["caiso_last_with_allowance"] = o["caiso_with_allowance"]
+            foot += (" California's allowance: the settlement price of the newest current auction at or before the hour's day "
+                     f"(carb_auction_allowance_prices) x {CO2_PER_MMBTU} tonnes of CO2 per MMBtu x the heat rate, added to heat rate x Henry Hub.")
     return {
         "id": NAME, "title": TITLE, "kind": KIND, "subtitle": sub, "params": {"heat_rate": hr, "first_year": meta["first_year"]},
         "inputs_words": {"heat_rate": f"{hr:g} MMBtu per MWh", "first_year": str(meta["first_year"])},
