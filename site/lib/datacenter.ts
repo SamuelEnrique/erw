@@ -32,7 +32,7 @@ export const RUNS = {
   flat: "Flat: the same in every hour",
   hours: "Flexible: off in the most expensive hours of each year",
   share: "Flexible: off in a share of hours",
-  shift: "Shifting: part of each day's energy moved to its cheapest hours",
+  shift: "Shifting: off in each day's dearest hours, the same energy spread over the others",
 } as const;
 export type Run = keyof typeof RUNS;
 export const BUYS = { rt: "Real time", da: "Day-ahead" } as const;
@@ -114,19 +114,21 @@ export function flatMean(p: (number | null)[]): { mean: number | null; hours: nu
 }
 
 /** The load in each hour of a year as a multiple of its size: 1 in an ordinary hour, 0 in an hour it is turned down,
- * between 0 and 2 where a day's energy is shifted; 0 where the price is not held (the hour is left out).
+ * between 0 and 2 where a day's energy is shifted (0 to 1.25 at the default 20 percent; chain 1010, SIT-03); 0 where the
+ * price is not held (the hour is left out).
  *   hours  off in the n most expensive hours held of the year;
  *   share  off in the most expensive pct percent of the year's hours;
  *          in both, the number of hours is the rule's budget for the year (shedBudget below), never more than the
  *          hours held. Session 5003 (chain 233), the owner's ruling of 12 October 2026: "if perfectly foreseen" takes
  *          the rule's hour budget in a partial year. Until then a year held in part took the same share of its hours
  *          (session 138), which gave the foreseen load fewer hours than the rule (note, section 10, item 15);
- *   shift  each whole day, shift percent of the day's energy leaves its most expensive hours and is added to its
- *          cheapest (24 x shift / 100 hours of each, the last one in part), so the day's energy is unchanged. A day
- *          with an hour missing is not shifted.
+ *   shift  each whole day, shift percent of the day's energy leaves its most expensive hours (24 x shift / 100 of
+ *          them, the last one in part) and is spread over the day's other hours at one level (shiftOf below), so the
+ *          day's energy is unchanged. A day with an hour missing is not shifted. Until chain 1010 the energy was
+ *          added to the day's cheapest hours alone.
  * The hours are chosen knowing the year's prices: the most a load could have saved, not a forecast. */
 export function weights(p: (number | null)[], x: Pick<Inputs, "run" | "n" | "pct" | "shift">): number[] {
-  const w = p.map((v) => (v === null ? 0 : 1));
+  const w: number[] = p.map((v) => (v === null ? 0 : 1));
   if (x.run === "flat") return w;
   if (x.run === "hours" || x.run === "share") {
     const held: number[] = [];
@@ -136,16 +138,32 @@ export function weights(p: (number | null)[], x: Pick<Inputs, "run" | "n" | "pct
     for (let j = 0; j < k; j++) w[held[j]] = 0;
     return w;
   }
-  const h = (24 * Math.min(50, Math.max(0, x.shift))) / 100, whole = Math.floor(h), part = h - whole;
+  const s = shiftOf(x.shift);
   for (let d = 0; d + 24 <= p.length; d += 24) {
     const idx: number[] = [];
     for (let i = d; i < d + 24; i++) if (p[i] !== null) idx.push(i);
     if (idx.length < 24) continue;
     idx.sort((a, b) => (p[b] as number) - (p[a] as number) || a - b);  // dearest first
-    for (let j = 0; j < whole; j++) { w[idx[j]] -= 1; w[idx[23 - j]] += 1; }
-    if (part > 0) { w[idx[whole]] -= part; w[idx[23 - whole]] += part; }
+    for (let j = 0; j < 24; j++) w[idx[j]] = shiftWeight(s, j);
   }
   return w;
+}
+/** Chain 1010, SIT-03: a shifting load's day. shift percent of the day's energy is h = 24 x shift / 100 hours of it. The
+ * load is off in the day's h dearest hours (the last of them in part) and draws the same energy at ONE level in the
+ * day's other hours: level = 24 / (24 - h) times its average, 1.25 at 20 percent and 2 at 50. Until this chain the
+ * energy was added to the day's h cheapest hours alone, at twice the load, which asked for a connection of twice the
+ * load to save what a quarter more gives most of. */
+export type Shift = { h: number; whole: number; part: number; level: number };
+export function shiftOf(shift: number): Shift {
+  const h = (24 * Math.min(50, Math.max(0, shift))) / 100, whole = Math.floor(h);
+  return { h, whole, part: h - whole, level: 24 / (24 - h) };
+}
+/** The weight of the day's j-th dearest hour (0 the dearest): 0 while off, the level for the part of the hour it runs. */
+export const shiftWeight = (s: Shift, j: number) => (j < s.whole ? 0 : j === s.whole ? (1 - s.part) * s.level : s.level);
+/** What the level asks of the connection, in the page's words: "needs a 125 MW connection to serve 100 MW on average". */
+export function connectionWords(x: Pick<Inputs, "mw" | "shift">): string {
+  const mw = (v: number) => v.toLocaleString("en-US", { maximumFractionDigits: 1 });
+  return `needs a ${mw(x.mw * shiftOf(x.shift).level)} MW connection to serve ${mw(x.mw)} MW on average`;
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
@@ -279,7 +297,8 @@ export function loadWords(x: Inputs): string {
   const size = `${x.mw.toLocaleString("en-US")} MW`;
   if (x.run === "hours") return `A ${size} load that turns off in the ${x.n.toLocaleString("en-US")} most expensive hours of each year`;
   if (x.run === "share") return `A ${size} load that turns off in the most expensive ${x.pct} percent of hours`;
-  if (x.run === "shift") return `A ${size} load that moves ${x.shift} percent of each day's energy to the day's cheapest hours`;
+  // chain 1010, SIT-03: the energy goes to the day's other hours at one level, and the sentence says what that asks of the connection
+  if (x.run === "shift") return `A ${size} load that moves ${x.shift} percent of each day's energy out of the day's dearest hours and spreads it over the others (it ${connectionWords(x)})`;
   return `A flat ${size} load`;
 }
 /** When a set of hours of a year fall: the months and the hours of the day they span, in the grid's standard time. */
@@ -309,9 +328,9 @@ export const hh = (h: number) => `${String(h % 24).padStart(2, "0")}:00`;
 //                  that year; on a day with more hours at or above the threshold than are left, the dearest day-ahead
 //                  hours are taken first. So the load is never off in more hours than the reader asked for, and the
 //                  figure "if perfectly foreseen" (the same number of hours, chosen knowing the year) is never worse.
-//   shift          each whole day, the energy moves out of the day's dearest DAY-AHEAD hours into its cheapest
-//                  day-ahead hours (the N dearest and N cheapest day-ahead hours of each day, N = 24 x shift / 100).
-//                  A day with a day-ahead hour missing is not shifted.
+//   shift          each whole day, the energy moves out of the day's N dearest DAY-AHEAD hours (N = 24 x shift / 100)
+//                  and is drawn at one level in the day's other hours (chain 1010, SIT-03: until then, in the day's N
+//                  cheapest day-ahead hours alone). A day with a day-ahead hour missing is not shifted.
 // What the load pays is the price of the market it buys in (real time or day-ahead) in the hours it runs.
 // ---------------------------------------------------------------------------------------------------------------------
 
@@ -378,11 +397,11 @@ export const shedBudget = (x: Flex, hours: number) => Math.round(shedShare(x) * 
  * hour is held, never a price. `cap` false leaves out the year's budget of hours (the threshold alone: the load may
  * then be off in more hours than the reader named); the page uses the budget, and scripts/rule-gap.mjs reports both. */
 export function ruleWeights(pay: (number | null)[][], da: (number | null)[][], x: Flex, cap = true): { w: number[][]; decided: number[]; undecided: number[] } {
-  const w = pay.map((p) => p.map((v) => (v === null ? 0 : 1)));
+  const w: number[][] = pay.map((p) => p.map((v) => (v === null ? 0 : 1)));
   const decided = pay.map(() => 0), undecided = pay.map(() => 0);
   if (x.run === "flat") return { w, decided, undecided };
   if (x.run === "shift") {
-    const h = (24 * Math.min(50, Math.max(0, x.shift))) / 100, whole = Math.floor(h), part = h - whole;
+    const s = shiftOf(x.shift);  // chain 1010, SIT-03: off in the dearest hours, one level in the others (shiftOf above)
     for (let y = 0; y < da.length; y++) for (let d = 0; d + 24 <= da[y].length; d += 24) {
       const idx: number[] = [];
       let payHeld = 0;
@@ -390,8 +409,7 @@ export function ruleWeights(pay: (number | null)[][], da: (number | null)[][], x
       if (idx.length < 24 || payHeld < 24) { undecided[y]++; continue; }
       decided[y]++;
       idx.sort((a, b) => (da[y][b] as number) - (da[y][a] as number) || a - b);  // dearest day-ahead hour first
-      for (let j = 0; j < whole; j++) { w[y][idx[j]] -= 1; w[y][idx[23 - j]] += 1; }
-      if (part > 0) { w[y][idx[whole]] -= part; w[y][idx[23 - whole]] += part; }
+      for (let j = 0; j < 24; j++) w[y][idx[j]] = shiftWeight(s, j);
     }
     return { w, decided, undecided };
   }
@@ -452,7 +470,9 @@ export function ruleWords(x: Flex): string {
   if (x.run === "flat") return "";
   if (x.run === "shift") {
     const n = ((24 * Math.min(50, Math.max(0, x.shift))) / 100).toLocaleString("en-US", { maximumFractionDigits: 1 });
-    return `Each day the load moves energy out of that day's ${n} dearest day-ahead hours into its ${n} cheapest day-ahead hours. Day-ahead prices are published the day before, so the load knows them when it decides. It pays the price of the market it buys in.`;
+    // chain 1010, SIT-03: the energy is drawn at one level in the day's other hours, not in its cheapest alone
+    const level = shiftOf(x.shift).level.toLocaleString("en-US", { maximumFractionDigits: 2 });
+    return `Each day the load is off in that day's ${n} dearest day-ahead hours and draws the same energy in the day's other hours, at one level: ${level} times its average. Day-ahead prices are published the day before, so the load knows them when it decides. It pays the price of the market it buys in.`;
   }
   const k = shedRank(x, 24 * PRIOR_DAYS);
   const budget = x.run === "hours" ? `${x.n.toLocaleString("en-US")} hours` : `${x.pct} percent of its hours`;

@@ -168,7 +168,7 @@ export async function loadModel(asked: Inputs, buyGiven: boolean, gridAsked: str
   // the form's default number of hours a year under the same rule (it needs the region's day-ahead prices).
   const altFlex = { run: "hours" as const, n: DEFAULTS.n, pct: 0, shift: 0 };
   const flexWords = (y: Pick<Inputs, "run" | "n" | "pct" | "shift">) => (y.run === "hours" ? `off in the ${y.n.toLocaleString("en-US")} most expensive hours of each year` : y.run === "share" ? `off in the most expensive ${y.pct} percent of hours`
-    : `${y.shift} percent of each day's energy moved to the day's cheapest hours`);
+    : `${y.shift} percent of each day's energy moved out of the day's dearest hours and spread over the others`);  // chain 1010, SIT-03
   let sets: [Month[] | null, Month[] | null] = [null, null];
   let altRuled: Ruled | null = null;   // session 354: the hours-off run beside a flat load, kept for its weights
   if (!failed && side) {

@@ -26,7 +26,7 @@ scenario, and the folds are the two CSV downloads.
 | Grid | ERCOT, CAISO, SPP (next paragraph) | ERCOT |
 | Region | every hub and zone of that grid whose public price the warehouse holds; in ERCOT the load zones first, then the trading hubs | the grid's main hub; in ERCOT the North load zone |
 | Size | megawatts of load at the meter | 100 |
-| How it runs | flat; off in a number of the most expensive hours of each year; off in a share of hours; or a share of each day's energy moved to the day's cheapest hours. A load that is not flat is judged on a rule it could follow (below), with the same load "if perfectly foreseen" beside it | flat |
+| How it runs | flat; off in a number of the most expensive hours of each year; off in a share of hours; or a share of each day's energy moved out of the day's dearest hours and spread over the others. A load that is not flat is judged on a rule it could follow (below), with the same load "if perfectly foreseen" beside it | flat |
 | How it buys | real time, or day-ahead; and, in the browser only, a contract for a share of the energy at a typed price | real time |
 | Power per GPU | kW | 1.275 |
 | Facility overhead ratio | facility power over IT power (PUE) | 1.56 |
@@ -155,17 +155,23 @@ never on the price the hour settles at (`site/lib/datacenter.ts`, `ruleWeights`)
   year's budget is used, the load runs for the rest of that year; on a day with more hours at or above the threshold
   than are left, the dearest day-ahead hours are taken first. A day whose prior 30 days are not held (under 95 percent
   of their hours), which includes the first 30 days a region is held, is not decided: the load runs.
-- **Shifting.** In each whole day a share of the day's energy leaves the day's dearest day-ahead hours and is added to
-  its cheapest day-ahead hours: 24 times the share hours of each, the last one in part. Day-ahead prices are published
-  the day before, so the load knows them when it decides. A day with a day-ahead hour or a paid hour missing is not
-  shifted. A load that buys day-ahead and shifts by day-ahead prices pays exactly what foresight pays.
+- **Shifting.** In each whole day a share of the day's energy leaves the day's dearest day-ahead hours (24 times the
+  share of them, the last one in part: 4.8 hours at 20 percent) and is drawn in the day's other hours at one level:
+  24 over the hours left, 1.25 times the load's average at 20 percent and twice it at 50. So a shifting load
+  "needs a 125 MW connection to serve 100 MW on average", and the page says so beside what the shifting saves.
+  Day-ahead prices are published the day before, so the load knows them when it decides. A day with a day-ahead hour
+  or a paid hour missing is not shifted. A load that buys day-ahead and shifts by day-ahead prices pays exactly what
+  foresight pays. (Chain 1010, 29 December 2026: until then the energy was added to the day's lowest-priced hours
+  alone, as many as it left, so the load drew twice its size in them and the page did not say that this asked for a
+  connection of twice the load. At ERCOT's North load zone, real time, 20 percent, December 2025 to
+  November 2026, the load paid USD 25.05 per MWh that way and pays 27.05 this way, against 33.93 flat.)
 - **What it pays.** The price of the market it buys in (real time or day-ahead) in the hours it runs. A region with no
   day-ahead price gives no figure under the rule for a flexible load: the placeholder says so.
 
 **"If perfectly foreseen" (beside it).** The same load with its hours chosen knowing every price of the year: off in
 the n hours of each calendar year with the highest price (since session 5003, the owner's ruling of 12 October 2026, a year held in part takes the rule's whole budget, never more than its hours held; until then the same share of its hours), or
-in the dearest share of its hours; or, shifting, each day's energy moved from that day's dearest hours of the market
-bought in to its cheapest. It is the most the load could have saved. No operator knows these hours in advance.
+in the dearest share of its hours; or, shifting, each day's energy moved out of that day's dearest hours of the market
+bought in and spread over its others. It is the most the load could have saved. No operator knows these hours in advance.
 
 **Why the budget.** The threshold alone sheds more hours than the reader names when prices rise through a season (at
 ERCOT's North load zone, real time, a load set for 100 hours would have been off in 256 hours of 2021 and 100 to 183
@@ -181,8 +187,9 @@ asked and put both versions before the owner; the rule stands as built.
 
 **What the rule kept.** At ERCOT's North load zone, real time, off in 100 hours a year, the rule kept between 14 and
 41 percent of the foreseen saving in each year from 2015 to 2025 (2021: a flat load USD 150.61 per MWh, the rule
-136.09, foreseen 49.86). Shifting 20 percent of each day by day-ahead prices kept 85 to 90 percent of the foreseen
-saving in 2023 to 2025. A load that turns off is assumed to turn off whole; a partial turn-down saves in proportion. A
+136.09, foreseen 49.86). Shifting 20 percent of each day by day-ahead prices kept 83 to 88 percent of the foreseen
+saving in 2023 to 2025 (chain 1010, worked again on 29 December 2026 with the energy spread over the day's other
+hours: 87.7, 85.7 and 83.3 percent; 85 to 90 percent was of the earlier arithmetic). A load that turns off is assumed to turn off whole; a partial turn-down saves in proportion. A
 real load also has a minimum it cannot go below and takes time to stop and start: neither is modelled.
 
 - **Cost per MWh** of a load that turns off is its cost over the energy it did consume. **What the flexibility
@@ -370,7 +377,8 @@ recomputed here.
   does not know what generation was available, so it is not a count of scarcity or of emergencies.
 - **Of those hours, this load was off in.** The tight hours in which the reader's load, as described, draws nothing:
   the overlap of the grid's highest demand and the region's highest prices of that year. A flat load is off in none. A
-  shifting load is never off for a whole hour by rule, so the row is not counted for it.
+  shifting load gives up no energy (it is off in each day's dearest day-ahead hours and draws the same energy in the
+  others), so the row is not counted for it.
 - **Demand by region.** Each zone's average hourly demand in its newest whole year against its first whole year held.
   ERCOT's eight are weather zones, which are not its trading hubs or load zones and do not join the prices; NYISO's
   eleven are the zones of the page's region list (the reader's own in bold); CAISO's five are transmission access

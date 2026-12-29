@@ -672,12 +672,12 @@ def second_rule(pay, da, c):
                 if any(da[y][i] is None or pay[y][i] is None for i in day):
                     continue
                 order = sorted(day, key=lambda i: (-da[y][i], i))            # dearest day-ahead hour first
-                for j in range(full):
-                    w[y][order[j]] -= 1
-                    w[y][order[23 - j]] += 1
-                if part > 0:
-                    w[y][order[full]] -= part
-                    w[y][order[23 - full]] += part
+                # chain 1010, SIT-03 (section 5.1 as it reads since): off in the h dearest hours, the last in part,
+                # and one level, 24 / (24 - h), in the day's other hours. Until then the energy went to the day's
+                # lowest-priced hours alone (the weight fell by 1 in order[j] and rose by 1 in order[23 - j]).
+                level = 24 / (24 - h)
+                for j, i in enumerate(order):
+                    w[y][i] = 0.0 if j < full else (1 - part) * level if j == full else level
         return w
     q = min(1.0, c["n"] / 8760) if c["run"] == "hours" else min(1.0, c["pct"] / 100)
     flat_da, start = [], {}
@@ -715,12 +715,9 @@ def second_foreseen(pay, c):
                 if any(p[i] is None for i in range(d, d + 24)):
                     continue
                 order = sorted(range(d, d + 24), key=lambda i: (-p[i], i))
-                for j in range(full):
-                    w[y][order[j]] -= 1
-                    w[y][order[23 - j]] += 1
-                if part > 0:
-                    w[y][order[full]] -= part
-                    w[y][order[23 - full]] += part
+                level = 24 / (24 - h)                                        # chain 1010, SIT-03: as second_rule's
+                for j, i in enumerate(order):
+                    w[y][i] = 0.0 if j < full else (1 - part) * level if j == full else level
             continue
         # session 5003 (the owner's ruling of 12 October 2026): the rule's budget for the year, as second_rule's, never
         # more than the hours held; until then a year held in part took the same share of its hours

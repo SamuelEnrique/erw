@@ -135,7 +135,7 @@ export async function GET(req: Request) {
   if (lastTight) {
     put(T, `hours_tight_${lastTight.y}`, "hours", String(Math.round(lastTight.d.tight_hours!)), lastTight.when ? `in ${monthsWords(lastTight.when.months)}, between ${hh(lastTight.when.from)} and ${hh(lastTight.when.to + 1)}; tight: at or above ${INDEX.tight * 100} percent of the year's highest hour` : `tight: at or above ${INDEX.tight * 100} percent of the year's highest hour`);
     put(T, `hours_tight_${lastTight.y}`, "this_load_off_in", x.run === "flat" ? "0" : x.run === "shift" ? "" : lastTight.down === null ? "" : String(lastTight.down),
-      x.run === "flat" ? "a flat load runs in every hour" : x.run === "shift" ? "A load that shifts energy within the day is never off for a whole hour by rule, so its tight hours are not counted here." : lastTight.down === null ? "No price is held for this region in that year." : "");
+      x.run === "flat" ? "a flat load runs in every hour" : x.run === "shift" ? "A load that shifts energy within the day gives none up: it is off in each day's dearest day-ahead hours and draws the same energy in the others, so its tight hours are not counted here." : lastTight.down === null ? "No price is held for this region in that year." : "");
   } else put(T, "hours_tight", "hours", "", noDemand);
   const zoneRows = Object.entries(zones).map(([z, ys]) => {
     const wholeYears = Object.keys(ys).filter((y) => ys[y].hours_held >= 0.95 * ys[y].hours_due && ys[y].hours_due >= 8760).sort();

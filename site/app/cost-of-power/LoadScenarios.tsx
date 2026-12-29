@@ -141,7 +141,7 @@ export function LoadScenarios({ facts: f }: { facts: Facts }) {
     row("off", "Hours off, and the breakeven value of a GPU-hour", "what the power not bought would have cost, per GPU-hour not run",
       (c) => {
         if (!c.r || !c.w) return none(c);
-        if (!c.r.off) return { v: "none", raw: null, note: c.y.run === FLEX ? "the energy is moved within each day; no hour is off" : "a flat load runs in every hour" };
+        if (!c.r.off) return { v: "none", raw: null, note: c.y.run === FLEX ? "the energy is moved within each day; none is given up" : "a flat load runs in every hour" };
         return { v: four(c.r.off.perGpuHour), raw: c.r.off.perGpuHour, note: `off in ${whole(c.r.off.hours)} hours; USD ${two(c.r.off.perMwh)} per MWh not bought; an hour off saves more than it gives up when a GPU-hour earns less than this` };
       }),
     row("pv", "Present value of the cost, at the hurdle rate", `the upfront cost and every year counted, for ${f.size}`,

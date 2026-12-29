@@ -9,7 +9,7 @@ import { highLow, windowWords } from "@/lib/priceyears";
 import { SiteLink as Link } from "@/components/SiteLink";
 import { SourceLine, Tip, ToolHeader, ToolPage, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import { CostTable, Fold, HeadlineFigure, ViewTabs, YearBars, type CostColumn, type CostRow } from "@/components/look";
-import { ASSUMED, LIMITS, hrefOf, loadWords, monthName, two, usdShort, whole, type Inputs } from "@/lib/datacenter";
+import { ASSUMED, LIMITS, connectionWords, hrefOf, loadWords, monthName, two, usdShort, whole, type Inputs } from "@/lib/datacenter";
 import { KINDS, KIND_LABELS, conditionOf, deliveryStat, kindOf, slugOf, type UtilityDelivery } from "@/lib/datacenter/delivery";
 import { KEYS as SCENARIO_KEYS, SPECS, held as heldWays } from "@/lib/datacenter/finance";
 import { DELIVERY, INDEX, type MatrixRow } from "@/lib/datacenterdata";
@@ -329,7 +329,7 @@ async function LoadView({ asked, buyGiven, gridAsked, q }: { asked: Inputs; buyG
                         s12 && saved !== null && s12.flat !== null && x.run !== "shift"
                           ? <span key="u" data-saved-split="1"><Hover why={`Of the USD ${usdShort((s12.flatCost - s12.cost) * x.mw)} less than a flat load: USD ${usdShort(saved * s12.energy * x.mw)} is the lower price on the ${whole(s12.energy * x.mw)} MWh bought (USD ${two(saved)} per MWh), and USD ${usdShort(s12.flat * (s12.held - s12.energy) * x.mw)} is the ${whole((s12.held - s12.energy) * x.mw)} MWh not bought, at the flat load's USD ${two(s12.flat)} per MWh: power the site did not use, so work it did not do in those hours.`}>USD {usdShort((s12.flatCost - s12.cost) * x.mw)}</Hover></span>
                           : usd(s12 ? (s12.flatCost - s12.cost) * x.mw : null, noYear),
-                        <div key="n" className="text-xs text-muted">{s12 ? (x.run === "shift" ? "the same energy, moved within each day" : `off in ${whole(s12.down)} hours; ${whole((s12.held - s12.energy) * x.mw)} MWh not bought`) : ""}</div>] },
+                        <div key="n" className="text-xs text-muted">{s12 ? (x.run === "shift" ? <span data-shift-connection="1">the same energy, moved within each day: {connectionWords(x)}</span> : `off in ${whole(s12.down)} hours; ${whole((s12.held - s12.energy) * x.mw)} MWh not bought`) : ""}</div>] },
                       { key: "foreseen", cells: [<Hover key="h" why={FORESEEN_WHY}>This load, {FORESEEN}</Hover>, <span key="p" data-foreseen="per">{perMwh(sh12?.per ?? null, noYear)}</span>, usd(sh12 ? sh12.cost * x.mw : null, noYear),
                         <div key="n" className="text-xs text-muted">{savedH !== null ? `would have saved ${two(savedH)} per MWh${saved !== null && savedH > 0 ? `; the rule kept ${whole((100 * saved) / savedH)} percent of it` : ""}` : ""}</div>] },
                     ] : []),

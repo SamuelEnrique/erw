@@ -189,7 +189,8 @@ export type Off = { hours: number; mwh: number; perMwh: number; perGpuHour: numb
 /** The hours a load is off, and what they save: the cost a flat load paid in those hours over the energy not bought
  * (with the other charges, which are not paid either), USD per MWh, and the same per GPU-hour not run. A GPU-hour that
  * earns more than that costs more to turn off than the power it saves; one that earns less, less: the breakeven. Null
- * for a load that is never off (flat, or shifting within the day). */
+ * for a load that gives up no energy (flat, or shifting within the day: chain 1010, SIT-03, a shifting load is off in
+ * each day's dearest hours and draws the same energy in the others, so its `down` is not zero and its MWh not bought is). */
 export function offOf(a: Assumptions, w: Way): Off | null {
   const mwh = w.held - w.energy;
   if (w.down <= 0 || mwh <= 1e-9) return null;
