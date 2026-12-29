@@ -267,6 +267,9 @@ export function baseInput(rules: Rules, r: WellMonth, product: Product, price: n
     x.variant = r.facts.completion && r.facts.completion >= "2025-07-01" ? "la_oil_post2025" : "la_oil_pre2025";
   }
   if (r.state === "LA") x.transport = r.facts.transport ?? 0;
+  // chain 1010, TAX-10: the production month, so a rule the file holds by period (Louisiana's gas rate, its horizontal
+  // shares, its inactive and orphan rates) takes the row that covers the month
+  x.month = r.month;
   if (r.state === "NM") {
     x.adval = r.facts.district ? r.facts.district.rate * 100 : 0;
     x.royaltyPct = r.facts.royaltyPct ?? 0;
@@ -279,6 +282,14 @@ export function baseInput(rules: Rules, r: WellMonth, product: Product, price: n
 function withOption(x: Input, o: Option, r: WellMonth): Input {
   const pick = { id: o.id, period: r.month, param: o.id === "tx_hcg" ? r.facts.hcgRatio ?? o.param?.default : o.param?.default };
   return o.group === "credit" ? { ...x, credit: pick } : { ...x, option: pick };
+}
+
+/** Chain 1010, TAX-10: what compute says when a rule held by period has no row for the month (the words after the
+ * prefix "not held: " of site/lib/severance.ts NOT_HELD, kept here as a string so this file imports only types), or
+ * null for any other error. */
+function noRowWords(e: unknown): string | null {
+  const m = e instanceof Error ? e.message : "";
+  return m.startsWith("not held: ") ? m.slice("not held: ".length) : null;
 }
 
 function savingsOf(c: Ctx, x: Input, o: Option, r: WellMonth, base: number): number {
@@ -338,7 +349,12 @@ function flagsFor(c: Ctx, r: WellMonth, product: Product, x: Input, base: number
   const add = (id: string, test: string, extra: string[] = []) => {
     const o = optionOf(c.rules, r.state, product, id);
     if (!o) return;
-    flags.push({ id, name: o.name, product, cite: o.cite, test, notes: extra, savings: savingsOf(c, x, o, r, base) });
+    // chain 1010, TAX-10: a rule held by period with no row for the month is not flagged with a dollar figure; the
+    // line's note says which rule and which months the rules file holds
+    let savings: number;
+    try { savings = savingsOf(c, x, o, r, base); }
+    catch (e) { const m = noRowWords(e); if (m === null) throw e; notes.push(m); return; }
+    flags.push({ id, name: o.name, product, cite: o.cite, test, notes: extra, savings });
   };
   const byMonth = c.byWell.get(r.key)!;
   const vol = r.vol[product] ?? 0;
@@ -476,7 +492,18 @@ export function analyzeLease(rules: Rules, engine: Engine, rows: WellMonth[], op
       };
       if (price === null) { issues.push({ line: r.line, message: `${r.well} ${r.month} ${product}: ${priceSource}` }); lines.push(line); continue; }
       const x = baseInput(rules, r, product, price);
-      const res = engine.compute(rules, x);
+      // chain 1010, TAX-10: a month no row of a rule held by period covers (a Louisiana gas month before July 2022,
+      // say) shows no dollars: the line is kept with its volume and price, and the rows to check say why
+      let res: Result;
+      try { res = engine.compute(rules, x); }
+      catch (e) {
+        const m = noRowWords(e);
+        if (m === null) throw e;
+        issues.push({ line: r.line, message: `${r.well} ${r.month} ${product}: ${m}. No tax is shown for this month` });
+        line.notes.push(m);
+        lines.push(line);
+        continue;
+      }
       line.base = res.baseTotal;
       line.fees = res.fees.reduce((a, f) => a + f.amount, 0);
       if (r.state === "LA" && prod.variants?.length) line.notes.push(r.facts.completion ? `completed ${r.facts.completion}: ${pctTxt(res.base[0].rate)}` : `completion_date not given: ${pctTxt(res.base[0].rate)}, the rate for wells completed before July 1, 2025`);
@@ -487,7 +514,15 @@ export function analyzeLease(rules: Rules, engine: Engine, rows: WellMonth[], op
       let xi: Input = x;
       if (rate[0]) xi = withOption(xi, rate[0], r);
       if (credit) xi = withOption(xi, credit, r);
-      line.withTicked = rate[0] || credit ? engine.compute(rules, xi).withTotal : res.baseTotal;
+      try { line.withTicked = rate[0] || credit ? engine.compute(rules, xi).withTotal : res.baseTotal; }
+      catch (e) {
+        // a ticked rule with no row for the month: the base tax stands and the tick is not applied
+        const m = noRowWords(e);
+        if (m === null) throw e;
+        issues.push({ line: r.line, message: `${r.well} ${r.month} ${product}: ${m}. The tick is not applied to this month` });
+        line.notes.push(m);
+        line.withTicked = res.baseTotal;
+      }
       line.ticked = [rate[0]?.id, credit?.id].filter((s): s is string => !!s);
       const f = flagsFor(c, r, product, x, res.baseTotal);
       line.flags = f.flags;

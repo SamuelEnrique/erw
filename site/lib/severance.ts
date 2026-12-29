@@ -3,8 +3,26 @@
 // browser) and site/scripts/test-severance.mjs. No imports: Node runs this file as it is. An estimate for education and
 // planning, not tax advice.
 
+// Chain 1010, TAX-10: a rate or an exempt share that holds for a span of production months (YYYY-MM, both ends
+// included). Louisiana resets its gas rate and its horizontal well shares each July 1, and changed its inactive and
+// orphan rates on 1 October 2024. An open end is written 9999-12.
+export type Period = { from: string; to: string; rate?: number; pct?: number };
+/** The row that covers a production month; with no month (the calculator, which asks for none), the latest row. */
+export function periodOf(periods: Period[] | undefined, month: string | undefined): Period | undefined {
+  if (!periods?.length) return undefined;
+  return month ? periods.find((p) => p.from <= month && month <= p.to) : periods[periods.length - 1];
+}
+const monthWords = (m: string) => `${["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][Number(m.slice(5, 7)) - 1]} ${m.slice(0, 4)}`;
+/** What compute throws for a month no row of a rule covers: the lease tool then shows no dollars for the line. */
+export const NOT_HELD = "not held: ";
+function noRow(what: string, month: string, periods: Period[]): Error {
+  const last = periods[periods.length - 1].to;
+  return new Error(`${NOT_HELD}${what}: no rate for ${month} is held (the rules file holds ${monthWords(periods[0].from)} ${last.startsWith("9999") ? "on" : `to ${monthWords(last)}`})`);
+}
+
 export type Base = {
   id: string; name: string; basis: "pct_value" | "per_unit"; rate: number | "variant" | "choice" | "input" | "district";
+  periods?: Period[]; periods_cite?: string;   // chain 1010, TAX-10: the rate by production month, and where its rows are read
   choices?: { label: string; rate: number }[]; input?: { label: string; default: number };
   min_per_unit?: number;                    // session 41: Texas oil, 4.6 cents a barrel when that is more (Sec. 202.052(a))
   districts?: { cite: string; note: string; list: { label: string; rate: number }[] };
@@ -15,6 +33,7 @@ export type Option = {
   id: string; group: "rate" | "credit"; name: string;
   kind: "rate" | "rate_param" | "per_unit" | "exempt_pct" | "credit_tier" | "hcg_ratio";
   rate?: number | null; pct?: number; exempt_below_price?: number;
+  periods?: Period[]; periods_cite?: string;   // chain 1010, TAX-10: the rate or the exempt share by production month
   param?: { label: string; min: number; max: number; default: number };
   tiers?: { label: string; pct: number }[];
   // session 41: the credit's price bounds (a price above `above` falls in that tier) and the certified prices by period
@@ -43,6 +62,7 @@ export type Input = {
   adval?: number;                           // New Mexico: the unit's ad valorem production rate, percent (its district's)
   royaltyPct?: number; trucking?: number;   // New Mexico: royalties (percent of value) and trucking (USD per unit)
   transport?: number;                       // Louisiana oil: trucking, barging and pipeline, USD per bbl
+  month?: string;                           // chain 1010, TAX-10: the production month (YYYY-MM), for a rule held by period
   option?: { id: string; param?: number; tierPct?: number; period?: string };  // one rate-group option
   credit?: { id: string; tierPct?: number; period?: string };                   // one credit-group option (Texas oil)
 };
@@ -65,6 +85,11 @@ export function boxPrice(typed: number | "" | null, period: string | undefined, 
 }
 
 function baseRate(b: Base, p: Product, x: Input): number {
+  if (b.periods?.length && x.month) {
+    const row = periodOf(b.periods, x.month);
+    if (!row || row.rate === undefined) throw noRow(b.name, x.month, b.periods);
+    return row.rate;
+  }
   if (typeof b.rate === "number") return b.rate;
   if (b.rate === "variant") {
     const v = p.variants?.find((w) => w.id === x.variant) ?? p.variants?.[0];
@@ -109,8 +134,15 @@ export function compute(rules: Rules, x: Input): Result {
   const baseTotal = base.reduce((a, l) => a + l.tax, 0);
   let withTotal = baseTotal;
   const applied: Result["applied"] = [];
-  const opt = x.option ? p.options.find((o) => o.id === x.option!.id && o.group === "rate") : undefined;
-  if (x.option && !opt) throw new Error(`${x.option.id}: not a rate option of ${x.state} ${x.product}`);
+  const found = x.option ? p.options.find((o) => o.id === x.option!.id && o.group === "rate") : undefined;
+  if (x.option && !found) throw new Error(`${x.option.id}: not a rate option of ${x.state} ${x.product}`);
+  // chain 1010, TAX-10: an option held by period takes the rate or the share of the row that covers the month
+  let opt = found;
+  if (found?.periods?.length && x.month) {
+    const row = periodOf(found.periods, x.month);
+    if (!row) throw noRow(found.name, x.month, found.periods);
+    opt = { ...found, rate: row.rate ?? found.rate, pct: row.pct ?? found.pct };
+  }
   if (opt) {
     const first = base[0];
     const rest = baseTotal - first.tax;

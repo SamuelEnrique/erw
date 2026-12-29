@@ -108,6 +108,23 @@ Built in session 40 for the severance tax engine v0 (`/severance`): Texas, Louis
   - **15.14 cents per Mcf** for July 1, 2026 to June 30, 2027 (`la_rib_26_013`);
   - the 7-cent base times the gas base rate adjustment of 2.163, reset each July 1 (47:633(A)(5)(d)).
 
+**Louisiana's rates by period (chain 1010, 29 December 2026).** The rules file holds each rate that changes with the calendar as rows of months (`periods`), from July 2022 to June 2027. The lease tool takes the row that covers the production month; the calculator, which asks for no month, uses the last row. The gas rows are typed from the Department of Revenue's page "What is the severance tax rate for natural gas?" (`la_faq_gas_rate`, the copy kept on 26 November 2026), which the instructions of its gas return of 7/26 repeat in cents (`la_r9036i_2026`); the oil rows from the instructions of its oil return of 7/26 (`la_r9015i_2026`).
+
+| Months | Gas, cents per Mcf | Inactive gas | Orphan gas | Horizontal gas | Horizontal oil, well completed before July 1, 2025 |
+|---|---|---|---|---|---|
+| July 2022 to June 2023 | 17.7 | 8.85 | 4.425 | 3.54 (80 percent exempt) | 5.0 percent of value (60 percent exempt) |
+| July 2023 to June 2024 | 25.1 | 12.55 | 6.275 | 5.02 (80 percent exempt) | 5.0 percent (60 percent exempt) |
+| July to September 2024 | 9.8 | 4.9 | 2.45 | 0 (100 percent exempt) | 2.5 percent (80 percent exempt) |
+| October 2024 to June 2025 | 9.8 | 2.45 | 1.225 | 0 | 2.5 percent |
+| July 2025 to June 2026 | 10.52 | 2.63 | 1.315 | 0 | 2.5 percent |
+| July 2026 to June 2027 | 15.14 | 3.785 | 1.8925 | 0 | 2.5 percent |
+
+- The inactive and orphan gas rates were a half and a quarter of the full rate until 30 September 2024, and are a quarter and an eighth of it since 1 October 2024.
+- Oil from an inactive well: 6.25 percent of value before 1 October 2024 and 3.125 percent since. Oil from an orphan well: 3.125 percent before 1 October 2024, 1.5625 percent from then to 30 June 2025, and 1.565 percent since. The return's instructions give no first month for the earliest rate; the rows here start in July 2022, where the gas rows start.
+- The horizontal shares are worked from the Department's horizontal rate against its full rate: 3.54 cents of 17.7 and 5.02 of 25.1 are each a fifth, and 5.0 percent of value against 12.5 leaves 60 percent exempt. For a well completed on or after 1 July 2025 the oil return gives 1.3 percent of value, 80 percent off the 6.5 percent rate, which the share gives too.
+- A Louisiana gas month outside July 2022 to June 2027 shows no dollars in the lease tool, and the rows to check name it. An oil month outside those years is taxed at the base rate; a rule above that has no row for the month is not flagged and, if ticked, is not applied.
+- The check: 10,000 Mcf owe $1,770.00 in March 2023, $2,510.00 in January 2024, $980.00 in January 2025, $1,052.00 in January 2026 and $1,514.00 in August 2026.
+
 **Oil:**
 
 - **Incapable well:** 6.25 percent. It qualifies at 25 barrels a day or less with at least 50 percent salt water, and every well on a multiple-well lease must be certified.
@@ -184,7 +201,7 @@ Built in session 40 for the severance tax engine v0 (`/severance`): Texas, Louis
 
 **Per well, month and product:** the base tax (Louisiana's oil rate from the completion date: 6.5 percent on or after July 1, 2025, else 12.5 percent, and 12.5 percent when no date is given; New Mexico's ad valorem rate from the district), the tax with the rules the reader ticks (one reduced rate per well and product, and the Texas low-producing oil credit beside it, as the calculator allows), and the regulatory fees apart.
 
-**Which month's rates.** Every month of a file is taxed at the rates the rules file holds today, whatever the month: Louisiana's gas rate (15.14 cents per Mcf) and horizontal well shares (80 percent for oil, 100 for gas) for July 2026 to June 2027, and New Mexico's table for April to August 2026. The month sets only the default price and the Texas certified price. A month outside those periods may have owed at another rate; the tab's lead says so (session 10207, `docs/reviews/severance-model-audit-2026-11-26.md`, finding 3). The past rates are not in the rules file.
+**Which month's rates.** A Louisiana month is taxed at the rates of its own period since chain 1010 (29 December 2026): the gas rate (17.7 cents per Mcf in fiscal 2023, 25.1, 9.8, 10.52, then 15.14 for July 2026 to June 2027), the horizontal well shares of its fiscal year, and the inactive and orphan well rates on each side of October 2024 (the table under Louisiana above). A Louisiana gas month outside July 2022 to June 2027 shows no dollars. Every New Mexico month is still taxed on the one table the rules file holds, for April to August 2026, and a month outside it may have owed at another rate; the tab's lead says both. The month also sets the default price and the Texas certified price. Until that day every month of a file was taxed at the rates the rules file held for July 2026 to June 2027, whatever the month (session 10207, `docs/reviews/severance-model-audit-2026-11-26.md`, finding 3): a January 2024 month of 10,000 Mcf showed $1,514.00 where $2,510.00 was owed.
 
 **"May qualify" flags.** A flag means the well's own numbers meet the rule's thresholds. The state still certifies or designates the well; the flag says so. Each flag cites its rule and states the numbers:
 
