@@ -353,7 +353,8 @@ function Compare({ sc, names, dcNames, P, P2 }: { sc: Record<View, Scn>; names: 
     const onsite = DC_ONSITE.has(key) && !s.r.chain.held && v !== 0;  // a state with no income tax: 0 whatever the effects
     // session 11404 (chain 770's audit, finding 1): where no exemption rule is held (none read, or held as words only), the
     // sales tax is before any exemption, and the cell says so rather than read as the tax paid
-    const before = key === "sales" && (!s.r.exemption.held || !!P2.rules.states[s.x.state]?.sales_exemption?.discretionary);
+    // chain 1010, IMP-04: the total under it adds that same tax, so it carries the same words whenever the sales cell does
+    const before = (key === "sales" || key === "pvtax") && (!s.r.exemption.held || !!P2.rules.states[s.x.state]?.sales_exemption?.discretionary);
     return <td key={p} className={cls} data-cell={`${p}|${key}`}><Num check={`${dcKey(s.x)}|${figure}`} raw={v}>{dcDisplay(figure!, v)}</Num>
       {left.length ? <span className="block whitespace-normal text-xs italic text-muted" data-left-out={left.map((l) => l.key).join(",")}>without {orList(left.map((l) => l.words))}</span> : null}
       {onsite ? <span className="block whitespace-normal text-xs italic text-muted" data-onsite-only="1" title={s.r.chain.note}>on site only</span> : null}
