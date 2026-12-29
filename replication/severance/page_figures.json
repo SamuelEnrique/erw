@@ -1,29 +1,36 @@
 {
  "note": "The severance tool's figures, the replication beside the page's own functions on the same rows (session 7502). A real lease (keys real|A to real|D) is named by the rule that picks it, never by its id; only totals are held.",
- "rules_version": "2026-09-30.2",
- "drawn_at": "2026-11-30T05:32:20.000Z",
- "inside": 612,
+ "rules_version": "2026-12-29.1",
+ "drawn_at": "2026-12-29T11:35:24.000Z",
+ "inside": 648,
  "named": 0,
  "differ": 0,
  "figures": [
   {
    "key": "calc|LA-condensate-base|base",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|LA-condensate-base|fee|la_cond_osr",
+   "replication": 40.0,
+   "page": 40,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-condensate-base|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-condensate-base|line|la_cond",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -36,22 +43,22 @@
   },
   {
    "key": "calc|LA-condensate-base|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-condensate-base|with",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-condensate-la_cond_deep|base",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -63,30 +70,37 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-condensate-la_cond_deep|fee|la_cond_osr",
+   "replication": 40.0,
+   "page": 40,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-condensate-la_cond_deep|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-condensate-la_cond_deep|line|la_cond",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-condensate-la_cond_deep|savings",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-condensate-la_cond_deep|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -98,6 +112,55 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-condensate-post2025|base",
+   "replication": 5809.7,
+   "page": 5809.7,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|LA-condensate-post2025|fee|la_cond_osr",
+   "replication": 40.0,
+   "page": 40,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|LA-condensate-post2025|gross",
+   "replication": 89380.0,
+   "page": 89380,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|LA-condensate-post2025|line|la_cond",
+   "replication": 5809.7,
+   "page": 5809.7,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|LA-condensate-post2025|savings",
+   "replication": 0.0,
+   "page": 0,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|LA-condensate-post2025|taxable",
+   "replication": 89380.0,
+   "page": 89380,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|LA-condensate-post2025|with",
+   "replication": 5809.7,
+   "page": 5809.7,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-gas-base|base",
    "replication": 1514.0,
    "page": 1514,
@@ -105,9 +168,16 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-gas-base|fee|la_gas_osr",
+   "replication": 40.0,
+   "page": 40,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-gas-base|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -127,8 +197,8 @@
   },
   {
    "key": "calc|LA-gas-base|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -154,9 +224,16 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-gas-la_gas_deep|fee|la_gas_osr",
+   "replication": 40.0,
+   "page": 40,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-gas-la_gas_deep|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -176,8 +253,8 @@
   },
   {
    "key": "calc|LA-gas-la_gas_deep|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -203,9 +280,16 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-gas-la_gas_horizontal|fee|la_gas_osr",
+   "replication": 40.0,
+   "page": 40,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-gas-la_gas_horizontal|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -225,8 +309,8 @@
   },
   {
    "key": "calc|LA-gas-la_gas_horizontal|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -252,9 +336,16 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-gas-la_gas_inactive|fee|la_gas_osr",
+   "replication": 40.0,
+   "page": 40,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-gas-la_gas_inactive|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -274,8 +365,8 @@
   },
   {
    "key": "calc|LA-gas-la_gas_inactive|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -301,9 +392,16 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-gas-la_gas_incapable|fee|la_gas_osr",
+   "replication": 40.0,
+   "page": 40,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-gas-la_gas_incapable|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -323,8 +421,8 @@
   },
   {
    "key": "calc|LA-gas-la_gas_incapable|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -350,9 +448,16 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-gas-la_gas_lowpress|fee|la_gas_osr",
+   "replication": 40.0,
+   "page": 40,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-gas-la_gas_lowpress|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -372,8 +477,8 @@
   },
   {
    "key": "calc|LA-gas-la_gas_lowpress|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -399,9 +504,16 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-gas-la_gas_orphan|fee|la_gas_osr",
+   "replication": 40.0,
+   "page": 40,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-gas-la_gas_orphan|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -421,8 +533,8 @@
   },
   {
    "key": "calc|LA-gas-la_gas_orphan|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -435,22 +547,29 @@
   },
   {
    "key": "calc|LA-oil-base|base",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|LA-oil-base|fee|la_oil_osr",
+   "replication": 40.0,
+   "page": 40,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-base|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-base|line|la_oil",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -463,22 +582,22 @@
   },
   {
    "key": "calc|LA-oil-base|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-base|with",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-horizontal-post2025|base",
-   "replication": 19611.15,
-   "page": 19611.15,
+   "replication": 17136.600000000002,
+   "page": 17136.600000000002,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -490,44 +609,51 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-oil-horizontal-post2025|fee|la_oil_osr",
+   "replication": 120.0,
+   "page": 120,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-oil-horizontal-post2025|gross",
-   "replication": 306210.0,
-   "page": 306210,
+   "replication": 268140.0,
+   "page": 268140,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-horizontal-post2025|line|la_oil",
-   "replication": 19611.15,
-   "page": 19611.15,
+   "replication": 17136.600000000002,
+   "page": 17136.600000000002,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-horizontal-post2025|savings",
-   "replication": 15688.920000000002,
-   "page": 15688.920000000002,
+   "replication": 13709.280000000002,
+   "page": 13709.280000000002,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-horizontal-post2025|taxable",
-   "replication": 301710.0,
-   "page": 301710,
+   "replication": 263640.0,
+   "page": 263640,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-horizontal-post2025|with",
-   "replication": 3922.2299999999996,
-   "page": 3922.2299999999996,
+   "replication": 3427.3199999999997,
+   "page": 3427.3199999999997,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_incapable|base",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -539,44 +665,51 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-oil-la_incapable|fee|la_oil_osr",
+   "replication": 40.0,
+   "page": 40,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-oil-la_incapable|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_incapable|line|la_oil",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_incapable|savings",
-   "replication": 6379.375,
-   "page": 6379.375,
+   "replication": 5586.25,
+   "page": 5586.25,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_incapable|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_incapable|with",
-   "replication": 6379.375,
-   "page": 6379.375,
+   "replication": 5586.25,
+   "page": 5586.25,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_deep|base",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -588,30 +721,37 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-oil-la_oil_deep|fee|la_oil_osr",
+   "replication": 40.0,
+   "page": 40,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-oil-la_oil_deep|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_deep|line|la_oil",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_deep|savings",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_deep|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -624,8 +764,8 @@
   },
   {
    "key": "calc|LA-oil-la_oil_horizontal|base",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -637,44 +777,51 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-oil-la_oil_horizontal|fee|la_oil_osr",
+   "replication": 40.0,
+   "page": 40,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-oil-la_oil_horizontal|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_horizontal|line|la_oil",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_horizontal|savings",
-   "replication": 10207.0,
-   "page": 10207,
+   "replication": 8938.0,
+   "page": 8938,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_horizontal|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_horizontal|with",
-   "replication": 2551.7499999999995,
-   "page": 2551.7499999999995,
+   "replication": 2234.4999999999995,
+   "page": 2234.4999999999995,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_inactive|base",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -686,44 +833,51 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-oil-la_oil_inactive|fee|la_oil_osr",
+   "replication": 40.0,
+   "page": 40,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-oil-la_oil_inactive|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_inactive|line|la_oil",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_inactive|savings",
-   "replication": 9569.0625,
-   "page": 9569.0625,
+   "replication": 8379.375,
+   "page": 8379.375,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_inactive|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_inactive|with",
-   "replication": 3189.6875,
-   "page": 3189.6875,
+   "replication": 2793.125,
+   "page": 2793.125,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_orphan|base",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -735,44 +889,51 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-oil-la_oil_orphan|fee|la_oil_osr",
+   "replication": 40.0,
+   "page": 40,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-oil-la_oil_orphan|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_orphan|line|la_oil",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_orphan|savings",
-   "replication": 11161.3545,
-   "page": 11161.3545,
+   "replication": 9773.703,
+   "page": 9773.703,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_orphan|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_oil_orphan|with",
-   "replication": 1597.3955,
-   "page": 1597.3955,
+   "replication": 1398.797,
+   "page": 1398.797,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_orphan_enh|base",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -784,30 +945,37 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-oil-la_orphan_enh|fee|la_oil_osr",
+   "replication": 40.0,
+   "page": 40,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-oil-la_orphan_enh|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_orphan_enh|line|la_oil",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_orphan_enh|savings",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_orphan_enh|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -820,8 +988,8 @@
   },
   {
    "key": "calc|LA-oil-la_stripper|base",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -833,58 +1001,72 @@
    "state": "inside"
   },
   {
+   "key": "calc|LA-oil-la_stripper|fee|la_oil_osr",
+   "replication": 40.0,
+   "page": 40,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|LA-oil-la_stripper|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_stripper|line|la_oil",
-   "replication": 12758.75,
-   "page": 12758.75,
+   "replication": 11172.5,
+   "page": 11172.5,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_stripper|savings",
-   "replication": 9569.0625,
-   "page": 9569.0625,
+   "replication": 8379.375,
+   "page": 8379.375,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_stripper|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-la_stripper|with",
-   "replication": 3189.6875,
-   "page": 3189.6875,
+   "replication": 2793.125,
+   "page": 2793.125,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-post2025|base",
-   "replication": 6634.55,
-   "page": 6634.55,
+   "replication": 5809.7,
+   "page": 5809.7,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|LA-oil-post2025|fee|la_oil_osr",
+   "replication": 40.0,
+   "page": 40,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-post2025|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-post2025|line|la_oil",
-   "replication": 6634.55,
-   "page": 6634.55,
+   "replication": 5809.7,
+   "page": 5809.7,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -897,15 +1079,15 @@
   },
   {
    "key": "calc|LA-oil-post2025|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-post2025|with",
-   "replication": 6634.55,
-   "page": 6634.55,
+   "replication": 5809.7,
+   "page": 5809.7,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -921,6 +1103,13 @@
    "replication": 3.125,
    "page": 3.125,
    "tolerance": 5e-05,
+   "state": "inside"
+  },
+  {
+   "key": "calc|LA-oil-stripper-18|fee|la_oil_osr",
+   "replication": 8.0,
+   "page": 8,
+   "tolerance": 0.005,
    "state": "inside"
   },
   {
@@ -960,22 +1149,29 @@
   },
   {
    "key": "calc|LA-oil-transport|base",
-   "replication": 12571.25,
-   "page": 12571.25,
+   "replication": 10985.0,
+   "page": 10985,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|LA-oil-transport|fee|la_oil_osr",
+   "replication": 40.0,
+   "page": 40,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-transport|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-transport|line|la_oil",
-   "replication": 12571.25,
-   "page": 12571.25,
+   "replication": 10985.0,
+   "page": 10985,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -988,29 +1184,29 @@
   },
   {
    "key": "calc|LA-oil-transport|taxable",
-   "replication": 100570.0,
-   "page": 100570,
+   "replication": 87880.0,
+   "page": 87880,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|LA-oil-transport|with",
-   "replication": 12571.25,
-   "page": 12571.25,
+   "replication": 10985.0,
+   "page": 10985,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-gas-base|base",
-   "replication": 2454.77804,
-   "page": 2454.77804,
+   "replication": 2487.6178800000002,
+   "page": 2487.6178800000002,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-gas-base|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1023,22 +1219,22 @@
   },
   {
    "key": "calc|NM-gas-base|line|nm_cons_gas",
-   "replication": 58.74154,
-   "page": 58.74154,
+   "replication": 59.52738,
+   "page": 59.52738,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-gas-base|line|nm_school_gas",
-   "replication": 1236.6640000000002,
-   "page": 1236.6640000000002,
+   "replication": 1253.208,
+   "page": 1253.208,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-gas-base|line|nm_sev_gas",
-   "replication": 1159.3725,
-   "page": 1159.3725,
+   "replication": 1174.8825,
+   "page": 1174.8825,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1051,57 +1247,57 @@
   },
   {
    "key": "calc|NM-gas-base|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-gas-base|with",
-   "replication": 2454.77804,
-   "page": 2454.77804,
+   "replication": 2487.6178800000002,
+   "page": 2487.6178800000002,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-gas-district|base",
-   "replication": 7843.653492675,
-   "page": 7843.653492674999,
+   "replication": 7948.420828425001,
+   "page": 7948.420828425,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-gas-district|gross",
-   "replication": 92749.8,
-   "page": 92749.8,
+   "replication": 93990.6,
+   "page": 93990.6,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-gas-district|line|nm_adval_gas",
-   "replication": 1399.861137675,
-   "page": 1399.861137675,
+   "replication": 1418.423893425,
+   "page": 1418.423893425,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-gas-district|line|nm_cons_gas",
-   "replication": 154.1965425,
-   "page": 154.1965425,
+   "replication": 156.2593725,
+   "page": 156.2593725,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-gas-district|line|nm_school_gas",
-   "replication": 3246.243,
-   "page": 3246.243,
+   "replication": 3289.6710000000003,
+   "page": 3289.6710000000003,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-gas-district|line|nm_sev_gas",
-   "replication": 3043.3528125,
-   "page": 3043.3528125,
+   "replication": 3084.0665625,
+   "page": 3084.0665625,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1114,29 +1310,29 @@
   },
   {
    "key": "calc|NM-gas-district|taxable",
-   "replication": 81156.075,
-   "page": 81156.075,
+   "replication": 82241.77500000001,
+   "page": 82241.77500000001,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-gas-district|with",
-   "replication": 7843.653492675,
-   "page": 7843.653492674999,
+   "replication": 7948.420828425001,
+   "page": 7948.420828425,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-base|base",
-   "replication": 7287.798,
-   "page": 7287.798,
+   "replication": 6381.732,
+   "page": 6381.731999999999,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-base|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1149,22 +1345,22 @@
   },
   {
    "key": "calc|NM-oil-base|line|nm_cons_oil",
-   "replication": 244.968,
-   "page": 244.968,
+   "replication": 214.51199999999997,
+   "page": 214.51199999999997,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-base|line|nm_school_oil",
-   "replication": 3215.205,
-   "page": 3215.205,
+   "replication": 2815.47,
+   "page": 2815.47,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-base|line|nm_sev",
-   "replication": 3827.625,
-   "page": 3827.625,
+   "replication": 3351.75,
+   "page": 3351.75,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1177,57 +1373,57 @@
   },
   {
    "key": "calc|NM-oil-base|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-base|with",
-   "replication": 7287.798,
-   "page": 7287.798,
+   "replication": 6381.732,
+   "page": 6381.731999999999,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-district-high|base",
-   "replication": 22621.008574999996,
-   "page": 22621.008574999996,
+   "replication": 19808.17215,
+   "page": 19808.17215,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-district-high|gross",
-   "replication": 255174.99999999997,
-   "page": 255174.99999999997,
+   "replication": 223450.0,
+   "page": 223450,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-district-high|line|nm_adval",
-   "replication": 4401.513575,
-   "page": 4401.513575,
+   "replication": 3853.8421499999995,
+   "page": 3853.8421499999995,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-district-high|line|nm_cons_oil",
-   "replication": 612.4199999999998,
-   "page": 612.4199999999998,
+   "replication": 536.28,
+   "page": 536.28,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-district-high|line|nm_school_oil",
-   "replication": 8038.012499999999,
-   "page": 8038.012499999999,
+   "replication": 7038.675,
+   "page": 7038.675,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-district-high|line|nm_sev",
-   "replication": 9569.062499999998,
-   "page": 9569.062499999998,
+   "replication": 8379.375,
+   "page": 8379.375,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1240,57 +1436,57 @@
   },
   {
    "key": "calc|NM-oil-district-high|taxable",
-   "replication": 255174.99999999997,
-   "page": 255174.99999999997,
+   "replication": 223450.0,
+   "page": 223450,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-district-high|with",
-   "replication": 22621.008574999996,
-   "page": 22621.008574999996,
+   "replication": 19808.17215,
+   "page": 19808.17215,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-district-low|base",
-   "replication": 17332.186703124997,
-   "page": 17332.186703124997,
+   "replication": 15152.93696875,
+   "page": 15152.936968750002,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-district-low|gross",
-   "replication": 255174.99999999997,
-   "page": 255174.99999999997,
+   "replication": 223450.0,
+   "page": 223450,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-district-low|line|nm_adval",
-   "replication": 1568.6285781249999,
-   "page": 1568.6285781249999,
+   "replication": 1371.39821875,
+   "page": 1371.39821875,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-district-low|line|nm_cons_oil",
-   "replication": 529.8674999999998,
-   "page": 529.8674999999998,
+   "replication": 463.24499999999995,
+   "page": 463.24499999999995,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-district-low|line|nm_school_oil",
-   "replication": 6954.510937499999,
-   "page": 6954.510937499999,
+   "replication": 6080.090625,
+   "page": 6080.090625,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-district-low|line|nm_sev",
-   "replication": 8279.179687499998,
-   "page": 8279.179687499998,
+   "replication": 7238.203125,
+   "page": 7238.203125,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1303,36 +1499,36 @@
   },
   {
    "key": "calc|NM-oil-district-low|taxable",
-   "replication": 220778.12499999997,
-   "page": 220778.12499999997,
+   "replication": 193018.75,
+   "page": 193018.75,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|NM-oil-district-low|with",
-   "replication": 17332.186703124997,
-   "page": 17332.186703124997,
+   "replication": 15152.93696875,
+   "page": 15152.936968750002,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-condensate-base|base",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-condensate-base|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-condensate-base|line|tx_cond",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1345,22 +1541,71 @@
   },
   {
    "key": "calc|TX-condensate-base|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-condensate-base|with",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|TX-condensate-tx_cond_restim|base",
+   "replication": 4111.48,
+   "page": 4111.48,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|TX-condensate-tx_cond_restim|effect|tx_cond_restim",
+   "replication": 0,
+   "page": 0,
+   "tolerance": 5e-05,
+   "state": "inside"
+  },
+  {
+   "key": "calc|TX-condensate-tx_cond_restim|gross",
+   "replication": 89380.0,
+   "page": 89380,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|TX-condensate-tx_cond_restim|line|tx_cond",
+   "replication": 4111.48,
+   "page": 4111.48,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|TX-condensate-tx_cond_restim|savings",
+   "replication": 4111.48,
+   "page": 4111.48,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|TX-condensate-tx_cond_restim|taxable",
+   "replication": 89380.0,
+   "page": 89380,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|TX-condensate-tx_cond_restim|with",
+   "replication": 0.0,
+   "page": 0,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-base|base",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1373,15 +1618,15 @@
   },
   {
    "key": "calc|TX-gas-base|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-base|line|tx_gas",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1394,22 +1639,22 @@
   },
   {
    "key": "calc|TX-gas-base|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-base|with",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-hcg-0.5|base",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1429,43 +1674,43 @@
   },
   {
    "key": "calc|TX-gas-hcg-0.5|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-hcg-0.5|line|tx_gas",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-hcg-0.5|savings",
-   "replication": 579.68625,
-   "page": 579.68625,
+   "replication": 587.4412500000001,
+   "page": 587.4412500000001,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-hcg-0.5|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-hcg-0.5|with",
-   "replication": 1739.05875,
-   "page": 1739.05875,
+   "replication": 1762.3237499999998,
+   "page": 1762.3237499999998,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-hcg-1.2|base",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1485,43 +1730,43 @@
   },
   {
    "key": "calc|TX-gas-hcg-1.2|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-hcg-1.2|line|tx_gas",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-hcg-1.2|savings",
-   "replication": 1391.2469999999998,
-   "page": 1391.2469999999998,
+   "replication": 1409.859,
+   "page": 1409.859,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-hcg-1.2|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-hcg-1.2|with",
-   "replication": 927.498,
-   "page": 927.498,
+   "replication": 939.906,
+   "page": 939.906,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-hcg-2.5|base",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1541,29 +1786,29 @@
   },
   {
    "key": "calc|TX-gas-hcg-2.5|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-hcg-2.5|line|tx_gas",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-hcg-2.5|savings",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-hcg-2.5|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1576,8 +1821,8 @@
   },
   {
    "key": "calc|TX-gas-lp-2025-05|base",
-   "replication": 463.74899999999997,
-   "page": 463.74899999999997,
+   "replication": 469.953,
+   "page": 469.953,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1597,29 +1842,29 @@
   },
   {
    "key": "calc|TX-gas-lp-2025-05|gross",
-   "replication": 6183.32,
-   "page": 6183.32,
+   "replication": 6266.04,
+   "page": 6266.04,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-lp-2025-05|line|tx_gas",
-   "replication": 463.74899999999997,
-   "page": 463.74899999999997,
+   "replication": 469.953,
+   "page": 469.953,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-lp-2025-05|savings",
-   "replication": 463.74899999999997,
-   "page": 463.74899999999997,
+   "replication": 469.953,
+   "page": 469.953,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-lp-2025-05|taxable",
-   "replication": 6183.32,
-   "page": 6183.32,
+   "replication": 6266.04,
+   "page": 6266.04,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1632,8 +1877,8 @@
   },
   {
    "key": "calc|TX-gas-tx_flared|base",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1653,29 +1898,29 @@
   },
   {
    "key": "calc|TX-gas-tx_flared|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_flared|line|tx_gas",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_flared|savings",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_flared|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1688,8 +1933,8 @@
   },
   {
    "key": "calc|TX-gas-tx_gas_inactive|base",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1709,29 +1954,29 @@
   },
   {
    "key": "calc|TX-gas-tx_gas_inactive|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_gas_inactive|line|tx_gas",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_gas_inactive|savings",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_gas_inactive|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1744,8 +1989,8 @@
   },
   {
    "key": "calc|TX-gas-tx_hcg|base",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1765,43 +2010,43 @@
   },
   {
    "key": "calc|TX-gas-tx_hcg|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_hcg|line|tx_gas",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_hcg|savings",
-   "replication": 1159.3725,
-   "page": 1159.3725,
+   "replication": 1174.8825,
+   "page": 1174.8825,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_hcg|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_hcg|with",
-   "replication": 1159.3725,
-   "page": 1159.3725,
+   "replication": 1174.8825,
+   "page": 1174.8825,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_lp_gas|base",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1821,29 +2066,29 @@
   },
   {
    "key": "calc|TX-gas-tx_lp_gas|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_lp_gas|line|tx_gas",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_lp_gas|savings",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_lp_gas|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1856,8 +2101,8 @@
   },
   {
    "key": "calc|TX-gas-tx_restim|base",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1877,29 +2122,29 @@
   },
   {
    "key": "calc|TX-gas-tx_restim|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_restim|line|tx_gas",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_restim|savings",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_restim|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1912,8 +2157,8 @@
   },
   {
    "key": "calc|TX-gas-tx_would_flare|base",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1933,29 +2178,29 @@
   },
   {
    "key": "calc|TX-gas-tx_would_flare|gross",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_would_flare|line|tx_gas",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_would_flare|savings",
-   "replication": 2318.745,
-   "page": 2318.745,
+   "replication": 2349.765,
+   "page": 2349.765,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-gas-tx_would_flare|taxable",
-   "replication": 30916.600000000002,
-   "page": 30916.600000000002,
+   "replication": 31330.2,
+   "page": 31330.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1968,8 +2213,8 @@
   },
   {
    "key": "calc|TX-oil-eor-co2-20|base",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -1989,36 +2234,36 @@
   },
   {
    "key": "calc|TX-oil-eor-co2-20|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-eor-co2-20|line|tx_oil",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-eor-co2-20|savings",
-   "replication": 2817.1320000000005,
-   "page": 2817.1320000000005,
+   "replication": 2466.888,
+   "page": 2466.888,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-eor-co2-20|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-eor-co2-20|with",
-   "replication": 1878.088,
-   "page": 1878.088,
+   "replication": 1644.5919999999999,
+   "page": 1644.5919999999999,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2136,8 +2381,8 @@
   },
   {
    "key": "calc|TX-oil-tx_eor_co2|base",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2157,43 +2402,43 @@
   },
   {
    "key": "calc|TX-oil-tx_eor_co2|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-tx_eor_co2|line|tx_oil",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-tx_eor_co2|savings",
-   "replication": 3521.415,
-   "page": 3521.415,
+   "replication": 3083.6099999999997,
+   "page": 3083.6099999999997,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-tx_eor_co2|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-tx_eor_co2|with",
-   "replication": 1173.805,
-   "page": 1173.805,
+   "replication": 1027.87,
+   "page": 1027.87,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-tx_eor|base",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2213,43 +2458,43 @@
   },
   {
    "key": "calc|TX-oil-tx_eor|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-tx_eor|line|tx_oil",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-tx_eor|savings",
-   "replication": 2347.61,
-   "page": 2347.61,
+   "replication": 2055.74,
+   "page": 2055.74,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-tx_eor|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-tx_eor|with",
-   "replication": 2347.61,
-   "page": 2347.61,
+   "replication": 2055.74,
+   "page": 2055.74,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-tx_lp_oil|base",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2269,15 +2514,15 @@
   },
   {
    "key": "calc|TX-oil-tx_lp_oil|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-tx_lp_oil|line|tx_oil",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2290,22 +2535,22 @@
   },
   {
    "key": "calc|TX-oil-tx_lp_oil|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-tx_lp_oil|with",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-tx_oil_inactive|base",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2325,29 +2570,29 @@
   },
   {
    "key": "calc|TX-oil-tx_oil_inactive|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-tx_oil_inactive|line|tx_oil",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-tx_oil_inactive|savings",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|TX-oil-tx_oil_inactive|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2359,9 +2604,65 @@
    "state": "inside"
   },
   {
+   "key": "calc|TX-oil-tx_oil_restim|base",
+   "replication": 4111.48,
+   "page": 4111.48,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|TX-oil-tx_oil_restim|effect|tx_oil_restim",
+   "replication": 0,
+   "page": 0,
+   "tolerance": 5e-05,
+   "state": "inside"
+  },
+  {
+   "key": "calc|TX-oil-tx_oil_restim|fee|tx_oil_fee",
+   "replication": 6.25,
+   "page": 6.25,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|TX-oil-tx_oil_restim|gross",
+   "replication": 89380.0,
+   "page": 89380,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|TX-oil-tx_oil_restim|line|tx_oil",
+   "replication": 4111.48,
+   "page": 4111.48,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|TX-oil-tx_oil_restim|savings",
+   "replication": 4111.48,
+   "page": 4111.48,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|TX-oil-tx_oil_restim|taxable",
+   "replication": 89380.0,
+   "page": 89380,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
+   "key": "calc|TX-oil-tx_oil_restim|with",
+   "replication": 0.0,
+   "page": 0,
+   "tolerance": 0.005,
+   "state": "inside"
+  },
+  {
    "key": "calc|default|base",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2374,15 +2675,15 @@
   },
   {
    "key": "calc|default|gross",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|default|line|tx_oil",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2395,36 +2696,36 @@
   },
   {
    "key": "calc|default|taxable",
-   "replication": 102070.0,
-   "page": 102070,
+   "replication": 89380.0,
+   "page": 89380,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "calc|default|with",
-   "replication": 4695.22,
-   "page": 4695.22,
+   "replication": 4111.48,
+   "page": 4111.48,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "lease|prices|gas_months",
-   "replication": 47,
-   "page": 47,
+   "replication": 48,
+   "page": 48,
    "tolerance": 0.0,
    "state": "inside"
   },
   {
    "key": "lease|prices|oil_months",
-   "replication": 47,
-   "page": 47,
+   "replication": 48,
+   "page": 48,
    "tolerance": 0.0,
    "state": "inside"
   },
   {
    "key": "lease|sample|base",
-   "replication": 115809.5488706365,
-   "page": 115809.5488706365,
+   "replication": 115418.67587063649,
+   "page": 115418.6758706365,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2500,8 +2801,8 @@
   },
   {
    "key": "lease|sample|fees",
-   "replication": 73.7956,
-   "page": 73.7956,
+   "replication": 405.23560000000003,
+   "page": 405.23560000000003,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2528,8 +2829,8 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-1|2026-07|gas|fees",
-   "replication": 0,
-   "page": 0,
+   "replication": 2.4,
+   "page": 2.4,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2563,8 +2864,8 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-1|2026-07|oil|fees",
-   "replication": 0,
-   "page": 0,
+   "replication": 9.6,
+   "page": 9.6,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2598,8 +2899,8 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-1|2026-08|gas|fees",
-   "replication": 0,
-   "page": 0,
+   "replication": 2.32,
+   "page": 2.32,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2633,8 +2934,8 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-1|2026-08|oil|fees",
-   "replication": 0,
-   "page": 0,
+   "replication": 9.200000000000001,
+   "page": 9.200000000000001,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2654,22 +2955,22 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-2|2026-07|condensate|base",
-   "replication": 399.95,
-   "page": 399.95,
+   "replication": 204.074,
+   "page": 204.074,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-2|2026-07|condensate|best",
-   "replication": 399.95,
-   "page": 399.95,
+   "replication": 204.074,
+   "page": 204.074,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-2|2026-07|condensate|fees",
-   "replication": 0,
-   "page": 0,
+   "replication": 1.6,
+   "page": 1.6,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2682,8 +2983,8 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-2|2026-07|condensate|with",
-   "replication": 399.95,
-   "page": 399.95,
+   "replication": 204.074,
+   "page": 204.074,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2703,8 +3004,8 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-2|2026-07|gas|fees",
-   "replication": 0,
-   "page": 0,
+   "replication": 24.0,
+   "page": 24,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2724,22 +3025,22 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-2|2026-08|condensate|base",
-   "replication": 398.52500000000003,
-   "page": 398.52500000000003,
+   "replication": 203.52800000000002,
+   "page": 203.52800000000002,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-2|2026-08|condensate|best",
-   "replication": 398.52500000000003,
-   "page": 398.52500000000003,
+   "replication": 203.52800000000002,
+   "page": 203.52800000000002,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-2|2026-08|condensate|fees",
-   "replication": 0,
-   "page": 0,
+   "replication": 1.52,
+   "page": 1.52,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2752,8 +3053,8 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-2|2026-08|condensate|with",
-   "replication": 398.52500000000003,
-   "page": 398.52500000000003,
+   "replication": 203.52800000000002,
+   "page": 203.52800000000002,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2773,8 +3074,8 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-2|2026-08|gas|fees",
-   "replication": 0,
-   "page": 0,
+   "replication": 23.2,
+   "page": 23.2,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2808,8 +3109,8 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-3|2026-07|gas|fees",
-   "replication": 0,
-   "page": 0,
+   "replication": 8.0,
+   "page": 8,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2843,8 +3144,8 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-3|2026-07|oil|fees",
-   "replication": 0,
-   "page": 0,
+   "replication": 124.0,
+   "page": 124,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2878,8 +3179,8 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-3|2026-08|gas|fees",
-   "replication": 0,
-   "page": 0,
+   "replication": 7.6000000000000005,
+   "page": 7.6000000000000005,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2913,8 +3214,8 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-3|2026-08|oil|fees",
-   "replication": 0,
-   "page": 0,
+   "replication": 118.0,
+   "page": 118,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -3634,8 +3935,8 @@
   },
   {
    "key": "lease|sample|may|FICTIONAL-LA-2|la_cond_deep|savings",
-   "replication": 798.475,
-   "page": 798.475,
+   "replication": 407.60200000000003,
+   "page": 407.60200000000003,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -3732,8 +4033,8 @@
   },
   {
    "key": "lease|sample|potential",
-   "replication": 19393.356675,
-   "page": 19393.356675,
+   "replication": 19002.483675,
+   "page": 19002.483675,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -3774,8 +4075,8 @@
   },
   {
    "key": "lease|sample|well|FICTIONAL-LA-2|base",
-   "replication": 2584.9950000000003,
-   "page": 2584.9950000000003,
+   "replication": 2194.1220000000003,
+   "page": 2194.1220000000003,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -3788,8 +4089,8 @@
   },
   {
    "key": "lease|sample|well|FICTIONAL-LA-2|potential",
-   "replication": 2584.9950000000003,
-   "page": 2584.9950000000003,
+   "replication": 2194.1220000000003,
+   "page": 2194.1220000000003,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -3942,50 +4243,50 @@
   },
   {
    "key": "lease|sample|with",
-   "replication": 115809.5488706365,
-   "page": 115809.5488706365,
+   "replication": 115418.67587063649,
+   "page": 115418.6758706365,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "price|gas|days",
-   "replication": 22,
-   "page": 22,
+   "replication": 20,
+   "page": 20,
    "tolerance": 0.0,
    "state": "inside"
   },
   {
    "key": "price|gas|value",
-   "replication": 2.99,
-   "page": 2.99,
+   "replication": 3.03,
+   "page": 3.03,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "price|oil|days",
-   "replication": 22,
-   "page": 22,
+   "replication": 20,
+   "page": 20,
    "tolerance": 0.0,
    "state": "inside"
   },
   {
    "key": "price|oil|value",
-   "replication": 102.07,
-   "page": 102.07,
+   "replication": 89.38,
+   "page": 89.38,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "real|A|base",
-   "replication": 20665225.0563575,
-   "page": 20665225.0563575,
+   "replication": 18857381.8577285,
+   "page": 18857381.8577285,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "real|A|fees",
-   "replication": 41708.38310499999,
-   "page": 41708.38310499999,
+   "replication": 37126.68437499998,
+   "page": 37126.68437499998,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -4019,29 +4320,29 @@
   },
   {
    "key": "real|A|with",
-   "replication": 20665225.0563575,
-   "page": 20665225.0563575,
+   "replication": 18857381.8577285,
+   "page": 18857381.8577285,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "real|B|base",
-   "replication": 1293520.4566855,
-   "page": 1293520.4566855,
+   "replication": 927070.5744619998,
+   "page": 927070.5744619998,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "real|B|fees",
-   "replication": 1383.8902659999999,
-   "page": 1383.8902659999999,
+   "replication": 1053.0542639999999,
+   "page": 1053.0542639999999,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "real|B|lines",
-   "replication": 48,
-   "page": 48,
+   "replication": 47,
+   "page": 47,
    "tolerance": 0.0,
    "state": "inside"
   },
@@ -4068,29 +4369,29 @@
   },
   {
    "key": "real|B|with",
-   "replication": 1293520.4566855,
-   "page": 1293520.4566855,
+   "replication": 927070.5744619998,
+   "page": 927070.5744619998,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "real|C|base",
-   "replication": 5055.209344000001,
-   "page": 5055.209344000001,
+   "replication": 1913.9661599999997,
+   "page": 1913.9661599999997,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "real|C|fees",
-   "replication": 12.075158999999998,
-   "page": 12.075158999999998,
+   "replication": 3.6124999999999994,
+   "page": 3.6124999999999994,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "real|C|lines",
-   "replication": 48,
-   "page": 48,
+   "replication": 24,
+   "page": 24,
    "tolerance": 0.0,
    "state": "inside"
   },
@@ -4131,71 +4432,22 @@
   },
   {
    "key": "real|C|with",
-   "replication": 5055.209344000001,
-   "page": 5055.209344000001,
-   "tolerance": 0.005,
-   "state": "inside"
-  },
-  {
-   "key": "real|D|base",
-   "replication": 837913.2299965001,
-   "page": 837913.2299965001,
-   "tolerance": 0.005,
-   "state": "inside"
-  },
-  {
-   "key": "real|D|fees",
-   "replication": 940.3972969999999,
-   "page": 940.3972969999999,
-   "tolerance": 0.005,
-   "state": "inside"
-  },
-  {
-   "key": "real|D|lines",
-   "replication": 48,
-   "page": 48,
-   "tolerance": 0.0,
-   "state": "inside"
-  },
-  {
-   "key": "real|D|months",
-   "replication": 24,
-   "page": 24,
-   "tolerance": 0.0,
-   "state": "inside"
-  },
-  {
-   "key": "real|D|potential",
-   "replication": 0.0,
-   "page": 0,
-   "tolerance": 0.005,
-   "state": "inside"
-  },
-  {
-   "key": "real|D|rows_to_check",
-   "replication": 0,
-   "page": 0,
-   "tolerance": 0.0,
-   "state": "inside"
-  },
-  {
-   "key": "real|D|with",
-   "replication": 837913.2299965001,
-   "page": 837913.2299965001,
+   "replication": 1913.9661599999997,
+   "page": 1913.9661599999997,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "real|leases",
-   "replication": 4828,
-   "page": 4828,
+   "replication": 4925,
+   "page": 4925,
    "tolerance": 0.0,
    "state": "inside"
   },
   {
    "key": "real|operators",
-   "replication": 64,
-   "page": 64,
+   "replication": 62,
+   "page": 62,
    "tolerance": 0.0,
    "state": "inside"
   },
@@ -4208,8 +4460,8 @@
   },
   {
    "key": "rules|LA|fees",
-   "replication": 0,
-   "page": 0,
+   "replication": 3,
+   "page": 3,
    "tolerance": 0.0,
    "state": "inside"
   },
@@ -4257,8 +4509,8 @@
   },
   {
    "key": "rules|TX|options",
-   "replication": 10,
-   "page": 10,
+   "replication": 12,
+   "page": 12,
    "tolerance": 0.0,
    "state": "inside"
   },
@@ -4271,22 +4523,22 @@
   },
   {
    "key": "rules|tx_lp_gas|periods",
-   "replication": 20,
-   "page": 20,
+   "replication": 23,
+   "page": 23,
    "tolerance": 0.0,
    "state": "inside"
   },
   {
    "key": "rules|tx_lp_oil|latest_certified",
-   "replication": 53.55,
-   "page": 53.55,
+   "replication": 53.83,
+   "page": 53.83,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "rules|tx_lp_oil|periods",
-   "replication": 20,
-   "page": 20,
+   "replication": 23,
+   "page": 23,
    "tolerance": 0.0,
    "state": "inside"
   }
@@ -4421,24 +4673,28 @@
    "page": "5de5c2c764d4dfbe50326c7bfecbe0014e25201a83e47cf3ebd007beff882dd8"
   },
   "price|gas|month": {
-   "replication": "2026-10",
-   "page": "2026-10"
+   "replication": "2026-11",
+   "page": "2026-11"
   },
   "price|oil|month": {
-   "replication": "2026-10",
-   "page": "2026-10"
+   "replication": "2026-11",
+   "page": "2026-11"
+  },
+  "real|D": {
+   "replication": "no lease meets the rule",
+   "page": "no lease meets the rule"
   },
   "rules|tx_lp_gas|latest_period": {
-   "replication": "2026-08",
-   "page": "2026-08"
+   "replication": "2026-11",
+   "page": "2026-11"
   },
   "rules|tx_lp_oil|latest_period": {
-   "replication": "2026-08",
-   "page": "2026-08"
+   "replication": "2026-11",
+   "page": "2026-11"
   },
   "rules|version": {
-   "replication": "2026-09-30.2",
-   "page": "2026-09-30.2"
+   "replication": "2026-12-29.1",
+   "page": "2026-12-29.1"
   }
  }
 }
