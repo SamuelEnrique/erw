@@ -95,7 +95,9 @@ export async function build(): Promise<Built> {
     line: [wo, " / ", wt, " = ", wr],
     steps: [["Under neighbors, MIDW: net_imports_mwh (Tennessee's report) ", wo, "; their_report_mwh (the Midwest's, turned to Tennessee's side) ", wt, "."],
       ["Divide: ", wo, " / ", wt, " = ", wr, "."], ["The file's gap_mwh, Tennessee's report less the Midwest's over the hours both reported: ", wg, "."]],
-    why: "The two sides measure the same wires at different meters and with different rules, so a flow has two figures; which one a number is should be said when it is quoted.",
+    // chain 1010 (TEA-10): the two sides do not read different meters. Neighbouring operators agree on one meter for each
+    // tie, so two reports of a flow differ by what was filed, not by what was measured
+    why: "Neighbours use a common meter, so a gap is a filing not yet checked or a transfer one side does not count. A flow still has two figures in the file; which one a number is should be said when it is quoted.",
   };
 
   // ---------------------------------------------------------------- t3: the Mid-Atlantic, the difference against the gap
@@ -131,7 +133,7 @@ export async function build(): Promise<Built> {
     steps: [[`In site/data/regions/trade_matrix.json, region_pairs, the row with a MIDA, b TEN, year ${py}. A report above zero is power from a (the Mid-Atlantic) to b (Tennessee).`],
       ["a_report_mwh, the Mid-Atlantic's: ", pa, ". b_report_mwh, Tennessee's: ", pb, "."], ["Subtract: ", pa, " - ", pb, " = ", pd, "; the file's gap_mwh: ", pg, "."],
       ["The page turns each pair to the direction of the mean and marks a report below zero as counting the flow the other way."]],
-    why: "When two operators disagree even on which way power ran, a number quoted for that flow says more about whose meter it came from than about the flow; the mean of the two hides the disagreement.",
+    why: "When two operators disagree even on which way power ran, a number quoted for that flow says more about whose filing it came from than about the flow. Neighbours use a common meter, so a gap is a filing not yet checked or a transfer one side does not count. The mean of the two hides the disagreement.",
   };
 
   // ---------------------------------------------------------------- t5: a flow that grew, by either side's report
@@ -152,7 +154,7 @@ export async function build(): Promise<Built> {
     steps: [[`In region_pairs, the rows with a MIDW, b TEN, for ${y0} and ${y1}, the first and the latest years both sides reported in all twelve months.`],
       ["Tennessee's report (b_report_mwh): ", ta0, ` in ${y0}, `, ta1, ` in ${y1}; `, ta1, " / ", ta0, " = ", rT, "."],
       ["The Midwest's report (a_report_mwh): ", wa0, ` in ${y0}, `, wa1, ` in ${y1}; `, wa1, " / ", wa0, " = ", rW, "."]],
-    why: "Two reports that disagree on a level can still agree on a change; comparing a region's report with itself across years removes the difference between the two meters.",
+    why: "Two reports that disagree on a level can still agree on a change; comparing a region's report with itself across years sets the difference between the two filings aside. Neighbours use a common meter, so a gap is a filing not yet checked or a transfer one side does not count.",
   };
 
   // ---------------------------------------------------------------- t6: a border with one report
