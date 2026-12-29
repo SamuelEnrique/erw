@@ -40,7 +40,8 @@ class TheTourCount(unittest.TestCase):
         self.assertIn("its regions, a storm across it, demand, trade, the resource map, where energy goes, the energy of AI, every state and grid conditions.", line)
         # session 30035 (row C990-28): the page's introduction is made of the stops' own titles, so it names each and no other;
         # the two stops that wait (the ERW forecast, energy equities) are promised in neither place
-        self.assertIn("listWords(STOPS.slice(RULED_STOPS.length)", lead)
+        # chain 1010, TEA-23: the titles are those of the stops shown after the ruled seven (a stop whose page is shut is not named)
+        self.assertIn("listWords(later.map((s) => small(s.title)))", lead)
         for words in (line, lead):
             self.assertNotIn("energy equities\"", words)
         self.assertNotIn("forecast", line)

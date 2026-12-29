@@ -42,7 +42,8 @@ class TheTour(unittest.TestCase):
     def test_the_introduction_names_the_stops_there_are(self):
         s = src("site", "app", "tour", "page.tsx")
         self.assertNotIn("energy equities\"", s)
-        self.assertIn("listWords(STOPS.slice(RULED_STOPS.length)", s)
+        # chain 1010, TEA-23: the titles are those of the stops shown after the ruled seven (a stop whose page is shut is not named)
+        self.assertIn("listWords(later.map((s) => small(s.title)))", s)
 
 
 class ThePolicyMonitor(unittest.TestCase):

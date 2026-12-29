@@ -4,6 +4,7 @@ import { Brand } from "@/components/Brand";
 import { SiteLink as Link } from "@/components/SiteLink";  // session 67: every link passes the release gate
 import { STOPS, stopPath } from "@/lib/tour";
 import { TourBar } from "../TourBar";
+import { shownStops } from "../stops";   // chain 1010, TEA-23: a stop whose page is shut is on no page of the tour
 
 // Session 292 (Samuel's ruling 11a of 14 October 2026): one stop of the guided tour. The progress bar, the stop's page
 // in a sentence, what to look at there, and the one action: open it. Back and Next on every stop. No numbers here: the
@@ -11,17 +12,19 @@ import { TourBar } from "../TourBar";
 export function generateStaticParams() {
   return STOPS.map((_, i) => ({ stop: String(i + 1) }));
 }
-const at = (raw: string) => (/^[1-9]\d*$/.test(raw) && Number(raw) <= STOPS.length ? Number(raw) : null);
+// a stop's number is its place among the stops shown: a number past them (a build still makes every address) answers not found
+const at = (raw: string) => (/^[1-9]\d*$/.test(raw) && Number(raw) <= shownStops().length ? Number(raw) : null);
 
 export async function generateMetadata({ params }: { params: Promise<{ stop: string }> }): Promise<Metadata> {
   const n = at((await params).stop);
-  return { title: n ? `The tour, stop ${n}: ${STOPS[n - 1].title}` : "The tour" };
+  return { title: n ? `The tour, stop ${n}: ${shownStops()[n - 1].title}` : "The tour" };
 }
 
 export default async function TourStop({ params }: { params: Promise<{ stop: string }> }) {
   const n = at((await params).stop);
   if (!n) notFound();
-  const s = STOPS[n - 1];
+  const stops = shownStops();
+  const s = stops[n - 1];
   return (
     <Brand>
     <div>
@@ -39,7 +42,7 @@ export default async function TourStop({ params }: { params: Promise<{ stop: str
       <div className="mb-8">
         <Link href={s.href} className="inline-block border border-accent bg-accent px-4 py-2 no-underline" data-tour-open><span className="text-white">Open {s.title.replace(/^The /, "the ")}</span></Link>
       </div>
-      <p className="text-sm text-muted">{n < STOPS.length ? <>Next: <Link href={stopPath(n + 1)}>{STOPS[n].title}</Link>.</> : <>The last stop. After the tour: the <Link href="/">home page</Link> shows the five groups of tools, and <Link href="/data">data and methods</Link> says how every number is built.</>}</p>
+      <p className="text-sm text-muted">{n < stops.length ? <>Next: <Link href={stopPath(n + 1)}>{stops[n].title}</Link>.</> : <>The last stop. After the tour: the <Link href="/">home page</Link> shows the five groups of tools, and <Link href="/data">data and methods</Link> says how every number is built.</>}</p>
     </div>
     </Brand>
   );
