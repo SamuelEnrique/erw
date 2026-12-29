@@ -6,6 +6,7 @@ import { SiteLink } from "@/components/SiteLink";
 import { ChartFrame, Fold, HeadlineNumber, HeadlineRow, InputPanel, SourceLine, ToolHeader, ToolPage, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import fileJson from "@/data/queues.json";
 import connectJson from "@/data/siting/connect.json";
+import waitJson from "@/data/queues_wait.json";
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { toRight } from "@/lib/timeaxis";
 import { QUEUES_DECISIONS } from "@/lib/decisions";
@@ -40,7 +41,22 @@ const OWN_SUMMARY = { edition: "2026", url: "https://eta-publications.lbl.gov/si
   // that entered earlier, and in 2025), and its storage (in hybrids, where it estimates the part the queue gives no MW,
   // and standing alone). The data file says the estimates are left out of the request rows this page sums.
   active_gw: { earlier: 1556.914, entered: 504.414, sheet: "07. Active Capacity by Year" },
-  storage_gw: { hybrid: 357.856, standalone: 391.451, sheet: "14. Hybrid Capacity" } };
+  storage_gw: { hybrid: 357.856, standalone: 391.451, sheet: "14. Hybrid Capacity" },
+  // Chain 1010, SIT-08: Berkeley Lab's own months from request to operation for the requests in service in 2025, every
+  // region and type together (the row "2025" of its sheet: n, median).
+  wait: { year: 2025, n: 294, median_months: 60.825, sheet: "37. IR to COD - all" } };
+/** Chain 1010, SIT-08 (Part 2): why the page's wait for the newest operation year is above Berkeley Lab's own. Its median
+ *  is typed with its link; how many requests with an operation date the file does not mark operational is counted from
+ *  the file's rows (data/queues_wait.json, warehouse/derived/queue_wait_statuses.py), to the nearest ten. */
+function OwnWait({ year }: { year: number }) {
+  const own = OWN_SUMMARY.wait, f = waitJson as { year: number; vintage: string; with_operation_date: number; not_operational: number; by_status: Record<string, number>; operational: { median_months: number }; every_status: { dated_in_order: number; median_months: number } };
+  if (year !== own.year || f.year !== own.year || !file.vintage.startsWith(OWN_SUMMARY.edition) || f.vintage !== file.vintage) return null;
+  return (
+    <span data-own-wait={own.median_months} data-not-operational={f.not_operational}>Berkeley Lab&apos;s own median for {own.year} is{" "}
+      <a href={OWN_SUMMARY.url} className="underline" rel="noopener" title={`Berkeley Lab's Queued Up data file, ${OWN_SUMMARY.edition} edition, in the copy kept on ${OWN_SUMMARY.kept}: its sheet "${own.sheet}" gives ${own.median_months.toFixed(1)} months over ${own.n} requests in service in ${own.year}. Counted here the same way from the file's rows: ${f.every_status.median_months.toFixed(1)} months over ${f.every_status.dated_in_order} requests; over the ones the file marks operational, the figure above, ${f.operational.median_months.toFixed(1)} months.`}>{Math.round(own.median_months)} months</a>.
+      It counts every request with an operation date, about {whole(Math.round(f.not_operational / 10) * 10)} of which the file marks withdrawn, active or suspended.</span>
+  );
+}
 /** Chain 1010, SIT-06: why the page's total for the United States is below Berkeley Lab's own. The publisher's total is
  *  typed with its link; the difference is computed here from it and the page's own active capacity. */
 function OwnTotal() {
@@ -271,7 +287,7 @@ export default async function Queues({ searchParams }: { searchParams: Promise<R
                   note={<>{nw ? <>Over every year held: <N k="head|median">{two(w.median_years_to_operation!)}</N> years, median. </> : null}Over <N k="head|dated">{whole(w.years_to_operation_n)}</N> of the <N k="head|operating_requests">{whole(w.operating_requests)}</N> requests that reached operation: the ones with both dates.
                     {/* session 7630 (entry 92, decided by chain 795 on 29 November 2026): the requests that reached operation in the last three
                         operation years, as the All grids tab counts them (data/siting/connect.json) */}
-                    {(() => { const r = recentWait(grid.slug, tech.slug); return r ? <span data-recent-wait={grid.slug}> Of those that reached operation in {CONNECT.from} to {CONNECT.to}: <strong>{(r.median / 12).toFixed(2)}</strong> years, median, over {whole(r.n)} requests, the figure the All grids tab draws ({r.median.toFixed(1)} months).</span> : null; })()}</>} />
+                    {(() => { const r = recentWait(grid.slug, tech.slug); return r ? <span data-recent-wait={grid.slug}> Of those that reached operation in {CONNECT.from} to {CONNECT.to}: <strong>{(r.median / 12).toFixed(2)}</strong> years, median, over {whole(r.n)} requests, the figure the All grids tab draws ({r.median.toFixed(1)} months).</span> : null; })()}{grid.slug === "us" && tech.slug === "all" && nw ? <> <OwnWait year={nw.year} /></> : null}</>} />
               </HeadlineRow>
 
               <ToolSection title="Active capacity, by the year it entered">
