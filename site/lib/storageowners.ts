@@ -55,6 +55,24 @@ export function view(s: Snapshot, grid: Grid) {
   return { grid: g, operating, planned, month: s.month };
 }
 
+/** Chain 1010 (AST-05): what the list is, in the owner's words, drawn above the figures on every grid. */
+export const NAMES_WORDS = "These are the names that file with EIA, often one project company a plant.";
+/** A company's own count of its batteries, from its annual report (data/storage_owner_reports.json): a publisher's
+ *  figure, typed there from the document with the document's address, null until the document has been read. */
+export type OwnerReport = { name: string; match: string; mw: number | null; as_of: string; source: string; url: string | null };
+/** The sentence that sets a company's own report beside the list, in three parts (the middle one is the link to the
+ *  report), or null: when the file holds no figure or no address yet, when a name of the snapshot contains the
+ *  company's (it is then on a list), or when its figure is not above the largest name of the United States (it is then
+ *  not "the largest owner"). The figure is the file's; nothing here is typed. */
+export function reportWords(s: Snapshot, r: OwnerReport | null | undefined): { before: string; link: string; after: string; url: string } | null {
+  if (!r || !r.mw || !r.url || !r.match) return null;
+  const owners = Object.values(s.owners);
+  if (owners.some((o) => o.name.toLowerCase().includes(r.match.toLowerCase()))) return null;
+  const largest = Math.max(0, ...owners.map((o) => o.grids.us?.operating_mw ?? 0));
+  if (!(r.mw > largest)) return null;
+  return { before: `${r.name}, the largest owner by `, link: "its own annual report", after: ` (${shown(r.mw)} MW at ${r.as_of}), is not on this list, because most of its batteries are filed under other names.`, url: r.url };
+}
+
 /** A number as the page prints it. */
 export function shown(v: number | undefined, digits = 0): string {
   return v === undefined ? "not held" : v.toLocaleString("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits });

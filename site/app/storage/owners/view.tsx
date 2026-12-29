@@ -3,7 +3,8 @@ import Link from "next/link";
 import { SiteLink } from "@/components/SiteLink";
 import { ChartFrame, Fold, HeadlineNumber, HeadlineRow, InputPanel, SourceLine, ToolHeader, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import data from "@/data/storage_owners.json";
-import { GRIDS, SHOWN, TABLE, choices, monthName, rowKey, shown, view, type OwnerRow, type Snapshot } from "@/lib/storageowners";
+import reports from "@/data/storage_owner_reports.json";
+import { GRIDS, NAMES_WORDS, SHOWN, TABLE, choices, monthName, reportWords, rowKey, shown, view, type OwnerReport, type OwnerRow, type Snapshot } from "@/lib/storageowners";
 
 // Session 87: "Who owns the batteries". Operating and planned battery storage by the company that reports each plant
 // to EIA, by grid: MW, MWh, average duration, and the largest. Every number is a row of storage_owners_monthly
@@ -47,9 +48,13 @@ function Bars({ rows }: { rows: OwnerRow[] }) {
   );
 }
 
-export async function OwnersView({ sp }: { sp: Record<string, string | undefined> }) {
+// Chain 1010 (AST-05): what the list is, above the figures; and a company's own annual report beside it once the
+// report's figure and address are in data/storage_owner_reports.json (lib/storageowners.ts, reportWords). `report` is
+// the file's unless a test hands in another.
+export async function OwnersView({ sp, report = reports.nextera as OwnerReport }: { sp: Record<string, string | undefined>; report?: OwnerReport | null }) {
   const { grid } = choices(sp);
   const snap = data as unknown as Snapshot;
+  const own = reportWords(snap, report);
   const v = view(snap, grid);
   const g = v.grid;
   const m = v.month;
@@ -89,13 +94,16 @@ export async function OwnersView({ sp }: { sp: Record<string, string | undefined
                 has <V entity={first.entity} grid={grid.slug} metric="operating_mw" month={m} value={first.operating_mw} /> MW; the ten largest
                 hold <V entity={g.entity} grid={grid.slug} metric="top10_share_pct" month={m} value={g.top10_share_pct} digits={1} /> percent.
               </p>
+              <p className="mb-6 max-w-3xl text-sm" data-owner-names="1">
+                {NAMES_WORDS}{own ? <> {own.before}<a href={own.url}>{own.link}</a>{own.after}</> : null}
+              </p>
 
               <HeadlineRow>
                 <HeadlineNumber label="Operating" value={<><V entity={g.entity} grid={grid.slug} metric="operating_mw" month={m} value={g.operating_mw} /><span className="ml-1 font-sans text-sm text-muted">MW</span></>}
                   note={<><V entity={g.entity} grid={grid.slug} metric="operating_mwh" month={m} value={g.operating_mwh} /> MWh, an average
                     of <V entity={g.entity} grid={grid.slug} metric="operating_hours" month={m} value={g.operating_hours} digits={1} /> hours,
                     in <V entity={g.entity} grid={grid.slug} metric="operating_units" month={m} value={g.operating_units} /> units.</>} />
-                <HeadlineNumber label="Held by the five largest" value={<><V entity={g.entity} grid={grid.slug} metric="top5_share_pct" month={m} value={g.top5_share_pct} digits={1} /><span className="ml-1 font-sans text-sm text-muted">percent</span></>}
+                <HeadlineNumber label="Filed by the five largest names" value={<><V entity={g.entity} grid={grid.slug} metric="top5_share_pct" month={m} value={g.top5_share_pct} digits={1} /><span className="ml-1 font-sans text-sm text-muted">percent</span></>}
                   note={<>Of operating MW. The ten largest: <V entity={g.entity} grid={grid.slug} metric="top10_share_pct" month={m} value={g.top10_share_pct} digits={1} /> percent,
                     among <V entity={g.entity} grid={grid.slug} metric="owners_operating" month={m} value={g.owners_operating} /> companies.</>} />
                 <HeadlineNumber label="Planned" value={<><V entity={g.entity} grid={grid.slug} metric="planned_mw" month={m} value={g.planned_mw} /><span className="ml-1 font-sans text-sm text-muted">MW</span></>}

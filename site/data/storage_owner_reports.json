@@ -1,0 +1,12 @@
+{
+ "what": "ERW: a company's own count of the batteries it owns, from its annual report, set beside the names that file with EIA on the owners tab of /storage (chain 1010, item AST-05). A publisher's figure, never worked out by ERW: mw and url are typed here from the document itself, with the document named in source, and are null until someone has read it. While either is null the page draws no sentence about the company. The page also draws none when a name on the list contains match, or when mw is not above the list's largest name: the sentence says the company is the largest owner and is not on the list.",
+ "nextera": {
+  "name": "NextEra",
+  "match": "nextera",
+  "mw": null,
+  "as_of": "the end of 2025",
+  "source": "NextEra Energy, annual report on Form 10-K for 2025: not read yet",
+  "url": null,
+  "state": "29 December 2026, chain 1010: the report was not read. NextEra's investor site refused the reader's request for its robots file, so no request for the report was made. To draw the sentence, read the report's count of battery storage at the end of 2025, then type mw, url and source here."
+ }
+}
