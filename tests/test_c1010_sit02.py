@@ -92,7 +92,8 @@ class TheRule(unittest.TestCase):
 class TheTable(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.r = run(table_rows(), ["caiso", "spp", "ercot", "nyiso"])["queues"]
+        # the queues the site shows: a queue held under its publisher's license is not read here
+        cls.r = run([r for r in table_rows() if r["entity"].split(":")[0] in ("caiso", "spp", "ercot")], ["caiso", "spp", "ercot"])["queues"]
 
     def test_caiso_ends_at_2016_with_7_95(self):
         self.assertEqual(self.r["caiso"]["last"], {"y": 2016, "text": "7.95"})

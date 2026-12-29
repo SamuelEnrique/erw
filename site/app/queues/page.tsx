@@ -30,6 +30,23 @@ const file = fileJson as unknown as QueueFile;
 // battery part the file gives no MW (session 10213). Both are the 2026 edition's: no other edition draws them
 // (docs/methods/interconnection_queue_summary.md, "The cross-checks").
 const STORAGE_SUMMARY = { gw: 749, edition: "2026", url: "https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics", read: "16 November 2026", unsized: { requests: 1507, gw: 326.2 } };
+// Chain 1010, SIT-05: Berkeley Lab's own count of ERCOT's active requests at the end of 2025, typed from the summary
+// sheet "02. Data Sample by Region" of the same data file (the copy the ERW kept on 22 December 2026). In the file's
+// request rows each half of an ERCOT solar and battery plant is a row of its own with its own MW; the summary joins
+// the halves, so its count is lower than the rows this page counts. The 2026 edition's: no other edition draws it.
+const OWN_SUMMARY = { edition: "2026", url: "https://eta-publications.lbl.gov/sites/default/files/2026-05/lbnl_ix_queue_data_file_thru2025.xlsx", kept: "22 December 2026",
+  ercot_active: { requests: 1527, sheet: "02. Data Sample by Region" } };
+/** Chain 1010, SIT-05: how ERCOT's solar and battery plants stand in the file, wherever the page speaks of a hybrid's parts. */
+function Halves() {
+  const rows = viewOf(file, "ercot", "all")?.whole.total_active_requests;
+  if (!file.vintage.startsWith(OWN_SUMMARY.edition)) return <span data-ercot-halves="">In ERCOT each half of a solar and battery plant is a request of its own with its own MW.</span>;
+  const own = OWN_SUMMARY.ercot_active;
+  return (
+    <span data-ercot-halves={own.requests}>In ERCOT each half of a solar and battery plant is a request of its own with its own MW. Berkeley Lab, which joins the halves, counts{" "}
+      <a href={OWN_SUMMARY.url} className="underline" rel="noopener" title={`Berkeley Lab's own count of ERCOT's active requests at the end of 2025: the sheet "${own.sheet}" of its Queued Up data file, ${OWN_SUMMARY.edition} edition, in the copy kept on ${OWN_SUMMARY.kept}.`}>{whole(own.requests)}</a>.
+      {rows !== undefined ? <> That is its count of ERCOT&apos;s active requests; the file&apos;s rows, which this page counts, are {whole(rows)}.</> : null}</span>
+  );
+}
 const METHOD = "/data/methods/interconnection_queue_summary";
 // Session 7630 (entry 92, decided by chain 795 on 29 November 2026): the All grids tab's own file of waits, the requests that reached operation
 // in its operation years (Berkeley Lab's file by the same rules), each grid's median in months and its count; a second
@@ -243,7 +260,7 @@ export default async function Queues({ searchParams }: { searchParams: Promise<R
 
               <ToolSection title="Active capacity, by the year it entered">
                 <ChartFrame title={`${name}: MW still active`} legend={[{ label: "Active at the end of " + file.last_year, color: COLOR.active }]}
-                  note={<>Each bar is the capacity of the requests that entered the queue that year and are still active. A request&apos;s capacity is what it asked to connect, the sum of the parts the file gives MW for: a hybrid&apos;s second part has its own MW in CAISO and for some of the West&apos;s requests, and in no other grid, where a solar-with-storage request carries one figure. <N k="without_year">{whole(w.requests_without_year)}</N> of this view&apos;s <N k="total_requests">{whole(w.total_requests)}</N> requests have no year entered and are in no bar.</>}>
+                  note={<>Each bar is the capacity of the requests that entered the queue that year and are still active. A request&apos;s capacity is what it asked to connect, the sum of the parts the file gives MW for: a hybrid&apos;s second part has its own MW in CAISO and for some of the West&apos;s requests. <Halves /> In the other grids a solar-with-storage request carries one figure. <N k="without_year">{whole(w.requests_without_year)}</N> of this view&apos;s <N k="total_requests">{whole(w.total_requests)}</N> requests have no year entered and are in no bar.</>}>
                   <ActiveChart view={view} name={name} />
                 </ChartFrame>
               </ToolSection>
@@ -268,7 +285,7 @@ export default async function Queues({ searchParams }: { searchParams: Promise<R
           )}
 
           <ToolSection title={`${grid.name}: storage, solar with storage, and the rest`} id="kinds"
-            note={<>Storage alone and solar with storage are kept apart from solar and from each other: a solar-with-storage request is one request at one point of interconnection, and its capacity is the sum of the parts the file gives MW for. Berkeley Lab&apos;s file gives the second part its own MW in CAISO and for some of the West&apos;s requests, and in no other grid, so CAISO&apos;s solar-with-storage MW count both parts where ERCOT&apos;s, PJM&apos;s and the rest count one figure: the grids&apos; MW of hybrids are not alike. Shares are of the requests that entered from {p0} to {p1}; &quot;not held&quot; means fewer than {file.min_share} such requests, or fewer than {file.min_median} dated ones.</>}>
+            note={<>Storage alone and solar with storage are kept apart from solar and from each other: a solar-with-storage request is one request at one point of interconnection, and its capacity is the sum of the parts the file gives MW for. Berkeley Lab&apos;s file gives the second part its own MW in CAISO and for some of the West&apos;s requests. <Halves /> So CAISO&apos;s and ERCOT&apos;s solar-with-storage MW count both parts where PJM&apos;s and the rest count one figure: the grids&apos; MW of hybrids are not alike. Shares are of the requests that entered from {p0} to {p1}; &quot;not held&quot; means fewer than {file.min_share} such requests, or fewer than {file.min_median} dated ones.</>}>
             <ToolTable minWidth={760} caption={`${grid.name}: the queue by technology`}
               head={["Technology", "Active, MW", "Active requests", "Reached operation, percent", "Withdrawn, percent", "Median years to operation"]}
               rows={kinds.map(({ t, v }) => ({ key: t.slug, highlight: t.slug === tech.slug || (tech.slug === "all" && (t.slug === "battery" || t.slug === "solar_battery")), cells: v ? [
@@ -284,7 +301,7 @@ export default async function Queues({ searchParams }: { searchParams: Promise<R
               return <p className="mt-2 max-w-3xl text-sm" data-storage-summary={STORAGE_SUMMARY.gw}>Storage in the queue, every part: <strong>about {STORAGE_SUMMARY.gw} GW</strong> in Berkeley Lab&apos;s own summary of the {STORAGE_SUMMARY.edition} edition
                 (<a href={STORAGE_SUMMARY.url} className="underline" rel="noopener">Queued Up: {STORAGE_SUMMARY.edition} Edition, Characteristics of Power Plants Seeking Transmission Interconnection</a>, read {STORAGE_SUMMARY.read}), and {(parts / 1000).toFixed(1)} GW
                 in the data file&apos;s active parts (batteries alone, and the storage part of each hybrid). The summary does not say how its figure is built, and the two are not reconciled. A likely part of the difference, not an established one:
-                {" "}{whole(STORAGE_SUMMARY.unsized.requests)} active requests have a battery part that carries no MW in the file, {STORAGE_SUMMARY.unsized.gw} GW of capacity in all, the other part&apos;s. The summary gives no split by grid or by year.</p>;
+                {" "}{whole(STORAGE_SUMMARY.unsized.requests)} active requests have a battery part that carries no MW in the file, {STORAGE_SUMMARY.unsized.gw} GW of capacity in all, the other part&apos;s. <span data-unsized-ercot="1">ERCOT&apos;s among them are halves: the battery is a request of its own, with its own MW, and nothing of it is missing.</span> The summary gives no split by grid or by year.</p>;
             })() : null}
           </ToolSection>
 

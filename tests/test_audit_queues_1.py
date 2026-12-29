@@ -61,9 +61,11 @@ class ThePageSaysWhereBothPartsAreCounted(unittest.TestCase):
         page = src("site", "app", "queues", "page.tsx")
         self.assertNotIn("for solar with storage, both parts.", page)
         self.assertNotIn("and its capacity is both parts together.", page)
+        # chain 1010, SIT-05: ERCOT is no longer among the grids of one figure: each half of its solar and battery plants
+        # is a request of its own with its own MW (tests/test_c1010_sit05.py), so "in no other grid" is gone
         self.assertIn("the sum of the parts the file gives MW for: a hybrid&apos;s second part has its own MW in CAISO and for some of the West&apos;s "
-                      "requests, and in no other grid, where a solar-with-storage request carries one figure.", page)
-        self.assertIn("so CAISO&apos;s solar-with-storage MW count both parts where ERCOT&apos;s, PJM&apos;s and the rest count one figure: "
+                      "requests. <Halves /> In the other grids a solar-with-storage request carries one figure.", page)
+        self.assertIn("So CAISO&apos;s and ERCOT&apos;s solar-with-storage MW count both parts where PJM&apos;s and the rest count one figure: "
                       "the grids&apos; MW of hybrids are not alike.", page)
         dec = src("site", "lib", "decisions.ts")
         words = ("all parts of a hybrid together, where the file gives each part MW: in CAISO and for some of the West's requests; "

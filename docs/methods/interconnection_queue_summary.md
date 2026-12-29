@@ -51,6 +51,16 @@ Storage alone and solar with storage are kept apart from solar and from each oth
   (`mw_2` empty). So "all of its parts" is both parts in CAISO and one figure elsewhere: CAISO's active MW are 190,717,
   or 129,435 with each hybrid at its largest part (-32.1 percent); the West's 448,601 or 394,235; every other grid's the
   same either way. The figures stand as the file gives them; the page says so beside the chart and the technology table.
+- **In ERCOT each half of a solar and battery plant is a request of its own with its own MW** (chain 1010, read from
+  `lbnl_interconnection_queue` on 29 December 2026). Of ERCOT's 1,796 active rows, 539 name a second type and none
+  gives it MW: 291 are the solar half (`type_1` Solar, `type_2` Battery), 241 the battery half (`type_1` Battery, its
+  own MW in `mw_1`) and 7 the wind half. No other grid's hybrids hold battery halves (one row in MISO, one in the
+  West). So ERCOT's solar-with-storage MW count both parts, as two requests, and ERCOT's count of requests counts a
+  plant twice where both halves are active. Berkeley Lab's own summary joins the halves: the sheet "02. Data Sample by
+  Region" of the same data file
+  (https://eta-publications.lbl.gov/sites/default/files/2026-05/lbnl_ix_queue_data_file_thru2025.xlsx, the copy kept
+  on 22 December 2026) counts 1,527 active requests in ERCOT with 408.0 GW, where the rows are 1,796 with the same
+  408.0 GW. The page counts the file's rows and prints the 1,527 beside them, with its link; it joins nothing.
 - **The year entered** is `q_year`. A request without one (665) is in the totals of the whole file and in no year.
 
 ## The rows
