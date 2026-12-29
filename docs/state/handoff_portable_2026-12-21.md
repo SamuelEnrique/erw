@@ -209,3 +209,80 @@ Each line passes before the first chain runs on it.
 13. [ ] If wanted: `Documents\erw\runs\` copied by hand (section 4), and `erw-c303`'s held replication rows to private
     storage only.
 14. [ ] Only then is this laptop wiped. Nothing in this list needs it after items 12 and 13.
+
+## Rerun, 28 December (session 49000)
+
+Run from 01:12 to about 01:32 UTC on 29 December 2026 (the evening of 28 December on this laptop). Scope: only what
+changed since session 34000. Model spend USD 0. Landed nothing, deleted nothing, edited no file under `site/`, ran no
+build and no tests. `git fetch origin` first; `origin/main` was `f6e758a518`.
+
+### Git
+
+All 32 worktrees and the main checkout were read. Stashes: none. No merge or rebase is half done in any of them. Every
+local branch and every worktree's head was compared with the heads GitHub itself listed (`git ls-remote`, 1,809 heads),
+not only with this laptop's tracking refs: **0 local commits are missing from origin.**
+
+| Worktree | Branch, head | Found | Done |
+|---|---|---|---|
+| `erw-c1002` (made 24 December) | `wip/c1002-thesis-look`, `c4f8dd0762` | clean, on origin | nothing needed; its `runs\` is listed below |
+| `erw-c1006` (made 25 December) | `wip/c1006-findings`, `84c7035108` | clean, on origin | nothing needed |
+| `erw-c1007` (made 25 December) | `wip/c1007-words`, `24f24eec16` | clean, on origin | nothing needed |
+| `erw-c990` (made 22 December) | `wip/c990-launch-audit`, `df07c7ff2c` | 13 untracked files (10 under `site/`, 3 of the geothermal additions table: method, script, variables), each byte-identical to `origin/main`'s | committed as they stood on the branch (`3d96032e87`), pushed as a fast-forward |
+| `erw`, `erw-c305-m`, `erw-c305-r` | as on 21 December | the same 5, 12 and 179 untracked files | nothing needed: compared by hash, all 196 are in the `wip/handoff-erw*` branches |
+| `erw-c303`, `erw-c915` | as on 21 December | the same 11 held rows; the same 10 `.pyc` files | nothing done, for the reasons in section 1 |
+| the other 23 | as on 21 December | clean, on origin | nothing needed |
+
+Pushes: `wip/c990-launch-audit` (`df07c7ff2c..3d96032e87`, exit 0) and this page on `wip/handoff-portable`. No
+`wip/handoff2-*` branch was needed, so none exists.
+
+Gate: `held_public.py --only` was run on the `erw-c990` push and exited 2, "names no public file; nothing was checked":
+the script reads only `.csv`, `.json`, `.geojson`, `.xlsx` and `.zip`, and the 13 files are `.md`, `.ts`, `.tsx`, `.mjs`,
+`.py` and `.yaml`. So this push was not cleared by the gate; it had nothing the gate can read, and all 13 files were
+already public on `main`. This page is `.md`, the same case. No file was stopped.
+
+### Files that exist only here, new since 21 December
+
+Outside `runs\`: no film, render, export or review still. What is new and ignored is build output (`site\content\`,
+`site\public\analysis-files\`, `site\public\digest-charts\`, `next-env.d.ts`, `tsconfig.tsbuildinfo` in `erw-c990` and
+`erw-c1002`), the `.erw\` duty and alert markers, and `site\.env.local` in the same two worktrees (names only:
+`SUPABASE_URL`, `SUPABASE_ANON_KEY`). `.next`, `.venv`, `node_modules` and `__pycache__` were not listed.
+
+Inside `runs\` (gitignored and disposable, outside this rerun's scope, not pushed), untracked and new:
+
+| Folder | Files | Bytes | What |
+|---|---:|---:|---|
+| `erw-c1002\runs\c1002` | 6,585 | 1,126,826,820 | 5,456 JPG stills. 87 `.md` files, 49 of them not on the origin branches of chains 990 to 1007: briefs, reader files `b6`, `g5`, `g6`, `p6`, `s7` to `s9`, `t1` to `t4`, and working copies of the geothermal thesis v3. The stills and reader reports chain 1002 chose to keep are in git, `docs/reviews/design-2026-12-24/` |
+| `erw-c990\runs` | 2,518 | 224,858,158 | 1,515 JPG stills, logs |
+| `erw\runs` | 24 | 1,769,323 | scripts, logs, 2 PNG |
+
+Section 4's older `runs\` folders are still here too (`erw\runs` is now 26,113 files, 4,626,452,452 bytes).
+
+### Copied to `Desktop\erw-laptop-keep`
+
+| Copy | From | Files | Bytes | Check |
+|---|---|---:|---:|---|
+| `claude-memory` | see below | 17 (16 memories and `MEMORY.md`) | 46,807 | every file's hash equal |
+| `ado` | `%USERPROFILE%\ado` | 37 | 3,029,538 | every file's hash equal |
+
+The memory folder of 21 December, `~\.claude\projects\C--Users-lossa-Documents-erw\memory\`, no longer exists: Claude Code
+moved memory to the account's cloud on 22 December. The copy is from the originals that import left in
+`~\.claude\.cloud-memory-backups\`. All 16 are also listed in the cloud memory. A search of the 17 files for the shapes of
+keys and tokens found none. Nothing else was copied.
+
+### Changes to the checklist (section 5)
+
+- Item 1: the branch list stands; add nothing for this rerun. `wip/c990-launch-audit`, `wip/c1002-thesis-look`,
+  `wip/c1006-findings` and `wip/c1007-words` are on origin under their own names.
+- Item 10 still stands: `wip/handoff-erw-c915` is not merged.
+- Item 12: the path in it is gone. The memories come back from the cloud on sign-in; the copy by hand is
+  `erw-laptop-keep\claude-memory`.
+- Item 13: the `runs\` folders to copy, if wanted, now include `erw-c1002\runs\` and `erw-c990\runs\`.
+- New item 15, **before the wipe**: `Desktop\erw-laptop-keep` is itself on this laptop. Copy it to a drive or to the
+  other laptop and open one file there. Then put `ado` back at `%USERPROFILE%\ado` for Stata.
+
+### Still only on this laptop
+
+Everything git may carry is on origin. Still only here: `Desktop\erw-laptop-keep` (until it is copied off); the untracked
+`runs\` folders above and in section 4; `erw-c303`'s 11 held replication rows (1,745,813 bytes, not for redistribution);
+`erw-c915`'s 10 rebuilt `.pyc` files; the ignored build output, `.env` files and `.erw\` markers; and Claude Code's own
+session records in `~\.claude\projects\`.
