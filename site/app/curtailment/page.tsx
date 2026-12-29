@@ -48,6 +48,7 @@ import { Blank, FreeEnergy, N, Texas, Worth, ercotWholeMonths, freeChoice, type 
 // warehouse/derived/curtailment_caiso_checks.py from the daily and hourly curtailment tables
 import checksJson from "@/data/curtailment/caiso_checks.json";
 import { ReportShare, type ChecksFile } from "./Sections";
+import { FACE_SOURCE } from "@/lib/freeenergy";   // chain 1010, PRI-16: the publisher's document behind a line's figure
 const checks = checksJson as unknown as ChecksFile;
 
 // Session 144: "Curtailment", one tool, one page, one address, in review (lib/release.ts), in the battery page's layout.
@@ -305,7 +306,7 @@ export default async function CurtailmentPage({ searchParams }: { searchParams: 
               <>{g.name}: no curtailment figure is in the ERW. {cheap}</>
             )}
           </p>
-          <p className="mb-6 max-w-3xl text-sm" data-face={c.grid}>{face?.line}</p>
+          <p className="mb-6 max-w-3xl text-sm" data-face={c.grid}>{face?.line}{FACE_SOURCE[c.grid] ? <> (<a href={FACE_SOURCE[c.grid].url} className="text-ink underline" data-face-source={c.grid}>{FACE_SOURCE[c.grid].label}</a>)</> : null}</p>
 
           {c.grid === "caiso" ? (() => {
             const peak = peakHour(r), cover = reasonCover(r);

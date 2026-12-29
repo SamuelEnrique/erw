@@ -30,11 +30,20 @@ export type WindowName = "month" | "year";
 
 // ---- the face: one line per grid saying what its number is -------------------------------------------------------
 
+// Chain 1010, item PRI-16: where a line holds a publisher's figure, the publisher's document, drawn as a link after
+// the line under the page's summary. Texas: the market monitor's two figures of 2025 are its own words ("Roughly 4.7%
+// of wind generation was curtailed in 2025", "Roughly 6% of solar generation was curtailed in 2025", pages 17 and 18;
+// page 13 says the same), read on 29 December 2026. They are the monitor's, not the ERW's, and stand in no chart.
+export const FACE_SOURCE: Record<string, { label: string; url: string }> = {
+  ercot: { label: "Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity Markets, June 2026, pages 13, 17 and 18",
+    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf" },
+};
+
 /** Whose number each grid's figure is. The caveat paragraphs are in the Method note. */
 export const FACE: Record<string, { whose: "operator" | "estimate" | "none"; line: string }> = {
   caiso: { whose: "operator", line: "CAISO's own figure: the wind and solar energy its market or its operators turned down." },
   spp: { whose: "operator", line: "SPP's own figure: the wind and solar energy curtailed in its balancing authority area. The share is the ERW's, on EIA's hourly output." },
-  ercot: { whose: "estimate", line: "The ERW's estimate: output below the limit the plants reported they could sustain. ERCOT publishes no curtailment figure." },
+  ercot: { whose: "estimate", line: "The ERW's estimate: output below the limit the plants reported they could sustain. ERCOT publishes no curtailment figure. Its market monitor does once a year: 4.7 percent of wind and about 6 percent of solar in 2025." },
   isone: { whose: "operator", line: "ISO-NE's own figure, by month only: the undelivered energy of its dispatchable wind and solar plants. Held, not shown." },
   nyiso: { whose: "operator", line: "NYISO prints a monthly figure in a report, as a document and not as data. Not in the ERW." },
   miso: { whose: "none", line: "Paused while terms are reviewed." },

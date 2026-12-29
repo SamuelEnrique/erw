@@ -326,7 +326,9 @@ class ThePage(unittest.TestCase):
         self.assertEqual(sorted(face), ["caiso", "ercot", "isone", "miso", "nyiso", "pjm", "spp"])
         self.assertEqual((face["miso"]["line"], face["pjm"]["line"]), ("Paused while terms are reviewed.", "Licensed source needed."))
         self.assertTrue(face["ercot"]["line"].startswith("The ERW's estimate") and face["caiso"]["line"].startswith("CAISO's own figure"))
-        self.assertTrue(all(len(v["line"]) < 170 for v in face.values()))                                    # a line, not a paragraph
+        # a line, not a paragraph. Chain 1010, item PRI-16 (pin moved): the line of Texas now ends with what ERCOT's market
+        # monitor prints once a year, one sentence more, so it alone may run to 230 characters; the other six stay under 170
+        self.assertTrue(all(len(v["line"]) < (230 if g == "ercot" else 170) for g, v in face.items()))
 
     def test_every_chart_answers_the_mouse(self):
         charts = src(*FACE_FILES[2])
