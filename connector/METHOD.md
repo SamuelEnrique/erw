@@ -18,6 +18,8 @@ For a client with a settings file:
 
 It reads the live set's address and the public (anon) key from `ERW_LIVE_URL` and `ERW_LIVE_KEY`, or from the repository's `.env`. It needs the repository beside it: the publishers, the licenses and the list of held tables come from there.
 
+**Before the first call.** You need two values, the address and the read key of our live set. Without them every tool refuses, with the table files or without. It says which two settings to give. With them alone the connector reaches 85 of the 566 tables it answers from (counted on 29 December 2026: the live set holds rows of 85, and lists 40 more of which it holds none); the rest need the table files, below. To ask for the two values, write to: [contact address, to be filled in by the owner]
+
 ## Where it reads
 
 1. **The live set,** which holds some of the public tables and only the latest part of the long ones.
