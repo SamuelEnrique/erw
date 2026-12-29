@@ -5,7 +5,7 @@ import { TableDownloads } from "@/components/tool/TableDownloads";
 import { SourceLine, Tip, ToolHeader, ToolPage } from "@/components/tool/ToolPage";
 import { NOT_MODELED, TABLE, TAX_TABLE } from "@/lib/impact";
 import { pack, type Row } from "@/lib/forecast";
-import { dcParams, dcProjectList, gasSeverance, groupPlanned, params } from "@/lib/forecastdata";
+import { dcParams, dcProjectList, gasSeverance, groupPlanned, params, plannedLeftOut } from "@/lib/forecastdata";
 import { parse, withProjects } from "@/lib/forecastui";
 import { HOURLY, attempt, rest } from "@/lib/supabase";
 import { Forecast } from "./Forecast";
@@ -29,10 +29,13 @@ export default async function Impact({ searchParams }: { searchParams: Promise<R
   const P = params();
   // session 4216: the planned projects of the left box's list (EIA-860M's planned generators in energy_projects); a failed
   // read leaves the list out and nothing else
-  const planned = await attempt(() => rest<{ entity_id: string; name: string | null; capacity_mw: number | null; tech: string | null; state: string | null; county: string | null; date: string | null }>("entities", {
-    select: "entity_id,name,capacity_mw,tech:extra->>technology_group,state:extra->>state,county:extra->>county,date:extra->>date",
+  // chain 1010, IMP-08: each generator's own technology is read too, so the list can leave out offshore wind and the gas
+  // plants with no combined cycle generator (lib/forecast.ts, plannedPlants) and say how many it left out
+  const planned = await attempt(() => rest<{ entity_id: string; name: string | null; capacity_mw: number | null; tech: string | null; technology: string | null; state: string | null; county: string | null; date: string | null }>("entities", {
+    select: "entity_id,name,capacity_mw,tech:extra->>technology_group,technology:extra->>technology,state:extra->>state,county:extra->>county,date:extra->>date",
     table_name: "eq.energy_projects", "extra->>kind": "eq.planned", "extra->>technology_group": "in.(wind,solar,natural_gas,geothermal)", order: "entity_id" }, HOURLY, 10_000));
   const list = planned.ok ? groupPlanned(planned.data) : [];
+  const leftOut = planned.ok ? plannedLeftOut(planned.data) : [];
   // chain 740: the datacenter (lib/dcimpact.ts): its parameters and the announced projects of the left box
   const P2 = dcParams();
   const dcList = dcProjectList();
@@ -47,7 +50,7 @@ export default async function Impact({ searchParams }: { searchParams: Promise<R
         {!read.ok ? (
           <p className="border border-rule bg-paper px-3 py-2 text-sm" role="status">The table could not be read, so no number is shown: {read.reason}</p>
         ) : (
-          <Forecast P={P} P2={P2} dcList={dcList} jedi={pack(read.data)} start={withProjects(start, q, list.map((p) => p.id), dcList.map((p) => p.id), dcList)} rules={gasSeverance()} planned={list} />
+          <Forecast P={P} P2={P2} dcList={dcList} jedi={pack(read.data)} start={withProjects(start, q, list.map((p) => p.id), dcList.map((p) => p.id), dcList)} rules={gasSeverance()} planned={list} leftOut={leftOut} />
         )}
         <div className="mt-10">
           <TableDownloads tables={[TABLE]} />

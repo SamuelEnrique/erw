@@ -490,20 +490,45 @@ export function unpack(p: Packed, tech: TechKey, state: string): Row[] {
  *  nameplate added (AC for solar); its year the earliest planned operation date; its county EIA-860M's. */
 export type Planned = { id: string; name: string; tech: string; state: string; county: string; mw: number; year: number | null };
 const GROUP_TECH: Record<string, string> = { wind: "land_based_wind", solar: "utility_pv", natural_gas: "natural_gas", geothermal: "geothermal" };
-export function groupPlanned(rows: { entity_id: string; name: string | null; capacity_mw: number | string | null; tech: string | null; state: string | null; county: string | null; date: string | null }[]): Planned[] {
-  const by = new Map<string, Planned>();
+export type PlannedRow = { entity_id: string; name: string | null; capacity_mw: number | string | null; tech: string | null; state: string | null; county: string | null; date: string | null;
+  /** chain 1010, IMP-08: EIA-860M's own technology of the generator (energy_projects' technology) */
+  technology?: string | null };
+/** Chain 1010, IMP-08: the two kinds of planned plant the models here do not fit. The wind model is of a plant on land,
+ *  so a generator EIA-860M calls an offshore wind turbine is left out. JEDI's natural gas model is a combined cycle
+ *  plant, so a gas plant is listed, whole, only when one of its planned generators is combined cycle; a plant of
+ *  combustion turbines or engines alone is left out, and so is one whose generators' technology is not given. */
+export const OFFSHORE_WIND = "Offshore Wind Turbine";
+export const COMBINED_CYCLE = "Natural Gas Fired Combined Cycle";
+function plannedPlants(rows: PlannedRow[]): { kept: Planned[]; left: Planned[] } {
+  const by = new Map<string, Planned>(), cc = new Set<string>(), sea = new Map<string, Planned>();
   for (const r of rows) {
     const tech = GROUP_TECH[r.tech ?? ""];
     const plant = r.entity_id.split(":").slice(0, 2).join(":");
     if (!tech || !r.state) continue;
     const k = `${plant}|${tech}`;
     const year = r.date ? Number(r.date.slice(0, 4)) : null;
-    const p = by.get(k) ?? { id: `${plant.replace("eia860:", "")}-${tech}`, name: r.name ?? plant, tech, state: r.state.toLowerCase(), county: r.county ?? "", mw: 0, year };
+    const offshore = tech === "land_based_wind" && r.technology === OFFSHORE_WIND;
+    const into = offshore ? sea : by;
+    const p = into.get(k) ?? { id: `${plant.replace("eia860:", "")}-${tech}`, name: r.name ?? plant, tech, state: r.state.toLowerCase(), county: r.county ?? "", mw: 0, year };
     p.mw += Number(r.capacity_mw ?? 0);
     if (year !== null && (p.year === null || year < p.year)) p.year = year;
-    by.set(k, p);
+    into.set(k, p);
+    if (tech === "natural_gas" && r.technology === COMBINED_CYCLE) cc.add(k);
   }
-  return [...by.values()].filter((p) => p.mw > 0).sort((a, b) => a.state.localeCompare(b.state) || a.name.localeCompare(b.name));
+  const order = (a: Planned, b: Planned) => a.state.localeCompare(b.state) || a.name.localeCompare(b.name);
+  const all = [...by.entries()].filter(([, p]) => p.mw > 0);
+  const fits = ([k, p]: [string, Planned]) => p.tech !== "natural_gas" || cc.has(k);
+  return {
+    kept: all.filter(fits).map(([, p]) => p).sort(order),
+    left: [...all.filter((e) => !fits(e)).map(([, p]) => p), ...[...sea.values()].filter((p) => p.mw > 0)].sort(order),
+  };
+}
+export function groupPlanned(rows: PlannedRow[]): Planned[] {
+  return plannedPlants(rows).kept;
+}
+/** The planned plants the list leaves out (IMP-08), each with its technology and state, so the page can count them */
+export function plannedLeftOut(rows: PlannedRow[]): Planned[] {
+  return plannedPlants(rows).left;
 }
 
 // ---- how a figure is written (session 4219): the page writes each figure so, and check-values compares the text with

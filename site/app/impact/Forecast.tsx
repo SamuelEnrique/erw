@@ -46,17 +46,27 @@ function severanceOf(rules: Rules) {
   };
 }
 
-export function Forecast({ P, P2, dcList, jedi, start, rules, planned }: { P: Params; P2: DcParams; dcList: DcProject[]; jedi: Packed; start: Both; rules: unknown; planned: Planned[] }) {
+/** leftOut (chain 1010, IMP-08): the planned plants the list does not offer, offshore wind and gas plants with no
+ *  combined cycle generator, so the box can say how many */
+export function Forecast({ P, P2, dcList, jedi, start, rules, planned, leftOut = [] }: { P: Params; P2: DcParams; dcList: DcProject[]; jedi: Packed; start: Both; rules: unknown; planned: Planned[]; leftOut?: Planned[] }) {
   const ids = planned.map((p) => p.id);
   const dcIds = dcList.map((p) => p.id);
   return (
     <ScenarioState start={start as never} query={((s: Both) => queryWithProjects(s, ids, dcIds)) as never} drop={dropParam}>
-      <Body P={P} P2={P2} dcList={dcList} jedi={jedi} rules={rules as Rules} planned={planned} />
+      <Body P={P} P2={P2} dcList={dcList} jedi={jedi} rules={rules as Rules} planned={planned} leftOut={leftOut} />
     </ScenarioState>
   );
 }
+/** IMP-14: "Kings County", and nothing where EIA-860M gives no county (a plant at sea, or a blank cell) */
+const countyWords = (county: string) => (county.trim() ? `${county.trim()} County` : "");
+/** IMP-08: the words for the plants of the technology and state in view that the list leaves out */
+function leftOutWords(tech: string, here: number, all: number): string {
+  const everywhere = all > here ? ` (${plain(all, 0)} in all states)` : "";
+  if (tech === "natural_gas") return `${plain(here, 0)} planned gas ${here === 1 ? "plant in this state has" : "plants in this state have"} no combined cycle generator and ${here === 1 ? "is" : "are"} left out${everywhere}: the model is of a combined cycle plant.`;
+  return `${plain(here, 0)} planned offshore wind ${here === 1 ? "plant in this state is" : "plants in this state are"} left out${everywhere}: the model is of a wind plant on land.`;
+}
 
-function Body({ P, P2, dcList, jedi, rules, planned }: { P: Params; P2: DcParams; dcList: DcProject[]; jedi: Packed; rules: Rules; planned: Planned[] }) {
+function Body({ P, P2, dcList, jedi, rules, planned, leftOut }: { P: Params; P2: DcParams; dcList: DcProject[]; jedi: Packed; rules: Rules; planned: Planned[]; leftOut: Planned[] }) {
   const { s, update } = useScenarios<Values>();
   const sev = severanceOf(rules);
   const scn = (v: Values): Scn => {
@@ -70,7 +80,7 @@ function Body({ P, P2, dcList, jedi, rules, planned }: { P: Params; P2: DcParams
   const dcNames = { a: sc.a.dc ? dcProjectOf(dcList, s.a, sc.a.x) : null, b: sc.b.dc ? dcProjectOf(dcList, s.b, sc.b.x) : null };
   return (
     <div className="grid gap-8 lg:grid-cols-[320px_minmax(0,1fr)]" data-forecast="1">
-      <aside><Panel P={P} P2={P2} dcList={dcList} s={s} update={update} planned={planned} /></aside>
+      <aside><Panel P={P} P2={P2} dcList={dcList} s={s} update={update} planned={planned} leftOut={leftOut} /></aside>
       <div className="min-w-0 space-y-8">
         <Compare sc={sc} P={P} P2={P2} names={plantNames} dcNames={dcNames} />
         {cur.dc ? <DcYears x={cur.x} r={cur.r} view={s.view} /> : <Years x={cur.x} r={cur.r} view={s.view} />}
@@ -95,7 +105,7 @@ function projectOf(planned: Planned[], v: Values, x: Inputs): Planned | null {
   return p && p.tech === x.tech && p.state === x.state ? p : null;
 }
 
-function Panel({ P, P2, dcList, s, update, planned }: { P: Params; P2: DcParams; dcList: DcProject[]; s: Both; update: (b: Both) => void; planned: Planned[] }) {
+function Panel({ P, P2, dcList, s, update, planned, leftOut }: { P: Params; P2: DcParams; dcList: DcProject[]; s: Both; update: (b: Both) => void; planned: Planned[]; leftOut: Planned[] }) {
   const v = s[s.view];
   const tech = techOfIx(v.tech), state = stateOfIx(v.state);
   const d = resolve(P, { tech: v.tech, state: v.state } as Values);  // the defaults for the technology and state in view
@@ -107,6 +117,8 @@ function Panel({ P, P2, dcList, s, update, planned }: { P: Params; P2: DcParams;
     update({ ...s, [s.view]: { ...v, [k]: val, ...(k === "tech" || k === "state" ? { proj: NaN, dcproj: NaN } : {}) } });
   };
   const mine = planned.map((p, i) => ({ p, i })).filter(({ p }) => p.tech === tech && p.state === state);
+  // chain 1010, IMP-08: the plants of this technology the list leaves out, in this state and in all
+  const outAll = leftOut.filter((p) => p.tech === tech).length, outHere = leftOut.filter((p) => p.tech === tech && p.state === state).length;
   const pick = (i: number) => {
     if (!Number.isFinite(i)) { update({ ...s, [s.view]: { ...v, proj: NaN } }); return; }
     const p = planned[i];
@@ -156,7 +168,7 @@ function Panel({ P, P2, dcList, s, update, planned }: { P: Params; P2: DcParams;
                       <option value="">{mine.length ? "None: the inputs below" : "None planned in EIA-860M"}</option>
                       {mine.map(({ p, i }) => <option key={p.id} value={i}>{p.name}, {plain(p.mw, 1)} MW{p.year ? `, ${p.year}` : ""}</option>)}
                     </select>
-                    <p className="mt-1 text-xs leading-snug text-muted" data-default="proj">{Number.isFinite(cur) ? `${planned[cur].county} County. Sets the size and the first construction year.` : `${mine.length} planned in this state`}<Tip id="f-proj" label="the planned project">EIA-860M&apos;s planned generators of this technology in this state (the ERW&apos;s energy_projects, from eia860m_planned_generators), a plant&apos;s generators added; the year is its earliest planned operation date. Picking one sets the size and the first construction year; every other input stays the scenario&apos;s.</Tip></p>
+                    <p className="mt-1 text-xs leading-snug text-muted" data-default="proj">{Number.isFinite(cur) ? `${countyWords(planned[cur].county) ? `${countyWords(planned[cur].county)}. ` : ""}Sets the size and the first construction year.` : `${mine.length} planned in this state`}{outHere > 0 ? <span data-left-out-plants={outHere}> {leftOutWords(tech, outHere, outAll)}</span> : null}<Tip id="f-proj" label="the planned project">EIA-860M&apos;s planned generators of this technology in this state (the ERW&apos;s energy_projects, from eia860m_planned_generators), a plant&apos;s generators added; the year is its earliest planned operation date. Picking one sets the size and the first construction year; every other input stays the scenario&apos;s.</Tip></p>
                   </div>
                 )];
               })}
@@ -374,7 +386,7 @@ function Compare({ sc, names, dcNames, P, P2 }: { sc: Record<View, Scn>; names: 
                 <th key={p} scope="col" className="px-3 py-1.5 text-right font-normal sm:table-cell" data-head={p}>
                   <span className="font-semibold">{p.toUpperCase()}</span>
                   <span className="block text-xs opacity-90">{sc[p].dc ? dcWords(sc[p].x as DcInputs) : scenarioWords(x[p])}</span>
-                  {names[p] ? <span className="block text-xs opacity-90" data-project={names[p]!.id}>{names[p]!.name}, {names[p]!.county} County</span> : null}
+                  {names[p] ? <span className="block text-xs opacity-90" data-project={names[p]!.id}>{names[p]!.name}{countyWords(names[p]!.county) ? `, ${countyWords(names[p]!.county)}` : ""}</span> : null}
                   {dcNames[p] ? <span className="block text-xs opacity-90" data-project={dcNames[p]!.id}>{dcNames[p]!.name}{dcNames[p]!.where ? `, ${dcNames[p]!.where}` : ""}</span> : null}
                   <span className="block text-xs opacity-90">rate {plain(x[p].rate)}%, {x[p].start} to {x[p].start + x[p].build + x[p].life - 1}</span>
                 </th>
