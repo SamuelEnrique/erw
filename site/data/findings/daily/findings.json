@@ -3093,7 +3093,7 @@
    "gap": "Gap"
   },
   "source": "Source: U.S. Energy Information Administration (EIA), spot prices of U.S. Gulf Coast regular gasoline (dollars a gallon times 42) and WTI crude at Cushing. ERW tables eia_product_spot_prices and eia_fuel_spot_prices. Yearly means in nominal dollars a barrel; the shaded gap is gasoline less crude.",
-  "sentence": "Gulf Coast gasoline averaged USD 19.33 a barrel above WTI crude in 2025, against USD 2.04 in 1987, in nominal dollars.",
+  "sentence": "Gulf Coast gasoline averaged USD 19.33 a barrel above WTI crude in 2025, against USD 2.04 in 1987, the smallest in nominal dollars.",
   "table": [
    "eia_product_spot_prices",
    "eia_fuel_spot_prices"

@@ -485,12 +485,15 @@ def f_gasoline_crack():
     x = [str(y) for y in years]
     up, lo = [r(g.loc[y, "gas"], 2) for y in years], [r(g.loc[y, "wti"], 2) for y in years]
     gap0, gap1 = up[0] - lo[0], up[-1] - lo[-1]
+    # chain 1010, TAX-21 (29 December 2026): the first year's gap is said to be the smallest only when it is, of every
+    # year's gap as rounded for the page (1987's 2.04 is, of 39; the next is 1999's 2.60)
+    least = gap0 <= min(u - l for u, l in zip(up, lo))
     return {
         "id": fid, "topic": "oil products", "years": len(years), "series": [r(u - l, 2) for u, l in zip(up, lo)],
         "title": f"Gulf Coast gasoline and WTI crude, USD a barrel, {years[0]}-{years[-1]}",
         "chart": {"type": "ribbon", "fmt": {"decimals": 2}, "x": x, "upper": {"name": "Gasoline", "values": up}, "lower": {"name": "WTI crude", "values": lo}, "gap": "Gap"},
         "source": f"Source: {EIA}, spot prices of U.S. Gulf Coast regular gasoline (dollars a gallon times 42) and WTI crude at Cushing. ERW tables {t1} and {t2}. Yearly means in nominal dollars a barrel; the shaded gap is gasoline less crude.",
-        "sentence": f"Gulf Coast gasoline averaged USD {gap1:.2f} a barrel above WTI crude in {years[-1]}, against USD {gap0:.2f} in {years[0]}, in nominal dollars.",
+        "sentence": f"Gulf Coast gasoline averaged USD {gap1:.2f} a barrel above WTI crude in {years[-1]}, against USD {gap0:.2f} in {years[0]}, {'the smallest ' if least else ''}in nominal dollars.",
         "table": [t1, t2], "publisher": EIA, "read": max(f1["read"], f2["read"]), "retrieved": min(f1["retrieved"], f2["retrieved"]),
         "csv": rows_csv(f"erw_research_{fid}.csv", ["year", "gulf_coast_gasoline_usd_per_barrel", "wti_usd_per_barrel", "gap_usd_per_barrel"], [[x[i], up[i], lo[i], r(up[i] - lo[i], 2)] for i in range(len(x))]),
     }
