@@ -18,8 +18,9 @@ Both are written by `warehouse/connectors/eia_series.py` (session 18). EIA's dat
 - **Twelve months against twelve.** The newest month the retail sales table holds ends the latest twelve months; the
   twelve before them are the comparison. A state's or a sector's total is written only when every one of its twelve
   months is held; otherwise there is no total, never a partial one.
-- **The fastest growing states** are ranked among the states that sold at least 1,000,000 MWh (1 TWh) to the sector in
-  the earlier twelve months, so that a small base does not lead.
+- **The fastest growing states** are ranked on commercial plus industrial sales (chain 1010; on each class alone until
+  then), among the states that sold at least 1,000,000 MWh (1 TWh) to the two classes together in the earlier twelve
+  months, so that a small base does not lead. A state with a month of either class not held is not ranked.
 - **The sectors' energy** (the Monthly Energy Review) lags the retail sales by a few months: its twelve months are its
   own newest, said beside it.
 - Every figure the view shows is a checked number: `check-values` reads it again from the same rows.
@@ -42,6 +43,28 @@ Both are written by `warehouse/connectors/eia_series.py` (session 18). EIA's dat
   electrical system's losses: over the twelve months to July 2026 the industrial losses (`LOICBUS`) are 15.8 percent of
   the industrial total (`TEICBUS`), and the commercial total less its end use is 42.4 percent of `TECCBUS`. The view's
   note says so.
+
+## Commercial and industrial sales are ranked together (chain 1010, 29 December 2026)
+
+"Where industrial and commercial load is growing fastest" was two lists, one a class. It is one list now: the states
+ranked on commercial plus industrial sales, the latest twelve months against the twelve before, with each class's sales
+and change beside the sum. Above the list the view says: "Added together, because EIA's estimate for the sellers it
+does not sample moves between the two classes."
+
+What the rows show, on the ERW's table as retrieved on 23 December 2026, November 2025 to October 2026 against the
+twelve months before:
+
+- Texas's commercial sales rose 8.0 percent and its industrial sales fell 6.3 percent; the two together rose 0.6
+  percent (361,640,207 MWh against 359,412,559). Texas stood fifth of the states on the commercial list and is not in
+  the first ten of the list of the two together.
+- On the two together the first five are Nebraska (+12.7 percent), Arizona (+11.0), Ohio (+8.7), New Mexico (+7.5) and
+  Indiana (+7.2). New Mexico's commercial sales fell 1.7 percent while its industrial sales rose 13.5; Ohio's
+  commercial sales rose 15.4 percent and its industrial 1.3.
+- Rhode Island has a month of a class not held in the window and is not ranked.
+
+The rows show the two classes moving against each other within a state; they do not by themselves show the cause. The
+view gives the cause in the words above. The sum is the two figures beside it added: each of those is a checked number
+(the key of a class's twelve months), the sum is not a key of its own.
 
 ## Downloads
 

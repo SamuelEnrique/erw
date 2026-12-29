@@ -9,6 +9,7 @@ import { STATES } from "@/lib/regions";
 import { attempt } from "@/lib/supabase";
 import { scrollRegion } from "@/lib/cells";   // session 1587: the states table reachable by keyboard (AccessLint)
 import { Hint } from "@/components/demand/Hint";   // session 7543: the page's own hover placeholder, as the other two views use it
+import { rankTogether, type Pair } from "@/lib/consumptionrank";   // chain 1010 (BIL-03)
 
 // Session 239: the consumption view of /demand (lib/demandpage.ts, lib/tabs.ts). What /consumption drew is drawn here,
 // block for block; the page (app/demand/page.tsx) carries the brand, the sheet, the tabs and the Related line, and
@@ -63,6 +64,70 @@ function total(rows: SeriesRow[], entity: string, w: Window, n: number) {
   return r.length === n ? r.reduce((a, x) => a + x.value, 0) : null; // every month present, or no total
 }
 
+/** The two 12-month windows that the newest month of `rows` ends, with their labels; null when there is no row. */
+function windowsOf(rows: SeriesRow[]) {
+  const latest = rows.reduce((a, r) => (r.ts_utc > a ? r.ts_utc : a), "");  // one format within a table
+  if (!latest) return null;
+  const cur: Window = { from: monthsBack(latest, 11), to: monthsBack(latest, -1) };
+  const prev: Window = { from: monthsBack(latest, 23), to: cur.from };
+  return { latest, cur, prev, label: `${cur.from.slice(0, 7)} to ${latest.slice(0, 7)}`, prevLabel: `${prev.from.slice(0, 7)} to ${monthsBack(latest, 12).slice(0, 7)}` };
+}
+
+const entityOf = (st: string, sec: string) => `eia:retail_sales:${st}:${sec}`;
+const esumKey = (st: string, sec: string, w: Window) => `series_esum|${SALES}|${entityOf(st, sec)}|retail_sales|${w.from}|${w.to}`;
+
+/** Chain 1010 (BIL-03): where commercial plus industrial load is growing fastest. The states are ranked on the two
+ *  classes added together (lib/consumptionrank.ts), each class stands beside the sum, and a sentence says why. Until
+ *  then the view ranked each class alone, and a state whose sales EIA's estimate had moved from one class to the other
+ *  led a list. The rows are the view's own (eia_retail_sales_monthly, retail_sales). */
+export function Fastest({ rows }: { rows: SeriesRow[] }) {
+  const w = windowsOf(rows);
+  if (!w) return null;
+  const pair = (st: string, sec: string): Pair => ({ a: total(rows, entityOf(st, sec), w.cur, 12), b: total(rows, entityOf(st, sec), w.prev, 12) });
+  const ranked = rankTogether(Object.keys(STATES).filter((s) => s !== "US").map((st) => ({ st, com: pair(st, "COM"), ind: pair(st, "IND") })));
+  const growth = (p: Pair) => (p.a !== null && p.b !== null && p.b > 0 ? (100 * (p.a - p.b)) / p.b : null);
+  const cls = (st: string, sec: string, p: Pair) => (
+    <td className="py-1 pr-3 text-right tabular-nums">
+      <Num check={esumKey(st, sec, w.cur)} raw={p.a!}>
+        {mwh(p.a!)}
+      </Num>
+      {growth(p) !== null ? ` (${pct(growth(p))})` : ""}
+    </td>
+  );
+  return (
+    <>
+      <p className="mb-2 max-w-3xl text-sm" data-fastest-why="1">Added together, because EIA&apos;s estimate for the sellers it does not sample moves between the two classes.</p>
+      <div className="overflow-x-auto" {...scrollRegion("Commercial plus industrial load growing fastest")}>{/* session 241: a table wider than a phone scrolls inside its own frame */}
+        <table className="w-full border-collapse text-sm" data-fastest="together">
+          <thead>
+            <tr className="border-b border-rule text-left text-xs text-muted">
+              <th className="py-1 pr-3 font-normal">State</th>
+              <th className="py-1 pr-3 text-right font-normal">Commercial plus industrial, MWh, {w.label}</th>
+              <th className="py-1 pr-3 text-right font-normal">Change</th>
+              <th className="py-1 pr-3 text-right font-normal">Commercial, MWh (change)</th>
+              <th className="py-1 pr-3 text-right font-normal">Industrial, MWh (change)</th>
+            </tr>
+          </thead>
+          <tbody>
+            {ranked.map((t) => (
+              <tr key={t.st} className="border-b border-rule/60" data-fastest-state={t.st}>
+                <td className="py-1 pr-3">{STATES[t.st]}</td>
+                <td className="py-1 pr-3 text-right tabular-nums" title="The commercial and the industrial figures of this row, added before rounding">{mwh(t.a)}</td>
+                <td className="py-1 pr-3 text-right tabular-nums">
+                  {pct(t.growth)} ({t.change >= 0 ? "+" : ""}
+                  {count(t.change)} MWh)
+                </td>
+                {cls(t.st, "COM", t.com)}
+                {cls(t.st, "IND", t.ind)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  );
+}
+
 export async function ConsumptionView() {
   const [sales, mer] = await Promise.all([attempt(() => series(SALES, { variable: "retail_sales" })), attempt(() => series(MER, {}))]);
   if (!sales.ok) return <NoData what={SALES} reason={sales.reason} />;
@@ -81,11 +146,7 @@ export async function ConsumptionView() {
     return { a, b, growth: a !== null && b !== null && b > 0 ? (100 * (a - b)) / b : null, change: a !== null && b !== null ? a - b : null };
   };
   const table = states.map((st) => ({ st, all: stat(st, "ALL"), by: Object.fromEntries(SECTORS.map((s) => [s.id, stat(st, s.id)])) }));
-  const fastest = (sec: string) =>
-    table
-      .filter((t) => t.by[sec].growth !== null && (t.by[sec].b ?? 0) >= 1_000_000) // at least 1 TWh a year before, so a small base does not lead
-      .sort((x, y) => y.by[sec].growth! - x.by[sec].growth!)
-      .slice(0, 10);
+  // chain 1010 (BIL-03): the ranking that stood here took one class at a time; it is <Fastest> above, on the two added
   const us = { all: stat("US", "ALL"), by: Object.fromEntries(SECTORS.map((s) => [s.id, stat("US", s.id)])) };
   const esum = (st: string, sec: string, w: Window) => `series_esum|${SALES}|${ent(st, sec)}|retail_sales|${w.from}|${w.to}`;
 
@@ -118,41 +179,8 @@ export async function ConsumptionView() {
       </Section>
 
       <Section title="Where industrial and commercial load is growing fastest" id="fastest">
-        <div className="grid gap-8 lg:grid-cols-2">
-          {["IND", "COM"].map((sec) => (
-            <div key={sec} className="min-w-0">{/* session 241: a grid item is as wide as its widest content unless told otherwise, and the frame below then never scrolls */}
-              <h3 className="mb-2 text-base">{sec === "IND" ? "Industrial" : "Commercial"}</h3>
-              <div className="overflow-x-auto" {...scrollRegion(sec === "IND" ? "Industrial load growing fastest" : "Commercial load growing fastest")}>{/* session 241: a table wider than a phone scrolls inside its own frame */}
-              <table className="w-full border-collapse text-sm">
-                <thead>
-                  <tr className="border-b border-rule text-left text-xs text-muted">
-                    <th className="py-1 pr-3 font-normal">State</th>
-                    <th className="py-1 pr-3 text-right font-normal">MWh, {label}</th>
-                    <th className="py-1 pr-3 text-right font-normal">Change</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {fastest(sec).map((t) => (
-                    <tr key={t.st} className="border-b border-rule/60">
-                      <td className="py-1 pr-3">{STATES[t.st]}</td>
-                      <td className="py-1 pr-3 text-right tabular-nums">
-                        <Num check={esum(t.st, sec, cur)} raw={t.by[sec].a!}>
-                          {mwh(t.by[sec].a!)}
-                        </Num>
-                      </td>
-                      <td className="py-1 pr-3 text-right tabular-nums">
-                        {pct(t.by[sec].growth)} ({t.by[sec].change! >= 0 ? "+" : ""}
-                        {count(t.by[sec].change!)} MWh)
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-              </div>
-            </div>
-          ))}
-        </div>
-        <Cite tables={[SALES]} note={`Change: ${label} against ${prevLabel}. States that sold at least 1,000,000 MWh (1 TWh) to the sector in the earlier 12 months, so a small base does not lead. A sector is the class a utility bills a customer under, and customers move between classes, so one sector's growth can be another's loss: read it beside the state's other sectors and all-sector change in the table below. The months are EIA's estimates from its monthly sample of sellers, revised when the annual survey is in`} />
+        <Fastest rows={rows} />
+        <Cite tables={[SALES]} note={`Change: ${label} against ${prevLabel}. States that sold at least 1,000,000 MWh (1 TWh) to the two classes together in the earlier 12 months, so a small base does not lead; a state with a month of either class not held is not ranked. A sector is the class a utility bills a customer under, and customers move between classes, so one sector's growth can be another's loss: read it beside the state's other sectors and all-sector change in the table below. The months are EIA's estimates from its monthly sample of sellers, revised when the annual survey is in`} />
       </Section>
 
       <Section title="Sector shares and growth, by state" id="states">

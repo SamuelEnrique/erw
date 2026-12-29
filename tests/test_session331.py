@@ -28,7 +28,8 @@ class TheDemandViews(unittest.TestCase):
         self.assertIn('<SiteLink href="/data/methods/consumption">Method, sources and gaps</SiteLink>', page)
         note = src("docs", "methods", "consumption.md")
         self.assertIn("at least 1,000,000 MWh (1 TWh)", note)
-        self.assertIn("States that sold at least 1,000,000 MWh (1 TWh) to the sector in the earlier 12 months", src("site", "app", "consumption", "view.tsx"))
+        # chain 1010 (BIL-03): the ranking is on commercial plus industrial sales, so the floor is on the two together ("to the sector" until then)
+        self.assertIn("States that sold at least 1,000,000 MWh (1 TWh) to the two classes together in the earlier 12 months", src("site", "app", "consumption", "view.tsx"))
 
     def test_the_weather_panel_resets_to_the_defaults_choices_sets(self):
         w = src("site", "components", "demand", "Weather.tsx")
