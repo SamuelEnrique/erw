@@ -5,7 +5,7 @@
 // nothing of Supabase.
 import { isShown } from "@/lib/predict";
 import { netCsv, windSolarFor } from "@/lib/predictlines";
-import { predictIndex, predictPlace, predictWindSolar } from "@/lib/predictfiles";
+import { predictIndex, predictPlaceHeld, predictScores, predictWindSolar } from "@/lib/predictfiles";
 
 export const dynamic = "force-dynamic";
 
@@ -13,7 +13,8 @@ export function GET(req: Request) {
   const u = new URL(req.url);
   const index = predictIndex();
   const place = index?.places.find((p) => p.place === u.searchParams.get("place"));
-  const file = predictPlace(place);
+  // chain 1010 (FOR-17): no net demand line for a place whose demand the page writes no forecast of
+  const file = predictPlaceHeld(place, index, predictScores());
   const demand = file?.series?.demand;
   const ws = predictWindSolar();
   const wind = ws && ws.example !== true ? ws : null;

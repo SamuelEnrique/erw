@@ -113,6 +113,8 @@ export function blankWords(status: string | undefined | null, example = false): 
     case "paused": return "paused";
     case "too short": return "too short a history";
     case "not built": return "not built yet";
+    // chain 1010 (FOR-17): a demand series the page holds because the demand printed has stopped behaving like demand
+    case "no forecast": return "no forecast";
     default: return "not held";
   }
 }
@@ -423,6 +425,43 @@ export function scoresOf(scores: ScoresFile | null, place: string, series: Serie
   }
   return out;
 }
+// ---- Chain 1010 (FOR-17): no forecast where the demand printed has stopped behaving like demand -----------------------
+
+/** The rule. The plain rule (the same hour two days before) misses a place's demand by about the same percent year in,
+ *  year out; when its percent error over the last 30 days is above NOT_DEMAND_RATIO times its mean over the last two
+ *  years, the series EIA prints is no longer one a forecast can be made of, and the page writes none. On the files of
+ *  25 December 2026 it flags Salt River Project alone of 64 places (44.03 percent against 12.86: 3.4 times; the next
+ *  place stands at 1.8). The forecast build is to apply the same rule and write no forecast itself. */
+export const NOT_DEMAND_RATIO = 2.5;
+export type NotDemand = { ratio: number; since: string | null };
+/** Whether the rule flags a place, with the first month of the unbroken run of months the filing check flags up to the
+ *  newest month held ("2026-04"), or null where the check flags no such run. */
+export function notLikeDemand(place: string, ser: PlaceSeries | null | undefined, scores: ScoresFile | null): NotDemand | null {
+  const now = ser?.summary?.last_30_days?.mape?.yesterday;
+  const two = scoresOf(scores, place, "demand").get("last_2_years")?.cells.get("|yesterday")?.mape;
+  if (typeof now !== "number" || typeof two !== "number" || !(two > 0) || !(now > NOT_DEMAND_RATIO * two)) return null;
+  const f = ser?.operator_filing, cols = f?.months_columns ?? [], at = { month: cols.indexOf("month"), flagged: cols.indexOf("flagged") };
+  let since: string | null = null;
+  if (at.month >= 0 && at.flagged >= 0) {
+    const months = f?.months ?? [];
+    for (let i = months.length - 1; i >= 0 && (months[i][at.flagged] as unknown) === true; i--) since = String(months[i][at.month]);
+  }
+  return { ratio: now / two, since };
+}
+const sinceWords = (since: string | null): string => (since && /^\d{4}-\d{2}$/.test(since) ? ` since ${SPAN_MONTHS[Number(since.slice(5, 7)) - 1]} ${since.slice(0, 4)}` : "");
+/** The sentence the page writes in place of a forecast: an authority's own, or a region's whose sum holds the authority. */
+export const noForecastWords = (x: NotDemand, of?: { region: string; member: string }): string =>
+  `No forecast: ${of ? `the ${of.region}'s demand includes that of ${of.member}, and the demand EIA prints for that utility` : "the demand EIA prints for this utility"} has not behaved like demand${sinceWords(x.since)}.`;
+/** The status a held demand series carries on the page, and a place's file with its demand held for a reason: every
+ *  part of the page that draws a shown series then draws its blank, with the reason on hover. The file on disk is not
+ *  changed, and a file with no reason is returned as it is. */
+export const NO_FORECAST = "no forecast";
+export function withDemandHold(file: PlaceFile | null, reason: string | null | undefined): PlaceFile | null {
+  const demand = file?.series?.demand;
+  if (!file || !reason || !demand) return file;
+  return { ...file, series: { ...file.series, demand: { ...demand, status: NO_FORECAST, held: reason } } };
+}
+
 /** Chain 795: the rows of one series and one cut for every place, in one pass over the score file: place, then method. For
  *  the day's peak (series "demand_peak") the file's `hours` is the count of days. Null when the file holds no such row. */
 export function scoresByPlace(scores: ScoresFile | null, series: string, cut: string): Map<string, Map<string, Score>> | null {
