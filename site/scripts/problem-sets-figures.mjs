@@ -141,7 +141,10 @@ let missing = 0;
 for (const s of SETS) {
   const set = await problemSet(s.slug);
   const html = renderToStaticMarkup(await Live({ params: Promise.resolve({ slug: s.slug }) }));
-  const qs = [set.example, ...set.questions].filter(Boolean).map(questionOut);
+  // chain 1010: with ERW_PROBLEMS_HTML naming a folder, each set's drawn page is kept there as <slug>.html, so that a test
+  // can read a sentence as the page draws it (a closing sentence is no figure and is not in the figures file)
+  if (process.env.ERW_PROBLEMS_HTML) fs.writeFileSync(path.join(process.env.ERW_PROBLEMS_HTML, `${s.slug}.html`), html);
+  const qs =[set.example, ...set.questions].filter(Boolean).map(questionOut);
   // a figure of a held table is drawn as "license needed" (components/Num.tsx, heldBy): counted as held, and it must not
   // be drawn as a number; every other figure must be found by its check key and its text
   const drawn = { figures: 0, found: 0, held: 0, missing: [], held_keys: [] };
