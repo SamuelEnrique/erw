@@ -16,6 +16,7 @@ import { one, tabOf } from "@/lib/tabs";
 import { Calculator } from "./Calculator";
 import { SeveranceDecisions } from "./Decisions";
 import { LeaseView } from "./lease/view";
+import { MarketingCosts, NotHere, RULES_TITLE } from "./words";
 
 // Session 40: severance tax engine v0 (Texas, Louisiana, New Mexico). The rules live in data/severance_rules.json, each
 // citing the statute or agency page whose text states it (docs/methods/severance.md); the default prices are the
@@ -65,6 +66,10 @@ async function CalculatorView() {
   const periods = new Set(Object.values(rules.states).flatMap((st) => Object.values(st.products)).flatMap((p) => p.options).flatMap((o) => o.certified?.prices.map((c) => c.period) ?? []));
   const held = (b: Record<string, MonthPrice>) => Object.fromEntries(Object.entries(b).filter(([m]) => periods.has(m)).map(([m, p]) => [m, { value: p.value, label: p.label }]));
   const means = { oil: wm.ok ? held(wm.data) : {}, gas: hm.ok ? held(hm.data) : {} };
+  // chain 1010, TAX-02: the page's hub price per Mcf in each month the rules file holds a Comptroller's average for,
+  // from the same monthly means; a month not held is not sent and its clause is not drawn
+  const hub = Object.fromEntries(Object.values(rules.states).flatMap((st) => st.well_values?.months ?? [])
+    .filter((x) => hm.ok && hm.data[x.month]).map((x) => [x.month, hm.ok ? hm.data[x.month].value : 0]));
   const w = wti.ok ? wti.data : null, h = hh.ok ? hh.data : null;
   const prices = {
     oil: w?.value ?? null, gas: h ? perMcf(h.value) : null,
@@ -83,7 +88,7 @@ async function CalculatorView() {
         </p>
         <p className="border-l-2 border-accent pl-2 text-muted">
           <strong>An estimate for education and planning, not tax advice.</strong> Deductions such as marketing costs vary by state: they are listed, and
-          computed only where the state&apos;s rule states them (Louisiana&apos;s transport charges on oil, New Mexico&apos;s royalties and trucking). New Mexico&apos;s
+          computed only where the state&apos;s rule states them (Louisiana&apos;s transport charges on oil, New Mexico&apos;s royalties and trucking).<MarketingCosts /> New Mexico&apos;s
           rates are the Taxation and Revenue Department&apos;s latest published table, for September 2026 to August 2027. Local taxes and federal royalties
           are not here, with one exception: New Mexico&apos;s ad valorem production tax, levied at the rate of the production unit&apos;s county district, is in
           the total when a district is chosen. A Texas or Louisiana total here holds no local tax. <Link href="/data/methods/severance">Method</Link>.
@@ -94,11 +99,14 @@ async function CalculatorView() {
         </p>
       </div>
       <Section title="Calculator">
-        <Calculator rules={rules} prices={prices} means={means} />
+        <Calculator rules={rules} prices={prices} means={means} hub={hub} />
         <Cite tables={[T]} note="Default prices only: EIA daily spot prices (WTI Cushing, Henry Hub). The tax rules are site/data/severance_rules.json, each with its statute or agency citation" />
         <p className="text-xs text-muted">Rules version {rules.version}.</p>
       </Section>
-      <Section title="Every rule, with its source">
+      {/* chain 1010, TAX-17 (29 December 2026): the title was "Every rule, with its source"; the list holds the rules this
+          page holds, and the line under the title names what it does not */}
+      <Section title={RULES_TITLE}>
+        <NotHere />
         {Object.entries(rules.states).map(([k, st]) => (
           <div key={k} className="mb-4">
             <h3 className="mb-1 text-base">{st.name}</h3>

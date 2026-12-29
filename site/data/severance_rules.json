@@ -7,9 +7,16 @@
     "The same day (TAX-11): the Texas certified prices of September, October and November 2026 are added from the Comptroller's two pages (gas 1.23, 1.24, 1.36 per Mcf, a 100 percent credit; oil 48.59, 50.29, 53.83 per barrel, no credit); the lists ended at August 2026.",
     "The same day (TAX-12, TAX-22): New Mexico's 35 district rates are those of TRD's table for 1 September 2026 to 31 August 2027 (11 differ from the table for April to August 2026; the range is 0.006855 to 0.017247), and the district note no longer calls the table's AD VAL column the equipment tax.",
     "The same day (TAX-15): Louisiana's Oilfield Site Restoration Fee is held for 1 July 2026 to 30 June 2027, 0.04 a barrel of oil and condensate and 0.004 per Mcf of gas (RIB No. 26-016); a month outside that year has no fee here. No Louisiana fee was held before.",
-    "The same day (TAX-09): Texas oil and condensate hold the restimulation exemption the gas product held (tx_oil_restim, tx_cond_restim), by Sec. 202.062(c)."
+    "The same day (TAX-09): Texas oil and condensate hold the restimulation exemption the gas product held (tx_oil_restim, tx_cond_restim), by Sec. 202.062(c).",
+    "The same day, words only, no rate (TAX-02, TAX-20): Texas holds the Comptroller's statewide average gas sale values of January 2026 and July 2025 (well_values), which the page sets beside its hub price; Louisiana gas holds the pressure base of its Mcf, 15.025 pounds per square inch absolute, from La. R.S. 47:633 (pressure_base)."
   ],
   "sources": {
+    "tx_cpa_county_avg": {
+      "publisher": "Texas Comptroller of Public Accounts",
+      "title": "County Average Natural Gas Sale Values",
+      "url": "https://comptroller.texas.gov/taxes/natural-gas/county-average/",
+      "read_on": "2026-12-29"
+    },
     "tx_cpa_oil": {
       "publisher": "Texas Comptroller of Public Accounts",
       "title": "Crude Oil Production Tax",
@@ -117,7 +124,16 @@
   "states": {
     "TX": {
       "name": "Texas",
-      "basis_note": "Texas taxes the market value of oil, gas and condensate (the Comptroller's pages). Marketing costs: the Comptroller publishes an 'Audit Policy on Natural Gas Marketing Costs' that this page did not read, so no deduction is computed.",
+      "basis_note": "Texas taxes the market value of oil, gas and condensate (the Comptroller's pages). Marketing costs: the Comptroller publishes an 'Audit Policy on Natural Gas Marketing Costs' that this page did not read, so no deduction is computed. Read on 29 December 2026, that page says only: \"This webpage originated as an attachment to Audit Policy #116. AP #116 is being replaced by a rule.\" No deduction is computed: type a price net of the marketing costs.",
+      "well_values": {
+        "cite": "tx_cpa_county_avg",
+        "quote": "Natural gas prices were compiled and averaged from monthly producers' natural gas tax reports for each county. The average sale values shown reflect the \"wellhead\" value of casinghead gas from oil wells and natural gas from gas wells.",
+        "note": "Chain 1010, TAX-02 (29 December 2026). The Comptroller's line \"Average Statewide Prices Per MCF\" of each production period, typed from its page; the page's hub price of the same month is worked out from the price table when the page is drawn, never typed.",
+        "months": [
+          { "month": "2026-01", "gas_well": 4.50, "casinghead": 3.77, "published": "May 20, 2026", "url": "https://comptroller.texas.gov/taxes/natural-gas/county-average/01-2026.php" },
+          { "month": "2025-07", "gas_well": 3.50, "casinghead": 3.94, "published": "Sept. 30, 2025", "url": "https://comptroller.texas.gov/taxes/natural-gas/county-average/07-2025.php" }
+        ]
+      },
       "products": {
         "oil": {
           "unit": "bbl",
@@ -918,6 +934,14 @@
         },
         "gas": {
           "unit": "Mcf",
+          "pressure_base": {
+            "psia": 15.025,
+            "other_psia": 14.65,
+            "other_where": "Texas",
+            "cite": "la_rs_47_633",
+            "quote": "ten cents per thousand cubic feet measured at a base pressure of 15.025 pounds per square inch absolute and at the temperature base of sixty degrees Fahrenheit",
+            "note": "Chain 1010, TAX-20 (29 December 2026). La. R.S. 47:633(5)(a)(i) measures the taxed Mcf at 15.025 pounds per square inch absolute. A volume measured at another base is converted by the ratio of the two pressures (the statute: \"in accordance with the Ideal Gas Laws\"), so the page works out other_psia over psia and draws it to three decimals. That 14.65 is the base of a Texas volume is the owner's list of 29 December 2026: no page stating it was read."
+          },
           "base": [
             {
               "id": "la_gas",

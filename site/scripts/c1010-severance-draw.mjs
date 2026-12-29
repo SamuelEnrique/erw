@@ -43,7 +43,7 @@ if (spec.calc) {
     try {
       first = {}; at = 0;
       for (const [k, v] of Object.entries(o)) { if (!ORDER.includes(k)) throw new Error(`no input ${k}`); first[ORDER.indexOf(k)] = v; }
-      const html = renderToStaticMarkup(h(Calculator, { rules, prices, means: spec.means }));
+      const html = renderToStaticMarkup(h(Calculator, { rules, prices, means: spec.means, hub: spec.hub }));
       out.calc[name] = { html, words: words(html), shut: shut(html), tips: tips(html) };
     } catch (e) { out.errors[`calc ${name}`] = String(e?.message ?? e); }
     first = null;
@@ -54,7 +54,7 @@ if (spec.lease) {
   for (const [name, text] of Object.entries(spec.lease)) {
     try {
       first = null; at = 0;
-      const html = renderToStaticMarkup(h(LeaseTool, { rules, prices: book, initial: { text, source: "a case" } }));
+      const html = renderToStaticMarkup(h(LeaseTool, { rules, prices: book, initial: text === "" ? undefined : { text, source: "a case" } }));
       out.lease[name] = { html, words: words(html), shut: shut(html), tips: tips(html) };
     } catch (e) { out.errors[`lease ${name}`] = String(e?.message ?? e); }
   }
@@ -77,4 +77,12 @@ if (spec.decisions) {
   out.decisions = { list: D.SEVERANCE_DECISIONS, words: words(html), shut: shut(html), tips: tips(html) };
 }
 if (spec.help) out.help = { columns: L.COLUMN_HELP, sample: L.SAMPLE_CSV };
+// Part 2 of the list: the sentences the page's server part draws around the calculator (app/severance/words.tsx), and
+// the library's two word functions on given hub prices
+if (spec.page) {
+  const W = await import("../app/severance/words.tsx");
+  const one = (C) => { const html = renderToStaticMarkup(h(C, {})); return { html, words: words(html), shut: shut(html) }; };
+  out.page = { title: W.RULES_TITLE, marketing: one(W.MarketingCosts), notHere: one(W.NotHere) };
+}
+if (spec.wellValues) out.wellValues = Object.fromEntries(Object.entries(spec.wellValues).map(([name, hub]) => [name, S.wellValueWords(rules.states.TX.well_values, hub)]));
 process.stdout.write(JSON.stringify(out));

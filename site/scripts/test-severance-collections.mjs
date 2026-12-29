@@ -36,8 +36,15 @@ console.log(`     ${tip}`);
 ok(tip.includes("$6,729,074,711 for fiscal 2025 against $5,383,668,225 collected (25.0 percent above)") && tip.includes("$7,215,622,875 for fiscal 2026 against $5,876,551,070 collected (22.8 percent above)"),
   "the hover gives both fiscal years at the default price: $6,729,074,711 against $5,383,668,225 (25.0 percent above), $7,215,622,875 against $5,876,551,070 (22.8)");
 ok(tip.includes("23.0 percent above for fiscal 2025 and 22.1 percent above for fiscal 2026"), "the hover gives the first purchase price's 23.0 and 22.1 percent");
-ok(tip.includes("It was measured for Texas oil") && tip.includes("No other state's collections, nor gas, are in these figures.") && !tip.includes("ceiling") && tip.includes("Source: Texas Comptroller, Historical All Funds (Excluding Trusts) Revenue") && tip.includes("Not measured here:"),
+// chain 1010, TAX-03 (29 December 2026): the hover also gives Texas gas, on the cross-check's two gas rows at the tool's
+// 1.034 MMBtu per Mcf, so its line "No other state's collections, nor gas, are in these figures." lost ", nor gas"
+ok(tip.includes("It was measured for Texas oil") && tip.includes("No other state's collections are in these figures.") && !tip.includes("ceiling") && tip.includes("Source: Texas Comptroller, Historical All Funds (Excluding Trusts) Revenue") && tip.includes("Not measured here:"),
   "the hover says it is Texas oil, its source and what is not measured");
+const gasOf = (r) => cross.rows.find((x) => x.what.startsWith(`Texas natural gas production tax, fiscal ${r.fiscal_year}:`));
+ok(copy.texas_gas.length === 2 && copy.texas_gas.every((r) => { const x = gasOf(r); return x && x.ours === r.ours_usd && x.theirs === r.collected_usd; }),
+  "the two Texas gas rows the page reads equal the replication's cross-check, to the dollar");
+ok(tip.includes("On Texas gas:") && tip.includes("one Mcf priced as 1.034 MMBtu") && tip.includes("14.7 percent above the whole natural gas production tax collected in fiscal 2025") && tip.includes("50.0 percent above the whole natural gas production tax collected in fiscal 2026"),
+  "the hover gives gas at 1.034 MMBtu per Mcf: 14.7 percent above for fiscal 2025, 50.0 for fiscal 2026");
 ok(words(html).includes("$4,695.22") && words(html).includes("$102,070.00"), "no figure that stands moves: the calculator opens on gross $102,070.00 and tax $4,695.22, as before");
 console.log(`${n - failed} of ${n} passed`);
 if (failed) process.exitCode = 1;

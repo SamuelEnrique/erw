@@ -31,7 +31,10 @@ class TheCollectionsHover(unittest.TestCase):
     def test_the_hover_speaks_of_texas_oil(self):
         page = read("site", "app", "severance", "Calculator.tsx")
         self.assertIn("It was measured for Texas oil", page)
-        self.assertIn("No other state&apos;s collections, nor gas, are in these figures.", page)
+        # chain 1010, TAX-03 (29 December 2026): the hover gives Texas gas too (the cross-check's two gas rows), so the
+        # line that read "No other state's collections, nor gas, are in these figures." no longer says ", nor gas"
+        self.assertIn("No other state&apos;s collections are in these figures.", page)
+        self.assertIn("On Texas gas:", page)
         self.assertNotIn("is a ceiling", page)
 
     def test_the_drawn_hover(self):
