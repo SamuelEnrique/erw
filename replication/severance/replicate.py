@@ -147,10 +147,29 @@ def credit_percent(option, period):
     return 0.0
 
 
+class NotHeld(ValueError):
+    """Chain 1010, TAX-10: a rule the rules file holds by period has no row for the production month."""
+
+
+def period_row(item, month):
+    """The row of a rule's "periods" that covers a production month (YYYY-MM, both ends included); with no month, the
+    latest row, which is what the calculator uses. None when the rule is not held by period."""
+    rows = item.get("periods")
+    if not rows:
+        return None
+    if month is None:
+        return rows[-1]
+    row = next((q for q in rows if q["from"] <= month <= q["to"]), None)
+    if row is None:
+        raise NotHeld(f"{item['name']}: no rate for {month} is held ({rows[0]['from']} to {rows[-1]['to']})")
+    return row
+
+
 def tax(rules, state, product, volume, price, variant=None, district_rate=0.0, royalty_pct=0.0, trucking=0.0, transport=0.0,
-        option=None, param=None, period=None, credit=None, credit_period=None):
+        option=None, param=None, period=None, credit=None, credit_period=None, month=None):
     """One month of one product: the value, each base tax, the tax at the base rate, the tax with one reduced rate and
-    the credit, the savings and the fees."""
+    the credit, the savings and the fees. `month`: the production month, for a rule held by period (Louisiana's gas
+    rate, its horizontal well shares, its inactive and orphan rates)."""
     st = rules.j["states"][state]
     p = st["products"][product]
     gross = volume * price
@@ -165,7 +184,10 @@ def tax(rules, state, product, volume, price, variant=None, district_rate=0.0, r
     lines = []
     for b in p["base"]:
         rate = b["rate"]
-        if rate == "variant":
+        held = period_row(b, month) if month else None
+        if held is not None:
+            rate = held["rate"]
+        elif rate == "variant":
             rate = next((v["rate"] for v in p["variants"] if v["id"] == variant), p["variants"][0]["rate"])
         elif rate == "district":
             rate = district_rate
@@ -178,6 +200,9 @@ def tax(rules, state, product, volume, price, variant=None, district_rate=0.0, r
     effects = []      # what the page states for each rule applied: a percent of value, cents a unit, or a percent exempt or credited
     if option:
         o = next(q for q in p["options"] if q["id"] == option and q["group"] == "rate")
+        held = period_row(o, month) if month else None
+        if held is not None:
+            o = dict(o, **{k: held[k] for k in ("rate", "pct") if k in held})
         first_rate, first_tax = lines[0][1], lines[0][2]
         kind = o["kind"]
         if kind == "rate":
@@ -339,7 +364,7 @@ def analyse(rules, rows, book, ticks=None):
                     lines.append({"r": r, "product": product, "price": None})
                     continue
                 price = held[0]
-            kw = dict(transport=r["transport"] if r["state"] == "LA" else 0.0)
+            kw = dict(transport=r["transport"] if r["state"] == "LA" else 0.0, month=r["month"])
             # chain 1010, TAX-01: condensate too, since the rules file gives it the oil product's two variants
             if r["state"] == "LA" and rules.product("LA", product).get("variants"):
                 kw["variant"] = "la_oil_post2025" if r["completion"] and r["completion"] >= "2025-07-01" else "la_oil_pre2025"
@@ -353,9 +378,22 @@ def analyse(rules, rows, book, ticks=None):
                     return tax(rules, r["state"], product, vol, price, credit=rule, credit_period=r["month"], **kw)["with"]
                 return tax(rules, r["state"], product, vol, price, option=rule, param=param, period=r["month"], **kw)["with"]
 
-            base = tax(rules, r["state"], product, vol, price, **kw)
-            flags = [f for f in met(rules, rows, mine, r, product, vol) if rules.option(r["state"], product, f)]
-            saves = {f: base["base"] - alone(f) for f in flags}
+            # chain 1010, TAX-10: a month no row of a rule held by period covers shows no dollars, as a month with no
+            # price does; a flagged rule with no row for the month is not flagged; a ticked one is not applied
+            try:
+                base = tax(rules, r["state"], product, vol, price, **kw)
+            except NotHeld:
+                lines.append({"r": r, "product": product, "price": None})
+                continue
+            flags, saves = [], {}
+            for f in met(rules, rows, mine, r, product, vol):
+                if not rules.option(r["state"], product, f):
+                    continue
+                try:
+                    saves[f] = base["base"] - alone(f)
+                except NotHeld:
+                    continue
+                flags.append(f)
             own = [o for o in (rules.option(r["state"], product, t) for t in ticks.get(r["key"], [])) if o]
             rate = next((o for o in own if o["group"] == "rate"), None)
             cred = next((o for o in own if o["group"] == "credit"), None)
@@ -366,7 +404,10 @@ def analyse(rules, rows, book, ticks=None):
                     opt.update(option=rate["id"], period=r["month"], param=r["hcg"] if rate["id"] == "tx_hcg" and r["hcg"] is not None else None)
                 if cred:
                     opt.update(credit=cred["id"], credit_period=r["month"])
-                with_ticked = tax(rules, r["state"], product, vol, price, **kw, **opt)["with"]
+                try:
+                    with_ticked = tax(rules, r["state"], product, vol, price, **kw, **opt)["with"]
+                except NotHeld:
+                    with_ticked = base["base"]
             info = ["nm_district"] if r["state"] == "NM" and any(b["rate"] == "district" for b in rules.product("NM", product)["base"]) else []
             lines.append({"r": r, "product": product, "price": price, "base": base["base"], "with": with_ticked,
                           "fees": sum(a for _, a in base["fees"]), "flags": flags, "saves": saves, "info": info,

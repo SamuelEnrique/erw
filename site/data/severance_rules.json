@@ -4,6 +4,7 @@
   "changes": [
     "2026-12-29.1 (chain 1010, session 49101), each from a document read on 29 December 2026 and named in its rule: Louisiana condensate takes the oil product's two rates by the well's completion, as the Department of Revenue's return has them (TAX-01).",
     "The same day, for the owner's ruling (TAX-06): Louisiana condensate takes the transport deduction oil takes, by the second sentence of La. R.S. 47:633(A)(4); it had none since 29 November 2026.",
+    "The same day (TAX-10): Louisiana's gas rate, its horizontal well shares and its inactive and orphan well rates are held by period from July 2022 (\"periods\"), from the Department's rate page and the instructions of its two returns; the lease tool takes the row that covers the month.",
     "The same day (TAX-09): Texas oil and condensate hold the restimulation exemption the gas product held (tx_oil_restim, tx_cond_restim), by Sec. 202.062(c)."
   ],
   "sources": {
@@ -88,6 +89,18 @@
       "publisher": "Louisiana Department of Revenue",
       "title": "Form R-9015i (7/26), Instructions for Form R-9015 (SEV O-1D), Oil and/or Condensate Severance Tax Return - Lease Detail",
       "url": "https://dam.ldr.la.gov/taxforms/9015i-7-26.pdf",
+      "read_on": "2026-12-29"
+    },
+    "la_faq_gas_rate": {
+      "publisher": "Louisiana Department of Revenue",
+      "title": "What is the severance tax rate for natural gas? (the full, inactive, orphan and horizontal rates per Mcf of the last five fiscal years)",
+      "url": "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/severance-taxes/what-is-the-severance-tax-rate-for-natural-gas/",
+      "read_on": "2026-11-26"
+    },
+    "la_r9036i_2026": {
+      "publisher": "Louisiana Department of Revenue",
+      "title": "Form R-9036i (7/26), Instructions for Form R-9036 (SEV G-1D), Gas Severance Tax Return - Lease Detail",
+      "url": "https://dam.ldr.la.gov/taxforms/9036i-7-26.pdf",
       "read_on": "2026-12-29"
     }
   },
@@ -775,7 +788,14 @@
               "what": "3.125 percent of value (6.25 percent if production commences on or after October 1, 2028)",
               "how_long": "Ten years",
               "cite": "la_rs_47_633",
-              "quote": "shall, in the case of oil, be subject to a severance tax rate of three and one hundred twenty-five thousandths percent of its value at the time and place of severance ... for a period of ten years if the production commences before October 1, 2028"
+              "quote": "shall, in the case of oil, be subject to a severance tax rate of three and one hundred twenty-five thousandths percent of its value at the time and place of severance ... for a period of ten years if the production commences before October 1, 2028",
+              "periods": [
+                { "from": "2022-07", "to": "2024-09", "rate": 0.0625 },
+                { "from": "2024-10", "to": "2027-06", "rate": 0.03125 }
+              ],
+              "periods_cite": "la_r9015i_2026",
+              "periods_quote": "Inactive reduced rate well - Oil - For periods prior to October 1, 2024 - 6.25 percent of value; for periods beginning on or after October 1, 2024 - 3.125 percent of value.",
+              "periods_note": "Chain 1010, TAX-10: the return's instructions give the rate before 1 October 2024 with no first month; the rows here start in July 2022, where the gas rows start, and end in June 2027, the last month the instructions of 7/26 cover."
             },
             {
               "id": "la_oil_orphan",
@@ -787,7 +807,14 @@
               "what": "1.565 percent of value (3.125 percent if production commences on or after October 1, 2028)",
               "how_long": "Ten years",
               "cite": "la_rs_47_633",
-              "quote": "in the case of oil, be subject to a severance tax rate of one and five hundred sixty-five thousandths percent of its value at the time and place of severance"
+              "quote": "in the case of oil, be subject to a severance tax rate of one and five hundred sixty-five thousandths percent of its value at the time and place of severance",
+              "periods": [
+                { "from": "2022-07", "to": "2024-09", "rate": 0.03125 },
+                { "from": "2024-10", "to": "2025-06", "rate": 0.015625 },
+                { "from": "2025-07", "to": "2027-06", "rate": 0.01565 }
+              ],
+              "periods_cite": "la_r9015i_2026",
+              "periods_quote": "Orphan reduced rate well - For periods prior to October 1, 2024 - 3.125 percent of value; for periods beginning on October 1, 2024, through June 30, 2025 - 1.5625 percent of value; and for periods beginning on or after July 1, 2025 - 1.565 percent of value."
             },
             {
               "id": "la_oil_horizontal",
@@ -801,7 +828,17 @@
               "cite": "la_rib_26_014",
               "quote": "Because the FY 27 average oil price is above $70 and at or below $80 per barrel , the severance tax exemption for horizontal oil wells is 80% .",
               "cite2": "la_rs_47_633",
-              "quote2": "The exemption for oil shall extend for a period of twenty-four months or until payout of the well cost is achieved, whichever comes first."
+              "quote2": "The exemption for oil shall extend for a period of twenty-four months or until payout of the well cost is achieved, whichever comes first.",
+              "periods": [
+                { "from": "2022-07", "to": "2023-06", "pct": 60 },
+                { "from": "2023-07", "to": "2024-06", "pct": 60 },
+                { "from": "2024-07", "to": "2025-06", "pct": 80 },
+                { "from": "2025-07", "to": "2026-06", "pct": 80 },
+                { "from": "2026-07", "to": "2027-06", "pct": 80 }
+              ],
+              "periods_cite": "la_r9015i_2026",
+              "periods_quote": "Horizontal Rate - Wells completed before July 1, 2025 7/22 - 6/23 5.0% of the value 7/23 - 6/24 5.0% of the value 7/24 - 6/25 2.5% of the value 7/25 - 6/26 2.5% of the value 7/26 - 6/27 2.5% of the value",
+              "periods_note": "Chain 1010, TAX-10: the exempt share of each fiscal year, worked from the return's horizontal rate against the full 12.5 percent: 5.0 percent of value leaves 60 percent exempt, 2.5 percent leaves 80. For a well completed on or after 1 July 2025 the return gives 1.3 percent of value, 80 percent off the 6.5 percent rate."
             },
             {
               "id": "la_oil_deep",
@@ -841,7 +878,17 @@
               "cite": "la_rib_26_013",
               "quote": "The natural gas severance tax rate effective July 1, 2026, through June 30, 2027, has been set at 15.14 cents per thousand cubic feet (MCF)",
               "cite2": "la_rs_47_633",
-              "quote2": "The gas tax rate provided in Subparagraph (a) of this Paragraph shall be adjusted annually on July first for the ensuing twelve calendar months"
+              "quote2": "The gas tax rate provided in Subparagraph (a) of this Paragraph shall be adjusted annually on July first for the ensuing twelve calendar months",
+              "periods": [
+                { "from": "2022-07", "to": "2023-06", "rate": 0.177 },
+                { "from": "2023-07", "to": "2024-06", "rate": 0.251 },
+                { "from": "2024-07", "to": "2025-06", "rate": 0.098 },
+                { "from": "2025-07", "to": "2026-06", "rate": 0.1052 },
+                { "from": "2026-07", "to": "2027-06", "rate": 0.1514 }
+              ],
+              "periods_cite": "la_faq_gas_rate",
+              "periods_quote": "Full Rate : Per MCF 7/22 through 6/23 : $.177 7/23 through 6/24 : $.251 7/24 through 6/25 : $.098 7/25 through 6/26 : $.1052 7/26 through 6/27 : $.1514",
+              "periods_note": "Chain 1010, TAX-10 (29 December 2026): the rate by production month, each row typed from the Department's page, which the gas return's instructions of 7/26 (la_r9036i_2026) repeat in cents. The lease tool takes the row that covers the month and shows no dollars for a month no row covers; the calculator, which asks for no month, uses the last row."
             }
           ],
           "fees": [],
@@ -882,7 +929,17 @@
               "what": "25 percent of the gas rate: 3.785 cents per Mcf for July 1, 2026 to June 30, 2027",
               "how_long": "Ten years",
               "cite": "la_rib_26_013",
-              "quote": "the inactive gas reduced tax rate is 3.785 cents per MCF"
+              "quote": "the inactive gas reduced tax rate is 3.785 cents per MCF",
+              "periods": [
+                { "from": "2022-07", "to": "2023-06", "rate": 0.0885 },
+                { "from": "2023-07", "to": "2024-06", "rate": 0.1255 },
+                { "from": "2024-07", "to": "2024-09", "rate": 0.049 },
+                { "from": "2024-10", "to": "2025-06", "rate": 0.0245 },
+                { "from": "2025-07", "to": "2026-06", "rate": 0.0263 },
+                { "from": "2026-07", "to": "2027-06", "rate": 0.03785 }
+              ],
+              "periods_cite": "la_faq_gas_rate",
+              "periods_quote": "Half Rate - Inactive gas : Per MCF 7/22 through 6/23 : $.0885 7/23 through 6/24 : $.1255 7/24 through 9/24 : $.049 10/24 through 6/25 : $.0245 7/25 through 6/26 : $.0263 7/26 through 6/27 : $.03785"
             },
             {
               "id": "la_gas_orphan",
@@ -894,7 +951,17 @@
               "what": "12.5 percent of the gas rate: 1.8925 cents per Mcf for July 1, 2026 to June 30, 2027",
               "how_long": "Ten years",
               "cite": "la_rib_26_013",
-              "quote": "the orphan gas reduced tax rate is 1.8925 cents per MCF"
+              "quote": "the orphan gas reduced tax rate is 1.8925 cents per MCF",
+              "periods": [
+                { "from": "2022-07", "to": "2023-06", "rate": 0.04425 },
+                { "from": "2023-07", "to": "2024-06", "rate": 0.06275 },
+                { "from": "2024-07", "to": "2024-09", "rate": 0.0245 },
+                { "from": "2024-10", "to": "2025-06", "rate": 0.01225 },
+                { "from": "2025-07", "to": "2026-06", "rate": 0.01315 },
+                { "from": "2026-07", "to": "2027-06", "rate": 0.018925 }
+              ],
+              "periods_cite": "la_faq_gas_rate",
+              "periods_quote": "Quarter Rate - Orphan Gas : Per MCF 7/22 through 6/23 : $.04425 7/23 through 6/24 : $.06275 7/24 through 9/24 : $.0245 10/24 through 6/25 : $.01225 7/25 through 6/26 : $.01315 7/26 through 6/27 : $.018925"
             },
             {
               "id": "la_gas_horizontal",
@@ -908,7 +975,17 @@
               "cite": "la_rib_26_014",
               "quote": "Because the FY 27 average natural gas price is at or below $4.50 per million BTU , the severance tax exemption for horizontal gas wells is 100%.",
               "cite2": "la_rs_47_633",
-              "quote2": "The exemption for gas produced from a well completed on or after July 1, 2025, shall extend for a period of eighteen months or until payout of the well cost is achieved, whichever comes first."
+              "quote2": "The exemption for gas produced from a well completed on or after July 1, 2025, shall extend for a period of eighteen months or until payout of the well cost is achieved, whichever comes first.",
+              "periods": [
+                { "from": "2022-07", "to": "2023-06", "pct": 80 },
+                { "from": "2023-07", "to": "2024-06", "pct": 80 },
+                { "from": "2024-07", "to": "2025-06", "pct": 100 },
+                { "from": "2025-07", "to": "2026-06", "pct": 100 },
+                { "from": "2026-07", "to": "2027-06", "pct": 100 }
+              ],
+              "periods_cite": "la_faq_gas_rate",
+              "periods_quote": "Horizontal Rate : Per MCF 7/22 through 6/23 : $.0354 7/23 through 6/24 : $.0502 7/24 through 6/25 : $.0000 7/25 through 6/26 : $.0000 7/26 through 6/27 : $.0000",
+              "periods_note": "Chain 1010, TAX-10: the exempt share of each fiscal year, worked from the Department's horizontal rate against its full rate: 3.54 cents of 17.7 and 5.02 cents of 25.1 are each a fifth, so 80 percent exempt; nothing is owed in the three years after."
             },
             {
               "id": "la_gas_deep",
