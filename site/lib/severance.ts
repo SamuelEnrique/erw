@@ -49,9 +49,13 @@ export type Product = {
   options: Option[]; variants?: { id: string; label: string; rate: number }[];
   // chain 1010, TAX-01: a sentence the page draws under the completion list, and the source it links (Louisiana condensate)
   variant_note?: string; variant_note_cite?: string;
+  // chain 1010, TAX-20: the pressure base of the state's Mcf (Louisiana gas), and another state's base to convert from
+  pressure_base?: { psia: number; other_psia: number; other_where: string; cite: string; quote: string };
 };
+/** Chain 1010, TAX-02: a publisher's average values at the well for some months (Texas gas), typed from its pages */
+export type WellValues = { cite: string; quote: string; months: { month: string; gas_well: number; casinghead: number; published: string; url: string }[] };
 export type State = {
-  name: string; basis_note: string; rates_as_of?: string;
+  name: string; basis_note: string; rates_as_of?: string; well_values?: WellValues;
   value_deduction?: { products: string[]; royalty?: boolean; label: string; cite: string; quote: string };
   products: Record<string, Product>;
 };
@@ -200,4 +204,37 @@ export function compute(rules: Rules, x: Input): Result {
     return { id: f.id, name: f.name, amount: x.volume * f.per_unit, cite: f.cite };
   });
   return { gross, taxable, perUnitValue, base, baseTotal, withTotal, savings: baseTotal - withTotal, applied, fees };
+}
+
+const MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const monthName = (m: string) => `${MONTH_NAMES[Number(m.slice(5, 7)) - 1]} ${m.slice(0, 4)}`;
+
+/** Chain 1010, TAX-02: the sentences beside the Texas gas price. The Comptroller's statewide averages are the rules
+ *  file's (typed from its pages, with their link); the hub price of each month is the page's own, per Mcf, given in
+ *  `hub` by month, and a month it does not hold drops its clause: no hub figure is typed. The first month of the list
+ *  is set beside the hub price; the second gives how far the hub price stood from the two averages. */
+export function wellValueWords(v: WellValues, hub: Record<string, number> | undefined): string[] {
+  const out: string[] = [];
+  const two = (x: number) => x.toFixed(2);
+  const [a, b] = v.months;
+  if (a) {
+    const h = hub?.[a.month];
+    out.push(`The Comptroller's statewide averages for ${monthName(a.month)} were USD ${two(a.gas_well)} per Mcf for gas wells and ${two(a.casinghead)} for casinghead gas${h !== undefined ? `, where this page's hub price gives ${two(h)}` : ""}.`);
+  }
+  const hb = b ? hub?.[b.month] : undefined;
+  if (b && hb !== undefined) {
+    const gaps = [b.gas_well, b.casinghead].map((x) => (hb / x - 1) * 100).sort((p, q) => p - q);   // negative: the hub price is under
+    const n = (g: number) => Math.round(Math.abs(g));
+    const [lo, hi] = gaps;
+    out.push(hi <= 0 ? `In ${monthName(b.month)} the hub price was ${n(hi)} to ${n(lo)} percent under them.`
+      : lo >= 0 ? `In ${monthName(b.month)} the hub price was ${n(lo)} to ${n(hi)} percent over them.`
+      : `In ${monthName(b.month)} the hub price was from ${n(lo)} percent under to ${n(hi)} percent over them.`);
+  }
+  return out;
+}
+
+/** Chain 1010, TAX-20: the sentence beside a product whose Mcf has a pressure base (Louisiana gas). The factor is worked
+ *  out here, the other base over the state's, and drawn to three decimals. */
+export function pressureWords(stateName: string, p: NonNullable<Product["pressure_base"]>): string {
+  return `${stateName}'s Mcf is measured at ${p.psia} pounds per square inch. Multiply a volume measured at ${p.other_psia}, as in ${p.other_where}, by ${(p.other_psia / p.psia).toFixed(3)} first.`;
 }

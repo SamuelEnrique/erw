@@ -23,9 +23,10 @@ export const COLUMN_HELP: Record<(typeof COLUMNS)[number], string> = {
   state: "TX, LA or NM",
   well_id: "any label; one well per label and state",
   month: "production month, YYYY-MM",
-  oil_bbl: "oil produced in the month, barrels",
-  gas_mcf: "gas produced in the month, Mcf",
-  condensate_bbl: "condensate produced in the month, barrels (TX, LA)",
+  // chain 1010, Part 2 (29 December 2026): TAX-19 on the oil and condensate columns, TAX-20 on the gas column
+  oil_bbl: "oil produced in the month, barrels. In New Mexico condensate is taxed as oil: put it in the oil column.",
+  gas_mcf: "gas produced in the month, Mcf. Louisiana's Mcf is measured at 15.025 pounds per square inch. Multiply a volume measured at 14.65, as in Texas, by 0.975 first.",
+  condensate_bbl: "condensate produced in the month, barrels (TX, LA). In New Mexico condensate is taxed as oil: put it in the oil column.",
   oil_price: "USD per bbl; blank: the month's WTI Cushing mean from the warehouse",
   gas_price: "USD per Mcf; blank: the month's Henry Hub mean (USD per MMBtu, times 1.034 MMBtu per Mcf)",
   condensate_price: "USD per bbl; blank: the month's WTI Cushing mean",
@@ -159,7 +160,8 @@ export function parseLease(text: string, rules: Rules): Parsed {
     for (const p of PRODUCTS) {
       const v = num(r[col[p]] ?? "", col[p], line, errors);
       if (v !== undefined) {
-        if (!rules.states[state].products[p]) { if (v > 0) errors.push({ line, message: `${rules.states[state].name} ${p} is not in the rules file; not computed` }); }
+        // chain 1010, TAX-19: a New Mexico row with condensate is told where it belongs
+        if (!rules.states[state].products[p]) { if (v > 0) errors.push({ line, message: `${rules.states[state].name} ${p} is not in the rules file; not computed${state === "NM" && p === "condensate" ? ". In New Mexico condensate is taxed as oil: put it in the oil column" : ""}` }); }
         else vol[p] = v;
       }
       const pr = num(r[`${p}_price`] ?? "", `${p}_price`, line, errors);

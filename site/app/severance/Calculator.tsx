@@ -4,8 +4,9 @@
 import { useMemo, useState } from "react";
 import { boxPrice, type MonthPrice } from "@/lib/severance";
 import { Tip } from "@/components/tool/ToolPage";
-import { compute, type Input, type Option, type Rules } from "@/lib/severance";
+import { compute, pressureWords, wellValueWords, type Input, type Option, type Rules } from "@/lib/severance";
 import collections from "@/data/severance_collections.json";
+import gasData from "@/data/forecast/gas.json";
 
 // the base rate on all of Texas's oil beside what Texas collected, said in a hover (decided by chain 795 on 29 November
 // 2026), with the Texas Comptroller's figures (data/severance_collections.json, from the replication's cross-check)
@@ -13,12 +14,16 @@ const whole = (v: number) => `$${v.toLocaleString("en-US", { maximumFractionDigi
 const above = (ours: number, theirs: number) => ((ours / theirs - 1) * 100).toFixed(1);
 const DEFAULT_PRICE = collections.texas_oil.filter((r) => r.price.startsWith("WTI"));
 const FIRST_PURCHASE = collections.texas_oil.filter((r) => !r.price.startsWith("WTI"));
+// chain 1010, TAX-03 (29 December 2026): the same cross-check's two gas rows. It priced one Mcf as one MMBtu; the tool
+// prices one Mcf as gas.json's btu_per_cf over 1,000 MMBtu since 29 November 2026, so ours is multiplied by that here
+const MMBTU_PER_MCF = gasData.btu_per_cf / 1000;
+const GAS = collections.texas_gas.map((r) => ({ ...r, ours_usd: r.ours_usd * MMBTU_PER_MCF }));
 
 const usd = (v: number) => `$${v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 const pct = (r: number) => `${(r * 100).toLocaleString("en-US", { maximumFractionDigits: 4 })}%`;
 const field = "w-full border border-rule bg-panel px-2 py-1 text-sm";
 
-export function Calculator({ rules, prices, means }: { rules: Rules; prices: { oil: number | null; gas: number | null; label: { oil: string; gas: string } }; means?: { oil: Record<string, MonthPrice>; gas: Record<string, MonthPrice> } }) {
+export function Calculator({ rules, prices, means, hub }: { rules: Rules; prices: { oil: number | null; gas: number | null; label: { oil: string; gas: string } }; means?: { oil: Record<string, MonthPrice>; gas: Record<string, MonthPrice> }; hub?: Record<string, number> }) {
   const [state, setState] = useState("TX");
   const products = Object.keys(rules.states[state].products);
   const [product, setProduct] = useState("oil");
@@ -128,7 +133,11 @@ export function Calculator({ rules, prices, means }: { rules: Rules; prices: { o
             <span><label htmlFor="sev-volume">Monthly volume, {prod.unit}</label>
               <Tip id="sev-volume-share" label="the volume and a share of it">
                 <span className="block">Every tax and fee here is in proportion to the volume: the whole well&apos;s or lease&apos;s month gives the whole tax, and one owner&apos;s share of the volume (a one-eighth royalty: the month&apos;s volume divided by 8) gives the tax on that share.</span>
-                <span className="block">Who bears the tax, the operator or each owner, is not a rule this page has read.</span>
+                {/* chain 1010, TAX-08 and TAX-18 (29 December 2026, the owner's sentences). The line here read "Who bears the
+                    tax, the operator or each owner, is not a rule this page has read."; that still holds for New Mexico */}
+                <span className="block" data-exempt-royalties="1">Take the royalties of the United States, Texas and its counties, schools and universities off the volume first. In Louisiana, the United States&apos; only.</span>
+                <span className="block" data-who-pays="1">Every owner bears the tax on his share, royalty owners included; the purchaser or operator withholds it (Tax Code Secs. 201.205 and 202.156; La. R.S. 47:632 and 47:636). A lease may say otherwise.</span>
+                <span className="block">Who bears the tax in New Mexico, the operator or each owner, is not a rule this page has read.</span>
               </Tip>
             </span>
             <input id="sev-volume" type="number" min={0} value={volume} onChange={(e) => setVolume(Math.max(0, Number(e.target.value)))} className={field} />
@@ -138,6 +147,19 @@ export function Calculator({ rules, prices, means }: { rules: Rules; prices: { o
           </label>
         </div>
         <p className="text-xs text-muted" data-price-label={box.from}>{box.from === "period" ? `The report period's price (an assumption, edit it): ${means![kind][inForce!].label}` : `Default price (an assumption, edit it): ${kind === "gas" ? prices.label.gas : prices.label.oil}`}. A hub price is not the value at the well, which is what the states tax.</p>
+        {/* chain 1010, Part 2 (29 December 2026): three sentences beside the price and the volume, each drawn for the
+            state and product it is about. TAX-02: the Comptroller's statewide averages are the rules file's, with the
+            link; the hub figures are this page's own, worked out when it is drawn. TAX-20: the factor is worked out
+            from the two pressure bases. TAX-19: New Mexico has no condensate product */}
+        {kind === "gas" && st.well_values ? (
+          <p className="text-xs" data-well-values={state}>{st.name} taxes gas at its value at the well. {wellValueWords(st.well_values, hub).join(" ")} Find your county at <a href={src(st.well_values.cite)?.url}>the Comptroller&apos;s page</a>.</p>
+        ) : null}
+        {prod.pressure_base ? (
+          <p className="text-xs" data-pressure-base={state}>{pressureWords(st.name, prod.pressure_base)} <Cite id={prod.pressure_base.cite} /></p>
+        ) : null}
+        {nm ? (
+          <p className="text-xs" data-nm-condensate="1">In New Mexico condensate is taxed as oil: put it in the oil column. Here, choose oil.</p>
+        ) : null}
         {/* chain 1010, TAX-01: the completion list is drawn for any product that has variants (Louisiana oil, and its
             condensate since the Department of Revenue's return gives both one pair of rates), with the product's own
             sentence under it when the rules file holds one */}
@@ -220,8 +242,11 @@ export function Calculator({ rules, prices, means }: { rules: Rules; prices: { o
                 <tr className="border-t border-ink font-semibold"><td className="py-1">Tax at the base rate
                   <Tip id="sev-base-collections" label="the tax at the base rate and what a state collects">
                     <span className="block">The base rate on a hub price is not what a state collects. It was measured for Texas oil: on all of Texas&apos;s oil, 4.6 percent of EIA&apos;s production at this tool&apos;s default price (WTI Cushing monthly means) is {DEFAULT_PRICE.map((r) => `${whole(r.ours_usd)} for fiscal ${r.fiscal_year} against ${whole(r.collected_usd)} collected (${above(r.ours_usd, r.collected_usd)} percent above)`).join(", and ")}. At EIA&apos;s Texas first purchase price: {FIRST_PURCHASE.map((r) => `${above(r.ours_usd, r.collected_usd)} percent above for fiscal ${r.fiscal_year}`).join(" and ")}.</span>
-                    <span className="block">Not measured here: {collections.not_measured}. No other state&apos;s collections, nor gas, are in these figures.</span>
-                    <span className="block">Source: {collections.source}.</span>
+                    <span className="block">Not measured here: {collections.not_measured}. No other state&apos;s collections are in these figures.</span>
+                    {/* chain 1010, TAX-03: gas, on the cross-check's own rows; the oil rows above stay as they were. The
+                        line above read "No other state's collections, nor gas, are in these figures." */}
+                    <span className="block" data-gas-collections="1">On Texas gas: 7.5 percent of EIA&apos;s marketed production at the Henry Hub monthly mean, one Mcf priced as {MMBTU_PER_MCF} MMBtu, is {GAS.map((r) => `${above(r.ours_usd, r.collected_usd)} percent above the whole natural gas production tax collected in fiscal ${r.fiscal_year}`).join(" and ")}. Not measured: {collections.gas_not_measured}.</span>
+                    <span className="block">Source: {collections.source}. For gas: {collections.gas_source}.</span>
                   </Tip>
                 </td><td className="text-right font-mono">{usd(r.baseTotal)}</td><td /></tr>
                 {r.applied.map((a) => (

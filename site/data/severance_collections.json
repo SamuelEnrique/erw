@@ -7,5 +7,12 @@
   { "fiscal_year": 2026, "price": "WTI Cushing monthly mean, the tool's default", "ours_usd": 7215622875, "collected_usd": 5876551070 },
   { "fiscal_year": 2025, "price": "Texas first purchase price (EIA)", "ours_usd": 6621844278, "collected_usd": 5383668225 },
   { "fiscal_year": 2026, "price": "Texas first purchase price (EIA)", "ours_usd": 7175971817, "collected_usd": 5876551070 }
+ ],
+ "gas_about": "Chain 1010, TAX-03 (29 December 2026): the two Texas natural gas rows of the same cross-check, copied to the dollar. The cross-check priced one Mcf as one MMBtu, as the tool did until 29 November 2026; the page multiplies ours_usd by the tool's MMBtu per Mcf (site/data/forecast/gas.json, btu_per_cf over 1,000) when it draws the hover, so the percent shown is the tool's rule as it stands. Production of July to June stands against a fiscal year of collections.",
+ "gas_source": "Texas Comptroller, Historical All Funds (Excluding Trusts) Revenue; EIA, Texas Natural Gas Marketed Production (released 30 October 2026); EIA daily Henry Hub spot prices",
+ "gas_not_measured": "Henry Hub is not the price at a Texas well; high-cost gas pays a reduced rate and low-producing wells earned a 100 percent credit in every period the Comptroller certified; marketing costs are deducted; and the Comptroller's figure also holds the condensate tax",
+ "texas_gas": [
+  { "fiscal_year": 2025, "price": "Henry Hub monthly mean, one Mcf priced as one MMBtu", "ours_usd": 2749852795, "collected_usd": 2479282624 },
+  { "fiscal_year": 2026, "price": "Henry Hub monthly mean, one Mcf priced as one MMBtu", "ours_usd": 3531268715, "collected_usd": 2434406070 }
  ]
 }
