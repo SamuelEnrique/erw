@@ -156,8 +156,6 @@ your-own-balancing-authority,b7,peak,read,,,,35086.0
 your-own-balancing-authority,b7,growth_tva,read,,,,7.15
 your-own-balancing-authority,b7,growth_ercot,read,,,,27.22
 your-own-balancing-authority,b7,diff,calc,diff,growth_ercot,growth_tva,20.07
-your-own-balancing-authority,b7,ll_tva,read,,,,0
-your-own-balancing-authority,b7,ll_ercot,read,,,,67
 a-forecasts-report-card,fx,erw,read,,,,5.49
 a-forecasts-report-card,fx,operator,read,,,,2.376
 a-forecasts-report-card,fx,diff,calc,diff,erw,operator,3.1140000000000003

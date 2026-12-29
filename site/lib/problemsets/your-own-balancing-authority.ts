@@ -15,7 +15,7 @@ import { argmax, calc, fig, monthWords, open, type Built, type Meta, type SetGui
 
 const A = "regions/authority/tva.json", E = "regions/authority/erco.json", C = "regions/authority/ciso.json";
 const OWN = "eia860m_operating_generators", PLAN = "eia860m_planned_generators", RET = "eia860m_retired_generators";
-const GEN = "eia930_region_fuel_hourly", CO2 = "eia930_all_emissions", TRADE = "ba_trade_partners", DEMAND = "eia930_ba_demand_hourly", LL = "large_load_public";
+const GEN = "eia930_region_fuel_hourly", CO2 = "eia930_all_emissions", TRADE = "ba_trade_partners", DEMAND = "eia930_ba_demand_hourly";
 type Row = { year: number; technology_group: string; mw: number; generators: number };
 type Authority = {
   code: string; name: string; region: string;
@@ -37,7 +37,7 @@ export const META: Meta = {
 export const GUIDE_ENTRY: SetGuide = {
   can: "read a balancing authority's own facts, compare a fleet's share of capacity with its share of generation, and say whom an authority leans on and how clean its power is",
   grids: ["the Tennessee Valley Authority", "ERCOT", "CAISO", "any balancing authority of the lower 48"],
-  tables: [OWN, PLAN, RET, GEN, CO2, TRADE, DEMAND, LL],
+  tables: [OWN, PLAN, RET, GEN, CO2, TRADE, DEMAND],
   skills: ["MW against MWh", "a share of a total", "capacity against generation", "net against gross exchange", "a ratio", "percentage points"],
   order: ["b1", "b2", "b6", "b3", "b4", "b5", "b7"],
   files: [A, E, C],
@@ -153,17 +153,20 @@ export async function build(): Promise<Built> {
 
   // ---------------------------------------------------------------- b7: its size and growth, against ERCOT
   const pk = fig(A, ["size", "peak_mw"], "MW"), ga = fig(A, ["size", "growth_since_2019_pct"], "%"), ge = fig(E, ["size", "growth_since_2019_pct"], "%");
-  const gd = calc("diff", ge, ga, "percentage points"), le = fig(E, ["large_loads", "count"], "rows"), la = fig(A, ["large_loads", "count"], "rows");
+  // chain 1010 (TEA-19): the question no longer asks how many public large-load rows are placed in each authority (none
+  // and 67 when it was dropped). The rows are the public documents the ERW has read, so the two counts set beside each
+  // other said how much had been read for each authority, not how much load had asked to connect there
+  const gd = calc("diff", ge, ga, "percentage points");
   const q7: Question = {
-    id: "b7", tables: [DEMAND, LL],
+    id: "b7", tables: [DEMAND],
     // session 10229 (the problems audit, finding 6): the growth is of the year's average demand (docs/methods/
     // authority_facts.md), not of the peak the question has just asked for, and the question says so
-    q: `What was the ${nm}'s highest demand and when, how much did its average demand grow from 2019 to ${a.size.growth_year}, and ERCOT's growth was how many points more? How many public large-load rows are placed in each?`,
-    answer: ["Peak ", pk, ` at ${a.size.peak_local} local time (${a.size.tz}); growth since 2019 `, ga, ", ERCOT's ", ge, ": ", gd, " more. Public large-load rows: the TVA ", la, ", ERCOT ", le, "."],
+    q: `What was the ${nm}'s highest demand and when, how much did its average demand grow from 2019 to ${a.size.growth_year}, and ERCOT's growth was how many points more?`,
+    answer: ["Peak ", pk, ` at ${a.size.peak_local} local time (${a.size.tz}); growth since 2019 `, ga, ", ERCOT's ", ge, ": ", gd, " more."],
     line: [ge, " - ", ga, " = ", gd],
     steps: [["size, peak_mw and peak_local in tva.json: ", pk, `, ${a.size.peak_local}.`], ["size, growth_since_2019_pct, the newest whole year's average demand against 2019's: the TVA ", ga, ", ERCOT ", ge, "."],
-      ["Subtract: ", ge, " - ", ga, " = ", gd, "."], ["large_loads, count in each file: ", la, " and ", le, "."]],
-    why: "Demand growth since 2019 is where new load shows first; the large-load rows are the public announcements the ERW has read, not every request an authority has received.",
+      ["Subtract: ", ge, " - ", ga, " = ", gd, "."]],
+    why: "Demand growth since 2019 is where new load shows first.",
   };
 
   return { example, questions: [q1, q2, q3, q4, q5, q6, q7] };
