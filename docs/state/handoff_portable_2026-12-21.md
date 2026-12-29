@@ -230,7 +230,7 @@ not only with this laptop's tracking refs: **0 local commits are missing from or
 | `erw-c990` (made 22 December) | `wip/c990-launch-audit`, `df07c7ff2c` | 13 untracked files (10 under `site/`, 3 of the geothermal additions table: method, script, variables), each byte-identical to `origin/main`'s | committed as they stood on the branch (`3d96032e87`), pushed as a fast-forward |
 | `erw`, `erw-c305-m`, `erw-c305-r` | as on 21 December | the same 5, 12 and 179 untracked files | nothing needed: compared by hash, all 196 are in the `wip/handoff-erw*` branches |
 | `erw-c303`, `erw-c915` | as on 21 December | the same 11 held rows; the same 10 `.pyc` files | nothing done, for the reasons in section 1 |
-| the other 23 | as on 21 December | clean, on origin | nothing needed |
+| the other 24 | as on 21 December | clean, on origin | nothing needed |
 
 Pushes: `wip/c990-launch-audit` (`df07c7ff2c..3d96032e87`, exit 0) and this page on `wip/handoff-portable`. No
 `wip/handoff2-*` branch was needed, so none exists.
