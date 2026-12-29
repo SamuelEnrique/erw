@@ -29,6 +29,27 @@ export const STATUS_WORDS: Record<string, string> = {
   filed: "Filed", open: "Open for comment", scheduled: "Scheduled", issued: "Issued", announced: "Announced",
 };
 export const GRID_WORDS: Record<string, string> = { ercot: "ERCOT", pjm: "PJM", miso: "MISO", caiso: "CAISO", nyiso: "NYISO", isone: "ISO-NE", spp: "SPP" };
+/** Chain 1010 (AST-14): the State filter's hover. A record is made of Federal Register documents or of news releases
+ *  (the document ids of the news feeds in the record's history: the NRC's, DOE's and the California commission's). A
+ *  release's text is not held, so its state is read from its title alone, and most carry none. releasesOf counts the
+ *  records made of releases only and those of them with no state; stateWhy adds the sentence while more than half
+ *  have none. Counted from the page's own rows: nothing typed. */
+export const RELEASE_FEEDS = ["nrc", "doe", "cpuc"];
+export function releasesOf(rows: { history?: string[]; states?: string[] }[]): { releases: number; noState: number } {
+  let releases = 0, noState = 0;
+  for (const r of rows) {
+    const ids = (r.history ?? []).flatMap((h) => (h.split(" ")[3] ?? "").split(",").filter(Boolean));
+    if (!ids.length || !ids.every((d) => RELEASE_FEEDS.includes(d.split(":")[0]))) continue;
+    releases += 1;
+    if (!(r.states ?? []).length) noState += 1;
+  }
+  return { releases, noState };
+}
+export function stateWhy(rows: { history?: string[]; states?: string[] }[], why: string): string {
+  const c = releasesOf(rows);
+  return c.noState * 2 > c.releases ? `${why} Most news releases carry no state.` : why;
+}
+
 /** Session 1876 (policy faults row 3): the scorer's sector keys as a reader reads them, in the filter, the cell and the chart. */
 export const SECTOR_WORDS: Record<string, string> = {
   policy: "Policy", nuclear: "Nuclear", renewables: "Renewables", gas: "Gas", generation: "Generation", oil: "Oil", other: "Other",
