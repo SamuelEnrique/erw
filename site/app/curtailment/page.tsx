@@ -44,6 +44,11 @@ import { CaliforniaBelow, SppBelow, type BelowFile } from "./BelowSystem";
 // session 215: the price table whose hold the free-energy and worth sections of a grid take their words from
 const priceTableOf = (grid: string) => (grid === "isone" ? "isone_dam_zone_prices" : grid === "nyiso" ? "nyiso_dam_zone_prices" : "iso_dam_hub_prices");
 import { Blank, FreeEnergy, N, Texas, Worth, ercotWholeMonths, freeChoice, type ErcotFile, type WorthFile, type ZoneFile } from "./Sections";
+// chain 1010, Part 2 (PRI-13, PRI-04): two checks on California's figures, worked out by
+// warehouse/derived/curtailment_caiso_checks.py from the daily and hourly curtailment tables
+import checksJson from "@/data/curtailment/caiso_checks.json";
+import { ReportShare, type ChecksFile } from "./Sections";
+const checks = checksJson as unknown as ChecksFile;
 
 // Session 144: "Curtailment", one tool, one page, one address, in review (lib/release.ts), in the battery page's layout.
 // It holds what /curtailment showed (every grid by day and by month, from the curtailment tables in Supabase) and what
@@ -316,7 +321,7 @@ export default async function CurtailmentPage({ searchParams }: { searchParams: 
                 </HeadlineRow>
                 <HeadlineRow>
                   <HeadlineNumber label={`Share of available output, ${periodName(period)}`} value={ps ? <N k="head|share">{two(ps.share)}</N> : <Blank why={sg ? shareReason(sg, period) : "no share is held"} />} unit={ps ? "percent" : undefined}
-                    note={ps ? <>Curtailed over curtailed plus CAISO&apos;s own wind and solar output{period.length === 4 ? `, the ${ps.months} months of ${period} with a share` : ""}.</> : undefined} />
+                    note={ps ? <>Curtailed over curtailed plus CAISO&apos;s own wind and solar output{period.length === 4 ? `, the ${ps.months} months of ${period} with a share` : ""}.<ReportShare file={checks} period={period} months={sg ? Object.keys(sg.months).filter((m) => m.startsWith(`${period}-`)) : []} /></> : undefined} />
                   <HeadlineNumber label="The highest month held" value={marks && sg ? <N k="head|highest">{two(sg.months[marks.highest].share_pct)}</N> : <Blank why="no share is held" />} unit="percent" note={marks ? <>{monthName(marks.highest)}. <Link href={link({ ...keep, period: marks.highest })} className="text-ink">Open that month</Link>.</> : undefined} />
                   <HeadlineNumber label={`Hours under USD ${free.threshold_usd_per_mwh}, ${top ? placeName(top.id) : "California"}`} value={priceHeld ? <Blank words={LICENSE_NEEDED} why={licenseReason(priceTableOf(c.grid))} /> : top ? <N k="head|cheap">{whole(top.win.under5)}</N> : <Blank why="no place holds the window" />} unit={top ? "hours" : undefined}
                     note={top ? <>{fc.win === "year" ? "The last twelve months" : monthName(free.end_month)}, {basisName(top.win.basis)}. <a href="#free-energy" className="text-ink underline">Where free energy is</a>.</> : undefined} />
@@ -370,7 +375,7 @@ export default async function CurtailmentPage({ searchParams }: { searchParams: 
           ) : (
             <>
               <FreeEnergy file={free} c={keep} zones={zones} />
-              <Worth file={worth} c={{ ...keep, period: c.grid === "caiso" ? period : null }} estimate={FACE.ercot.line} />
+              <Worth file={worth} c={{ ...keep, period: c.grid === "caiso" ? period : null }} estimate={FACE.ercot.line} checks={checks} />
             </>
           )}
 
