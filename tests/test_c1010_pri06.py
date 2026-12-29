@@ -95,6 +95,14 @@ class TheSubtitle(unittest.TestCase):
         self.assertTrue(sub.startswith("Of ERCOT's hubs, West still had the most"), sub)
         self.assertNotIn("SPP", sub)
 
+    def test_the_stored_card_carries_the_builders_subtitle(self):
+        # second commit of PRI-06: the stored card's subtitle is the one the builder writes from the card's own rows
+        with open(CARD, encoding="utf-8") as f:
+            stored = json.load(f)
+        self.assertEqual(stored["subtitle"], self.card["subtitle"])
+        self.assertEqual(stored["why"], self.card["why"])          # the rows and the stored card are of one run
+        self.assertIn("grew faster", stored["subtitle"])           # test 12410's pin on the stored card
+
     def test_no_em_dash(self):
         with open(self.m.SOURCE_PATH, encoding="utf-8") as f:
             self.assertNotIn(chr(0x2014), f.read())
