@@ -168,6 +168,42 @@ export const methodWhat = (scores: ScoresFile | null, id: string): string => sco
 /** The name of a place on the page: EIA's own, and its code for a balancing authority ("... (ERCO)"). */
 export const placeWords = (p: Pick<IndexPlace, "name" | "kind" | "eia930">) => (p.kind === "ba" ? `${p.name} (${p.eia930})` : p.name);
 
+// ---- Chain 1010, FOR-01 and FOR-02: when the operator's forecast is set beside the ERW's -----------------------------
+
+/** The eight balancing authorities of which EIA itself says that setting the forecast they file beside their demand is
+ *  not very meaningful: much of the demand they serve lies outside their lines, or others serve demand inside them. */
+export const EIA_NOT_COMPARED: readonly string[] = ["AVA", "FPC", "GVL", "LGEE", "PSEI", "SEC", "SPA", "TEPC"];
+/** California's two places. EIA's demand for California counts the power the grid's batteries take to charge, and
+ *  CAISO's forecast does not, so the gap between the two is charging, not forecast error. */
+export const CALIFORNIA_PLACES: readonly string[] = ["ba-ciso", "region-cal"];
+export type NotCompared = "california" | "eia" | "flagged";
+/** Why the operator's forecast is not set beside the ERW's for a place, or null when it is. The operator is the rival
+ *  only if the place is not California, the authority is not one of EIA's eight, and the ERW's own check of the filing
+ *  (the place file's operator_filing) flags no month that the last 30 days scored fall in. A file with no check flags
+ *  none. Demand only: no operator publishes a forecast of its price. */
+export function notCompared(place: Pick<IndexPlace, "place" | "kind" | "eia930">, ser: Pick<PlaceSeries, "summary" | "operator_filing"> | null | undefined): NotCompared | null {
+  if (CALIFORNIA_PLACES.includes(place.place)) return "california";
+  if (place.kind === "ba" && EIA_NOT_COMPARED.includes(place.eia930)) return "eia";
+  const part = ser?.summary?.last_30_days, check = ser?.operator_filing;
+  const first = part?.first_day?.slice(0, 7), last = part?.last_day?.slice(0, 7);
+  if (!check || !first || !last) return null;
+  const at = { month: (check.months_columns ?? []).indexOf("month"), flagged: (check.months_columns ?? []).indexOf("flagged") };
+  if (at.month < 0 || at.flagged < 0) return null;
+  return (check.months ?? []).some((r) => typeof r[at.month] === "string" && (r[at.month] as string) >= first && (r[at.month] as string) <= last && (r[at.flagged] as unknown) === true) ? "flagged" : null;
+}
+/** The sentence that says why, as the page ends its paragraph and as a table's cell carries it on hover. */
+export const NOT_COMPARED_WORDS: Record<NotCompared, string> = {
+  california: "CAISO's own forecast is not set beside it. EIA's demand for California counts the power the grid's batteries take to charge, and CAISO's forecast does not.",
+  eia: "The forecast this operator files with EIA does not cover the same demand in these weeks, so the two are not set against each other.",
+  flagged: "The forecast this operator files with EIA does not cover the same demand in these weeks, so the two are not set against each other.",
+};
+/** What a table's cell adds on hover to the sentence, by the reason. */
+export const NOT_COMPARED_WHY: Record<NotCompared, string> = {
+  california: "The gap between CAISO's forecast and EIA's demand is the charging of batteries, not forecast error.",
+  eia: "EIA says of this authority that setting its forecast beside its demand is not very meaningful: much of the demand it serves lies outside its lines, or others serve demand inside them.",
+  flagged: "The ERW's own check of the filing flags a month of the last 30 days: over the whole month the forecast filed is more than 5 percent from the demand it is set against, which is a difference of what is counted, not a forecaster's error.",
+};
+
 // ---- Times ---------------------------------------------------------------------------------------------------------
 
 /** "2026-11-26 07:00 CST": a UTC hour of a file in a place's clock; the hour as written when the zone cannot be read. */
