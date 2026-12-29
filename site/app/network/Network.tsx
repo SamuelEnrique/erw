@@ -32,6 +32,7 @@ import { shown } from "@/lib/format";
 import { HEADLINE, MEASURES, SPREAD, type Measure, type Supply } from "@/lib/basupply";
 import { clampDay, dayFrame, easternHours, eveningDay, newestBatteryFrame, parseShared, priceWeight, sharedQuery, trace as tracePower, type Daily, type DailyIndex, type ViewKey, PAUSED_PRICE, PAUSED_WORDS, HELD_PRICE, HELD_WORDS, monthSpan, type Complete } from "@/lib/networkV3";
 import { netOf, parseShape, reportedBy, withShape, type Shape } from "@/lib/networkMap";
+import { tieStoryNote } from "@/lib/tiereports";
 import type { MapFigures, MapFrame } from "./NetworkMap";
 import { useBaRegions } from "@/components/grid/BaRegions";
 import { AuthorityFacts } from "@/components/grid/AuthorityFacts";
@@ -453,7 +454,7 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
       demand: (id, h) => s.demand[id]?.[h] ?? null,
       battery: (id, h) => s.batteries?.[id]?.[h] ?? null, batteryReported: (id) => !!s.batteries?.[id], batterySource: () => "EIA-930",
       price: (id, h) => unheld(id, s.hub_prices[id]?.[h]), priceKind: () => "real time",
-      note: `${s.missing.link_hours.toLocaleString("en-US")} pair-hours not reported by either side (left blank); ${s.missing.link_hours_from_other_side.toLocaleString("en-US")} read from the other side's report; ${s.missing.demand_hours.toLocaleString("en-US")} hours of demand not reported. Not drawn (no place in today's network): ${s.missing.left_out_bas.filter((b) => !EIA_REGIONS.has(b)).join(", ") || "none"}.`,
+      note: `${s.missing.link_hours.toLocaleString("en-US")} pair-hours not reported by either side (left blank); ${s.missing.link_hours_from_other_side.toLocaleString("en-US")} read from the other side's report; ${s.missing.demand_hours.toLocaleString("en-US")} hours of demand not reported. Not drawn (no place in today's network): ${s.missing.left_out_bas.filter((b) => !EIA_REGIONS.has(b)).join(", ") || "none"}.${tieStoryNote(event, s.window)}`,  // chain 1010 (ECO-12): the two reports of one tie
       batteryNote: `Batteries reported for this period: ${s.missing.batteries_reported?.length ? s.missing.batteries_reported.join(", ") : "none"}.`,
     };
     setView(v); setRange([0, s.hours.length]); setHour(0); setPick(snap.nodes.find((n) => n.id === s.focus) ?? null); focusOn(s.focus); setPlaying(play);

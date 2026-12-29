@@ -11,6 +11,7 @@ import {
 } from "@/lib/countryfiles";
 import { LICENSE_NEEDED, licenseNeeded, licenseTitle } from "@/lib/license";
 import { ordinaryShareAtLeast, ordinaryStretches } from "@/lib/ordinaryweeks";
+import { tieReport, tieWhy, tieWords } from "@/lib/tiereports";
 
 // Session 8410 (chain 503, part B): "The whole country" on each event page, and the line of regions on the index.
 // The older sections of an event page draw up to seven grids; this one draws EIA's thirteen regions of the lower 48
@@ -221,6 +222,8 @@ export function WholeCountry({ event, path, file, q, first, second, firstWhy }: 
   }));
 
   const ps = pairs(file);
+  const tieDays = tieReport(file.event);
+  const tieSaid = tieDays && tieDays.first_day === file.start && tieDays.last_day === file.end && !file.fixture ? tieWords(file.event) : null;
   const nm = (c: string | null) => (c ? REGION_NAME[c] ?? c : "");
   const pairRows = ps.map((p) => {
     const h = held(p.a) ?? held(p.b);
@@ -301,6 +304,13 @@ export function WholeCountry({ event, path, file, q, first, second, firstWhy }: 
           ]}
           rows={pairRows} />
       ) : <p className="text-sm"><NOT why="The file holds no pair of regions for this event." /></p>}
+      {/* chain 1010 (ECO-12): the table draws one report of each tie; the two reports of the largest tie that disagrees,
+          side by side, from data/tie_two_reports.json. Drawn only while that file's days are this event file's days. */}
+      {ps.length && tieSaid ? (
+        <p className="mt-2 max-w-3xl text-sm" data-wc-two-reports={file.event}>
+          <span title={tieWhy(file.event) ?? undefined} className="cursor-help">{tieSaid}</span>
+        </p>
+      ) : null}
 
       <h3 className="mb-1 mt-6 text-base" id="wc-choice">A region hour by hour</h3>
       <form method="get" action={`${path}#whole-country`} className="mb-3 flex flex-wrap items-end gap-3 text-sm" data-wc-form="1">

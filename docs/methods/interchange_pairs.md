@@ -54,3 +54,32 @@ A check against the region pair table: the Carolinas and the Southeast in August
     python warehouse/lock.py run --task pairs -- <python> warehouse/derived/interchange_pairs.py
 
 The data machine's daily run calls it after the EIA-930 tables are brought to the newest hour.
+
+## The two reports of one tie on the pages (chain 1010, 29 December 2026)
+
+The event pages' table "Power between regions, pair by pair" and the network's stories draw one report of each tie: the first side's where it is held, else the second's. So a reader of either sees one number where EIA holds two. Under that table on each event page, and in the note of each network story, the pages now say:
+
+"Both ends of a tie report it to EIA. Over these days PJM reported 8,807 MW to MISO and MISO reported 4,643."
+
+Those are Winter Storm Uri's figures; each event's own are drawn on its page.
+
+- **The tie.** PJM and MISO: the largest tie whose two reports disagree, and one both the Uri story and the June 2025 story draw.
+- **The figures.** Each is the mean of that side's own hourly report over the event's days, from `eia930_ba_interchange_hourly_<year>`, MISO's turned to PJM's direction. Nothing is netted, filled or made to agree. A small script, `warehouse/derived/tie_two_reports.py`, reads the yearly tables and writes the page file; no figure is typed.
+- **The days** are EIA's own, Eastern time: from midnight of the event's first day to the midnight after its last. For Uri that is 432 hours, and both sides reported every one.
+- **Other readings of "these days" give other figures**, which is why the hover names the days. Over the 435 hours of the event page's own window (to the midnight after the last day, Pacific time) PJM's report is 8,794 MW and MISO's 4,643. Over the Uri story's 432 hours (Central days) they are 8,805 and 4,644.
+- **The nine events**, PJM's report and then MISO's, MW from PJM to MISO:
+
+| Event | PJM reported | MISO reported |
+|---|---|---|
+| COVID-19, March to May 2020 | 7,813 | 4,103 |
+| California heat, August 2020 | 8,080 | 4,237 |
+| Winter Storm Uri, February 2021 | 8,807 | 4,643 |
+| California heat, September 2022 | 6,052 | 3,254 |
+| Winter Storm Elliott, December 2022 | 2,328 | 2,086 |
+| Texas heat, August and September 2023 | 8,071 | 5,027 |
+| January 2025 cold | 4,393 | 2,731 |
+| June 2025 heat | 2,188 | 3,333 |
+| January 2026 cold | 866 | 2,435 |
+
+- **What this does not say.** Which report is right. EIA publishes both and the ERW has no third source for this tie. Why they differ is not known here; nothing above is a statement of cause.
+- **When the tables move** the script is run again on the data machine; the page draws the sentence only while the file's days are the event file's days.
