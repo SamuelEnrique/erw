@@ -214,4 +214,8 @@ traced["/internal/full/grid/prices-map"] = [...(traced["/internal/full/grid/pric
 // session 11803 (chain 790): the demos' recordings are read by a name of the address at request time (lib/demos.ts)
 for (const p of ["/demos", "/demos/*", "/demos/media/*"]) traced[p] = ["./data/demos/*"];
 
+// chain 1010 (FOR-05): /demand's country view draws, under CAISO's table of wind and solar, the same forecast scored
+// against the output before curtailment, from the ERW forecast's wind and solar file (components/demand/CountryForecast.tsx)
+traced["/demand"] = [...(traced["/demand"] ?? []), "./data/predict/wind_solar.json"];
+
 export default nextConfig;

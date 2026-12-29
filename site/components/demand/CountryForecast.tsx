@@ -13,6 +13,12 @@ import type { Place } from "@/lib/countrydemand";
 // chain 1010 (FOR-06): the eight authorities whose filed forecast EIA says not to set beside their demand, and
 // California, where EIA's demand counts the charging of batteries that CAISO's forecast leaves out
 import { CALIFORNIA_CHARGING_WORDS, EIA_NOT_COMPARED, EIA_NOT_COMPARED_WORDS } from "@/lib/predict";
+// chain 1010 (FOR-05): CAISO's wind and solar forecast scored against the output before curtailment, from the ERW
+// forecast's wind and solar file
+import { Num } from "@/components/Num";
+import { pfKey } from "@/lib/pagefile";
+import { predictWindSolar } from "@/lib/predictfiles";
+import { AVAILABLE_SPAN, availableLastDay, availableWords, hasAvailable, shareWords, windSolarFor, type FuelKey } from "@/lib/predictlines";
 
 type Stats = { hours: number; mape_pct: number | null; wape_pct: number | null; bias_pct: number | null; mae_mw: number | null; bias_mw: number | null };
 type DayRow = { day: string; temp_f?: number; mape_pct: number; bias_mw: number; peak_forecast_mw: number; peak_demand_mw: number; peak_miss_pct: number };
@@ -46,6 +52,35 @@ const renewOf = (p: Place, r: RenewFile | null) => r?.grids.find((g) => (p.level
 const notCompared = (p: Place) => p.level === "ba" && EIA_NOT_COMPARED.includes(p.code);
 /** California's grid operator, or the California region, of which it is nearly all. */
 const california = (p: Place) => (p.level === "ba" ? p.code === "CISO" : p.code === "CAL");
+
+/** Chain 1010 (FOR-05): under CAISO's table of wind and solar. That table sets CAISO's forecast against the output
+ *  after curtailment; CAISO forecasts the output before it. The ERW forecast's wind and solar file scores the same
+ *  forecast against output plus the curtailment CAISO reports (its entry grid-caiso, which it names for ba-ciso), and
+ *  the two figures are drawn from it here, each with its key into that file. Nothing is drawn while the file holds no
+ *  such row. */
+let availableKept: ReturnType<typeof windSolarFor> | undefined;
+/** CAISO's entry of the wind and solar file, read once a process (the file is large and does not change under a
+ *  running site); read afresh where a test names its own folder. */
+function availableEntry(): ReturnType<typeof windSolarFor> {
+  if (process.env.ERW_PREDICT_DIR) return windSolarFor(predictWindSolar(), "ba-ciso");
+  if (availableKept === undefined) availableKept = windSolarFor(predictWindSolar(), "ba-ciso");
+  return availableKept;
+}
+function Available({ mark }: { mark: string }) {
+  const entry = availableEntry();
+  if (!entry || !hasAvailable(entry.place)) return null;
+  const fig = (fuel: FuelKey) => {
+    const part = entry.place.fuels?.[fuel]?.summary?.[AVAILABLE_SPAN], v = part?.nmae_pct?.operator;
+    return typeof v === "number"
+      ? <Num check={pfKey("predict/wind_solar.json", ["places", entry.pi, "fuels", fuel, "summary", AVAILABLE_SPAN, "nmae_pct", "operator"])} raw={v} source={`CAISO's day-ahead forecast of ${fuel} output against the output plus the curtailment CAISO reports: the mean absolute error over the mean of the same hours, percent, ${part?.hours?.toLocaleString("en-US") ?? "the"} hours from ${part?.first_day ?? "a day the file does not say"} to ${part?.last_day ?? "a day the file does not say"}. The ERW forecast's wind and solar file (site/data/predict/wind_solar.json; method docs/methods/predict_wind_solar.md).`}>{shareWords(v)}</Num>
+      : <span className="cursor-help text-muted" title="The wind and solar file holds no such figure for this fuel." data-not-held="1">not held</span>;
+  };
+  return (
+    <p className="mt-1 max-w-3xl text-sm" data-cdf-available={mark}>
+      The table above sets CAISO&apos;s forecast against the output after curtailment. {availableWords(availableLastDay(entry.place))} Scored that way on the ERW forecast page, its solar forecast misses by {fig("solar")} percent of mean output and its wind forecast by {fig("wind")}.
+    </p>
+  );
+}
 
 export function CountryForecast({ slots, two }: { slots: ForecastSlot[]; two: string }) {
   const files = slots.map((s) => ({ s, f: notCompared(s.place) ? null : readRegionFile<ForecastFile>(path(s.place)) }));
@@ -146,6 +181,7 @@ export function CountryForecast({ slots, two }: { slots: ForecastSlot[]; two: st
                   <N key="b" k={k(s, `renew|${kind}|bias`)} why={`${why(kind)} A miss is the forecast less the output.`}>{sg(o.bias_mw, 0)}</N>,
                   <N key="f" k={k(s, `renew|${kind}|fc`)} why={why(kind)}>{w0(o.forecast_mean_mw)}</N>,
                   <N key="a" k={k(s, `renew|${kind}|act`)} why={why(kind)}>{w0(o.actual_mean_mw)}</N>] }; })} />
+              {g.grid === "CAISO" ? <Available mark={s.mark} /> : null}
             </div>
           );
         })}

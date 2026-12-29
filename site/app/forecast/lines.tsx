@@ -26,6 +26,8 @@ import {
   bandMonths, filingMonths, filingShift, fuelShown, hourValues, lineDays, lineDefaultDay, lineHours, lineScores, mwMetricOf, rtHubOf, shareWords, tooFewDays, windSolarBeside, windSolarFor, wordsOfMethod,
   type BandCoverage, type FuelKey, type FuelSeries, type LineHour, type MwPart, type RtPriceFile, type WindSolarFile, type WindSolarPlace,
 } from "@/lib/predictlines";
+// chain 1010 (FOR-05): the hours the operator also forecast, scored against the output before curtailment (CAISO)
+import { availableLastDay, availableWords, hasAvailable } from "@/lib/predictlines";
 
 export type Slot = { mark: "a" | "b"; place: IndexPlace; file: PlaceFile | null };
 const fileOf = (slot: Slot) => `predict/${slot.place.file}`;
@@ -195,6 +197,8 @@ function LineScores({ slot, ws, metric }: { slot: Slot; ws: WindSolarFile | null
       <ToolTable minWidth={560} caption={`${placeWords(slot.place)}: how the ${LABEL} ${net ? "of net demand, of wind and of solar output" : "of wind and of solar output"} has scored beside the operator's forecast and two plain rules, ${mu}`}
         head={[<span key="l" className="cursor-help" title={`${words[0].toUpperCase()}${words.slice(1)}.`}>{placeWords(slot.place)}: error, {mu}</span>, "Hours", ...FUEL_METHODS.map((m) => <Head key={m} m={m} what={wordsOfMethod(ws?.methods, m)} />)]}
         rows={rows} />
+      {/* chain 1010 (FOR-05): why the rows "curtailed output added back" are there, and the day the file holds them to */}
+      {hasAvailable(entry?.place) ? <p className="mt-1 max-w-3xl text-sm" data-fc-available={slot.mark}>{availableWords(availableLastDay(entry?.place))}</p> : null}
     </div>
   );
 }
