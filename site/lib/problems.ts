@@ -128,7 +128,8 @@ async function setA(): Promise<Built> {
     line: ["ERCOT ", gE, " / ", tE, " x 100 = ", calc("pct", gE, tE, "%"), "; CAISO ", gC, " / ", tC, " x 100 = ", calc("pct", gC, tC, "%")],
     steps: [[`Add the 24 hourly values of net_generation_natural_gas_mw and of net_generation_mw for ${d0} (UTC).`],
       ["ERCOT: ", gE, " from gas of ", tE, " in all: ", calc("pct", gE, tE, "%"), "."], ["CAISO: ", gC, " from gas of ", tC, " in all: ", calc("pct", gC, tC, "%"), "."]],
-    why: "The fuel that runs most often sets both the price and the emissions of a grid's power.",
+    // chain 1010, TEA-07: the price half was untrue (the last plant needed in an hour sets the price, whatever makes most of the power)
+    why: "The fuel that makes most of the power sets much of a grid's emissions. The price is another matter: the last plant needed in each hour sets it.",
   };
   // session 4051: 45 days, not 10: "the latest day both are held" must survive a gap in either grid. The live set lacked
   // 5 to 8 November 2026 of EIA-930, and at midnight on 14 November the 10-day window lost 4 November, the last day both
