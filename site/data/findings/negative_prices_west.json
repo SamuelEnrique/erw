@@ -2,7 +2,7 @@
  "id": "negative_prices_west",
  "title": "HOURS BELOW ZERO, HUB BY HUB",
  "kind": "visual",
- "subtitle": "ERCOT's West hub still had the most hours below zero in 2025, but Houston, North and South grew faster from 2019",
+ "subtitle": "Of ERCOT's hubs, West still had the most hours below zero in 2025, but Houston, North and South grew faster from 2019; SPP's North hub had 1,044 that year",
  "params": {
   "first_year": 2019,
   "threshold": 0.0
