@@ -63,7 +63,8 @@ export async function build(): Promise<Built> {
     steps: [["On /grid, the network view, Map: click the Tennessee Valley Authority and read Its own facts, What it owns; or open site/data/regions/authority/tva.json."],
       ["owns, total_mw is every operating generator EIA places in the authority, ", total, "; owns, capacity_mw, nuclear is ", xn, "."],
       ["Share: ", xn, " / ", total, " x 100 = ", xs, "."]],
-    why: "An authority's capacity is the sum of the net summer capacity of the plants EIA places in it, so each fuel's part of it is a share of one total.",
+    // chain 1010 (TEA-09): nameplate capacity, not net summer: the table's capacity_mw is EIA's "Nameplate Capacity (MW)"
+    why: "An authority's capacity is the sum of the nameplate capacity of the plants EIA places in it, so each fuel's part of it is a share of one total.",
   };
 
   // ---------------------------------------------------------------- b1: its largest plant
