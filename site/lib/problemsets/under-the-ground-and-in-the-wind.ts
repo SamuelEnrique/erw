@@ -11,7 +11,7 @@ import { calc, fig, open, type Built, type Meta, type SetGuide } from "./common"
 
 const F = "resources/manifest.json";
 type Legend = { min: number; max: number };
-type Layer = { id: string; title: string; unit?: string; value_label?: string; publisher?: string; vintage?: string; source_resolution?: string; legend?: Legend; other_extents?: { extent: string; legend?: Legend }[] };
+type Layer = { id: string; title: string; extent?: string; unit?: string; value_label?: string; publisher?: string; vintage?: string; source_resolution?: string; legend?: Legend; other_extents?: { extent: string; legend?: Legend }[] };
 type Manifest = { layers: Layer[] };
 
 export const META: Meta = {
@@ -45,16 +45,21 @@ export async function build(): Promise<Built> {
   // lib/resources.ts), so its ends are the lowest low and the highest high among the parts. The set read the contiguous
   // states' range alone (2.81 to 6.50 for the sun) while the map's legend ran from 1.6 to 6.9. Each end is still one
   // figure of the list, and its hover names the part it is read from.
+  // chain 1010 (TEA-21): a layer's main part is named as the list of layers describes it. The sun's layers cover a box
+  // of longitude and latitude around the contiguous states, and the source's values for the parts of Canada and Mexico
+  // inside the box are kept (the layer's extent says so), so the lowest and highest values of that part need not lie in
+  // the United States. Until then every layer's main part was called "the contiguous states"
+  const mainPart = (id: string) => (/Canada and Mexico/.test(L(id).extent ?? "") ? "the map's box, which holds parts of Canada and Mexico" : "the contiguous states");
   const legendEnd = (id: string, end: "min" | "max", u: string) => {
     const l = L(id);
-    let best: { v: number; path: Segment[]; where: string } = { v: l.legend?.[end] ?? NaN, path: ["legend", end], where: "the contiguous states" };
+    let best: { v: number; path: Segment[]; where: string } = { v: l.legend?.[end] ?? NaN, path: ["legend", end], where: mainPart(id) };
     for (const x of l.other_extents ?? []) {
       const v = x.legend?.[end];
       if (typeof v === "number" && (!Number.isFinite(best.v) || (end === "min" ? v < best.v : v > best.v))) best = { v, path: ["other_extents", { extent: x.extent }, "legend", end], where: x.extent.split(",")[0] };
     }
     return { fig: at(id, best.path, u), where: best.where };
   };
-  const parts = (id: string) => ["the contiguous states", ...(L(id).other_extents ?? []).map((x) => x.extent.split(",")[0])];
+  const parts = (id: string) => [mainPart(id), ...(L(id).other_extents ?? []).map((x) => x.extent.split(",")[0])];
 
   // ---------------------------------------------------------------- worked example: the sun's range on the map
   const gLow = legendEnd("solar_ghi", "min", ghi.unit ?? ""), gHigh = legendEnd("solar_ghi", "max", ghi.unit ?? "");
@@ -64,7 +69,7 @@ export async function build(): Promise<Built> {
     q: `Switch on the layer "${ghi.title}" (${ghi.value_label}). What are the lowest and the highest values of its legend, and the highest is how many times the lowest?`,
     answer: ["Lowest ", gl, ", highest ", gh, ": the sunniest cell receives ", calc("ratio", gh, gl, "times"), " the energy per square metre of the least sunny."],
     line: [gh, " / ", gl, " = ", calc("ratio", gh, gl, "times")],
-    steps: [[`On the resources tab of /map, switch on ${ghi.title}; the legend runs from its lowest to its highest value, in ${ghi.unit}, over every part of the layer (${parts("solar_ghi").join("; ")}), and prints one decimal. In site/data/resources/manifest.json the layer with id solar_ghi holds a legend for the contiguous states and one for each of its other extents: the map's legend runs from the lowest of their lows (${gLow.where}) to the highest of their highs (${gHigh.where}). The answer divides the list's own values, which hold more decimals than the legend prints, so a ratio of the legend's rounded ends can differ in its last digit.`],
+    steps: [[`On the resources tab of /map, switch on ${ghi.title}; the legend runs from its lowest to its highest value, in ${ghi.unit}, over every part of the layer (${parts("solar_ghi").join("; ")}), and prints one decimal. In site/data/resources/manifest.json the layer with id solar_ghi holds a legend for ${mainPart("solar_ghi")}, and one for each of its other extents: the map's legend runs from the lowest of their lows (${gLow.where}) to the highest of their highs (${gHigh.where}). The answer divides the list's own values, which hold more decimals than the legend prints, so a ratio of the legend's rounded ends can differ in its last digit.`],
       ["Lowest ", gl, ", highest ", gh, "."], ["Divide: ", gh, " / ", gl, " = ", calc("ratio", gh, gl, "times"), "."]],
     why: `A layer's unit says what is counted: here energy from the sun falling on a square metre in an average day, from ${ghi.publisher}, not the output of any panel.`,
   };
@@ -119,8 +124,11 @@ export async function build(): Promise<Built> {
     answer: [gn, ": in all ", gt, "; the largest ", gx, ", or ", calc("pct", gx, gt, "%"), " of the sum."],
     line: [gx, " / ", gt, " x 100 = ", calc("pct", gx, gt, "%")],
     steps: [["In site/data/resources/manifest.json, the layer geothermal_hydrothermal_sites: stats, n, ", gn, "; total_mwe_mean, ", gt, "; stats, max, ", gx, "."],
-      ["Share: ", gx, " / ", gt, " x 100 = ", calc("pct", gx, gt, "%"), "."]],
-    why: `MWe is megawatts of electricity a resource is estimated to support (${geo.publisher}), not a plant that exists: a resource estimate says what could be built, and much of it may never be.`,
+      ["Share: ", gx, " / ", gt, " x 100 = ", calc("pct", gx, gt, "%"), "."],
+      // chain 1010 (TEA-20): the publisher's two figures, typed from USGS Fact Sheet 2008-3082 (the link stands in
+      // docs/methods/problem_sets.md); the layer's own sum is the keyed figure beside them
+      ["USGS's fact sheet of the 2008 assessment (Fact Sheet 2008-3082) gives 9,057 MWe for the identified systems, and says the United States then had more than 2,500 MWe of geothermal plants installed and in use. The layer's rows, a data file dated 2010, add to ", gt, "."]],
+    why: `MWe is megawatts of electricity a resource is estimated to support (${geo.publisher}). It counts what is already built: more than 2,500 of the 9,057 MW were plants in use when this was made. The rest is a resource estimate: it says what could be built, and much of it may never be.`,
   };
 
   // ---------------------------------------------------------------- r5: dams without turbines, MWh per MW
