@@ -433,23 +433,32 @@ def met(rules, rows, mine, r, product, vol):
     idle = inactive_before(mine, r)
     if r["state"] == "TX":
         if product == "oil":
-            # the lease's oil wells over the months of the 90 days ending with the month, as the file holds them
+            # chain 1010, TAX-14: the lease's oil wells over the three months before the month, when the file holds oil in
+            # each of them (else the month itself), and over well days: a well's days produced, or the calendar days of
+            # the month where the file leaves them blank; a well with no oil counts the days the file gives it, none
+            # where blank. Until then: the month and the two before it, as the file held them, over calendar days.
+            def oil_in(m):
+                return any(q["state"] == "TX" and q["month"] == m and (q["vol"]["oil"] or 0) > 0 for q in rows)
+
+            before = [shift(r["month"], -3), shift(r["month"], -2), shift(r["month"], -1)]
+            window = before if all(oil_in(m) for m in before) else [r["month"]]
             oil = well_days = water = 0.0
-            water_known, held = True, []
-            for m in (shift(r["month"], -2), shift(r["month"], -1), r["month"]):
-                rs = [q for q in rows if q["state"] == "TX" and q["month"] == m and (q["vol"]["oil"] or 0) > 0]
-                if rs:
-                    held.append(m)
-                for q in rs:
-                    oil += q["vol"]["oil"]
-                    well_days += days_in(m)
+            water_known = True
+            for m in window:
+                for q in (q for q in rows if q["state"] == "TX" and q["month"] == m):
+                    o = q["vol"]["oil"] or 0
+                    if o <= 0:
+                        well_days += (q["days"] or 0) if q["vol"]["oil"] is not None else 0
+                        continue
+                    oil += o
+                    well_days += q["days"] if q["days"] is not None else days_in(m)
                     if q["water_cut"] is None:
                         water_known = False
                     elif q["water_cut"] >= 100:
                         water = float("inf")
                     else:
-                        water += q["vol"]["oil"] * q["water_cut"] / (100 - q["water_cut"])
-            if well_days and r["month"] in held:
+                        water += o * q["water_cut"] / (100 - q["water_cut"])
+            if well_days and oil_in(r["month"]):
                 per_water = oil / water if water_known and water > 0 else None
                 if oil / well_days < 15 or (per_water is not None and per_water < 0.05):
                     out.append("tx_lp_oil")
@@ -459,7 +468,8 @@ def met(rules, rows, mine, r, product, vol):
             if r["well_type"] != "oil":
                 prior = [m for m in (shift(r["month"], -3), shift(r["month"], -2), shift(r["month"], -1)) if m in mine and (mine[m]["vol"]["gas"] or 0) > 0]
                 ms = prior if len(prior) == 3 else [r["month"]]
-                if sum(mine[m]["vol"]["gas"] or 0 for m in ms) / sum(days_in(m) for m in ms) <= 90:
+                # chain 1010, TAX-14: over the days produced, the calendar days where the file leaves them blank
+                if sum(mine[m]["vol"]["gas"] or 0 for m in ms) / sum(mine[m]["days"] if mine[m]["days"] is not None else days_in(m) for m in ms) <= 90:
                     out.append("tx_lp_gas")
                 if r["hcg"] is not None and r["hcg"] > 0 and (r["completion"] is None or months_from(r["completion"], r["month"]) < 120):
                     out.append("tx_hcg")
