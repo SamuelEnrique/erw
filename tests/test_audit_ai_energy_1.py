@@ -37,8 +37,14 @@ class AFleetIsNotAI(unittest.TestCase):
     def test_the_page_says_what_a_fleet_holds(self):
         page = flat(src("site", "app", "ai-energy", "page.tsx"))
         self.assertIn("A fleet&apos;s figure is a company&apos;s whole consumption in a year, as the company reports it (its data centers, or its "
-                      "data centers and offices together): AI and every other use in it, wherever the company runs them, not the United States alone. "
-                      "No figure here gives AI&apos;s share of a fleet.", page)
+                      "data centers and offices together): AI and every other use in it, wherever the company runs them, not the United States alone.", page)
+        # chain 1010, Part 2 (QRY-05), the pin moved: the paragraph ended "No figure here gives AI's share of a fleet." No row does
+        # (the test above), but one publication of the page gives the share in its text, and the paragraph now says which and
+        # what it gives (tests/test_c1010_p2_aienergy.py reads the sentence as drawn); the old sentence stands only for a file
+        # without that publication.
+        self.assertIn("Only one publication here gives AI&apos;s share of a fleet: <a href={FLEET_SHARE.source_url} rel=\"noopener noreferrer\">Google&apos;s "
+                      "authors</a> put machine learning at 10 to 15 percent of the company&apos;s energy in one week of April in each of 2019, 2020 and 2021.", page)
+        self.assertIn(": <>No figure here gives AI&apos;s share of a fleet.</>}", page)
         self.assertIn('caption="Every figure read, as printed: the energy of AI work, and of whole fleets that run AI among everything else"', page)
         self.assertNotIn("Every published figure of the energy of AI", page)
         tour = src("site", "lib", "tour.ts")
