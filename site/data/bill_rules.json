@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-29.1",
+  "version": "2026-12-29.2",
   "note": "ERW, session 43: two residential electricity bills for /learn/bill, for education. Every rate cites the tariff page that states it, read as text on 2026-09-30; 'quote' is the passage (checked against the page text, whitespace ignored). An estimate, not a bill. Session 52 adds three bills (SCE TOU-D Option 4-9 PM, SDG&E TOU-DR1, CenterPoint), read as text on 2026-10-01 and checked the same way.",
   "sources": {
     "pge_etouc": {
@@ -25,12 +25,16 @@
     "sce_tou_d": {
       "publisher": "Southern California Edison (SCE)",
       "title": "Schedule TOU-D, Time-of-Use Domestic (Cal. P.U.C. Sheet No. 91197-E and following)",
-      "url": "https://edisonintl.sharepoint.com/teams/Public/TM2/Shared%20Documents/Public/Regulatory/Tariff-SCE%20Tariff%20Books/Electric/Schedules/Residential%20Rates/ELECTRIC_SCHEDULES_TOU-D.pdf"
+      "url": "https://www.sce.com/regulatory/regulatory-information/tariff-books/rates-pricing-choices",
+      "where": "on that page of SCE's tariff book, open Residential Rates, then the file ELECTRIC_SCHEDULES_TOU-D",
+      "opened": "2026-12-29: the page answered HTTP 200 to the ERW's reader. The sheet's own file is on SCE's document host, which answered 403 to the same reader, so the sheet was not read again on that day"
     },
     "sce_prelim_h": {
       "publisher": "Southern California Edison (SCE)",
       "title": "Preliminary Statement Part H, Baseline Service (baseline allocations by region)",
-      "url": "https://edisonintl.sharepoint.com/teams/Public/TM2/Shared%20Documents/Public/Regulatory/Tariff-SCE%20Tariff%20Books/Electric/Preliminary%20Statements/ELECTRIC_PRELIM_H.pdf"
+      "url": "https://www.sce.com/regulatory/regulatory-information/tariff-books",
+      "where": "on that page of SCE's tariff book, open Preliminary Statements, then the file ELECTRIC_PRELIM_H",
+      "opened": "2026-12-29: the page answered HTTP 200 to the ERW's reader. The sheet's own file is on SCE's document host, which answered 403 to the same reader, so the sheet was not read again on that day"
     },
     "sdge_toudr1_rates": {
       "publisher": "San Diego Gas & Electric (SDG&E)",

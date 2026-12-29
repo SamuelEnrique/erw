@@ -200,6 +200,27 @@ session 52: the figures of tariffs filed with the state commission, each with a 
 quoted passages stay is put to the owner in the chain's report. Two requests to `www.cpuc.ca.gov`: its robots file
 (the answer was 404, so it sets no rule) and the one document.
 
+### Edison's links (chain 1010, 29 December 2026)
+
+The two Edison sources, Schedule TOU-D and Preliminary Statement Part H, were linked at the sheets' own files on SCE's
+document host. That host answered 403 to the ERW's reader on 29 December 2026, and a visitor's browser may be refused
+the same way. The links now go to two pages of SCE's tariff book on `www.sce.com` that opened on that day:
+
+- Schedule TOU-D: `/regulatory/regulatory-information/tariff-books/rates-pricing-choices`, where the reader opens
+  Residential Rates and then the file ELECTRIC_SCHEDULES_TOU-D;
+- Part H (baseline allocations): `/regulatory/regulatory-information/tariff-books`, where the reader opens Preliminary
+  Statements and then the file ELECTRIC_PRELIM_H.
+
+The words after each link on the page say so. The sheet in force did not open, so it was not read again: SCE's rates
+stay as read on 1 October 2026 (Sheet No. 91197-E, effective June 1, 2026) and the default bill is unchanged.
+No price was typed. SCE's page for its time-of-use plans shows rounded prices; none of them is used.
+
+The read: `www.sce.com`'s robots file (it leaves these pages open), its legal page and its website terms of use (use
+for "non-commercial personal or internal business use"; automated methods are refused where they load or disturb
+the site), then five pages: eight requests. One of them, the address of the Preliminary Statements, was redirected
+by SCE to its document host, which answered 403; that host's own robots file had not been read, and no further
+request went to it.
+
 ### Oncor's delivery lines (chain 1010, 29 December 2026)
 
 Oncor's Tariff for Retail Delivery Service, the file the rules cite, was read again on 29 December 2026. Four things

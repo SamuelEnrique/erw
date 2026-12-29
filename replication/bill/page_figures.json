@@ -1,6 +1,6 @@
 {
  "about": "ERW, What is on an electricity bill (/learn/bill): every number the page prints, read off the page drawn to HTML by site/scripts/bill-figures.mjs: the page as it opens on the rows of source_rows.csv, and the calculator for each case of cases.json. 'shown' is the page's text; 'tolerance' is half of its last shown digit; a line's 'detail' is the words under its name. Written by session 7533; rewrite with the script, never by hand.",
- "rules_version": "2026-12-29.1",
+ "rules_version": "2026-12-29.2",
  "wholesale": {
   "CA": {
    "price": 44.8469,

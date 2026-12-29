@@ -26,6 +26,8 @@ export function BillCalc({ rules, wholesale, first = "CA" }: { rules: any; whole
   const w = wholesale[key];
   const wholesaleUsd = w ? (bill.kwh * w.price) / 1000 : null;
   const src = (id: string) => rules.sources[id];
+  // chain 1010 (BIL-09): where the sheet is on the linked page, when the link is a page and not the sheet's own file
+  const where = (id: string) => (src(id)?.where ? `; ${src(id).where}` : "");
   const groups: Record<string, Line[]> = {};
   for (const l of bill.lines) (groups[l.group ?? "Other"] ??= []).push(l);
   const share = wholesaleUsd !== null && bill.total > 0 ? Math.max(0, Math.min(1, wholesaleUsd / bill.total)) : null;
@@ -157,7 +159,7 @@ export function BillCalc({ rules, wholesale, first = "CA" }: { rules: any; whole
                         <details>
                           <summary className="cursor-pointer">{l.name}</summary>
                           <p className="text-xs">{l.what} <span className="text-muted">Why: {l.why}</span></p>
-                          <p className="text-xs text-muted">{l.detail}. Effective {l.effective}. &quot;{l.quote}&quot; (<a href={src(l.cite)?.url}>{src(l.cite)?.title}</a>)</p>
+                          <p className="text-xs text-muted">{l.detail}. Effective {l.effective}. &quot;{l.quote}&quot; (<a href={src(l.cite)?.url}>{src(l.cite)?.title}</a>{where(l.cite)})</p>
                         </details>
                       </th>
                       <td className="py-1 text-right font-mono">{usd(l.amount)}</td>
@@ -176,7 +178,7 @@ export function BillCalc({ rules, wholesale, first = "CA" }: { rules: any; whole
               <p className="font-semibold">In the tariff, not in these monthly lines</p>
               <ul className="list-disc pl-5">
                 {(b.not_monthly as { id: string; name: string; rate: number; note: string; rule: string; cite: string }[]).map((n) => (
-                  <li key={n.id} data-not-monthly-line={n.id}>{n.name}, ${n.rate} per kWh: {n.note}. &quot;{n.rule}&quot; (<a href={src(n.cite)?.url}>{src(n.cite)?.title}</a>)</li>
+                  <li key={n.id} data-not-monthly-line={n.id}>{n.name}, ${n.rate} per kWh: {n.note}. &quot;{n.rule}&quot; (<a href={src(n.cite)?.url}>{src(n.cite)?.title}</a>{where(n.cite)})</li>
                 ))}
               </ul>
             </div>

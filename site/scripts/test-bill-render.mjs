@@ -109,6 +109,16 @@ check(draw(rules, "TXC").includes("Delivery (CenterPoint)"), "first=TXC opens on
   check(!s.includes("data-bill-split") && s.includes('data-bill-no-split="1"') && s.includes("Everything else, $"), "SDG&E: one total rate, so no split, and the page says so");
 }
 
+// chain 1010 (BIL-09): Edison's links are pages of sce.com a visitor can open, and the words after each link say where
+// the sheet is on the page
+{
+  const html = draw(clone(rules), "SCE");
+  const hrefs = [...html.matchAll(/<a href="(https:[^"]+)"/g)].map((m) => m[1]).filter((h) => /sce|edison/i.test(h));
+  check(hrefs.length > 0 && hrefs.every((h) => h.startsWith("https://www.sce.com/")) && !html.includes("sharepoint")
+    && html.includes("</a>; on that page of SCE&#x27;s tariff book, open Residential Rates, then the file ELECTRIC_SCHEDULES_TOU-D)"),
+    "SCE: every source link is a page of sce.com, with where the sheet is on it");
+}
+
 // chain 1010 (BIL-08): Oncor's Rider MG (December only) and Rider IS (ended with December 2026) are not monthly lines; a
 // note under the table names both, outside a fold
 {
