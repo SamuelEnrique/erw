@@ -140,7 +140,10 @@ class TheComponents(unittest.TestCase):
                  # session 7201 (chain 302): the counts of US utilities' large-load rules, their changes and the states' laws
                  # (largeload|rules|..., |changes|..., |laws|...), read from the site's own file of public rows; a held row is
                  # drawn blank with "license needed" by the page itself, with no key
-                 "largeload"}
+                 "largeload",
+                 # chain 1010 (AST-12): of a year's bar on /storage, the MW EIA lists as built and not yet running
+                 # (storage|year_ts_mw|<year>), read from storage_capacity as year_mw is: a public table, no map
+                 "year_ts_mw"}
         found = set()
         for dirpath, _, files in os.walk(os.path.join(ROOT, "site", "app")):
             if "_retired" in dirpath:
