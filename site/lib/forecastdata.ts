@@ -15,6 +15,7 @@ import coal from "@/data/forecast/coal.json";
 import biopower from "@/data/forecast/biopower.json";
 import cspTrough from "@/data/forecast/csp_trough.json";
 import exemptions from "@/data/forecast/sales_exemptions.json";
+import solarOm from "@/data/forecast/solar_om.json";
 import severanceRules from "@/data/severance_rules.json";
 import announced from "@/data/forecast/datacenter_announced.json";
 import dcRules from "@/data/forecast/datacenter_rules.json";
@@ -61,6 +62,10 @@ export function params(): Params {
     coal: { capacity_factor: coal.capacity_factor },
     biopower: { capacity_factor: biopower.capacity_factor },
     csp_trough: { capacity_factor: cspTrough.capacity_factor },
+    // chain 1010, IMP-07: the two publishers' figures of a solar plant's running cost, and each one's address for the hover
+    solarOm: { eia: { fixed_om_usd_per_year: solarOm.eia.fixed_om_usd_per_year, land_lease_usd_per_year: solarOm.eia.land_lease_usd_per_year, mw_ac: solarOm.eia.mw_ac,
+      dc_ac_ratio: solarOm.eia.dc_ac_ratio, dollar_year: solarOm.eia.dollar_year, url: solarOm.eia.url },
+      jedi: { om_usd_per_kw_dc: solarOm.jedi.om_usd_per_kw_dc, dollar_year: solarOm.jedi.dollar_year, url: solarOm.jedi.url } },
     exemptions: { states: Object.fromEntries(Object.entries(exemptions.states).map(([s, v]) => [s, Object.fromEntries(Object.entries(v).map(([t, e]) => [t, { exempt_pct: e.exempt_pct, tip: (e as { tip?: string }).tip, exempt_of: (e as { exempt_of?: string }).exempt_of }]))])) } as Params["exemptions"],
   };
 }

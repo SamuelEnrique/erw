@@ -16,6 +16,7 @@ const P = {
   jediCosts: data("jedi_costs.json"), eiaCapex: data("eia_capex.json"), deflator: data("deflator.json"), capacity: data("capacity_factors.json"),
   sales: data("sales_tax.json"), income: data("income_tax.json"), property: data("property_rules.json"), taxable: data("jedi_taxable.json"), gas: data("gas.json"),
   exemptions: data("sales_exemptions.json"),
+  solarOm: data("solar_om.json"),   // chain 1010, IMP-07: solar's default operating spending, as the page reads it
 };
 const ROWS = JSON.parse(fs.readFileSync(path.join(here, "..", "..", "tests", "fixtures", "forecast", "jedi_rows.json"), "utf8")).rows;
 const PINS = path.join(here, "..", "..", "tests", "fixtures", "forecast", "plant_pins.json");
@@ -37,7 +38,7 @@ function figures() {
 test("the four plant types' figures are those pinned before chain 740's first edit", () => {
   const now = figures();
   if (process.env.PIN_WRITE === "1") {
-    fs.writeFileSync(PINS, JSON.stringify({ about: "The four plant types' figures under the code of origin/main 00ffa09a6, before chain 740 added the datacenter to /impact (site/scripts/test-impact-pins.test.mjs).", pins: now }, null, 1) + "\n");
+    fs.writeFileSync(PINS, JSON.stringify({ about: "The four plant types' figures under the code of origin/main 00ffa09a6, before chain 740 added the datacenter to /impact (site/scripts/test-impact-pins.test.mjs). Chain 1010, item IMP-07: solar's eight pins are written again, with its operating spending at the new default (EIA's running cost without the land lease, 42 percent of JEDI's own; site/data/forecast/solar_om.json); no other technology's pin moved.", pins: now }, null, 1) + "\n");
     return;
   }
   const pinned = JSON.parse(fs.readFileSync(PINS, "utf8")).pins;

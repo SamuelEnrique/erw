@@ -1,0 +1,32 @@
+{
+ "about": "A solar plant's running cost, for /impact's default of the field Operating spending (chain 1010, item IMP-07). JEDI's per-MW operating jobs, earnings and output rest on the model's own annual operation and maintenance cost of 2010. EIA's capital cost study for AEO2025 gives a later one for a 150 MW AC plant with single-axis tracking; its land lease is taken out, because it pays a landowner and is no spending on labor, materials or services. The page divides the one by the other, both per kW of DC nameplate and in the same year's dollars (deflator.json), and uses the share as the default. Every number here is the publisher's, typed from the document named beside it; the share itself is computed by the page (lib/forecast.ts, solarOmShare) and is not in this file.",
+ "written_by": "chain 1010, lane sit, 29 December 2026, by hand from the two documents",
+ "eia": {
+  "source": "U.S. Energy Information Administration (Sargent & Lundy), Capital Cost and Performance Characteristic Estimates for Utility Scale Electric Power Generating Technologies, SL-018001 Final Rev A (6 December 2023), released 10 January 2024 for AEO2025",
+  "url": "https://www.eia.gov/analysis/studies/powerplants/capitalcost/pdf/capital_cost_AEO2025.pdf",
+  "table": "Table 16-2, Case 16 O&M Cost Estimate, Solar PV with Single-Axis Tracking (EIA, Non-Fuel O&M Costs, 2023 $ USD)",
+  "case": 16,
+  "mw_ac": 150,
+  "dc_ac_ratio": 1.3,
+  "dc_ac_words": "Section 16.1: \"This estimate assumes a DC/AC ratio of 1.3.\"",
+  "dollar_year": 2023,
+  "fixed_om_usd_per_year": 3035000,
+  "land_lease_usd_per_year": 800000,
+  "lines_usd_per_year": {
+   "Preventative Maintenance": 1500000,
+   "Module Cleaning": 136000,
+   "Unscheduled Maintenance": 225000,
+   "Inverter Maintenance Reserve": 374000,
+   "Land Lease": 800000
+  },
+  "words": "Table 16-2: \"Subtotal Fixed O&M $/year 3,035,000\" (20.23 $/kW-year), of which \"Land Lease (Note 3) $/year 800,000\". Note 3: \"Land for solar PV projects is typically leased rather than owned, this is considered to be a representative annual expense but varies across projects.\" Variable O&M is 0.00 $/MWh."
+ },
+ "jedi": {
+  "source": "NLR, JEDI Photovoltaics Model (jedi-pv-model.xlsm), the System Application set to its own Utility option",
+  "url": "https://www.nlr.gov/analysis/jedi/pv",
+  "cells": "ProjectData!B23, Annual Direct Operations and Maintenance Cost ($/kW), which reads DefaultData row 43 (O&M Cost); the three utility columns (BE43, BF43, BG43: crystalline silicon fixed mount, single axis, thin film) each hold 19.93",
+  "om_usd_per_kw_dc": 19.93,
+  "dollar_year": 2010,
+  "basis": "kW of DC nameplate (ProjectData!B20, Total Project Size - DC Nameplate Capacity)"
+ }
+}

@@ -63,6 +63,17 @@ def load(name, folder=DATA):
         return json.load(f)
 
 
+def solar_om_pct():
+    """Chain 1010, IMP-07: the default of a solar plant's operating spending, percent of JEDI's. EIA's fixed operation and
+    maintenance cost without the land lease (solar_om.json, the capital cost study's case 16), per kW of DC nameplate at
+    the case's DC to AC ratio, over JEDI's own operating cost per kW DC, each divided by its year's price index."""
+    s, index = load("solar_om.json"), load("deflator.json")["index"]
+    e, j = s["eia"], s["jedi"]
+    eia = (e["fixed_om_usd_per_year"] - e["land_lease_usd_per_year"]) / (e["mw_ac"] * 1000) / e["dc_ac_ratio"] / index[str(e["dollar_year"])]
+    jedi = j["om_usd_per_kw_dc"] / index[str(j["dollar_year"])]
+    return math.floor(100 * eia / jedi + 0.5)
+
+
 class Params:
     def __init__(self):
         self.eia = load("eia_capex.json")["technologies"]
@@ -138,7 +149,7 @@ def defaults(P, tech, state):
     return {
         "tech": tech, "state": state, "mw": e["case_mw"], "capex": rnd(cost_2023 * P.to2025(e["dollar_year"]), 2),
         "start": DEFAULT_START, "build": math.ceil(e["construction_months"] / 12), "life": e["operating_life_years"],
-        "local": 100, "om": 100, "rate": 7, "cf": None if cf is None else rnd(cf, 4), "ilr": ilr,
+        "local": 100, "om": solar_om_pct() if tech == "utility_pv" else 100, "rate": 7, "cf": None if cf is None else rnd(cf, 4), "ilr": ilr,
         "sales": rnd((st["state_rate"] + st["avg_local_rate"]) * 100, 4) if st else 0,
         "taxable": None if share is None else rnd(share * 100, 4),
         "exempt": P.exempt.get(state, {}).get(tech, {}).get("exempt_pct", 0), "iaval": False, "optrate": optrate,

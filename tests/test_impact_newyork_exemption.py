@@ -30,7 +30,9 @@ class NewYorkMachineryShare(unittest.TestCase):
 
     def test_taxes_present_value(self):
         got = {t: M(self.f[t]["pv"]["taxes"]) for t in self.f}
-        self.assertEqual(got, {"land_based_wind": 12.83, "utility_pv": 11.89, "natural_gas": 52.14})
+        # chain 1010, IMP-07: solar's was 11.89. Its operating spending now defaults to 42 percent of JEDI's (EIA's running
+        # cost without the land lease), so the income tax on its operating earnings falls; its sales tax above is as it was
+        self.assertEqual(got, {"land_based_wind": 12.83, "utility_pv": 10.25, "natural_gas": 52.14})
 
 
 if __name__ == "__main__":

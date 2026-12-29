@@ -195,7 +195,9 @@ function One({ f, P, tech, state, v, d, set }: { f: FieldDef; P: Params; tech: T
   const k = f.key;
   const isSet = Number.isFinite(v[k]) && k !== "tech" && k !== "state";
   const label = <>{f.label}{f.unit ? <span className="font-normal">, {f.unit}</span> : null}</>;
-  const tip = <Tip id={`f-${k}`} label={f.label}>{f.source(tech, state, P)}</Tip>;
+  // chain 1010, IMP-07: a hover that types a publisher's figure links the document it was typed from
+  const links = f.links ? f.links(tech, state, P) : [];
+  const tip = <Tip id={`f-${k}`} label={f.label}>{f.source(tech, state, P)}{links.length ? <> Source: {links.map((l, i) => <span key={l.href}>{i ? "; " : ""}<a href={l.href} rel="noopener" className="underline" data-source-link={k}>{l.text}</a></span>)}.</> : null}</Tip>;
   let control: ReactNode;
   if (f.options) {
     const cur = k === "tech" || k === "state" ? v[k] : Number.isFinite(v[k]) ? v[k] : (d[k] ? 1 : 0);
@@ -246,7 +248,7 @@ function NumberInput({ f, value, onValue }: { f: FieldDef; value: number | null;
 type Line = { key: string; label: string; tip: string; tipFor?: (x: Record<View, Inputs>, P: Params) => string; figure: string; fmt: (v: number) => string; why?: (r: Result, x: Inputs) => string | null };
 const LINES: Line[] = [
   { key: "cjobs", label: "Construction jobs", tip: "Job-years over the build (one is a full-time job for a year): on site, in the state's supply chain and induced by the wages' spending. JEDI's per-MW construction figures, scaled by the spending.", figure: "c:jobs:total", fmt: jobs },
-  { key: "ojobs", label: "Operating jobs, each year", tip: "Full-time jobs in each year the plant runs, all three effects. JEDI's per-MW operating figures; for solar, JEDI's 2010 operating costs give an upper reading.", figure: "o:jobs:total", fmt: jobs },
+  { key: "ojobs", label: "Operating jobs, each year", tip: "Full-time jobs in each year the plant runs, all three effects. JEDI's per-MW operating figures; for solar, JEDI's 2010 operating costs give an upper reading, so the field Operating spending starts at EIA's later running cost without the land lease (its hover has the figures); at 100 the jobs are JEDI's own.", figure: "o:jobs:total", fmt: jobs },
   // the on-site jobs beside the three effects together (decided by chain 795 on 29 November 2026)
   { key: "cjobsite", label: "Construction jobs on site", tip: "Of the construction job-years, those on site: JEDI's on-site effect alone, without the supply chain and the induced jobs. Source: NLR's JEDI models.", figure: "c:jobs:onsite", fmt: jobs },
   { key: "ojobsite", label: "Operating jobs on site, each year", tip: "Of the operating jobs, those on site: JEDI's on-site effect alone. Source: NLR's JEDI models.", figure: "o:jobs:onsite", fmt: jobs },
