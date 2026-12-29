@@ -1,7 +1,37 @@
+**Drive C has 9.7 GB free (29 December 2026, 08:37 UTC): under the 10 GB asked for, after everything Samuel's word of 29 December allowed was cleared. See "Drive C" below.**
+
 # Chain 1001: the front page
 
 One page, `site/app/design/front`, on branch `wip/c1001-front` only (cut from `wip/c985-launch`). Worktree `erw-c1001`. Sessions 43000 on.
 Nothing lands: a design waits for Samuel's pick. Model spend USD 0. The spec is `docs/design/front_spec.md`.
+
+## Drive C (29 December 2026, by Samuel's word of that day)
+
+Free space, read after each step (UTC):
+
+| When | Step | Size cleared | Free after |
+|---|---|---|---|
+| 08:34:07 | Before anything | | 4.59 GB |
+| 08:34:26 | npm's cache, `C:\Users\lossa\AppData\Local\npm-cache` (`npm cache clean --force`) | 0.27 GB | |
+| 08:34:26 | pip's cache, `C:\Users\lossa\AppData\Local\pip\cache` (`pip cache purge`: 1,024 files) | 0.36 GB | 5.09 GB |
+| 08:35:37 | `C:\Users\lossa\Documents\erw-c985\site\.next` | 4.05 GB | 9.15 GB |
+| 08:36:08 | `C:\Users\lossa\Documents\erw-c985\site\node_modules` | 0.47 GB | 9.68 GB |
+| 08:36:57 | After the look for table caches (none) | | 9.67 GB |
+
+- `erw-c985` (`wip/c985-launch`) was the only worktree that met every condition: its head is on origin, git tracks nothing in either folder, neither is a junction or holds one, no junction
+  elsewhere points into it, and no process ran from it. `npm ci` and a build bring both back.
+- Not cleared, and why. The `site\node_modules` of `erw-8900`, `erw-c710-a`, `erw-c710-b` and `erw-c710-c` are junctions into the main checkout (nothing to gain, and not allowed).
+  The other eleven worktrees git lists hold no build and no modules.
+- Table caches under `runs\` of those worktrees: none. They hold no `*.next.csv` and no cache folder but Python's own `__pycache__` (17 folders, under 1 MB together), which were left.
+- **For Samuel, 3.3 GB that the conditions did not cover:** seven folders beside the main checkout hold a real `site\node_modules` of 0.46 GB each and a small `site\.next`
+  (`erw-371`, `erw-412`, `erw-506`, `erw-581`, `erw-583`, `erw-584`, `erw-589b`). Git no longer lists them as worktrees and they hold no `.git`, so no branch's head could be shown to be
+  on origin, and they were left. Nothing points into them.
+- Also for Samuel: the main checkout's `.git\objects\pack` is 6.8 GB, of which 0.6 GB are eight unfinished temporary packs of 30 November to 21 December; the page file is 16 to 17 GB;
+  Google Drive copies the whole Documents folder, `.git` and every worktree included, and keeps a second link to each file it has not yet sent (`Documents\.tmp.driveupload`, about 1 GB).
+- Earlier the same morning (08:29, before this word came): the 2.4 GB temporary pack of this session's own fetch, under "Log" below.
+- In this clearing nothing git tracks, nothing under `erw-c1001` or the main checkout, and no `.env` file was removed (the temporary pack of 08:29 was inside the main checkout's `.git`,
+  and is the one exception of the morning). No step of the chain had failed for lack of space when this was done: the fetch
+  itself went through, and the dev server, the stills and the pushes had not yet been tried.
 
 ## The second window (25 December 2026, sessions 43500 to 43999): the grid page and the price board
 
