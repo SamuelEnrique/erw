@@ -1,0 +1,365 @@
+{
+ "what": "How often the event study's 95 percent interval excludes zero on ordinary stretches of days, where no event is (chain 1010, item ECO-03)",
+ "built_at": "2026-12-29T10:50:02Z",
+ "table": "eia930_daily_demand",
+ "table_header": [
+  "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261228T165730Z-github (2026-12-28T16:57:30Z); that run's own header of the table follows",
+  "# Retrieved: 20261228T160901Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (335 rows pulled this run and merged; the earlier days as the earlier runs wrote them)"
+ ],
+ "source": "U.S. Energy Information Administration, Form EIA-930, daily demand by balancing authority, https://www.eia.gov/electricity/gridmonitor/",
+ "spec": "dow_year_mean_v1",
+ "day": "EIA's Eastern day (the event pages use each grid's local day)",
+ "baseline_offsets_days": [
+  364,
+  728
+ ],
+ "lengths": [
+  10,
+  18
+ ],
+ "grids": {
+  "ciso": "CISO",
+  "erco": "ERCO",
+  "isne": "ISNE",
+  "miso": "MISO",
+  "nyis": "NYIS",
+  "pjm": "PJM",
+  "swpp": "SWPP",
+  "us48": "US48"
+ },
+ "event_windows_left_out": {
+  "uri_2021": [
+   "2021-02-07",
+   "2021-02-24"
+  ],
+  "covid_2020": [
+   "2020-03-01",
+   "2020-05-31"
+  ],
+  "caiso_heat_2020": [
+   "2020-08-10",
+   "2020-08-24"
+  ],
+  "caiso_heat_2022": [
+   "2022-08-31",
+   "2022-09-09"
+  ],
+  "elliott_2022": [
+   "2022-12-19",
+   "2022-12-29"
+  ],
+  "ercot_heat_2023": [
+   "2023-08-01",
+   "2023-09-10"
+  ],
+  "cold_2025": [
+   "2025-01-17",
+   "2025-01-26"
+  ],
+  "east_heat_2025": [
+   "2025-06-20",
+   "2025-06-28"
+  ],
+  "cold_2026": [
+   "2026-01-23",
+   "2026-02-02"
+  ]
+ },
+ "expected_share_pct": 5,
+ "by_length": {
+  "10": {
+   "all": {
+    "stretches": 12250,
+    "excludes_zero": 7091,
+    "left_out_event": 5032,
+    "left_out_gap": 166,
+    "apart": {
+     "stretches": 1303,
+     "excludes_zero": 754,
+     "days": 13030,
+     "days_exclude_zero": 2939,
+     "share_pct": 57.87,
+     "days_share_pct": 22.56
+    },
+    "share_pct": 57.89
+   },
+   "grids": {
+    "ciso": {
+     "stretches": 1535,
+     "excludes_zero": 971,
+     "left_out_event": 629,
+     "left_out_gap": 17,
+     "apart": {
+      "stretches": 163,
+      "excludes_zero": 102,
+      "days": 1630,
+      "days_exclude_zero": 335,
+      "share_pct": 62.58
+     },
+     "first_start": "2020-12-29",
+     "last_start": "2026-12-18",
+     "share_pct": 63.26
+    },
+    "erco": {
+     "stretches": 1535,
+     "excludes_zero": 1117,
+     "left_out_event": 629,
+     "left_out_gap": 17,
+     "apart": {
+      "stretches": 163,
+      "excludes_zero": 119,
+      "days": 1630,
+      "days_exclude_zero": 542,
+      "share_pct": 73.01
+     },
+     "first_start": "2020-12-29",
+     "last_start": "2026-12-18",
+     "share_pct": 72.77
+    },
+    "isne": {
+     "stretches": 1535,
+     "excludes_zero": 669,
+     "left_out_event": 629,
+     "left_out_gap": 17,
+     "apart": {
+      "stretches": 163,
+      "excludes_zero": 69,
+      "days": 1630,
+      "days_exclude_zero": 221,
+      "share_pct": 42.33
+     },
+     "first_start": "2020-12-29",
+     "last_start": "2026-12-18",
+     "share_pct": 43.58
+    },
+    "miso": {
+     "stretches": 1535,
+     "excludes_zero": 881,
+     "left_out_event": 629,
+     "left_out_gap": 17,
+     "apart": {
+      "stretches": 163,
+      "excludes_zero": 96,
+      "days": 1630,
+      "days_exclude_zero": 362,
+      "share_pct": 58.9
+     },
+     "first_start": "2020-12-29",
+     "last_start": "2026-12-18",
+     "share_pct": 57.39
+    },
+    "nyis": {
+     "stretches": 1535,
+     "excludes_zero": 731,
+     "left_out_event": 629,
+     "left_out_gap": 17,
+     "apart": {
+      "stretches": 163,
+      "excludes_zero": 77,
+      "days": 1630,
+      "days_exclude_zero": 288,
+      "share_pct": 47.24
+     },
+     "first_start": "2020-12-29",
+     "last_start": "2026-12-18",
+     "share_pct": 47.62
+    },
+    "pjm": {
+     "stretches": 1505,
+     "excludes_zero": 773,
+     "left_out_event": 629,
+     "left_out_gap": 47,
+     "apart": {
+      "stretches": 162,
+      "excludes_zero": 81,
+      "days": 1620,
+      "days_exclude_zero": 363,
+      "share_pct": 50.0
+     },
+     "first_start": "2020-12-29",
+     "last_start": "2026-12-18",
+     "share_pct": 51.36
+    },
+    "swpp": {
+     "stretches": 1535,
+     "excludes_zero": 985,
+     "left_out_event": 629,
+     "left_out_gap": 17,
+     "apart": {
+      "stretches": 163,
+      "excludes_zero": 106,
+      "days": 1630,
+      "days_exclude_zero": 421,
+      "share_pct": 65.03
+     },
+     "first_start": "2020-12-29",
+     "last_start": "2026-12-18",
+     "share_pct": 64.17
+    },
+    "us48": {
+     "stretches": 1535,
+     "excludes_zero": 964,
+     "left_out_event": 629,
+     "left_out_gap": 17,
+     "apart": {
+      "stretches": 163,
+      "excludes_zero": 104,
+      "days": 1630,
+      "days_exclude_zero": 407,
+      "share_pct": 63.8
+     },
+     "first_start": "2020-12-29",
+     "last_start": "2026-12-18",
+     "share_pct": 62.8
+    }
+   }
+  },
+  "18": {
+   "all": {
+    "stretches": 11138,
+    "excludes_zero": 6503,
+    "left_out_event": 5992,
+    "left_out_gap": 254,
+    "apart": {
+     "stretches": 680,
+     "excludes_zero": 401,
+     "days": 12240,
+     "days_exclude_zero": 2000,
+     "share_pct": 58.97,
+     "days_share_pct": 16.34
+    },
+    "share_pct": 58.39
+   },
+   "grids": {
+    "ciso": {
+     "stretches": 1399,
+     "excludes_zero": 836,
+     "left_out_event": 749,
+     "left_out_gap": 25,
+     "apart": {
+      "stretches": 85,
+      "excludes_zero": 45,
+      "days": 1530,
+      "days_exclude_zero": 260,
+      "share_pct": 52.94
+     },
+     "first_start": "2020-12-29",
+     "last_start": "2026-12-10",
+     "share_pct": 59.76
+    },
+    "erco": {
+     "stretches": 1399,
+     "excludes_zero": 1076,
+     "left_out_event": 749,
+     "left_out_gap": 25,
+     "apart": {
+      "stretches": 85,
+      "excludes_zero": 63,
+      "days": 1530,
+      "days_exclude_zero": 391,
+      "share_pct": 74.12
+     },
+     "first_start": "2020-12-29",
+     "last_start": "2026-12-10",
+     "share_pct": 76.91
+    },
+    "isne": {
+     "stretches": 1399,
+     "excludes_zero": 604,
+     "left_out_event": 749,
+     "left_out_gap": 25,
+     "apart": {
+      "stretches": 85,
+      "excludes_zero": 38,
+      "days": 1530,
+      "days_exclude_zero": 143,
+      "share_pct": 44.71
+     },
+     "first_start": "2020-12-29",
+     "last_start": "2026-12-10",
+     "share_pct": 43.17
+    },
+    "miso": {
+     "stretches": 1399,
+     "excludes_zero": 805,
+     "left_out_event": 749,
+     "left_out_gap": 25,
+     "apart": {
+      "stretches": 85,
+      "excludes_zero": 51,
+      "days": 1530,
+      "days_exclude_zero": 219,
+      "share_pct": 60.0
+     },
+     "first_start": "2020-12-29",
+     "last_start": "2026-12-10",
+     "share_pct": 57.54
+    },
+    "nyis": {
+     "stretches": 1399,
+     "excludes_zero": 628,
+     "left_out_event": 749,
+     "left_out_gap": 25,
+     "apart": {
+      "stretches": 85,
+      "excludes_zero": 37,
+      "days": 1530,
+      "days_exclude_zero": 169,
+      "share_pct": 43.53
+     },
+     "first_start": "2020-12-29",
+     "last_start": "2026-12-10",
+     "share_pct": 44.89
+    },
+    "pjm": {
+     "stretches": 1345,
+     "excludes_zero": 692,
+     "left_out_event": 749,
+     "left_out_gap": 79,
+     "apart": {
+      "stretches": 85,
+      "excludes_zero": 49,
+      "days": 1530,
+      "days_exclude_zero": 211,
+      "share_pct": 57.65
+     },
+     "first_start": "2020-12-29",
+     "last_start": "2026-12-10",
+     "share_pct": 51.45
+    },
+    "swpp": {
+     "stretches": 1399,
+     "excludes_zero": 965,
+     "left_out_event": 749,
+     "left_out_gap": 25,
+     "apart": {
+      "stretches": 85,
+      "excludes_zero": 61,
+      "days": 1530,
+      "days_exclude_zero": 310,
+      "share_pct": 71.76
+     },
+     "first_start": "2020-12-29",
+     "last_start": "2026-12-10",
+     "share_pct": 68.98
+    },
+    "us48": {
+     "stretches": 1399,
+     "excludes_zero": 897,
+     "left_out_event": 749,
+     "left_out_gap": 25,
+     "apart": {
+      "stretches": 85,
+      "excludes_zero": 57,
+      "days": 1530,
+      "days_exclude_zero": 297,
+      "share_pct": 67.06
+     },
+     "first_start": "2020-12-29",
+     "last_start": "2026-12-10",
+     "share_pct": 64.12
+    }
+   }
+  }
+ }
+}

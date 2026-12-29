@@ -241,6 +241,24 @@ These profiles come from the hourly extracts, which are raw files, not warehouse
   - CAISO's estimate is positive, a reminder that one baseline year carries that year's weather.
 - **Every winter storm and heat wave:** demand served rose, with intervals that exclude zero. The exception is ERCOT's hub price during Elliott, whose interval includes zero.
 - **How to read the sizes:** these effects include the weather and the growth since the baseline years. Read them as upper bounds on what the event did beyond them, not as the event alone.
+- **The intervals (chain 1010):** "intervals that exclude zero" above is what the intervals do, not evidence that the events moved demand: the next section tests the interval on ordinary days.
+
+## The interval tested on ordinary days (chain 1010, 29 December 2026)
+
+The interval is the estimate give or take 1.96 robust (HC1) standard errors, which treats each day as an independent draw. Demand on one day is close to demand on the day before, and a year's level differs from the level of the two years before it, so the interval is too narrow. How much too narrow is measured by running the pages' own estimator where no event is:
+
+- **Series:** the eight the pages estimate on (CAISO, ERCOT, ISO-NE, MISO, NYISO, PJM, SPP and the Lower 48), daily demand from `eia930_daily_demand` (EIA-930, EIA's Eastern day, from 2019; the pages use each grid's local day).
+- **Stretches:** every run of 10 days and every run of 18 days (Winter Storm Uri's window is 18 days and three of the nine windows are 10), with the baseline days the same weekday 364 and 728 days earlier, the rule eight of the nine windows use. A stretch is ordinary when neither it nor its baseline days touch one of the nine event windows, and it is used when every day is held. The stretches start from 29 December 2020 to 18 December 2026.
+- **Counted:** the stretches whose pooled interval excludes zero. An interval that was what it says would exclude zero in about 5 of 100.
+
+| Stretch | Ordinary stretches | Interval excludes zero | Percent | Stretches that do not overlap | Excludes zero | Percent | Single days, percent |
+|---|---|---|---|---|---|---|---|
+| 10 days | 12,250 | 7,091 | 57.9 | 1,303 | 754 | 57.9 | 22.6 |
+| 18 days | 11,138 | 6,503 | 58.4 | 680 | 401 | 59.0 | 16.3 |
+
+By series, 10 and 18 days, percent: ERCOT 72.8 and 76.9, SPP 64.2 and 69.0, the Lower 48 62.8 and 64.1, CAISO 63.3 and 59.8, MISO 57.4 and 57.5, PJM 51.4 and 51.5, NYISO 47.6 and 44.9, ISO-NE 43.6 and 43.2. "Single days" is the same count for one day's own interval (the dots of the page's chart), each day of the stretches that do not overlap counted once. On made-up days that are independent draws around one level the same test gives 6.1 and 5.4 percent, and 6.8 and 5.7 for single days: the test is fair, and the excess is the data's.
+
+So each page says after its estimate: "This interval treats days as independent. Tested on ordinary stretches of 10 and 18 days it excludes zero more than half the time, so it is not evidence that the event moved demand." It read "The interval excludes zero." there. Where the interval includes zero the page still says so. The legend of the chart's dots says the same of one day's interval, with its percent. The page works both sentences out from the test's file; if a later run of the test does not give more than half, the page gives the measured percents and claims nothing more. The estimates, the intervals and the table `event_study_estimates` are unchanged: a standard error that allows for the days' dependence is not built.
 
 ## Replication
 
