@@ -1104,3 +1104,44 @@ faults:
       Whether PJM's demand, its page of the energy mix and its carbon figures carry the same hour is not measured.
     recorded_in: >-
       session 49101 (chain 1010, items LIB-17 and LIB-09); docs/methods/regions_pages.md
+
+  - id: eia860m_battery_mwh_three_units
+    title: >-
+      EIA lists three large batteries of one owner at 4.6 MWh each
+    publisher: >-
+      U.S. Energy Information Administration (EIA), Form EIA-860M
+    source: eia:860m
+    first: ""
+    last: ""
+    dates_note: >-
+      as read in the inventory of November 2026; the first inventory that printed the value is not recorded, and it
+      continues
+    status: held_as_published
+    resolution: open
+    resolution_reason: >-
+      The three values stay as EIA prints them, and the build-out tab of /storage says so in the fold under its
+      charts (chain 1010). No rule of the ERW replaces a unit's MWh with an owner's figure, and whether one should is
+      for a person to rule: the owner's pages read give a MWh for one of the three units only.
+    evidence: >-
+      EIA-860M's inventory of November 2026 (eia860m_operating_generators, read on 29 December 2026) gives a
+      Nameplate Energy Capacity of 4.6 MWh to each of three operating battery units: Daggett 2 (plant 64851,
+      generator DAGGB, California, 131 MW), Daggett 3 (plant 64852, generator DAGGB, California, 149 MW) and Waiawa
+      Solar Power Hybrid (plant 65058, generator WAIBA, Hawaii, 36 MW). That is 0.04, 0.03 and 0.13 hours of each
+      unit's MW. Their owner, Clearway Energy Group, gives Waiawa "144 MWh of battery storage" (its release of
+      12 January 2023). For Daggett's first two phases together it gives 280 MW of energy storage, the sum of EIA's
+      131 and 149 MW, and quotes one buyer of Daggett 2 alone as taking a 33 MW, 132 MWh battery (its release of
+      18 October 2023): more than EIA's value for the whole unit. A third unit at the site, Daggett 1 (113.5 MW),
+      stands in the same inventory at 454 MWh, four hours.
+    tables: >-
+      eia860m_operating_generators; storage_capacity; storage_buildout_monthly
+    erw_does: >-
+      Holds the three values as EIA prints them, and never estimates a unit's MWh from its MW. So the fleet's
+      operating MWh on /storage lacks what the three units hold beyond 13.8 MWh, and on the build-out tab the two
+      Daggett units, 280 MW, count among California's batteries under 2 hours, and in the United States total as
+      Waiawa's 36 MW does. The fold under the build-out's charts names the three units.
+    open: >-
+      The owner's releases read print no MWh for the two Daggett units. The list this entry answers gives 524 and
+      596 MWh, four hours of each unit's MW; that was not found on the owner's pages read on 29 December 2026, so it
+      is not in the evidence. Why EIA's value is 4.6 for all three is not known: EIA has not said.
+    recorded_in: >-
+      session 49101 (chain 1010, item AST-13); docs/methods/storage_buildout.md

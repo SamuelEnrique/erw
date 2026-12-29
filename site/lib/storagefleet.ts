@@ -55,5 +55,20 @@ export function unknownChargingWords(f: UnknownCharging): { words: string; title
 export const BUILT_NOT_RUNNING = "TS";
 export const BUILT_NOT_RUNNING_TITLE = "EIA-860M's status TS: construction complete, but not yet in commercial operation. The year is the one EIA lists for the unit's planned operation, and a unit that misses it moves to a later bar in a later inventory.";
 
+/** Chain 1010 (AST-13): the units whose energy EIA lists far below their owner's account, held as EIA lists them
+ *  (data/storage_mwh_as_published.json, written by warehouse/derived/storage_mwh_as_published.py from
+ *  storage_capacity; the fault is in the register). What the build-out's fold says of each: its name, its MW and
+ *  MWh as held, and the owner's MWh with its address where a release prints one. Null with no unit. */
+export type MwhAsPublished = { fault: string; units: { name: string; mw: number; eia_mwh: number; hours: number; owner_mwh: number | null; owner_url: string | null }[] };
+export function mwhAsPublished(f: MwhAsPublished): { fault: string; under2: boolean; units: { name: string; held: string; owner: string | null; url: string | null }[] } | null {
+  const n = (v: number) => v.toLocaleString("en-US", { maximumFractionDigits: 1 });
+  const units = (f.units ?? []).filter((u) => u.mw > 0 && u.eia_mwh >= 0);
+  if (!units.length) return null;
+  return {
+    fault: f.fault, under2: units.every((u) => u.hours < 2),
+    units: units.map((u) => ({ name: u.name, held: `${n(u.mw)} MW, ${n(u.eia_mwh)} MWh`, owner: u.owner_mwh && u.owner_url ? `${n(u.owner_mwh)} MWh` : null, url: u.owner_mwh ? u.owner_url : null })),
+  };
+}
+
 /** The read's row 7: what the daily cycle's discharge counts, and the other count of ERCOT's on the site. */
 export const DISCHARGED_TITLE = "The day's battery output above zero, added hour by hour: each grid's battery net generation as reported to EIA-930 (CAISO: its own Today's Outlook). It is the fleet's net output, so a battery charging while another discharges cancels within the hour, where the grid reports charging: ISO-NE and SPP report none (their series never go below zero), so theirs is the output above zero as reported, and their charged MWh is 0 because nothing below zero is reported. For ERCOT, the page What Texas's batteries were awarded day-ahead (/cost-of-power/battery/awards) adds each resource's own discharge from ERCOT's files, which is not netted and so stands above this count for the same month.";

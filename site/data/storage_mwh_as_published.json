@@ -1,0 +1,69 @@
+{
+ "what": "ERW: three battery units whose energy EIA-860M lists far below what their owner describes, as the table storage_capacity holds them, with the owner's own figure where a release prints one. Worked out by warehouse/derived/storage_mwh_as_published.py; the fault is in the register of source faults.",
+ "by": "warehouse/derived/storage_mwh_as_published.py",
+ "fault": "eia860m_battery_mwh_three_units",
+ "source": "U.S. Energy Information Administration, Form EIA-860M (the table storage_capacity)",
+ "inventory": "2026-11",
+ "units": [
+  {
+   "entity_id": "eia860:64851:DAGGB",
+   "name": "Daggett 2",
+   "state": "CA",
+   "grid": "CAISO",
+   "mw": 131.0,
+   "eia_mwh": 4.6,
+   "hours": 0.04,
+   "owner_mwh": null,
+   "owner_said": null,
+   "owner_day": null,
+   "owner_url": null
+  },
+  {
+   "entity_id": "eia860:64852:DAGGB",
+   "name": "Daggett 3",
+   "state": "CA",
+   "grid": "CAISO",
+   "mw": 149.0,
+   "eia_mwh": 4.6,
+   "hours": 0.03,
+   "owner_mwh": null,
+   "owner_said": null,
+   "owner_day": null,
+   "owner_url": null
+  },
+  {
+   "entity_id": "eia860:65058:WAIBA",
+   "name": "Waiawa Solar Power Hybrid",
+   "state": "HI",
+   "grid": "",
+   "mw": 36.0,
+   "eia_mwh": 4.6,
+   "hours": 0.13,
+   "owner_mwh": 144,
+   "owner_said": "36-megawatt (MW) solar farm with 144 MWh of battery storage",
+   "owner_day": "2023-01-12",
+   "owner_url": "https://www.clearwayenergygroup.com/press-releases/clearway-completes-oahus-second-utility-scale-solar-battery-farm/"
+  }
+ ],
+ "mw_together": 316.0,
+ "eia_mwh_together": 13.8,
+ "owner": {
+  "name": "Clearway Energy Group",
+  "read_on": "2026-12-29",
+  "daggett": {
+   "units": [
+    "eia860:64851:DAGGB",
+    "eia860:64852:DAGGB"
+   ],
+   "storage_mw_together": 280,
+   "mwh_together": null,
+   "one_buyers_share_of_daggett_2": {
+    "mw": 33,
+    "mwh": 132
+   },
+   "said": "482 MW solar and 280 MW energy storage; a 33MWac/132MWh battery energy storage system for one buyer of Daggett 2",
+   "day": "2023-10-18",
+   "url": "https://www.clearwayenergygroup.com/press-releases/clearway-announces-commercial-operations-at-the-daggett-clean-energy-complex/"
+  }
+ }
+}

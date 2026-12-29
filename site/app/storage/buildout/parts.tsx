@@ -10,6 +10,7 @@ import Link from "next/link";
 import { Num } from "@/components/Num";
 import { toRight } from "@/lib/timeaxis";
 import { BUCKETS, checkKey, GRIDS, MEASURES, NOT_REPORTED, shown, whole, written, type Grid, type Measure, type Row, type View, type YearPoint } from "@/lib/buildout";
+import { HELD_MWH } from "@/lib/storageheld"; // chain 1010 (AST-13): the units held at EIA's energy where their owner describes far more
 
 // Duration is one hue, cardinal, light to dark: longer duration reads darker. Not reported is a neutral grey. The
 // values are in app/tokens.css (session 72); the page holds no color of its own.
@@ -210,6 +211,18 @@ export function YearTable({ v }: { v: View }) {
           </tbody>
         </table>
       </div>
+      {HELD_MWH ? (
+        <p className="mt-2 max-w-3xl text-xs text-muted" data-mwh-as-published="1">
+          Held as EIA lists them:{" "}
+          {HELD_MWH.units.map((u, i, all) => (
+            <span key={u.name}>
+              {i === 0 ? "" : i === all.length - 1 ? " and " : ", "}
+              {u.name} ({u.held}{u.owner && u.url ? <>, where <a href={u.url} className="underline">its owner says {u.owner}</a></> : null})
+            </span>
+          ))}
+          .{HELD_MWH.under2 ? " Each counts under 2 hours." : ""} <Link href={`/data/faults#${HELD_MWH.fault}`} className="underline">The fault list</Link> has the detail.
+        </p>
+      ) : null}
     </details>
   );
 }
