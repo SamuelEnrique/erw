@@ -230,6 +230,8 @@ def where(sh):
 
     inf("ix", "gas", first, "us", "natural_gas"); inf("ix", "total", first, "us", "total"); sh.calc(S, "ix", "pct", "pct", "gas", "total")
     mf("i1", "total", "total", j); mf("i1", "end", "end_use_total", j); mf("i1", "losses", "electrical_system_losses", j); sh.calc(S, "i1", "diff", "diff", "total", "end")
+    # chain 1010 (TEA-06): the electricity delivered in the same month, and the losses for each unit of it
+    mf("i1", "electricity", "electricity_retail_sales", j); sh.calc(S, "i1", "per_unit", "ratio", "losses", "electricity")
     mf("i2", "now", "total", j); mf("i2", "before", "total", jp); sh.calc(S, "i2", "ratio", "ratio", "now", "before")
     inf("i3", "first", first, "us", "total"); inf("i3", "second", second, "us", "total"); sh.calc(S, "i3", "ratio", "ratio", "first", "second")
     inf("i4", "other", second, "us", "other"); inf("i4", "total", second, "us", "total"); sh.calc(S, "i4", "pct", "pct", "other", "total")

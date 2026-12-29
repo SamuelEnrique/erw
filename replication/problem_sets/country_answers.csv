@@ -105,6 +105,8 @@ where-energy-goes,i1,total,read,,,,2665.341
 where-energy-goes,i1,end,read,,,,2245.743
 where-energy-goes,i1,losses,read,,,,419.598
 where-energy-goes,i1,diff,calc,diff,total,end,419.59799999999996
+where-energy-goes,i1,electricity,read,,,,309.482
+where-energy-goes,i1,per_unit,calc,ratio,losses,electricity,1.3558074459903968
 where-energy-goes,i2,now,read,,,,2665.341
 where-energy-goes,i2,before,read,,,,2671.896
 where-energy-goes,i2,ratio,calc,ratio,now,before,0.9975466859488542

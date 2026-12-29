@@ -64,14 +64,19 @@ export async function build(): Promise<Built> {
 
   // ---------------------------------------------------------------- i1: end use and losses in the newest month
   const tot = mf("total", j), end = mf("end_use_total", j), loss = mf("electrical_system_losses", j), lessEnd = calc("diff", tot, end, mo.unit);
+  // chain 1010 (TEA-06): the electricity delivered in the same month, and the losses for each unit of it. The closing
+  // sentence said the energy was lost "on its way from the power plant"; most of it is heat at the plant.
+  const elec = mf("electricity_retail_sales", j), perUnit = calc("ratio", loss, elec, "times");
   const q1: Question = {
     id: "i1", tables: [MER],
-    q: `In ${m0}, the newest month of the file, how much energy did the industrial sector consume in all, how much was end use, and how far apart are they? Compare with the sector's share of electrical system losses.`,
-    answer: [`${m0}: in all `, tot, ", end use ", end, ": apart by ", lessEnd, "; the losses the file gives are ", loss, "."],
-    line: [tot, " - ", end, " = ", lessEnd, "; electrical_system_losses = ", loss],
+    q: `In ${m0}, the newest month of the file, how much energy did the industrial sector consume in all, how much was end use, and how far apart are they? Compare with the sector's share of electrical system losses, and with the electricity delivered to the sector in the same month.`,
+    answer: [`${m0}: in all `, tot, ", end use ", end, ": apart by ", lessEnd, "; the losses the file gives are ", loss, ". The electricity delivered was ", elec, ": the losses were ", perUnit, " the electricity delivered."],
+    line: [tot, " - ", end, " = ", lessEnd, "; electrical_system_losses = ", loss, "; ", loss, " / ", elec, " = ", perUnit],
     steps: [[`In site/data/industry.json: monthly, by_source, at position ${j} of monthly, months (${mo.months[j]}).`], ["total ", tot, "; end_use_total ", end, "."],
-      ["Subtract: ", tot, " - ", end, " = ", lessEnd, "; electrical_system_losses, ", loss, `, is ${mo.labels.electrical_system_losses}.`]],
-    why: "Electricity loses energy on its way from the power plant: the sector's total counts its share of those losses, and its end use counts only what reached it.",
+      ["Subtract: ", tot, " - ", end, " = ", lessEnd, "; electrical_system_losses, ", loss, `, is ${mo.labels.electrical_system_losses}.`],
+      ["electricity_retail_sales, ", elec, `, is ${mo.labels.electricity_retail_sales}, in the same month. Divide: `, loss, " / ", elec, " = ", perUnit, "."],
+      ["EIA puts the losses in the wires at about 5 percent of the electricity transmitted and distributed (Frequently Asked Questions, \"How much electricity is lost in electricity transmission and distribution in the United States?\"). The rest is heat at the power plants."]],
+    why: "Most of this loss is heat at the power plant. The wires lose about 5 percent. The sector's total counts its share of those losses, and its end use counts only what reached it.",
   };
 
   // ---------------------------------------------------------------- i2: a year apart
