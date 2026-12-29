@@ -447,7 +447,27 @@ EIA's demand less CAISO's own is the charging to within 300 MW in 14 of the 16 m
 
 The page's figure stays the table's (+4.45 percent): the decisions' line on sales states the charging beside it, with these figures, and the line on the demand series says that California's counts the charging.
 
-**Both figures on the page (decided by chain 795 on 29 November 2026, ranked entry 101).** The CAISO view carries a section, "California: growth with and without the batteries' charging", drawn by `chargingWindows` in `site/lib/explore/demandgrowth.ts` by rules 1 to 3 above: for each of the two newest years, the first run of months that both this table and CAISO's own data hold, with 2019's demand, the year's, the charging, the growth and the growth less the charging. On the rows as held on 16 November 2026 the two windows are June to December 2025 (+2.81 percent, -3.60 without the charging) and January to September 2026 (+10.23, +1.69); the second gains a month as both tables do. No whole year is given without the charging, and the page's headline stays +4.45 percent. Retail sales agree with the first window and not with the second: -2.28 percent beside -3.60, and for January to August 2026 (the months sales are held) -2.90 beside +2.05. So sales support the figure without the charging for 2025 and neither figure for 2026, and the section says so under its table. Which demand the headline should stand on stays the owner's.
+**Both figures on the page (decided by chain 795 on 29 November 2026, ranked entry 101).** The CAISO view carries a section, "California: growth with and without the batteries' charging", drawn by `chargingWindows` in `site/lib/explore/demandgrowth.ts` by rules 1 to 3 above: for each of the two newest years, the first run of months that both this table and CAISO's own data hold, with 2019's demand, the year's, the charging, the growth and the growth less the charging. On the rows as held on 16 November 2026 the two windows are June to December 2025 (+2.81 percent, -3.60 without the charging) and January to September 2026 (+10.23, +1.69); the second gains a month as both tables do. No whole year was given without the charging until chain 1010 (29 December 2026, the next heading), and the page's headline stays +4.45 percent. Retail sales agree with the first window and not with the second: -2.28 percent beside -3.60, and for January to August 2026 (the months sales are held) -2.90 beside +2.05. So sales support the figure without the charging for 2025 and neither figure for 2026, and the section says so under its table. Which demand the headline should stand on stays the owner's.
+
+### California: the whole years without the batteries' charging (chain 1010, 29 December 2026)
+
+The section above said the whole year 2025 could not be split, because the months' table of CAISO's own data starts in June 2025. CAISO's hourly supply by fuel is held from June 2018 (`caiso_fuel_supply_history` to May 2025, `caiso_fuel_supply` from June 2025), so every whole year can be:
+
+1. An hour's charging is the batteries' figure of that hour where it is below zero, sign turned, and zero in every other hour held (the column is positive when the batteries discharge).
+2. A year's charging is the mean over the hours of the Pacific calendar year that the two tables hold. A day CAISO's file is short of is in neither table, so a year holds fewer than all its hours (8,712 of 8,760 in 2025, 8,520 of 8,760 in 2019); a year under 95 of 100 of its hours is not used, the rule this table has for a whole year. Nothing is filled.
+3. Growth without the charging takes each year's charging off that year and 2019's off 2019: with D the year's `avg_demand_mw` and C its charging, 100 x ((D - C) of the year / (D - C) of 2019 - 1). (The windows of months above take it off the newer year only, since their source does not hold 2019.)
+
+| Year | Demand, MW | The charging, MW | Growth since 2019 | Without the charging |
+|---|---|---|---|---|
+| 2019 | 24,475.8 | 8.6 | the base year | the base year |
+| 2020 | 24,816.6 | 9.2 | +1.39 percent | +1.39 percent |
+| 2021 | 25,021.2 | 103.5 | +2.23 | +1.84 |
+| 2022 | 25,532.2 | 196.4 | +4.32 | +3.55 |
+| 2023 | 24,905.8 | 507.8 | +1.76 | -0.28 |
+| 2024 | 25,505.1 | 1,075.7 | +4.21 | -0.15 |
+| 2025 | 25,565.1 | 1,621.3 | +4.45 | -2.14 |
+
+The charging is counted by a small script that reads the two tables and writes the site's copy of the seven means; the pages work the last column out from that file and from this table's copy, so no figure is typed. `/demand` keeps +4.45 percent as California's headline and prints beside it, in the summary and in the ranking, "Without the power its batteries draw to charge: -2.14 percent."; the explorer's CAISO view draws the table above under its two windows of months. California's retail sales fell 2.96 percent over the same years (the section above). The table itself does not carry the figure yet: its builder is to (needs rebuild). Test: `tests/test_c1010_eco01.py`.
 
 ### The replication after this session
 

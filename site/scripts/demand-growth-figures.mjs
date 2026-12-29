@@ -180,7 +180,9 @@ async function main() {
         r.forEach((c, i) => { slots[`grid.${slug}.${names[i]}`] = text(c); });
       }
     }
-    const yearly = tables.find((t) => !t.caption.startsWith("Growth since"));
+    // chain 1010 (ECO-01): the CAISO view also holds the tables of California's growth with and without the batteries'
+    // charging (./Charging.tsx); they are not the grid's table of years, and one of them is now always drawn
+    const yearly = tables.find((t) => !t.caption.startsWith("Growth since") && !t.caption.startsWith("California's growth"));
     if (yearly) {
       slots["year.head"] = yearly.head.join(" | ");
       for (const r of yearly.body) {
