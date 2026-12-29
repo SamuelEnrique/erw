@@ -2,7 +2,7 @@
 
 Built in session 40 for the severance tax engine v0 (`/severance`): Texas, Louisiana and New Mexico, for oil, gas and condensate where a state taxes condensate apart.
 
-**Where the rules live.** The rules are a versioned site data file, `site/data/severance_rules.json` (version `2026-09-30.2`; session 41 added the Texas Tax Code sections, the Comptroller's certified prices and New Mexico's 2026 rates). They are not a warehouse table and are not in Supabase. The arithmetic is `site/lib/severance.ts`.
+**Where the rules live.** The rules are a versioned site data file, `site/data/severance_rules.json` (version `2026-12-29.1`; it was `2026-09-30.2` until chain 1010, whose changes of 29 December 2026 the file lists under `changes`; session 41 added the Texas Tax Code sections, the Comptroller's certified prices and New Mexico's 2026 rates). They are not a warehouse table and are not in Supabase. The arithmetic is `site/lib/severance.ts`.
 
 **Every rate cites a page.** Every rate, exemption, threshold and effective date cites a statute or state agency page whose text states it. Each was read as text on 2026-09-30, and the rule keeps the passage (`quote`) that states it. A check matched all 72 passages (46 in session 40, 26 more in session 41) against the pages' text. A figure no page stated is not in the file; see "Left out" below.
 
@@ -26,6 +26,7 @@ Built in session 40 for the severance tax engine v0 (`/severance`): Texas, Louis
 | `nm_trd_calc` | TRD, OGT Return Tax Due Calculation Method (Rev. 1, 2017-10-06) |
 | `tx_code_201`, `tx_code_202` | Texas Tax Code chapters 201 (gas) and 202 (oil), https://statutes.capitol.texas.gov/Docs/TX/htm/TX.201.htm and TX.202.htm (session 41). The site's pages are a script viewer; the text is the file it loads, https://tcss.legis.texas.gov/resources/TX/htm/TX.201.htm and TX.202.htm |
 | `nm_trd_rates_2026` | TRD, New Mexico Oil and Gas Production tax rates for 04/01/2026 through 08/31/2026 by county and suffix (spreadsheet, revised; session 41) |
+| `la_r9015i_2026` | Louisiana Department of Revenue, Form R-9015i (7/26), the instructions for its oil and condensate severance return, https://dam.ldr.la.gov/taxforms/9015i-7-26.pdf (read 29 December 2026, chain 1010) |
 
 **The Texas Tax Code itself** (chapters 201 and 202) could not be read in session 40, because the statute site is a script viewer. Session 41 read the files it loads. Each Texas rule now cites its section beside the Comptroller's page (`code` in the JSON).
 
@@ -98,7 +99,10 @@ Built in session 40 for the severance tax engine v0 (`/severance`): Texas, Louis
   - 12.5 percent of value for a well completed before July 1, 2025;
   - 6.5 percent for a well completed on or after that date;
   - the value is the higher of the first purchaser's gross receipts less trucking, barging and pipeline fees, or the posted field price.
-- **Condensate:** 12.5 percent of gross value.
+- **Condensate:** 12.5 percent of gross value from a well completed before July 1, 2025, and 6.5 percent from a well first completed on or after it (chain 1010, 29 December 2026).
+  - Paragraph (A)(4) of the statute still reads "twelve and one-half percent" for all condensate. The 6.5 percent is the rate on the Department of Revenue's return: Form R-9015i (7/26) has one rate code for oil and condensate together, code 1 at 12.5 percent of value for wells completed before July 1, 2025 and code 1N at 6.5 percent for wells completed after it, and says that only wells newly completed on or after July 1, 2025 take code 1N and that recompleted wells do not (`la_r9015i_2026`).
+  - The page taxed every barrel of condensate at 12.5 percent until then. It says both things beside the completion list: "Condensate from a well first completed on or after 1 July 2025 is taxed here at 6.5 percent, the rate on the Department of Revenue's return (code 1N). Paragraph (A)(4) of the statute still reads 12.5 percent."
+  - A lease file's `completion_date` sets the rate for condensate as it does for oil; with no date the 12.5 percent is taken.
 - **Gas:**
   - **15.14 cents per Mcf** for July 1, 2026 to June 30, 2027 (`la_rib_26_013`);
   - the 7-cent base times the gas base rate adjustment of 2.163, reset each July 1 (47:633(A)(5)(d)).

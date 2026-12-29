@@ -138,12 +138,18 @@ export function Calculator({ rules, prices, means }: { rules: Rules; prices: { o
           </label>
         </div>
         <p className="text-xs text-muted" data-price-label={box.from}>{box.from === "period" ? `The report period's price (an assumption, edit it): ${means![kind][inForce!].label}` : `Default price (an assumption, edit it): ${kind === "gas" ? prices.label.gas : prices.label.oil}`}. A hub price is not the value at the well, which is what the states tax.</p>
-        {la && product === "oil" ? (
+        {/* chain 1010, TAX-01: the completion list is drawn for any product that has variants (Louisiana oil, and its
+            condensate since the Department of Revenue's return gives both one pair of rates), with the product's own
+            sentence under it when the rules file holds one */}
+        {prod.variants?.length ? (
           <label className="flex flex-col">Well completion
             <select value={variant} onChange={(e) => setVariant(e.target.value)} className={field}>
-              {prod.variants?.map((v) => <option key={v.id} value={v.id}>{v.label} ({pct(v.rate)})</option>)}
+              {prod.variants.map((v) => <option key={v.id} value={v.id}>{v.label} ({pct(v.rate)})</option>)}
             </select>
           </label>
+        ) : null}
+        {prod.variants?.length && prod.variant_note ? (
+          <p className="text-xs" data-variant-note={product}>{prod.variant_note}{prod.variant_note_cite && src(prod.variant_note_cite) ? <> <a href={src(prod.variant_note_cite).url}>The return&apos;s instructions</a>.</> : null}</p>
         ) : null}
         {la && st.value_deduction?.products.includes(product) ? (
           <label className="flex flex-col">{st.value_deduction.label}

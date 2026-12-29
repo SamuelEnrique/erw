@@ -26,6 +26,8 @@ export type Option = {
 export type Product = {
   unit: string; base: Base[]; fees: { id: string; name: string; per_unit: number; effective: string | null; cite: string; quote: string }[];
   options: Option[]; variants?: { id: string; label: string; rate: number }[];
+  // chain 1010, TAX-01: a sentence the page draws under the completion list, and the source it links (Louisiana condensate)
+  variant_note?: string; variant_note_cite?: string;
 };
 export type State = {
   name: string; basis_note: string; rates_as_of?: string;

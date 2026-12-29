@@ -423,6 +423,15 @@
    "variant": "la_oil_post2025"
   },
   {
+   "id": "LA-condensate-post2025",
+   "what": "Louisiana condensate from a well first completed on or after July 1, 2025, at the rate of the Department of Revenue's return (chain 1010, TAX-01)",
+   "state": "LA",
+   "product": "condensate",
+   "volume": 1000,
+   "price": "default",
+   "variant": "la_oil_post2025"
+  },
+  {
    "id": "LA-oil-transport",
    "what": "Louisiana oil with USD 1.50 a barrel of trucking, barging and pipeline fees",
    "state": "LA",
