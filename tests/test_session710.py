@@ -70,7 +70,8 @@ class Screen(unittest.TestCase):
 
     def test_a_held_capacity_is_never_sorted_by_its_value(self):
         for g, v in self.o["cap"]:
-            self.assertEqual(v is None, g in ("pjm", "isone", "miso", "nyiso"), g)
+            # chain 1010, SIT-10: California and SPP have no value either (bought by contract, at no public price); ERCOT alone is 0
+            self.assertEqual(v is None, g in ("pjm", "isone", "miso", "nyiso", "caiso", "spp"), g)
 
     def test_the_filters(self):
         for rid, kind, energy, allin in self.o["filtered"]:
