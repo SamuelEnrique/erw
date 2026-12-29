@@ -169,6 +169,8 @@ def _describe_file(w, table, shape, entity):
         if n >= 2000: break
     return last, {"columns_with_an_example": x, "count_with": "count_rows", "notes_of_the_file": notes, "read_from": "the warehouse's table file"}
 
+def _long(f): return bool(f) and f.startswith("P") and not f.startswith("PT")   # a step of a day or longer: P1D, P1W, P1M, P3M, P1Y
+
 def _window(start, end, tz):
     try: z = ZoneInfo(tz or "UTC")
     except Exception: raise Refusal(f"{tz} is not a time zone, for example America/Chicago.") from None
@@ -186,7 +188,9 @@ def get_figure(w, table, entity, variable, start, end=None, aggregate="value", t
     if _shape(c) != "series": raise Refusal(f"{table} is a table of things, not of a series: use count_rows.")
     if aggregate not in AGG: raise Refusal(f"aggregate is one of {', '.join(AGG)}.")
     if hold.miso_own(entity): raise Refusal("MISO is paused while its terms are reviewed. No figure is given.")
-    a, b = _window(start, end, timezone); T = lambda d: d.strftime("%Y-%m-%dT%H:%M:%SZ")
+    # chain 1010, AIE-01: a row of a day or longer is stamped at 00:00 UTC of its date, so a table of such rows is read by date whatever zone is asked
+    kinds = [s for s in (c.get("interval") or "").split(";") if s]; dated = bool(kinds) and all(_long(s) for s in kinds); zoned = _window(start, end, timezone) != _window(start, end, "UTC")
+    zone = "UTC" if dated else (timezone or "UTC"); a, b = _window(start, end, zone); T = lambda d: d.strftime("%Y-%m-%dT%H:%M:%SZ")
     r = w.rows("series", [("select", "ts_utc,value,unit,freq,source,vintage,retrieved_at"), ("table_name", f"eq.{table}"), ("entity", f"eq.{entity}"), ("variable", f"eq.{variable}"), ("ts_utc", "gte." + T(a)), ("ts_utc", "lt." + T(b))], "ts_utc") if table in w.catalogue() else []
     came = "the live set"; steps = round((b - a) / STEP[c["interval"]]) if c["interval"] in STEP else None
     if w.path(table) and (not r or steps is None or len(r) < steps):   # not in the live set, or only a part of the window is
@@ -195,10 +199,12 @@ def get_figure(w, table, entity, variable, start, end=None, aggregate="value", t
     r = [x for x in r if x["value"] is not None]
     if not r: raise Refusal(f"The {'warehouse' if w.path(table) else 'live set'} holds no {variable} of {entity} in {table} from {T(a)} to {T(b)}. describe_table shows what it holds" + ("." if w.path(table) else "; the live set keeps only the latest part of a long table."))
     if len({x["unit"] for x in r}) > 1: raise Refusal("The rows carry more than one unit: no figure is made of them.")
+    if zoned and not dated and any(_long(x.get("freq")) for x in r): raise Refusal(f"{table} holds steps of more than one length, and the rows read here are of a day or longer: they are stamped by date, not by the hour. Ask again without a time zone.")
     v = [float(x["value"]) for x in r]; st = {x["freq"] for x in r}; step = STEP.get(next(iter(st))) if len(st) == 1 else None; missing = None; f = next(iter(st)) if len(st) == 1 else None
-    if step and c["interval"] != "irregular": want = round((b - a) / step) if step < dt.timedelta(days=1) else (b.astimezone(ZoneInfo(timezone or "UTC")).date() - a.astimezone(ZoneInfo(timezone or "UTC")).date()).days // step.days; missing = max(0, want - len(v))
-    elif f == "P1M": x, y = a.astimezone(ZoneInfo(timezone or "UTC")), b.astimezone(ZoneInfo(timezone or "UTC")) - dt.timedelta(days=1); missing = max(0, (y.year - x.year) * 12 + y.month - x.month + (x.day == 1) - len(v))
-    out = {"variable": variable, "entity": entity, "unit": r[0]["unit"], "aggregate": aggregate, "window_utc": [T(a), T(b)], "rows_used": len(v), "steps_missing_in_the_window": missing, "read_from": came}
+    if step and c["interval"] != "irregular": want = round((b - a) / step) if step < dt.timedelta(days=1) else (b.astimezone(ZoneInfo(zone)).date() - a.astimezone(ZoneInfo(zone)).date()).days // step.days; missing = max(0, want - len(v))
+    elif f == "P1M": x, y = a.astimezone(ZoneInfo(zone)), b.astimezone(ZoneInfo(zone)) - dt.timedelta(days=1); missing = max(0, (y.year - x.year) * 12 + y.month - x.month + (x.day == 1) - len(v))
+    out = {"variable": variable, "entity": entity, "unit": r[0]["unit"], "aggregate": aggregate, "window_utc": [T(a), T(b)], "first_row": r[0]["ts_utc"][:16], "last_row": r[-1]["ts_utc"][:16], "rows_used": len(v), "steps_missing_in_the_window": missing, "read_from": came}
+    if dated and zoned: out["note"] = f"The rows of {table} are of a day or longer and are stamped by date, so the window was read as dates and the time zone {timezone} was set aside."
     if aggregate == "value":
         if len(v) != 1: raise Refusal(f"{len(v)} rows match, not one. Ask for one step, or for an aggregate (sum, mean, min, max) or list.")
         out["figure"] = _num(v[0])
@@ -300,7 +306,7 @@ WHERE = {"type": "array", "description": "conditions, all of which must hold", "
 TOOLS = {
  "find_tables": (find_tables, "Find tables of the Energy Research Warehouse by words in their name, publisher, sector, grid or in what a row is. The best match comes first. Says which are held for a license.", {"words": S("words, for example: battery california"), "limit": {"type": "integer", "description": "at most 100, 20 by default"}}, []),
  "describe_table": (describe_table, "What a table holds: its series (entity, variable, unit, step) or its columns, its period, publisher and license.", {"table": S("the table's name"), "entity": S("one entity, to see all of its series")}, ["table"]),
- "get_figure": (get_figure, "One figure from a series table, with its table, publisher, license, vintage and time of retrieval. Dates are whole days of the time zone given, both ends included. Daily and monthly rows are read in UTC (the default); a month is asked for by its first day.",
+ "get_figure": (get_figure, "One figure from a series table, with its table, publisher, license, vintage and time of retrieval. Dates are whole days of the time zone given, both ends included. Rows of a day, a week, a month, a quarter or a year are read by date whatever the time zone, and the answer says when a zone was set aside; a month is asked for by its first day. Every answer names its first and last row.",
    {"table": S("the table's name"), "entity": S("the entity, as describe_table writes it"), "variable": S("the variable"), "start": S("first day, YYYY-MM-DD"), "end": S("last day, YYYY-MM-DD; the first day by default"), "aggregate": S("value for one row, or a sum, mean, min, max, count, or list", enum=AGG), "timezone": S("for hourly rows, for example America/Chicago")}, ["table", "entity", "variable", "start"]),
  "list_values": (list_values, "The values one column of a table of things holds, with the rows of each. Use it before count_rows on a status, fuel or technology: publishers write one thing several ways.",
    {"table": S("the table's name"), "column": S("the column, as describe_table writes it"), "contains": S("only values that contain this text, in any case, for example wind")}, ["table", "column"]),
