@@ -587,29 +587,51 @@ faults:
 
   - id: eia930_ercot_solar_above_nameplate
     title: >-
-      ERCOT's solar output stands above the installed capacity on two days
+      ERCOT's solar output stands above the listed installed capacity in 1,426 hours on 337 days
     publisher: >-
       U.S. Energy Information Administration (EIA), Forms EIA-930 and EIA-860M
     source: eia:860m
-    first: "2023-08-10"
-    last: "2026-08-29"
+    first: "2020-05-02"
+    last: "2026-09-12"
     dates_note: >-
-      two days
+      337 days from 2 May 2020 to 12 September 2026, in every year from 2020, and none from July 2018 to April 2020,
+      as counted on 29 December 2026 on EIA-860M of November 2026. It continues while new plants generate before
+      they are listed as operating
     status: held_as_published
     resolution: open
     resolution_reason: >-
-      No table of the warehouse holds the ratio, so no page shows it. Open because a page that divides output by
-      installed capacity (session 123's stress page) will meet these two days: a ratio above 1 has to be shown
-      as it is and explained there, not capped.
+      "What a generator earns" (/cost-of-power/seller) divides this output by this capacity for a solar plant's
+      energy, so its energy per MW, revenue per kW and coverage for ERCOT solar are too high. Since chain 1010 the
+      page says so under its income table and sets EIA's plant reports beside its own figure. Open because the
+      mend is not made: the fleet's shape is to be scaled to the plants' own EIA-923 output over EIA-860M, and
+      that waits for a rebuild of merchant_revenue_monthly. A ratio above 1 is shown as it is, not capped.
     evidence: >-
-      EIA-930 solar output over EIA-860M operating MW peaks at 1.0429 of nameplate on 2023-08-10 and 1.0318 on 2026-08-29.
-    tables: ""
+      EIA-930's hourly solar output for ERCOT (eia930_ba_wind_solar_hourly) over the nameplate EIA-860M lists as
+      operating at the start of the month (the operating and retired lists of November 2026, read from EIA's open
+      address, https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx), every hour from July
+      2018 to 28 December 2026: the output passes the listed nameplate in 1,426 hours on 337 days, by up to 18
+      percent (1.1783 of nameplate on 21 May 2020). By year: 124 hours in 2020, 124 in 2021, 31 in 2022, 380 in
+      2023, 353 in 2024, 233 in 2025 and 181 in 2026. The generator page's own file counts the same 1,426 hours.
+      The cause, measured for 2025 on EIA-923's plant reports: the output counts plants that EIA-860M does not yet
+      list as operating, and the megawatts do not. In 2025, 15.8 percent of ERCOT's solar output in EIA-923 (10.2
+      of 64.7 million MWh) was made by 26 plants in months before EIA-860M's first operating month for them, or by
+      plants it does not list as operating at all. The plants listed as operating from before 2025 to after it
+      made 2,114 MWh per MW of their own nameplate in 2025; the fleet's output over the listed nameplate gives
+      2,597. Session 72 first recorded this as two days, 1.0429 of nameplate on 2023-08-10 and 1.0318 on 2026-08-29,
+      on the measure it used then.
+    tables: >-
+      eia930_ba_wind_solar_hourly; eia860m_operating_generators; eia860m_retired_generators; merchant_revenue_monthly
     erw_does: >-
-      Nothing: flagged, not explained. No warehouse table holds the ratio; it was measured for the battery game's rooftop solar shapes.
+      Holds both forms as EIA publishes them and caps nothing. The generator page says under its ERCOT solar income
+      table that its energy per MW is too high, and by about how much, from EIA's plant reports (chain 1010). No
+      figure is scaled yet.
     open: >-
-      Which of the two forms is off (output or the inventory's MW) is not known.
+      The mend of the fleet's shape (one factor a year and fuel, from the plants' own EIA-923 output over EIA-860M)
+      waits for a rebuild. The cause is measured for 2025 only: the table of EIA-923's plant reports begins in
+      January 2025, so the hours of 2020 to 2024 are not traced to plants. Wind and the other grids are not counted
+      here.
     recorded_in: >-
-      session 72
+      session 72; chain 1010, item GEN-13 (the count of 29 December 2026)
 
   - id: caiso_renewable_report_clock_change
     title: >-
