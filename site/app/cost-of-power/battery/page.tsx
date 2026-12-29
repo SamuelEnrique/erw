@@ -31,6 +31,7 @@ import { NODE_LIST, placeNotes } from "./place";
 import { internalView, reviewRows, rowsOf, stressRowsOf } from "./read";
 import { BatteryCharts, BatteryDecisions, BatteryHeadline, BatterySensitivity, Scenarios } from "./Scenarios";
 import { Settings } from "./Settings";
+import { StormCap } from "./Storm";   // chain 1010, BAT-04: the storm week's reserve prices beside the two caps
 import { priceYears } from "@/lib/priceyearsread";
 
 // Session 203: the page restyled on the brand, version 0 (docs/brand.md, direction A). The year chart names its series
@@ -175,7 +176,7 @@ export default async function Battery({ searchParams }: { searchParams: Promise<
   const em = stressRead?.ok ? eventMonths(stressRead.data, x.strat, x.dur) : {};
   // session 297: the grid's peak stress event, by its window's revenue, for the stress repeats (USD per kW)
   const peakEvent = events.length ? events.reduce((a, e) => (e.total > a.total ? e : a)) : null;
-  const peak = peakEvent ? { kw: peakEvent.total / 1000, label: peakEvent.label } : null;
+  const peak = peakEvent ? { kw: peakEvent.total / 1000, label: peakEvent.label, event: peakEvent.event } : null;
   // session 257: the published real-fleet figures beside the model's own case (CAISO: a 4-hour battery, day-ahead, 2025).
   // The case's months are the page's own rows when it is the battery shown, else one more read of the same table
   const fleet = g.review || !read.ok ? null : fleetBeside(x.grid);
@@ -245,7 +246,7 @@ export default async function Battery({ searchParams }: { searchParams: Promise<
 
                   {/* session 296: the charts the reader picked; by default the year chart alone, as before */}
                   <BatteryCharts ms={ms} x={x} ys={ys} upper={upper} strategyLine={strategyLine}
-                    brokenNote={broken ? <> {broken.y} is off the scale at <V pre={key} s={`year:${broken.y}:total`} v={st(`year:${broken.y}:total`)} /> USD per kW: Winter Storm Uri, when reserve prices stood near the cap for days.</> : null} />
+                    brokenNote={broken ? <> {broken.y} is off the scale at <V pre={key} s={`year:${broken.y}:total`} v={st(`year:${broken.y}:total`)} /> USD per kW: Winter Storm Uri, when reserve prices cleared far above the offer cap for days. <StormCap /></> : null} />
 
                   <Income ms={ms} x={x} pre={key} gridName={g.name} products={products} capacityWords={CAPACITY_WORDS[x.grid]} em={em}
                     events={events.map((e) => ({ event: e.event, short: e.short, label: e.label }))} />

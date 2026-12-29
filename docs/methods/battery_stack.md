@@ -355,6 +355,23 @@ ancillary services against the fleet's 1.64 and the model's 10.45. The two bound
 table (`battery_awards_beside.json`, built 17 November 2026): 2.1378 and 0.3747 per kW a month over the same 8 months
 are 17.10 and 3.00.
 
+## The storm week's reserve prices and the offer cap (chain 1010)
+
+Until chain 1010 the page said of 2021 that reserve prices "stood" close to the cap "for days". They cleared far above it. In the five ERCOT operating days 15 to 19 February 2021 (Central time, 120 hours) the day-ahead clearing price of each reserve service stood above USD 9,000 per MW an hour in this many hours, counted in `ercot_as_prices` (`mcpc_dam`):
+
+| Service | Hours above 9,000, of 120 | Highest price, USD per MW an hour | In the hour starting (UTC) |
+|---|---:|---:|---|
+| Responsive Reserve | 114 | 25,674.30 | 2021-02-17T13:00 |
+| Regulation Up | 84 | 24,992.90 | 2021-02-17T11:00 |
+| Regulation Down | 15 | 17,925.10 | 2021-02-17T14:00 |
+| Non-Spin | 10 | 12,866.70 | 2021-02-20T01:00 |
+
+USD 9,000 per MWh was ERCOT's system-wide offer cap in February 2021 (EIA, Today in Energy, 7 May 2021, https://www.eia.gov/todayinenergy/detail.php?id=47876). The cap was lowered to USD 5,000 per MWh from 1 January 2022 (Potomac Economics, ERCOT's Independent Market Monitor, *2021 State of the Market Report for the ERCOT Electricity Markets*, page 18, https://www.potomaceconomics.com/wp-content/uploads/2022/05/2021-State-of-the-Market-Report.pdf; ERCOT's market notice M-A120721-01 of 7 December 2021 gives the same day). A reserve price is in USD per MW of capacity held for an hour and the cap is in USD per MWh of energy; the page sets them side by side as numbers and names both units.
+
+- **Where the page says it.** In the year chart's tip, where 2021 is off the scale, and beside the stress test's repeats when the peak event is Winter Storm Uri: a repeat is paid at the prices of February 2021 as they cleared, with no cap applied.
+- **How the count reaches the page.** `warehouse/derived/battery_storm_reserve.py --in-dir <tables>` counts the hours and writes `site/data/battery_storm_reserve.json`; the page reads that file (`site/lib/battery/storm.ts`) and types no count. `tests/test_c1010_bat04.py` counts the hours again where the table is on the machine. The week is past, so the file changes only if ERCOT's history file does; no daily step runs the script.
+- **What it does not say.** It gives no figure for what such a week would pay under the cap of 2022, and it does not say whether today's rules hold a reserve price to the offer cap: no document held here was read for that rule, and the battery model was not solved again on capped prices. Chain 1003's review gave "at most about 1,274 per kW" for a capped week; that figure was not reproduced here and is not on the page.
+
 ## The daily run
 
 `warehouse/run_daily.sh` refreshes `ercot_as_prices` and `caiso_as_prices` (CAISO: the last days, merged into the table restored from the Redivis draft) and then runs the builder, each under `warehouse/health.py`. `iso_capacity_prices.py` runs on the first day of each month. On the GitHub runner the ERCOT price history is not present, so the builder recomputes the months the rolling price tables reach and keeps every earlier month from its own table, restored from the draft: a month is never replaced by one resting on fewer days. A row whose value did not change keeps its `retrieved_at`.
