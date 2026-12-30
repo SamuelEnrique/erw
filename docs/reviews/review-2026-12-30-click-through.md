@@ -17,6 +17,27 @@ You can also walk from one to the next without typing: on the front page, "Conti
 
 Open each once on a phone as well. The head, the map and the tables are laid out again for a narrow screen, and that is the half stills showed worst.
 
+## Then these: the Thesis Builder look (the second landing of 30 December)
+
+Chain 1002's pages, made ready by chain 1012 and landed the same way: in review, in no menu, kept from search engines, replacing nothing. `/thesis` and `/thesis/us-lng-export-terminals` draw as before, so you can hold the old beside the new. The fuller account, with the readers' scores and fourteen points for your word, is `review-2026-12-24-thesis-look.md`.
+
+| # | Open | It would replace | The question |
+|---|---|---|---|
+| 4 | <https://erw-flame.vercel.app/thesis/paper> | the Thesis Builder's front page, `/thesis` | **Land it as `/thesis`, change what, or drop it?** |
+| 5 | <https://erw-flame.vercel.app/thesis/paper/us-lng-export-terminals> | the LNG report's tabs, `/thesis/us-lng-export-terminals` | **Land it as the LNG report, change what, or drop it?** |
+| 6 | <https://erw-flame.vercel.app/thesis/next-generation-geothermal> | nothing (a new address; 22 pages, a draft) | **Keep it, change what, or drop it?** |
+| 7 | <https://erw-flame.vercel.app/thesis/on-site-power-for-ai-datacenters> | nothing (a new address; 20 pages, a draft) | **Keep it, change what, or drop it?** |
+| 8 | <https://erw-flame.vercel.app/design/look/ev> and the fourteen below | the frame (head, foot and type) of each tool page, not the tool | **Put this frame on the tool pages, change what, or drop it?** One answer for all fifteen, or name the ones it fails. |
+
+The fifteen of row 8, each the tool's own page inside the new frame: [`ev`](https://erw-flame.vercel.app/design/look/ev) (`/play/ev`), [`home-battery`](https://erw-flame.vercel.app/design/look/home-battery) (`/play/battery`), [`batteries`](https://erw-flame.vercel.app/design/look/batteries) (`/cost-of-power/battery`), [`datacenters`](https://erw-flame.vercel.app/design/look/datacenters) (`/cost-of-power`), [`generators`](https://erw-flame.vercel.app/design/look/generators) (`/cost-of-power/seller`), [`storage`](https://erw-flame.vercel.app/design/look/storage) (`/storage`), [`grid`](https://erw-flame.vercel.app/design/look/grid) (`/grid`), [`prices`](https://erw-flame.vercel.app/design/look/prices) (`/board`), [`curtailment`](https://erw-flame.vercel.app/design/look/curtailment) (`/curtailment`), [`queue`](https://erw-flame.vercel.app/design/look/queue) (`/queues`), [`map`](https://erw-flame.vercel.app/design/look/map) (`/map`), [`policy`](https://erw-flame.vercel.app/design/look/policy) (`/policy`), [`companies`](https://erw-flame.vercel.app/design/look/companies) (`/companies`), [`research`](https://erw-flame.vercel.app/design/look/research) (`/research`), [`ask`](https://erw-flame.vercel.app/design/look/ask) (`/ask`).
+
+Four things to know before you open them:
+
+- **Two different answers to the same pages.** `/design/grid` and `/design/board` (rows 2 and 3) are pages drawn again from the start. `/design/look/grid` and `/design/look/prices` are main's own pages with only the frame changed. Both are here so you can choose between them.
+- **These pages still read "Stanford," at the top left and have nine links, without Games.** Your two changes of 30 December (the ERW mark in the dark ink, and Games) were asked for on the three design pages and made there only. The thesis look's head is chain 1002's as it stood on 25 December. Say if the mark and Games go on it too.
+- **AI power's "Full text" tab holds lines chain 1002 knows to be wrong** (its point 4). The drawn pages have them right. It is in review, so nobody outside sees it; do not show that tab to anyone until it is mended.
+- **`/design/look/ask` is the real Ask box in the new frame:** a question typed there is sent and costs what one costs at `/ask`.
+
 ## What to try on each
 
 1. **The front page.** Press "Play the week" on the map and tap a region. Type a question in "Ask the warehouse" (it goes to main's `/ask`). Scroll to "The price board", "Inside the warehouse" (every tool with a figure of its own) and the foot.
@@ -58,5 +79,7 @@ Open each once on a phone as well. The head, the map and the tables are laid out
 ## What the landing was held to
 
 The whole site's type check; the whole test suite; one build under the build lock; the held-figures check on the new files; rule 8's snapshot of the 29 live pages before and after; and `/`, `/grid` and `/board` read through the internal view before and after, text and menu. The results, with every difference listed, are in `docs/state/progress_c1011.md`.
+
+**What it showed (landing 88, merged 13:40 UTC and live 13:45 UTC on 30 December, main `1a20f2d01c`).** The suite: 15,702 tests, none failing. The 29 live pages before and after: 0 differences. `/`, `/grid` and `/board` as a visitor: 0 differences. Through the internal view: `/grid` and `/board` 0 differences in text and menu; `/` no difference in menu, and in its text only its three latest real-time prices, which moved in the 45 minutes between the two reads. Read on the live site at 13:47 UTC: the three pages open through the internal view with the ERW mark, "Wednesday, 30 December 2026" and ten links; a visitor gets the in-review page at each; the site map lists none of them.
 
 The decisions of 29 December that this does not answer (whether the spec of 24 December becomes the site's design document, and whether the new head replaces main's menus on every page) are still open in `review-2026-12-29-design.md`, items 5 and 6.
