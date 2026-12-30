@@ -10,6 +10,9 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APP = os.path.join(ROOT, "site", "app")
 KEEP = ("internal", "demos", "home", "in-review", "reports", "severance", "start", "thesis", "contracts", "not-found.tsx")   # an own reason each
+# chain 1011 (session 49200, 30 December 2026): the design pages under /design. Their tag stays whatever the release list says: a design
+# never opens to visitors at its /design address; one Samuel picks lands as the real page at that page's own address, which follows its own line.
+KEEP += ("design",)
 
 
 def read(p):

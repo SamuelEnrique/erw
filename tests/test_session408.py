@@ -63,6 +63,23 @@ EXEMPT = {
     "/learn/problems/[slug]/[edition]": "a dated edition: its numbers are the day's, from a file (lib/problemEditions.ts), not the live table's",
     "/learn/problems/[slug]/[edition]/teacher": "a dated edition's teacher copy: the day's numbers from a file (lib/problemEditions.ts), not the live table's",
 }
+# Chain 1011 (session 49200, 30 December 2026): chain 985's design drafts, which came to main with wip/c1001-front so that Samuel can
+# click through three designs. Each is a frame drawn for his pick, in review, named by no menu and no site map, and none becomes a
+# page a visitor opens at its /design address. They share app/design/_lib/facts.ts, which reads the newest prices as the home page
+# does (lib/data.ts latestPrices, a held grid left out by components/Num.tsx's heldBy); check-values reads those figures at "/" and
+# "/board". Named one by one, so a design page added later is weighed on its own. (/design/front, /design/grid and /design/board draw
+# from files, site/data/design1001, and show no figure by this rule; tests/test_session49201_design_pages.py holds their files.)
+DESIGN_985 = ("about-a about-b aiq-a aiq-b alrt-a alrt-b ask-a ask-b askt-a askt-b award-a award-b bat-a bat-b big-a big-b bill-a bill-b "
+              "board-a board-b card-a card-b cheap-a cheap-b clean-a clean-b comp-a comp-b cond-a cond-b cust-a cust-b dc-a dc-b dcg-a dcg-b "
+              "demand-a demand-b demo-a demo-b ercot-a ercot-b ev-a ev-b evnt-a evnt-b evts-a evts-b fault-a fault-b firm-a firm-b fore-a fore-b "
+              "gen-a gen-b gnd-a gnd-b grid-a grid-b home-a home-b home-c hub-a hub-b impact-a impact-b ind-a ind-b jam-a jam-b less-a less-b "
+              "map-a map-b outq-a outq-b own-a own-b peak-a peak-b plac-a plac-b play-a play-b policy-a policy-b prices-a prices-b priv-a priv-b "
+              "pset-a pset-b qmap-a qmap-b queue-a queue-b research-a research-b sales-a sales-b sever-a sever-b shut-a shut-b spare-a spare-b "
+              "state-a state-b stop-a stop-b stor-a stor-b storage-a storage-b stpol-a stpol-b supply-a supply-b tabl-a tabl-b term-a term-b "
+              "thesis-a thesis-b thesis-c tour-a tour-b trade-a trade-b waste-a waste-b wire-a wire-b").split()
+EXEMPT.update({f"/design/{name}": "a design draft for one reader (chain 985), in review: a frame for Samuel's pick, not a page a visitor opens; "
+                                  "its newest prices are read as the home page reads them (app/design/_lib/facts.ts), and those are checked at / and /board"
+               for name in DESIGN_985})
 
 
 def resolve(frm, spec):
