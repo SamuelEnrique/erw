@@ -130,7 +130,8 @@ class ThePreviewsOpenEachOther(unittest.TestCase):
 class AnOldWeekIsNeverCalledTheLast(unittest.TestCase):
     def test_the_grid_page_says_last_only_by_the_calendar(self):
         page = src("app", "design", "grid", "page.tsx")
-        self.assertIn("const today = todayPacific(), back = daysFrom(week.to, today), isLast = back <= 7 && back > new Date(`${today}T12:00:00Z`).getUTCDay();", page)
+        self.assertIn("const today = todayPacific(), back = daysFrom(week.to, today), isLast = back <= 7 && back > new Date(`${today}T12:00:00Z`).getUTCDay(), "
+                      'wk = isLast ? "this week" : "that week", Wk = isLast ? "This week" : "That week";', page)
         self.assertIn("{isLast ? <>The last whole week, {span(week.from, week.to)}</> : <>The week of {span(week.from, week.to)}</>}", page)
         self.assertEqual(page.count("The last whole week"), 1)
 
@@ -139,6 +140,17 @@ class AnOldWeekIsNeverCalledTheLast(unittest.TestCase):
         self.assertIn("const isLast = daysFrom(week.to, today) <= 7 && daysFrom(week.to, today) > new Date(`${today}T12:00:00Z`).getUTCDay();", front)
         self.assertIn('{isLast ? "last week" : `in the week to ${day(week.to)}`}', front)
         self.assertEqual(front.count('"last week"'), 1)
+
+    def test_no_sentence_says_this_week_whatever_the_weeks_age(self):
+        # every "this week" a reader can meet on the two pages stands beside its other reading, chosen by the calendar; the one
+        # sentence built in facts.ts, away from the day, names no week of the calendar at all
+        for rel in (("app", "design", "front", "page.tsx"), ("app", "design", "grid", "page.tsx")):
+            text = src(*rel)
+            for m in re.finditer(r"[Tt]his week", text):
+                near = text[max(0, m.start() - 12):m.end() + 16]
+                self.assertRegex(near, r'isLast \? "[Tt]his week" : "[Tt]hat week"', "%s: %s" % (rel[-1], near))
+        self.assertNotRegex(src("app", "design", "grid", "facts.ts").split("// the same seven days of every year")[0].replace("this week's figure", ""), r"`[^`]*this week[^`]*`")
+        self.assertIn("made the most of the week\\u2019s power", src("app", "design", "grid", "facts.ts"))
 
     def test_the_rule_itself(self):
         # week.to is a Saturday: it is the last whole week from the next day to the Saturday after, and not a day longer

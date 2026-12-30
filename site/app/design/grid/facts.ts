@@ -62,7 +62,7 @@ export const list: Region[] = regions.map((r) => {
     twice ? `That was at ${hour("hour")} ${hour("dayPeriod").toLowerCase()} on ${hour("weekday")}, when they gave about ${n1(given)} gigawatts. By day they charge, and the reports seem to count that as use as well: without it the week\u2019s use would be ${n1(use - twice.charge)} gigawatts, not ${n1(use)}${lean !== null && q.growth.pct ? `, and the growth since ${Y} about ${n0(lean)}%, not ${n0(q.growth.pct)}%` : ""}.` : "",
     heads.indexOf(pick) === 5 ? `${gained === "Sun" ? "The sun" : gained} accounts for the most of it: ${n0(slice(q.same.then, gain))}% of the power then, ${n0(slice(q.same.now, gain))}% now.` : "",
     r.id === LEAD || twice ? "" : `${big(it[0])} made ${n1(made)} gigawatts on average and used ${n1(use)}.`,
-    heads.indexOf(pick) >= 4 ? "" : `${called} made the most this week, ${n0(100 * part)}%.`,
+    heads.indexOf(pick) >= 4 ? "" : `${called} made the most of the week\u2019s power, ${n0(100 * part)}%.`,
     twice ? "" : heads.indexOf(pick) === 3 ? `That hour took ${n1(top[0] / 1000)} gigawatts.` : `The region\u2019s highest hour since July 2018 took ${n1(top[0] / 1000)} gigawatts, on ${dayYear(top[2])}.`,
     twice || heads.indexOf(pick) === 2 || !q.growth.pct || Math.abs(q.growth.pct) < 1 ? "" : `Use is ${n0(Math.abs(q.growth.pct))}% ${q.growth.pct > 0 ? "higher" : "lower"} than in ${q.growth.since}.`,
   ].filter(Boolean).join(" ");
