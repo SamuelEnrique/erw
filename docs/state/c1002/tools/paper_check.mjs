@@ -13,7 +13,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 const here = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.resolve(here, "..", "..", "..", "..");
 const { withBrowser, sleep } = await import(pathToFileURL(path.join(ROOT, "site", "scripts", "browser.mjs")).href);
 const flag = (k, d) => { const i = process.argv.indexOf(k); return i < 0 ? d : process.argv[i + 1]; };
-const BASE = flag("--base", "http://localhost:3902"), w = Number(flag("--w", 1440)), phone = w < 600, PAGE = flag("--page", "/thesis/us-lng-export-terminals");
+const BASE = flag("--base", "http://localhost:3902"), w = Number(flag("--w", 1440)), phone = w < 600, PAGE = flag("--page", "/thesis/paper/us-lng-export-terminals");
 const TOKEN = process.env.INTERNAL_COSTS_TOKEN ?? "c1002-local-only";
 const geo = /geothermal/.test(PAGE), aip = /on-site-power/.test(PAGE), TABS = aip ? 20 : geo ? 22 : 9;
 const kept = JSON.parse(fs.readFileSync(path.join(ROOT, "site", "data", "thesis", `${path.basename(PAGE)}.json`), "utf-8"));

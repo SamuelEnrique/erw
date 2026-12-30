@@ -1,7 +1,7 @@
 // Energy Research Warehouse (ERW) site, chain 1002 (session 44100): the AI power thesis in full (chain 998), read for the page "Full text". Its
 // headings are "## 1. Title" and "## Annex A. Title", with two paragraphs before the first: here each becomes a numbered section of the form
-// reportmd.ts reads, and not a word is changed. The sources of the composed pages, which are newer, are laid over the text's own list.
-import { inline, readThesis, type ReportText, type SourceLine } from "./reportmd";
+// papermd.ts reads, and not a word is changed. The sources of the composed pages, which are newer, are laid over the text's own list.
+import { inline, readThesis, type ReportText, type SourceLine } from "./papermd";
 
 export type Cited = { id: string; title: string; publisher: string; url: string };
 export function readAip(md: string, cited: Cited[], opening: string): ReportText {

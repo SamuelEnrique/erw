@@ -1,7 +1,7 @@
 // Energy Research Warehouse (ERW) site, chain 1002 (session 44000): the figures of the composed report pages, read out of the report's
-// own tables (lib/thesis/reportmd.ts). No figure is typed here. A table is found by the words of its heading row, so a
+// own tables (lib/thesis/papermd.ts). No figure is typed here. A table is found by the words of its heading row, so a
 // report whose tables are named otherwise fails here, loudly, and not with a wrong drawing.
-import { numberOf, plain, type Block, type ReportText } from "./reportmd";
+import { numberOf, plain, type Block, type ReportText } from "./papermd";
 
 export type Table = { head: string[]; rows: string[][] };
 export type Point = { x: string; v: number | null; say: string };

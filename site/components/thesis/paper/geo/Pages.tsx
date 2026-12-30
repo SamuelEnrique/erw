@@ -1,9 +1,9 @@
 // Energy Research Warehouse (ERW) site, chain 1002 (session 44013): the pages of the geothermal thesis, each one composed argument. The
 // words are data/thesis/next-generation-geothermal.pages.json; the figures come from the thesis's own data files; the
-// profiles, the beliefs and the references are the thesis's own text (lib/thesis/reportmd.ts, readThesis).
+// profiles, the beliefs and the references are the thesis's own text (lib/thesis/papermd.ts, readThesis).
 import { Fragment, type ComponentProps, type ReactNode } from "react";
 import { Key, Plate as Frame } from "@/components/news/News";
-import { plain, type Card, type Held, type ReportText } from "@/lib/thesis/reportmd";
+import { plain, type Card, type Held, type ReportText } from "@/lib/thesis/papermd";
 import data from "@/data/thesis/next-generation-geothermal.data.json";
 import type words from "@/data/thesis/next-generation-geothermal.pages.json";
 import { Band, Opening, Story, Wide } from "../Pages";

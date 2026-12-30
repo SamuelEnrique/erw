@@ -149,7 +149,7 @@ class TheParts(unittest.TestCase):
         """the figures of the drawings, read by the page's own code out of the report's tables"""
         src = f"""
 const P = await import({json.dumps((SITE / 'lib' / 'thesis' / 'paper.ts').as_uri())});
-const R = await import({json.dumps((SITE / 'lib' / 'thesis' / 'reportmd.ts').as_uri())});
+const R = await import({json.dumps((SITE / 'lib' / 'thesis' / 'papermd.ts').as_uri())});
 import {{ readFileSync }} from 'node:fs';
 const r = R.readReport(JSON.parse(readFileSync({json.dumps(str(REPORT))}, 'utf-8')).md);
 const b = P.build(r), v = P.volumes(r), d = P.deals(r), i = P.income(r), a = P.agreements(r);

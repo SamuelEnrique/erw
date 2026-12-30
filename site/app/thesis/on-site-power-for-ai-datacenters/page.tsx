@@ -16,7 +16,7 @@ import kept from "@/data/thesis/on-site-power-for-ai-datacenters.json";
 import words from "@/data/thesis/on-site-power-for-ai-datacenters.pages.json";
 import { COOKIE } from "@/lib/release";
 import { readAip } from "@/lib/thesis/aipmd";
-import type { Section } from "@/lib/thesis/reportmd";
+import type { Section } from "@/lib/thesis/papermd";
 import { internalOk } from "@/lib/thesis/server";
 
 // Chain 1002 (session 44101): chain 998's thesis on power made on site for AI datacenters, as composed pages. Its long text stands whole, word for

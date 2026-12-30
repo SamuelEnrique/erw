@@ -14,7 +14,7 @@ import data from "@/data/thesis/next-generation-geothermal.data.json";
 import words from "@/data/thesis/next-generation-geothermal.pages.json";
 import titles from "@/data/thesis/next-generation-geothermal.sources.json";
 import { COOKIE } from "@/lib/release";
-import { inline, readThesis, sourceLine, type Section } from "@/lib/thesis/reportmd";
+import { inline, readThesis, sourceLine, type Section } from "@/lib/thesis/papermd";
 import { internalOk } from "@/lib/thesis/server";
 
 // Chain 1002 (session 44013): the geothermal thesis of chain 996 as composed pages. Its text stands whole, word for word, as the last

@@ -288,6 +288,7 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
   if (!viewer) notFound();
   const choice = choiceOf(sp);
   const internal = viewer.kind === "internal";
+  const paper = (Array.isArray(sp.look) ? sp.look[0] : sp.look) === "paper";      // chain 1012: the new front page is drawn only when asked for
 
   let runs: RunRow[] | null = null;
   if (internal) {
@@ -353,9 +354,10 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
     </section>
   );
 
-  // chain 1002 (session 44005), for Samuel's pick: the internal view with no run open reads the new front page, with the Run box,
-  // the finished reports and the runs below it. An open run, and everything a reviewer sees, is drawn as before.
-  if (internal && !choice.run) return (
+  // chain 1002 (session 44005), for Samuel's pick: the new front page, with the Run box, the finished reports and the runs
+  // below it. Chain 1012 (session 44118): it is drawn only for the internal view at /thesis?look=paper (/thesis/paper leads
+  // there), so that /thesis itself, an open run, and everything a reviewer sees are drawn as before.
+  if (internal && paper && !choice.run) return (
     <Landing>
       <div className="cols c-48" data-thesis="1" data-thesis-viewer="internal">
         <div>{ask}</div>

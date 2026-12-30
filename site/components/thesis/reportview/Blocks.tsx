@@ -76,6 +76,6 @@ export function BlockView({ b, name }: { b: Block; name: string }) {
   if (b.t === "table") return <ReportTable head={b.head} rows={b.rows} name={name} />;
   if (b.t !== "ol" && b.t !== "ul") return null;   // no other kind (lib/thesis/reportmd.ts); it lets the type check see the items
   if (b.t === "ol") return <Numbered items={b.items} />;
-  return <ul className="m-0 flex max-w-[72ch] list-none flex-col gap-0 border-t border-ink p-0">{(b as { items: Inline[][] }).items.map((x, i) => <li key={i} className="border-b border-rule py-3 text-base leading-relaxed"><Words x={x} /></li>)}</ul>;
+  return <ul className="m-0 flex max-w-[72ch] list-none flex-col gap-0 border-t border-ink p-0">{b.items.map((x, i) => <li key={i} className="border-b border-rule py-3 text-base leading-relaxed"><Words x={x} /></li>)}</ul>;
 }
 export { numberOf };

@@ -27,9 +27,9 @@ import { Squares } from "./aip/Parts";
 import { Waits } from "./aip/PagesA";
 import { TABLE } from "@/lib/thesis/niche";
 import * as D from "@/lib/thesis/paper";
-import { plain, readReport, readThesis, type ReportText } from "@/lib/thesis/reportmd";
+import { plain, readReport, readThesis, type ReportText } from "@/lib/thesis/papermd";
 
-const SAMPLE = "/thesis/us-lng-export-terminals", SECOND = "/thesis/next-generation-geothermal", THIRD = "/thesis/on-site-power-for-ai-datacenters";
+const SAMPLE = "/thesis/paper/us-lng-export-terminals", SECOND = "/thesis/next-generation-geothermal", THIRD = "/thesis/on-site-power-for-ai-datacenters";
 const WRITTEN: Record<string, { to: string; niche: string }> = { oil_gas: { to: SAMPLE, niche: "US LNG export terminals" }, geothermal: { to: SECOND, niche: "Next-generation geothermal" }, data_centers: { to: THIRD, niche: "On-site power for AI datacenters" } };
 const low = (s: string) => (/^[A-Z][a-z]/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s);
 /** The head of a thesis's part of the page: its name, how far it is, and what a reader needs before its figures. */

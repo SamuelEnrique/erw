@@ -3,7 +3,7 @@
 // of a drawing has a track of the same width at every width of screen (data-scale and data-bar are read by
 // docs/state/c1002/tools/bars_true.mjs, which measures them). Colors keep one law, written at the head of news.css.
 import { Fragment, type CSSProperties, type ReactNode } from "react";
-import { inline, type Inline } from "@/lib/thesis/reportmd";
+import { inline, type Inline } from "@/lib/thesis/papermd";
 import { Fold } from "./Fold";
 
 /** The apostrophes and quotation marks a page is set with. The full text keeps the report's own characters. */

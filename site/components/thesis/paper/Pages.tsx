@@ -4,7 +4,7 @@
 // report's own tables (lib/thesis/paper.ts).
 import type { ReactNode } from "react";
 import { Plate } from "@/components/news/News";
-import { plain, type ReportText } from "@/lib/thesis/reportmd";
+import { plain, type ReportText } from "@/lib/thesis/papermd";
 import * as D from "@/lib/thesis/paper";
 import type words from "@/data/thesis/us-lng-export-terminals.pages.json";
 import { Cost, Fleet, Gap, Loadings, Rates, Rise, Share, Terminals, Volume, Wall, Years } from "./Drawings";

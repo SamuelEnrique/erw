@@ -63,7 +63,9 @@ class ARedirectGoesWhereTheCodeSays(unittest.TestCase):
                     seen.setdefault(rel(f), []).append(m.group(1))
         # chain 805 (session 12405): /ask is a page again, no longer a redirect into the Grid tool
         # chain 805 (session 12405): /data/methods, the methods index release.ts names, goes to the Data page's notes by tool
-        self.assertEqual(sorted(seen), ["app/data/methods/page.tsx", "app/play/battery/page.tsx"], "a page now redirects: read where to, then list it here")
+        # chain 1012 (session 44118): /thesis/paper, the address of the Thesis Builder's new front page, goes to "/thesis?look=paper",
+        # a path the code names; nothing of the request is in it
+        self.assertEqual(sorted(seen), ["app/data/methods/page.tsx", "app/play/battery/page.tsx", "app/thesis/paper/page.tsx"], "a page now redirects: read where to, then list it here")
         self.assertTrue(all(a.startswith('"/play/battery?mode=normal"') for a in seen["app/play/battery/page.tsx"]))
         self.assertTrue(all(a.startswith('"/data#methods"') for a in seen["app/data/methods/page.tsx"]))
 
