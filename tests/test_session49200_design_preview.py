@@ -25,9 +25,12 @@ def src(*parts):
 class InReview(unittest.TestCase):
     def test_each_page_has_its_line_and_it_says_review(self):
         release = src("lib", "release.ts")
-        for p in ["/design", *PAGES]:
+        for p in PAGES:
             self.assertRegex(release, r'\n\s*"%s":\s*"review"' % re.escape(p), p)
             self.assertNotIn(p, OPEN)
+        # "/design" is no page: the checks open every address the list names, so it has no line and is in review as any address without one
+        self.assertNotRegex(release, r'\n\s*"/design":')
+        self.assertFalse(os.path.exists(os.path.join(SITE, "app", "design", "page.tsx")))
 
     def test_a_visitor_meets_the_curtain_at_each_and_at_any_address_under_design(self):
         for p in [*PAGES, "/design", "/design/home-a", "/design/front/anything"]:
