@@ -1,0 +1,57 @@
+# Three designs to click through, for Samuel's review of 30 December 2026
+
+Energy Research Warehouse (ERW), chain 1011. Your word of 30 December, 03:20 Pacific: you like the newspaper look and the new banner, and you cannot review a design from stills. **The three designs are on the live site as pages in review.** The internal view opens them and no visitor does. Nothing is replaced: `/`, `/grid`, `/board` and the menu on every other page are as they were.
+
+Each page needs one word from you: **land** (it becomes the real page), **change** (and one line on what), or **drop**.
+
+## Open these, in order
+
+| # | Open | It would replace | The question |
+|---|---|---|---|
+| 0 | <https://erw-flame.vercel.app/internal/open> | nothing | Sign in to the internal view first. Without it every address below shows the in-review page. |
+| 1 | <https://erw-flame.vercel.app/design/front> | the home page, `/` | **Land it as the home page, change what, or drop it?** |
+| 2 | <https://erw-flame.vercel.app/design/grid> | The grid, `/grid` | **Land it as `/grid`, change what, or drop it?** |
+| 3 | <https://erw-flame.vercel.app/design/board> | the price board, `/board` | **Land it as `/board`, change what, or drop it?** |
+
+You can also walk from one to the next without typing: on the front page, "Continued: The grid" and "The grid" in the head open page 2, "Every price" and "Prices" in the head open page 3, and the ERW mark at the top left of pages 2 and 3 leads back to page 1.
+
+Open each once on a phone as well. The head, the map and the tables are laid out again for a narrow screen, and that is the half stills showed worst.
+
+## What to try on each
+
+1. **The front page.** Press "Play the week" on the map and tap a region. Type a question in "Ask the warehouse" (it goes to main's `/ask`). Scroll to "The price board", "Inside the warehouse" (every tool with a figure of its own) and the foot.
+2. **The grid.** Drag the hour of the week. Pick one region under "One region at a time". Read "Records" and the borders.
+3. **The price board.** Type in "Find a price" (try "electricity Ohio"). Click a price to see its history. Read "The week's moves" and "State by state".
+
+## What is new since the stills of 29 December
+
+1. **The banner's top left** has the ERW mark as the menu draws it, where it read "Stanford,". The date beside it is today's in Pacific time. It is worked out in your browser, so a cached page never shows an old day.
+2. **The head has ten links.** "Games" is new, between Forecast and Data, and leads to `/play/battery`, the first page of main's Games menu.
+3. **The data is the week of 20 to 26 December.** The front page's lead is now New England (it imported 18% of its power, most of it from Canada); in the week to 19 December it was California. The grid's lead: California took in 4.9 gigawatts, the most of any region. The price board holds the prices of 29 December, 16:12 UTC.
+4. **The data machine's daily run rebuilds the files** (`dm_design_board` and `dm_design_week` in `warehouse/run_data_machine.sh`, built by `warehouse/derived/design_pages.py`). The week moves on once the new one is whole, usually by Tuesday. A step that fails leaves the files as they were, names the reason and fails the step; it never puts an older week in place of a newer one.
+5. **An old week is never called this one.** "Last week", "the last whole week" and "this week" are said only while the week on the page is the last whole one by the calendar. Past that the pages give the dates alone.
+6. **NYISO, ISO-NE, MISO and PJM show no price**, as before. The builder leaves their 78 rows out of the board's files and stops if a held grid's name appears in a price file.
+
+## Four small questions
+
+| # | Question | Answer with |
+|---|---|---|
+| A | The mark is main's own: cardinal bars, "ERW" in the dark ink. Your note could also be read as the bars in the dark ink too. | **as built**, or **dark bars** |
+| B | "Games" opens the battery game, because main's Games entry is a menu and not a page. | **yes**, or the page it should open |
+| C | On a phone the ten links stand in rows of four, four and two. | **fine**, or **change** |
+| D | In the head, only Prices and The grid open a design. The other eight open main's pages, with main's menu; the browser's back button returns. | **fine for a preview**, or **change** |
+
+## What you should know before you choose
+
+1. **The front page shows no bars of earlier years this week.** Those bars compare the lead region's week with the same seven days of 2019 to 2024, and the file behind them is California's. With New England in the lead the page leaves them out, by its own rule. They return in a week California leads, if the daily tables hold every day of it.
+2. **The grid's lead has no "usual" figure and California's borders show one side only this week.** `eia930_daily_interchange` holds none of California's own border reports for 23 December, so the page does not print a comparison it cannot make.
+3. **The Southeast's weekly average reads "n/a" on the grid page.** Its 26 December has 23 hours of 24.
+4. **At widths near 640 px (a small tablet) the grid and the board scroll sideways by about 20 px.** This was so before this chain and is not mended. At 1440, 390 and 320 px nothing scrolls sideways.
+5. **The merge brought more than three pages.** `wip/c1001-front` was cut from `wip/c985-launch`, so 134 of chain 985's design drafts came with it (`/design/home-a`, `/design/grid-b`, `/design/thesis-c` and the like), with 563 MB of review stills and eleven skill folders under `.claude/skills/`. The drafts are in review, no menu or site map names them, and each keeps its noindex tag. If you would rather they were not on main, say **take the drafts out**.
+6. **The daily step's files reach main only when the data machine's nightly commit does, and that commit has not reached main since 26 December.** Drive C on lab-desktop has under 6 GB free. Under that floor the refresh step starts no pull, and seven tests that read the real drive failed, so the push guard refused each night's commit. This landing mends the tests (they no longer read the machine's drive). The drive itself needs your word: the main checkout's ignored `runs/` folder holds 75 GB of earlier chains' records, and this chain was allowed to clear build output only. Until the drive has room, the three pages stay on the week of 20 to 26 December.
+
+## What the landing was held to
+
+The whole site's type check; the whole test suite; one build under the build lock; the held-figures check on the new files; rule 8's snapshot of the 29 live pages before and after; and `/`, `/grid` and `/board` read through the internal view before and after, text and menu. The results, with every difference listed, are in `docs/state/progress_c1011.md`.
+
+The decisions of 29 December that this does not answer (whether the spec of 24 December becomes the site's design document, and whether the new head replaces main's menus on every page) are still open in `review-2026-12-29-design.md`, items 5 and 6.
