@@ -88,6 +88,9 @@ Free space read with `df` and Python's `shutil.disk_usage`, UTC:
   - Each page: one h1, `noindex, nofollow`, no page error, no sideways scroll at 1440 or 390 px, none of main's menu on it.
   - A visitor with no cookie: the in-review page at each of the three addresses (title "In review | ERW", 4 lines of text). The live site map holds no address with "design" in it.
 - 13:51: the main checkout holds no untracked file that the merge adds (`runs/c1011/collide.py`: 1,082 paths added, 594 MB, 0 already on disk), so the 17:00 UTC run's pull is not stopped by one. Drive C: 10.4 GB free.
+- 13:55 to 13:57: the live front page pressed through the internal view (`runs/c1011/live_clicks.mjs`): each of the 60 different addresses of this site that `/design/front` holds was opened (the ten head links, the four "Continued" doors, the regions of the map, the price board's rows, the tools under "Inside the warehouse", the foot): all 60 open a page, none the in-review page and none "not found". "Play the week" starts the map's clock (four seconds later it read "Sun 20 Dec, 10 am Eastern" and the button "Pause"). On `/design/board`, typing "diesel" in "Find a price" lists 18 rows that name it. Nothing was sent to `/ask`.
+- 13:53: chain 1012's window told what step 6 allows ("preview routes, in review, replacing nothing"): at `98aa76ba7f` its branch changes four files main has, so a landing of it as it stood would replace the LNG report page main draws at `/thesis/us-lng-export-terminals` and add to `/thesis`. The fifteen `/design/look/*` pages and the two new thesis pages replace nothing. Its branch is not rewritten here.
+- 13:54: the review page says what landing 88 showed (on this branch).
 
 ## Choices made without a person
 
