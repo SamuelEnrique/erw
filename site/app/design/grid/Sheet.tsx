@@ -3,26 +3,27 @@ import { IBM_Plex_Mono, IBM_Plex_Sans, Source_Serif_4 } from "next/font/google";
 import type { ReactNode } from "react";
 import { todayPacific } from "@/lib/dailyrules";
 import count from "@/data/design1001/count.json";
+import { Edition } from "../front/Edition";
 import "../front/front.css";
 import "./sheet.css";
 
 const serif = Source_Serif_4({ variable: "--f-serif", subsets: ["latin"], style: ["normal", "italic"], axes: ["opsz"] });
 const sans = IBM_Plex_Sans({ variable: "--f-sans", subsets: ["latin"], weight: ["400", "500", "600"] });
 const mono = IBM_Plex_Mono({ variable: "--f-mono", subsets: ["latin"], weight: ["400", "500"] });
-const SECTIONS: [string, string][] = [["Prices", "/board"], ["The grid", "/grid"], ["Datacenters", "/cost-of-power"], ["Storage", "/storage"], ["Policy", "/policy"], ["Research", "/research"], ["Forecast", "/forecast"], ["Data", "/data"], ["About", "/about"]];
+// Chain 1011 (session 49200, Samuel's word of 30 December 2026: games stay): "Games" is the tenth link, to the first entry of main's Games menu.
+const SECTIONS: [string, string][] = [["Prices", "/board"], ["The grid", "/grid"], ["Datacenters", "/cost-of-power"], ["Storage", "/storage"], ["Policy", "/policy"], ["Research", "/research"], ["Forecast", "/forecast"], ["Games", "/play/battery"], ["Data", "/data"], ["About", "/about"]];
 /** Design only: the two sections built as previews open each other, and the paper's name opens the front page's preview. */
 const PREVIEW: Record<string, string> = { "/board": "/design/board", "/grid": "/design/grid" };
-const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], WEEK = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const Mark = ({ color = "#8C1515", size = 18 }: { color?: string; size?: number }) => <svg viewBox="10 13 80 74" width={(size * 80) / 74} height={size} aria-hidden="true"><path fill={color} d="M10 13h80v17H10zM10 41.500h56v17H10zM10 70h80v17H10z" /></svg>;
 export const Note = ({ n }: { n: number }) => <sup><a href={`#note-${n}`} aria-label={`Note ${n}`}>{n}</a></sup>;
 
 export function Sheet({ at, title, line, children, notes, tables }: { at: string; title: string; line: ReactNode; children: ReactNode; notes: ReactNode[]; tables: ReactNode }) {
-  const t = todayPacific(), d = new Date(`${t}T12:00:00Z`);
+  const t = todayPacific();
   return (
     <div className={`front sheet ${serif.variable} ${sans.variable} ${mono.variable}`} data-design={at.slice(1)}>
       <a href="#lead" className="f-skip">Skip to the first story</a>
       <div className="f-wrap f-edition">
-        <p><Mark size={15} /><span><i className="f-dl">Stanford, </i>{WEEK[d.getUTCDay()]}, {d.getUTCDate()} {MON[d.getUTCMonth()]} {d.getUTCFullYear()}</span></p>
+        <Edition day={t} home="/design/front" />
         <p><span>{count.listed.toLocaleString("en-US")} tables<em>, {Math.round(count.rows / 1e6).toLocaleString("en-US")} million rows</em></span></p>
         <p>Every number has a source</p>
       </div>

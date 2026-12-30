@@ -239,7 +239,8 @@ body:has(.front) > #content { max-width: none; padding: 0; }
   .f-wrap { padding-left: 20px; padding-right: 20px; }
   .f-edition { grid-template-columns: 1fr auto; row-gap: 8px; font-size: 12px; } .f-edition p:first-child { grid-area: 1 / 1 / 2 / 3; }
   .front h1 { white-space: normal; font-size: 46px; line-height: 1; } .f-mast { grid-template-columns: minmax(0, 1fr); } .f-ear { max-width: none; } .f-mast > p.f-ear { text-align: center; } .f-ask input { height: 44px; font-size: 16px; } .f-mast nav { margin-top: 4px; }
-  .f-mast nav ul { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; padding: 4px 0; } .f-mast nav a { padding: 11px 0; white-space: nowrap; }
+  /* chain 1011: ten links since "Games" (three columns left "About" alone on a fourth row): four columns, rows of four, four and two */
+  .f-mast nav ul { display: grid; grid-template-columns: repeat(4, auto); column-gap: 6px; justify-content: space-between; padding: 4px 0; } .f-mast nav a { padding: 11px 0; white-space: nowrap; }
   .front .f-head { font-size: 38px; } .front .f-head2 { font-size: 29px; }
   /* on a phone the picture follows the deck, and the two small charts follow the picture */
   .f-edition p:first-child span { white-space: nowrap; } .m-say { font-size: 30px; stroke-width: 7px; } .m-say.m-also { font-size: 28px; } .f-demand p { flex-wrap: wrap; }

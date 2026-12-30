@@ -5,9 +5,10 @@ import type { Metadata } from "next";
 import { IBM_Plex_Mono, IBM_Plex_Sans, Source_Serif_4 } from "next/font/google";
 import { todayPacific } from "@/lib/dailyrules";
 import { Board } from "./Board";
+import { Edition } from "./Edition";
 import { Lead } from "./Lead";
 import { OneDay, YearStrips } from "./Features";
-import { type Row, HOURS, REACH, before, board14, cheapFirst, cold, counts, day, dayYear, daysFrom, exchanges, edges, faults, hours, index, lead, links, map, mix, month, mover, spike, n0, n1, nameOf, hourWord, pictures, span, regions, stale, the, unseen, usDemand, week, weekday, years } from "./facts";
+import { type Row, HOURS, REACH, before, board14, cheapFirst, cold, counts, day, daysFrom, exchanges, edges, faults, hours, index, lead, links, map, mix, month, mover, spike, n0, n1, nameOf, hourWord, pictures, span, regions, stale, the, unseen, usDemand, week, weekday, years } from "./facts";
 import "./front.css";
 
 const serif = Source_Serif_4({ variable: "--f-serif", subsets: ["latin"], style: ["normal", "italic"], axes: ["opsz"] });
@@ -17,7 +18,9 @@ const mono = IBM_Plex_Mono({ variable: "--f-mono", subsets: ["latin"], weight: [
 export const revalidate = 900;
 export const metadata: Metadata = { title: { absolute: "Energy Research Warehouse" }, robots: { index: false, follow: false } };
 
-const SECTIONS: [string, string][] = [["Prices", "/board"], ["The grid", "/grid"], ["Datacenters", "/cost-of-power"], ["Storage", "/storage"], ["Policy", "/policy"], ["Research", "/research"], ["Forecast", "/forecast"], ["Data", "/data"], ["About", "/about"]];
+// Chain 1011 (session 49200, Samuel's word of 30 December 2026: games stay): "Games" is the tenth link. Main's Games menu is a list whose
+// first entry is the battery game (lib/pages.ts), so the link leads there.
+const SECTIONS: [string, string][] = [["Prices", "/board"], ["The grid", "/grid"], ["Datacenters", "/cost-of-power"], ["Storage", "/storage"], ["Policy", "/policy"], ["Research", "/research"], ["Forecast", "/forecast"], ["Games", "/play/battery"], ["Data", "/data"], ["About", "/about"]];
 /** The price strips' places, in words; a place not named here keeps its publisher's code. */
 const HUB: Record<string, string> = { LZ_NORTH: "north load zone", "TH_SP15_GEN-APND": "SP15 trading hub", SPPNORTH_HUB: "North hub" };
 /** The hour at which the most days peaked: the chart's tallest bar. */
@@ -124,7 +127,7 @@ export default function Front() {
     <div className={`front ${serif.variable} ${sans.variable} ${mono.variable}`} data-design="front">
       <a href="#lead" className="f-skip">Skip to the lead story</a>
       <div className="f-wrap f-edition">
-        <p><Mark size={15} /><span><i className="f-dl">Stanford, </i>{weekday(today)}, {dayYear(today)}</span></p>
+        <Edition day={today} />
         <p><span>{n0(counts.tables)} tables<em>, {n0(counts.rows / 1e6)} million rows</em></span></p>
         <p>Every number has a source</p>
       </div>
