@@ -406,7 +406,7 @@
     },
     "years": {
       "title": "Twenty years of contract fees at Rio Grande against what its five trains cost",
-      "unit": "USD billion. Each block is a year of fees with all five trains paying, before running costs, interest and tax; the fifth train is due in 2031 [T3]. Twenty years is the term of most agreements signed since December 2025; the report gives no term for Rio Grande's.",
+      "unit": "USD billion. Each block is a year of fees with all five trains paying, before running costs, interest and tax; the fifth train is due in 2031. Twenty years is the term of most agreements signed since December 2025; the report gives no term for Rio Grande's.",
       "source": "Source: NextDecade, third quarter of 2026 [S25]; our sums [a].",
       "cost": "What the five trains cost",
       "fees": "What the contracts pay",
@@ -949,7 +949,7 @@
     "rates": {
       "title": "The fixed rate each borrower agreed to pay",
       "unit": "Percent a year. A dot is one note or loan, a line the range of several.",
-      "source": "Source: the filings marked in the table below, and Venture Global's and NextDecade's reports. NextDecade's term loan at 13.00% is not among the issues below [S20, S25]. Loans priced on SOFR are not shown.",
+      "source": "Source: the filings marked in the table below, and Venture Global's and NextDecade's reports. NextDecade's term loan at 13.00% is not among the issues below. Loans priced on SOFR are not shown.",
       "above": {
         "name": "NextDecade, above its construction loans",
         "v": 13
