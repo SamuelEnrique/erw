@@ -3,7 +3,9 @@
 
     /design/front  /design/grid  /design/board      (site/app/design; in review)
 
-    python warehouse/derived/design_pages.py                 the data machine's daily step (dm_design_pages)
+    python warehouse/derived/design_pages.py                 both sets; the data machine's daily run starts each as its own
+                                                             step (dm_design_board, dm_design_week), with --held-check
+        --only board|week   one set only
         --tables DIR     the warehouse's tables (default warehouse/output)
         --data DIR       page files read from this folder first where it holds them, else from site/data (a build by hand)
         --today DAY      the run's day, YYYY-MM-DD (default: today, UTC)
@@ -845,11 +847,20 @@ def replace(stage, rels, held_check=False, tables=None, say=print, data=DATA):
     for rel in rels:
         if not (stage / rel).exists():
             raise Refuse(f"{rel} was not built: nothing of its set is replaced")
-    for rel in rels:
-        if (data / rel).exists():
-            (keep / rel).parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(data / rel, keep / rel)
-        os.replace(stage / rel, data / rel)
+    done = []
+    try:
+        for rel in rels:
+            if (data / rel).exists():
+                (keep / rel).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(data / rel, keep / rel)
+            (data / rel).parent.mkdir(parents=True, exist_ok=True)
+            os.replace(stage / rel, data / rel)
+            done.append(rel)
+    except OSError as e:                                       # a file another program holds open: no half of a set stays
+        for back in done:
+            if (keep / back).exists():
+                shutil.copyfile(keep / back, data / back)
+        raise Refuse(f"{rel} could not be put in place ({type(e).__name__}: {e}); the {len(done)} already replaced were put back") from None
     if not held_check:
         return
     cmd = [sys.executable, str(ROOT / "warehouse" / "held_public.py"), "--only", ",".join(f"site/data/{r}" for r in rels)] + (["--tables", str(tables)] if tables else [])
@@ -870,6 +881,7 @@ def main(argv=None):
     ap.add_argument("--stage", default=str(ROOT / "runs" / "design_pages_stage"))
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--held-check", action="store_true")
+    ap.add_argument("--only", choices=["board", "week"], default=None, help="one set only (the daily run starts each as its own step)")
     ap.add_argument("--node-site", default=str(SITE), help="the site folder node counts the tables from (one with node_modules; a build by hand in a bare worktree)")
     a = ap.parse_args(argv)
     run_day = dt.date.fromisoformat(a.today) if a.today else dt.datetime.now(UTC).date()
@@ -879,6 +891,8 @@ def main(argv=None):
     stage.mkdir(parents=True)
     failed = []
     for name, rels, build in (("the board", BOARD_SET, lambda: build_board(files, stage)), ("the week", WEEK_SET, lambda: build_week(files, a.tables, stage, run_day, node_site=a.node_site))):
+        if a.only and a.only not in name:
+            continue
         try:
             what = build()
             if not a.check:
