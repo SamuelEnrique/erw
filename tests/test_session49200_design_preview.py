@@ -109,5 +109,49 @@ class TenLinks(unittest.TestCase):
         self.assertEqual(first, "/play/battery")
 
 
+class ThePreviewsOpenEachOther(unittest.TestCase):
+    """A click-through: the front page's own doors to the grid and the price board open their previews, as the sheet's head does."""
+
+    def test_the_front_page_and_the_sheet_hold_the_same_two(self):
+        want = 'const PREVIEW: Record<string, string> = { "/board": "/design/board", "/grid": "/design/grid" };'
+        front = src("app", "design", "front", "page.tsx")
+        self.assertIn(want, front)
+        self.assertIn(want, src("app", "design", "grid", "Sheet.tsx"))
+        self.assertIn("<a href={PREVIEW[h] ?? TO[h] ?? h}>", front)
+        self.assertIn('<Link href={PREVIEW["/grid"]} prefetch={false}>Continued: The grid</Link>', front)
+        self.assertIn('<a href={PREVIEW["/board"]}>Every price</a>', front)
+
+    def test_the_index_still_names_the_tools_at_their_real_addresses(self):
+        front = src("app", "design", "front", "page.tsx")
+        self.assertIn('["/grid", "The grid",', front)
+        self.assertIn('["/board", "The price board",', front)
+
+
+class AnOldWeekIsNeverCalledTheLast(unittest.TestCase):
+    def test_the_grid_page_says_last_only_by_the_calendar(self):
+        page = src("app", "design", "grid", "page.tsx")
+        self.assertIn("const today = todayPacific(), back = daysFrom(week.to, today), isLast = back <= 7 && back > new Date(`${today}T12:00:00Z`).getUTCDay();", page)
+        self.assertIn("{isLast ? <>The last whole week, {span(week.from, week.to)}</> : <>The week of {span(week.from, week.to)}</>}", page)
+        self.assertEqual(page.count("The last whole week"), 1)
+
+    def test_the_front_page_says_last_week_only_by_the_same_rule(self):
+        front = src("app", "design", "front", "page.tsx")
+        self.assertIn("const isLast = daysFrom(week.to, today) <= 7 && daysFrom(week.to, today) > new Date(`${today}T12:00:00Z`).getUTCDay();", front)
+        self.assertIn('{isLast ? "last week" : `in the week to ${day(week.to)}`}', front)
+        self.assertEqual(front.count('"last week"'), 1)
+
+    def test_the_rule_itself(self):
+        # week.to is a Saturday: it is the last whole week from the next day to the Saturday after, and not a day longer
+        import datetime
+        to = datetime.date(2026, 12, 26)
+        def is_last(today):
+            back = (today - to).days
+            return back <= 7 and back > (today.weekday() + 1) % 7   # JavaScript's getUTCDay: Sunday is 0
+        self.assertTrue(all(is_last(to + datetime.timedelta(days=d)) for d in range(1, 8)))
+        self.assertFalse(is_last(to))
+        self.assertFalse(is_last(to + datetime.timedelta(days=8)))
+        self.assertFalse(is_last(to + datetime.timedelta(days=11)))
+
+
 if __name__ == "__main__":
     unittest.main()

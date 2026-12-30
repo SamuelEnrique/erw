@@ -4,7 +4,8 @@ import type { Metadata } from "next";
 import { Grid } from "./Grid";
 import { Note, Sheet } from "./Sheet";
 import { big, borders, clean, day, dayYear, hours, lead, links, list, map, n0, n1, nameOf, plural, whole, why, records, regions, gaps, whose, the, usDemand, week } from "./facts";
-import { exchanges, span } from "../front/facts";
+import { daysFrom, exchanges, span } from "../front/facts";
+import { todayPacific } from "@/lib/dailyrules";
 import "./grid.css";
 
 export const revalidate = 900;
@@ -19,6 +20,9 @@ export default function Page() {
   const peak6 = (v: (number | null)[]) => v.reduce<number>((a, x, i) => (Math.abs(x ?? 0) > Math.abs(v[a] ?? 0) ? i : a), 0);
   const signed = (v: number | null) => (v === null ? "" : Math.abs(v) < 0.05 ? "0.0" : n1(v).replace("-", "\u2212"));
   const grew = [...records.set].filter((r) => r.growth).sort((a, b) => b.growth! - a.growth!)[0];
+  // Chain 1011 (session 49200): an old week is never called the last one. The week's last day is a Saturday; it is the last whole week
+  // from the Sunday after it to the Saturday after that (the front page's own rule, isLast in front/page.tsx). Past that the kicker gives the dates alone.
+  const today = todayPacific(), back = daysFrom(week.to, today), isLast = back <= 7 && back > new Date(`${today}T12:00:00Z`).getUTCDay();
   return (
     <Sheet at="/grid" title="The Grid" line={<>Who makes the country&rsquo;s power, who uses it and who sends it to whom, hour by hour</>}
       notes={[
@@ -33,7 +37,7 @@ export default function Page() {
       ]}
       tables={<p>Hours: <code>eia930_region_fuel_hourly</code>, <code>eia930_ba_demand_hourly</code>, <code>eia930_all_interchange</code>, <code>eia930_all_demand</code>, <code>eia930_all_generation</code>. Years and records: the same, with <code>interchange_pair_monthly</code>. Outlines: <code>ba_boundaries</code>. The regions are the thirteen of EIA&rsquo;s hourly grid monitor.</p>}>
       <div id="lead" className="f-wrap g-head">
-        <div><p className="f-kicker">The last whole week, {span(week.from, week.to)}</p><h2 className="f-head">{first ? <>{big(the(to.name))} took in {n1(-to.net)} gigawatts, the most of any region, {to.gw > -to.net / 2 ? "mostly" : "most of all"} from {the(from.name)}</> : <>{big(the(to.name))} drew {n1(to.gw)} gigawatts from {the(from.name)}{usual !== null && (Math.abs(to.gw - usual) > 0.3 ? <>, {to.gw > usual ? "up" : "down"} from {n1(usual)} in the same week of {Number(records.year) - 1}</> : <>, about what it drew in the same week of {Number(records.year) - 1}</>)}</>}</h2>
+        <div><p className="f-kicker">{isLast ? <>The last whole week, {span(week.from, week.to)}</> : <>The week of {span(week.from, week.to)}</>}</p><h2 className="f-head">{first ? <>{big(the(to.name))} took in {n1(-to.net)} gigawatts, the most of any region, {to.gw > -to.net / 2 ? "mostly" : "most of all"} from {the(from.name)}</> : <>{big(the(to.name))} drew {n1(to.gw)} gigawatts from {the(from.name)}{usual !== null && (Math.abs(to.gw - usual) > 0.3 ? <>, {to.gw > usual ? "up" : "down"} from {n1(usual)} in the same week of {Number(records.year) - 1}</> : <>, about what it drew in the same week of {Number(records.year) - 1}</>)}</>}</h2>
           <figure className="g-nat"><figcaption>The country made {n0(whole.region.made)} gigawatts and used {n0(whole.region.use)}, {whole.change} in the same week of {Number(records.year) - 1}</figcaption>
             <span className="g-natbar" aria-hidden="true">{whole.mix.map((s) => <i key={s.id} style={{ width: `${s.pct}%`, background: s.fill }} />)}</span>
             <ul>{whole.mix.map((s) => <li key={s.id}><i style={{ background: s.fill }} /><b>{n0(s.pct)}%</b><span>{s.name}{s.id === "other" && <Note n={4} />}</span></li>)}</ul></figure></div>
