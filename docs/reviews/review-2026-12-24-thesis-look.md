@@ -65,10 +65,10 @@ Copy `site/.env.local` from your main copy first, or the live figures of the too
 8. **A short seller's claim about Fervo** is on the wells page as a claim, with the seller's short position beside it. Keep, or leave out.
 9. **Headlines that begin with a count.** The last reader who looked for a machine's hand found eleven of AI power's nineteen open that way ("Of 34 young firms, seven"), and would say the finding first. I left them: they are the thesis's findings and the change is a matter of voice.
 10. **Source numbers run past the count,** because a dropped source keeps its number. AI power now says so on its Sources page. Renumbering when a thesis is finished would end it.
+11. **The tools' own faults that the frame cannot reach** are in `look_pages.md`: Curtailment's months 90 pixels wide on a phone, the queue's phone charts without a unit, Research's first chart empty until it draws itself, workshop words on the page.
 12. **LNG's headline "lenders pay two thirds"** (30 December, the venture partner's first find). The 68% is the thesis's sum over three decisions, and one of the three costs is a loan doubled; USD 800 million of one owner's equity is itself borrowed. Both are now said under the drawing. Keep the headline, or say "about two thirds of what is known".
 13. **LNG's "eight of the ten issues replaced older debt"** has a table that does not say which eight. The thesis gives only the count.
 14. **The law of colour is broken in nine places on LNG** by the design director's reading (black for openings still to come, an outline for the later years of signed contracts, red on all six beliefs). Listed in `readers/p8_director.md`, find 7; not changed, because a changed drawing would have gone to the desk unread.
-11. **The tools' own faults that the frame cannot reach** are in `look_pages.md`: Curtailment's months 90 pixels wide on a phone, the queue's phone charts without a unit, Research's first chart empty until it draws itself, workshop words on the page.
 
 ## Choices made without you
 
