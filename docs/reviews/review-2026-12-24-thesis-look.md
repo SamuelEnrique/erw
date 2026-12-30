@@ -2,6 +2,8 @@
 
 Energy Research Warehouse (ERW). Everything is on the branch `wip/c1002-thesis-look`. **Nothing is landed, and no page a visitor can open has changed.** Your pick decides what lands. The last lines say when this page was last true.
 
+**30 December (chain 1012, the lab desktop):** you said you cannot judge a design from stills and want to click through real pages. The branch now holds main as of 29 December, the full build passes, and the pages are made ready for the landing desk to put on the live site as pages in review: nothing a visitor can open, in no menu, kept from search engines. When they are landed, open `/internal/unlock` on the live site once and then the addresses in the table below. Whether the desk may land them is the first line of `docs/state/progress_c1002.md` on this branch. The LNG pages were read once more, across pages, and mended.
+
 **The five steps you set on 25 December:** AI power is drawn, all twenty pages; geothermal stands on version 7; the theses and the fifteen tools carry the front page's own head, foot and type as they stood at its pass 48; the reads of AI power are below; every page has a still.
 
 ## What there is
@@ -94,4 +96,12 @@ Copy `site/.env.local` from your main copy first, or the live figures of the too
 - **The full site build has not passed on the last version.** It was run once at 00:15 UTC on 26 December: the code compiled, and the build's own type check then ran out of the 2.6 GB of memory it was given on this laptop. No fault in a page was reported. The full build last passed on 24 December, before AI power was drawn. Run `npm run build` on another machine before anything lands.
 - The whole test suite was not run.
 
-Last true: 26 December 2026, 00:23 UTC (25 December, afternoon, in California).
+The three lines above are as they stood on 26 December. On 30 December, on the lab desktop, with main of 29 December merged in:
+
+- **The full site build passes** (11:52 UTC, exit 0, 959 pages, its own type check included), through the build lock. The type check alone passes.
+- `paper_check.mjs` passes in a browser on all three theses at 1440 and 390, and `choices_check.mjs` on the tool pages.
+- **The whole test suite was run** (15,702 tests). It found two faults of this branch, both mended: the AI power route was in no list of the test that sorts pages by what they read, and the fifteen tool pages wrote their keep-away tag in the older way. Seventeen other tests fail in the folder the branch is built in and fail the same on main's own tree there; they are listed in the progress file.
+- `warehouse/held_public.py` finds nothing new in what the branch would publish.
+- The last gate on the last commit, and whether the desk may land, is the first line of `docs/state/progress_c1002.md`.
+
+Last true: 30 December 2026, 12:58 UTC (30 December, before five in the morning, in California). Before that: 26 December 2026, 00:23 UTC.
