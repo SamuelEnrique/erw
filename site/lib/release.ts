@@ -127,6 +127,13 @@ export const RELEASE: Record<string, Status> = {
   "/ask/ercot": "review",  // session 92: Ask ERCOT, the reference version
   "/reports": "review",
   "/home/v2": "review",  // session 110: the home page and menu by audience, a draft
+  // chain 1011 (session 49200, Samuel's word of 30 December 2026): the three designs of chain 1001, to click through on the live site.
+  // In review: the internal view opens them, no visitor does, and no menu or site map names them. They replace nothing: "/", "/grid"
+  // and "/board" are the pages they were. Every other address under /design (chain 985's designs) has no line, so it is in review too;
+  // "/design" itself is no page and has no line, because the checks open every address listed here (scripts/check-csp.mjs).
+  "/design/front": "review",
+  "/design/grid": "review",
+  "/design/board": "review",
   // session 11808 (the owner's instruction of 30 November 2026): these four, and no other page, are open to visitors
   "/demos": "live",
   "/demos/battery": "live",

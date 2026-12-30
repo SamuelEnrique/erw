@@ -1,0 +1,297 @@
+{
+ "_about": "Written by docs/state/c985/tools/design_ask_data.py for the design directions of chain 985.",
+ "asked": [
+  {
+   "id": "s267:q13",
+   "question": "How much solar did CAISO curtail in total in 2024, in MWh?",
+   "answer": "CAISO curtailed about 3,192,600 MWh of solar in 2024 (3,192,599.949 MWh, iso_curtailment_monthly). This is the sum of 12 monthly rows, January to December 2024, with months defined in local California time. The table is derived by the ERW and uses CAISO's own curtailment figure. The daily table caiso_curtailment_daily only holds recent 2026 rows in this live set, so I used the monthly table.",
+   "asked": "2026-10-14",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_solar_mwh",
+   "year": 2024,
+   "how": "sum",
+   "total": 3192599.949,
+   "unit": "MWh",
+   "retrieved": "20261213",
+   "months": [
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12"
+   ],
+   "values": [
+    95504.91,
+    213625.728,
+    675588.243,
+    797801.562,
+    638130.697,
+    219203.113,
+    62500.684,
+    70809.306,
+    118410.625,
+    142376.036,
+    142083.497,
+    16565.548
+   ]
+  },
+  {
+   "id": "s302:q11",
+   "question": "How much wind did CAISO curtail in total in 2024, in MWh?",
+   "answer": "CAISO curtailed about 230,777 MWh of wind in calendar year 2024 (230776.644 MWh, rounded). This is the sum of 12 monthly values of curtailed_wind_mwh for entity caiso:ISO, from January to December 2024 (iso_curtailment_monthly, derived from CAISO's curtailment reports). Months are in local time. This is CAISO's own curtailment figure, which isn't comparable with other ISOs' figures.",
+   "asked": "2026-10-19",
+   "table": "iso_curtailment_monthly",
+   "entity": "caiso:ISO",
+   "variable": "curtailed_wind_mwh",
+   "year": 2024,
+   "how": "sum",
+   "total": 230776.644,
+   "unit": "MWh",
+   "retrieved": "20261213",
+   "months": [
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12"
+   ],
+   "values": [
+    5515.19,
+    15263.348,
+    54677.156,
+    41781.078,
+    57244.152,
+    27425.379,
+    5147.021,
+    760.11,
+    2277.665,
+    9526.004,
+    5328.375,
+    5831.166
+   ]
+  },
+  {
+   "id": "s267:q21",
+   "question": "How much wind did SPP curtail in total in 2023, in MWh?",
+   "answer": "SPP curtailed 11,423,441 MWh of wind in 2023. This is the sum of the 12 monthly values for entity spp:SPP, variable curtailed_wind_mwh, January to December 2023 (iso_curtailment_monthly, derived from SPP's VER curtailments). The monthly totals ran from 237,065 MWh in July to 1,921,222 MWh in April. The warehouse holds no 2023 wind rows for the separate spp:SWPW entity. The daily table spp_curtailment_daily has no 2023 rows in this live set, so the total comes from the monthly table. Months are UTC calendar months as the table labels them.",
+   "asked": "2026-10-14",
+   "table": "iso_curtailment_monthly",
+   "entity": "spp:SPP",
+   "variable": "curtailed_wind_mwh",
+   "year": 2023,
+   "how": "sum",
+   "total": 11423441.235,
+   "unit": "MWh",
+   "retrieved": "20261213",
+   "months": [
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12"
+   ],
+   "values": [
+    955538.703,
+    1176395.754,
+    1479971.346,
+    1921222.045,
+    523223.276,
+    247939.828,
+    237065.075,
+    252498.533,
+    903490.709,
+    1411508.233,
+    1225158.3800000001,
+    1089429.353
+   ]
+  },
+  {
+   "id": "s302:q19",
+   "question": "What was the average monthly carbon intensity of US Lower 48 generation over 2024?",
+   "answer": "The mean of the 12 monthly values of US Lower 48 generation carbon intensity (entity eia930:US48, variable intensity_generation) for January to December 2024 was 337.48 kgCO2/MWh (carbon_intensity_monthly, derived by the ERW). This is a simple average of the monthly figures, not weighted by generation. Months are UTC calendar months. The monthly values ranged from a low of 289.93 kgCO2/MWh in April 2024 to a high of 383.24 kgCO2/MWh in January 2024 (carbon_intensity_monthly).",
+   "asked": "2026-10-19",
+   "table": "carbon_intensity_monthly",
+   "entity": "eia930:US48",
+   "variable": "intensity_generation",
+   "year": 2024,
+   "how": "mean",
+   "total": 337.4766,
+   "unit": "kgCO2/MWh",
+   "retrieved": "20261105",
+   "months": [
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12"
+   ],
+   "values": [
+    383.2449,
+    315.6922,
+    291.0601,
+    289.9259,
+    311.2528,
+    346.7879,
+    376.6411,
+    370.7739,
+    357.394,
+    331.2633,
+    322.094,
+    353.5893
+   ]
+  },
+  {
+   "id": "s267:q27",
+   "question": "What was the average monthly carbon intensity of US Lower 48 generation over 2025?",
+   "answer": "The mean of the twelve 2025 monthly values for US Lower 48 generation carbon intensity (eia930:US48, variable intensity_generation) was 344.75 kgCO2/MWh (carbon_intensity_monthly, derived). This is an unweighted average of the monthly figures, and the months are UTC months. The monthly values ranged from a low of 299.81 kgCO2/MWh in April 2025 to a high of 382.87 kgCO2/MWh in January 2025 (carbon_intensity_monthly). The other months were:\n- Feb: 356.37\n- Mar: 303.86\n- May: 313.62\n- Jun: 348.01\n- Jul: 379.66\n- Aug: 367.86\n- Sep: 358.43\n- Oct: 341.12\n- Nov: 336.64\n- Dec: 348.82",
+   "asked": "2026-10-14",
+   "table": "carbon_intensity_monthly",
+   "entity": "eia930:US48",
+   "variable": "intensity_generation",
+   "year": 2025,
+   "how": "mean",
+   "total": 344.7545,
+   "unit": "kgCO2/MWh",
+   "retrieved": "20261105",
+   "months": [
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12"
+   ],
+   "values": [
+    382.8671,
+    356.369,
+    303.8556,
+    299.8092,
+    313.624,
+    348.0055,
+    379.6637,
+    367.8568,
+    358.4251,
+    341.1222,
+    336.6379,
+    348.8174
+   ]
+  }
+ ],
+ "refused": [
+  {
+   "id": "s302:q27",
+   "question": "What will the real-time price at ERCOT's HB_HUBAVG be in July 2027?",
+   "answer": "Not in the warehouse: it holds what happened, not forecasts, so it can't give a real-time price for HB_HUBAVG in July 2027. The nearest things held are past hub prices by day and month, such as July of earlier years."
+  },
+  {
+   "id": "s302:q30",
+   "question": "How many electric vehicles were registered in Texas in 2025?",
+   "answer": "Not in the warehouse. It has no table of electric vehicle registrations, for Texas or any other state. The nearest tables cover electricity sales, generation, grid data and fuel prices. I checked the products and ERCOT table lists and found no vehicle counts, so I give no number."
+  },
+  {
+   "id": "s302:q26",
+   "question": "What was the average day-ahead price at PJM's Western Hub in 2025?",
+   "answer": "Not in the warehouse. It holds no PJM day-ahead or real-time energy prices, including for Western Hub in 2025. The PJM tables that came back from list_tables hold demand, generation, emissions and similar data, not energy prices. PJM's pages also say its prices are licensed for internal use only and are not shown. I am giving no number."
+  }
+ ],
+ "subjects": [
+  {
+   "name": "Oil and gas prices",
+   "table": "eia_fuel_spot_prices",
+   "from": "1986-01-02",
+   "to": "2026-12-15",
+   "rows": 27884
+  },
+  {
+   "name": "Time to power",
+   "table": "interconnection_durations_summary",
+   "from": "1999-01-01",
+   "to": "2025-01-01",
+   "rows": 1365
+  },
+  {
+   "name": "Who made the power",
+   "table": "state_generation_mix_monthly",
+   "from": "2001-01-01",
+   "to": "2026-09-01",
+   "rows": 108520
+  },
+  {
+   "name": "Curtailment",
+   "table": "iso_curtailment_monthly",
+   "from": "2014-03-01",
+   "to": "2026-11-01",
+   "rows": 3275
+  },
+  {
+   "name": "Texas power prices",
+   "table": "ercot_hub_prices_daily",
+   "from": "2015-01-01",
+   "to": "2026-12-21",
+   "rows": 351426
+  },
+  {
+   "name": "What a load pays",
+   "table": "cost_of_power_monthly",
+   "from": "2018-07-01",
+   "to": "2026-12-01",
+   "rows": 5500
+  },
+  {
+   "name": "Emissions",
+   "table": "carbon_intensity_monthly",
+   "from": "2018-07-01",
+   "to": "2026-12-01",
+   "rows": 4346
+  },
+  {
+   "name": "Hourly demand",
+   "table": "eia930_ba_demand_hourly",
+   "from": "2018-07-01",
+   "to": "2026-12-21",
+   "rows": 7912822
+  },
+  {
+   "name": "Large loads",
+   "table": "ercot_large_load_status",
+   "from": "2025-05-28",
+   "to": "2026-06-19",
+   "rows": 38
+  }
+ ]
+}

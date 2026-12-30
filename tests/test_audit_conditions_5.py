@@ -38,12 +38,19 @@ class TheNoneLineSaysHowNew(unittest.TestCase):
                 self.assertNotIn("ercot_grid_notices.py", fh.read(), p)
 
     @unittest.skipUnless(os.path.exists(os.path.join(DIR, "ercot.json")), "the conditions files are not in this checkout")
-    def test_the_default_view_is_a_window_after_the_last_notice(self):
+    def test_no_notice_is_later_than_the_default_window(self):
+        # chain 1011 (session 49202's finding, 30 December 2026): until 25 December the file's last notice (15 October) stood before
+        # the newest window, and this test said so. Session 30103 read ERCOT's notices again on 25 December (the newest of 18
+        # December) and the refresh step now asks for them, so the data machine's file holds notices inside its newest window; the
+        # old assertion failed on every nightly commit since 26 December and the push guard refused each. A fresher list is no fault.
+        # What still holds, and is held here: no notice is dated after the window the page opens on. For Samuel's ruling, not
+        # changed here: the page's words "when a session reads them, not each day" and the method note's section describe the
+        # notices as read by hand.
         with open(os.path.join(DIR, "ercot.json"), encoding="utf-8") as fh:
             f = json.load(fh)
         rec = [w for w in f["windows"] if w["id"] == "recent"][0]
         last = max(a[0] for a in f["alerts"])
-        self.assertLess(last, rec["start"], "the newest window starts after the file's last notice")
+        self.assertLessEqual(last, rec["end"], "no notice is later than the newest window's end")
 
 
 if __name__ == "__main__":

@@ -1944,3 +1944,9 @@ Samuel's word, 24 December: go on. Branch `wip/c997-labs`, main merged at `b5aaa
 - `/board`: the closed days leave the WTI and Henry Hub lines, so a mean or a rank within the year can move in the last digit.
 - `/equities`: the same days leave its price lines. `/ask` and `/data`: the rows themselves.
 - `/internal/decisions`: Henry Hub's monthly means. `/cost-of-power/seller`: no figure moves, since it carries Friday's price over a day without one, and all seven Henry Hub rows repeated it.
+
+## Two late prices on the front page's board, from the old laptop (chain 1001, 24 December)
+
+| id | branch | what |
+|---|---|---|
+| C1001-1 | `wip/c1001-front`, the commit that adds this row. **Nothing to land: the page waits for Samuel's pick.** A check is asked for | **Two feeds of the price board.** `site/data/design985/board.json` (built 21 December 2026, 16:06 UTC) shows ERCOT's day-ahead hub average at 29 November and Henry Hub's spot price at 24 November, while its other daily prices reach 15 to 21 December. What was seen on 24 December: the live set holds HB_HUBAVG day-ahead to 25 December and Henry Hub to 22 December, so the publishers are being read; main's `site/data/board.json` (built 23 December, 23:02 UTC) shows Texas at 23 December but Henry Hub at 15 December, a week behind the live set, as WTI and Brent are. So the lag looks to be in the page files, not in the connectors. Asked: (1) why the board built on 21 December was behind its own tables; (2) why main's board holds Henry Hub at 15 December when the live set has 22 December; (3) GitHub's daily run of 24 December put the board back as committed, because `board_tests` ended with `ERROR: test_session132 (unittest.loader._FailedTest.test_session132)`, an import failure and not a price: until that is mended, the board may stand still each day |
