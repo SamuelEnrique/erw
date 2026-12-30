@@ -26,10 +26,13 @@ What the readers gave, out of ten. Every one is a fresh reader who saw only the 
 | **AI power** | pass 4, the last | 7.5 | 8 and 7 | 7.5 |
 | Landing page | pass 7, 24 December | 7 | 8.5 and 8 | 8 |
 | LNG report | pass 7, 24 December | 7.5 | 8.5 and 8 | 7.5 |
+| **LNG report, every page against the others and the full text** | 30 December (chain 1012) | 6 | 7, desk only | 6 |
 | Geothermal, on the older draft | pass 10, 24 December | 6.5 | 7.5 and 7 | 6.5 |
 | Tool pages | fourth read, 24 December | 7 (third read) | 7.5 and 6.5 | 7 |
 
 **LNG is still the page to show.** Geothermal has not been read since version 7 went in: the text itself scored 6, 6.5 and 6.5 from chain 996's three strangers.
+
+**The 30 December read of LNG is lower, and it is the harder test.** Its readers held each sentence against the other eight pages and the thesis's own text, where the earlier ones saw stills of a page. They found every sum and drawn length right, and words kinder than the tables: two different trios of plants under one headline, the fee on unsold LNG given as its best case, "five newcomers" that included an owner of a running plant, "under USD 7" that holds only from March. Those and fifty more places are mended (`thesis_passes.md`, the last section) and unread since. The LNG stills in `design-2026-12-25/stills/lng/` are older than these words: read the pages themselves.
 
 Pass by pass, with what the readers said and what was mended: `design-2026-12-24/thesis_passes.md`.
 
@@ -62,6 +65,9 @@ Copy `site/.env.local` from your main copy first, or the live figures of the too
 8. **A short seller's claim about Fervo** is on the wells page as a claim, with the seller's short position beside it. Keep, or leave out.
 9. **Headlines that begin with a count.** The last reader who looked for a machine's hand found eleven of AI power's nineteen open that way ("Of 34 young firms, seven"), and would say the finding first. I left them: they are the thesis's findings and the change is a matter of voice.
 10. **Source numbers run past the count,** because a dropped source keeps its number. AI power now says so on its Sources page. Renumbering when a thesis is finished would end it.
+12. **LNG's headline "lenders pay two thirds"** (30 December, the venture partner's first find). The 68% is the thesis's sum over three decisions, and one of the three costs is a loan doubled; USD 800 million of one owner's equity is itself borrowed. Both are now said under the drawing. Keep the headline, or say "about two thirds of what is known".
+13. **LNG's "eight of the ten issues replaced older debt"** has a table that does not say which eight. The thesis gives only the count.
+14. **The law of colour is broken in nine places on LNG** by the design director's reading (black for openings still to come, an outline for the later years of signed contracts, red on all six beliefs). Listed in `readers/p8_director.md`, find 7; not changed, because a changed drawing would have gone to the desk unread.
 11. **The tools' own faults that the frame cannot reach** are in `look_pages.md`: Curtailment's months 90 pixels wide on a phone, the queue's phone charts without a unit, Research's first chart empty until it draws itself, workshop words on the page.
 
 ## Choices made without you
