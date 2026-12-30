@@ -586,10 +586,22 @@ class TheFiles(unittest.TestCase):
                     hc = s["history_columns"]
                     since = [r for r in (dict(zip(hc, x)) for x in s["history"]) if r["local_day"] > b["last_day"]]
                     self.assertTrue(all(r["erw"] is None for r in since), p)
+                    self.assertFalse(s.get("tomorrow"), p)
+                elif s.get("tomorrow"):
+                    # chain 1011 (session 49202's finding, 30 December 2026): the third state. The filing resumed and the days the
+                    # chosen method reads before the target day are whole again (SC on 29 December, for 30 December): the forecast is
+                    # back and nothing is held, while no day since the gap is scored yet, each having read a day of the gap. The
+                    # data machine's push guard refused its commit of 29 December over this state. Then the history must run to
+                    # the last whole day of the inputs, with no figure of ours on any day since the gap
+                    self.assertFalse(held, p)
+                    hc = s["history_columns"]
+                    since = [r for r in (dict(zip(hc, x)) for x in s["history"]) if r["local_day"] > b["last_day"]]
+                    self.assertTrue(since and all(r["erw"] is None for r in since), p)
+                    self.assertGreaterEqual(dt.date.fromisoformat(max(r["local_day"] for r in since)), through - dt.timedelta(days=1), p)
                 else:
                     self.assertGreaterEqual(dt.date.fromisoformat(b["last_day"]), through - dt.timedelta(days=1), p)
                     self.assertTrue(held.startswith("no data"), p)
-                self.assertFalse(s.get("tomorrow"), p)
+                    self.assertFalse(s.get("tomorrow"), p)
             span = (dt.date.fromisoformat(b["last_day"]) - dt.date.fromisoformat(b["first_day"])).days
             self.assertGreaterEqual(span, 730, p)
 

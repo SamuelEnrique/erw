@@ -56,6 +56,13 @@
 #      group: the CSV is checked against the snapshot, and the hub files against it), recorded, and the run goes on.
 #      SWITCHED OFF, with GENERATOR=1 to run them: merchant_revenue, merchant_hubs and generator_hourly_export, until
 #      the six tests that hold the CSV to its export of 7 October 2026 are changed (the note above the steps says which);
+#   3c. (session 49201, chain 1011) the three design pages' data files (/design/front, /design/grid, /design/board), by
+#      warehouse/derived/design_pages.py, after every group above, so that it reads the page files this run built and
+#      kept, and the tables here; two steps, each set replaced whole or left as it was:
+#        design_board   site/data/design1001/board_all.json, board_open.json                       the board of this run
+#        design_week    site/data/design985/home.json, site/data/design1001/{week,front,yardstick,count,board,grid,both}.json
+#                       the last whole week, Sunday to Saturday, that every input holds; never an older week than shown
+#      No network, no model, no table written. Then each set's own tests, as a group;
 #   4. the commit: the page files and the metadata the refresh changed, committed to main and pushed, as a data task
 #      is (docs/machines.md: "Data tasks do not use branches: they commit to main under the data lock").
 #
@@ -122,6 +129,10 @@ PAGE_PATHS+=(site/data/equities)   # session 10000 (chain 701, part D4): the equ
 PAGE_PATHS+=(site/data/predict)    # session 10000 (chain 701, data request 1 of chain 730): the ERW forecast (dm_predict)
 PAGE_PATHS+=(site/data/battery_carbon.json site/public/battery/erw_2026_battery_carbon.csv)   # chain 820, session 15005: dm_battery_carbon
 PAGE_PATHS+=(site/data/battery_carbon_marginal.json site/public/battery/erw_2026_battery_carbon_marginal.csv)   # chain 840, session 15802: dm_battery_carbon_marginal
+# session 49201 (chain 1011): the three design pages' data files (dm_design_board, dm_design_week), each file by name
+PAGE_PATHS+=(site/data/design1001/board_all.json site/data/design1001/board_open.json)
+PAGE_PATHS+=(site/data/design985/home.json site/data/design1001/week.json site/data/design1001/front.json site/data/design1001/yardstick.json
+            site/data/design1001/count.json site/data/design1001/board.json site/data/design1001/grid.json site/data/design1001/both.json)
 PAGE_PATHS+=(replication/datacenter/page_figures.json replication/datacenter/page_figures.csv   # session 3779: dm_datacenter_figures
             docs/methods/automated_analysis_findings.md   # session 3779: dm_cross_check_rows
             replication/analysis/page_figures.json replication/analysis/page_figures.csv)   # session 3803: dm_analysis_figures
@@ -166,6 +177,7 @@ if [ "$CHECK" = "1" ]; then
   echo "  (session 247) then the tables no other schedule refreshes (bash warehouse/run_data_machine_tables.sh --list): six steps a day, three once a month, their stores, and the live-set load of the tables only this machine builds;"
   echo "  (session 204) after the page files: battery_dispatch_export, battery_scenario_steps and seller_hybrid, each through scheduled.py, then each group's tests;"
   echo "  (session 204) switched off, GENERATOR=${GENERATOR:-0} (1 runs them): merchant_revenue (and its table's stores), merchant_hubs, generator_hourly_export;"
+  echo "  (session 49201) after every group's tests: the design pages' data files (design_pages.py, the board's set and the week's set, each whole or left as it was), then their own tests;"
   echo "  then a commit to main of: ${PAGE_PATHS[*]} ${META_PATHS[*]}"
   echo "  branch here: $(git rev-parse --abbrev-ref HEAD); COMMIT=${COMMIT:-1} PUSH=${PUSH:-1}"
   exit 0
@@ -730,6 +742,26 @@ group dm_test_siting_regions "dm_siting_regions" "tests.test_session11200_siting
 group dm_test_siting_headroom "dm_siting_headroom" "tests.test_session30103_headroom" -- site/data/siting/headroom.json
 group dm_test_where_when "dm_where_when" "tests.test_session8014_where_when" -- site/data/curtailment/where_when.json
 group dm_test_storage_places "dm_storage_places dm_queue_places" "tests.test_session8014_storage_places" -- site/data/storage/places.json site/data/queue_places.json
+
+# Session 49201 (chain 1011): the data files of the three design pages (/design/front, /design/grid, /design/board; in
+# review), so that they do not stand at the week they were built by hand. Here, after every group above: the builder reads
+# the page files as this run leaves them (the regions' and the forecast's files, the board, the data center years, each
+# tool's own file; a group that was put back is read as committed) and the tables on this machine. Two sets, each its own
+# step, each built in runs/design_pages_stage and put in place whole or not at all:
+#   the board   board_all.json and board_open.json, from site/data/board.json and site/public/board/s as they now stand;
+#   the week    home.json (design985) and week, front, yardstick, count, board, grid and both (design1001): the last whole
+#               week, Sunday to Saturday, that every input holds to its last Eastern hour. In the three days after a
+#               Saturday the week before may still be the newest held, which is said and is no failure; after that the
+#               step fails with the input that ends first, and the old week's files stay (the pages name their week by
+#               its dates). It never puts an older week in place of the one shown.
+# A missing input, a held series or a held grid's name in a price file fails the step with the exact reason (its last
+# line), recorded as any failed step; the run goes on. --held-check: the new files are read by warehouse/held_public.py
+# at once and taken out again on a find, so that a find here never stops the night's commit. No network, no model, no
+# write to warehouse/output (so no lock). Then each set's own tests; a set they refuse is put back as committed.
+soft_step dm_design_board "$PYTHON" warehouse/derived/design_pages.py --only board --held-check
+soft_step dm_design_week "$PYTHON" warehouse/derived/design_pages.py --only week --held-check
+group dm_test_design_board "dm_design_board" "tests.test_session49201_design_pages.TheFilesInPlace.test_the_board_set" -- site/data/design1001/board_all.json site/data/design1001/board_open.json
+group dm_test_design_week "dm_design_week" "tests.test_session49201_design_pages.TheFilesInPlace.test_the_week_set" -- site/data/design985/home.json site/data/design1001/week.json site/data/design1001/front.json site/data/design1001/yardstick.json site/data/design1001/count.json site/data/design1001/board.json site/data/design1001/grid.json site/data/design1001/both.json
 
 # Session 10000 (chain 701, data request 8 (b), chain 730): the real-time hub price beside the day-ahead price
 # (site/data/predict/rt_price.json, and ledger_rt_price.csv), the run's last step so it runs as late as the run goes

@@ -1,0 +1,88 @@
+ok   no cookie: 404, and no word of the report
+ok   1280 overview: open
+ok   1280 overview: section 1 word for word (2652 letters)
+ok   1280 overview: section 2 word for word (1888 letters)
+ok   1280 overview: 41 marks, all with a line; nothing to mend
+ok   1280 overview: AccessLint finds nothing
+ok   1280 economics: open
+ok   1280 economics: section 3 word for word (5621 letters)
+ok   1280 economics: 67 marks, all with a line; nothing to mend
+ok   1280 economics: AccessLint finds nothing
+ok   1280 market: open
+ok   1280 market: section 4 word for word (4081 letters)
+ok   1280 market: section 5 word for word (3739 letters)
+ok   1280 market: 47 marks, all with a line; nothing to mend
+ok   1280 market: AccessLint finds nothing
+ok   1280 drawing s1: 2024, 3 values, each a cell of the table
+ok   1280 drawing s1b: 2024, 1 values, each a cell of the table
+ok   1280 drawing s2y: 2023, 5 values, each a cell of the table
+ok   1280 drawing s2m: August 2026, 6 values, each a cell of the table
+ok   1280 drawing s3: 2025, 8 values, each a cell of the table
+ok   1280 companies: open
+ok   1280 companies: section 6 word for word (6757 letters)
+ok   1280 companies: 94 marks, all with a line; nothing to mend
+ok   1280 companies: AccessLint finds nothing
+ok   1280 capital: open
+ok   1280 capital: section 7 word for word (3476 letters)
+ok   1280 capital: 46 marks, all with a line; nothing to mend
+ok   1280 capital: AccessLint finds nothing
+ok   1280 policy: open
+ok   1280 policy: section 8 word for word (1693 letters)
+ok   1280 policy: section 9 word for word (2179 letters)
+ok   1280 policy: 58 marks, all with a line; nothing to mend
+ok   1280 policy: AccessLint finds nothing
+ok   1280 open: open
+ok   1280 open: section 10 word for word (1837 letters)
+ok   1280 open: section 11 word for word (989 letters)
+ok   1280 open: 21 marks, all with a line; nothing to mend
+ok   1280 open: AccessLint finds nothing
+ok   1280 sources: open
+ok   1280 sources: section 12 word for word (24131 letters)
+ok   1280 sources: 0 marks, all with a line; nothing to mend
+ok   1280 sources: AccessLint finds nothing
+ok   1280 the mark S21 opens its line: {"id":"S21","seen":true,"tab":"sources","hash":"#S21"}
+ok   1280 Back returns to the place left (900): {"y":900,"tab":"capital"}
+ok   390 overview: open
+ok   390 overview: section 1 word for word (2652 letters)
+ok   390 overview: section 2 word for word (1888 letters)
+ok   390 overview: 41 marks, all with a line; nothing to mend
+ok   390 overview: AccessLint finds nothing
+ok   390 economics: open
+ok   390 economics: section 3 word for word (5621 letters)
+ok   390 economics: 67 marks, all with a line; nothing to mend
+ok   390 economics: AccessLint finds nothing
+ok   390 market: open
+ok   390 market: section 4 word for word (4081 letters)
+ok   390 market: section 5 word for word (3739 letters)
+ok   390 market: 47 marks, all with a line; nothing to mend
+ok   390 market: AccessLint finds nothing
+ok   390 drawing s1: 2022, 3 values, each a cell of the table
+ok   390 drawing s1b: 2022, 1 values, each a cell of the table
+ok   390 drawing s2y: 2022, 5 values, each a cell of the table
+ok   390 drawing s2m: June 2026, 6 values, each a cell of the table
+ok   390 drawing s3: 2023, 7 values, each a cell of the table
+ok   390 companies: open
+ok   390 companies: section 6 word for word (6757 letters)
+ok   390 companies: 94 marks, all with a line; nothing to mend
+ok   390 companies: AccessLint finds nothing
+ok   390 capital: open
+ok   390 capital: section 7 word for word (3476 letters)
+ok   390 capital: 46 marks, all with a line; nothing to mend
+ok   390 capital: AccessLint finds nothing
+ok   390 policy: open
+ok   390 policy: section 8 word for word (1693 letters)
+ok   390 policy: section 9 word for word (2179 letters)
+ok   390 policy: 58 marks, all with a line; nothing to mend
+ok   390 policy: AccessLint finds nothing
+ok   390 open: open
+ok   390 open: section 10 word for word (1837 letters)
+ok   390 open: section 11 word for word (989 letters)
+ok   390 open: 21 marks, all with a line; nothing to mend
+ok   390 open: AccessLint finds nothing
+ok   390 sources: open
+ok   390 sources: section 12 word for word (24131 letters)
+ok   390 sources: 0 marks, all with a line; nothing to mend
+ok   390 sources: AccessLint finds nothing
+ok   390 the mark S64 opens its line: {"id":"S64","seen":true,"tab":"sources","hash":"#S64"}
+ok   390 Back returns to the place left (900): {"y":900,"tab":"capital"}
+all good

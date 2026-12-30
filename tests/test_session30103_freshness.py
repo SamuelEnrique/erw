@@ -495,7 +495,11 @@ class TheStep(unittest.TestCase):
             f.write(self.old)
         self.new, self.rc, self.valid, self.asked = body([("2026-06-01", 6), ("2026-07-01", 7), ("2026-08-01", 8)]), 0, 0, []
         self.conf = {"eia_steo": dict(run="eia_steo", connector="eia_steo", args="", minutes=5.0, host="h", tables=["t"], note="")}
-        for target, name, value in ((rd, "refused_here", lambda c: ""),):
+        # chain 1011 (session 49200, 30 December 2026): the drive is stood in for as well. The step starts no pull under DISK_FLOOR_GB free,
+        # and it read the real drive of the machine the test ran on: with lab-desktop's drive C under 6 GB (27 to 30 December) seven of
+        # these tests failed with no change of code, on main's own tree, and the data machine's push guard refused its nightly commit over
+        # them. The floor itself is held by test_a_full_drive_stops_the_pulls_and_says_what_is_left, which sets the drive it needs.
+        for target, name, value in ((rd, "refused_here", lambda c: ""), (rd, "free_gb", lambda path: rd.DISK_FLOOR_GB + 100.0)):
             p = mock.patch.object(target, name, value)
             p.start()
             self.addCleanup(p.stop)
