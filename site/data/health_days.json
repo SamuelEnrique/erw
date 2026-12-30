@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-12-28T18:17Z",
+ "written": "2026-12-30T18:24Z",
  "green_days": 0,
- "counted_to": "2026-12-27",
+ "counted_to": "2026-12-29",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -8184,6 +8184,248 @@
    "stale": [
     {
      "at": "2026-12-27T15:41",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    }
+   ]
+  },
+  "2026-12-29": {
+   "rows": 836,
+   "failed": 28,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 485,
+     "skipped": 3,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "daily prices": {
+     "ok": 19,
+     "skipped": 12,
+     "retried": 1,
+     "failed": 2,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 19,
+     "skipped": 7,
+     "retried": 0,
+     "failed": 0,
+     "runs": 26
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 3,
+     "retried": 0,
+     "failed": 0,
+     "runs": 99
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 161,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 26,
+     "runs": 189
+    },
+    "local:lab-desktop": {
+     "ok": 4,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 4
+    },
+    "local:portable-laptop": {
+     "ok": 1,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    },
+    "local:samueloldlaptop": {
+     "ok": 1,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-29T01:04",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_constraints_binding_hourly",
+     "reason": "constraints_binding_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-29T01:06",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_price_congestion_hourly",
+     "reason": "price_congestion_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-29T01:07",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_constraints_binding_monthly",
+     "reason": "constraints_binding_monthly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-29T01:09",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_price_congestion_monthly",
+     "reason": "price_congestion_monthly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-29T01:11",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_generation_outages_hourly",
+     "reason": "generation_outages_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-29T01:12",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_grid_all_alerts",
+     "reason": "grid_all_alerts FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-29T01:13",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_caiso_tie_flows_5min",
+     "reason": "caiso_tie_flows_5min FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-29T01:14",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_data_faults",
+     "reason": "pandas.errors.EmptyDataError: No columns to parse from file"
+    },
+    {
+     "at": "2026-12-29T01:15",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_known_data_faults",
+     "reason": "known_data_faults FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-29T01:18",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_eia930_forecast_error_hourly",
+     "reason": "eia930_forecast_error_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-29T01:20",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_eia930_forecast_error_daily",
+     "reason": "eia930_forecast_error_daily FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-29T01:22",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_zone_coverage",
+     "reason": "build_coverage.py exit 1"
+    },
+    {
+     "at": "2026-12-29T01:24",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_spp_mtlf_stores",
+     "reason": "spp_mtlf_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-29T01:26",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_datacenter_announced_stores",
+     "reason": "datacenter_announced FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-29T01:31",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_sec_universe_stores",
+     "reason": "equity_universe FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-29T01:33",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_sec_fundamentals_stores",
+     "reason": "equity_fundamentals_quarterly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-29T01:37",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_scanner",
+     "reason": "pandas.errors.EmptyDataError: No columns to parse from file"
+    },
+    {
+     "at": "2026-12-29T01:39",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_test_capture",
+     "reason": "site/scripts/test-capture.mjs exit 1"
+    },
+    {
+     "at": "2026-12-29T01:40",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_datacenter_export",
+     "reason": "datacenter_hourly_export FAILED: a table behind the default case is not public in coverage.csv (ercot_zone_prices_history, ercot_all_hub_prices_history, iso_rtm_hub_prices): nothing written"
+    },
+    {
+     "at": "2026-12-29T01:43",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_battery_stack_stores",
+     "reason": "battery_stack_monthly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-29T01:44",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_battery_stack_stores_stress",
+     "reason": "battery_stack_stress_daily FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-29T02:02",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_seller_hybrid",
+     "reason": "ValueError: No objects to concatenate"
+    },
+    {
+     "at": "2026-12-29T02:03",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_test_hybrid",
+     "reason": "dm_seller_hybrid did not finish; the group was put back as committed"
+    },
+    {
+     "at": "2026-12-29T02:03",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_test_replication",
+     "reason": "dm_datacenter_export did not finish; the group was put back as committed"
+    },
+    {
+     "at": "2026-12-29T02:25",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "push to main refused: 699 failing tests: test_audit_companies_3.HeldCountsAreLinks.test_the_counts_are_more_than_the_rows, test_audit_data_5.TheLicenseRuleNamesMoreThanPJM.test_the_registry_and_the_ho"
+    },
+    {
+     "at": "2026-12-29T15:38",
+     "workflow": "daily prices",
+     "step": "portwatch",
+     "reason": "portwatch_chokepoint_transits: portwatch portwatch_chokepoint_transits FAILED, no output file written: RuntimeError: PortWatch chokepoint6 offset 0: the shared quota was spent on 5 tries: PortWatch er"
+    },
+    {
+     "at": "2026-12-29T17:55",
+     "workflow": "daily prices",
+     "step": "redivis_upload",
+     "reason": "FAIL price_board_peak_offpeak: RuntimeError: refused: 5,739 rows would shrink the rolling-window table below the 5,751 rows last uploaded (2026-12-24T16:57:42Z); if that is intended, --allow-shrink pr"
+    },
+    {
+     "at": "2026-12-29T19:53",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_refresh_due",
+     "reason": "refresh: 0 tables newer, 0 with nothing newer at the publisher, 0 refused, 0 not answered; 46 connectors left for the next run, the drive having under 6 GB free"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-29T16:03",
      "workflow": "daily prices",
      "step": "ercot_as_prices",
      "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
