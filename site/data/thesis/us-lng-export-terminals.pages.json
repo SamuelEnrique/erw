@@ -1,14 +1,14 @@
 {
   "about": "Chain 1002 (session 44000): the words of the composed pages of /thesis/us-lng-export-terminals. Written from docs/state/c995/agent/lng_agent4.md and nothing else; a mark in square brackets is the report's own source number, and [a] is a figure the report worked out. tests/test_c1002_thesis_look.py holds every figure here to the report's text. A figure drawn in a chart is not here: the charts read the report's tables (lib/thesis/paper.ts), except the shares under owners, which the report gives in sentences.",
   "niche": {
-    "head": "The US is nearly doubling its LNG capacity, but most of the increase comes after 2027",
+    "head": "The US is nearly doubling its LNG capacity, but most of the increase is due after 2027",
     "deck": [
-      "The closing of the Strait of Hormuz took over 10 Bcf/d off the market at its largest [S83]. Qatar is already back to about two cargoes a day of its three [S161]. The plants being built come to 17.65 [T3], and EIA expects US exports to rise by only 1.5 in 2027 [S6]."
+      "The closing of the Strait of Hormuz took over 10 Bcf/d off the market at its largest [S83]. Qatar is already back to about two cargoes a day, against three before the war [S161]. The plants being built come to 17.65 Bcf/d [T3], and EIA expects US exports to rise by only 1.5 in 2027 [S6]."
     ],
     "hero": {
       "title": "US capacity to make LNG: running, starting up, and being built by the year it is due",
       "unit": "Bcf/d, billion cubic feet of gas a day, at each plant's peak. Everything drawn is on one scale.",
-      "source": "Source: EIA, US liquefaction capacity, 1 October 2026 [T3]; EIA on the Strait [S83]. The file still lists Corpus Christi Stage 3 as starting up; Cheniere completed it on 28 August [S50]. Golden Pass Train 2 has moved to 2027 [S173]. The Sabine Pass expansion was decided after the file and is not drawn [S10].",
+      "source": "Source: EIA, US liquefaction capacity, 1 October 2026 [T3]; EIA on the Strait [S83]. EIA's list still shows Corpus Christi Stage 3 as starting up; Cheniere completed it on 28 August [S50]. Golden Pass Train 2 has moved to 2027 [S173]. Delfin and Sempra each give a later date than EIA does for a plant shown here [S34, S18]. The Sabine Pass expansion was decided after the list and is not shown [S10].",
       "running": "Running",
       "runningNote": "",
       "starting": "Starting up",
@@ -17,28 +17,28 @@
       "lostNote": "over 10 at its largest, about 20% of the world's LNG",
       "top": "38.71 if all is built",
       "whole": "all that runs or is starting up",
-      "after": "opens after 2027",
+      "after": "is due after 2027",
       "rise": {
         "v": 1.5,
         "say": "EIA expects exports to rise by only 1.5 in 2027"
       },
-      "afterShort": "of it opens after 2027"
+      "afterShort": "of it is due after 2027"
     },
     "stories": [
       {
         "kicker": "The shock",
-        "head": "Qatar is back to about two cargoes a day, of three before the war",
+        "head": "Qatar is back to about two cargoes a day, against three before the war",
         "text": "The Strait closed to LNG ships on 28 February 2026, as the conflict between the United States and Iran began [S83], and in late November was still \"effectively shut\" [S154]. Qatar's cargoes leave on ships that switch off their tracking signals [S154, S161]. Two of its trains were damaged in March; QatarEnergy puts the repair at about three years [S163]."
       },
       {
         "kicker": "The price",
         "head": "Europe paid 2.5 times as much for gas in November as in February",
-        "text": "Europe's gas went from USD 11.19 to USD 28.42 per MMBtu [a, T6]. The seller at the dock did not see it. Cargoes left Sabine Pass at USD 6.02 to 6.81 from March to September [a, T4], because US contracts price a cargo on Henry Hub plus a fee [S89]. Europe's front-month price then fell about 21% in the month to mid-December [S161]."
+        "text": "Europe's gas went from USD 11.19 to USD 28.42 per MMBtu [a, T6]. Sabine Pass did not see it. Cargoes left Sabine Pass at USD 6.02 to 6.81 from March to September [a, T4], because US contracts price a cargo on Henry Hub plus a fee [S89]. Europe's front-month price then fell about 21% in the month to mid-December [S161]."
       },
       {
         "kicker": "The contracts",
         "head": "Three plants still being built have sold about four fifths of their output",
-        "text": "Three plants are due to start in 2027: first LNG is expected at Rio Grande in the second quarter, at CP2 around July and at Port Arthur near the end of the year [S6]. Buyers sign for twenty years, and none of the agreements since December 2025 publishes its fee [a]."
+        "text": "Two of the three, Rio Grande and Port Arthur, are due to start in 2027, in the second quarter and near the end of the year. So is CP2, around July, which gives no share sold [S6]. Commonwealth is due in 2030 [T3]. Most agreements run twenty years, and none signed since December 2025 publishes its fee per MMBtu [a]."
       }
     ],
     "sold": {
@@ -79,12 +79,12 @@
       },
       {
         "to": "trends",
-        "text": "Europe's gas price more than doubled while cargoes left Sabine Pass for under USD 7",
+        "text": "Europe's gas price more than doubled after February, while cargoes left Sabine Pass for under USD 7 per MMBtu from March",
         "name": "The trends"
       },
       {
         "to": "unit",
-        "text": "Before interest and running costs, Rio Grande's fees match its cost in the eleventh year",
+        "text": "Before interest and running costs, Rio Grande's fees add up to its cost in the eleventh year",
         "name": "What a plant earns"
       },
       {
@@ -139,13 +139,13 @@
       "rows": [
         [
           "On an exchange",
-          "four builders",
-          "of whole plants: Cheniere [S10], Venture Global [S20], NextDecade [S25] and Woodside [S88]."
+          "four companies",
+          "that build plants are listed: Cheniere [S10], Venture Global [S20], NextDecade [S25] and Woodside [S88]."
         ],
         [
           "In private hands",
           "USD 2.61 billion",
-          "of owners' money went in with a published sum: CPP Investments' 1.2 at Commonwealth and about 1.41 at Delfin's first vessel [a, S69, S64]."
+          "of owners' money has a published figure: CPP Investments' 1.2 at Commonwealth and about 1.41 at Delfin's first vessel [a, S69, S64]."
         ],
         [
           "Sold",
@@ -160,12 +160,12 @@
         [
           "The fee on what is sold",
           "2.43",
-          "USD per MMBtu is the fee at Rio Grande [a, S25]; Venture Global got 6.46 on the 99% of its 2026 cargoes it had sold [S19]."
+          "USD per MMBtu is the fee at Rio Grande [a, S25]; Venture Global averaged 6.46 on the 99% of its 2026 cargoes it had sold [S19]."
         ],
         [
           "The fee on what is not",
-          "21.00 to 22.00",
-          "is what Venture Global expected on the last 1% [S19]."
+          "2.50 to 3.00",
+          "USD per MMBtu is what Cheniere assumes for capacity it has yet to sell [S13]; Venture Global expected 21.00 to 22.00 on the last 1% of its 2026 cargoes [S19]."
         ]
       ]
     },
@@ -176,15 +176,15 @@
       "unit": "USD per MMBtu. Everything here is on one scale.",
       "dock": "at Sabine Pass's dock",
       "gap": "the voyage, and whoever held the cargo",
-      "under": "What a plant got for one MMBtu. These are other plants and months, so none is a part of the bar above.",
+      "under": "What a plant got for one MMBtu. The first is what was left after every cost; the other two are fees before any. These are other months, and two are other plants, so none is a part of the bar above.",
       "rows": [
         {
-          "name": "What Sabine Pass kept of its revenue, January to September 2026",
+          "name": "What Sabine Pass kept after every cost, January to September 2026",
           "v": 1.69,
           "say": "1.69"
         },
         {
-          "name": "The fee Rio Grande's twenty-year contracts pay",
+          "name": "The fee Rio Grande's contracts pay",
           "v": 2.43,
           "say": "2.43"
         },
@@ -200,7 +200,7 @@
   },
   "trends": {
     "kicker": "The trends",
-    "head": "Europe's gas price more than doubled while cargoes left Sabine Pass for under USD 7",
+    "head": "Europe's gas price more than doubled after February, while cargoes left Sabine Pass for under USD 7 per MMBtu from March",
     "deck": "In September gas cost USD 25.49 per MMBtu in Europe, and a cargo left Sabine Pass at 6.71 [T4, T6]. The voyage comes out of the 18.78 between them.",
     "capacity": {
       "kicker": "Trend 1: volume",
@@ -217,8 +217,8 @@
       "kicker": "Trend 2: price",
       "head": "Europe's price more than doubled after February, while cargoes left Sabine Pass at between USD 6 and 7",
       "text": [
-        "From March to September cargoes left Sabine Pass at a declared USD 6.02 to 6.81 per MMBtu, while Europe moved between 15.09 and 25.49 and then reached 28.42 in November [T4, T6]. February's high at the dock is January's cold: the gas contract those cargoes were priced on had settled on 28 January, the month of Winter Storm Fern [S170].",
-        "Whoever held the cargo kept what the voyage left of the difference: the buyer who took it at the dock, or a seller with something left unsold. A plant with every cargo sold saw none of it."
+        "From March to September cargoes left Sabine Pass at a declared USD 6.02 to 6.81 per MMBtu, while Europe moved between 15.09 and 25.49 then stood at 28.63 in October and 28.42 in November [T4, T6]. February's high at the dock is January's cold: the gas contract those cargoes were priced on had settled on 28 January, the month of Winter Storm Fern [S170].",
+        "The difference went to the voyage and to whoever held the cargo: the buyer who took it at the dock, or a seller with something left unsold. The report prices neither. A plant with every cargo sold saw none of it."
       ],
       "title": "What a cargo fetched at Sabine Pass's dock in 2026, and what gas cost in Europe, Asia and at Henry Hub",
       "unit": "USD per MMBtu, monthly averages. EIA's declared prices end in September.",
@@ -256,13 +256,13 @@
     },
     "terminals": {
       "kicker": "Trend 3: who ships",
-      "head": "Plaquemines and Corpus Christi made 84% of the year's rise",
+      "head": "Plaquemines and Corpus Christi accounted for 84% of the rise to September",
       "text": [
         "Plaquemines shipped 460.4 Bcf more in January to September 2026 than in the same months of 2025, and Corpus Christi 232.2 more [a, T4]. Freeport shipped less."
       ],
       "title": "Where the rise of January to September 2026 came from, by terminal",
       "unit": "Bcf, January to September 2026 less the same months of 2025.",
-      "source": "Source: EIA exports by terminal [T4]; the changes are our sums [a]. The country's rise was 822.3; the terminals' own columns add up to 809.3 after Freeport's fall.",
+      "source": "Source: EIA exports by terminal [T4]; the changes are our sums [a]. The country's rise was 822.3; the terminals' own figures add up to 809.3 after Freeport's fall.",
       "years": {
         "title": "What each terminal shipped, by year and in January to September",
         "unit": "Bcf. The pair at the right is January to September of 2025 and of 2026, with the last one's figure over it; the figure under the name is the change between them. Three others: Cove Point, Elba Island and Golden Pass."
@@ -339,15 +339,15 @@
   },
   "unit": {
     "kicker": "What a plant earns and costs",
-    "head": "Before interest and running costs, Rio Grande's fees match its cost in the eleventh year",
-    "deck": "Rio Grande's contracts pay about USD 126 a year for each tonne sold, whether gas is dear or cheap [a, S25]. The one return an owner states is Cheniere's, about 10% unlevered on its Sabine Pass expansion [S13].",
+    "head": "Before interest and running costs, Rio Grande's fees add up to its cost in the eleventh year",
+    "deck": "Rio Grande's fixed-fee contracts pay about USD 126 a year for each tonne they cover, whether gas is dear or cheap [a, S25]. The one return an owner states is Cheniere's, about 10% unlevered on its Sabine Pass expansion [S13].",
     "fees": {
       "title": "What a plant is paid to turn one MMBtu of gas into LNG",
       "unit": "USD per MMBtu, the liquefaction fee. Venture Global's two bars are as wide as their shares of the year.",
       "source": "Sources: NextDecade [S25]; Cheniere [S13]; Venture Global, 10 November 2026 [S19]. NextDecade's fee is our sum, from USD 3.0 billion a year on 23.75 Mt/y [a].",
       "rows": [
         {
-          "name": "Rio Grande's 20-year contracts",
+          "name": "Rio Grande's contracts",
           "lo": 2.43,
           "hi": 2.43,
           "says": "2.43 [a, S25]"
@@ -376,7 +376,7 @@
     "income": {
       "kicker": "One terminal's accounts",
       "head": "For each MMBtu it shipped, Sabine Pass took in USD 7.47 and kept 1.69",
-      "text": "Cheniere Energy Partners owns the terminal. Its income statement for January to September 2026 is set here over the gas EIA counts as shipped in those months. The division is rough: USD 152 million of the revenue is not LNG [a, S115, T4].",
+      "text": "Cheniere Energy Partners owns the terminal. Its income statement for January to September 2026 is divided here by the gas EIA counts as shipped in those months. The division is rough: USD 152 million of the revenue is not LNG [a, S115, T4].",
       "title": "Where Sabine Pass's revenue went",
       "unit": "USD per MMBtu shipped, January to September 2026",
       "source": "Source: Cheniere Energy Partners, third quarter of 2026 [S115], over EIA's count [T4]."
@@ -393,24 +393,24 @@
       "kicker": "Fee against cost",
       "head": "At Rio Grande a year of fees comes to 9.6% of the cost",
       "text": [
-        "The five trains cost USD 31.4 billion. Contracts for 23.75 of their 30 Mt/y bring a fixed USD 3.0 billion a year [a, S25], before operating costs, interest, tax and inflation. In all 25.3 Mt/y is sold [S25]."
+        "The five trains cost USD 31.4 billion. Contracts for 23.75 of their 30 Mt/y are to bring about USD 3.0 billion a year in fixed fees [a, S25], before operating costs, interest, tax and inflation. In all 25.3 Mt/y is sold [S25]."
       ]
     },
     "sales": {
       "kicker": "The buyers",
       "head": "QatarEnergy, whose own plant was hit, signed for more American LNG than any other buyer",
-      "text": "It signed for 4 Mt/y from Cheniere on 22 October and up to 3 from Woodside on 29 October: 7 of the 25.25 Mt/y in 20 agreements [a, S26, S24]. None publishes its fee. The list may lack an agreement.",
+      "text": "It signed for 4 Mt/y from Cheniere on 22 October and up to 3 from Woodside on 29 October: 7 of the 25.25 Mt/y in 20 agreements [a, S26, S24]. None publishes its fee per MMBtu. The list may be missing one.",
       "title": "Agreements of ten years or more signed since December 2025, by buyer",
       "unit": "Million tonnes a year. A segment is a contract, an outline an amount the contract calls \"up to\".",
       "source": "Source: the sellers' and buyers' own pages and filings."
     },
     "years": {
       "title": "Twenty years of contract fees at Rio Grande against what its five trains cost",
-      "unit": "USD billion. Each block is a year of fees, before running costs, interest and tax.",
+      "unit": "USD billion. Each block is a year of fees with all five trains paying, before running costs, interest and tax; the fifth train is due in 2031 [T3]. Twenty years is the term of most agreements signed since December 2025; the report gives no term for Rio Grande's.",
       "source": "Source: NextDecade, third quarter of 2026 [S25]; our sums [a].",
       "cost": "What the five trains cost",
       "fees": "What the contracts pay",
-      "cross": "In the eleventh year the fees equal the cost †. The outlined years come later",
+      "cross": "In the eleventh year the fees add up to the cost †. The outlined years come later",
       "v": {
         "cost": 31.4,
         "fee": 3,
@@ -421,7 +421,7 @@
       "head": "Venture Global expected its last unsold cargoes to earn more than three times the rest",
       "text": [
         "It got USD 6.46 per MMBtu on the 99% of its 2026 cargoes it had sold, and expected 21.00 to 22.00 on the last 1% [S19].",
-        "Rio Grande's twenty-year contracts pay 2.43 [a, S25]."
+        "Rio Grande's contracts pay about 2.43 [a, S25]."
       ]
     }
   },
@@ -431,7 +431,7 @@
     "deck": "The three are Commonwealth, Delfin's first vessel and the Sabine Pass expansion. With CP2 Phase 2, loans of USD 25.15 billion closed for the year's four decisions [a, S80, S69, S64, S14].",
     "split": {
       "title": "Who paid for the three decided projects whose cost is known",
-      "unit": "USD billion, about 24.5 in all; the owners' share is 7.95 [a].",
+      "unit": "USD billion, about 24.5 in all; the owners' share is 7.95 [a]. Sabine Pass's cost is twice its loan, which Cheniere says funds about half [S13]. USD 800 million of Delfin's equity is itself borrowed [S153].",
       "source": "Source: the owners' and lenders' announcements [S69, S64, S13, S14, S133]; our sums [a].",
       "parts": [
         {
@@ -459,7 +459,7 @@
       "head": "Most notes and term loans cost 5.25% to 7.05%; NextDecade paid 13% on one",
       "text": "Bank margins are published for one of the four decision loans, Sabine Pass's: 1.375% over SOFR for five years and 1.625% after [S14]. NextDecade paid 13.00% on a term loan above its construction loans [S20, S25].",
       "listHead": "Eight of the ten issues of notes and term loans replaced older debt or preferred units",
-      "listText": "The ten raised USD 15.125 billion [a], beside USD 25.15 billion lent to build the four decided projects [a]. Another USD 5.0 billion is in lines a company draws when it needs them [a].",
+      "listText": "The ten raised USD 15.125 billion [a], beside USD 25.15 billion lent to build the four decided projects [a]. Another USD 5.0 billion is in lines a company draws when it needs them, 2.0 of it in two lines renewed at the same total [a].",
       "title": "The financings since December 2025, by what each was for",
       "unit": "USD billion.",
       "legend": [
@@ -759,9 +759,9 @@
               "35.76%"
             ],
             [
-              "Its co-investors",
+              "A vehicle it controls for co-investors",
               15.38,
-              "fund",
+              "named",
               "15.38%"
             ],
             [
@@ -949,7 +949,7 @@
     "rates": {
       "title": "The fixed rate each borrower agreed to pay",
       "unit": "Percent a year. A dot is one note or loan, a line the range of several.",
-      "source": "Source: the filings marked in the table below, and Venture Global's and NextDecade's reports. Loans priced on SOFR are not drawn.",
+      "source": "Source: the filings marked in the table below, and Venture Global's and NextDecade's reports. NextDecade's term loan at 13.00% is not among the issues below [S20, S25]. Loans priced on SOFR are not shown.",
       "above": {
         "name": "NextDecade, above its construction loans",
         "v": 13
@@ -959,7 +959,7 @@
   "companies": {
     "kicker": "The companies",
     "head": "Two companies ship 70% of US LNG",
-    "deck": "Sixteen companies and plants are on this page. Seven run or are starting up, five are being built, and four are planned, stopped or undecided.",
+    "deck": "Seven companies and plants run or are starting up, five are being built, and four are planned, stopped or undecided.",
     "scale": {
       "title": "What each company or plant runs, builds and plans",
       "unit": "Million tonnes of LNG a year.",
@@ -977,8 +977,8 @@
           "Only planned"
         ]
       ],
-      "source": "Sources: the marks in each row. Venture Global's running plants are at nameplate, CP2 at peak. Golden Pass is converted from 0.80 Bcf/d a train, at EIA's 40 Mt/y for 5.2 Bcf/d [a, T3, S84]. We found no size for Cove Point or Lake Charles.",
-      "head": "Five newcomers are building, and have shipped nothing yet",
+      "source": "Sources: the marks in each row. Venture Global's plants are at nameplate. Golden Pass is converted from 0.80 Bcf/d a train, at EIA's 40 Mt/y for 5.2 Bcf/d [a, T3, S84]. We found no size for Cove Point or Lake Charles.",
+      "head": "Five plants are being built by owners that have shipped nothing from them yet",
       "owners": "Who owns each plant is drawn under The capital."
     },
     "groups": [
@@ -995,7 +995,7 @@
             "fields": [
               [
                 "Raised since December 2025",
-                "USD 3.5 billion and 575.0 million of notes at Rio Grande; a USD 1.0 billion loan at a holding company, at 7.05% [S25, S59, S61]"
+                "USD 3.5 billion, 575.0 million and 350 million of notes at Rio Grande; a USD 1.0 billion loan at a holding company, at 7.05% [S25, S59, S61]"
               ],
               [
                 "Owes",
@@ -1003,7 +1003,7 @@
               ],
               [
                 "Next",
-                "A framework with TotalEnergies for 18 Mt/y more at Brownsville, signed 17 December; TotalEnergies buys more shares, for about USD 121 million [S1, S2]"
+                "A framework with TotalEnergies for 18 Mt/y more at Brownsville, signed 17 December 2026; TotalEnergies has agreed to buy more shares, for about USD 121 million [S1, S2]"
               ]
             ]
           },
@@ -1102,10 +1102,10 @@
           {
             "name": "Venture Global",
             "kind": "Public, NYSE: VG",
-            "line": "Sells new plants' cargoes on the market before their contracts begin. Customers sued; BP seeks USD 3.7 billion to more than 6.0 billion, heard in May 2027 [S20, S30].",
+            "line": "Sells new plants' cargoes on the market before their contracts begin. Tribunals found for BP and for Galp; BP seeks USD 3.7 billion to more than 6.0 billion, heard in May 2027 [S20, S30].",
             "runs": 30,
-            "builds": 29,
-            "says": "30 running at nameplate [a, S19]; CP2, 29 at peak, being built [S100]; 42.7 planned [a, S20]",
+            "builds": 20,
+            "says": "30 running at nameplate [a, S19]; CP2 being built, 20 at nameplate and 29 at its peak [S100]; 42.7 planned [a, S20]",
             "fields": [
               [
                 "Raised since December 2025",
@@ -1140,7 +1140,7 @@
           {
             "name": "Golden Pass LNG",
             "kind": "Private",
-            "line": "The ninth US export terminal: first cargo on 22 April 2026. Its second train is late, with completion now expected by the end of March 2027 [S75, S77, S173].",
+            "line": "The ninth US export terminal: first cargo on 22 April 2026. Its second train is late, with mechanical completion now expected by the end of March 2027 [S75, S77, S173].",
             "says": "one train shipping, two being built, about 6 each [a, T3]",
             "fields": [],
             "runs": 6.15,
@@ -1176,7 +1176,7 @@
             "says": "4 planned [S3]",
             "fields": [
               [
-                "Raised since December 2025",
+                "Arranged since December 2025, not closed",
                 "USD 500 million led by funds HPS manages, subject to closing; a USD 5.7 billion loan waits on the decision [S3]"
               ]
             ]
@@ -1201,7 +1201,7 @@
           },
           {
             "name": "Lake Charles",
-            "kind": "Public, NYSE: ET, as Energy Transfer",
+            "kind": "Owned by Energy Transfer (NYSE: ET)",
             "line": "Suspended by its owner in December 2025 [S121, S105].",
             "says": "suspended",
             "fields": []
@@ -1284,14 +1284,14 @@
         ],
         "against": [
           "Golden Pass's second train slipped from 2026 to 2027 [T3, S173].",
-          "Delfin and Sempra each give a later date than EIA's file does [S34, S18]."
+          "Delfin and Sempra each give a later date than EIA's list does [S34, S18]."
         ],
         "due": "in the second quarter of 2027, when Rio Grande should make its first LNG [S6]",
         "draw": {
           "title": "2027, Bcf/d of capacity and of exports",
           "rows": [
             {
-              "name": "Peak capacity due in 2027",
+              "name": "Peak capacity due in 2027, with Golden Pass's late train",
               "v": 7.82,
               "say": "7.82 †",
               "color": "ink"
@@ -1313,7 +1313,7 @@
           "Venture Global expected USD 21.00 to 22.00 of fee on its last cargoes of 2026, against 6.46 on the rest [S19]."
         ],
         "against": [
-          "12.50 of the 17.65 Bcf/d being built is due by the end of 2029, the year Qatar's trains return [a, T3].",
+          "12.50 of the 17.65 Bcf/d being built is due by the end of 2029, the year Qatar's trains are due back [a, T3].",
           "Projects outside the United States could add another 19 Bcf/d [S162].",
           "Tribunals found that selling early broke Calcasieu Pass's duties to BP and to Galp [S20, S30]."
         ],
@@ -1347,7 +1347,7 @@
         "claim": "Contracts on four fifths of a plant can carry all of it",
         "for": [
           "Rio Grande's fixed fees come to 9.6% of its cost a year, from 79% of its capacity [a, S25].",
-          "Cheniere states about 10% unlevered on its own expansion [S13]."
+          "Cheniere states a return of about 10%, before debt, on its own expansion [S13]."
         ],
         "against": [
           "The 9.6% is before operating costs, interest and tax [a].",
@@ -1382,7 +1382,7 @@
       {
         "claim": "Lenders keep paying two thirds of a project",
         "for": [
-          "Loans were 68% of the three decisions with a known cost [a].",
+          "Loans were 68% of the cost of the three decisions where a cost is known [a].",
           "CP2's second phase \"required no outside equity investment\" [S80]."
         ],
         "against": [
@@ -1456,7 +1456,7 @@
   "unknown": {
     "kicker": "What is not known",
     "head": "Ten dates to watch in 2027, and none for the price of unsold LNG before 2029",
-    "deck": "Each question is drawn on the date a company, a court or EIA gives for its answer. The price of an unsold cargo waits for Qatar's two damaged trains, which are due back in mid to late 2029 [S160, S161].",
+    "deck": "Each question is drawn on the date a company, a tribunal or EIA gives for its answer. The price of an unsold cargo will not be known until Qatar's two damaged trains return; they are due back in mid to late 2029 [S160, S161].",
     "calendar": {
       "title": "When the open questions are due an answer",
       "unit": "The bar covers the months given. Early 2027 is drawn as four months, the middle as four, the end as two; 2028 to 2031 stand on a shorter scale. Red is the date in the headline.",
@@ -1571,18 +1571,18 @@
       "else": {
         "name": "Published elsewhere, by those who track it",
         "of": [
-          "Freight rates, so what a seller nets after the voyage",
+          "Freight rates, and so what a seller nets after the voyage",
           "Forward prices of gas in Europe and Asia",
           "The Strait's daily transits, which Kpler and LSEG track",
           "Where each terminal's cargoes went",
-          "The share of Commonwealth's output sold at its decision"
+          "The share of Commonwealth's output sold at its decision in May 2026; we have 1 April's"
         ]
       }
     },
     "open": [
       [
         "What unsold LNG earns when Qatar's trains and the new plants arrive together",
-        "In November 2026 the last unsold cargoes were expected to bring a fee of USD 21.00 to 22.00 per MMBtu. Long contracts pay 2.43, and Cheniere assumes 2.50 to 3.00 for what it has yet to sell [S19, S25, S13]. Rio Grande's unsold 4.7 Mt/y and everything Venture Global's new plants make before their contracts begin will be sold at the price of that day [a, S25, S20]."
+        "In November 2026 Venture Global expected its last unsold cargoes of the year to bring a fee of USD 21.00 to 22.00 per MMBtu. Rio Grande's contracts pay about 2.43, and Cheniere assumes 2.50 to 3.00 for what it has yet to sell [S19, S25, S13]. Rio Grande's unsold 4.7 Mt/y and everything Venture Global's new plants make before their contracts begin will be sold at the price of that day [a, S25, S20]."
       ],
       null,
       null,
@@ -1592,7 +1592,7 @@
       ],
       [
         "Which undecided projects go ahead",
-        "Developers of a further 13 Bcf/d aim to decide in 2026 to 2028, by ClearView's count [S162]. Texas LNG gives the first quarter of 2027, the CP2 and Plaquemines expansions early and mid-2027, Rio Grande's sixth train the second half [S3, S19, S1]. Alaska LNG has a South Korean investment announced, on terms still unsettled on 13 October [S38, S39]."
+        "Developers of a further 13 Bcf/d aim to decide in 2026 to 2028, by ClearView's count [S162]. Texas LNG gives the first quarter of 2027, the CP2 and Plaquemines expansions early and mid-2027, Rio Grande's sixth train the second half [S3, S19, S1]. A South Korean investment in Alaska LNG was announced; its terms were unsettled on 13 October 2026 [S38, S39]."
       ],
       null
     ]
@@ -1600,7 +1600,7 @@
   "sources": {
     "kicker": "Sources",
     "head": "Every figure, and the page it came from",
-    "deck": "A raised mark beside a figure opens its line here. Back returns you to the sentence you left. S is a document, T a table of data."
+    "deck": "A raised mark beside a figure opens its line here. Back returns you to the sentence you left. A number is a document, T a table of data."
   },
   "full": {
     "kicker": "The full report",
