@@ -4,6 +4,7 @@
 import { useRef, useState } from "react";
 import { Choose, Note, Say, Slide, useRun } from "../_lib/stage";
 import { YEARS, slide, type Area } from "../_lib/use";
+import { caisoJoinDay } from "@/lib/caisoJoin";
 import { hour } from "../_lib/infra";
 
 const gw = (v: number) => (Math.abs(v) >= 9950 ? (v / 1000).toFixed(0) : (v / 1000).toFixed(1));
@@ -19,7 +20,7 @@ export function Hours({ areas }: { areas: Area[] }) {
       </div>
       <div aria-hidden="true" className="relative mt-1 text-xs" style={{ height: 18 }}>{[0, 6, 12, 18].map((h) => <span key={h} className="absolute" style={{ left: `${(100 * h) / 24}%` }}>{hour(h)}</span>)}</div>
       <div className="flex flex-wrap items-center gap-x-10 gap-y-2"><Choose label="Where" value={code} onPick={(v) => { setCode(v); run.restart(); }} of={areas.map((v) => [v[0], v[1]] as const)} /><div className="min-w-0 flex-1" style={{ flexBasis: 380 }}><Slide run={run} now={String(y)}><strong>{y}</strong> against 2019</Slide></div></div>
-      <Note>The year&apos;s average demand at each clock hour, less the same hour&apos;s average in 2019. The grid&apos;s own clock; the Lower 48 on Eastern time. What was metered: power from panels on a roof never reaches the meter, so it shows as demand that is not there. Full years only. California&apos;s borders changed on 16 December 2025, which touches the last two weeks of its last year. Source: EIA, Form 930; table eia930_demand_growth.</Note>
+      <Note>The year&apos;s average demand at each clock hour, less the same hour&apos;s average in 2019. The grid&apos;s own clock; the Lower 48 on Eastern time. What was metered: power from panels on a roof never reaches the meter, so it shows as demand that is not there. Full years only. California&apos;s borders changed on {caisoJoinDay()}, which touches the last two weeks of its last year. Source: EIA, Form 930; table eia930_demand_growth.</Note>
     </div>
   );
 }

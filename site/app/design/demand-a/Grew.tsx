@@ -4,6 +4,7 @@
 import { useRef } from "react";
 import { Note, Say, Slide, useRun } from "../_lib/stage";
 import { YEARS, slide, type Area } from "../_lib/use";
+import { caisoJoinDay } from "@/lib/caisoJoin";
 
 const pct = (v: number) => `${v > 0 ? "+" : ""}${v.toFixed(1)}`;
 export function Grew({ areas }: { areas: Area[] }) {
@@ -19,7 +20,7 @@ export function Grew({ areas }: { areas: Area[] }) {
       <div className="min-h-[122px] sm:min-h-[90px]"><Say wide={56}>{y === 2019 ? <>What seven grids used in 2019, set to zero.</> : <>In {y}, Texas used <span className="whitespace-nowrap tabular-nums text-accent">{Math.abs(g(rows[0], s.near)).toFixed(1)} percent {g(rows[0], s.near) >= 0 ? "more" : "less"}</span> power than in 2019. {["None", "One", "Two", "Three", "Four", "Five", "Six", "All"][up]} of the seven had grown.</>}</Say></div>
       <div className="mt-3 border-t border-ink">{rows.map((a) => row(a, false))}{row(us, true)}</div>
       <Slide run={run} now={String(y)}><strong>{y}</strong></Slide>
-      <Note>Average demand over all hours of the year against 2019, in percent, and in MW at the right. What was metered: a hot summer counts, and power from panels on a roof does not, so a grid with many of them looks smaller than what its people use. Full years only; 2026 is not over. California&apos;s borders changed on 16 December 2025, which touches the last two weeks of its last year. Source: EIA, Form 930; table eia930_demand_growth.</Note>
+      <Note>Average demand over all hours of the year against 2019, in percent, and in MW at the right. What was metered: a hot summer counts, and power from panels on a roof does not, so a grid with many of them looks smaller than what its people use. Full years only; 2026 is not over. California&apos;s borders changed on {caisoJoinDay()}, which touches the last two weeks of its last year. Source: EIA, Form 930; table eia930_demand_growth.</Note>
     </div>
   );
 }
