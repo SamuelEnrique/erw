@@ -474,9 +474,11 @@ def inputs(log=print):
 
 
 def price_days(log=print):
-    """The days the price pull needs: every notice day since 2018-07 (any type or region) and the held-out hot days."""
+    """The days the price pull needs: every notice day since 2018-07 (any type or region) and the held-out hot days. The
+    notice days run to today (session 30103): END is the study's window, and a later notice has its prices all the same."""
     x = inputs(log)
-    return sorted(set(notice_days(x["emr"])) | set(x["hold"]))
+    today = pd.Timestamp.now(tz=TZ).strftime("%Y-%m-%d")
+    return sorted(set(notice_days(x["emr"], last=max(END, today))) | set(x["hold"]))
 
 
 def read_prices():

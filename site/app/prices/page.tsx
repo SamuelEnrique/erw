@@ -14,6 +14,7 @@ import { Tabs } from "@/components/tool/Tabs";
 import { TableDownloads } from "@/components/tool/TableDownloads";
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { PRICES_DECISIONS } from "@/lib/decisions";
+import { Fold } from "@/components/look";
 import { TableLicenses } from "@/components/tool/TableLicenses";
 import { ToolPage } from "@/components/tool/ToolPage";
 import { one, tabOf } from "@/lib/tabs";
@@ -45,6 +46,12 @@ function daNow(rows: SeriesRow[], now: number): SeriesRow | null {
   return null;
 }
 
+/** Session 30037 (row C990-12): from midnight in the grid's market day until the daily run loads the next day, no row holds the
+ *  hour and every cell read "no data". The newest hour held is drawn then, its own hour beside it, marked as not this hour. */
+function daNewest(rows: SeriesRow[]): SeriesRow | null {
+  return rows.reduce<SeriesRow | null>((a, r) => (!a || r.ts_utc > a.ts_utc ? r : a), null);
+}
+
 // Session 502: each tab's ERW tables, one list for its downloads line (session 328) and its license line under the title
 const NOW_TABLES = MARKETS.flatMap((m) => [m.rt?.table, m.da.table]).filter((t): t is string => Boolean(t));
 const ERCOT_TABLES = ["ercot_peak_premium_annual", "ercot_peak_premium_monthly"];
@@ -60,7 +67,7 @@ export default async function Prices({ searchParams }: { searchParams: Promise<R
       <ToolPage>
         <div data-prices={tab}>
           <Tabs page="/prices" active={tab} />
-          {tab === "ercot" ? <PeakPremiumView under={<TableLicenses tables={ERCOT_TABLES} />} /> : <NowView />}
+          {tab === "ercot" ? <PeakPremiumView under={<Fold label="Tables and licenses" value={`${new Set(ERCOT_TABLES).size} tables`}><TableLicenses tables={ERCOT_TABLES} /></Fold>} /> : <NowView />}
           {/* session 328: each tab's public tables, as CSV with a Python and a Stata reader (latest_prices is the live set's
               own table, refreshed every 15 minutes, and is not an ERW table: its intervals reach the real-time tables) */}
           {/* session 7018: the first tab's decisions (the ERCOT tab carries the peak premium explorer's own) */}
@@ -83,7 +90,8 @@ async function NowView() {
   return (
     <>
       <h1 className="mb-1 text-3xl">Power prices</h1>
-      <TableLicenses tables={NOW_TABLES} />
+      {/* session 30037 (row C990-8): the tables and their licenses stood above the first price; one line now, opened by a click */}
+      <div className="mb-3"><Fold label="Tables and licenses" value={`${new Set(NOW_TABLES).size} tables`}><TableLicenses tables={NOW_TABLES} /></Fold></div>
       <p className="mb-2 max-w-3xl">
         The newest real-time and day-ahead power prices at every public hub and zone of six <Term t="ISO" first />s, refreshed every 15 minutes, from each ISO&apos;s
         market data.{" "}
@@ -141,14 +149,15 @@ async function NowView() {
                       <th className="py-1 pr-3 font-normal">Hub or zone</th>
                       <th className="py-1 pr-3 text-right font-normal">Real time, USD/MWh</th>
                       <th className="py-1 pr-3 font-normal">Interval start (UTC)</th>
-                      <th className="py-1 pr-3 text-right font-normal">Day-ahead this hour, USD/MWh</th>
+                      <th className="py-1 pr-3 text-right font-normal">Day-ahead, this hour or the newest held, USD/MWh</th>
                       <th className="py-1 pr-3 font-normal">Hour start (UTC)</th>
                     </tr>
                   </thead>
                   <tbody>
                     {entities.map((e) => {
                       const rt = ents.find((r) => r.entity === e);
-                      const d = daNow(daRows.filter((r) => r.entity === e), now);
+                      const mine = daRows.filter((r) => r.entity === e);
+                      const thisHour = daNow(mine, now), d = thisHour ?? daNewest(mine);
                       return (
                         <tr key={e} className="border-b border-rule/60">
                           <td className="py-1 pr-3">
@@ -175,10 +184,10 @@ async function NowView() {
                                 {price(d.value)}
                               </Num>
                             ) : (
-                              <span className="text-xs text-muted" data-da-missing={e}>{daWhy(daRows.filter((r) => r.entity === e), m.da.table, since)}</span>
+                              <span className="text-xs text-muted" data-da-missing={e}>{daWhy(mine, m.da.table, since)}</span>
                             )}
                           </td>
-                          <td className="py-1 pr-3 text-xs text-muted">{d ? utc(d.ts_utc).replace(" UTC", "") : ""}</td>
+                          <td className="py-1 pr-3 text-xs text-muted">{d ? utc(d.ts_utc).replace(" UTC", "") : ""}{d && !thisHour ? <span data-da-older={e} title={daWhy(mine, m.da.table, since)}> (newest held)</span> : null}</td>
                         </tr>
                       );
                     })}

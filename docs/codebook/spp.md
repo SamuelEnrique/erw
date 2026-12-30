@@ -108,7 +108,7 @@ Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: sour
 | `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: The balancing authority area: spp:SPP, or spp:SWPW (SPP's western area, in the files since SPP's western expansion); older files with no area column are SPP's | none | text | spp:SPP, spp:SWPW | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
 | `ts_utc` | The time of the observation, in UTC | none | utc time | 2014-03-01T00:00:00Z to 2026-11-15T00:00:00Z; 4642 distinct | 0 |
-| `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 225848.743; more than 5000 distinct | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 192243.262; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | MWh | 0 |
 | `freq` | How long the interval of the row is | none | text | P1D | 0 |
 | `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 38800 |
@@ -123,13 +123,13 @@ Variables (8):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `curtailed_solar_economic_mwh` | Solar energy SPP reports 'curtailed for energy' (economic dispatch) in the day, MWh | MWh | 4850 | 2014-03-01T00:00:00Z | 2026-11-15T00:00:00Z |
+| `curtailed_solar_economic_mwh` | Solar energy SPP reports 'curtailed for energy' (economic dispatch) in the day, a part of redispatch, MWh | MWh | 4850 | 2014-03-01T00:00:00Z | 2026-11-15T00:00:00Z |
 | `curtailed_solar_manual_mwh` | Solar energy curtailed by manual operator instruction in the day, MWh | MWh | 4850 | 2014-03-01T00:00:00Z | 2026-11-15T00:00:00Z |
-| `curtailed_solar_mwh` | Solar energy curtailed in the day, the sum of redispatch, manual and economic, MWh | MWh | 4850 | 2014-03-01T00:00:00Z | 2026-11-15T00:00:00Z |
+| `curtailed_solar_mwh` | Solar energy curtailed in the day, redispatch plus manual, MWh | MWh | 4850 | 2014-03-01T00:00:00Z | 2026-11-15T00:00:00Z |
 | `curtailed_solar_redispatch_mwh` | Solar energy curtailed by redispatch (congestion) in the day, MWh (5-minute MW x 5/60, summed) | MWh | 4850 | 2014-03-01T00:00:00Z | 2026-11-15T00:00:00Z |
-| `curtailed_wind_economic_mwh` | Wind energy SPP reports 'curtailed for energy' (economic dispatch) in the day, MWh | MWh | 4850 | 2014-03-01T00:00:00Z | 2026-11-15T00:00:00Z |
+| `curtailed_wind_economic_mwh` | Wind energy SPP reports 'curtailed for energy' (economic dispatch) in the day, a part of redispatch, MWh | MWh | 4850 | 2014-03-01T00:00:00Z | 2026-11-15T00:00:00Z |
 | `curtailed_wind_manual_mwh` | Wind energy curtailed by manual operator instruction in the day, MWh | MWh | 4850 | 2014-03-01T00:00:00Z | 2026-11-15T00:00:00Z |
-| `curtailed_wind_mwh` | Wind energy curtailed in the day, the sum of redispatch, manual and economic, MWh | MWh | 4850 | 2014-03-01T00:00:00Z | 2026-11-15T00:00:00Z |
+| `curtailed_wind_mwh` | Wind energy curtailed in the day, redispatch plus manual, MWh | MWh | 4850 | 2014-03-01T00:00:00Z | 2026-11-15T00:00:00Z |
 | `curtailed_wind_redispatch_mwh` | Wind energy curtailed by redispatch (congestion) in the day, MWh (5-minute MW x 5/60, summed) | MWh | 4850 | 2014-03-01T00:00:00Z | 2026-11-15T00:00:00Z |
 
 ### `spp_dam_cleared_energy`

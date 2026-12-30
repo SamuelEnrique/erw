@@ -47,6 +47,7 @@ from eia923_monthly import CONNECTOR, PAGE, UA, text, zip_url  # noqa: E402  the
 NAME = "eia923_fuel_receipts"
 SOURCE = "eia:eia923:fuel_receipts"
 SHEET = "Page 5 Fuel Receipts and Costs"
+SAME_FIELD = {"x_ba_code": "x_balancing_authority_code"}   # the monthly workbook of 2026 heads "Balancing Authority Code" BA_CODE (session 30103)
 UNITS = {"Coal": "short_ton", "Petroleum Coke": "short_ton", "Petroleum": "bbl", "Natural Gas": "Mcf", "Other Gas": "Mcf"}
 EVENT_COLS = ["event_id", "event_date", "event_type", "parties", "entity_ids", "mw", "price", "currency", "status", "source",
               "source_url", "retrieved_at"]
@@ -62,6 +63,7 @@ def sheet_rows(frame, year, url, retrieved, counts):
         raise RuntimeError(f"{year}: no heading row names 'YEAR'")
     hr = heads[0]
     names = ["x_" + slug(text(v)) for v in frame.iloc[hr]]
+    names = [SAME_FIELD.get(n, n) for n in names]
     need = {"x_year", "x_month", "x_plant_id", "x_fuel_group", "x_supplier", "x_quantity", "x_fuel_cost"}
     if not need <= set(names) or len(set(names)) != len(names):
         raise RuntimeError(f"{year}: the headings are not as read: {names}")

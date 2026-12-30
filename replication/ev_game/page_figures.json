@@ -33960,7 +33960,7 @@
     {
      "key": "waiting",
      "name": "The line in place of the results",
-     "shown": "Type a public charger's price on the left to see the results.",
+     "shown": "Type a public charger's price to see the results.",
      "value": null,
      "tolerance": null
     },
@@ -34407,7 +34407,7 @@
     {
      "key": "waiting",
      "name": "The line in place of the results",
-     "shown": "Type a public charger's price on the left to see the results.",
+     "shown": "Type a public charger's price to see the results.",
      "value": null,
      "tolerance": null
     },

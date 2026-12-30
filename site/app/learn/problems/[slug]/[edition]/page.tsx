@@ -42,7 +42,7 @@ export default async function EditionPage({ params }: { params: Promise<{ slug: 
               <p className="mb-1 max-w-3xl">{q.q}</p>
               <p className="max-w-3xl text-xs text-muted">
                 Tables: {q.tables.map((t, i) => <span key={t}>{i ? ", " : ""}<Link href={`/data#${t}`} className="font-mono">{t}</Link></span>)}.{" "}
-                <a href={q.csv} download data-rows={q.rows}>The {q.rows} rows this question needs (CSV)</a>.
+                {q.csv ? <a href={q.csv} download data-rows={q.rows}>The {q.rows} rows this question needs (CSV)</a> : <>The rows this question needs: license needed</>}.
               </p>
             </Section>
           </li>

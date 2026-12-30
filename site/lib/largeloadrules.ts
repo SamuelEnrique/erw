@@ -303,7 +303,7 @@ export function lawSearchOf(searches: LawSearch[] | undefined, state: string): {
   const s = (searches ?? []).find((x) => x.state === state);
   if (!s) return { kind: "not searched", bill: "", words: SEARCH_WORDS["not searched"], tip: `The ERW's read of the states' laws on large loads (13 and 14 November 2026) did not search ${state}. It may have a law.` };
   if (s.kind === "withheld")
-    return { kind: s.kind, bill: s.bill, words: SEARCH_WORDS.withheld, tip: `${NOT_SHOWN}: the ERW read ${state} ${s.bill}, and its values are not printed. ${s.words}` };
+    return { kind: s.kind, bill: s.bill, words: SEARCH_WORDS.withheld, tip: `${NOT_SHOWN}: the ERW read ${state} ${s.bill}, and its values are not printed. ${s.words.replace(/ \(session \d+\)/g, "")}` };  // session 30085: no session number to a reader
   const where = s.words ? `What was searched: ${s.words}` : `What was searched is in the research file (${s.source}); its words hold a lead from the news, which is not verified and is not printed here.`;
   return { kind: s.kind, bill: "", words: SEARCH_WORDS[s.kind], tip: s.kind === "not read" ? `The legislature's own site could not be read, so ${state} is not ruled out. ${where}` : `No law or bill on large loads was found for ${state} where the ERW searched. It is not proof that none exists. ${where}` };
 }

@@ -5,6 +5,7 @@ import json
 import os
 import sys
 import unittest
+from open_pages import OPEN  # noqa: E402  (session 30079: the one list)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DIR = os.path.join(ROOT, "site", "data", "conditions")
@@ -108,7 +109,7 @@ class ThePage(unittest.TestCase):
         for op in OPS:
             self.assertIn(f"@/data/conditions/{op}.json", s)
         self.assertIn("index: false", src("site", "app", "conditions", "page.tsx"))
-        self.assertNotIn('"/conditions"', src("site", "lib", "release.ts"))   # in review without a line of its own
+        self.assertEqual('"/conditions"' in src("site", "lib", "release.ts"), "/conditions" in OPEN)   # in review without a line of its own; its line comes when it opens
         self.assertIn('"/conditions"', src("site", "scripts", "check-routes.mjs"))
 
 

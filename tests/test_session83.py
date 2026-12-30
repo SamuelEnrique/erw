@@ -21,6 +21,8 @@ import zipfile
 
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 for p in ("warehouse", "warehouse/connectors", "warehouse/supabase"):
@@ -188,7 +190,7 @@ class Page(unittest.TestCase):
             return f.read()
 
     def test_in_review_not_indexed_and_the_three_limits_are_stated(self):
-        self.assertRegex(self.read("lib", "release.ts"), r'"/contracts":\s*"review"')
+        self.assertRegex(self.read("lib", "release.ts"), release_line("/contracts", r"\s*"))
         page = self.read("app", "contracts", "page.tsx")
         self.assertIn("robots: { index: false, follow: false }", page)
         limits = page[page.index("function Limits("):page.index("export default")]

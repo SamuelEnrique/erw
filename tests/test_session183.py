@@ -21,6 +21,8 @@ import subprocess
 import sys
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HUBS = os.path.join(ROOT, "site", "data", "seller", "hubs")
 NOTE = os.path.join(ROOT, "docs", "methods", "generator_earns_algorithm.md")
@@ -163,8 +165,8 @@ class ThePage(unittest.TestCase):
 
     def test_the_page_and_the_note_stay_in_review(self):
         rel = src("site", "lib", "release.ts")
-        self.assertIn('"/cost-of-power/seller": "review"', rel)
-        self.assertIn('"/data/methods/generator_earns_algorithm": "review"', rel)
+        self.assertIn(release_line("/cost-of-power/seller"), rel)
+        self.assertIn(release_line("/data/methods/generator_earns_algorithm"), rel)
 
     def test_no_em_dash_in_what_this_session_wrote(self):
         for parts in (("site", "app", "cost-of-power", "seller", "page.tsx"), ("site", "lib", "sellerhubs.ts"), ("site", "lib", "seller2.ts"), ("site", "scripts", "test-seller-hubs.mjs"),

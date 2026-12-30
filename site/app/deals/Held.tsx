@@ -25,8 +25,8 @@ export async function DealsHeld() {
       )}{" "}
       held from {LICENSE_FROM}: each deal was extracted from news stories, and the outlets&apos; own pages ask for permission, which is not yet
       recorded. Which rows rest on a source whose terms the ERW reads as public is counted in{" "}
-      <Link href="/data/methods/energy_deals" className="underline">the method note</Link>; showing those rows alone waits for a license column a
-      row and a ruling. The table on <Link href="/data#energy_deals" className="underline">the data page</Link>.
+      <Link href="/data/methods/energy_deals" className="underline">the method note</Link>; they are
+      not shown on their own yet. The table on <Link href="/data#energy_deals" className="underline">the data page</Link>.
     </p>
   );
 }

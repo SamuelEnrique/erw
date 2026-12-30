@@ -72,7 +72,7 @@ class TheScrollRegions(unittest.TestCase):
         effect = c[c.index("export function ScrollRegions"):]
         # the first pass is the settled one (soon, 150 ms), not a synchronous read while the page is laid out
         self.assertNotIn("    markScrollers();", effect)
-        self.assertIn("t = setTimeout(() => markScrollers(), 150);", effect)
+        self.assertIn("t = setTimeout(() => { openAtNewest(); markScrollers(); }, 150);", effect)
         self.assertIn("    soon();", effect)
 
 

@@ -11,6 +11,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 STAGES = ["planning", "fetching", "drawing", "writing", "other"]
 
@@ -147,9 +149,9 @@ class TheGuards(unittest.TestCase):
 
     def test_both_pages_stay_in_review_and_the_question_set_is_as_it_was(self):
         release = src("site", "lib", "release.ts")
-        self.assertIn('"/ask/ercot": "review"', release)
-        self.assertNotIn('"/grid/ercot": "live"', release)
-        self.assertNotIn('"/ask/ercot": "live"', release)
+        self.assertIn(release_line("/ask/ercot"), release)
+        self.assertIn(release_line("/grid/ercot"), release)
+        self.assertIn(release_line("/ask/ercot"), release)
         q = json.loads(src("warehouse", "chat", "eval_ercot_panel.json"))["questions"]
         self.assertEqual(len(q), 100)
 

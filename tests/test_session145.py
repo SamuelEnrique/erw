@@ -24,6 +24,8 @@ import subprocess
 import sys
 import unittest
 
+from open_pages import OPEN, release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIX = os.path.join(ROOT, "tests", "fixtures", "session145")
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
@@ -248,12 +250,12 @@ class OnePage(unittest.TestCase):
         for kept in ("seller-v2", "seller-original"):
             self.assertTrue(os.path.exists(os.path.join(ROOT, "site", "app", "_retired", kept, "page.tsx")), kept)
         rel = src("site", "lib", "release.ts")
-        self.assertRegex(rel, r'"/cost-of-power/seller":\s*"review"')
-        self.assertRegex(rel, r'"/cost-of-power/seller/v2":\s*"review"')
+        self.assertRegex(rel, release_line("/cost-of-power/seller", r"\s*"))
+        self.assertRegex(rel, release_line("/cost-of-power/seller/v2", r"\s*"))
         # session 166 (the owner's instruction of 8 October 2026): the battery page is in review too; no page is live
-        self.assertRegex(rel, r'"/cost-of-power/battery":\s*"review"')
+        self.assertRegex(rel, release_line("/cost-of-power/battery", r"\s*"))
         import re
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), OPEN)  # the owner's four of 30 November 2026 (session 11808), none this page
 
     def test_the_page_has_every_part(self):
         # session 212 (the owner's chain prompt of 12 October 2026): the page asks the battery page's three questions. What it
@@ -317,8 +319,8 @@ class OnePage(unittest.TestCase):
         import re
         rel = src("site", "lib", "release.ts")
         for path in ("/cost-of-power/battery", "/network", "/storage"):
-            self.assertRegex(rel, rf'"{path}":\s*"review"')
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
+            self.assertRegex(rel, release_line(path, r"\s*"))
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), OPEN)  # the owner's four of 30 November 2026 (session 11808), none this page
         for f in ("page.tsx", "SellerForm.tsx", "SellerContract.tsx", "SellerCharts.tsx"):
             imports = "\n".join(l for l in src("site", "app", "cost-of-power", "seller", f).splitlines() if l.startswith("import "))
             for other in ("cost-of-power/battery", "app/network", "app/storage"):

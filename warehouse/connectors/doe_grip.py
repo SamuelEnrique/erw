@@ -12,7 +12,11 @@ Deployment Office; the page's old /gdo/ address answers at its /oe/ one):
 The page's list of projects is a table its script draws from the page's own settings (drupal-settings-json,
 datatableRows), so the rows are read from there, as DOE publishes them. The date of each round's announcement is read
 from the three program pages (Grid Resilience Utility and Industry Grants, Smart Grid Grants, Grid Innovation Program),
-each of which prints "First Funding Opportunity ... On <date>" and "Second Funding Opportunity ... On <date>".
+each of which prints "First Funding Opportunity ... On <date>" and "Second Funding Opportunity ... On <date>". Where DOE has
+taken a program's page down (HTTP 404: the Smart Grid Grants', by 25 December 2026, though the projects page still links it),
+its dates are those of the copy an earlier run saved, and the header says so (session 30103); with no copy the run stops. The
+program's own page matters: DOE's page of the whole program gives 18 October 2024 for the second round, where the Grid
+Innovation Program's gives 6 August 2024.
 
     event_id     doe_grip:<round>:<12 hex of the SHA-1 of program|applicant|project>, stable while DOE keeps the names
     event_date   the round's announcement for the program, as its program page prints it
@@ -140,9 +144,17 @@ def main(argv=None):
     try:
         page, rec = ip.fetch_raw(CONNECTOR, PAGE, log, offline=args.offline, fresh=not args.offline, headers=UA, timeout=120)
         rows = settings_rows(page.decode("utf-8", errors="replace"))
-        dates = {}
+        dates, gone = {}, ""
         for program, url in PROGRAMS.items():
-            html, _ = ip.fetch_raw(CONNECTOR, url, log, offline=args.offline, fresh=not args.offline, headers=UA, timeout=120)
+            try:
+                html, _ = ip.fetch_raw(CONNECTOR, url, log, offline=args.offline, fresh=not args.offline, headers=UA, timeout=120)
+            except ip.SourceGap:
+                saved = ip.raw_saved(CONNECTOR, url)
+                if not saved:
+                    raise
+                html = saved[0]
+                gone += f" The {program} page is gone from DOE's site (HTTP 404): its rounds' dates are those it printed on {saved[1]['retrieved_at'][:10]}."
+                log(f"  {url}: HTTP 404; the copy retrieved {saved[1]['retrieved_at']} is read")
             dates[program] = round_dates(html.decode("utf-8", errors="replace"), url)
         t = build(rows, dates, PAGE, rec.get("retrieved_at") or "")
         fed = pd.to_numeric(t.x_federal_usd, errors="coerce")
@@ -153,7 +165,7 @@ def main(argv=None):
             "Shape: events (docs/datastandard.md v0). event_id doe_grip:<round>:<12 hex of the SHA-1 of program|applicant|project>; event_date the round's announcement "
             "as the program's page prints it; event_type grip_selection; parties the applicant; status DOE's; x_federal_usd and x_recipient_usd the cost shares in USD.",
             f"{len(t)} projects, federal share USD {fed.sum():,.0f}: " + "; ".join(f"{r} round {p} {n}" for (r, p), n in by.items())
-            + ". The page says its content reflects information available as of December 2024. Values as published; nothing is filled.",
+            + ". The page says its content reflects information available as of December 2024. Values as published; nothing is filled." + gone,
             f"Retrieved: {run_id} (UTC) by warehouse/connectors/doe_grip.py; the projects page retrieved {rec.get('retrieved_at') or ''}",
             f"Run log: warehouse/output/logs/{CONNECTOR}_{run_id}.log",
             f"Raw files: warehouse/raw/{CONNECTOR}/ (not in git)",

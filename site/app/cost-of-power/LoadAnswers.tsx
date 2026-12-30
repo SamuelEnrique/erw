@@ -19,6 +19,7 @@ import { Num } from "@/components/Num";
 import { HeadlineNumber, HeadlineRow, Tip, ToolTable } from "@/components/tool/ToolPage";
 import { monthName, two, usdShort, whole } from "@/lib/datacenter";
 import { statOf, yearOfThrough, type Answers, type Way } from "@/lib/datacenter/answers";
+import { caisoRebuiltWords } from "@/lib/caisoJoin";  // session 30078
 import { shown } from "@/lib/format";
 import { FLEX, type Assumptions } from "@/lib/datacenter/finance";
 import { GRID_STATE, leadingNumber, statedStat, stageWords, type Stated, type Statement } from "@/lib/datacenter/statements";
@@ -187,7 +188,8 @@ export function HowClean({ a, f, b }: { a: Answers; f: AnswerFacts; b?: SiteB })
       <ToolTable caption={`${f.gridName}'s carbon intensity of consumed electricity by year`} minWidth={520} head={["Year", "kg CO2 per MWh, the mean of its months", "Months held"]}
         rows={c.years.map((r) => ({ key: String(r.y), muted: r.months < 12, cells: [String(r.y), <N key="k" pre={f.pre} stat={`co2:year:${r.y}`} a={a} />, `${r.months} of 12`] }))} />
       <p className="mt-2 max-w-3xl text-xs text-muted" data-answer-note="clean">
-        How it is counted<Tip label="how it is counted" id="dc-answer-clean">The intensity is the ERW&apos;s from EIA-930&apos;s hourly CO2 estimates (carbon_intensity_monthly and carbon_intensity_hourly, the balancing authority&apos;s consumed electricity: generation plus imports less exports); the hours counted hour by hour are the ones the live set holds of the hourly table, named above. Each figure is an average of what the grid&apos;s consumed electricity carried (location-based): not the emissions the load&apos;s own demand adds at the margin, and not a figure for any contract or certificate the load buys. A year&apos;s figure is the mean of its months held{thisYear !== null ? <>; {year(thisYear)?.months ?? 0} months of {thisYear} are held</> : null}.</Tip>
+        How it is counted<Tip label="how it is counted" id="dc-answer-clean">The intensity is the ERW&apos;s from EIA-930&apos;s hourly CO2 estimates (carbon_intensity_monthly and carbon_intensity_hourly, the balancing authority&apos;s consumed electricity: generation plus imports less exports); the hours counted hour by hour are the ones the live set holds of the hourly table, named above. Each figure is an average of what the grid&apos;s consumed electricity carried (location-based): not the emissions the load&apos;s own demand adds at the margin, and not a figure for any contract or certificate the load buys. A year&apos;s figure is the mean of its months held, a month counting when at least nine tenths of its hours are{thisYear !== null ? <>; {year(thisYear)?.months ?? 0} months of {thisYear} are held</> : null}.</Tip>
+        {f.gridName === "CAISO" ? <span data-caiso-rebuilt="1"> {caisoRebuiltWords()}.</span> : null}
       </p>
     </>
   );

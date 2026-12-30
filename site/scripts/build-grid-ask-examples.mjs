@@ -158,6 +158,14 @@ export const SELLER_WORDS = /capture[ _](rate|price)|merchant_revenue/i;
 export const namesSeller = (q) => SELLER_WORDS.test(String(q.question ?? "")) || SELLER_WORDS.test(String(q.answer ?? ""))
   || (Array.isArray(q.trace) && q.trace.some((c) => SELLER_WORDS.test(JSON.stringify(c?.input ?? null))));
 
+// Session 30098 (chain 970, row C997-1): SPP's curtailment totals counted "curtailed for energy" twice until session 41101
+// (docs/methods/curtailment.md). An answer asked before that day with a figure from them was right by the table of its day
+// and is wrong now; no evaluation asks it again, so it is not stored. The grid's next answer takes its place.
+export const SPP_TOTALS_MENDED = "2026-12-24";
+export const oldSppTotal = (q) => String(q.asked_at_utc ?? "").slice(0, 10) < SPP_TOTALS_MENDED && Array.isArray(q.trace)
+  && q.trace.some((c) => /(spp|iso)_curtailment_/.test(JSON.stringify(c?.input ?? null)) && /spp/i.test(`${q.grid} ${q.question} ${JSON.stringify(c?.input ?? null)}`)
+    && /curtailed_(wind|solar)_mwh|share_curtailed/.test(JSON.stringify(c)));
+
 /** One run's usable examples and what was left out, with why. `run` is a RUNS entry, `data` the file read. */
 export function examplesOfRun(run, data) {
   const kept = [];
@@ -169,6 +177,7 @@ export function examplesOfRun(run, data) {
     if (!gradedRight(q)) { why(`graded ${q.verdict ?? "without a verdict"}`); continue; }
     if (namesBatteries(q)) { why("about batteries or storage, which are out of the review (Samuel's word of 4 December 2026)"); continue; }
     if (namesSeller(q)) { why("a capture rate or capture price, the seller tab's measures from merchant_revenue_monthly, which are held (Samuel's ruling)"); continue; }
+    if (oldSppTotal(q)) { why("a total of SPP's curtailment from before session 41101 (24 December 2026), which counted a part twice"); continue; }
     if (!Array.isArray(q.trace)) { why("the run recorded no tool results for it"); continue; }
     const { traced, untraced } = traceFigures(q.answer, q.question, q.trace);
     if (untraced.length) { why(`a figure no tool returned: ${untraced.join(", ")}`); continue; }

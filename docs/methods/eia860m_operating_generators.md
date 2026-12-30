@@ -53,6 +53,10 @@ Nameplate in all: 1,417,946.5 MW; net summer 1,324,722.1 MW (28,539 rows), net w
 - Batteries (prime mover BA): 1,137 generators, 54,488.9 MW, each with `energy_capacity_mwh`, 150,437.6 MWh in all. Six more rows carry an energy capacity (five flywheels, FW, and one compressed air unit, CE): 1,143 rows with `energy_capacity_mwh`, 150,584.6 MWh.
 - Nameplate from 0.1 MW to 2,561.2 MW (SunZia Wind South, `eia860:66923:SZW-S`); no zero or negative nameplate. Net summer capacity is 0 in 7 rows and net winter in 16.
 - Operating months from 1891-01 to 2026-08. `planned_retirement_date` is given in 525 rows, from 2026-08-01 to 2072-08-01 (66 in 2027, 66 in 2028, 42 in 2026).
+- From the first issue read after 23 December 2026 the table also has `planned_retirement_year`, the year EIA prints for a planned
+  closing, also where it prints no month and `planned_retirement_date` is therefore blank (seven coal units, 4,102.8 MW, in the October
+  2026 issue: Jeffrey 1 and 3, La Cygne 1 and 2, Lawrence 4 and 5, Iatan 1). No month is made up (sessions 31035 and 30072). The states
+  page, the authorities' facts and Research count a planned closing in that year.
 - Blanks: `county` 78, `balancing_authority` 963, `net_summer_mw` 66, `net_winter_mw` 74, `energy_capacity_mwh` 27,462, `planned_retirement_date` 28,080; `generator_id` 1 (`eia860:62844:`, Cranberry Point Energy Storage, 150 MW); `technology`, `technology_group`, `energy_source` and `energy_source_label` 1 (`eia860:55699:1`, Bayswater Peaking Facility, a 60.5 MW gas turbine). No row lacks a latitude or longitude.
 
 ## Placing values in time, and what is filled

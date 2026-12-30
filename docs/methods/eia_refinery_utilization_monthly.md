@@ -1,4 +1,4 @@
-# U.S. refinery utilization and capacity a month, January 1985 to July 2026: gross input, operable, operating and idle capacity, and utilization, for the U.S., the PADDs and the refining districts (EIA, Petroleum Supply Monthly)
+# U.S. refinery utilization and capacity a month, from January 1985: gross input, operable, operating and idle capacity, and utilization, for the U.S., the PADDs and the refining districts (EIA, Petroleum Supply Monthly)
 
 Energy Research Warehouse (ERW), method note written in session 2331 (chain 108) for a table first written on 24 October 2026 (session 2334 of chain 108, its report `archive/sessions/SESSION_2334_REPORT.md`).
 

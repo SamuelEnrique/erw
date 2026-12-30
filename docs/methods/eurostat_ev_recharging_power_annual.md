@@ -1,4 +1,4 @@
-# European EV recharging points by power category, 2019 to 2025 (Eurostat's road_if_rchevpow)
+# European EV recharging points by power category, from 2019 (Eurostat's road_if_rchevpow)
 
 Energy Research Warehouse (ERW), method note written in session 2815 (chain 143) for a table first written on 26 October 2026 (session 2813).
 

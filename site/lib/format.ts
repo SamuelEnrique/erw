@@ -44,3 +44,11 @@ export function shown(v: number | null | undefined): string {
   if (v === null || v === undefined || Number.isNaN(v)) return "";
   return Number.isInteger(v) ? count(v) : price(v);
 }
+
+/** Session 30057: an amount of power or energy in words: whole from 100 up, else as `shown`. EIA gives a unit's megawatts
+ *  to one decimal, so "56,772.20 MW" said more than its source, and a sum of hours in MWh carried hundredths. The number
+ *  itself (data-raw, the downloads) keeps every decimal; scripts/check-values.mjs accepts this form by its keys. */
+export function amount(v: number | null | undefined): string {
+  if (v === null || v === undefined || Number.isNaN(v)) return "";
+  return Math.abs(v) >= 100 ? count(v) : shown(v);
+}

@@ -20,6 +20,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 EM = chr(0x2014)
 WROTE = ["site/lib/batterystack.ts", "site/app/cost-of-power/battery/page.tsx", "site/app/cost-of-power/battery/read.ts", "site/app/cost-of-power/seller/page.tsx",
@@ -286,7 +288,7 @@ class House(unittest.TestCase):
     def test_no_page_changed_its_status(self):
         rel = src("site", "lib", "release.ts")
         for page in ("/cost-of-power/battery", "/cost-of-power/seller", "/cost-of-power"):
-            self.assertIn(f'"{page}": "review",', rel, page)
+            self.assertIn(release_line(page) + ",", rel, page)
 
     def test_california_is_ready_on_the_battery_page_and_marked_in_review_nowhere(self):
         lib = src("site", "lib", "batterystack.ts")

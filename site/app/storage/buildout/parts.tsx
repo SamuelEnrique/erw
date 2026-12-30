@@ -8,6 +8,7 @@
 // link, because the page is itself in review and a gated link to it would render greyed in the server's HTML.
 import Link from "next/link";
 import { Num } from "@/components/Num";
+import { toRight } from "@/lib/timeaxis";
 import { BUCKETS, checkKey, GRIDS, MEASURES, NOT_REPORTED, shown, whole, written, type Grid, type Measure, type Row, type View, type YearPoint } from "@/lib/buildout";
 
 // Duration is one hue, cardinal, light to dark: longer duration reads darker. Not reported is a neutral grey. The
@@ -82,15 +83,15 @@ export function DurationBars({ v }: { v: View }) {
   return (
     <div>
       <div className="overflow-x-auto">
-      <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img"
+      <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" data-time-axis="1" style={toRight(W, L, R)}
         aria-label={`${v.grid.name}: operating battery storage at each year's end, ${unit}, stacked by duration bucket`}>
         {ticks.map((t) => (
           <g key={t}>
             <line x1={L} x2={W - R} y1={py(t)} y2={py(t)} stroke="var(--color-rule)" strokeWidth={t === 0 ? 1.5 : 1} />
-            <text x={L - 6} y={py(t) + 4} textAnchor="end" fontSize="11" fill="var(--color-muted)">{tick(t)}</text>
+            <text data-scale="1" x={L - 6} y={py(t) + 4} textAnchor="end" fontSize="11" fill="var(--color-muted)">{tick(t)}</text>
           </g>
         ))}
-        <text x={L} y={11} fontSize="11" fill="var(--color-muted)">{unit}</text>
+        <text data-corner="1" x={L} y={11} fontSize="11" fill="var(--color-muted)">{unit}</text>
         {stacks.map((s, i) => {
           const x = L + i * slot + (slot - bw) / 2;
           let acc = 0;
@@ -131,15 +132,15 @@ export function SolarLine({ v }: { v: View }) {
   const last = pts.at(-1)!;
   return (
     <div className="overflow-x-auto">
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img"
+    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" data-time-axis="1" style={toRight(W, L, R)}
       aria-label={`${v.grid.name}: battery energy in MWh per MW of operating solar, at each year's end`}>
       {ticks.map((t) => (
         <g key={t}>
           <line x1={L} x2={W - R} y1={py(t)} y2={py(t)} stroke="var(--color-rule)" strokeWidth={t === 0 ? 1.5 : 1} />
-          <text x={L - 6} y={py(t) + 4} textAnchor="end" fontSize="11" fill="var(--color-muted)">{tick(t)}</text>
+          <text data-scale="1" x={L - 6} y={py(t) + 4} textAnchor="end" fontSize="11" fill="var(--color-muted)">{tick(t)}</text>
         </g>
       ))}
-      <text x={L} y={11} fontSize="11" fill="var(--color-muted)">MWh of batteries per MW of solar (hours)</text>
+      <text data-corner="1" x={L} y={11} fontSize="11" fill="var(--color-muted)">MWh of batteries per MW of solar (hours)</text>
       <path d={pts.map((p, i) => `${i ? "L" : "M"}${px(i).toFixed(1)},${py(p.value).toFixed(1)}`).join(" ")} fill="none" stroke="var(--color-accent)" strokeWidth="2" />
       {pts.map((p, i) => (
         <g key={p.y.month}>

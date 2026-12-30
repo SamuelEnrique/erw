@@ -47,7 +47,7 @@ export default async function TeacherCopy({ params }: { params: Promise<{ slug: 
                 {q.steps.map((s, i) => <li key={i}><FrozenParts parts={s} /></li>)}
               </ol>
               <p className="mt-2 max-w-3xl text-sm text-muted">Why it matters: {q.why}</p>
-              <p className="mt-1 max-w-3xl text-xs text-muted">Tables: {q.tables.join(", ")}. <a href={q.csv} download>The {q.rows} rows this question needs (CSV)</a>.</p>
+              <p className="mt-1 max-w-3xl text-xs text-muted">Tables: {q.tables.join(", ")}. {q.csv ? <a href={q.csv} download>The {q.rows} rows this question needs (CSV)</a> : <>The rows this question needs: license needed</>}.</p>
             </Section>
           </li>
         ))}

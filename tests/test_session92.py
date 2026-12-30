@@ -19,6 +19,7 @@ sys.path.insert(0, os.path.join(ROOT, "warehouse", "chat", "eval"))
 import ask  # noqa: E402
 import ercot  # noqa: E402
 import tools  # noqa: E402
+from open_pages import status_of  # noqa: E402  (session 30079: the one list)
 
 OUT = os.path.join(ROOT, "warehouse", "output")
 
@@ -470,7 +471,7 @@ class TheSite(unittest.TestCase):
         # session 178: the battery page was live when this was written; since session 166 (the owner's instruction of
         # 8 October 2026) no page is live, and site/lib/release.ts holds it as review. The test failed on every machine
         # with the site's packages from that landing on; the expectation follows the release list.
-        self.assertEqual(d, {"a": "review", "b": "review", "c": "review"})
+        self.assertEqual(d, {"a": status_of("/ask/ercot"), "b": status_of("/ask"), "c": status_of("/cost-of-power/battery")})
         link = src("site", "components", "AskErcotLink.tsx")
         self.assertIn('if (!internal && statusOf("/ask/ercot") !== "live") return null;', link)
         self.assertIn("prefetch={false}", link)   # the battery page promises that nothing typed is sent

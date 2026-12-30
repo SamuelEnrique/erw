@@ -58,6 +58,7 @@ Shape: entities. Keys: `entity_id`. License: public; tier: source. Rows read on 
 | `operating_year` | The year the generator began commercial operation, as EIA gives it (the source's name: Operating Year) | none | integer | 1891 to 2026; 132 distinct | 0 |
 | `operating_month` | The month (1 to 12) the generator began commercial operation, as EIA gives it (the source's name: Operating Month) | none | integer | 1, 10, 11, 12, 2, 3, 4, 5, 6, 7, 8, 9 | 0 |
 | `planned_retirement_date` | The first day of the month EIA reports the generator is planned to retire (the source's name: Planned Retirement Year and Month) | none | date | 2026-10-01 to 2072-08-01; 87 distinct | 28200: No planned retirement reported |
+| `planned_retirement_year` | The year EIA reports the generator is planned to retire, also where it prints no month (the source's name: Planned Retirement Year) | none | integer | 2026 to 2072; 36 distinct | 28406: No planned retirement reported |
 | `energy_capacity_mwh` | EIA's nameplate energy capacity: the energy a storage unit holds (the source's name: Nameplate Energy Capacity (MWh)) | MWh | number | 0.2 to 2000.0; 315 distinct | 27551: EIA gives none (not a storage unit, mostly) |
 
 ### `eia860m_planned_generators`

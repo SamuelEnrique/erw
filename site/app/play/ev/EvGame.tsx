@@ -147,6 +147,15 @@ export function EvGame({ states, us, built, start }: { states: StatePrices[]; us
 
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,24rem)_minmax(0,1fr)]" data-ev-one-screen>
+      {/* session 30065 (the launch audit): the answer as a sentence, first; on a phone it stood below every slider, and no
+          sentence said yes or no. Its figure is the net present value below, and what it leaves out is Decisions' own list */}
+      {r && x ? (
+        <p className="m-0 max-w-3xl font-serif text-xl leading-snug text-ink lg:col-span-2" data-ev-answer={r.npv > 0 ? "yes" : "no"} aria-live="polite">
+          <strong>{r.npv > 0 ? "Yes" : "No"}, on the cars&apos; prices and their fuel alone.</strong>{" "}
+          Over {x.years} year{x.years === 1 ? "" : "s"} the EV leaves you {usd(Math.abs(r.npv))} {r.npv > 0 ? "better" : "worse"} off, in today&apos;s money.{" "}
+          <span className="font-sans text-sm text-muted">Repairs, insurance, a home charger, state incentives and what each car sells for are not counted.</span>
+        </p>
+      ) : null}
       {/* the household, on the left */}
       <section className="bg-paper px-4 py-4" aria-label="Your family's choices" data-ev-inputs>
         <h2 className="mb-3 font-serif text-lg text-accent">Your family</h2>
@@ -230,7 +239,7 @@ export function EvGame({ states, us, built, start }: { states: StatePrices[]; us
           // session 7536: the line names what is missing; a state without a held price asked for a public charger's price
           <p className="mb-6 text-base" data-ev-waiting>{gas === null || power === null
             ? `The warehouse holds no ${power === null ? "electricity" : "gasoline"} price for ${where}, so the game has no results to show there.`
-            : "Type a public charger's price on the left to see the results."}</p>
+            : "Type a public charger's price to see the results."}</p>
         )}
         <details className="border-b border-rule py-2" data-parents>
           <summary className="cursor-pointer font-serif text-lg text-accent">Every number, for your parents</summary>

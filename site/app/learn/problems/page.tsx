@@ -39,8 +39,10 @@ export default function ProblemSets() {
                 // phone of 360 px the page was 373 px wide (320 px: the same). A name too long for the line now breaks.
                 <div className="text-sm [overflow-wrap:anywhere]" data-set-facts={s.slug}>
                   Grid: {GUIDE[s.slug].grids.join(", ")}. Tables: {GUIDE[s.slug].tables.map((t, i) => <span key={t}>{i ? ", " : ""}<Link href={`/data#${t}`} className="font-mono">{t}</Link></span>)}{GUIDE[s.slug].tables.length ? null : "none of the warehouse's"}.
-                  {/* session 8901: a set of the whole country names the committed page files its figures read */}
-                  {GUIDE[s.slug].files?.length ? <span data-set-files={s.slug}>{" "}Page files: {GUIDE[s.slug].files!.map((f, i) => <span key={f}>{i ? ", " : ""}<span className="font-mono">site/data/{f}</span></span>)}.</span> : null}
+                  {/* session 8901: a set of the whole country also reads the figures behind the site's own pages. Session 30069: said in
+                      words; the list told a student paths no reader can open. The set's CSV
+                      names the file of each figure. */}
+                  {GUIDE[s.slug].files?.length ? <span data-set-files={s.slug}>{" "}It also reads the figures behind this site&apos;s own pages; its CSV says which.</span> : null}
                   {" "}Skills: {GUIDE[s.slug].skills.join(", ")}. <a href={`/learn/problems/${s.slug}/data.csv`} download>The set&apos;s data, CSV</a>.
                 </div>
               ) : null}

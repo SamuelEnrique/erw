@@ -49,7 +49,7 @@ class TheBlock(unittest.TestCase):
     def test_the_page_draws_one_block_before_the_source_line(self):
         page = src(*PAGE)
         self.assertEqual(page.count("<DecisionsBlock "), 1)
-        self.assertIn('<DecisionsBlock id="463" title="Decisions on this page (each with the session that made it, and the ruling where one exists)" items={GENERATOR_DECISIONS} />', page)
+        self.assertIn('<DecisionsBlock id="463" title="Decisions on this page" items={GENERATOR_DECISIONS} />', page)
         self.assertLess(page.index("</SellerDecisions>"), page.index("<DecisionsBlock "))
         self.assertLess(page.index("<DecisionsBlock "), page.index("<SourceLine "))
         self.assertIn('<span data-decisions="298">', page)                  # session 298's sentence stays

@@ -22,12 +22,15 @@ positive and subtracted, except steam's own "transformed to steam generation", w
 inter-regional and inter-product transfers and other adjustments are signed and added (Canada's inter-regional line is
 not zero in every year). The statistical difference is net supply less producer consumption, non-energy use and final
 demand; final demand is the six sectors without it, though StatCan's metadata lists it under final demand. Electricity's
-demand lines sit under "Primary electricity, hydro and nuclear" and cover all electricity; "Secondary electricity,
-thermal" has production, availability and net supply only. Primary electricity's statistical difference includes the
-secondary net supply from 2010, leaves it out in 2005 to 2009 (about -100 TWh for Canada each year, not a measured
-imbalance) and has no value before 2005. By the figures, primary electricity's production holds wind, solar and tidal
-too: from 2016 to 2024 it exceeds statcan_electricity_generation_monthly's hydraulic and nuclear turbines by those
-sources' generation within 4 TWh a year; StatCan does not say so. Anthracite has no value in any line.
+demand lines sit under primary electricity and cover all electricity; "Secondary electricity, thermal" has production,
+availability and net supply only. Primary electricity's statistical difference includes the secondary net supply from
+2010, leaves it out in 2005 to 2009 (about -100 TWh for Canada each year, not a measured imbalance) and has no value
+before 2005. Its production holds wind, solar and tidal too: from 2016 to 2024 it exceeds
+statcan_electricity_generation_monthly's hydraulic and nuclear turbines by those sources' generation within 4 TWh a
+year. StatCan named the fuel "Primary electricity, hydro and nuclear" until its file of 10 November 2026, which names the
+same series (the same vectors, the same values) "Primary electricity, hydro, nuclear, and other renewables" (session
+30103): the entity keeps the id it was first given (HELD_IDS), node and x_fuel StatCan's words of the day. Anthracite has
+no value in any line.
 
 StatCan's fuels and lines overlap: totals (total primary and secondary energy, primary energy, total coal, total refined
 petroleum products; net supply, energy use final demand, total industrial, total transportation and the like) hold
@@ -69,6 +72,7 @@ TABLE = "statcan_energy_balance_annual"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ERW-connector/0.1; +https://github.com/SamuelEnrique/erw)"}
 X_COLS = ["x_fuel", "x_line", "x_vector", "x_terminated"]
 TJ_TO_MWH = 1_000_000 / 3_600
+HELD_IDS = {"Primary electricity, hydro, nuclear, and other renewables": "primary_electricity_hydro_and_nuclear"}   # a fuel StatCan renamed: the id it is held under
 AREAS = {"Canada": ("ca", "CA"), "Atlantic provinces": ("atl", ""), "Newfoundland and Labrador": ("nl", "CA-NL"),
          "Prince Edward Island": ("pe", "CA-PE"), "Nova Scotia": ("ns", "CA-NS"), "New Brunswick": ("nb", "CA-NB"),
          "Quebec": ("qc", "CA-QC"), "Ontario": ("on", "CA-ON"), "Manitoba": ("mb", "CA-MB"), "Saskatchewan": ("sk", "CA-SK"),
@@ -103,7 +107,7 @@ def parse(content, base, counts):
             if status:
                 raise RuntimeError(f"a status not in the map: {status!r}")
             code, geo = AREAS[area]
-            ent, var = f"statcan_eb:{code}:{slug(fuel)}", slug(line)
+            ent, var = f"statcan_eb:{code}:{HELD_IDS.get(fuel) or slug(fuel)}", slug(line)
             key = (ent, var, r["REF_DATE"])
             if key in seen:
                 raise RuntimeError(f"{key} given twice")
@@ -147,7 +151,8 @@ def main(argv=None):
             "ts_utc the year's 1 January; geo CA, CA-<province>, or blank for the Atlantic provinces (atl) and the three territories together (ter); x_fuel, x_line StatCan's names; x_vector; x_terminated t for an ended series. "
             "Fuels and lines overlap (totals hold their parts): a sum takes one level. Exports, stock variation (positive for a build) and transformation are subtracted; transfers and adjustments are signed and added; "
             "the statistical difference is not part of final demand. Electricity's demand lines, under primary electricity, cover all electricity; its statistical difference leaves out secondary net supply in 2005 to 2009. "
-            "Primary electricity's production appears to hold wind, solar and tidal too (StatCan does not say).",
+            "Primary electricity's production holds wind, solar and tidal too: StatCan named it hydro and nuclear until its file of 10 November 2026, and hydro, nuclear, and other "
+            "renewables since; the entity keeps the id primary_electricity_hydro_and_nuclear.",
             f"Figures StatCan marks .. (not available), x (suppressed for confidentiality) or F (too unreliable) have no row: "
             f"{', '.join(f'{k} {v:,}' for k, v in sorted(counts.items())) or 'none'}. Nothing is filled.",
             f"Retrieved: {run_id} (UTC) by warehouse/connectors/statcan_energy_balance.py; the file retrieved {base['retrieved_at']}",

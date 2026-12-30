@@ -7,6 +7,7 @@ live set.
 
     python -I warehouse/connectors/large_load_waits.py --list                # the Internet Archive's listings of each address (CDX), saved
     python -I warehouse/connectors/large_load_waits.py --pull                # each distinct capture once, and the current copies
+    python -I warehouse/connectors/large_load_waits.py --current --publishers nyiso,grantpud,bpa,aeso   # the week's copies of the four queues, about 6 requests, the Archive not asked (Samuel's ruling of 17 December 2026; session 30095)
     python -I warehouse/connectors/large_load_waits.py --terms               # the Archive's and each publisher's terms, saved with their hashes
     python -I warehouse/connectors/large_load_waits.py --write               # the table (needs the data lock); no request
     python -I warehouse/connectors/large_load_waits.py --write --out-dir DIR # a trial: the table, its log and the summary's counts under DIR
@@ -2120,6 +2121,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--list", action="store_true", help="the Internet Archive's listings of each address (one request an address)")
     ap.add_argument("--pull", action="store_true", help="each distinct capture once, and the current copies from the publishers")
+    ap.add_argument("--current", action="store_true", help="the publishers' current copies alone, the Internet Archive not asked (the weekly pull)")
     ap.add_argument("--terms", action="store_true", help="the Archive's and the publishers' terms pages, saved with their hashes, the quoted sentences checked")
     ap.add_argument("--count", action="store_true", help="read the saved copies and write copies.csv in the raw store; no request")
     ap.add_argument("--write", action="store_true", help="build the table from the saved copies; no request")
@@ -2134,8 +2136,8 @@ def main(argv=None):
         print("\n".join(summary_lines(counts) + [""] + gone_lines(counts) + [""] + comparison_lines(counts) + [""] + texas_lines(counts)
                         + ["", "CANADA (apart):"] + canada_lines(counts) + [""] + gone_lines(counts, canada=True)))
         return 0
-    if not (a.list or a.pull or a.terms or a.count or a.write):
-        ap.error("name a stage: --list, --pull, --terms, --count or --write")
+    if not (a.list or a.pull or a.current or a.terms or a.count or a.write):
+        ap.error("name a stage: --list, --pull, --current, --terms, --count or --write")
     import iso_prices as ip
     raw = os.path.join(a.raw_root, CONNECTOR)
     if a.out_dir:
@@ -2150,7 +2152,7 @@ def main(argv=None):
 
     status = dict(table=NAME, market="large_load", status="ok", detail="")
     try:
-        if a.list or a.pull or a.terms:
+        if a.list or a.pull or a.current or a.terms:
             os.makedirs(raw, exist_ok=True)
             budget = Budget(raw)
             net = Net(budget, say)
@@ -2161,6 +2163,7 @@ def main(argv=None):
                 do_list(raw, net, say, [l for l in LISTINGS if not only or l[0] in only])
             if a.pull:
                 do_pull_archive(raw, net, say, only)
+            if a.pull or a.current:
                 do_pull_current(raw, net, say, ip, only)
                 count_rows(raw, say)
             if a.terms:

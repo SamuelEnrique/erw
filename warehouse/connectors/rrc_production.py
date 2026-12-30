@@ -41,7 +41,7 @@ import traceback
 import zipfile
 
 import pandas as pd
-import requests  # imported before iso_prices: its capture hook would hold the whole dump in memory
+import requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -59,12 +59,25 @@ PRODUCTS = {"O": [("CNTY_LSE_OIL_PROD_VOL", "oil_bbl", "bbl"), ("CNTY_LSE_CSGD_P
             "G": [("CNTY_LSE_GAS_PROD_VOL", "gas_mcf", "Mcf"), ("CNTY_LSE_COND_PROD_VOL", "condensate_bbl", "bbl")]}
 
 
+def session():
+    """A session whose answers are read as they come. iso_prices' capture replaces requests' own send, whatever is imported
+    first, and reads every answer whole to save it: the dump is 3.5 GB (session 30103). What the capture does before it
+    asks is kept, for each address: the refresh's check of robots.txt and the closed hosts, and the step's time."""
+    s = requests.Session()
+
+    def send(request, **k):
+        ip.refresh_gate(request.url)
+        return ip._orig_send(s, request, **dict(k, timeout=ip.budget_timeout(request.url, k.get("timeout"))))
+    s.send = send
+    return s
+
+
 def download(log):
     """Stream the dump from the RRC's file share; returns the zip's path."""
     run_id = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     out = os.path.join(ip.RAW_DIR, "rrc_pdq", run_id)
     os.makedirs(out, exist_ok=True)
-    s = requests.Session()
+    s = session()
     s.headers["User-Agent"] = "Mozilla/5.0 (ERW research; github.com/SamuelEnrique/erw)"
     h = s.get(SHARE, timeout=120).text
     i = h.find('<form id="fileList"')

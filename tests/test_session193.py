@@ -19,6 +19,8 @@ import types
 import unittest
 import zipfile
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
 import eia_ba_boundaries as BA  # noqa: E402
@@ -295,7 +297,7 @@ class ThePageAndTheNote(unittest.TestCase):
         self.assertIn("the line on the map says what that file is", n)
 
     def test_the_page_stays_in_review(self):
-        self.assertIn('"/network": "review"', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/network"), src("site", "lib", "release.ts"))
 
     def test_the_method_note_holds_the_third_pull_and_the_rule(self):
         note = src("docs", "methods", "grid_network.md")

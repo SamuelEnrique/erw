@@ -44,7 +44,7 @@ Every read below is a read: nothing was written to the database, to Supabase Aut
 | L8 | Sign-ups enabled in Supabase Auth | **open: Samuel** | item 8 below |
 | L9 | The linter's packages (`braces`, `micromatch`, `fast-glob`) | **open: Samuel** (listed, not applied) | only `npm audit fix --force` changes them, and it installs `eslint-config-next` 14: a major step back for the linter; the packages run on a developer's machine, never in the site. Item 9 below |
 | L10 | `sharp`, `source-map-js` | closed | session 177 (`npm audit fix`) |
-| L11 | No `robots.txt` | noted | every page is in review and sent `X-Robots-Tag: noindex`; a `robots.txt` comes with the first live page |
+| L11 | No `robots.txt` | mended, session 30075 (22 December 2026) | `/robots.txt` and `/sitemap.xml` name the open pages of `site/lib/release.ts` and no other |
 | L12 | `check-values.mjs` could not run | closed | session 177 |
 | L13 | A long read by the anon key | noted | the anon role's 3-second statement timeout is the control |
 | S1 | The proxy and the battery page compared the internal cookie with `===` (found by session 371) | closed | `a04d463e`: `cookieOpens` in `site/lib/release.ts`, the same constant-time comparison `internalOk` and the form's door already made |

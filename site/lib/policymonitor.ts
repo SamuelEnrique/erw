@@ -10,7 +10,7 @@ export type Impact = { text: string; quote: string; model: string; event_id: str
 export type MonitorRow = {
   id: string; date: string; first: string; body: string; instrument: string; title: string; status: string;
   sector?: string; significance?: number; grids?: string[]; states?: string[]; n: number;
-  next?: Step; steps?: { kind: string; date: string; words: string; event_id: string }[]; figure?: Figure; impact?: Impact; plain?: string; bears_on: { table: string; page: string };
+  next?: Step; steps?: { kind: string; date: string; words: string; event_id: string }[]; figure?: Figure; impact?: Impact; plain?: string; plain_doc?: { event_id: string; date: string; newest: boolean }; bears_on: { table: string; page: string };
   sources?: string[]; news?: string[]; history?: string[]; docket?: string;
   /** session 3129: "out of scope: <why>" for a document that is no energy action (marked, never dropped) */
   scope?: string;
@@ -286,6 +286,52 @@ export function historyOf(r: MonitorRow): HistoryLine[] {
       docs: docs.split(",").filter(Boolean).map((id) => ({ id, label: docLabel(id, links[id]), href: links[id] })),
     };
   });
+}
+
+// ----- session 30066 (the launch audit's row C990-55): a summary is of one document of a proceeding, often not the newest, and
+// says its dates as that document did ("Comments are due by August 5, 2026", read in December). The row says which document it is
+// of, and a day that was still ahead when the document was written and is behind today carries "(passed)". The words are not read
+// or changed otherwise; the CSV keeps them as they are.
+const MONTH_NAMES = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+const A_DAY = /\b(\d{4})-(\d{2})-(\d{2})\b|\b(January|February|March|April|May|June|July|August|September|October|November|December|Jan\.?|Feb\.?|Mar\.?|Apr\.?|Jun\.?|Jul\.?|Aug\.?|Sept?\.?|Oct\.?|Nov\.?|Dec\.?) (\d{1,2})\b(?:, (\d{4}))?/g;
+/** a day something starts on is not a deadline: "effective December 21, 2026" is in force after it, not passed */
+const STARTS = /\b(?:effective|effect|begins?|beginning|starts?|starting|from|since|after)(?: on| of)?\s*$/i;
+
+/** `text`, of a document dated `written` (YYYY-MM-DD), with "(passed)" after each day later than it and before `today`. A day with
+ *  no year is the first such day on or after the document's. */
+export function sayPassed(text: string, written: string, today: string): string {
+  return text.replace(A_DAY, (m: string, y: string, mo: string, d: string, name: string, dd: string, yy: string, at: number) => {
+    let day = `${y}-${mo}-${d}`;
+    if (name) {
+      const md = `${String(MONTH_NAMES.findIndex((x) => x.startsWith(name.slice(0, 3).toLowerCase())) + 1).padStart(2, "0")}-${dd.padStart(2, "0")}`;
+      const year = Number(written.slice(0, 4));
+      day = yy ? `${yy}-${md}` : `${year}-${md}` >= written ? `${year}-${md}` : `${year + 1}-${md}`;
+    }
+    return day > written && day < today && !STARTS.test(text.slice(0, at)) && !/^ (?:to|through) (?:\d{4}-\d|\d{1,2}\b|[A-Z][a-z]{2,8}\.? \d)/.test(text.slice(at + m.length)) ? `${m} (passed)` : m;
+  });
+}
+
+/** The summary a row draws (the impact clause, else the plain read), with the document it is of when that is not the newest. */
+export function summaryOf(r: MonitorRow, today: string): { of: string; text: string } | null {
+  const text = r.impact ? impactText(r.impact.text) : r.plain;
+  if (!text) return null;
+  const id = r.impact ? r.impact.event_id : r.plain_doc?.event_id;
+  let date = r.impact ? "" : r.plain_doc?.date ?? "", instrument = "";
+  for (const h of r.history ?? []) {
+    const [dates = "", kind = "", , docs = ""] = h.split(" ");
+    const i = docs.split(",").indexOf(id ?? "");
+    if (i < 0) continue;
+    instrument = kind;
+    const ds = dates.split(",");
+    date ||= ds[i] ?? ds[0];
+  }
+  if (!date) return { of: "", text };
+  const [y, m, d] = date.split("-").map(Number);
+  const name = MONTH_NAMES[m - 1];
+  return {
+    of: date < r.date ? `From the ${(INSTRUMENT_WORDS[instrument] ?? "document").toLowerCase()} of ${d} ${name[0].toUpperCase()}${name.slice(1)} ${y}: ` : "",
+    text: sayPassed(text, date, today),
+  };
 }
 
 /** The proceeding's ids as words ("FERC docket CP26-581", "RIN 2060-AW55"), each with its id kept for the hover. */

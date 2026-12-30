@@ -250,6 +250,9 @@ def worker(names, tests_dir, verbosity=1):
     root = os.getcwd()
     sys.path[0] = root                       # as `python -m unittest` puts the working folder first
     sys.path.insert(0, os.path.abspath(tests_dir))   # as discover inserts its top-level folder
+    # session 30090: the erw package's folder, last. In one process some test module had always added it before the two that load
+    # package/tests/ import erw; in a batch of their own they found none where the package is not installed (GitHub's runner)
+    sys.path.append(os.path.join(root, "package", "src"))
     loader = unittest.TestLoader()
     suite = unittest.TestSuite()
     for n in names:

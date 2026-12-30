@@ -20,6 +20,8 @@ import zipfile
 import numpy as np
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
@@ -318,10 +320,9 @@ class Views(unittest.TestCase):
         self.assertEqual(mv.by_hour(thin, "America/Chicago")["months"], {})
 
     def test_miso_and_pjm_have_no_price_factor(self):
-        self.assertEqual(set(mv.NO_PRICE), {"miso", "pjm"})
-        self.assertNotIn("miso", mv.HUB)
-        self.assertNotIn("pjm", mv.HUB)
-        for g, status in (("miso", "paused"), ("pjm", "licensed")):
+        self.assertEqual(set(mv.NO_PRICE), {"miso", "pjm", "nyiso", "isone"})   # session 30104: the grids that ask for permission too
+        self.assertFalse(set(mv.NO_PRICE) & set(mv.HUB))
+        for g, status in (("miso", "paused"), ("pjm", "licensed"), ("nyiso", "licensed"), ("isone", "licensed")):
             with open(os.path.join(SITE, "data", "mixplus", f"{g}.json"), encoding="utf-8") as f:
                 p = json.load(f)["factors"]
             self.assertEqual((p["price_da"]["status"], p["price_da"]["months"], p["price_rt"]["years"]), (status, {}, {}))
@@ -383,7 +384,7 @@ class ThePage(unittest.TestCase):
             self.assertFalse(os.path.exists(os.path.join(SITE, "app", "mix", gone)), gone)
         for kept in ("mix-original", "mix-v2", "mix-clean", "mix-stress"):
             self.assertTrue(os.path.exists(os.path.join(SITE, "app", "_retired", kept, "page.tsx")), kept)       # nothing was deleted
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/mix":\s*"review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/mix", r"\s*"))
 
     def test_the_original_view_keeps_its_filters_and_its_three_sections(self):
         page = src("site", "components", "grid", "MixView.tsx")  # session 237: the page is a view of the Grid tool (/grid); its file moved to site/components/grid

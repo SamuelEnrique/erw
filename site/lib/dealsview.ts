@@ -30,7 +30,7 @@ const STATE_GRID: Record<string, string> = {
   MN: "MISO", IA: "MISO", WI: "MISO", MI: "MISO", LA: "MISO", OK: "SPP", KS: "SPP", NE: "SPP",
 };
 
-/** The kind of a row extracted before session 2232, read from its type (fields.kind_of's last step). */
+/** The kind of a row as first extracted, read from its type (fields.kind_of's last step). */
 const FORM_KIND: Record<string, string> = {
   ppa: "ppa", offtake: "offtake", project_finance: "project_finance", m_and_a: "m_and_a", debt: "capital",
   equity_raise: "capital", tax_equity: "capital", joint_venture: "capital", fuel_supply: "fuel_supply",
@@ -69,7 +69,7 @@ export function rowOf(r: { event_id: string; event_date: string; status: string 
     usdPerMwh: num(x.usd_per_mwh ?? r.price), termYears: num(x.term_years),
     aiPower: String(x.ai_power ?? "").toLowerCase() === "true", confidence: num(x.confidence),
     storyUrls: (x.story_urls ?? r.source_url ?? "").split(";").filter(Boolean), source: r.source,
-    kind, kindBasis: x.kind ? (x.kind_basis ?? "") : `from the deal type (${type || "none"}), extracted before session 2232`,
+    kind, kindBasis: x.kind ? (x.kind_basis ?? "") : `from the deal type (${type || "none"}), as first extracted`,
     stage: x.stage ?? "", grid: named || STATE_GRID[state] || "", gridBasis: named ? "named in a story" : STATE_GRID[state] ? `the main grid of ${state}` : "",
     flags: (x.flags ?? "").split("; ").filter(Boolean), buyerName: x.buyer_name || x.buyer || "", sellerName: x.seller_name || x.seller || "",
     statusHistory: x.status_history ?? "", aiBasis: x.ai_power_basis ?? "", fieldsVersion: x.fields_version ?? "",

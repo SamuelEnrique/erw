@@ -14,6 +14,10 @@ kept in the raw files (`warehouse/raw/eia860m_retired_all/<run>/*_august_generat
 is made. A month's snapshot replaces its rows in the current tables, so the table holds the months this machine keeps:
 on 6 November 2026, August and September 2026.
 
+Since 25 December 2026 a build keeps every other month the table already holds, as it was written, and adds the newest
+snapshot's. The moves are written only from the workbook of the month directly before: a month whose month before was
+not kept has its cells and no moves.
+
 ## What a row is
 
 - **A cell of a snapshot:** `eia860m_pipeline:<balancing authority>:<state>:<energy source code>:<EIA status>:<planned

@@ -14,6 +14,7 @@ import { Stage } from "./motion/Stage";
 import type { Finding } from "./motion/types";
 import { fmt } from "./motion/draw";
 import { HeadlineFigure } from "@/components/look";   // session 14000 (look B, the mockup "Research"): the finding's figure first
+import { reuseLine } from "@/lib/reuse";
 import { byNewest, csvOf, dayWords, pickDay, takenWords, todayPacific } from "@/lib/dailyrules";
 
 
@@ -53,6 +54,8 @@ function Facts({ f }: { f: Finding }) {
         <div><dt>Read</dt><dd data-daily-taken={f.retrieved}><time dateTime={f.read}>{dayWords(f.read)}</time> from the warehouse; {takenWords(f)}</dd></div>
         <div><dt>Data</dt><dd><a href={href} download={f.csv.name} data-daily-csv={f.csv.name}>CSV, {f.csv.rows.length} rows</a></dd></div>
       </dl>
+      {/* session 30074 (row AF7): the words Samuel approved on 22 December 2026 */}
+      <p className="mb-2 text-sm text-muted" data-reuse={f.id}>{reuseLine([f.publisher])}</p>
       <details className="daily-values">
         <summary>The values as a table</summary>
         <div className="daily-values-frame">

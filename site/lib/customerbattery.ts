@@ -36,6 +36,14 @@ export const FIELDS: Field[] = [
   { key: "roundTrip", label: "Round trip", unit: "percent", hint: "Of each kWh put in, how much comes back out.", start: "86", min: 1, max: 100 },
 ];
 
+/** Session 30044 (row C990-16): what the page opens on, a published tariff and a made-up customer, one of the cases the page is
+ *  checked against (replication/battery_customer/cases.json, seattle-md-city-tou). The reader clears it with one button. */
+export const EXAMPLE: Example = {
+  typed: { peakKw: "400", demandCharge: "5.36", peakRate: "0.1218", offPeakRate: "0.0609", batteryKw: "100", batteryKwh: "400", peakHours: "4", days: "26", roundTrip: "86" },
+  tariff: "Seattle City Light's time-of-use rates for a medium business in the city, as its page printed them on 16 November 2026",
+};
+export type Example = { typed: Record<string, string>; tariff: string };
+
 /** A typed value as a number, or null: empty, not a number, or outside the field's limits. Never a guess. */
 export function read(text: string, f: Field): number | null {
   const s = text.trim().replace(/,/g, "");

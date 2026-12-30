@@ -1,4 +1,4 @@
-# Eurostat's monthly crude oil imports by country of origin: 35 European countries and the EU, 173 partners, January 2016 to September 2026 (nrg_ti_oilm, crude oil)
+# Eurostat's monthly crude oil imports by country of origin: 35 European countries and the EU, 173 partners, from January 2016 (nrg_ti_oilm, crude oil)
 
 Energy Research Warehouse (ERW), method note written in session 2424 (chain 115) for a table first written on 24 October 2026 (session 2369 of chain 110, `archive/sessions/SESSION_2369_REPORT.md`), after chain 110's notes session (2366). Eurostat's terms, the countries they allow and the shared country lists are described in `docs/methods/eurostat_renewable_capacity_annual.md` (session 2129). The same publisher's monthly oil balance, whose crude imports this table's partner totals are checked against, is `docs/methods/eurostat_oil_monthly.md`. EIA's crude imports by origin cover the United States only.
 

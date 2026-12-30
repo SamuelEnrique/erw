@@ -1,4 +1,4 @@
-# U.S. natural gas delivered for the account of others by state and sector, a year, 1982 to 2024: residential, commercial and industrial volumes and their shares of each sector's deliveries (EIA, Natural Gas Annual)
+# U.S. natural gas delivered for the account of others by state and sector, a year, from 1982: residential, commercial and industrial volumes and their shares of each sector's deliveries (EIA, Natural Gas Annual)
 
 Energy Research Warehouse (ERW), method note written in session 2380 (chain 112) for a table first written on 24 October 2026 (session 2377 of chain 112, its report `archive/sessions/SESSION_2377_REPORT.md`).
 

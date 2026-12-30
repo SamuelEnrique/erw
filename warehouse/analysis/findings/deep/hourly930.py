@@ -20,6 +20,7 @@ The fault rules, the same in the module and in every reproduction script:
 No model is called: every figure is computed here from the tables.
 """
 
+import datetime as dt
 import os
 import sys
 
@@ -37,7 +38,7 @@ import builder  # noqa: E402
 builder.CHAIN = 502                                       # the drafts of this hunt name chain 502 and its plan
 builder.METHOD = "docs/reviews/findings-hunt-plan-2026-11-19.md"
 
-YEARS = list(range(2018, 2027))
+YEARS = list(range(2018, dt.date.today().year + 1))      # a year with no table yet is passed over (ties)
 CHUNK = 1_000_000
 CAP = 3.0                      # three times the year's 99th percentile of absolute values
 REG = {"CAL": "California", "CAR": "the Carolinas", "CENT": "the Central region", "FLA": "Florida", "MIDA": "the Mid-Atlantic",

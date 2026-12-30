@@ -1,4 +1,4 @@
-# The UK's installed capacity by connection, 2011 to 2025 (DESNZ's DUKES 5.12)
+# The UK's installed capacity by connection, from 2011 (DESNZ's DUKES 5.12)
 
 Energy Research Warehouse (ERW), method note written in session 2745 (chain 138) for a table first written on 25 October 2026 (session 2742).
 

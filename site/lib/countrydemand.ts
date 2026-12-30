@@ -46,7 +46,7 @@ export type Place = { level: "region" | "ba"; code: string };
 /** The places drawn when the address names none: Tennessee and the Carolinas. The session's own default (8420). */
 export const FIRST_A: Place = { level: "region", code: "TEN" };
 export const FIRST_B: Place = { level: "region", code: "CAR" };
-export const FIRST_WHY = "Tennessee and the Carolinas are drawn first: two of the six regions no page of the site drew before, and the two the page of Winter Storm Elliott draws first. This page's own choice (session 8420); no publisher's default stands behind it. Any region or balancing authority can take either place.";
+export const FIRST_WHY = "Tennessee and the Carolinas are drawn first: two of the six regions no page of the site drew before, and the two the page of Winter Storm Elliott draws first. This page's own choice; no publisher's default stands behind it. Any region or balancing authority can take either place.";
 
 /** How a place is written in the address: a region by its code ("ten"), a balancing authority as "ba-tva". */
 export const placeKey = (p: Place) => (p.level === "ba" ? `ba-${p.code.toLowerCase()}` : p.code.toLowerCase());

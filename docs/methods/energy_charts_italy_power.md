@@ -1,4 +1,4 @@
-# Italy's public net electricity production by type, load and cross-border trading, an hour from 2020 to 2025 and a quarter hour in 2026 (Energy-Charts.info, Fraunhofer ISE, API public_power)
+# Italy's public net electricity production by type, load and cross-border trading, an hour from 2020 to 2025 and a quarter hour from 2026 (Energy-Charts.info, Fraunhofer ISE, API public_power)
 
 Energy Research Warehouse (ERW), method note written in session 2289 (chain 104) for a table first written on 24 October 2026 (session 2281 of chain 104, its report `archive/sessions/SESSION_2281_REPORT.md`).
 

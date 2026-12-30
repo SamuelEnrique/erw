@@ -1,6 +1,7 @@
 // Energy Research Warehouse (ERW) site, session 8012 (chain 505, part B2): the decisions of "Energy per AI query, as
 // published", in the form of the resource map's (app/resources/Decisions.tsx). docs/methods/ai_energy_published.md,
 // "Decisions (session 8012)", carries the same list; tests/test_session8012_ai_energy.py holds the two to one list.
+import { InternalOnly, Said } from "@/components/Internal";
 import { Tip } from "@/components/tool/ToolPage";
 
 export type AiDecision = { key: string; text: string; session: string; def: string; source: string };
@@ -35,11 +36,11 @@ export function AiEnergyDecisions() {
       <ul className="mt-2 max-w-3xl list-disc space-y-1 pl-5 text-sm" data-decision-count={AI_DECISIONS.length}>
         {AI_DECISIONS.map((d) => (
           <li key={d.key} data-decision={d.key}>
-            {d.text}
+            <Said text={d.text} />
             <Tip id={`decision-ai-energy-${d.key}`} label="this choice's default and source">
-              <span className="block" data-decision-default={d.key}><strong>Default:</strong> {d.def}</span>
-              <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
-              <span className="block" data-decision-session={d.key}><strong>Made in:</strong> {d.session}.</span>
+              <span className="block" data-decision-default={d.key}><strong>Default:</strong> <Said text={d.def} /></span>
+              <span className="block" data-decision-source={d.key}><strong>Source:</strong> <Said text={d.source} source /></span>
+              <span className="block" data-decision-session={d.key}><InternalOnly><strong>Made in:</strong> {d.session}.</InternalOnly></span>
             </Tip>
           </li>
         ))}

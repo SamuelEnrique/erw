@@ -65,8 +65,11 @@ export const REVIEWER_PAGES: readonly { path: string; under: boolean }[] = [
  * Samuel's ruling "batteries are out"): twelve notes one link from /data that describe a battery page, table or switch
  * or print a held grid's rows: grid_stress, demand_growth, grid_network_v3, stress_days, trader_view, curtailment,
  * caiso_curtailment_intervals, node_basis, ercot_disclosure_scoping, ercot_dam_esr_awards, ercot_sced_esr_hourly and
- * ercot_rtm_node_prices. No page a reviewer reaches links them by name. */
-export const NEVER = /batter|storage|shoulder|\/play(\/|$)|game|seller|\/demos(\/|$)|^\/grid\/(pjm|miso|nyiso|isone)(\/|$)|^\/data\/methods\/ask(_ercot)?([?#/]|$)|^\/data\/methods\/[^/?#]*(pjm|miso|nyis|isne|isone)|^\/data\/methods\/(datacenter_pays_algorithm|events|generator_earns[^/?#]*|iso_zone_prices_history|iso_dam_hub_prices|iso_trader_daily|capacity_and_ancillary|event_study|problem_sets|grid_stress|demand_growth|grid_network_v3|stress_days|trader_view|curtailment|caiso_curtailment_intervals|node_basis|ercot_disclosure_scoping|ercot_dam_esr_awards|ercot_sced_esr_hourly|ercot_rtm_node_prices)([?#/]|$)|^\/research\/(?!card(\/|$))[^/?#]+/i;
+ * ercot_rtm_node_prices. No page a reviewer reaches links them by name.
+ * Session 30080 (chain 970): the findings cards siting_gigawatt and siting_flexible, whose figures hold the Public Utility
+ * Commission of Texas's transmission charge (texas_transmission_matrix), held until its permission or the owner's word.
+ * lib/researchhide.ts reads this same list, so Research draws neither for a visitor. */
+export const NEVER = /batter|storage|shoulder|\/play(\/|$)|game|seller|\/demos(\/|$)|^\/grid\/(pjm|miso|nyiso|isone)(\/|$)|^\/data\/methods\/ask(_ercot)?([?#/]|$)|^\/data\/methods\/[^/?#]*(pjm|miso|nyis|isne|isone)|^\/data\/methods\/(datacenter_pays_algorithm|events|generator_earns[^/?#]*|iso_zone_prices_history|iso_dam_hub_prices|iso_trader_daily|capacity_and_ancillary|event_study|problem_sets|grid_stress|demand_growth|grid_network_v3|stress_days|trader_view|curtailment|caiso_curtailment_intervals|node_basis|ercot_disclosure_scoping|ercot_dam_esr_awards|ercot_sced_esr_hourly|ercot_rtm_node_prices)([?#/]|$)|^\/research\/(?!card(\/|$))[^/?#]+|siting_(gigawatt|flexible)/i;
 
 /** Session 12205 (chain 800, part E): the same grids named in the address's query (the Grid tool's and the Datacenters
  * page's ?grid=pjm, a list of grids, an area), which the path alone does not show. */

@@ -27,11 +27,12 @@ energy sector's branches, the loss items' parts) are not written: production and
 (eurostat_electricity_production_annual, eurostat_electricity_trade_annual), and the branches are a later table's. In this dataset
 Eurostat's final consumption (FC) includes the energy sector's own use: FC equals NRG_E plus the seven sectors, which the
 header counts within 1 GWh, the country years where it does not hold kept as Eurostat publishes them and listed in the run log
-(2025 so far gives the totals without the sectors). Checks that stop the run: a header not Eurostat's; a unit, frequency, product
+(the newest year gives its totals before most of its sectors). Checks that stop the run: a header not Eurostat's; a unit, frequency, product
 or balance item not expected; a value not a number; a key given twice; AFC not FC plus STATDIFF within 1 GWh in a country year
 that has all three. Countries kept: the EU's members, EFTA's and the official candidates, with EU27_2020, as
 eurostat_electricity_production_annual keeps them (the United Kingdom, Kosovo and the euro area aggregate left out). A blank has
-no row; zeros are kept; nothing is filled.
+no row; zeros are kept; nothing is filled. Each run asks for the whole dataset from 1990 and writes it as one snapshot, so a
+value that Eurostat withdraws leaves the table (session 30103: October 2026's file gave six EU totals of 2025, December's none).
 
     python warehouse/connectors/eurostat_electricity_consumption.py [--offline] [--out-dir DIR]
 
@@ -186,7 +187,7 @@ def main(argv=None):
             f"  access: {URL} and the balance items' names from {CODES_URL}",
             "License: public with acknowledgement (Eurostat's copyright notice, https://ec.europa.eu/eurostat/web/main/help/copyright-notice). Cite: Eurostat, nrg_cb_e. Eurostat bears no responsibility for this reshaping (GWh written as MWh).",
         ]
-        ip.write_csv(t, NAME, header, log, cols=COLS)
+        ip.write_snapshot(t, NAME, header, log, COLS)
         if not args.out_dir:
             ip.update_sources([dict(source=SOURCE, publisher="Eurostat (Statistical Office of the European Union)",
                                     report="Supply, transformation and consumption of electricity (nrg_cb_e)",

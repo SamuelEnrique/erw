@@ -7,7 +7,7 @@ import { Decisions } from "./Decisions";
 
 // Chain 820, session 15003 (part B): Decisions. A decision record is a question, two options (place, MW, assumptions),
 // the dollars and the tons of CO2 of each over a stated period, B less A, and every table read with its publisher,
-// license and the time it was read; one record fits one screen at 1280 px. Three worked records come from real rows
+// license and the time it was read; one record fits one screen at 1280 px. Four worked records come from real rows
 // (lib/decisionworked.ts); a reader's own come from the battery tab's "Record this comparison" and are kept in that
 // browser alone. Records are modeled, the carbon is at average rates, and no record says which option is better.
 // Reached from /internal/pages and by its address. Behind the internal view as every /internal page is: a 404 unless

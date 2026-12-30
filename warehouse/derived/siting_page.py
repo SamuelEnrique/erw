@@ -9,6 +9,8 @@ their prices are "Your load"'s own files (site/data/datacenter, warehouse/derive
     python warehouse/derived/siting_page.py --in-dir runs/archive_restore    # a table not in warehouse/output is read
                                                                              # from these directories, in order
     python warehouse/derived/siting_page.py --out-dir DIR                    # a trial: the files under DIR
+    python warehouse/derived/siting_page.py --peak-capacity                  # headroom.json's peak_capacity alone, from its
+                                                                             # table as it now stands (each night, session 30103)
 
 Files:
     nodes.json    every settlement point of node_basis_daily that is neither a hub nor a load zone: its id, its class and
@@ -314,6 +316,20 @@ def peak_capacity(path):
                                     "storage_mw": v.get("capacity_storage_mw"), "list": str(first.get("x_vintage", "")), "states": str(first.get("x_states", "")),
                                     "split_states": "" if pd.isna(first.get("x_split_states")) else str(first.get("x_split_states"))}
     return out
+
+
+def level_peak_capacity(out_dir, dirs=(), first=False):
+    """headroom.json with each grid's peak and capacity from the table as it now stands, every other key as it was
+    (session 30103). The refresh step keeps grid_peak_vs_capacity level with its publisher and no schedule built this
+    file, so the pages drew August's capacities after the table held November's."""
+    with open(os.path.join(out_dir, "headroom.json"), encoding="utf-8") as f:
+        hr = json.load(f)
+    now = peak_capacity(find(PEAKCAP_TABLE, list(dirs), first))
+    lost = sorted(set(hr.get("peak_capacity") or {}) - set(now))
+    if lost:
+        raise ValueError(f"{PEAKCAP_TABLE} no longer holds {', '.join(lost)}: headroom.json is left as it was")
+    hr["peak_capacity"] = now
+    write("headroom.json", hr, out_dir)
 
 
 PLACES_TABLE, TPIT_TABLE = "ercot_node_places", "ercot_transmission_projects"
@@ -883,7 +899,15 @@ def main(argv=None):
     ap.add_argument("--in-dir-first", action="store_true", help="session 712: read the --in-dir directories before warehouse/output")
     ap.add_argument("--internal", help="session 704: write the capacity prices per row to this file (outside the repository)")
     ap.add_argument("--rows", help="with --internal: the tab's rows and their capacity zones as JSON (node scripts/siting-files.mjs capzones)")
+    ap.add_argument("--peak-capacity", action="store_true", help="session 30103: level headroom.json's peak_capacity with its table and write nothing else")
     a = ap.parse_args(argv)
+    if a.peak_capacity:
+        try:
+            level_peak_capacity(a.out_dir, a.in_dir, a.in_dir_first)
+        except Exception as e:  # loud: the file stays as it was
+            print(f"FAILED: {e}", file=sys.stderr)
+            return 1
+        return 0
     try:
         path = find(NODE_TABLE, a.in_dir, a.in_dir_first)
         print(f"reading {path}")

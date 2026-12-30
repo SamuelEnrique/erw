@@ -105,7 +105,7 @@ export type Carbon = {
   // no intensity in the table, which the rate leaves out; the page names them beside the figure
   /** the hours held hour by hour: the window, the hours counted (price and intensity both held), each way's own-hours intensity, the grid's mean over the same hours */
   window: { from: string | null; to: string | null; hours: number; ways: Record<Way, number | null>; grid: number | null };
-  /** the grid's intensity by calendar year: the mean of its months held */
+  /** the grid's intensity by calendar year: the mean of its months held (yearlyCarbon says which) */
   years: { y: number; kg: number; months: number }[];
   /** the grid's intensity by month, as the table holds it */
   monthly: { m: string; kg: number }[];
@@ -157,10 +157,13 @@ export function windowCarbon(hourly: IntensityRow[], h: Record<Way, Hourly>, beh
   for (const k of WAYS) ways[k] = sums[k][1] > 0 ? sums[k][0] / sums[k][1] : null;
   return { from: iso(from), to: iso(to), hours, ways, grid: hours ? gridSum / hours : null };
 }
-/** The grid's intensity by calendar year: the mean of the months held. */
-export function yearlyCarbon(monthly: IntensityRow[]): Carbon["years"] {
+/** The grid's intensity by calendar year: the mean of the months held. Session 30078: a month short of some hours counts at the table's own
+ * figure over the hours it holds (over_held_hours, written where nine tenths of the month's hours are held), so that one missing day does not
+ * take a whole month out of a year. */
+export function yearlyCarbon(monthly: IntensityRow[], overHeld: IntensityRow[] = []): Carbon["years"] {
   const by = new Map<number, { sum: number; n: number }>();
-  for (const r of monthly) { const y = Number(r.ts_utc.slice(0, 4)); const a = by.get(y) ?? { sum: 0, n: 0 }; a.sum += r.value; a.n++; by.set(y, a); }
+  const whole = new Set(monthly.map((r) => monthKey(r.ts_utc)));
+  for (const r of [...monthly, ...overHeld.filter((o) => !whole.has(monthKey(o.ts_utc)))]) { const y = Number(r.ts_utc.slice(0, 4)); const a = by.get(y) ?? { sum: 0, n: 0 }; a.sum += r.value; a.n++; by.set(y, a); }
   return [...by.entries()].sort((a, b) => a[0] - b[0]).map(([y, a]) => ({ y, kg: a.sum / a.n, months: a.n }));
 }
 
@@ -357,8 +360,9 @@ export async function readAnswers(args: AnswerArgs): Promise<Answers> {
   const { grid, mw, l12, behind, rows, ruled } = args;
   const held = { flat: ruled.flat.months.length > 0, flex: ruled.flex.months.length > 0, shift: ruled.shift.months.length > 0 } as Record<Way, boolean>;
   const entity = `eia930:${BA[grid] ?? grid.toUpperCase()}`;
-  const [monthlyRaw, hourlyRaw, statusRaw, noticesRaw] = await Promise.all([
+  const [monthlyRaw, overRaw, hourlyRaw, statusRaw, noticesRaw] = await Promise.all([
     rows("series", { select: "ts_utc,value", table_name: "eq.carbon_intensity_monthly", entity: `eq.${entity}`, variable: "eq.intensity_demand", order: "ts_utc" }),
+    rows("series", { select: "ts_utc,value", table_name: "eq.carbon_intensity_monthly", entity: `eq.${entity}`, variable: "eq.intensity_demand_over_held_hours", order: "ts_utc" }),
     rows("series", { select: "ts_utc,value", table_name: "eq.carbon_intensity_hourly", entity: `eq.${entity}`, variable: "eq.intensity_demand", order: "ts_utc" }),
     grid === "ercot" ? rows("series", { select: "variable,ts_utc,value", table_name: "eq.ercot_large_load_status", entity: "eq.ercot:large_load", order: "ts_utc" }) : Promise.resolve([]),
     grid === "caiso" ? rows("events", { select: "event_date,event_type", table_name: "eq.caiso_grid_emergencies", order: "event_date.desc" }) : Promise.resolve([]),
@@ -372,7 +376,7 @@ export async function readAnswers(args: AnswerArgs): Promise<Answers> {
   for (const k of WAYS) months[k] = ruled[k].months.map((m) => ({ m: m.m, energy: m.energy, held: m.held }));
   const hourlyWays = {} as Record<Way, Hourly>;
   for (const k of WAYS) hourlyWays[k] = { prices: ruled.flat.prices, weights: ruled[k].weights };
-  const carbon = { l12: l12Carbon(monthly, months, l12), window: windowCarbon(hourly, hourlyWays, behind), years: yearlyCarbon(monthly), monthly: monthly.map((r) => ({ m: r.ts_utc.slice(0, 7), kg: r.value })), through: l12.at(-1) ?? null };
+  const carbon = { l12: l12Carbon(monthly, months, l12), window: windowCarbon(hourly, hourlyWays, behind), years: yearlyCarbon(monthly, overRaw.map((r) => ({ ts_utc: String(r.ts_utc), value: num(r.value) }))), monthly: monthly.map((r) => ({ m: r.ts_utc.slice(0, 7), kg: r.value })), through: l12.at(-1) ?? null };
   for (const k of WAYS) if (!held[k]) { carbon.l12[k] = { kgPerMwh: null, tonnesPerMw: null, energy: 0, months: 0, of: l12.length }; carbon.window.ways[k] = null; }
   const status: StatusRow[] = statusRaw.map((r) => ({ variable: String(r.variable), ts_utc: String(r.ts_utc), value: num(r.value) }));
   let notices: Notices = null;

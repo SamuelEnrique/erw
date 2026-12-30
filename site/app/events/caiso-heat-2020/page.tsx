@@ -24,7 +24,7 @@ const OUTAGE_HOURS_WORDS = "Read it with care: the comparison is each day's high
 // against 204.95 (2018) and 184.98 (2019) on the baseline days, which hold hydro. The ERW's rule leaves those hours out
 // (docs/methods/impossible_hours.md), applied to event_window_daily from its next build (Samuel's ruling of 30 November
 // 2026); the page says why its carbon is not there.
-const HYDRO_GAP_WORDS = "No carbon intensity of CAISO is drawn for the event's window: EIA's figures for CAISO hold no hydro from October 2019 to the morning of 24 August 2020, and its net generation leaves the hydro out too, so each day of the window would divide the CO2 by a net generation without it, while the baseline days of 2018 and 2019 hold it. The warehouse's own rule for those hours leaves them out (approved by Samuel on 30 November 2026), so the highest carbon intensity below is not held and the carbon chart has no line.";
+const HYDRO_GAP_WORDS = "No carbon intensity of CAISO is drawn for the event's window: EIA's figures for CAISO hold no hydro from October 2019 to the morning of 24 August 2020, and its net generation leaves the hydro out too, so each day of the window would divide the CO2 by a net generation without it, while the baseline days of 2018 and 2019 hold it. The warehouse's own rule for those hours leaves them out (since 30 November 2026), so the highest carbon intensity below is not held and the carbon chart has no line.";
 
 export default function CaisoHeat2020({ searchParams }: PageProps = {}) {
   return (

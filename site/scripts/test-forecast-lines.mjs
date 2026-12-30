@@ -199,7 +199,7 @@ quiet(page, "demand");
   scored.series.demand.with_weather_forecast = { ...dem.with_weather_forecast, days: 41, status: "scored" };
   save(TEX, scored);
   const s2 = draw(FIX, {});
-  check(s2.includes('data-fc-wwf-few="0"') && text(s2).includes("41 of the 30 days needed,") && !text(s2).includes("too few days to judge"), "with the days the file asks for, the heading no longer says too few");
+  check(s2.includes('data-fc-wwf-few="0"') && text(s2).includes("41 days (at least 30 are needed),") && !text(s2).includes("too few days to judge"), "with the days the file asks for, the heading no longer says too few");
   save(TEX, tex);
 }
 

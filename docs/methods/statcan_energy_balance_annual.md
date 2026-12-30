@@ -1,4 +1,4 @@
-# Canada's supply and demand of primary and secondary energy by province and fuel, a year, 1995 to 2024: production, trade, transfers, stocks, transformation and final use by sector (Statistics Canada, table 25-10-0029-01, the Report on Energy Supply and Demand)
+# Canada's supply and demand of primary and secondary energy by province and fuel, a year, from 1995: production, trade, transfers, stocks, transformation and final use by sector (Statistics Canada, table 25-10-0029-01, the Report on Energy Supply and Demand)
 
 Energy Research Warehouse (ERW), method note written in session 2380 (chain 112) for a table first written on 24 October 2026 (session 2383 of chain 112, its report `archive/sessions/SESSION_2383_REPORT.md`).
 
@@ -57,6 +57,8 @@ The header and docstring give no sign convention. The metadata's notes and the f
 - **Negative values elsewhere** are few: availability 6 rows (crude oil, diesel, NGLs, LPGs; the largest Alberta's crude oil, 2003, -195,037 TJ), net supply 60, final demand 1 (natural gas, Newfoundland and Labrador, 1999, -8 TJ).
 
 ## Canada's hydro and nuclear production against the generation table
+
+**The fuel's name since StatCan's file of 10 November 2026** is "Primary electricity, hydro, nuclear, and other renewables" (read on 25 December 2026): it now says what the figures below had shown. The series are the same, with the same vectors: of the 8,244 rows held from the file of November 2025, 7,951 are equal in the new one, and 293 are revised, 145 of them 2024's. The entity keeps the id it was first given, `primary_electricity_hydro_and_nuclear`; `node` and `x_fuel` give StatCan's words of the day. What follows was written of the earlier name.
 
 Session 2383 found the balance's production of "Primary electricity, hydro and nuclear" 33 to 55 TWh a year above the hydraulic and nuclear turbines of `statcan_electricity_generation_monthly`. **StatCan's metadata does not say why.** Member 7, the fuel, has no note; the only electricity note, 43 on secondary electricity, says gases from oil sands upgrading used for electricity are reported as still gas; nothing defines what primary electricity includes.
 

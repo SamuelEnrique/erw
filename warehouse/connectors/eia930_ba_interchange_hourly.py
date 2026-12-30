@@ -37,7 +37,6 @@ The tables are rebuilt whole each run, one file at a time, written straight to C
 import argparse
 import csv
 import datetime as dt
-import glob
 import os
 import sys
 import traceback
@@ -48,6 +47,7 @@ import requests
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import iso_prices as ip  # noqa: E402
+from eia930_region_hourly import is_csv, just_begun, newest_csv, posted  # noqa: E402
 
 CONNECTOR = "eia930_ba_interchange_hourly"
 BASE = "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/"
@@ -76,10 +76,9 @@ def tag(name):
 
 
 def saved_copy(name):
-    found = sorted(glob.glob(os.path.join(RAW_READ, CONNECTOR, "*", f"*{name}")))
-    if not found:
+    path = newest_csv(os.path.join(RAW_READ, CONNECTOR), name)
+    if not path:
         return None
-    path = found[-1]
     man = pd.read_csv(os.path.join(os.path.dirname(path), "manifest.csv"), dtype=str)
     m = man[man["file"] == os.path.basename(path)].iloc[-1]
     return path, ip.utc_iso(pd.Timestamp(m["retrieved_at"])), m.get("last_modified")
@@ -100,7 +99,11 @@ def download(names, run_id, log, skip_saved=False):
                 log(f"  {name}: {type(e).__name__} on try {attempt + 1}")
                 if attempt == 2:
                     raise
-        if r.status_code != 200 or not r.content.lstrip(b'\xef\xbb\xbf"').startswith(b"Balancing"):
+        if r.status_code != 200 or not is_csv(r.content):
+            if just_begun(name):
+                log(f"  {name}: HTTP {r.status_code}, {len(r.content)} bytes, not the CSV: EIA has not posted it yet")
+                print(f"  {name}: not posted yet", flush=True)
+                continue
             raise RuntimeError(f"{url}: HTTP {r.status_code}, {len(r.content)} bytes, not the CSV")
         log(f"downloaded {url}: {len(r.content):,} bytes, Last-Modified {r.headers.get('Last-Modified')}")
         print(f"  {name}: {len(r.content):,} bytes", flush=True)
@@ -193,6 +196,7 @@ def main(argv=None):
         if args.download_only:
             log.close()
             return 0
+        names = posted(names, saved_copy, log)
         # table 2 is one table per UTC year of the hour (eia930_ba_interchange_hourly_<year>, as eia930_subba_demand_hourly
         # is, session 612): about 2.6 million rows a year; one table of every year would be more than the validator reads
         paths = {PAIR_TABLE: os.path.join(ip.OUT_DIR, PAIR_TABLE + ".csv")}

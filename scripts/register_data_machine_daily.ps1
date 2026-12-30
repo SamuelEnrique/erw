@@ -30,6 +30,10 @@
 # elevation is needed. It does not start a missed run late (a run started hours late could hold the lock when the
 # runner's daily run wants it), never runs twice at once, is stopped after twenty hours (ruling 24 of 17 December 2026; six before), and runs on battery.
 #
+# At normal priority (session 30071, 22 December 2026). Task Scheduler's own default, 7, gives a task and everything it starts low disk
+# and low memory priority. Beside other work the archive step of one table then read 712 MB in 55 minutes; set to normal while it ran, it
+# read 753 MB in the next 15 seconds. 5 is the normal class with normal disk and memory priority.
+#
 # Idempotent: registering twice leaves one task. To remove it: scripts\unregister_data_machine_daily.ps1, or
 # schtasks /Delete /TN "ERW data machine daily". To see it: Get-ScheduledTask -TaskName "ERW data machine daily".
 param(
@@ -69,6 +73,7 @@ $action = New-ScheduledTaskAction -Execute $Bash -Argument $argument -WorkingDir
 $trigger = New-ScheduledTaskTrigger -Daily -At $At
 $principal = New-ScheduledTaskPrincipal -UserId $user -LogonType Interactive -RunLevel Limited
 $settings = New-ScheduledTaskSettingsSet -ExecutionTimeLimit (New-TimeSpan -Hours 20) -MultipleInstances IgnoreNew -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
+$settings.Priority = 5
 if ($Disabled) { $settings.Enabled = $false }
 
 $zone = (Get-TimeZone).Id
@@ -76,7 +81,7 @@ Write-Output "Task:      $TaskName"
 Write-Output "Runs:      $Bash $argument"
 Write-Output "From:      $Root"
 Write-Output "Starts:    every day at $At local time ($zone), while $user is logged on"
-Write-Output "Settings:  one instance (IgnoreNew), stopped after twenty hours, a missed run is not started late, runs on battery"
+Write-Output "Settings:  one instance (IgnoreNew), stopped after twenty hours, a missed run is not started late, runs on battery, normal priority (5)"
 Write-Output "Counted:   warehouse\raw\ercot_zone_prices\manifest.csv is $(if ($counted) { 'here' } else { 'NOT here' })"
 if ($Disabled) { Write-Output "Switched:  OFF (-Disabled). Turn it on with: Enable-ScheduledTask -TaskName `"$TaskName`"" }
 if ($DryRun) {

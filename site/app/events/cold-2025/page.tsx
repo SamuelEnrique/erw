@@ -49,8 +49,8 @@ export default function Cold2025({ searchParams }: PageProps = {}) {
             2025-01-26 against the same weekdays 364 and 728 days earlier.
           </p>
           <p>
-            It is the first event in the warehouse with prices beyond ERCOT&apos;s: the MISO, NYISO, ISO-NE and SPP hubs, from the second year of the hub price history
-            (session 64). PJM&apos;s prices are not public in the warehouse.
+            It is the first event in the warehouse with prices beyond ERCOT&apos;s: the MISO, NYISO, ISO-NE and SPP hubs, from the second year of the hub price history.
+            PJM&apos;s prices are not public in the warehouse.
           </p>
         </>
       }

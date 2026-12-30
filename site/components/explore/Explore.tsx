@@ -63,10 +63,11 @@ export async function Freshness({ tables, staleAfterDays = 3, detail }: { tables
   const stale = f.rows.filter((r) => r.days !== null && r.days > staleAfterDays);
   return (
     <div className={`mb-6 border-l-2 px-3 py-2 text-sm ${stale.length ? "border-accent bg-paper" : "border-rule"}`} data-fresh={stale.length ? "stale" : "fresh"}>
-      {f.rows.map((r) => (
-        <p key={r.table} data-fresh-table={r.table} data-last-run={r.lastRun ?? ""} data-ts-max={r.tsMax ?? ""}>
+      {/* session 30041 (row C990-48): the dated tables first; one the catalogue does not date is a quiet line after them, it read as an error */}
+      {[...f.rows].sort((a, b) => Number(a.lastRun === null) - Number(b.lastRun === null)).map((r) => (
+        <p key={r.table} className={r.lastRun === null ? "text-xs text-muted" : undefined} data-fresh-table={r.table} data-last-run={r.lastRun ?? ""} data-ts-max={r.tsMax ?? ""}>
           {r.lastRun === null ? (
-            <><code className="font-mono">{r.table}</code>: not in the site&apos;s catalogue.</>
+            <>The date <code className="font-mono">{r.table}</code> was last computed is not in the site&apos;s catalogue.</>
           ) : (
             <>
               {r.days !== null && r.days > staleAfterDays ? <strong>Stale since {longDay(r.lastRun)}. </strong> : null}

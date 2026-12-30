@@ -217,7 +217,15 @@ def main():
         outs = [Out(t) for t in TABLES]
         hourly, daily, monthly = outs
         span, short = [], {}
+        own = None
+        if ih.applies(TABLES[0]):
+            # session 30078 (Samuel's yes of 22 December 2026): California's CO2 from 12 December 2023 to the join is the ERW's own computation,
+            # from CAISO's own gas and generation (caiso_join.rebuilt_hours): EIA counted geothermal, biomass and battery charging as gas
+            raw = em.read_extract(em.latest_extract(cj.BA))
+            own = cj.rebuilt_hours(cj.true_hours(raw.set_index(pd.to_datetime(raw["ts_utc"], utc=True))))
         for code, x in extracts.items():
+            src = cj.source_of if code == cj.BA and own is not None else (lambda s: base["source"])
+            cut = cj.mixed if code == cj.BA and own is not None else (lambda s, v: s != s)
             for var, (co2, col, _, _) in sorted(PAIRS.items()):  # the file sorted by entity, variable, ts_utc
                 e = emis[(emis["ba"] == code) & (emis["variable"] == co2)][["entity", "ts_utc", "value", "geo", "ba"]]
                 j = e.merge(x[["ts_utc", col]].rename(columns={col: "mwh"}), on="ts_utc")
@@ -232,6 +240,10 @@ def main():
                     j = j[~gap]
                     k = cj.true_hours(j.set_index(pd.to_datetime(j["ts_utc"], utc=True)))
                     j = k.assign(ts_utc=k.index.strftime("%Y-%m-%dT%H:%M:%SZ")).reset_index(drop=True)
+                    n0 = len(j)
+                    j = cj.rebuild_rate(j, var, own)
+                    log(f"  {code} {var}: {int(cj.rebuilt(j['ts_utc']).sum())} hours from {cj.REBUILT_FROM} to the join rebuilt on CAISO's own supply, "
+                        f"{n0 - len(j)} of them left out (CAISO's file does not hold them)")
                 if code == cj.BA and var == cj.VARIABLE:
                     # session 82: from the join California's generation is CAISO's own, written by caiso_join.py --apply
                     # (the next step of the daily run); EIA's generation is never written for those hours
@@ -239,14 +251,14 @@ def main():
                 if not len(j):
                     continue
                 span += [j["ts_utc"].min(), j["ts_utc"].max()]
-                hourly.add(j.assign(variable=var, freq="PT1H", value=(j["co2"] * 1000 / j["mwh"]).map(r4), **base))
+                hourly.add(j.assign(variable=var, freq="PT1H", value=(j["co2"] * 1000 / j["mwh"]).map(r4), **{**base, "source": src(j["ts_utc"])}))
                 j = j.assign(day=j["ts_utc"].str[:10])
                 g = j.groupby(["entity", "geo", "ba", "day"]).agg(co2=("co2", "sum"), mwh=("mwh", "sum"),
                                                                    n=("co2", "size")).reset_index()
-                g = g[g["n"] == 24]
+                g = g[(g["n"] == 24) & ~cut(g["day"], var)]
                 daily.add(pd.DataFrame({"entity": g["entity"], "variable": var, "ts_utc": g["day"] + "T00:00:00Z",
                                         "value": (g["co2"] * 1000 / g["mwh"]).map(r4), "geo": g["geo"], "ba": g["ba"],
-                                        "freq": "P1D", **base}))
+                                        "freq": "P1D", **{**base, "source": src(g["day"])}}))
                 # a month is written only when every UTC day of it is complete
                 g = g.assign(month=g["day"].str[:7])
                 m = g.groupby(["entity", "geo", "ba", "month"]).agg(co2=("co2", "sum"), mwh=("mwh", "sum"),
@@ -254,16 +266,17 @@ def main():
                 m = m[m["days"] == pd.to_datetime(m["month"] + "-01").dt.days_in_month]
                 monthly.add(pd.DataFrame({"entity": m["entity"], "variable": var, "ts_utc": m["month"] + "-01T00:00:00Z",
                                           "value": (m["co2"] * 1000 / m["mwh"]).map(r4), "geo": m["geo"], "ba": m["ba"],
-                                          "freq": "P1M", **base}))
+                                          "freq": "P1M", **{**base, "source": src(m["month"])}}))
                 log(f"  {code} {var}: {len(j)} hours, {len(g)} complete days, {len(m)} complete months")
                 # session 7022 (done-line request 44): beside the complete months, every month's hours held, and where at
                 # least MOST_HOURS of its hours are held the month's CO2 over its MWh in those hours; the short days named
                 h, short_named = held_months(j)
+                h = h[~cut(h["month"], var)]
                 for col, name, unit in (("hours", var + "_hours_held", "count"), ("value", var + "_over_held_hours", base["unit"])):
                     k = h[h[col].notna()]
                     monthly.add(pd.DataFrame({"entity": k["entity"], "variable": name, "ts_utc": k["month"] + "-01T00:00:00Z",
                                               "value": k[col], "geo": k["geo"], "ba": k["ba"], "freq": "P1M",
-                                              **{**base, "unit": unit}}))
+                                              **{**base, "unit": unit, "source": src(k["month"])}}))
                 if short_named:
                     short[f"{code} {var}"] = short_named
                     log(f"  {code} {var}: short days of the last twelve months: {short_named}")
@@ -286,6 +299,11 @@ def main():
             f"hours from {ih.CISO_NO_HYDRO[0]} to {ih.CISO_NO_HYDRO[1]} (hour starts, both included), in which EIA's file "
             "holds no hydro, are not written at all; EIA's California hours of 2023-11 to 2025-12-02 are read one hour "
             "earlier. A day short of an hour is not a complete day, and its month is not written. Nothing is filled.",
+            f"California from {cj.REBUILT_FROM} to {cj.JOIN} (session 30078, docs/methods/eia930_caiso_break.md): the ERW's own computation, not a "
+            "figure EIA printed. EIA's file counted geothermal and biomass plants and battery charging as natural gas; the CO2 here is EIA's less its gas "
+            f"CO2 plus CAISO's own gas MWh x {cj.F_GAS} tCO2, over CAISO's own net generation (intensity_generation) or, with EIA's trade added, over EIA's "
+            f"demand (intensity_demand). Those rows carry source {cj.SOURCE_JOIN}; CAISO's hours are warehouse/metadata/caiso_gas_window.csv. The UTC day "
+            f"{cj.REBUILT_FROM[:10]} and the month {cj.REBUILT_FROM[:7]} of intensity_generation lie on both sides and are not written.",
         ] if ih.applies(TABLES[0]) else []) + [
             "Denominators (session 34): the Demand and Net generation columns of the same EIA workbooks the CO2 comes from "
             "(sheet Published Hourly Data), from the emissions connector's extracts: " + "; ".join(used),

@@ -11,7 +11,7 @@ import type { Contract, Summary } from "@/lib/contracts";
 
 function token(): string {
   const t = process.env.INTERNAL_COSTS_TOKEN ?? "";
-  if (t.length < 24) throw new DataError("this server holds no internal token (INTERNAL_COSTS_TOKEN)");
+  if (t.length < 24) throw new DataError("this server is not set up to read the contracts");
   return t;
 }
 

@@ -7,6 +7,8 @@
 // as it is.
 //
 // The table has no column that classifies a row, so the class is derived from the fields it has, by this rule:
+//   0. held: "Our figure" says "license needed" (session 30104): a grid's price that waits for a license is not given in
+//      the note, nor its gap, so the row can be counted and not compared.
 //   1. assumption: "Our figure" states no price per MWh (the cost of capital, the years counted). The row sets one of
 //      the page's defaults beside a published assumption; it is not a price that could agree or differ.
 //   2. agree: a price row whose gap (the first signed number of "Gap", ours less theirs) is within AGREE_USD.
@@ -18,7 +20,7 @@
 /** The tolerance within which a price row counts as agreeing, USD per MWh. */
 export const AGREE_USD = 1;
 
-export type CrossKind = "agree" | "retail" | "assumption" | "differ";
+export type CrossKind = "agree" | "retail" | "assumption" | "differ" | "held";
 export type CrossRow = { ours: string; published: string; gap: number | null; kind: CrossKind };
 
 /** A markdown cell as a reader sees it: links to their words, no code ticks, no emphasis marks. */
@@ -27,6 +29,7 @@ const cells = (line: string) => line.trim().replace(/^\|/, "").replace(/\|$/, ""
 
 /** The class of one row, by the rule above. */
 export function kindOf(ours: string, published: string, gap: number | null): CrossKind {
+  if (/license needed/i.test(ours)) return "held";
   if (!/per MWh/i.test(ours)) return "assumption";
   if (gap !== null && Math.abs(gap) <= AGREE_USD) return "agree";
   if (/customers/i.test(published) && /cents per kWh/i.test(published)) return "retail";
@@ -60,13 +63,14 @@ export function crossChecks(md: string | undefined): CrossRow[] {
 
 /** How many rows of each class. */
 export function crossCounts(rows: CrossRow[]): Record<CrossKind, number> {
-  const n: Record<CrossKind, number> = { agree: 0, retail: 0, assumption: 0, differ: 0 };
+  const n: Record<CrossKind, number> = { agree: 0, retail: 0, assumption: 0, differ: 0, held: 0 };
   for (const r of rows) n[r.kind] += 1;
   return n;
 }
 
 /** The words of the counts, for the page's foot: "3 agree within USD 1; 3 are retail prices, which include delivery;
- * 2 are assumptions, set beside the page's own". Each part only when its count is above 0. */
+ * 2 are assumptions, set beside the page's own". Each part only when its count is above 0; since session 30104 the rows
+ * that wait for a license are counted last. */
 export function crossWords(rows: CrossRow[]): string {
   const n = crossCounts(rows);
   const parts: string[] = [];
@@ -74,5 +78,6 @@ export function crossWords(rows: CrossRow[]): string {
   if (n.retail) parts.push(`${n.retail} ${n.retail === 1 ? "is a retail price, which includes" : "are retail prices, which include"} delivery`);
   if (n.assumption) parts.push(`${n.assumption} ${n.assumption === 1 ? "is an assumption" : "are assumptions"}, set beside the page's own`);
   if (n.differ) parts.push(`${n.differ} ${n.differ === 1 ? "differs" : "differ"} by more than USD ${AGREE_USD}`);
+  if (n.held) parts.push(`${n.held} ${n.held === 1 ? "waits" : "wait"} for a license`);
   return parts.join("; ");
 }

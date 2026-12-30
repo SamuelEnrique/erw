@@ -1,4 +1,4 @@
-# The value of construction put in place in the United States by type and owner, data centers and power among it, a month, January 1993 to August 2026 (U.S. Census Bureau, Construction Spending, C30)
+# The value of construction put in place in the United States by type and owner, data centers and power among it, a month, from January 1993 (U.S. Census Bureau, Construction Spending, C30)
 
 Energy Research Warehouse (ERW), method note written in session 2261 (chain 102) for a table first written on 24 October 2026 (session 2258).
 

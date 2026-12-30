@@ -72,7 +72,7 @@ class View(unittest.TestCase):
     def test_an_old_row_reads_its_kind_and_grid_from_its_own_columns(self):
         old = self.r["rows"][0]
         self.assertEqual(old["kind"], "ppa")
-        self.assertIn("extracted before session 2232", old["kindBasis"])
+        self.assertIn("as first extracted", old["kindBasis"])
         self.assertEqual(old["grid"], "PJM")
         self.assertEqual(old["gridBasis"], "the main grid of MD")
         self.assertEqual(self.r["rows"][2]["gridBasis"], "named in a story")

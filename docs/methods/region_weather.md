@@ -31,6 +31,8 @@ The weighted mean of the region's stations, written only for an hour every one o
 
 ## Build
 
+Since session 30103 (25 December 2026) a refresh runs the connector with `--extend`: the stations, offsets and weights stay as chosen, and Local Climatological Data v2 is asked, one request a station, from 30 days before the newest hour held. Those days are read again, for reports that came late; a station that gives fewer than 90 percent of its held hours the same stops the run (one that holds less than a day of them is not judged). A first build asks for some 3,700 files.
+
     python warehouse/connectors/noaa_region_weather.py --fetch-only     # the pulls, no lock
     python warehouse/lock.py run --task <task> -- <python> warehouse/connectors/noaa_region_weather.py
 

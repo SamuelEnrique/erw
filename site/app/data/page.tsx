@@ -16,6 +16,7 @@ import { DOCS, render } from "@/lib/markdown";
 import { attempt } from "@/lib/supabase";
 import { scrollRegion } from "@/lib/cells";   // session 1586: the scrolling <pre> blocks reachable by keyboard (AccessLint, 67 on /data)
 import site from "@/data/site.json";
+import { siteOpen } from "@/lib/openpages";  // session 30076: a visitor may download once the site is open
 import { fullView } from "@/lib/fullview";             // chain 800, session 13012 (P8): the internal view's form alone (lib/fullpaths.ts)
 import { withoutRepoText } from "@/lib/repolinks";
 import { Tip } from "@/components/tool/ToolPage";
@@ -130,6 +131,7 @@ export default async function Data() {
   // /internal/full/data for the internal cookie alone (lib/fullpaths.ts), keeps them. `gh` draws a repository file: a link
   // in the internal view's form, its name alone in the reviewer's
   const full = fullView();
+  const down = full || siteOpen();
   const gh = (file: string, words: string) => (full ? <a href={`${site.repository}/blob/main/${file}`}>{words}</a> : <code className="font-mono" data-repo-file={file}>{words}</code>);
   const refused = (table: string) => { const r = refusal(table); return r && !full ? withoutRepoText(r) : r; };
   // session 14000 (look B, the mockup "Data"): the tables the Datacenters tool names (lib/pages.ts), as /about's lineage map
@@ -287,7 +289,7 @@ export default async function Data() {
                       ) : r.in_live_set === "yes" ? (
                         // session 13516 (laptop audit LB40): drawn on the server for the internal view's form alone, so a
                         // reviewer's HTML holds no download address (the form is marked by lib/fullview.ts)
-                        full ? <a href={`/api/download?table=${r.table_name}`}>Download CSV</a> : <span>On this site</span>
+                        down ? <a href={`/api/download?table=${r.table_name}`}>Download CSV</a> : <span>On this site</span>
                       ) : (
                         <span className="text-muted" title="Not in the site's live set; Redivis version 1 is pending release">Not yet released</span>
                       )}
@@ -417,8 +419,9 @@ export default async function Data() {
         <p className="mt-3 max-w-3xl text-xs text-muted">
           The citation each package writes: <code className="font-mono">{PACKAGES_CITATION}</code>
         </p>
-        {/* session 13516 (laptop audit LB40): drawn on the server for the internal view's form alone (lib/fullview.ts) */}
-        {full ? (
+        {/* session 13516 (laptop audit LB40): drawn on the server for the internal view's form alone (lib/fullview.ts); session
+            30076: and for every reader once the site is open (lib/openpages.ts) */}
+        {down ? (
         <p className="mt-2 max-w-3xl text-xs text-muted">
           The site&apos;s own download (Download CSV, above) opens with the table&apos;s provenance header, each line beginning with{" "}
           <code className="font-mono">#</code> (the source report, its address, when it was retrieved), then the line{" "}

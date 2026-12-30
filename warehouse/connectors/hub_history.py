@@ -31,6 +31,7 @@ nyiso_*_zone_prices, isone_*_zone_prices) into the history: the history grows by
 """
 
 import argparse
+import csv
 import datetime as dt
 import glob
 import os
@@ -509,6 +510,12 @@ def fill_from_nodes(log, run_id):
     return added
 
 
+def running_years():
+    """ERCOT's local year of today and of tomorrow (two years on 31 December alone)."""
+    now = pd.Timestamp.now(tz=ERCOT_TZ)
+    return {now.year, (now + pd.Timedelta(days=1)).year}
+
+
 def append_ercot(run=None):
     """The daily step: ERCOT's live hub rows after each year's newest interval, into the history. Returns 0 or 1."""
     import subprocess
@@ -524,6 +531,8 @@ def append_ercot(run=None):
         if run(["split", "--family", ERCOT_HISTORY]) != 0:
             raise RuntimeError("consolidate.py split failed: nothing appended")
         added = 0
+        with open(os.path.join(ip.ROOT, "warehouse", "metadata", "table_migrations.csv"), encoding="utf-8", newline="") as f:
+            members = {r["old_table"] for r in csv.DictReader(f) if r["new_table"] == ERCOT_HISTORY}
         for market, (live, base) in ERCOT_LIVE.items():
             p = os.path.join(ip.OUT_DIR, live + ".csv")
             if not os.path.exists(p):
@@ -535,10 +544,19 @@ def append_ercot(run=None):
                 name = f"{base}_{y}"
                 mp = os.path.join(ip.OUT_DIR, name + ".csv")
                 if not os.path.exists(mp):
-                    raise RuntimeError(f"{name}: no member of {ERCOT_HISTORY} for {y} (warehouse/metadata/table_migrations.csv); "
-                                       f"{len(g):,} live rows of {market} not appended")
+                    # tomorrow's year counts: the day-ahead prices of 1 January are posted on 31 December
+                    if name not in members or y not in running_years():
+                        raise RuntimeError(f"{name}: no member of {ERCOT_HISTORY} for {y} (warehouse/metadata/table_migrations.csv); "
+                                           f"{len(g):,} live rows of {market} not appended")
+                    # session 30104, row C1003-132: the running year's file begins with its first live rows; ERCOT's
+                    # workbook of the year replaces them when a person reads it, as for every other year
+                    with open(mp, "w", encoding="utf-8", newline="") as f:
+                        f.write(f"# Energy Research Warehouse (ERW): {name}, ERCOT's hub prices of {y}, begun from {live}'s rows\n"
+                                f"# Source: each row's own (its source, source_url and retrieved_at), as {live} holds it.\n"
+                                "# License: public. ERCOT's public market reports.\n" + ",".join(ip.SERIES_COLS) + "\n")
+                    log(f"  {name}: begun, the first rows of {y}")
                 held = ip.read_series(mp)
-                newest = held["ts_utc"].max()
+                newest = held["ts_utc"].max() if len(held) else ""
                 g = g[g["ts_utc"] > newest]
                 log(f"  {name}: {len(held):,} rows to {newest}; {len(g):,} rows of {live} after it")
                 if not len(g):

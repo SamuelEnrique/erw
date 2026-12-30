@@ -1,20 +1,33 @@
 # ERW status
 
-Generated 2026-12-22 17:04 UTC by `warehouse/metadata/build_status.py`, which the daily run regenerates after coverage; the daily workflow commits it. Every number below is read from `warehouse/metadata/coverage.csv`, `warehouse/metadata/run_status.csv` or Supabase.
+Generated 2026-12-29 17:24 UTC by `warehouse/metadata/build_status.py`, which the daily run regenerates after coverage; the daily workflow commits it. Every number below is read from `warehouse/metadata/coverage.csv`, `warehouse/metadata/run_status.csv` or Supabase.
 
 ## Tables
 
 | | Tables | Rows |
 |---|---|---|
-| All | 733 | 202,118,198 |
-| Public | 616 | 177,761,578 |
-| Internal (never shown publicly) | 117 | 24,356,620 |
+| All | 733 | 204,363,962 |
+| Public | 616 | 179,999,140 |
+| Internal (never shown publicly) | 117 | 24,364,822 |
 
-Newest table refresh: 2026-12-22 16:04:28 UTC. Validator: 729 of 733 tables pass. Per-table detail: [`docs/coverage.md`](docs/coverage.md).
+Newest table refresh: 2026-12-29 16:21:22 UTC. Validator: 729 of 733 tables pass. Per-table detail: [`docs/coverage.md`](docs/coverage.md).
 
 ## Health gate
 
-**Open.** The latest daily run on GitHub (2026-12-22) has 0 failed tables outside the known-gap list below. While the gate is closed, no session adds a new source or a new tool (`PRIORITIES.md`); fixing the failures, or a human adding one to the list, opens it. `python warehouse/metadata/build_status.py --gate` exits 1 while it is closed.
+**Closed.** The latest daily run on GitHub (2026-12-29) has 1 failed table outside the known-gap list below: `portwatch_chokepoint_transits`. While the gate is closed, no session adds a new source or a new tool (`PRIORITIES.md`); fixing the failures, or a human adding one to the list, opens it. `python warehouse/metadata/build_status.py --gate` exits 1 while it is closed.
+
+### Behind their publishers
+
+**Closed.** 6 public tables stand behind their publisher by more than its own rhythm allows (one period, never less than 4 days nor more than 45: `warehouse/freshness.py`, from `warehouse/metadata/rhythms.csv`). The same `--gate` command exits 1 while there is one. 4 more wait for a publisher that is itself late, and 26 are stopped by a rule the ERW keeps.
+
+| Table | Days past due | Allowed | Why |
+|---|---|---|---|
+| `energy_charts_belgium_hourly` | 65 | 4 | we hold 2026-10-23; the next period is due on 2026-10-25; last asked on 2026-10-24 |
+| `energy_charts_central_europe` | 65 | 4 | we hold 2026-10-23; the next period is due on 2026-10-25; last asked on 2026-10-24 |
+| `energy_charts_italy_power` | 65 | 4 | we hold 2026-10-22; the next period is due on 2026-10-25; last asked on 2026-10-24 |
+| `energy_charts_portugal_power` | 65 | 4 | we hold 2026-10-22; the next period is due on 2026-10-25; last asked on 2026-10-24 |
+| `energy_charts_southeast_europe_daily` | 65 | 4 | we hold 2026-10-22; the next period is due on 2026-10-25; last asked on 2026-10-24 |
+| `rrc_lease_production_monthly` | 63 | 31 | we hold 2026-07-01; the publisher had 2026-09-01 on None; we last asked on 2026-10-01 |
 
 ### Known gaps
 
@@ -36,9 +49,9 @@ Failures a human has accepted for now (`warehouse/metadata/known_gaps.csv`, edit
 
 | Workflow | Last run (UTC) | Outcome |
 |---|---|---|
-| daily prices, on GitHub | 2026-12-22 16:19 | 155 ok, 1 failed, 88 gap, 3 skipped (table results of that day) |
+| daily prices, on GitHub | 2026-12-29 16:36 | 142 ok, 2 failed, 108 gap, 2 skipped (table results of that day) |
 | daily run, local | 2026-10-19 23:20 | 941 gap (table results of that day) |
-| latest prices, every 15 minutes | 2026-12-22 17:02 | 39 hubs and zones in `latest_prices` (newest retrieval) |
+| latest prices, every 15 minutes | 2026-12-29 17:17 | 39 hubs and zones in `latest_prices` (newest retrieval) |
 
 A table that failed is not written that day; nothing partial is. The reasons are in `warehouse/metadata/run_status.csv`.
 
@@ -48,11 +61,12 @@ A table that failed is not written that day; nothing partial is. The reasons are
 |---|---|---|
 | `coverage` | 20260929T185935Z | price_board_carbon: input tables ['carb_auction_allowance_prices'] are not in warehouse/output; fixed in 670ba69 (session 33); recorded in session 34 from the j |
 | `ercot_as_prices` | 20261105T234655Z | RuntimeError: https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13091 failed after 4 attempts: RuntimeError('HTTP 503 for https://www.ercot.co |
+| `portwatch_chokepoint_transits` | 20261229T153102Z | RuntimeError: PortWatch chokepoint6 offset 0: the shared quota was spent on 5 tries: PortWatch error {'code': 429, 'message': 'Unable to perform query. Too many |
 | `price_board` | 20261127T152708Z | FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/erw/erw/warehouse/output/eia_fuel_spot_prices.csv' |
 
 ## Open gaps
 
-Days a per-day connector could not write complete, re-checked against the table with the connector's own completeness rule. Recorded gap days: 2400; filled since: 1363; closed as known gaps: 609 (`eia930_all_emissions` 496, `eia930_all_storage` 113; the rows of warehouse/metadata/known_gaps.csv keyed <table>:gap_days); open: 428.
+Days a per-day connector could not write complete, re-checked against the table with the connector's own completeness rule. Recorded gap days: 2867; filled since: 1788; closed as known gaps: 609 (`eia930_all_emissions` 496, `eia930_all_storage` 113; the rows of warehouse/metadata/known_gaps.csv keyed <table>:gap_days); open: 470.
 
 | Table | Day | State | First recorded reason |
 |---|---|---|---|
@@ -258,79 +272,88 @@ Days a per-day connector could not write complete, re-checked against the table 
 | `eia930_all_emissions` | 2026-12-13 | still incomplete in the table | 5 of 24 hours with co2_emissions_oil; not written for this day |
 | `eia930_all_emissions` | 2026-12-14 | still incomplete in the table | 19 of 24 hours with co2_emissions_oil; not written for this day |
 | `eia930_all_emissions` | 2026-12-18 | still incomplete in the table | 5 of 24 hours with co2_emissions_oil; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_consumed; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_consumed; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_consumed; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_consumed; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_consumed; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_consumed; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_consumed; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_exported; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_exported; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_exported; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_exported; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_exported; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_exported; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_exported; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_imported; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_imported; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_imported; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_imported; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_imported; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_imported; not written for this day |
-| `eia930_all_emissions` | 2026-12-20 | still incomplete in the table | 5 of 24 hours with co2_emissions_imported; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_consumed; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_consumed; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_consumed; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_consumed; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_consumed; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_consumed; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_consumed; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_exported; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_exported; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_exported; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_exported; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_exported; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_exported; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_exported; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_imported; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_imported; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_imported; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_imported; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_imported; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_imported; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 0 of 24 hours with co2_emissions_imported; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_coal; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_coal; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_coal; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_coal; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_generated; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_generated; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_generated; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_generated; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_generated; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_natural_gas; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_natural_gas; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_natural_gas; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_natural_gas; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_natural_gas; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_oil; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_oil; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_oil; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_other; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_other; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_other; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_other; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 5 of 24 hours with co2_emissions_other; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 6 of 24 hours with co2_emissions_coal; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 6 of 24 hours with co2_emissions_generated; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 6 of 24 hours with co2_emissions_natural_gas; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 6 of 24 hours with co2_emissions_other; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 8 of 24 hours with co2_emissions_coal; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 8 of 24 hours with co2_emissions_generated; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 8 of 24 hours with co2_emissions_natural_gas; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 8 of 24 hours with co2_emissions_oil; not written for this day |
-| `eia930_all_emissions` | 2026-12-21 | still incomplete in the table | 8 of 24 hours with co2_emissions_other; not written for this day |
+| `eia930_all_emissions` | 2026-12-23 | still incomplete in the table | 23 of 24 hours with co2_emissions_coal; not written for this day |
+| `eia930_all_emissions` | 2026-12-23 | still incomplete in the table | 23 of 24 hours with co2_emissions_consumed; not written for this day |
+| `eia930_all_emissions` | 2026-12-23 | still incomplete in the table | 23 of 24 hours with co2_emissions_exported; not written for this day |
+| `eia930_all_emissions` | 2026-12-23 | still incomplete in the table | 23 of 24 hours with co2_emissions_generated; not written for this day |
+| `eia930_all_emissions` | 2026-12-23 | still incomplete in the table | 23 of 24 hours with co2_emissions_imported; not written for this day |
+| `eia930_all_emissions` | 2026-12-23 | still incomplete in the table | 23 of 24 hours with co2_emissions_natural_gas; not written for this day |
+| `eia930_all_emissions` | 2026-12-23 | still incomplete in the table | 23 of 24 hours with co2_emissions_oil; not written for this day |
+| `eia930_all_emissions` | 2026-12-23 | still incomplete in the table | 23 of 24 hours with co2_emissions_other; not written for this day |
+| `eia930_all_emissions` | 2026-12-24 | still incomplete in the table | 14 of 24 hours with co2_emissions_oil; not written for this day |
+| `eia930_all_emissions` | 2026-12-25 | still incomplete in the table | 0 of 24 hours with co2_emissions_oil; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_consumed; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_consumed; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_consumed; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_consumed; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_consumed; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_consumed; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_consumed; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_exported; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_exported; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_exported; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_exported; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_exported; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_exported; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_exported; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_imported; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_imported; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_imported; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_imported; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_imported; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_imported; not written for this day |
+| `eia930_all_emissions` | 2026-12-27 | still incomplete in the table | 5 of 24 hours with co2_emissions_imported; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_consumed; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_consumed; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_consumed; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_consumed; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_consumed; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_consumed; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_consumed; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_exported; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_exported; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_exported; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_exported; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_exported; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_exported; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_exported; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_imported; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_imported; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_imported; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_imported; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_imported; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_imported; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 0 of 24 hours with co2_emissions_imported; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_coal; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_coal; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_coal; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_coal; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_generated; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_generated; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_generated; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_generated; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_generated; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_natural_gas; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_natural_gas; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_natural_gas; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_natural_gas; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_natural_gas; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_oil; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_oil; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_oil; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_other; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_other; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_other; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_other; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 5 of 24 hours with co2_emissions_other; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 6 of 24 hours with co2_emissions_coal; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 6 of 24 hours with co2_emissions_generated; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 6 of 24 hours with co2_emissions_natural_gas; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 6 of 24 hours with co2_emissions_other; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 8 of 24 hours with co2_emissions_coal; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 8 of 24 hours with co2_emissions_generated; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 8 of 24 hours with co2_emissions_natural_gas; not written for this day |
+| `eia930_all_emissions` | 2026-12-28 | still incomplete in the table | 8 of 24 hours with co2_emissions_other; not written for this day |
 | `eia930_all_emissions` | ciso 2018-07-20..2026-08-19 | a range recorded by a history build (run_status.csv) | 275 UTC days without 24 hours with co2_emissions_coal, not written (first 2018-07-20, 2019-05-28, 2019-08-25; last 2026-08-19) |
 | `eia930_all_emissions` | ciso 2018-07-20..2026-08-20 | a range recorded by a history build (run_status.csv) | 10 UTC days without 24 hours with co2_emissions_natural_gas, not written (first 2018-07-20, 2019-08-25, 2019-12-19; last 2026-08-20) |
 | `eia930_all_emissions` | ciso 2018-07-20..2026-09-27 | a range recorded by a history build (run_status.csv) | 189 UTC days without 24 hours with co2_emissions_oil, not written (first 2018-07-20, 2019-03-15, 2019-03-16; last 2026-09-27) |
@@ -340,6 +363,9 @@ Days a per-day connector could not write complete, re-checked against the table 
 | `eia930_all_emissions` | ciso 2026-10-21..2026-10-27 | a range recorded by a history build (run_status.csv) | 7 UTC days without 24 hours with co2_emissions_coal, not written (first 2026-10-21, 2026-10-22, 2026-10-23; last 2026-10-27) |
 | `eia930_all_emissions` | ciso 2026-10-30..2026-11-04 | a range recorded by a history build (run_status.csv) | 5 UTC days without 24 hours with both CO2 values, not written (first 2026-10-30, 2026-10-31, 2026-11-01; last 2026-11-04) |
 | `eia930_all_emissions` | ciso 2026-11-10..2026-11-19 | a range recorded by a history build (run_status.csv) | 4 UTC days without 24 hours with both CO2 values, not written (first 2026-11-10, 2026-11-15, 2026-11-18; last 2026-11-19) |
+| `eia930_all_emissions` | ciso 2026-12-23..2026-12-26 | a range recorded by a history build (run_status.csv) | 4 UTC days without 24 hours with co2_emissions_oil, not written (first 2026-12-23, 2026-12-24, 2026-12-25; last 2026-12-26) |
+| `eia930_all_emissions` | ciso 2026-12-23..2026-12-27 | a range recorded by a history build (run_status.csv) | 5 UTC days without 24 hours with co2_emissions_oil, not written (first 2026-12-23, 2026-12-24, 2026-12-25; last 2026-12-27) |
+| `eia930_all_emissions` | ciso 2026-12-23..2026-12-28 | a range recorded by a history build (run_status.csv) | 6 UTC days without 24 hours with co2_emissions_oil, not written (first 2026-12-23, 2026-12-24, 2026-12-25; last 2026-12-28) |
 | `eia930_all_emissions` | isne 2024-07-19..2026-09-27 | a range recorded by a history build (run_status.csv) | 366 UTC days without 24 hours with co2_emissions_coal, not written (first 2024-07-19, 2024-07-20, 2024-07-21; last 2026-09-27) |
 | `eia930_all_emissions` | isne 2024-09-06..2026-09-27 | a range recorded by a history build (run_status.csv) | 318 UTC days without 24 hours with co2_emissions_oil, not written (first 2024-09-06, 2024-09-07, 2024-09-08; last 2026-09-27) |
 | `eia930_all_emissions` | isne 2026-10-10..2026-10-15 | a range recorded by a history build (run_status.csv) | 6 UTC days without 24 hours with co2_emissions_oil, not written (first 2026-10-10, 2026-10-11, 2026-10-12; last 2026-10-15) |
@@ -372,10 +398,17 @@ Days a per-day connector could not write complete, re-checked against the table 
 | `eia930_all_emissions` | isne 2026-12-13..2026-12-19 | a range recorded by a history build (run_status.csv) | 4 UTC days without 24 hours with co2_emissions_oil, not written (first 2026-12-13, 2026-12-14, 2026-12-18; last 2026-12-19) |
 | `eia930_all_emissions` | isne 2026-12-13..2026-12-20 | a range recorded by a history build (run_status.csv) | 5 UTC days without 24 hours with co2_emissions_oil, not written (first 2026-12-13, 2026-12-14, 2026-12-18; last 2026-12-20) |
 | `eia930_all_emissions` | isne 2026-12-13..2026-12-21 | a range recorded by a history build (run_status.csv) | 6 UTC days without 24 hours with co2_emissions_oil, not written (first 2026-12-13, 2026-12-14, 2026-12-18; last 2026-12-21) |
+| `eia930_all_emissions` | isne 2026-12-13..2026-12-22 | a range recorded by a history build (run_status.csv) | 7 UTC days without 24 hours with co2_emissions_oil, not written (first 2026-12-13, 2026-12-14, 2026-12-18; last 2026-12-22) |
+| `eia930_all_emissions` | isne 2026-12-14..2026-12-23 | a range recorded by a history build (run_status.csv) | 7 UTC days without 24 hours with co2_emissions_oil, not written (first 2026-12-14, 2026-12-18, 2026-12-19; last 2026-12-23) |
+| `eia930_all_emissions` | isne 2026-12-18..2026-12-24 | a range recorded by a history build (run_status.csv) | 6 UTC days without 24 hours with co2_emissions_oil, not written (first 2026-12-18, 2026-12-19, 2026-12-20; last 2026-12-24) |
+| `eia930_all_emissions` | isne 2026-12-18..2026-12-25 | a range recorded by a history build (run_status.csv) | 7 UTC days without 24 hours with co2_emissions_oil, not written (first 2026-12-18, 2026-12-19, 2026-12-20; last 2026-12-25) |
+| `eia930_all_emissions` | isne 2026-12-18..2026-12-26 | a range recorded by a history build (run_status.csv) | 8 UTC days without 24 hours with co2_emissions_oil, not written (first 2026-12-18, 2026-12-19, 2026-12-20; last 2026-12-26) |
+| `eia930_all_emissions` | isne 2026-12-18..2026-12-27 | a range recorded by a history build (run_status.csv) | 9 UTC days without 24 hours with co2_emissions_oil, not written (first 2026-12-18, 2026-12-19, 2026-12-20; last 2026-12-27) |
+| `eia930_all_emissions` | isne 2026-12-19..2026-12-28 | a range recorded by a history build (run_status.csv) | 9 UTC days without 24 hours with co2_emissions_oil, not written (first 2026-12-19, 2026-12-20, 2026-12-21; last 2026-12-28) |
 | `eia930_all_emissions` | miso 2018-07-02..2026-09-27 | a range recorded by a history build (run_status.csv) | 2982 UTC days without 24 hours with co2_emissions_oil, not written (first 2018-07-02, 2018-07-03, 2018-07-04; last 2026-09-27) |
 | `eia930_all_emissions` | pjm 2026-10-31..2026-11-04 | a range recorded by a history build (run_status.csv) | 5 UTC days without 24 hours with both CO2 values, not written (first 2026-10-31, 2026-11-01, 2026-11-02; last 2026-11-04) |
 | `eia930_all_emissions` | swpp 2026-11-01..2026-11-04 | a range recorded by a history build (run_status.csv) | 4 UTC days without 24 hours with both CO2 values, not written (first 2026-11-01, 2026-11-02, 2026-11-03; last 2026-11-04) |
-| `eia930_all_interchange` | pairs | names no single day (run_status.csv): listed, not re-checked | 363 pair-days with fewer than 24 hours not written: AECI-MISO 2026-12-21 (6 h); AECI-SIKE 2026-12-21 (6 h); AECI-SPA 2026-12-21 (6 h); AECI- |
+| `eia930_all_interchange` | pairs | names no single day (run_status.csv): listed, not re-checked | 370 pair-days with fewer than 24 hours not written: AECI-MISO 2026-12-28 (6 h); AECI-SIKE 2026-12-28 (6 h); AECI-SPA 2026-12-28 (6 h); AECI- |
 | `eia930_all_storage` | 2025-12-05 | still incomplete in the table | session 325 re-check (EIA's API, electricity/rto/fuel-type-data BAT, ERCO asked again from 2025-12-01): still incomplete |
 | `eia930_all_storage` | 2025-12-06 | still incomplete in the table | session 325 re-check (EIA's API, electricity/rto/fuel-type-data BAT, ERCO asked again from 2025-12-01): still incomplete |
 | `eia930_erco_demand` | 2026-09-04 | still incomplete in the table | session 325 re-check (EIA's API, electricity/rto/region-data, asked again for the last 50 days): still incomplete |
@@ -389,6 +422,11 @@ Days a per-day connector could not write complete, re-checked against the table 
 | `eia930_swpp_demand` | 2026-09-29 | still incomplete in the table | session 325 re-check (EIA's API, electricity/rto/region-data, asked again for the last 50 days): still incomplete |
 | `eia930_swpp_demand` | 2026-11-10 | still incomplete in the table | demand_forecast_mw: 6 of 24 hours (18 missing, 0 published as null; first missing ['2026-11-10T06:00:00Z', '2026-11-10T07:00:00Z', '2026-11- |
 | `eia930_swpp_demand` | 2026-11-11 | still incomplete in the table | demand_forecast_mw: 18 of 24 hours (6 missing, 0 published as null; first missing ['2026-11-11T00:00:00Z', '2026-11-11T01:00:00Z', '2026-11- |
+| `eia_retail_electricity_prices` | 2026-12-29 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: iso_prices.BudgetExhausted: publisher di |
+| `eia_retail_fuel_prices` | 2026-12-29 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: iso_prices.BudgetExhausted: publisher di |
+| `eia_retail_sales_monthly` | 2026-12-29 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: iso_prices.BudgetExhausted: publisher di |
+| `eia_sector_energy_consumption_monthly` | 2026-12-29 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: iso_prices.BudgetExhausted: publisher di |
+| `eia_state_generation_monthly` | 2026-12-29 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: iso_prices.BudgetExhausted: publisher di |
 | `ercot_storage_dam` | 2026-11-20 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: stopped after 15 minutes, nothing writte |
 | `ercot_storage_dam` | 2026-11-22 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: stopped after 15 minutes, nothing writte |
 | `ercot_storage_dam` | 2026-11-23 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: stopped after 15 minutes, nothing writte |
@@ -415,6 +453,13 @@ Days a per-day connector could not write complete, re-checked against the table 
 | `ercot_storage_dam` | 2026-12-20 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: stopped after 15 minutes, nothing writte |
 | `ercot_storage_dam` | 2026-12-21 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: stopped after 15 minutes, nothing writte |
 | `ercot_storage_dam` | 2026-12-22 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: stopped after 15 minutes, nothing writte |
+| `ercot_storage_dam` | 2026-12-23 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: stopped after 15 minutes, nothing writte |
+| `ercot_storage_dam` | 2026-12-24 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: stopped after 15 minutes, nothing writte |
+| `ercot_storage_dam` | 2026-12-25 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: stopped after 15 minutes, nothing writte |
+| `ercot_storage_dam` | 2026-12-26 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: stopped after 15 minutes, nothing writte |
+| `ercot_storage_dam` | 2026-12-27 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: stopped after 15 minutes, nothing writte |
+| `ercot_storage_dam` | 2026-12-28 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: stopped after 15 minutes, nothing writte |
+| `ercot_storage_dam` | 2026-12-29 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: stopped after 15 minutes, nothing writte |
 | `iso_hub_prices_history` | 2025-09-03 | still incomplete in the table | day incomplete: .H.INTERNAL_HUB: 95 rows, expected 96, missing 1 (first ['2025-09-03T04:45:00Z']), extra 0 |
 | `iso_hub_prices_history` | 2025-09-10 | still incomplete in the table | day incomplete: 1 intervals longer than 5 minutes (a missing time stamp), first at N.Y.C. 2025-09-10T15:41:00Z |
 | `iso_hub_prices_history` | 2025-09-15 | still incomplete in the table | day incomplete: .H.INTERNAL_HUB: 94 rows, expected 96, missing 2 (first ['2025-09-15T06:30:00Z', '2025-09-15T07:15:00Z']), extra 0 |
@@ -473,14 +518,25 @@ Days a per-day connector could not write complete, re-checked against the table 
 | `isone_rtm_zone_prices` | 2026-12-10 | still incomplete in the table | day incomplete: .H.INTERNAL_HUB: 95 rows, expected 96, missing 1 (first ['2026-12-10T05:00:00Z']), extra 0; .Z.CONNECTICUT: 95 rows, expecte |
 | `isone_rtm_zone_prices` | 2026-12-12 | still incomplete in the table | day incomplete: .H.INTERNAL_HUB: 95 rows, expected 96, missing 1 (first ['2026-12-12T05:15:00Z']), extra 0; .Z.CONNECTICUT: 95 rows, expecte |
 | `isone_rtm_zone_prices` | 2026-12-19 | still incomplete in the table | day incomplete: .H.INTERNAL_HUB: 95 rows, expected 96, missing 1 (first ['2026-12-19T06:30:00Z']), extra 0; .Z.CONNECTICUT: 95 rows, expecte |
+| `isone_rtm_zone_prices` | 2026-12-25 | still incomplete in the table | day incomplete: .H.INTERNAL_HUB: 95 rows, expected 96, missing 1 (first ['2026-12-26T04:45:00Z']), extra 0; .Z.CONNECTICUT: 95 rows, expecte |
+| `isone_rtm_zone_prices` | 2026-12-26 | still incomplete in the table | day incomplete: .H.INTERNAL_HUB: 95 rows, expected 96, missing 1 (first ['2026-12-26T05:15:00Z']), extra 0; .Z.CONNECTICUT: 95 rows, expecte |
 | `isone_rtm_zone_prices_hourly` | 2026-10-02 | still incomplete in the table | RTM_HOURLY 2026-10-02 failed after 4 attempts: EmptyDataError('No columns to parse from file') |
 | `isone_rtm_zone_prices_hourly` | 2026-10-09 | still incomplete in the table | RTM_HOURLY 2026-10-09 failed after 4 attempts: EmptyDataError('No columns to parse from file') |
 | `isone_rtm_zone_prices_hourly` | 2026-11-24 | still incomplete in the table | day incomplete: .H.INTERNAL_HUB: 23 rows, expected 24, missing 1 (first ['2026-11-24T18:00:00Z']), extra 0; .Z.CONNECTICUT: 23 rows, expecte |
 | `isone_rtm_zone_prices_hourly` | 2026-12-11 | still incomplete in the table | day incomplete: .H.INTERNAL_HUB: 23 rows, expected 24, missing 1 (first ['2026-12-11T10:00:00Z']), extra 0; .Z.CONNECTICUT: 23 rows, expecte |
 | `isone_rtm_zone_prices_hourly` | 2026-12-12 | still incomplete in the table | day incomplete: .H.INTERNAL_HUB: 23 rows, expected 24, missing 1 (first ['2026-12-12T05:00:00Z']), extra 0; .Z.CONNECTICUT: 23 rows, expecte |
+| `large_load_rules` | 2026-12-29 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: failed: 1 requests, 0 new rows; the requ |
+| `large_load_rules` | 2026-12-29 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: failed: 1 requests, 0 new rows; the requ |
+| `large_load_rules` | 2026-12-29 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: failed: 1 requests, 0 new rows; the requ |
+| `large_load_rules` | 2026-12-29 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: failed: 1 requests, 0 new rows; the requ |
+| `large_load_rules` | 2026-12-29 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: failed: 1 requests, 0 new rows; the requ |
+| `large_load_rules` | 2026-12-29 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: failed: 1 requests, 0 new rows; the requ |
+| `large_load_rules` | 2026-12-29 | not on this machine, not verifiable here | publisher did not answer within the budget (15 minutes of wall clock); asked again by the next run: failed: 7 requests, 0 new rows; the requ |
 | `spp_rtm_hub_prices` | 2026-11-30 | still incomplete in the table | SPP has no daily RTBM file for 2026-11-30 and its interval file for 2026-11-30 15:40:00-06:00 is missing: SPP RTBM interval 2026-11-30 15:40 |
 | `spp_rtm_hub_prices` | 2026-12-01 | still incomplete in the table | SPP has no daily RTBM file for 2026-12-01 and its interval file for 2026-12-01 14:30:00-06:00 is missing: SPP RTBM interval 2026-12-01 14:30 |
 | `spp_rtm_hub_prices` | 2026-12-07 | still incomplete in the table | SPP has no daily RTBM file for 2026-12-07 and its interval file for 2026-12-07 15:45:00-06:00 is missing: SPP RTBM interval 2026-12-07 15:45 |
 | `spp_rtm_hub_prices` | 2026-12-12 | still incomplete in the table | SPP has no daily RTBM file for 2026-12-12 and its interval file for 2026-12-12 16:10:00-06:00 is missing: SPP RTBM interval 2026-12-12 16:10 |
 | `spp_rtm_hub_prices` | 2026-12-14 | still incomplete in the table | SPP has no daily RTBM file for 2026-12-14 and its interval file for 2026-12-14 15:40:00-06:00 is missing: SPP RTBM interval 2026-12-14 15:40 |
 | `spp_rtm_hub_prices` | 2026-12-15 | still incomplete in the table | SPP has no daily RTBM file for 2026-12-15 and its interval file for 2026-12-15 18:00:00-06:00 is missing: SPP RTBM interval 2026-12-15 18:00 |
+| `spp_rtm_hub_prices` | 2026-12-23 | still incomplete in the table | SPP has no daily RTBM file for 2026-12-23 and its interval file for 2026-12-23 21:10:00-06:00 is missing: SPP RTBM interval 2026-12-23 21:10 |
+| `spp_rtm_hub_prices` | 2026-12-28 | still incomplete in the table | SPP has no daily RTBM file for 2026-12-28 and its interval file for 2026-12-28 11:30:00-06:00 is missing: SPP RTBM interval 2026-12-28 11:30 |

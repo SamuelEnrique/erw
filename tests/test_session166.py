@@ -20,6 +20,8 @@ from unittest import mock
 
 import pandas as pd
 
+from open_pages import OPEN  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "supabase"))
 import load  # noqa: E402
@@ -173,7 +175,7 @@ class NoPageLive(unittest.TestCase):
     def test_release_has_no_live_page(self):
         # but the owner's four of 30 November 2026 (session 11808)
         src = open(os.path.join(ROOT, "site", "lib", "release.ts"), encoding="utf-8").read()
-        self.assertEqual(re.findall(r'^\s*"(/[^"]*)":\s*"live"', src, re.M), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
+        self.assertEqual(re.findall(r'^\s*"(/[^"]*)":\s*"live"', src, re.M), OPEN)
 
 
 if __name__ == "__main__":

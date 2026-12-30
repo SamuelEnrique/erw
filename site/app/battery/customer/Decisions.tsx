@@ -1,3 +1,4 @@
+import { Said } from "@/components/Internal";
 import { SiteLink as Link } from "@/components/SiteLink";
 import { Tip } from "@/components/tool/ToolPage";
 
@@ -70,10 +71,10 @@ export function CustomerBatteryDecisions() {
       <ul className="mt-2 max-w-3xl list-disc space-y-1 pl-5 text-sm" data-decision-count={CUSTOMER_BATTERY_DECISIONS.length}>
         {CUSTOMER_BATTERY_DECISIONS.map((d) => (
           <li key={d.key} data-decision={d.key}>
-            {d.text}
+            <Said text={d.text} />
             <Tip id={`decision-7504-${d.key}`} label="this choice's default and source">
-              <span className="block" data-decision-default={d.key}><strong>Default:</strong> {d.def}</span>
-              <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
+              <span className="block" data-decision-default={d.key}><strong>Default:</strong> <Said text={d.def} /></span>
+              <span className="block" data-decision-source={d.key}><strong>Source:</strong> <Said text={d.source} source /></span>
             </Tip>
           </li>
         ))}

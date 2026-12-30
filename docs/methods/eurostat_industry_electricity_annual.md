@@ -1,4 +1,4 @@
-# European industry's electricity by NACE activity, 2017 to 2024 (Eurostat's nrg_d_indq_n)
+# European industry's electricity by NACE activity, from 2017 (Eurostat's nrg_d_indq_n)
 
 Energy Research Warehouse (ERW), method note written in session 2815 (chain 143) for a table first written on 26 October 2026 (session 2818).
 

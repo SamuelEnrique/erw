@@ -10,6 +10,8 @@ U.S. Nuclear Regulatory Commission (NRC), Advanced Reactors, "Who We're Working 
 
 ## Vintage and revision
 
+Since session 30103 (25 December 2026) the pages are read under `https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with`, where the NRC moved them (`/advanced-reactor-app-proj` and `/pre-app-activities`). The list still links some projects by their old address too: each is taken once, by the new one, and keeps the `event_id` it had.
+
 The pages as read on 23 October 2026 (the application list last reviewed 18 June 2026, the pre-application page 22 October 2026). Snapshots (ceiling eight requests on that day: the two lists and six project pages).
 
 ## Shape and variables

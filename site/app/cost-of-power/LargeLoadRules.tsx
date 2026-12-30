@@ -177,7 +177,7 @@ export function LargeLoadRules({ opened, address }: { opened: Opened; address: s
                   <td className="px-2 py-1.5">{l.state}</td>
                   <td className="px-2 py-1.5">{l.rule ? <Tip tip={`The ERW's classification: ${l.region}.`} plain>{GRID_WORDS[l.grid] ?? l.grid}</Tip> : GRID_WORDS[l.grid] ?? l.grid}</td>
                   {l.held || !l.rule ? (
-                    <>{["Status", "Date", ...FIELDS.map((f) => FIELD_HEAD[f])].map((h) => <td key={h} className="px-2 py-1.5"><Blank tip={HELD_ROW_TIP(l.utility)} what={h} /></td>)}</>
+                    <td colSpan={2 + FIELDS.length} className="px-2 py-1.5"><Blank tip={HELD_ROW_TIP(l.utility)} what="Every field of this rule" /></td>
                   ) : (
                     <>
                       <td className="px-2 py-1.5"><Tip tip={statusTip(l.rule)} data={{ "llr-status": l.rule.status }}>{l.rule.status}</Tip></td>
@@ -226,11 +226,9 @@ export function LargeLoadRules({ opened, address }: { opened: Opened; address: s
             {/* a held change is its utility's name alone: with a state chosen its state is not known, so it is not drawn */}
             {heldChanges.map((h) => (
               <tr key={h.id} className="border-b border-rule align-top" data-llr-change={h.id} data-llr-held="1">
-                <td className="px-2 py-1.5"><Blank tip={HELD_ROW_TIP(h.utility)} table={CHANGES_TABLE} what="Date" /></td>
-                <td className="px-2 py-1.5"><Blank tip={HELD_ROW_TIP(h.utility)} table={CHANGES_TABLE} what="Region" /></td>
+                <td colSpan={2} className="px-2 py-1.5"><Blank tip={HELD_ROW_TIP(h.utility)} table={CHANGES_TABLE} what="Date and region" /></td>
                 <td className="px-2 py-1.5">{h.utility}</td>
-                <td className="px-2 py-1.5"><Blank tip={HELD_ROW_TIP(h.utility)} table={CHANGES_TABLE} what="What happened" /></td>
-                <td className="px-2 py-1.5"><Blank tip={HELD_ROW_TIP(h.utility)} table={CHANGES_TABLE} what="Rule it changed" /></td>
+                <td colSpan={2} className="px-2 py-1.5"><Blank tip={HELD_ROW_TIP(h.utility)} table={CHANGES_TABLE} what="What happened, and the rule it changed" /></td>
               </tr>
             ))}
           </tbody>

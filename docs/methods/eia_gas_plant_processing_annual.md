@@ -1,4 +1,4 @@
-# Natural gas plant processing a year, 1967 to 2024: gas processed, extraction loss and liquids extracted, for the U.S., the states, the federal offshore and EIA's pairs of producing and processing areas (EIA, Natural Gas Annual)
+# Natural gas plant processing a year, from 1967: gas processed, extraction loss and liquids extracted, for the U.S., the states, the federal offshore and EIA's pairs of producing and processing areas (EIA, Natural Gas Annual)
 
 Energy Research Warehouse (ERW), method note written in session 2289 (chain 104) for a table first written on 24 October 2026 (session 2287 of chain 104, its report `archive/sessions/SESSION_2287_REPORT.md`).
 

@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-12-22T18:13Z",
+ "written": "2026-12-28T18:17Z",
  "green_days": 0,
- "counted_to": "2026-12-21",
+ "counted_to": "2026-12-27",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -7741,6 +7741,449 @@
    "stale": [
     {
      "at": "2026-12-21T16:03",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    }
+   ]
+  },
+  "2026-12-22": {
+   "rows": 718,
+   "failed": 0,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 3,
+     "retried": 0,
+     "failed": 0,
+     "runs": 99
+    },
+    "daily prices": {
+     "ok": 20,
+     "skipped": 10,
+     "retried": 1,
+     "failed": 0,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 19,
+     "skipped": 7,
+     "retried": 0,
+     "failed": 0,
+     "runs": 26
+    },
+    "latest prices": {
+     "ok": 97,
+     "skipped": 3,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 74,
+     "skipped": 3,
+     "retried": 1,
+     "failed": 0,
+     "runs": 78
+    },
+    "local:lab-desktop": {
+     "ok": 4,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 4
+    },
+    "local:portable-laptop": {
+     "ok": 24,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 24
+    },
+    "local:samueloldlaptop": {
+     "ok": 3,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 3
+    }
+   },
+   "failures": [],
+   "stale": [
+    {
+     "at": "2026-12-22T15:51",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    }
+   ]
+  },
+  "2026-12-23": {
+   "rows": 880,
+   "failed": 1,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "daily prices": {
+     "ok": 20,
+     "skipped": 10,
+     "retried": 1,
+     "failed": 0,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 20,
+     "skipped": 7,
+     "retried": 0,
+     "failed": 0,
+     "runs": 27
+    },
+    "latest prices": {
+     "ok": 97,
+     "skipped": 3,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 235,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 1,
+     "runs": 238
+    },
+    "local:lab-desktop": {
+     "ok": 42,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 42
+    },
+    "local:samueloldlaptop": {
+     "ok": 3,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 3
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-23T09:29",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "git pull --rebase exit 1: committed here, not pushed"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-23T15:43",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    }
+   ]
+  },
+  "2026-12-24": {
+   "rows": 729,
+   "failed": 2,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 485,
+     "skipped": 3,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "daily prices": {
+     "ok": 19,
+     "skipped": 12,
+     "retried": 1,
+     "failed": 1,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 20,
+     "skipped": 7,
+     "retried": 0,
+     "failed": 0,
+     "runs": 27
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 79,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 1,
+     "runs": 81
+    },
+    "local:lab-desktop": {
+     "ok": 30,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 30
+    },
+    "local:portable-laptop": {
+     "ok": 3,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 3
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-24T01:34",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "git push exit 1"
+    },
+    {
+     "at": "2026-12-24T15:49",
+     "workflow": "daily prices",
+     "step": "board_tests",
+     "reason": "the board's tests refused the run's board; put back as committed (runs/daily_board_tests.out)"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-24T15:45",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    }
+   ]
+  },
+  "2026-12-25": {
+   "rows": 792,
+   "failed": 1,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 475,
+     "skipped": 5,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "daily prices": {
+     "ok": 21,
+     "skipped": 10,
+     "retried": 0,
+     "failed": 1,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 19,
+     "skipped": 8,
+     "retried": 0,
+     "failed": 0,
+     "runs": 27
+    },
+    "latest prices": {
+     "ok": 97,
+     "skipped": 3,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 152,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 0,
+     "runs": 153
+    },
+    "local:lab-desktop": {
+     "ok": 14,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 14
+    },
+    "local:portable-laptop": {
+     "ok": 1,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    },
+    "local:samueloldlaptop": {
+     "ok": 3,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 3
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-25T17:43",
+     "workflow": "daily prices",
+     "step": "redivis_upload",
+     "reason": "WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=None, read=False, redirect=None, status=None)) after connection broken by 'MustDowngradeError('Could not complete the HttpVersion.h3 han"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-25T16:01",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    }
+   ]
+  },
+  "2026-12-26": {
+   "rows": 862,
+   "failed": 1,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 5,
+     "retried": 0,
+     "failed": 0,
+     "runs": 101
+    },
+    "daily prices": {
+     "ok": 36,
+     "skipped": 11,
+     "retried": 0,
+     "failed": 1,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 19,
+     "skipped": 9,
+     "retried": 0,
+     "failed": 0,
+     "runs": 28
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 5,
+     "retried": 0,
+     "failed": 0,
+     "runs": 101
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 199,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 0,
+     "runs": 200
+    },
+    "local:portable-laptop": {
+     "ok": 2,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 2
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-26T17:49",
+     "workflow": "daily prices",
+     "step": "redivis_upload",
+     "reason": "WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=None, read=False, redirect=None, status=None)) after connection broken by 'MustDowngradeError('Could not complete the HttpVersion.h3 han"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-26T15:47",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    }
+   ]
+  },
+  "2026-12-27": {
+   "rows": 730,
+   "failed": 2,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "daily prices": {
+     "ok": 21,
+     "skipped": 10,
+     "retried": 0,
+     "failed": 1,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 17,
+     "skipped": 10,
+     "retried": 0,
+     "failed": 0,
+     "runs": 27
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 84,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 1,
+     "runs": 86
+    },
+    "weekly vacuum": {
+     "ok": 1,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-27T00:18",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "push to main refused: 1 failing tests: the suite stopped before naming a test"
+    },
+    {
+     "at": "2026-12-27T17:24",
+     "workflow": "daily prices",
+     "step": "redivis_upload",
+     "reason": "FAIL price_board_peak_offpeak: RuntimeError: refused: 5,742 rows would shrink the rolling-window table below the 5,751 rows last uploaded (2026-12-24T16:57:42Z); if that is intended, --allow-shrink pr"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-27T15:41",
      "workflow": "daily prices",
      "step": "ercot_as_prices",
      "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"

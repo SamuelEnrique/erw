@@ -5,6 +5,7 @@ import re
 import shutil
 import subprocess
 import unittest
+from open_pages import OPEN  # noqa: E402  (session 30079: the one list)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
@@ -44,7 +45,7 @@ class ThePage(unittest.TestCase):
 
     def test_in_no_menu(self):
         self.assertIn('{ href: "/ai-energy", label: "Energy per AI query, as published"', src("site", "lib", "pages.ts"))   # session 11405 and chain 795: in the menu
-        self.assertNotIn('"/ai-energy"', src("site", "lib", "release.ts"))   # in review without a line of its own
+        self.assertEqual('"/ai-energy"' in src("site", "lib", "release.ts"), "/ai-energy" in OPEN)   # in review without a line of its own; its line comes when it opens
 
     def test_the_fold_and_the_note_are_one_list(self):
         keys = re.findall(r'\{ key: "([a-z0-9-]+)", session: "', src("site", "app", "ai-energy", "Decisions.tsx"))

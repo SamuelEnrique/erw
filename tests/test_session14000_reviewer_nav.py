@@ -65,12 +65,13 @@ class TheReviewersMenu(unittest.TestCase):
         self.assertIn('import { REVIEWER_NAV } from "@/lib/reviewer";', nav)
         self.assertIn("{reviewer ? REVIEWER_NAV.map((n) => (", nav)
         # the reviewer's branch is links only: no <details>, no dropdown, before the visitor's and internal view's menus
-        branch = nav[nav.index("{reviewer ? REVIEWER_NAV.map((n) => ("):nav.index(")) : MENUS.map((g, gi) => {")]
+        branch = nav[nav.index("{reviewer ? REVIEWER_NAV.map((n) => ("):nav.index(")) : menus.map((g, gi) => {")]
         self.assertNotIn("<details", branch)
         self.assertNotIn("<summary", branch)
         self.assertIn("data-reviewer-nav={n.href}", branch)
         # the internal view wins over the reviewer's (as before) and keeps lib/pages.ts's menus
-        self.assertIn("const reviewer = useReviewer() && !internal;", nav)
+        self.assertIn("const narrow = useReviewer() && !internal;", nav)
+        self.assertIn("const reviewer = siteOpen() ? known : narrow;", nav)  # session 30077: the visitor's menu once the site is open
         self.assertNotIn("REVIEWER_MENUS", nav)
         # the route check asks the HTML for the six by their data attribute
         routes = src("site", "scripts", "check-routes.mjs")

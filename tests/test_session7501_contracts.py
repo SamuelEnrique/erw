@@ -13,6 +13,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
 REP = os.path.join(ROOT, "replication", "contracts")
@@ -59,7 +61,7 @@ class ThePageAndTheLibrary(unittest.TestCase):
         self.assertIn('<Link href="/data/methods/contracts">', page)
 
     def test_the_page_stays_in_review_and_keeps_what_it_had(self):
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/contracts":\s*"review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/contracts", r"\s*"))
         page = src("site", "app", "contracts", "page.tsx")
         for words in ("Three limits of this record", "What a row is", "What this cannot see", "How a buyer's names are brought together", "What the ranking is, and is not",
                       "What a megawatt stated is, and what this leaves out", "FERC's terms for this data", "Contracts new and gone, by quarter"):

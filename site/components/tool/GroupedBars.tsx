@@ -7,6 +7,7 @@
 // Session 2201 (chain 086): the SVG is wrapped in BarsHover, a small client component that draws the brand's hover card
 // (fog, a rule-colored edge, the group's label, each series named in its color with its figure in mono) for the group
 // under the pointer or under the keyboard's arrows; the SVG itself, its <title> a group and every figure are as before.
+import { isTime, toRight } from "@/lib/timeaxis";
 import { BarsHover, type BarCard } from "./BarsHover";
 
 /** A series' color, by the token's role: the highlighted series is the accent, the one beside it ink. Session 1878
@@ -88,7 +89,7 @@ export function GroupedBars({ id, groups, series, unit, label, partialWords = "I
   }));
   return (
     <BarsHover id={id} cards={cards} left={L} right={R} width={W}>
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label={label} data-bars={id}>
+    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label={label} data-bars={id} {...(isTime(groups.map((g) => g.label)) ? { "data-time-axis": "1", style: toRight(W, L, R, at - 24) } : {})}>
       <defs>
         {series.map((s, k) => (
           <pattern key={k} id={`${id}-hatch-${k}`} width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -99,11 +100,11 @@ export function GroupedBars({ id, groups, series, unit, label, partialWords = "I
       {ticks.map((t) => (
         <g key={t}>
           <line x1={L} x2={W - R} y1={y(t)} y2={y(t)} style={{ stroke: t === 0 ? "var(--color-ink)" : "var(--color-rule)" }} strokeWidth={t === 0 ? 1 : 0.75} />
-          <text x={L - 6} y={y(t) + 4} textAnchor="end" style={{ fill: "var(--color-muted)" }}>{t.toLocaleString("en-US")}</text>
+          <text data-scale="1" x={L - 6} y={y(t) + 4} textAnchor="end" style={{ fill: "var(--color-muted)" }}>{t.toLocaleString("en-US")}</text>
         </g>
       ))}
-      <text x={L - 46} y={14} style={{ fill: "var(--color-muted)" }}>{unit}</text>
-      <g data-direct-labels="1">
+      <text data-names="1" x={L - 46} y={14} style={{ fill: "var(--color-muted)" }}>{unit}</text>
+      <g data-direct-labels="1" data-names="1">
         {placed.map((t) => (
           <g key={t.text}>
             {t.hatch ? <rect x={t.x} y={5} width="10" height="10" fill={`url(#${id}-hatch-0)`} style={{ stroke: COLOR[series[0].tone] }} strokeWidth="0.75" /> : null}

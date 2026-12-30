@@ -1,13 +1,17 @@
 #!/usr/bin/env python3
-"""Great Britain's gas consumption and meters a year by country and region, 2005 to 2024, domestic and non-domestic, weather
+"""Great Britain's gas consumption and meters a year by country and region, from 2005, domestic and non-domestic, weather
 corrected, as the Department for Energy Security and Net Zero (DESNZ) publishes them in its Subnational gas consumption
 statistics (session 2698, chain 135, the session's third own choice; the companion of session 2693's electricity table, from the
 same publisher, host and licence; the ERW held Great Britain's gas only nationally).
 
 Energy Research Warehouse (ERW) connector. One series table, warehouse/output/desnz_gb_regional_gas_consumption_annual.csv, from
-one workbook (no key), a sheet a year:
+one workbook (no key), a sheet a year, whose address names its edition ("..._2005-<last year>.xlsx"). DESNZ posts a new one each
+December, so each run takes the newest that DESNZ's page links (session 30103), never the page's other workbook, which is not
+corrected for weather:
 
-    https://assets.publishing.service.gov.uk/media/69f9bf208f3213f7384ecae6/Subnational_gas_consumption_statistics_2005-2024.xlsx
+    https://www.gov.uk/government/statistics/regional-and-local-authority-gas-consumption-statistics
+
+The source id keeps the name of the first edition read, 2005 to 2024, whichever edition the rows come from (source_url).
 
     entity      desnz_subgas:<area>:<item>: area the country or region as each sheet names it (great_britain, england, wales,
                 scotland and unallocated to 2014; great_britain_inc_unallocated, england_and_wales_inc_unallocated and
@@ -22,7 +26,7 @@ one workbook (no key), a sheet a year:
 
 The figures are weather corrected (Xoserve's annual quantities), and a gas year is not a calendar year: DESNZ's cover sheet gives
 October 2013 to September 2014 for 2014, October 2014 to September 2015 for 2015, mid-July 2016 to mid-July 2017 for 2016,
-mid-June 2017 to mid-June 2018 for 2017 and mid-May to mid-May from 2018 (2024: mid-May 2024 to mid-May 2025); the years before
+mid-June 2017 to mid-June 2018 for 2017 and mid-May to mid-May from 2018; the years before
 2014 use the same October to September period. The table keeps DESNZ's label; the period is in this header and in the table's.
 A meter is domestic if its weather-corrected consumption is under 73,200 kWh a year, DESNZ's industry cut-off.
 
@@ -38,7 +42,8 @@ or a check missed stops the run. Nothing is filled.
 
     python warehouse/connectors/desnz_subnational_gas_consumption.py [--offline] [--fresh] [--out-dir DIR]
 
-Ceiling: one request a run, saved in warehouse/raw/desnz_regional/ and reused unless --fresh; --offline asks nothing.
+Ceiling: two requests a run (the page and the workbook it links), saved in warehouse/raw/desnz_regional/ and reused unless
+--fresh; --offline asks nothing. A page that links no such workbook, or two of the newest year, stops the run.
 www.gov.uk's robots file closes only print and search paths; assets.publishing.service.gov.uk has no robots file (session 2678).
 License: the Open Government Licence v3.0 (DESNZ's verdict on record, session 2167): public.
 """
@@ -61,11 +66,11 @@ NAME = "desnz_gb_regional_gas_consumption_annual"
 CONNECTOR = "desnz_regional"
 SOURCE = "desnz:subnational_gas_consumption_2005_2024"
 HOST = "assets.publishing.service.gov.uk"
-URL = ("https://assets.publishing.service.gov.uk/media/69f9bf208f3213f7384ecae6/"
-       "Subnational_gas_consumption_statistics_2005-2024.xlsx")
 PAGE = "https://www.gov.uk/government/statistics/regional-and-local-authority-gas-consumption-statistics"
+LINK = re.compile(r'href="(https://assets\.publishing\.service\.gov\.uk/media/[^"/]+/'
+                  r'Subnational_gas_consumption_statistics_2005-(\d{4})\.xlsx)"')
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ERW-connector/0.1; +https://github.com/SamuelEnrique/erw)"}
-CITATION = "Department for Energy Security and Net Zero, Subnational gas consumption statistics, 2005 to 2024 (weather corrected)"
+CITATION = "Department for Energy Security and Net Zero, Subnational gas consumption statistics"
 AREAS = {"Great Britain": ("great_britain", "GB"), "Great Britain (inc unallocated)": ("great_britain_inc_unallocated", "GB"),
          "England and Wales (inc unallocated)": ("england_and_wales_inc_unallocated", "GB-ENG,GB-WLS"),
          "England": ("england", "GB-ENG"), "North East": ("north_east", "GB-ENG"), "North West": ("north_west", "GB-ENG"),
@@ -82,6 +87,15 @@ MEASURES = {"Number of meters (thousands)": ("meters", "meters", "count", 1000),
 SINGLE = {"Number of non-consuming meters (thousands)": ("meters_non_consuming", "meters", "count", 1000)}
 SKIP = ("Mean consumption", "Median consumption")
 X_COLS = []
+
+
+def link_of(page_html):
+    """The address of the newest workbook the page links: the one whose name ends in the latest year."""
+    found = sorted({(year, url) for url, year in LINK.findall(page_html)})
+    newest = [url for year, url in found if year == found[-1][0]]
+    if len(newest) != 1:
+        raise RuntimeError(f"the page links {len(newest)} newest workbooks: {newest}")
+    return newest[0]
 
 
 def label(v):
@@ -170,7 +184,7 @@ def main(argv=None):
     ap.add_argument("--fresh", action="store_true", help="ask for the workbook again")
     ap.add_argument("--out-dir", help="a trial: the table under this folder, not warehouse/output")
     args = ap.parse_args(argv)
-    if ip.paused(CONNECTOR) or ip.paused_host(HOST):
+    if ip.paused(CONNECTOR) or ip.paused_host(HOST) or ip.paused_host("www.gov.uk"):
         print(f"{NAME}: the publisher is paused (warehouse/metadata/paused_sources.csv); nothing asked")
         return 0
     if args.out_dir:
@@ -183,8 +197,10 @@ def main(argv=None):
     ip.RAW.open(CONNECTOR, run_id)
     results = []
     try:
-        content, rec = ip.fetch_raw(CONNECTOR, URL, log, offline=args.offline, fresh=args.fresh, headers=UA, timeout=180, pause=1)
-        base = dict(source=SOURCE, source_url=URL, retrieved_at=rec.get("retrieved_at") or "", vintage=ip.vintage_of(rec))
+        page, _ = ip.fetch_raw(CONNECTOR, PAGE, log, offline=args.offline, fresh=args.fresh, headers=UA, timeout=60, pause=1)
+        url = link_of(page.decode("utf-8", errors="replace"))
+        content, rec = ip.fetch_raw(CONNECTOR, url, log, offline=args.offline, fresh=args.fresh, headers=UA, timeout=180, pause=1)
+        base = dict(source=SOURCE, source_url=url, retrieved_at=rec.get("retrieved_at") or "", vintage=ip.vintage_of(rec))
         t = parse(content, base)
         if t.duplicated(["entity", "variable", "ts_utc"]).any():
             raise RuntimeError("a key given twice")
@@ -193,17 +209,18 @@ def main(argv=None):
         gb = t[t.entity.isin(["desnz_subgas:great_britain:consumption_total",
                               "desnz_subgas:great_britain_inc_unallocated:consumption_total"])]
         gb = gb.set_index("ts_utc").value
+        first, last = t.ts_utc.min()[:4], t.ts_utc.max()[:4]
         head = [
             "Energy Research Warehouse (ERW): DESNZ, Subnational gas consumption statistics: Great Britain's gas consumption and "
-            f"meters by country and region, weather corrected, {t.ts_utc.min()[:4]} to {t.ts_utc.max()[:4]} (session 2698)",
+            f"meters by country and region, weather corrected, {first} to {last} (session 2698)",
             "Shape: series (docs/datastandard.md v0). entity desnz_subgas:<area>:<item>; variable consumption (MWh, the workbook's "
             "GWh times 1,000) or meters (count, its thousands times 1,000); ts_utc the first day of the year DESNZ labels the gas "
             "year with; freq P1Y; geo GB, GB-ENG, GB-WLS, GB-SCT or GB-ENG,GB-WLS; node the area and the column.",
             "Gas years (DESNZ's cover sheet): October to September to 2015 (2015: October 2014 to September 2015), mid-July 2016 to "
-            "mid-July 2017 for 2016, mid-June 2017 to mid-June 2018 for 2017, mid-May to mid-May from 2018 (2024: mid-May 2024 to "
-            "mid-May 2025). Weather corrected; meters are the consuming meters, the non-consuming counted apart from 2015.",
+            "mid-July 2017 for 2016, mid-June 2017 to mid-June 2018 for 2017, mid-May to mid-May from 2018. Weather "
+            "corrected; meters are the consuming meters, the non-consuming counted apart from 2015.",
             f"{len(t)} rows; Great Britain's consumption, TWh: " + ", ".join(f"{k[:4]} {v / 1e6:.1f}" for k, v in gb.items()
-                                                                         if k[:4] in ("2005", "2014", "2015", "2024"))
+                                                                         if k[:4] in (first, "2014", "2015", last))
             + ". Areas as each sheet names them (Great Britain, England and Wales, and Scotland include the unallocated "
             "consumption from 2015); "
             "parts and regions checked against their totals; nothing is filled.",
@@ -211,8 +228,8 @@ def main(argv=None):
             f"{base['retrieved_at']}; last modified {base['vintage']}",
             f"Run log: warehouse/output/logs/{CONNECTOR}_{run_id}.log",
             f"Raw files: warehouse/raw/{CONNECTOR}/ (not in git)",
-            f"Source: {SOURCE} {CITATION}",
-            f"  access: {URL} (listed on {PAGE})",
+            f"Source: {SOURCE} {CITATION}, {first} to {last} (weather corrected)",
+            f"  access: {url} (the newest listed on {PAGE})",
             "License: Open Government Licence v3.0. Credit: Department for Energy Security and Net Zero.",
         ]
         ip.write_snapshot(t, NAME, head, log, cols)
@@ -226,7 +243,7 @@ def main(argv=None):
     if not args.out_dir:
         if results and results[0]["status"] == "ok":
             ip.update_sources([dict(source=SOURCE, publisher="UK Department for Energy Security and Net Zero (DESNZ)",
-                                    report="Subnational gas consumption statistics, 2005 to 2024 (countries and regions, weather corrected)",
+                                    report=f"Subnational gas consumption statistics, {first} to {last} (countries and regions, weather corrected)",
                                     report_url=PAGE, document_list=PAGE, license="public", tables=[NAME])])  # OGL v3.0
         ip.write_status(CONNECTOR, run_id, results)
     log.close()

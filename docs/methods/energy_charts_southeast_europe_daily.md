@@ -1,4 +1,4 @@
-# Hungary's, Romania's, Greece's and Bulgaria's public net electricity production by type, load, residual load and cross-border trading, a UTC day, 1 January 2020 to 22 October 2026 (Energy-Charts.info, Fraunhofer ISE, API public_power)
+# Hungary's, Romania's, Greece's and Bulgaria's public net electricity production by type, load, residual load and cross-border trading, a UTC day, from 1 January 2020 (Energy-Charts.info, Fraunhofer ISE, API public_power)
 
 Energy Research Warehouse (ERW), method note written in session 2261 (chain 102) for a table first written on 24 October 2026 (session 2259).
 

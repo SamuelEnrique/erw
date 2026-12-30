@@ -17,8 +17,8 @@ The figures quoted here are of the live set's rows as read on 16 November 2026 a
 
 | Address | What it draws | Read from |
 |---|---|---|
-| `/datacenters` | The top block (facilities held, megawatts stated, first reported this week), what changed this week, two bars (by state, by operator), ERCOT's large loads, the facilities beside ERCOT's figures, the list grouped by operator, the rollups by grid and by operator, the timeline, three charts, the power side (the queue sites and what a flat load paid), the downloads | `datacenter_facilities`; the site's copy of `ercot_large_load_status`; the queue tables; the cost-of-power calculator's price files |
-| `/datacenters?view=grids` | The queue sites by grid and zone beside each grid's own queue, what a flat load paid by year, and the facilities against each grid's peak hour, capacity and reserve margin | the queue tables; the calculator's price files; `datacenter_facilities`; the site's copy of `grid_peak_vs_capacity` and of ERCOT's reserve margin |
+| `/datacenters?view=facilities` | The top block (facilities held, megawatts stated, first reported this week), what changed this week, two bars (by state, by operator), ERCOT's large loads, the facilities beside ERCOT's figures, the list grouped by operator, the rollups by grid and by operator, the timeline, three charts, the power side (the queue sites and what a flat load paid), the downloads | `datacenter_facilities`; the site's copy of `ercot_large_load_status`; the queue tables; the cost-of-power calculator's price files |
+| `/datacenters`, `/datacenters?view=grids` | First where a gigawatt has been signed and what the utilities' own filings say; then the queue sites by grid and zone beside each grid's own queue, what a flat load paid by year, and the facilities against each grid's peak hour, capacity and reserve margin | the queue tables; the calculator's price files; `datacenter_facilities`; the site's copy of `grid_peak_vs_capacity` and of ERCOT's reserve margin |
 
 The map's datacenter layer (`/map?layer=datacenters`) draws the placed facilities of the same table and is the map's, not this note's.
 

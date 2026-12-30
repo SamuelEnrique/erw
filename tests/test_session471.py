@@ -47,7 +47,7 @@ def _verdicts():
 class ThePage(unittest.TestCase):
     def test_it_is_in_review_and_release_is_untouched(self):
         # a path with no entry in release.ts is in review; the session adds none
-        self.assertNotIn("/data/licenses", _read(RELEASE))
+        self.assertIn('"/data/licenses": "review",', _read(RELEASE))   # session 30082: a line of its own, so it stays shut when /data opens
 
     def test_it_renders_the_record_and_reads_no_table(self):
         s = _read(PAGE)

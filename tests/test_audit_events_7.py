@@ -23,9 +23,9 @@ class WhoChoseTheWindows(unittest.TestCase):
         for w in ["The edges are the ERW's own choice: no operator's or government's account names them.",
                   "so their days were picked because demand was high", "their intervals do not allow for the choice",
                   "while the windows' edges are the ERW's",
-                  "the ERW's own choice (session 39), around the rotating outages of 14 and 15 August",
-                  "the ERW's own choice (session 39), around the days FERC and NERC give for the storm, 21 to 26 December",
-                  "the week before the storm, the storm and the week after, the ERW's own choice (session 36B)"]:
+                  "the ERW's own choice, around the rotating outages of 14 and 15 August",
+                  "the ERW's own choice, around the days FERC and NERC give for the storm, 21 to 26 December",
+                  "the week before the storm, the storm and the week after, the ERW's own choice"]:
             self.assertIn(w, s)
         self.assertIn("chosen from EIA's hourly data: the days of the highest hours", s, "the data-chosen windows keep their words")
 

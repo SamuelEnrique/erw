@@ -249,10 +249,13 @@ def main(argv=None):
         if a.out_dir:
             os.makedirs(a.out_dir, exist_ok=True)
             path = os.path.join(a.out_dir, NAME + ".csv")
-            with open(path, "w", encoding="utf-8", newline="") as f:
+            # session 30103: written beside and then put in place. The refresh (warehouse/refresh_due.py) links the held table
+            # into the trial's folder, and a file opened there by its own name would be the held table itself
+            with open(path + ".tmp", "w", encoding="utf-8", newline="") as f:
                 for line in header:
                     f.write("# " + line + "\n")
                 s.to_csv(f, index=False, lineterminator="\n")
+            os.replace(path + ".tmp", path)
             print(f"{NAME}: trial written to {path}")
         else:
             path = os.path.join(ip.OUT_DIR, NAME + ".csv")

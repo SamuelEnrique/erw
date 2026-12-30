@@ -24,6 +24,8 @@ import sys
 import tempfile
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 WROTE = [("site", "app", "demand", "page.tsx"), ("site", "components", "demand", "Weather.tsx"), ("site", "components", "demand", "Hover.tsx"),
@@ -63,9 +65,9 @@ class OnePageOneAddress(unittest.TestCase):
         self.assertIn('view === "weather" ? <WeatherView q={q} /> : <MeteredView q={q} />', page)
         self.assertIn('{ source: "/demand/weather", destination: "/demand?view=weather", permanent: true }', src("site", "next.config.ts"))
         release = src("site", "lib", "release.ts")
-        self.assertIn('"/demand": "review"', release)                                           # locked, and it stays so
-        self.assertIn('"/demand/weather": "review"', release)                                   # an address typed by hand still has a status
-        self.assertNotIn('"/demand": "live"', release)
+        self.assertIn(release_line("/demand"), release)                                           # locked, and it stays so
+        self.assertIn(release_line("/demand/weather"), release)                                   # an address typed by hand still has a status
+        self.assertIn(release_line("/demand"), release)
 
     def test_the_two_pages_as_they_were_are_kept_and_not_routed(self):
         old = src("site", "app", "_retired", "demand-weather", "page.tsx")

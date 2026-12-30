@@ -1,4 +1,4 @@
-# Eurostat's monthly oil supply: crude oil and six oil products, every flow of the monthly balance, 35 European countries and the EU, January 2016 to September 2026 (nrg_cb_oilm)
+# Eurostat's monthly oil supply: crude oil and six oil products, every flow of the monthly balance, 35 European countries and the EU, from January 2016 (nrg_cb_oilm)
 
 Energy Research Warehouse (ERW), method note written in session 2366 (chain 110) for a table first written on 24 October 2026 (session 2363 of chain 110, `archive/sessions/SESSION_2363_REPORT.md`, commit `50bd40ca`). Eurostat's terms, the countries they allow and the shared country lists are described in `docs/methods/eurostat_renewable_capacity_annual.md` (session 2129); the same publisher's monthly gas balance, built the same way, is `docs/methods/eurostat_gas_balance_monthly.md`, and its coal is `docs/methods/eurostat_solid_fuels_monthly.md`. EIA's petroleum tables cover the United States only.
 

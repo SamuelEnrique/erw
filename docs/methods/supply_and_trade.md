@@ -149,7 +149,7 @@ hand (`PYTHON=<the repository's interpreter> bash warehouse/refresh_supply.sh` u
 | EIA Weekly Natural Gas Storage Report | Thursday 10:30 a.m. Eastern | EIA's holiday table (ir.eia.gov/ngs/schedule.html) |
 | CFTC Commitments of Traders | Friday 3:30 p.m. Eastern | none read: the CFTC's schedule page lists no dates in its text. A federal holiday in the week can move the release |
 
-The next date is the standing weekday of the week, or the alternate date the publisher lists for that week; once that has passed, the same for the week after. The page works it out on Eastern time each time it is read, from the rule and the alternate dates in its file, so the calendar does not go stale between refreshes. The alternate dates themselves are as EIA listed them when the schedule was last read (6 October 2026): a date EIA changes later is picked up at the next refresh.
+The next date is the standing weekday of the week, or the alternate date the publisher lists for that week; once that has passed, the same for the week after. The page works it out on Eastern time each time it is read, from the rule and the alternate dates in its file, so the calendar does not go stale between refreshes. Where a standing day falls on a holiday and the file holds no alternate date for it (the CFTC's Fridays 25 December 2026 and 1 January 2027), the page keeps the day and says "a holiday, may move" (session 30073): the new day is the publisher's to name. The alternate dates themselves are as EIA listed them when the schedule was last read (6 October 2026): a date EIA changes later is picked up at the next refresh.
 
 ## What trader desks and public dashboards show each morning
 

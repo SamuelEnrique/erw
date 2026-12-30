@@ -6,6 +6,8 @@ import os
 import re
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -56,7 +58,7 @@ class TheWords(unittest.TestCase):
 
     def test_the_page_is_in_review_and_not_indexed(self):
         rel = src("site", "lib", "release.ts")
-        self.assertIn('"/start": "review",', rel)
+        self.assertIn(release_line("/start") + ",", rel)
         self.assertRegex(self.page, r"index:\s*false")
 
 

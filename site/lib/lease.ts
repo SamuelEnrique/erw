@@ -572,7 +572,7 @@ export function toCsv(a: Analysis, rulesVersion: string): string {
   const head = ["state", "well_id", "month", "product", "volume", "unit", "price", "price_source", "base_tax", "tax_with_ticked",
     "ticked", "regulatory_fees", "may_qualify", "best_potential_savings", "notes"];
   const out = [
-    `# ERW severance lease tool (session 45), rules version ${rulesVersion}. An estimate for education and planning, not tax advice.`,
+    `# ERW severance lease tool, rules version ${rulesVersion}. An estimate for education and planning, not tax advice.`,
     head.join(","),
   ];
   for (const l of a.lines) {

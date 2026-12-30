@@ -63,7 +63,8 @@ class ThePage(unittest.TestCase):
                 continue          # a file built before chain 795
             self.assertEqual(sorted(f["members_counted"] + f["members_left_out"]), sorted(f["members"]), name)
             if f["code"] == "NW" and f["built"] < "2027-02":
-                self.assertEqual(f["members_left_out"], ["BHBA", "SWPW", "WACM", "WAUW"])
+                # BHBA, SWPW, WACM and WAUW report part of the year; the other five report no demand to EIA at all (session 30094)
+                self.assertEqual(f["members_left_out"], ["AVRN", "BHBA", "GRID", "GWA", "SWPW", "WACM", "WAUE", "WAUW", "WWA"])
 
 
 if __name__ == "__main__":

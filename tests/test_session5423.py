@@ -28,7 +28,7 @@ class TheReadWaits(unittest.TestCase):
 
     def test_the_wait_is_longer_than_the_marking(self):
         regions = src("site", "components", "ScrollRegions.tsx")
-        delay = int(re.search(r"setTimeout\(\(\) => markScrollers\(\), (\d+)\)", regions).group(1))
+        delay = int(re.search(r"setTimeout\(\(\) => \{ openAtNewest\(\); markScrollers\(\); \}, (\d+)\)", regions).group(1))
         self.assertLess(delay * 5, 2000)
 
     def test_the_faults_file_has_the_row(self):

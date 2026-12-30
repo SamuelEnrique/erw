@@ -89,7 +89,7 @@ export default async function RealLease({ searchParams }: { searchParams: Promis
           <Section title={`${l.name}, ${l.operator}`}>
             <p className="mb-2 max-w-3xl text-sm">
               RRC {l.code === "G" ? "gas" : "oil"} lease {one("lease")}, district {l.district}, field {l.field}, {l.county} County; {ms.length} months with a
-              filed report, {ms[0]} to {ms.at(-1)}{got.unfiled ? `, and ${got.unfiled} without one (left out, as the session 49 table leaves them)` : ""}. The RRC lists{" "}
+              filed report, {ms[0]} to {ms.at(-1)}{got.unfiled ? `, and ${got.unfiled} without one (left out, as the ERW's table leaves them)` : ""}. The RRC lists{" "}
               {l.wells} well{l.wells === 1 ? "" : "s"} on it. The lease&apos;s production in this county: a lease reported in several counties shows this county&apos;s share.
             </p>
             {l.wells > 1 ? (

@@ -1,4 +1,4 @@
-# European electricity consumption by sector, the energy sector's use and losses, 1990 to 2025 (Eurostat's nrg_cb_e)
+# European electricity consumption by sector, the energy sector's use and losses, from 1990 (Eurostat's nrg_cb_e)
 
 Energy Research Warehouse (ERW), method note written in session 2759 (chain 139) for a table first written on 25 October 2026 (session 2757).
 
@@ -15,6 +15,8 @@ Source id `eurostat:nrg_cb_e`. Connector: `warehouse/connectors/eurostat_electri
 ## Vintage and revision
 
 Written by run `20261025T222857Z` (the write under the lock, offline), which read the file retrieved at 2026-10-25T22:25:36Z; Eurostat's last update, as the file gives it (no time zone), 22/10/26 23:00:00. Eurostat revises the energy balances each year, and the latest year's sectors arrive after its totals: 2025 so far gives the totals only.
+
+Since session 30103 each run writes the whole dataset as one snapshot, so a value that Eurostat withdraws leaves the table. October 2026's file gave six EU totals of 2025; the file read on 25 December 2026 gives none.
 
 ## Shape and variables
 

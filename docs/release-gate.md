@@ -11,14 +11,19 @@ Energy Research Warehouse (ERW), session 67. From this session a tool on the pub
 - `live`: open to every visitor.
 - `review`: listed in the menu, greyed and not clickable; its address answers the in-review page.
 
-To open or lock a tool, change its one line and push. A path takes the status of the longest entry that is the path itself or a parent of it (`/grid/ercot` reads `/grid/ercot`, else `/grid`); `/` matches only the home page. A path with no entry is in review, so a new page is closed until someone opens it.
+To open or lock a tool, change its one line, and the same page in `tests/open_pages.py` (the one list the tests compare with, session 30079), and push. A path takes the status of the longest entry that is the path itself or a parent of it (`/grid/ercot` reads `/grid/ercot`, else `/grid`); `/` matches only the home page. A path with no entry is in review, so a new page is closed until someone opens it.
 
 **Live at launch (session 67):** the home page `/`, `/cost-of-power/battery`, `/cost-of-power/seller`, `/network`, `/storage`, `/about`, `/terms`, and the methods pages those tools link to (`/data/methods/battery_stack`, `/data/methods/cost_of_power`, `/data/methods/grid_network`, `/data/methods/storage`).
 
 **In review:** everything else, the price board included: `/board`, `/markets`, `/cost-of-power` (the buyer's tab), `/prices`, `/explorer/ercot-peak-premium`, `/grid` and the seven grid pages, `/mix`, `/curtailment`, `/emissions`, `/consumption`, `/map`, `/datacenters`, `/companies`, `/policy`, `/deals`, `/events`, `/tour`, `/learn/problems`, `/learn/bill`, `/play/battery`, `/severance`, `/severance/lease`, `/digest`, `/roundup`, `/subscribe`, `/data`, `/data/standard`, the other methods pages, `/analysis`, `/ask`, `/reports`.
 
+## Downloads
+
+Samuel's yes of 22 December 2026 (session 30076): a visitor may download a public table, as CSV and with its Python, Stata and R readers, from the day the first page beyond the demos is `live` (`siteOpen` in `site/lib/openpages.ts`). Until then `/api/download` answers the internal view alone. A held table is refused by name always, and the limit an hour holds for everybody.
+
 ## What a visitor sees
 
+- **Once the site is open** (session 30077, Samuel's yes of 22 December 2026): from the day the first page beyond the demos is `live`, the menu and the home page's text name open pages only, and a page returns to both as its line opens (`named`, `namedMenus` and `namedLine` in `site/lib/openpages.ts`). A link inside another page follows the next line, as before.
 - **The menu and every in-page link.** A link to a page in review is drawn as greyed text with a small "in review" label. It is not a link: it cannot be clicked or reached by keyboard. A dropdown whose items are all in review still opens and shows them. Every link of the site passes through one component (`site/components/SiteLink.tsx`); links inside rendered markdown (the methods pages, the digest on the home page) are handled in `site/lib/markdown.ts`.
 - **A direct address** to a page in review answers a short page at the same address: the tool's name, "This tool is in review and will open when it is approved", and links to the live tools. It is marked noindex (a robots meta tag and an `X-Robots-Tag` header) and carries none of the tool's numbers. `site/proxy.ts` does this before the page is rendered; the page is `site/app/in-review/page.tsx`.
 

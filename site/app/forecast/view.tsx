@@ -762,7 +762,7 @@ export function ForecastView({ query }: { query: Raw }) {
               )) : null}
             </ul>
           </ToolSection>
-          {tables.length ? <SourceLine tables={tables} note={index.method_notes ? <>Methods: {Object.entries(index.method_notes).map(([name, doc], i) => <span key={name}>{i ? ", " : ""}<a href={`/data/methods/${doc.replace(/^docs\/methods\//, "").replace(/\.md$/, "")}`}>{name}</a></span>)}.</> : undefined} /> : null}
+          {tables.length ? <SourceLine tables={tables} note={index.method_notes ? <>Methods: {Object.entries(index.method_notes).map(([name, doc], i) => <span key={name}>{i ? ", " : ""}<SiteLink href={`/data/methods/${doc.replace(/^docs\/methods\//, "").replace(/\.md$/, "")}`}>{name}</SiteLink></span>)}.</> : undefined} /> : null}
         </div>
       </div>
     </div>

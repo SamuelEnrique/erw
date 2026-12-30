@@ -218,7 +218,7 @@ export default async function EntityPrices({ params, searchParams }: PageProps<"
       {hubs.length ? (
         <section className="mt-6" id="ab" data-ab={b || "none"}>
           <form method="get" action={`/prices/${encodeURIComponent(entity)}#ab`} className="mb-2 flex flex-wrap items-end gap-3 text-sm [&_label]:max-w-full [&_select]:max-w-full">
-            <AutoSubmitSelect name="b" value={b} label={`${name} less`} options={[{ value: "", label: "No second hub" }, ...hubs.map((e) => ({ value: e, label: hubWords(e) }))]} />
+            <AutoSubmitSelect name="b" value={b} label={`${name} less`} options={[{ value: "", label: "Choose a hub to compare" }, ...hubs.map((e) => ({ value: e, label: hubWords(e) }))]} />
             <button type="submit" className="border border-rule bg-white px-3 py-1 text-sm">Compare</button>
           </form>
           {b ? (

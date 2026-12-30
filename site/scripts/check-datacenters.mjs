@@ -48,7 +48,8 @@ const VOCAB = new Set(["planned", "under construction", "operating", "withdrawn"
   check(held !== null && counted !== null && noUs !== null && cancelled !== null && counted + noUs + cancelled === held && counted < held,
     `the summary: ${held} held, ${counted} in a named US state and not cancelled, ${noUs} with no US state stated, ${cancelled} cancelled (they add up)`);
   const noCountry = (p.html.match(/data-no-country="1"/g) ?? []).length;
-  check(noCountry === noUs && /title="No source the ERW reads states a country/.test(p.html), `${noCountry} rows read "country not stated", with the reason on hover, as many as the summary says`);
+  const other = (p.html.match(/data-other-country="1"/g) ?? []).length;  // session 30056: a country outside the US that a story states
+  check(noCountry + other === noUs && /title="No source the ERW reads states a country/.test(p.html), `${noCountry} rows read "country not stated", with the reason on hover, and ${other} name a country outside the US: together as many as the summary says`);
   const firmusRows = rows.filter((r) => /Firmus/.test(r));
   // the bars' own items (the strip's hover names Firmus as an example, and that is not a bar)
   // session 241: the summary ends where ERCOT's section begins (its list of notes is not a bar)

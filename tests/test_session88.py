@@ -20,6 +20,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 
@@ -144,7 +146,7 @@ console.log(JSON.stringify({ calls, n }));
         self.assertIn("Nothing you type is sent or stored.", flat)
         self.assertIn("Source: none.", flat)
         self.assertIn("robots: { index: false, follow: false }", page)
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/battery/customer":\s*"review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/battery/customer", r"\s*"))
 
     def test_the_pages_shared_links_do_not_prefetch(self):
         # the browser proof caught this: with prefetch on, the footer's links fetched their routes when the result made the

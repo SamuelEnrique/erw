@@ -14,7 +14,10 @@ read in two windows, 2007 to 2014 and 2015 on, each within a run's ceiling (sess
 
 EIA estimates the outages from the Nuclear Regulatory Commission's daily power reactor status reports (each reactor's
 percent of full power, set against its capacity); the figures are EIA's as it publishes them. A blank has no row; nothing
-is filled. A unit not in the map stops the run; so does a day given twice.
+is filled. A unit not in the map stops the run; so does a day given twice. A day EIA itself does not hold is left blank and
+named in the header, at most three in a row (26 November 2026, Thanksgiving, is one: the reactor table's rule of 5 December,
+which this connector did not have until session 30103, so every run after that day stopped). A day missing where two windows
+meet still stops the run: that is a day this connector failed to ask for, not one EIA skipped.
 
     python warehouse/connectors/eia_nuclear_outages_facility.py [--from 2015-01-01] [--offline | --fresh]   # one window
     python warehouse/connectors/eia_nuclear_outages_facility.py [--offline | --fresh]                     # both windows
@@ -38,6 +41,7 @@ import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import iso_prices as ip  # noqa: E402
+from eia_nuclear_outages_generator import skipped_days  # noqa: E402  (the same route's rule for a day EIA skips)
 
 NAME = "eia_nuclear_outages_facility_daily"
 CONNECTOR = "eia_nuclear_outages_facility"
@@ -150,17 +154,20 @@ def main(argv=None):
             log(f"window {start} to {end or 'the newest day'}: {offset:,} rows")
         if not days:
             raise RuntimeError("no rows")
-        have = set(days)
-        want = pd.date_range(days[0], days[-1], freq="D").strftime("%Y-%m-%d")
-        missing = [d for d in want if d not in have]
-        if missing:
-            raise RuntimeError(f"{len(missing)} days with no row, from {missing[0]}")
-        log(f"{len(days):,} rows, {len(want):,} days from {days[0]} to {days[-1]}, none missing (EIA's total for the last window says {int(resp['total']):,})")
+        skipped = skipped_days(days)   # more than three in a row stop the run: a page lost, not a day EIA skipped
+        seams = {w[1] for w in windows[:-1]} | {w[0] for w in windows[1:]}
+        if seams & set(skipped):
+            raise RuntimeError(f"no row for {', '.join(sorted(seams & set(skipped)))}, where two windows meet")
+        log(f"{len(days):,} rows, {len(set(days)):,} days from {days[0]} to {days[-1]}, "
+            + (f"days EIA does not hold, left blank: {', '.join(skipped)}" if skipped else "none missing")
+            + f" (EIA's total for the last window says {int(resp['total']):,})")
         s = pd.concat([f for f in frames if len(f)], ignore_index=True)
         if s.duplicated(["entity", "variable", "ts_utc"]).any():
             raise RuntimeError("a row on two pages")
         s = s[ip.SERIES_COLS]
         span = f"{s['ts_utc'].min()[:10]} to {s['ts_utc'].max()[:10]}"
+        if skipped:
+            span += f"; EIA holds no row for {', '.join(skipped)} (asked, not returned; left blank)"
         header = [
             "Energy Research Warehouse (ERW): EIA, status of U.S. nuclear outages, each plant's capacity and outages, a day (session 516)",
             "Shape: series (docs/datastandard.md v0). entity eia_nuclear_outages:<facility> (EIA's plant id), node the plant's name; variable capacity (MW), outage (MW) or outage_share (ratio, EIA's percent divided by 100); ts_utc the day; freq P1D.",

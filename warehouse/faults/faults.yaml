@@ -35,8 +35,8 @@ faults:
     resolution_reason: >-
       From the join every table reads CAISO's own supply, and since session 118 the older pages /mix, /grid and
       the California grid page no longer draw EIA's generation by fuel for California: they say why and point to
-      the mix on CAISO's own data. What the generation EIA stopped counting is remains unknown, and that is
-      EIA's to say.
+      the mix on CAISO's own data. Since session 30078 California's CO2 rate for 12 December 2023 to the break, when EIA's
+      natural gas also held geothermal, biomass and battery charging, is the ERW's own computation from CAISO's gas.
     evidence: >-
       EIA-930's generation for California (CISO) steps in one hour, the hour starting 2025-12-16 08:00 UTC. Natural gas
       falls from a daily mean of 251.7 GWh (2025-06-02 to 2025-12-15) to 118.3 GWh (2025-12-16 to 2026-09-29). Total net
@@ -51,11 +51,14 @@ faults:
       blended with EIA's: a period is written from one source or not at all (warehouse/derived/caiso_join.py, JOIN).
       The month that holds the join, December 2025, is not written in the energy mix tables, and the shoulder hours'
       EIA-based California stops after November 2025. Demand is EIA's throughout: it does not step at the break.
+      From 12 December 2023 to the break the CO2 rate is rebuilt on CAISO's own gas at EIA's CO2 per MWh of gas; EIA's
+      own rows of CO2 and of generation by fuel stay as EIA prints them, their natural gas too high in those days.
     open: >-
-      What the generation EIA stopped counting is, is not settled by these data. EIA's known-issues page refused
-      a plain request (HTTP 403), so EIA's own account of the change was not read.
+      The cause is read from the numbers (CAISO's geothermal, biomass and battery charging account for nearly all of
+      EIA's extra gas, on average): EIA has not said it in the files read. EIA's known-issues page refused a plain
+      request (HTTP 403), so EIA's own account of the change was not read.
     recorded_in: >-
-      session 73; docs/methods/eia930_caiso_break.md
+      sessions 73 and 30078; docs/methods/eia930_caiso_break.md
 
   - id: eia930_ciso_hours_one_hour_late
     title: >-

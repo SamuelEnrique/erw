@@ -40,8 +40,8 @@ function wrongKeys(html, grid, tech) {
 // ---- case 1: a 200 MW standalone battery, ERCOT against CAISO
 {
   const { html, text } = await draw("ercot", "battery");
-  ok(text.includes("At the end of 2025, 660 standalone battery requests were active in ERCOT's queue, for 120,941 MW. Of the 75 that entered from 2000 to 2020, 14.67 percent reached operation and 26.67 percent were withdrawn. Those that were built took a median of 3.93 years from request to operation."),
-    "case 1: the page's sentence for ERCOT's standalone batteries, as it was");
+  ok(text.includes("At the end of 2025, 660 standalone battery requests were active in ERCOT's queue, for 120,941 MW. Of the 75 that entered from 2000 to 2020, 14.67 percent reached operation and 26.67 percent were withdrawn. Those that began operating in 2025 took a median of 3.94 years from request to operation, over 37 dated requests ( 3.93 years over every year held)."),
+    "case 1: the page's sentence for ERCOT's standalone batteries, its newest year's wait first (session 30047)");
   // row 1: every grid for the chosen technology, side by side
   const rows = [...html.matchAll(/data-n="grid\|([a-z]+)\|total_active_mw"/g)].map((x) => x[1]);
   ok(rows.join() === q.GRIDS.filter((g) => q.viewOf(file, g.slug, "battery")).map((g) => g.slug).join(), `row 1: the technology's table has a row for each of the ${rows.length} grids that hold it`);

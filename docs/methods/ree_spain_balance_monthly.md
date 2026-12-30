@@ -1,4 +1,4 @@
-# Spain's electrical energy balance a month: generation by technology, storage, cross-border exchanges and demand at busbars, January 2020 to September 2026 (Red Electrica's REData)
+# Spain's electrical energy balance a month: generation by technology, storage, cross-border exchanges and demand at busbars, from January 2020 (Red Electrica's REData)
 
 Energy Research Warehouse (ERW), method note written in session 2247 (chain 101) for a table first written on 24 October 2026 (session 2239 of chain 101, its report `archive/sessions/SESSION_2239_REPORT.md`).
 
@@ -105,6 +105,14 @@ Acted on in session 2247. The header now gives the latest update date found anyw
 Every figure of `SESSION_2239_REPORT.md` checked against the table, the saved answers and the rerun cross-check holds (January 2020 to September 2026, 1,890 rows, every series of the balance with REE's three subtotals, October 2026's 24 values left out, HTTP 400 for five- and eleven-year ranges, seven requests for seven years, subtotals equal to their parts, the balance within 0.7 MWh in 81 months, 0.920 to 0.952 of Ember's demand, 256.257 against 275.1 TWh, wind and solar photovoltaic 28.1 to 42.5 percent and 45.9 in 2026, 14 requests of 15), except:
 
 - "REE's 'last-update' is in the header": the top-level date is; the groups' later dates are not (disagreement 1).
+
+## What REE changed by 25 December 2026 (session 30103)
+
+The answers of 25 December differ from those of 24 October for every month since January 2020, not by revision alone:
+
+- `biofuels` is a series of its own, taken out of `other_renewables`: the two together are the former `other_renewables`, within 0.001 MWh in each of the 58 months to October 2024 (later months are revised as well). Compare the sum, not `other_renewables`, with a copy of the table made before.
+- `total_generation` is given: `renewable_generation` plus `non_renewable_generation`. It is a subtotal, so a sum over technologies leaves it out.
+- Series 10344, "Diesel engines" in October, is titled "Internal combustion engine" with the same values. It keeps the name `diesel_engines` (`HELD_NAMES` in the connector); a series that REE renames later stops the run until a person says which name stays.
 
 ## What it does not hold
 

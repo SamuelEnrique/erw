@@ -1,0 +1,138 @@
+host,verdict,why,words,page,found_by,listed
+aalo.com,closed,terms,"This includes not attempting to gain unauthorized access, not disrupting or interfering with the Website's operation, not scraping or harvesting data through automated means, and not using the Website",https://www.aalo.com/legal,chain 998,2026-12-24
+aboutamazon.com,closed,terms,"amazon.com's robots file shuts Claude's reader out by name, so they could not be read: taken as closed",,chain 998,2026-12-24
+afmc.af.mil,closed,robots,the robots file answers HTTP 403,,chain 996,2026-12-24
+aidatacenterguide.com,closed,terms,bars scraping; never opened,,chain 998,2026-12-24
+announcements.asx.com.au,closed,terms,"use any spider, screen scraper, robot, other similar software or device, or other similar process, to use or access the Site in any way whatsoever",https://www.asx.com.au/legals/terms-of-use,chain 975,2026-12-24
+antora.com,closed,terms,"utilize any automated systems (e.g. bots, spiders, crawler, spyware) to access the Website",https://www.antora.com/terms,chain 998,2026-12-24
+anzupartners.com,closed,robots,the robots file answers HTTP 403,,chain 996,2026-12-24
+argusmedia.com,closed,terms,"any 'robot', 'bot', 'spider', 'scraper' or other automated device, program, tool, algorithm, code, process or methodology to access, obtain, copy, monitor or republish any Argus Content",https://www.argusmedia.com/en/policies/terms-of-use,chain 975,2026-12-24
+astera.org,closed,terms,its terms bar automated readers (the gatherer's reading; the words were not kept),,chain 998,2026-12-24
+astonpower.com,closed,terms,use any automated means (such as bots or scrapers) to access or collect data from the Website without our prior written consent;,https://www.astonpower.com/terms-of-use,chain 998,2026-12-24
+asx.com.au,closed,terms,"use any spider, screen scraper, robot",https://www.asx.com.au/legals/terms-of-use,chain 975,2026-12-24
+avtronpower.com,open,terms,bars only a pace no person could keep,,chain 998,2026-12-24
+bloomberg.com,closed,robots,"Its robots file shuts ClaudeBot out by name, so its terms were not asked for. Robots file read 2026-12-23.",,chain 975,2026-12-24
+blueenergy.co,closed,terms,"“crawls,” “scrapes,” or “spiders” any page, data, or portion of or relating to our website or Content (through use of manual or automated means);",https://www.blueenergy.co/terms-of-use,chain 998,2026-12-24
+brightcoreenergy.com,closed,robots,the robots file answers HTTP 202,,chain 996,2026-12-24
+businesswire.com,closed,robots,the robots file times out,,chain 996,2026-12-24
+bvp.com,closed,terms,"(h) engage in spidering, “screen scraping,” “database scraping,” harvesting of e-mail addresses or other personal information, or any other automatic or unauthorized means of accessing, logging-in or ",https://www.bvp.com/legal,chain 998,2026-12-24
+ca.finance.yahoo.com,closed,robots,"Its robots file shuts ClaudeBot out by name, so its terms were not asked for. Both hosts' robots files, read 2026-12-23.",,chain 975,2026-12-24
+caiso.com,open,terms,"""may be used by you provided that you keep intact all copyright, trademark and other proprietary notices and that you credit the California ISO when using such materials and/or information"". Said of """,https://www.caiso.com/privacy-terms-of-use,chain 975,2026-12-24
+cdn-api.markitdigital.com,closed,terms,"use any spider, screen scraper, robot, other similar software or device, or other similar process, to use or access the Site in any way whatsoever",https://www.asx.com.au/legals/terms-of-use,chain 975,2026-12-24
+centrusenergy.com,closed,terms,its terms bar automated readers (the gatherer's reading; the words were not kept),,chain 998,2026-12-24
+citybiz.co,closed,robots,its robots file shuts claudebot out by name,,chain 998,2026-12-24
+claivc.substack.com,closed,terms,"'Crawls,' 'scrapes,' or 'spiders' any page, data, or portion of Substack (through use of manual or automated means)",https://substack.com/tos,chain 975,2026-12-24
+collabfund.com,closed,terms,"bar robots, spiders, scraping or automated access",,chain 996,2026-12-24
+contrary.com,closed,terms,"You may not crawl, scrape, or spider any portion of the Services (through use of manual or automated means)",https://contrary.com/tos-privacy,chain 998,2026-12-24
+coxautoinc.com,closed,terms,"You may not use automated means, such as robots, screen scrapers or spiders, to collect and/or index any of the Content."" A later clause on systematic extraction excepts readers that keep strictly to ",https://www.coxautoinc.com/visitor-agreement/,chain 975,2026-12-24
+crux.com,closed,terms,"Access, search, or otherwise use any portion of the Service through the use of any engine, software, tool, agent, device, or mechanism (including spiders, robots, crawlers, and data mining tools)",https://www.crux.com/terms-of-service,chain 975,2026-12-24
+cthermal.com,closed,terms,"forbid any robot, spider, scrape or data mining",,chain 996,2026-12-24
+dandelionenergy.com,closed,terms,forbid copying any part of the site by automated or other scraping,,chain 996,2026-12-24
+datacenterdynamics.com,closed,robots,"Its robots file shuts ClaudeBot out by name, so its terms were not asked for. Robots file read 2026-12-23.",,chain 975,2026-12-24
+dealroom.co,closed,terms,"bars access ""by any automated means""",https://dealroom.co/terms-of-service,chain 998,2026-12-24
+deepfission.com,closed,terms,"use any automated or non-automated means to access the Website for “scraping” (except that public search engines may use spiders to create searchable indices of public materials, only as specified in ",https://www.deepfission.com/terms-of-service,chain 998,2026-12-24
+duke-energy.com,closed,terms,its terms bar automated readers (the gatherer's reading; the words were not kept),,chain 998,2026-12-24
+earthbridgeenergy.com,closed,robots,disallows the pages,,chain 996,2026-12-24
+eclipse.capital,closed,terms,"“Crawls,” “scrapes,” or “spiders” any page, data, or portion of or relating to the Services or Content (defined below) through use of manual or automated means;",https://eclipse.capital/terms,chain 998,2026-12-24
+edf.org,closed,terms,You may not use or upload our Content into artificial intelligence tools or technologies such as large language models and generative AI.,https://www.edf.org/terms-of-use-disclosures,chain 998,2026-12-24
+einpresswire.com,closed,terms,"(6) You will not access the Services or web sites through automated or non-human means, whether through a bot, script, or otherwise;",https://www.einpresswire.com/terms,chain 998,2026-12-24
+elementalimpact.com,closed,terms,"bar automated access (bot, script, spider, scraper)",,chain 996,2026-12-24
+emerald.ai,closed,terms,"use any robot, spider, crawler, scraper, script, or other automated means to access, monitor, or copy the website, or transmit to or through this website any command, code, file, script, agent, or pro",https://www.emerald.ai/terms-and-conditions,chain 998,2026-12-24
+emerson.com,open,terms,bars only a pace no person could keep,,chain 998,2026-12-24
+energydigital.com,closed,terms,"""No text or data mining, or web scraping""",https://energydigital.com/user-agreement,chain 998,2026-12-24
+energyimpactpartners.com,closed,robots,"shuts ClaudeBot, anthropic-ai and Claude-Web out by name",,chain 996,2026-12-24
+energysage.com,closed,terms,you will not use any other automated means to access the Site or any of the Services for any purpose without express written permission,https://www.energysage.com/terms-of-use/,chain 975,2026-12-24
+eradehpower.com,closed,terms,"bars automated access; one page was opened in the same command as its terms, before they were read; nothing of it is used",,chain 998,2026-12-24
+ercot.com,open,terms,"""The publicly available contents of this website may be used, reproduced, and redistributed, provided that the contents are not modified and that you maintain all copyright and other notices"". Raw dat",https://www.ercot.com/help/terms,chain 975,2026-12-24
+erock.com,open,terms,its words are about other things,,chain 998,2026-12-24
+fenwick.com,closed,robots,"its robots file could not be read (HTTP 403), so the reader does not open it",,chain 998,2026-12-24
+fervoenergy.com,closed,robots,shuts ClaudeBot out by name,,chain 996,2026-12-24
+finance.yahoo.com,closed,robots,"Its robots file shuts ClaudeBot out by name, so its terms were not asked for. Both hosts' robots files, read 2026-12-23.",,chain 975,2026-12-24
+fluxco.com,closed,terms,"scrape, copy, or resell the Platform or its data, or use it to build a competing service;",https://fluxco.com/terms,chain 998,2026-12-24
+foresight.works,closed,terms,"using manual or automated software or other means to scrape, crawl, spider, or similarly access any portion of the Services (except that we grant the operators of public search engines revocable permi",https://www.foresight.works/terms,chain 998,2026-12-24
+g2vp.com,closed,terms,its terms bar automated readers (the gatherer's reading; the words were not kept),,chain 998,2026-12-24
+generalatlantic.com,closed,terms,bars robots and intelligent agents that harvest for a commercial purpose,https://www.generalatlantic.com/legal-disclaimer/,chain 998,2026-12-24
+globenewswire.com,closed,robots,the robots file answers HTTP 403,,chain 996,2026-12-24
+govdelivery.com,open,terms,its words are about other things,,chain 998,2026-12-24
+greenfireenergy.com,closed,robots,the robots file answers HTTP 403,,chain 996,2026-12-24
+greylock.com,closed,robots,its robots file shuts claudebot out by name,,chain 998,2026-12-24
+gunder.com,closed,terms,its terms bar automated readers (the gatherer's reading; the words were not kept),,chain 998,2026-12-24
+hephaeet.com,closed,robots,the robots file answers HTTP 202,,chain 996,2026-12-24
+heronpower.com,closed,terms,"use any automated means (including robots, scrapers, crawlers, or data mining tools) to access, monitor, copy, or collect data from the Site without our express written permission;",https://heronpower.com/legal/terms-conditions,chain 998,2026-12-24
+ice.com,closed,terms,"spiders, robots, avatars, agents, tools or other devices or mechanisms to navigate, search or determine this Website is strictly prohibited, unless expressly permitted by ICE",https://www.ice.com/privacy-security-center/terms-of-use,chain 975,2026-12-24
+iconiqcapital.com,closed,terms,"""prohibited from using any robot, spider, scraper or other automated means""",https://www.iconiq.com/privacy/terms-of-use,chain 998,2026-12-24
+innio.com,closed,terms,"(d) attempt to use a false identity or otherwise misrepresent User’s identity or affiliation, use any authorized automated means, or otherwise attempt or enable any unauthorized access to the Site;",https://www.innio.com/en/terms/,chain 998,2026-12-24
+jenbacher.com,closed,terms,"(d) attempt to use a false identity or otherwise misrepresent User’s identity or affiliation, use any authorized automated means, or otherwise attempt or enable any unauthorized access to the Site;",https://www.jenbacher.com/en/terms/,chain 998,2026-12-24
+jll.com,closed,terms,its terms bar automated readers (the gatherer's reading; the words were not kept),,chain 998,2026-12-24
+jobs.hitachi-ventures.com,closed,terms,its terms bar automated readers (the gatherer's reading; the words were not kept),,chain 998,2026-12-24
+jpmorgan.com,closed,terms,"You agree that you will not use any robot, spider, other automatic device or manual process to monitor or copy our web pages, data or the content contained herein or for any other unauthorized purpose",https://www.jpmorgan.com/terms-of-use,chain 998,2026-12-24
+justia.com,closed,robots,"front page HTTP 403; no terms read, nothing opened",,chain 998,2026-12-24
+karman.co,closed,terms,"Except as expressly authorized by Utilidata, you agree not to modify, copy, frame, scrape, reverse-engineer, rent, lease, loan, sell, distribute or create derivative works based on the Website or the ",https://www.karman.co/terms-of-use,chain 998,2026-12-24
+kkr.com,closed,terms,its terms bar copying by bots,,chain 998,2026-12-24
+kpler.com,closed,terms,"no scraping, no access by an AI system or agent, no copying, no commercial use",https://www.kpler.com/company/terms-of-use,chain 975,2026-12-24
+landgate.com,closed,terms,"Using automated queries to include screen and database scraping, robots, crawlers, spiders or any other automated activity with the purpose of obtaining information from the Website",https://www.landgate.com/terms-conditions,chain 975,2026-12-24
+lastenergy.com,closed,terms,"(e) use data mining, robots or similar data gathering or extraction methods on any of the Sites;",https://www.lastenergy.com/privacy-terms,chain 998,2026-12-24
+latitudemedia.com,closed,terms,"web scraping, framing or utilizing framing techniques to enclose, or deep link to, any Latitude Media Materials",https://www.latitudemedia.com/terms-of-use/,chain 975,2026-12-24
+law.justia.com,closed,robots,"front page HTTP 403; no terms read, nothing opened",,chain 998,2026-12-24
+legiscan.com,closed,robots,"robots file cannot be read (HTTP 403); no terms read, nothing opened",,chain 998,2026-12-24
+luxcapital.com,closed,terms,"content ""should not be used, modified or reproduced"" without prior written consent; taken as closed, front page only was read",https://www.luxcapital.com/terms-privacy,chain 998,2026-12-24
+mainspringenergy.com,closed,terms,"Use any robot, spider or other automatic or manual device, process or means to access the Website for any purpose, including monitoring, copying or scraping any of the material or information on the W",https://www.mainspringenergy.com/terms-of-use,chain 998,2026-12-24
+mavria.com,open,terms,"bars scraping only ""beyond what its published files permit"", and its robots file permits the reader",,chain 998,2026-12-24
+mazamaenergy.com,closed,terms,"bar ""any robot, spider or other automatic device""",,chain 996,2026-12-24
+mcj.vc,closed,terms,its terms bar automated readers (the gatherer's reading; the words were not kept),,chain 998,2026-12-24
+medium.com,closed,robots,shuts the reader out by name,,chain 996,2026-12-24
+mercomindia.com,closed,terms,"bars robots, scrapers and other automated means",https://www.mercomindia.com/termsandconditions,chain 998,2026-12-24
+michaelpalank.substack.com,closed,terms,"'Crawls,' 'scrapes,' or 'spiders' any page, data, or portion of Substack (through use of manual or automated means)",https://substack.com/tos,chain 975,2026-12-24
+motion.vc,closed,terms,named in pages.py TERMS_HOSTS; its words were not kept there,,chain 975,2026-12-24
+naes.com,closed,terms,"Use any robot, spider or other automatic device, process or means to access the Website for any purpose, including monitoring or copying any of the material on the Website.",https://www.naes.com/terms-of-use/,chain 998,2026-12-24
+nam.org,closed,terms,"you may not use any data mining, robots, or similar data gathering and extraction tools to extract for re-use of any substantial parts of this Site",https://nam.org/terms-conditions/,chain 998,2026-12-24
+natlawreview.com,closed,terms,"You may not access or attempt to access, without authorization, any computer or telecommunications equipment involved in providing the NLR Service, including, without limitation, the use of any robot,",https://natlawreview.com/national-law-review-terms-use,chain 975,2026-12-24
+navitascap.com,closed,terms,"content ""should not be reproduced without our prior written consent""; taken as closed",https://www.navitascap.com/terms,chain 998,2026-12-24
+newsletter.cleanview.co,closed,terms,"runs on Substack, whose terms close it; not opened",,chain 998,2026-12-24
+newsletter.interconnection.fyi,closed,terms,"'Crawls,' 'scrapes,' or 'spiders' any page, data, or portion of Substack (through use of manual or automated means)",https://substack.com/tos,chain 975,2026-12-24
+newsletter.mcj.vc,closed,terms,"'Crawls,' 'scrapes,' or 'spiders' any page, data, or portion of Substack (through use of manual or automated means)",https://substack.com/tos,chain 975,2026-12-24
+nexteraenergy.com,closed,terms,"""You may not use any software, bots, spiders, web-crawlers""",https://www.nexteraenergy.com/legal-notice.html,chain 998,2026-12-24
+nscale.com,open,terms,its words are about other things,,chain 998,2026-12-24
+nttdata.com,closed,terms,"bars ""any technology (including spiders, crawlers, bots, and similar virtual agents) to search or gain any information from the Website""",https://www.nttdata.com/en-us/terms-of-use,chain 998,2026-12-24
+nucleationcapital.com,closed,terms,its terms bar automated readers (the gatherer's reading; the words were not kept),,chain 998,2026-12-24
+nvidia.com,closed,terms,"(f) use any robot, spider, scraper, crawler, data mining tool, data gathering or extraction tool, or any other automatic device, program, algorithm or methodology, or any similar or equivalent manual ",https://www.nvidia.com/en-us/about-nvidia/terms-of-service/,chain 998,2026-12-24
+offshore-mag.com,closed,terms,"use robots, spiders, scripts, service, software or any manual or automatic device, tool, or process designed to data mine or scrape the Content",https://www.endeavorbusinessmedia.com/endeavor-terms,chain 975,2026-12-24
+oklo.com,closed,terms,"Use any robot, spider, crawlers, scraper, or other automatic device, process, software, or queries that intercepts, mines, scrapes, extracts, or otherwise accesses the Website",https://oklo.com/legal,chain 998,2026-12-24
+oracle.com,closed,terms,"You agree not to use any robot, spider, scraper or other automated means to access the Site",https://www.oracle.com/legal/terms/,chain 998,2026-12-24
+oscn.net,closed,robots,government; robots file disallows the statutes,,chain 998,2026-12-24
+paradigm.xyz,closed,terms,"""access or collect data from the Site using automated means""",https://www.paradigm.xyz/terms,chain 998,2026-12-24
+poet.com,closed,terms,its terms bar automated readers (the gatherer's reading; the words were not kept),,chain 998,2026-12-24
+power-champions.com,closed,terms,"The Site and Content may not be used, reproduced, duplicated, copied, downloaded, scraped, sold, resold, visited, reverse engineered, decompiled, merged, disassembled, distributed, transformed, or oth",https://www.power-champions.com/terms-conditions,chain 998,2026-12-24
+primary.vc,closed,terms,"bar robots, spiders, scraping or automated access",,chain 996,2026-12-24
+prnewswire.com,closed,terms,"use any robot, spider, site search/retrieval application, or other manual or automatic device or process to access, search, download, retrieve, index or 'data mine' any content or data from the Site",https://www.prnewswire.com/terms-of-use/,chain 975,2026-12-24
+proximoinfra.com,closed,terms,"""must not conduct any systematic or automated data collection activities""",https://www.proximoinfra.com/Home/Terms,chain 998,2026-12-24
+publications.tnsosfiles.com,closed,robots,Tennessee Secretary of State; robots file cannot be read (HTTP 403),,chain 998,2026-12-24
+pv-magazine-usa.com,closed,robots,"Its robots file shuts ClaudeBot out by name, so its terms were not asked for. Both hosts' robots files, read 2026-12-23.",,chain 975,2026-12-24
+pv-magazine.com,closed,robots,"Its robots file shuts ClaudeBot out by name, so its terms were not asked for. Both hosts' robots files, read 2026-12-23.",,chain 975,2026-12-24
+quaise.com,closed,terms,"bar ""any robot, spider or other automatic device""",,chain 996,2026-12-24
+radiantnuclear.com,closed,terms,"use any automated or non-automated means to access the Website for “scraping” (except that public search engines may use spiders to create searchable indices of public materials, only as specified in ",https://radiantnuclear.com/terms-of-use,chain 998,2026-12-24
+radical.vc,closed,terms,its terms bar automated readers (the gatherer's reading; the words were not kept),,chain 998,2026-12-24
+rtoinsider.com,closed,terms,"Upload, input, provide, or otherwise make Licensed RTO Insider Materials available to any artificial intelligence system",https://www.rtoinsider.com/subscription-agreement,chain 975,2026-12-24
+safar.partners,closed,robots,the robots file answers HTTP 202,,chain 996,2026-12-24
+sparkcommodities.com,closed,terms,Not engage in web scraping on Spark's Platforms,https://www.sparkcommodities.com/legal/terms-of-use/,chain 975,2026-12-24
+speroventures.com,closed,robots,its robots file shuts claudebot out by name,,chain 998,2026-12-24
+sprott.com,closed,terms,"The framing, mirroring, scraping or data-mining of the Website or any of its Content in any form, and by any method, is strictly prohibited."" Also forbids any link to the site without written permissi",https://sprott.com/disclaimers-and-terms-of-use/,chain 975,2026-12-24
+substack.com,closed,terms,"'Crawls,' 'scrapes,' or 'spiders' any page, data, or portion of Substack (through use of manual or automated means)",,chain 996,2026-12-24
+svb.com,closed,terms,"""must not use any framing, data mining, robots""",https://www.firstcitizens.com/terms-of-use,chain 998,2026-12-24
+techcrunch.com,closed,robots,its robots file shuts claudebot out by name,,chain 998,2026-12-24
+theaiinsider.tech,closed,terms,"""using any robot, spider, or other automatic device""",https://theaiinsider.tech/terms-and-conditions/,chain 998,2026-12-24
+thenextweb.com,closed,terms,on chain 998's reader brief as closed; its words were not kept,,chain 998,2026-12-24
+thinkgeoenergy.com,closed,terms,"section 5: no automated or systematic methods to scrape, harvest or bulk-download content",https://www.thinkgeoenergy.com/about/terms-conditions/,chain 996,2026-12-24
+thinklabs.ai,closed,terms,"(g) “crawls,” “scrapes,” or “spiders” any page, data, or portion of or relating to the Site or Content (through use of manual or automated means);",https://thinklabs.ai/terms-and-conditions,chain 998,2026-12-24
+tools.prnewswire.com,closed,terms,"use any robot, spider, site search/retrieval application, or other manual or automatic device or process to access, search, download, retrieve, index or 'data mine' any content or data from the Site",https://www.prnewswire.com/terms-of-use/,chain 975,2026-12-24
+torus.co,closed,terms,Any automated data harvesting or unsolicited commercial transmissions in relation to Torus sites or mobile apps are banned.,https://www.torus.co/terms-and-conditions,chain 998,2026-12-24
+tpg.com,closed,terms,"(c) data mine, data scrape or otherwise attempt to use any software, device, tool or technique (including without limitation, browsers, spiders, robots, avatars or intelligent agents) to navigate or s",https://www.tpg.com/terms-of-use/,chain 998,2026-12-24
+uraniumdigital.com,closed,terms,"use any robot, spider, crawler, scraper, or other automated means or interface not provided by us, to access the Site or to extract data",https://www.uraniumdigital.com/legal/platform-terms,chain 975,2026-12-24
+utilitydive.com,closed,terms,on chain 998's reader brief as closed; its words were not kept,,chain 998,2026-12-24
+valorep.com,closed,terms,"(g) using or attempting to use any engine, software, tool, agent or other device or mechanism (including, without limitation, browsers, spiders, robots, avatars or intelligent agents) to navigate or s",https://www.valorep.com/terms-and-conditions,chain 998,2026-12-24
+vistracorp.com,closed,terms,"the first check read the investor site's terms page, which is another firm's, and passed it; the gatherer read Vistra's own",,chain 998,2026-12-24
+westernenergymarkets.com,open,terms,"""may be used by you provided that you keep intact all copyright, trademark and other proprietary notices and that you credit the California ISO"". The California ISO's own terms.",https://www.westernenergymarkets.com/privacy-terms-of-use,chain 975,2026-12-24
+x-energy.com,closed,terms,"(3) you will not access the Services through automated or non-human means, whether through a bot, script or otherwise;",https://x-energy.com/terms-conditions/,chain 998,2026-12-24
+xgsenergy.com,closed,robots,the robots file answers HTTP 403,,chain 996,2026-12-24
+zanskar.com,closed,robots,shuts ClaudeBot out by name,,chain 996,2026-12-24
+zanskargeothermal.substack.com,closed,terms,"'Crawls,' 'scrapes,' or 'spiders' any page, data, or portion of Substack (through use of manual or automated means)",https://substack.com/tos,chain 975,2026-12-24

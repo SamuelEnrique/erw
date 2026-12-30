@@ -14,6 +14,7 @@ export function DemoVideo({ demo }: { demo: Demo }) {
   return (
     <div>
       <div className="border border-rule" data-demo={demo.id}><Film id={demo.id} title={demo.title} /></div>
+      <p className="mt-2 text-sm" data-demo-note={demo.id}>{demo.note}</p>
       {r ? <p className="mt-1 text-xs text-muted">Recorded from the page on {r.recorded}; its figures are that day&apos;s.</p> : null}
     </div>
   );

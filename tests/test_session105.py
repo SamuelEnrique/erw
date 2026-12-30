@@ -13,6 +13,8 @@ import unittest
 
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
@@ -151,7 +153,7 @@ class ThePage(unittest.TestCase):
             self.assertIn(word, page)
         self.assertIn("a request is not a plant", client)
         self.assertIn("are not added", client)
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/map/v2":\s*"review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/map/v2", r"\s*"))
         r = subprocess.run(["git", "log", "--format=%s", "-1", "--", "site/app/map/page.tsx", "site/app/map/Body.tsx", "site/app/map/MapView.tsx"], cwd=ROOT, capture_output=True, text=True)
         self.assertNotIn("Session 105", r.stdout)            # the older map is not this session's to touch
 

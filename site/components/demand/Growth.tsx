@@ -49,8 +49,12 @@ export function Heat({ area, file }: { area: Area; file: Period }) {
   if (!cs.length) return <p className="border border-rule bg-paper px-3 py-2 text-sm"><Hint words="not held" why={`The table has no month-and-hour cell for ${area.name} in both ${file.base} and ${file.last_year}.`} /></p>;
   const W = 760, L = 84, R = 8, top = 22, ch = 20;
   const cw = (W - L - R) / 24;
-  const H = top + 12 * ch + 6;
+  const H = top + 12 * ch + 6 + 26;   // the last 26: the scale
   const max = Math.max(...cs.map((c) => Math.abs(c.pct)));
+  // session 30061 (the launch audit: "no colour scale on the heat map"): the same colors and strengths as the cells, with
+  // the largest change either way at the ends; the side of the falls only where a cell fell
+  const falls = cs.some((c) => c.pct < 0), steps = falls ? [-1, -0.75, -0.5, -0.25, 0, 0.25, 0.5, 0.75, 1] : [0, 0.25, 0.5, 0.75, 1];
+  const sy = top + 12 * ch + 14, sw = 22, x0 = L + (falls ? 40 : 14);
   const at = new Map(cs.map((c) => [`${c.month}|${c.hour}`, c]));
   return (
     <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" data-chart="heat" data-cells={cs.length} aria-label={`${area.name}: change in average demand from ${file.base} to ${file.last_year}, by month and local hour of the day, percent`}>
@@ -66,6 +70,11 @@ export function Heat({ area, file }: { area: Area; file: Period }) {
           })}
         </g>
       ))}
+      <g data-heat-scale="1">
+        <text x={x0 - 6} y={sy + 10} textAnchor="end" fontSize="11" fill="var(--color-muted)">{falls ? signed(-max) : "0"}</text>
+        {steps.map((s, i) => <rect key={s} x={x0 + i * sw} y={sy} width={sw - 1} height={12} fill={s >= 0 ? UP : DOWN} fillOpacity={0.08 + 0.92 * Math.abs(s)} />)}
+        <text x={x0 + steps.length * sw + 6} y={sy + 10} fontSize="11" fill="var(--color-muted)">{signed(max)} percent</text>
+      </g>
     </svg>
   );
 }

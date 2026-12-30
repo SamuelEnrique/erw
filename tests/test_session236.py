@@ -19,6 +19,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DASH = chr(0x2014)
 
@@ -352,7 +354,7 @@ class TheNoteAndFiles(unittest.TestCase):
 
     def test_the_page_stays_in_review(self):
         rel = src("site", "lib", "release.ts")
-        self.assertIn('"/cost-of-power": "review",', rel)
+        self.assertIn(release_line("/cost-of-power") + ",", rel)
 
     def test_no_em_dash_in_what_this_session_wrote(self):
         for name in FACE + [("site", "app", "cost-of-power", "model.ts"), ("site", "app", "cost-of-power", "tables.csv", "route.ts"), ("site", "lib", "datacenter", "delivery.ts"),

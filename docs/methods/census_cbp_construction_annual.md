@@ -1,4 +1,4 @@
-# The construction trades by state, a year, 2012 to 2023: establishments, employment and payroll (Census Bureau, County Business Patterns, NAICS 2362 and 238)
+# The construction trades by state, a year, from 2012: establishments, employment and payroll (Census Bureau, County Business Patterns, NAICS 2362 and 238)
 
 Energy Research Warehouse (ERW), method note written in session 10000 (chain 701) for a table first written on 26 November 2026, at data request 7 of `docs/state/data_requests_forecast.md` (chain 740's `/impact`: the construction earnings of a datacenter, payroll per employee of the trades that build it, by state).
 

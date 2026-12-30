@@ -21,6 +21,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 NODE = shutil.which("node")
@@ -215,7 +217,7 @@ class ThePage(unittest.TestCase):
 
     def test_the_release_gate_is_not_touched(self):
         rel = src("site", "lib", "release.ts")
-        self.assertIn('  "/grid": "review",', rel)
+        self.assertIn(release_line("/grid") + ",", rel)
         self.assertNotIn("region", rel.lower().replace("regions.ts", ""))
 
     def test_the_method_note(self):

@@ -257,7 +257,7 @@ export function Worth({ file, c, estimate }: { file: WorthFile; c: Choice; estim
         </HeadlineRow>
         <p className="-mt-4 mb-8 max-w-3xl text-sm" data-worth-words="1">{WORTH_WORDS}</p>
         <ChartFrame title={`Value of curtailed energy by month, at ${placeName(g.main_hub ?? "")} real-time prices`} legend={[{ label: "Value, USD", color: "var(--color-accent)" }, { label: "USD per MWh curtailed", color: "var(--color-ink)" }]}>
-          <XY id="worth-months" x={ms} unit="USD" unit2="USD/MWh" label="California: the value of curtailed wind and solar by month at the hub's real-time prices"
+          <XY id="worth-months" phoneLast={36} x={ms} unit="USD" unit2="USD/MWh" label="California: the value of curtailed wind and solar by month at the hub's real-time prices"
             series={[{ name: "Value", color: "var(--color-accent)", values: ms.map((m) => caisoSide.months![m].value_usd), unit: "USD" },
               { name: "Per MWh curtailed", color: "var(--color-ink)", kind: "line", axis: 1, digits: 2, values: ms.map((m) => caisoSide.months![m].usd_per_mwh_curtailed), unit: "USD/MWh" }]}
             notes={ms.map((m) => `${two(caisoSide.months![m].share_mwh_negative_pct)} percent of it in hours below zero`)} dim={ms.map((m) => !(m === p || m.startsWith(`${p}-`)))} />
@@ -276,7 +276,7 @@ export function Worth({ file, c, estimate }: { file: WorthFile; c: Choice; estim
           </HeadlineRow>
           <ChartFrame title={`By month: curtailed, what ${an(dur)} ${dur}-hour fleet could have absorbed, and what the fleet charged`}
             legend={[{ label: "Curtailed", color: "var(--color-fuel-solar)" }, { label: `${An(dur)} ${dur}-hour fleet could have absorbed`, color: "var(--color-accent)" }, { label: "The fleet charged in those hours", color: "var(--color-fuel-storage)" }]}>
-            <XY id="battery-months" x={fm} unit="MWh" label={`California: curtailed energy, what ${an(dur)} ${dur}-hour battery fleet could have absorbed and what the fleet charged in the curtailed hours, by month`}
+            <XY id="battery-months" phoneLast={36} x={fm} unit="MWh" label={`California: curtailed energy, what ${an(dur)} ${dur}-hour battery fleet could have absorbed and what the fleet charged in the curtailed hours, by month`}
               series={[{ name: "Curtailed", color: "var(--color-fuel-solar)", values: fm.map((m) => g.battery!.months![m].curtailed_mwh) },
                 { name: `${An(dur)} ${dur}-hour fleet could have absorbed`, color: "var(--color-accent)", values: fm.map((m) => g.battery!.months![m].fleet!.absorb_fleet_mwh[dur]) },
                 { name: "The fleet charged in those hours", color: "var(--color-fuel-storage)", values: fm.map((m) => g.battery!.months![m].fleet!.fleet_charged_in_curtailed_hours_mwh) }]}

@@ -1,4 +1,4 @@
-# Eurostat's monthly solid fuels supply: hard coal, brown coal, coke oven coke, peat and oil shale, every flow of the monthly balance, 37 European countries and the EU, January 2016 to September 2026 (nrg_cb_sffm)
+# Eurostat's monthly solid fuels supply: hard coal, brown coal, coke oven coke, peat and oil shale, every flow of the monthly balance, 37 European countries and the EU, from January 2016 (nrg_cb_sffm)
 
 Energy Research Warehouse (ERW), method note written in session 2366 (chain 110) for a table first written on 24 October 2026 (session 2364 of chain 110, `archive/sessions/SESSION_2364_REPORT.md`, commit `3e9d0deb`). Eurostat's terms, the countries they allow and the shared country lists are described in `docs/methods/eurostat_renewable_capacity_annual.md` (session 2129); the same publisher's monthly oil, written the session before, is `docs/methods/eurostat_oil_monthly.md`, and its monthly gas balance `docs/methods/eurostat_gas_balance_monthly.md`.
 

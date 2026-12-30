@@ -24,8 +24,8 @@ Series, 38,432 rows: 2 entities, 16 series. `unit` MWh; `freq` P1D; `ts_utc` the
 |---|---|
 | `curtailed_wind_redispatch_mwh` | WindRedispatchCurtailments |
 | `curtailed_wind_manual_mwh` | WindManualCurtailments |
-| `curtailed_wind_economic_mwh` | WindCurtailedForEnergy ("curtailed for energy") |
-| `curtailed_wind_mwh` | the sum of the three wind variables |
+| `curtailed_wind_economic_mwh` | WindCurtailedForEnergy ("curtailed for energy"), a part of redispatch |
+| `curtailed_wind_mwh` | redispatch plus manual (until session 41101 the sum of the three, which counted "for energy" twice: `docs/methods/curtailment.md`, "SPP") |
 | `curtailed_solar_redispatch_mwh`, `curtailed_solar_manual_mwh`, `curtailed_solar_economic_mwh`, `curtailed_solar_mwh` | the same for solar |
 
 | Entity | Days | First | Last |
@@ -35,7 +35,7 @@ Series, 38,432 rows: 2 entities, 16 series. `unit` MWh; `freq` P1D; `ts_utc` the
 
 Each entity holds all 8 variables on each of its days. spp:SWPW is SPP's western area; a file without a BAA column, or a blank BAA, is SPP's (`spp_frame`).
 
-Wind curtailed in spp:SPP, MWh a year: 287,193 (2014, from March), 295,944 (2015), 760,917 (2016), 1,694,988 (2017), 838,555 (2018), 1,189,172 (2019), 2,134,391 (2020), 6,353,740 (2021), 11,235,614 (2022), 11,423,441 (2023), 15,568,332 (2024), 13,389,378 (2025), 10,548,229 (2026 to 22 October). The highest day: 225,848.743 MWh on 12 April 2025. Solar curtailed in spp:SPP: 7,163 (2022), 37,874 (2023), 83,860 (2024), 107,902 (2025), 174,250 (2026); in spp:SWPW in 2026: 166,895 solar and 38,395 wind.
+Wind curtailed in spp:SPP, MWh a year, by the mended total: 287,193 (2014, from March), 295,944 (2015), 760,917 (2016), 1,694,988 (2017), 838,555 (2018), 1,189,172 (2019), 2,134,391 (2020), 6,353,740 (2021), 10,924,962 (2022), 9,438,916 (2023), 12,991,718 (2024), 11,507,106 (2025), 11,365,348 (2026 to 22 December). The highest day: 192,243.262 MWh on 12 April 2025. Solar curtailed in spp:SPP: 6,175 (2022), 31,911 (2023), 70,145 (2024), 93,236 (2025), 184,457 (2026 to 22 December); in spp:SWPW in 2026 to 22 December: 198,721 solar and 46,036 wind.
 
 ## Reading the source
 
@@ -53,7 +53,7 @@ Public, with citation; not for a commercial publication without SPP's written au
 ## Cross-checks (session 2088)
 
 - The counts above were computed from the rows, read past the header lines. No (entity, variable, ts_utc) is given twice.
-- Each `curtailed_<fuel>_mwh` equals the sum of its three parts to within 0.001 MWh, the rounding of the values to three decimals.
+- Each `curtailed_<fuel>_mwh` equals redispatch plus manual to within 0.001 MWh, the rounding of the values to three decimals (since session 41101).
 - spp:SPP misses one day of its range: 4 November 2018, the day the clocks went back. spp:SWPW misses 18 days of its range: 22 and 25 April; 14 and 20 May; 9, 12 and 23 June; 1 and 9 July; 18 August; 4, 9, 15, 18 and 23 September; 7, 10 and 21 October 2026. The code leaves a day out only when no file holds it or its intervals are not all there.
 - Every solar variable of spp:SPP is 0 on every day before 27 October 2022, the first day with solar curtailment (redispatch); wind economic curtailment also begins on 27 October 2022, solar economic on 3 November 2022 and solar manual on 30 April 2024. Since the code writes 0 for a column a file lacks, a 0 before those days does not show that SPP published a 0.
 

@@ -45,19 +45,22 @@ def rate_table(folder, year):
 
 
 class TheSide(unittest.TestCase):
-    def test_hours_before_after_and_across_the_day(self):
-        self.assertEqual(cc.side("2025-01-01T00:00:00Z", "2025-12-15T23:00:00Z"), "before")
+    def test_hours_before_within_after_and_across_the_days_rebuilt(self):
+        self.assertEqual(cc.side("2021-01-01T00:00:00Z", "2023-12-11T23:00:00Z"), "before")
+        self.assertEqual(cc.side("2025-01-01T00:00:00Z", "2025-12-15T23:00:00Z"), "within")
         self.assertEqual(cc.side("2025-12-17T00:00:00Z", "2026-11-30T23:00:00Z"), "after")
         self.assertEqual(cc.side("2025-01-01T00:00:00Z", "2025-12-31T23:00:00Z"), "across")
+        self.assertEqual(cc.side("2023-01-01T00:00:00Z", "2023-12-31T23:00:00Z"), "across")
         self.assertEqual(cc.side("2025-12-16T00:00:00Z", "2025-12-16T23:00:00Z"), "across")      # the day itself: eight of its hours are before the join
+        self.assertEqual(cc.side("2023-12-12T00:00:00Z", "2023-12-12T23:00:00Z"), "across")
 
     def test_a_month_is_its_first_and_its_last_day(self):
-        self.assertEqual(cc.side("2025-01", "2025-11"), "before")
+        self.assertEqual(cc.side("2025-01", "2025-11"), "within")
         self.assertEqual(cc.side("2025-12", "2026-11"), "across")
         self.assertEqual(cc.side("2026-01", "2026-11"), "after")
 
     def test_a_date_object_and_a_timestamp_are_read_by_their_day(self):
-        self.assertEqual(cc.side(dt.datetime(2024, 3, 1, 5), dt.datetime(2024, 9, 1)), "before")
+        self.assertEqual(cc.side(dt.datetime(2024, 3, 1, 5), dt.datetime(2024, 9, 1)), "within")
         self.assertEqual(cc.side(dt.date(2026, 1, 1), dt.date(2026, 6, 30)), "after")
 
     def test_no_day_given_is_said_not_guessed(self):
@@ -65,19 +68,15 @@ class TheSide(unittest.TestCase):
         self.assertEqual(cc.side("the year", "2025-12-31"), "unknown")
         self.assertIn("is not said by this card", cc.caution(None, None))
 
-    def test_the_caution_names_the_day_the_count_and_the_side_and_holds_no_dash(self):
-        for first, last, words in (("2025-01-01", "2025-06-30", "all lie before that day"), ("2026-01-01", "2026-06-30", "all lie after that day"),
-                                   ("2025-01-01", "2026-06-30", "on both sides of that day")):
+    def test_the_words_name_the_days_the_cause_and_the_side_and_hold_no_dash(self):
+        # session 30078: the cause is known and the rows are rebuilt, so the words say how the rate is made
+        for first, last, words in (("2021-01-01", "2021-06-30", "all lie before those days"), ("2025-01-01", "2025-06-30", "all lie in those days"),
+                                   ("2026-01-01", "2026-06-30", "all lie after those days"), ("2025-01-01", "2026-06-30", "lie partly in those days")):
             c = cc.caution(first, last)
-            self.assertIn("16 December 2025", c)
-            self.assertIn("counted on 14 December 2026", c)
-            self.assertIn("is not settled", c)
-            self.assertIn("The cause is not known", c)
-            # session 23051: what the count beside CAISO's own gas generation showed, with its counts and its day
-            self.assertIn("the rows from 12 December 2023 to 15 December 2025 that stand apart", c)
-            self.assertIn("722 of those 723 days", c)
-            self.assertIn("counted on 15 December 2026", c)
+            self.assertIn("from 12 December 2023 to 15 December 2025 it is ERW's own computation, not a figure EIA printed", c)
+            self.assertIn("geothermal and biomass plants and the charging of batteries as natural gas", c)
             self.assertIn(words, c)
+            self.assertNotIn("not known", c)
             self.assertTrue(c.endswith(". "), c)
             self.assertNotIn(chr(0x2014), c)
 
@@ -109,21 +108,21 @@ class TheCo2RateAnswer(unittest.TestCase):
     def test_caiso_against_ercot_says_it_in_the_first_sentence_and_the_paragraph(self):
         card, n = self.ask("How much CO2 did a MWh carry on CAISO and on ERCOT in 2021?")
         self.assertTrue(card["subtitle"].endswith(cc.SHORT), card["subtitle"])
-        self.assertIn("A caution on CAISO's rate", card["why"])
-        self.assertIn("all lie before that day", card["why"])
+        self.assertIn("How CAISO's rate is made", card["why"])
+        self.assertIn("all lie before those days", card["why"])
         self.assertAlmostEqual(n["caiso_kg_mwh"], 211.5, places=6)      # the figure is the table's own: 200 plus the mean hour of the day
 
     def test_ercot_alone_and_ercot_against_spp_say_nothing_of_it(self):
         for question in ("How much CO2 did a MWh carry on ERCOT in 2021?", "How much CO2 did a MWh carry on ERCOT and on SPP in 2021?"):
             card, _n = self.ask(question)
-            self.assertNotIn("caution", card["subtitle"], question)
-            self.assertNotIn("caution", card["why"], question)
+            self.assertNotIn(cc.SHORT, card["subtitle"], question)
+            self.assertNotIn("How CAISO's rate is made", card["why"], question)
 
     def test_the_hours_of_the_day_say_it_for_caiso(self):
         card, _n = self.ask("On an average day in CAISO in 2021, how many kilograms of CO2 per MWh separated the cleanest hour of the day from the dirtiest?")
         self.assertIn("BY HOUR OF THE DAY", card["title"])
         self.assertTrue(card["subtitle"].endswith(cc.SHORT), card["subtitle"])
-        self.assertEqual(card["why"].count("A caution on CAISO's rate"), 1)
+        self.assertEqual(card["why"].count("How CAISO's rate is made"), 1)
 
 
 class EveryAnswerThatReadsTheRate(unittest.TestCase):

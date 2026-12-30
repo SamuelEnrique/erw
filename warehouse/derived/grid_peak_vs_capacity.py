@@ -65,6 +65,7 @@ def build(peaks, gens, method_url):
     by_state = g.groupby(["state", "balancing_authority"])["mw"].sum()
     state_total = g.groupby("state")["mw"].sum()
     vintage = sorted(gens["vintage"].unique())[-1]
+    listed = gens["retrieved_at"].max() if "retrieved_at" in gens else ""   # a grid's rows rest on two reads: the later one dates them
     rows = []
     for grid, ba in GRIDS.items():
         pk = p[p["entity"] == f"eia930:{ba}"].sort_values("ts_utc")
@@ -81,7 +82,7 @@ def build(peaks, gens, method_url):
         states = sorted(s for s in mine["state"].unique() if s)
         split = [s for s in states if (state_total[s] - by_state.get((s, ba), 0.0)) > SPLIT_SHARE * state_total[s]]
         base = dict(entity=f"{NAME}:{grid}", ts_utc=last["ts_utc"], freq="P1Y", geo="US", market="", node=grid.upper(),
-                    source=SOURCE, source_url=method_url, retrieved_at=last["retrieved_at"], vintage="", x_at="",
+                    source=SOURCE, source_url=method_url, retrieved_at=max(last["retrieved_at"], listed), vintage="", x_at="",
                     x_vintage=vintage, x_states=";".join(states), x_split_states=";".join(split))
         vals = [("peak_demand_mw", peak, "MW"), ("capacity_mw", capacity, "MW"),
                 ("capacity_mw_listed", float(mine["mw"].sum()), "MW"),

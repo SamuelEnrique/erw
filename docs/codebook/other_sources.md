@@ -2575,7 +2575,7 @@ Variables (1):
 
 One month's seasonally adjusted industrial production index or capacity utilization of one G.17 series (electric and gas utilities and their parts, with total industry and energy for comparison), from the Federal Reserve's G.17 release.
 
-Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 15365.
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-12-25: 15411.
 
 - **Time:** ts_utc is the month's first day at 00:00:00Z; freq P1M.
 - **Revisions:** Rewritten whole as one snapshot by each run: each release revises earlier months, and the table is the release read; vintage is not filled.
@@ -2587,24 +2587,24 @@ Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: sour
 |---|---|---|---|---|---|
 | `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: frb_g17:<G.17 series code> | none | text | frb_g17:B50001, frb_g17:B50089, frb_g17:G2211, frb_g17:G22111, frb_g17:G221111A4T8, frb_g17:G22112, frb_g17:G2211A2, frb_g17:G2212, frb_g17:N221111, frb_g17:N221112, frb_g17:N221113, frb_g17:N221114T8, frb_g17:N22112C, frb_g17:N22112M, frb_g17:N22112R, frb_g17:N2212C, frb_g17:N2212M, frb_g17:N2212R, frb_g17:N2212T | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
-| `ts_utc` | The time of the observation, in UTC | none | utc time | 1919-01-01T00:00:00Z to 2026-09-01T00:00:00Z; 1293 distinct | 0 |
-| `value` | The number observed, in the row's unit | the row's unit column | number | 3.3284 to 271.2812; more than 5000 distinct | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 1919-01-01T00:00:00Z to 2026-11-01T00:00:00Z; 1295 distinct | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | 3.1352 to 154.926; more than 5000 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | index, pct | 0 |
 | `freq` | How long the interval of the row is | none | text | P1M | 0 |
 | `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US on every row | none | text | US | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 15365 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 15411 |
 | `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: The series' title with its NAICS code, not a pricing node | none | text | Commercial and other electricity sales NAICS=22112pt., Commercial and other gas sales NAICS=2212pt., Electric and gas utilities NAICS=2211,2, Electric power generation NAICS=22111, Electric power generation, transmission, and distribution NAICS=2211, Electric power transmission, control, and distribution NAICS=22112, Energy, total, Fossil Fuel electric power generation NAICS=221112, Gas transmission NAICS=2212pt., Hydroelectric power generation NAICS=221111, Hydroelectric, renewables, and other NAICS=221111,4-8, Industrial electricity sales NAICS=22112pt., Industrial gas sales NAICS=2212pt., Natural gas distribution NAICS=2212, Nuclear electric power generation NAICS=221113, Renewables and other electric power generation NAICS=221114-8, Residential electricity sales NAICS=22112pt., Residential gas sales NAICS=2212pt., Total index | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | frb:g17 | 0 |
 | `source_url` | The address of the exact document the row was read from | none | text | https://www.federalreserve.gov/releases/g17/ipdisk/ip_sa.txt, https://www.federalreserve.gov/releases/g17/ipdisk/utl_sa.txt | 0 |
-| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T05:15:17Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 15365 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-12-25T22:33:38Z, 2026-12-25T22:33:39Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 15411 |
 
 Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `production` | Industrial production index, seasonally adjusted, 2017 = 100 (never summed) | index | 12497 | 1919-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
-| `utilization` | Capacity utilization, seasonally adjusted, percent of capacity | pct | 2868 | 1967-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `production` | Industrial production index, seasonally adjusted, on the G.17's base year (2022 = 100 since the revision of 24 November 2026; never summed) | index | 12535 | 1919-01-01T00:00:00Z | 2026-11-01T00:00:00Z |
+| `utilization` | Capacity utilization, seasonally adjusted, percent of capacity | pct | 2876 | 1967-01-01T00:00:00Z | 2026-11-01T00:00:00Z |
 
 ### `generation_outages_hourly`
 

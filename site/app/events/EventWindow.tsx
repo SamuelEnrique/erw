@@ -170,7 +170,7 @@ export async function EventWindow({ event, title, crumb, framing, caveat, grids,
                   );
                 })}
               </ul>
-              <Cite tables={[T, "iso_hub_prices_history"]} note="each ISO's own day-ahead and real-time prices at its main hub (the history table, session 49; its second year, session 64), per local day" />
+              <Cite tables={[T, "iso_hub_prices_history"]} note="each ISO's own day-ahead and real-time prices at its main hub (the history table), per local day" />
             </Section>
           ) : null}
         </>

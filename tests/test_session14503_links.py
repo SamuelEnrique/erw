@@ -21,6 +21,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import OPEN  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 FILES = [
@@ -80,7 +82,7 @@ class TheRule(unittest.TestCase):
         # /terms: reportHref is repoHref for a reviewer, and a report without a page is printed as its words
         terms = src("site", "app", "terms", "page.tsx")
         self.assertIn("const reportHref = (u: string | null | undefined) => (u ? (full ? u : repoHref(u)) : null);", terms)
-        self.assertIn("(reportHref(s.report_url) ? <a href={reportHref(s.report_url)!}>{s.report}</a> : s.report)", terms)
+        self.assertIn('(reportHref(s.report_url) ? <Link gate="plain" prefetch={false} href={reportHref(s.report_url)!}>{s.report}</Link> : s.report)', terms)
         # the regions section: a source without a page is its label
         regions = src("site", "app", "cost-of-power", "RegionsSection.tsx")
         self.assertIn("? repoHref(u) : null);", regions)
@@ -95,7 +97,7 @@ class TheRule(unittest.TestCase):
 
     def test_no_live_line_added(self):
         live = re.findall(r'"(/[^"]*)": "live"', src("site", "lib", "release.ts"))
-        self.assertEqual(live, ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
+        self.assertEqual(live, OPEN)
 
 
 class TheNodeTests(unittest.TestCase):

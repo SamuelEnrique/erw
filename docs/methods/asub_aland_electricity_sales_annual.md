@@ -1,4 +1,4 @@
-# Aland's electricity sales by distributor and sector, with its exports, 1980 to 2025 (ASUB's PxWeb table MI010)
+# Aland's electricity sales by distributor and sector, with its exports, from 1980 (ASUB's PxWeb table MI010)
 
 Energy Research Warehouse (ERW), method note written in session 2667 (chain 133) for a table first written on 25 October 2026 (session 2670).
 

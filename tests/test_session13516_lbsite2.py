@@ -76,11 +76,12 @@ class OneRegistryRule(unittest.TestCase):
 class DownloadOnTheServer(unittest.TestCase):
     def test_link_and_paragraph_for_the_full_view(self):
         page = src("site", "app", "data", "page.tsx")
-        self.assertIn("full ? <a href={`/api/download?table=${r.table_name}`}>Download CSV</a> : <span>On this site</span>", page)
+        self.assertIn("  const down = full || siteOpen();\n", page)
+        self.assertIn("down ? <a href={`/api/download?table=${r.table_name}`}>Download CSV</a> : <span>On this site</span>", page)
         self.assertNotIn("<DownloadCell", page)
         self.assertNotIn("<InternalOnly", page)
         i = page.index("The site&apos;s own download (Download CSV, above)")
-        self.assertIn("{full ? (", page[i - 300:i])
+        self.assertIn("{down ? (", page[i - 300:i])
 
 
 if __name__ == "__main__":

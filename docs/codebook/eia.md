@@ -16,7 +16,7 @@ Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`
 - [`eia_cbecs_commercial_buildings`](#eia_cbecs_commercial_buildings): One category of commercial buildings (by a building characteristic, or all buildings) and one figure from EIA's 2018 Commercial Buildings Energy Consumption Survey tables C1, C2 and E1.
 - [`eia_co2_state_annual`](#eia_co2_state_annual): One state's (or the nation's) energy-related carbon dioxide emissions of one sector and one fuel for one year.
 - [`eia_coal_delivered_price_annual`](#eia_coal_delivered_price_annual): One state's, census division's or the nation's yearly average delivered price of coal to one consuming sector.
-- [`eia_coal_distribution_quarterly`](#eia_coal_distribution_quarterly): One quarter's domestic coal shipments of 2024 along one flow (origin, destination state, consuming sector, transport mode), from EIA's Annual Coal Distribution Report.
+- [`eia_coal_distribution_quarterly`](#eia_coal_distribution_quarterly): One quarter's domestic coal shipments along one flow (origin, destination state, consuming sector, transport mode), from EIA's Annual Coal Distribution Report or, for the quarters after its last year, its Quarterly Coal Distribution Report.
 - [`eia_coal_mine_production_annual`](#eia_coal_mine_production_annual): One coal mine's (by MSHA id, coal rank and mine type) yearly production or average employees, from EIA's Annual Coal Report.
 - [`eia_coal_price_rank_annual`](#eia_coal_price_rank_annual): One state's, region's or the nation's yearly average sales price of coal of one rank, from EIA's Annual Coal Report.
 - [`eia_coal_prices_annual`](#eia_coal_prices_annual): One producing state's, region's or the nation's yearly average sales price of coal in one market type, from EIA's Annual Coal Report.
@@ -101,13 +101,13 @@ Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`
 - [`eia_seds_industrial_annual`](#eia_seds_industrial_annual): One state's (or the nation's) yearly figure for the industrial sector from EIA's State Energy Data System (consumption of one energy source, expenditures, or the average price).
 - [`eia_seds_residential_annual`](#eia_seds_residential_annual): One state's (or the nation's) yearly figure for the residential sector from EIA's State Energy Data System (expenditures by source, total consumption, average price) or the state's population.
 - [`eia_seds_state_energy`](#eia_seds_state_energy): One state's (or the nation's) yearly figure of one SEDS series (consumption by source or sector, an electricity or gas price, or expenditures).
-- [`eia_shale_gas_reserves_annual`](#eia_shale_gas_reserves_annual): One year's shale gas proved reserves, reserves-based production, or a change in reserves, for the U.S., a state or a reporting district (2007 to 2021).
+- [`eia_shale_gas_reserves_annual`](#eia_shale_gas_reserves_annual): One year's shale gas proved reserves, reserves-based production, or a change in reserves, for the U.S., a state or a reporting district (2007 to 2024; the changes end in 2021).
 - [`eia_state_capacity_annual`](#eia_state_capacity_annual): One state's (or the nation's) net summer generating capacity of one producer type and one energy source at one year, from EIA's State Electricity Profiles.
 - [`eia_state_generation_monthly`](#eia_state_generation_monthly): One state's (or census region's, or the nation's) monthly net electricity generation from one energy source, all sectors (Form EIA-923).
 - [`eia_state_source_disposition_annual`](#eia_state_source_disposition_annual): One state's (or the nation's) yearly electricity supply or disposition figure, one of EIA's columns in its State Electricity Profiles.
 - [`eia_state_to_state_capacity`](#eia_state_to_state_capacity): One natural gas pipeline's capacity at one state (or national) border crossing for one year, from EIA's U.S. State-to-State Capacity workbook (2026-01 issue).
 - [`eia_steo_forecasts`](#eia_steo_forecasts): One series' value for one month (or year) as one release of EIA's Short-Term Energy Outlook gives it, forecast or history; each release kept.
-- [`eia_uranium_facilities`](#eia_uranium_facilities): One U.S. uranium mill or heap leach facility (Table 3) or in-situ recovery plant (Table 4) of EIA's Domestic Uranium Production Report, with its owner, place, capacity and operating status by period.
+- [`eia_uranium_facilities`](#eia_uranium_facilities): One U.S. uranium mill or heap leach facility, or in-situ recovery plant, of Table 2 of EIA's Domestic Uranium Production Report, with its owner, place, capacity and operating status by period.
 - [`eia_uranium_marketing_annual`](#eia_uranium_marketing_annual): One year's figure of EIA's Uranium Marketing Annual Report summary tables for the U.S. (uranium bought by reactor owners and operators and its price, feed, enrichment, loadings, foreign trade or inventories).
 - [`eia_uranium_production_quarterly`](#eia_uranium_production_quarterly): One U.S. facility's (or EIA's total) uranium concentrate production in one quarter, or the number of facilities of one kind producing at the end of a year or the latest quarter.
 - [`eia_wood_pellets_monthly`](#eia_wood_pellets_monthly): One month's figure from EIA's Monthly Densified Biomass Fuel Report (wood pellets) for a region, the U.S., a feedstock type or a fuel type (a price, a feedstock cost, export or production tonnage, facilities or employees).
@@ -587,41 +587,42 @@ Variables (1):
 
 ### `eia_coal_distribution_quarterly`
 
-One quarter's domestic coal shipments of 2024 along one flow (origin, destination state, consuming sector, transport mode), from EIA's Annual Coal Distribution Report.
+One quarter's domestic coal shipments along one flow (origin, destination state, consuming sector, transport mode), from EIA's Annual Coal Distribution Report or, for the quarters after its last year, its Quarterly Coal Distribution Report.
 
-Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 1207.
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-12-25: 2878.
 
 - **Time:** ts_utc is the first day of the quarter at 00:00:00Z (freq P3M).
-- **Revisions:** Rewritten whole by each run (write_snapshot); vintage is the workbook's last-modified time.
-- **Source:** eia:coal_distribution U.S. Energy Information Administration, Annual Coal Distribution Report (domestic distribution by origin and by destination state) (https://www.eia.gov/coal/distribution/annual/)
+- **Revisions:** Each run writes the newest annual report's four quarters and the quarterly report's after them; a quarter that neither report gives any more stays as it was read. vintage is the workbook's last-modified time.
+- **Source:** eia:coal_distribution U.S. Energy Information Administration, Annual Coal Distribution Report (domestic distribution by origin and by destination state), https://www.eia.gov/coal/distribution/annual/, and Quarterly Coal Distribution Report (the same, preliminary) (https://www.eia.gov/coal/distribution/quarterly/)
 - **Method note:** [`docs/methods/eia_coal_distribution_quarterly.md`](../methods/eia_coal_distribution_quarterly.md)
 - **Cite as:** U.S. Energy Information Administration (EIA). Annual Coal Distribution Report (domestic distribution by origin and destination state). Via the Energy Research Warehouse (ERW), table `eia_coal_distribution_quarterly`.
 
 | Column | Label | Unit | Type | Values | Empty cells |
 |---|---|---|---|---|---|
-| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: eia_coal_flow:<origin>:<destination>:<consumer type>:<mode> | none | text | for example eia_coal_flow:alabama:alabama:coke_plant:truck, eia_coal_flow:alabama:alabama:electric_power_sector:railroad, eia_coal_flow:alabama:alabama:industrial_plants_excluding_coke:railroad; 351 distinct | 0 |
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: eia_coal_flow:<origin>:<destination>:<consumer type>:<mode> | none | text | for example eia_coal_flow:alabama:alabama:coke_plant:railroad, eia_coal_flow:alabama:alabama:coke_plant:truck, eia_coal_flow:alabama:alabama:electric_power_sector:railroad; 411 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
-| `ts_utc` | The time of the observation, in UTC | none | utc time | 2024-01-01T00:00:00Z, 2024-04-01T00:00:00Z, 2024-07-01T00:00:00Z, 2024-10-01T00:00:00Z | 0 |
-| `value` | The number observed, in the row's unit | the row's unit column | number | 1.0 to 70447035.0; 1185 distinct | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 2024-01-01T00:00:00Z, 2024-04-01T00:00:00Z, 2024-07-01T00:00:00Z, 2024-10-01T00:00:00Z, 2025-01-01T00:00:00Z, 2025-04-01T00:00:00Z, 2025-07-01T00:00:00Z, 2025-10-01T00:00:00Z, 2026-01-01T00:00:00Z, 2026-04-01T00:00:00Z | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | 1.0 to 75625662.0; 2820 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | short_ton | 0 |
 | `freq` | How long the interval of the row is | none | text | P3M | 0 |
 | `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<destination state>, US for EIA's U.S. rows | none | text | for example US, US-AK, US-AL; 42 distinct | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1207 |
-| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: <origin> to <destination>, consumer type, mode, in EIA's words | none | text | for example Alabama to Alabama, Coke Plant, Truck, Alabama to Alabama, Electric Power Sector, Railroad, Alabama to Alabama, Industrial Plants Excluding Coke, Railroad; 351 distinct | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 2878 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: <origin> to <destination>, consumer type, mode, in EIA's words | none | text | for example Alabama to Alabama, Coke Plant, Railroad, Alabama to Alabama, Coke Plant, Truck, Alabama to Alabama, Electric Power Sector, Railroad; 411 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | eia:coal_distribution | 0 |
-| `source_url` | The address of the exact document the row was read from | none | text | https://www.eia.gov/coal/distribution/annual/xls/o_24state.xlsx | 0 |
-| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T12:47:50Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC. Here: The workbook's last-modified time from EIA's server | none | utc time | 2025-10-30T13:23:20Z | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://www.eia.gov/coal/distribution/annual/xls/o_24state.xlsx, https://www.eia.gov/coal/distribution/annual/xls/o_25state.xlsx, https://www.eia.gov/coal/distribution/quarterly/xls/q1_origin.xlsx, https://www.eia.gov/coal/distribution/quarterly/xls/q2_origin.xlsx | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T12:47:50Z, 2026-12-25T22:11:29Z, 2026-12-25T22:31:47Z, 2026-12-25T22:31:50Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The workbook's last-modified time from EIA's server | none | utc time | 2025-10-30T13:23:20Z, 2026-06-18T18:55:35Z, 2026-09-23T03:05:17Z, 2026-12-08T20:11:44Z | 0 |
 | `x_origin` | The coal-origin state or region as EIA writes it (U.S. (All States) is EIA's total level) (the source's name: Origin State) | none | text | Alabama, Alaska, Colorado, Illinois, Indiana, Kentucky (East), Kentucky (West), Louisiana, Maryland, Mississippi, Missouri, Montana, New Mexico, North Dakota, Ohio, Pennsylvania (Anthracite), Pennsylvania (Bituminous), Texas, U.S. (All States), Utah, Virginia, West Virginia (Northern), West Virginia (Southern), Wyoming | 0 |
 | `x_destination` | The destination state as EIA writes it | none | text | for example Alabama, Alaska, Arizona; 42 distinct | 0 |
 | `x_consumer_type` | The consuming sector as EIA writes it (electric power, industrial plants excluding coke, coke plant, commercial and institutional) (the source's name: Consumer Type) | none | text | Coke Plant, Commercial/Institutional, Electric Power Sector, Industrial Plants Excluding Coke | 0 |
 | `x_mode` | The transport mode as EIA writes it (railroad, river, truck and the others) (the source's name: Transportation Mode) | none | text | Railroad, River, Tidewater Piers, Tramway and Conveyor, Truck | 0 |
+| `x_status` | Preliminary where the quarter is from EIA's Quarterly Coal Distribution Report, which the annual report later replaces | none | text | preliminary | 2331: final, from the annual report |
 
 Variables (1):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `shipments` | Coal shipped along the flow in the quarter, short tons | short_ton | 1207 | 2024-01-01T00:00:00Z | 2024-10-01T00:00:00Z |
+| `shipments` | Coal shipped along the flow in the quarter, short tons | short_ton | 2878 | 2024-01-01T00:00:00Z | 2026-04-01T00:00:00Z |
 
 ### `eia_coal_mine_production_annual`
 
@@ -3816,13 +3817,13 @@ Variables (1):
 
 ### `eia_shale_gas_reserves_annual`
 
-One year's shale gas proved reserves, reserves-based production, or a change in reserves, for the U.S., a state or a reporting district (2007 to 2021).
+One year's shale gas proved reserves, reserves-based production, or a change in reserves, for the U.S., a state or a reporting district (2007 to 2024; the changes end in 2021).
 
-Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-11-20: 4455.
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-12-25: 4623.
 
 - **Time:** ts_utc is 1 January of the year at 00:00:00Z (freq P1Y); reserves are as of 31 December.
-- **Revisions:** Rewritten whole by each run (write_snapshot); EIA's route ends in 2021. vintage is not filled.
-- **Source:** eia:natural-gas/enr/shalegas U.S. Energy Information Administration, U.S. Crude Oil and Natural Gas Proved Reserves, shale gas (API v2, route natural-gas/enr/shalegas) (https://api.eia.gov/v2/natural-gas/enr/shalegas/)
+- **Revisions:** Rewritten whole by each run (write_snapshot). EIA's route ends in 2021; the later years of reserves and of reserves-based production are from its yearly report. vintage is not filled.
+- **Source:** eia:natural-gas/enr/shalegas U.S. Energy Information Administration, U.S. Crude Oil and Natural Gas Proved Reserves, shale gas (API v2, route natural-gas/enr/shalegas, and the yearly report), https://api.eia.gov/v2/natural-gas/enr/shalegas/ and (https://www.eia.gov/naturalgas/crudeoilreserves/)
 - **Method note:** [`docs/methods/eia_shale_gas_reserves_annual.md`](../methods/eia_shale_gas_reserves_annual.md)
 - **Cite as:** U.S. Energy Information Administration (EIA). U.S. Crude Oil and Natural Gas Proved Reserves, shale gas (API v2). Via the Energy Research Warehouse (ERW), table `eia_shale_gas_reserves_annual`.
 
@@ -3830,17 +3831,17 @@ Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: sour
 |---|---|---|---|---|---|
 | `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: eia_shale_gas_reserves:<EIA series id> | none | text | for example eia_shale_gas_reserves:RES_EPG0_R5301_NUS_BCF, eia_shale_gas_reserves:RES_EPG0_R5301_R48_BCF, eia_shale_gas_reserves:RES_EPG0_R5301_RCAC_BCF; 469 distinct | 0 |
 | `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
-| `ts_utc` | The time of the observation, in UTC | none | utc time | 2007-01-01T00:00:00Z, 2008-01-01T00:00:00Z, 2009-01-01T00:00:00Z, 2010-01-01T00:00:00Z, 2011-01-01T00:00:00Z, 2012-01-01T00:00:00Z, 2013-01-01T00:00:00Z, 2014-01-01T00:00:00Z, 2015-01-01T00:00:00Z, 2016-01-01T00:00:00Z, 2017-01-01T00:00:00Z, 2018-01-01T00:00:00Z, 2019-01-01T00:00:00Z, 2020-01-01T00:00:00Z, 2021-01-01T00:00:00Z | 0 |
-| `value` | The number observed, in the row's unit | the row's unit column | number | -6298.0 to 393779.0; 1594 distinct | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 2007-01-01T00:00:00Z, 2008-01-01T00:00:00Z, 2009-01-01T00:00:00Z, 2010-01-01T00:00:00Z, 2011-01-01T00:00:00Z, 2012-01-01T00:00:00Z, 2013-01-01T00:00:00Z, 2014-01-01T00:00:00Z, 2015-01-01T00:00:00Z, 2016-01-01T00:00:00Z, 2017-01-01T00:00:00Z, 2018-01-01T00:00:00Z, 2019-01-01T00:00:00Z, 2020-01-01T00:00:00Z, 2021-01-01T00:00:00Z, 2022-01-01T00:00:00Z, 2023-01-01T00:00:00Z, 2024-01-01T00:00:00Z | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | -6298.0 to 431413.0; 1704 distinct | 0 |
 | `unit` | The unit of the row's value | none | text | bcf | 0 |
 | `freq` | How long the interval of the row is | none | text | P1Y | 0 |
 | `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<state>, or US for the nation | none | text | US, US-AK, US-AL, US-AR, US-CA, US-CO, US-KS, US-KY, US-LA, US-MI, US-MS, US-MT, US-ND, US-NM, US-OH, US-OK, US-PA, US-TX, US-VA, US-WV, US-WY | 0 |
-| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 4455 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 4623 |
 | `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: EIA's description | none | text | for example Alabama (with State Offshore) Shale Production (Billion Cubic Feet), Alabama (with State Offshore) Shale Proved Reserves (Billion Cubic Feet), Alabama (with State Offshore) Shale Proved Reserves Acquisitions (Billion Cubic Feet); 469 distinct | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | eia:natural-gas/enr/shalegas | 0 |
-| `source_url` | The address of the exact document the row was read from | none | text | https://api.eia.gov/v2/natural-gas/enr/shalegas/data/?api_key=REDACTED&frequency=annual&data%5B%5D=value&facets%5Bprocess%5D%5B%5D=R5301&facets%5Bprocess%5D%5B%5D=R5302&facets%5Bprocess%5D%5B%5D=R5303&facets%5Bprocess%5D%5B%5D=R5304&facets%5Bprocess%5D%5B%5D=R5305&facets%5Bprocess%5D%5B%5D=R5306&facets%5Bprocess%5D%5B%5D=R5307&facets%5Bprocess%5D%5B%5D=R5307A&facets%5Bprocess%5D%5B%5D=R5308&facets%5Bprocess%5D%5B%5D=R5309&facets%5Bprocess%5D%5B%5D=R53R02&start=2007 | 0 |
-| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-24T03:51:02Z, 2026-10-24T03:51:06Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 4455 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://api.eia.gov/v2/natural-gas/enr/shalegas/data/?api_key=REDACTED&frequency=annual&data%5B%5D=value&facets%5Bprocess%5D%5B%5D=R5301&facets%5Bprocess%5D%5B%5D=R5302&facets%5Bprocess%5D%5B%5D=R5303&facets%5Bprocess%5D%5B%5D=R5304&facets%5Bprocess%5D%5B%5D=R5305&facets%5Bprocess%5D%5B%5D=R5306&facets%5Bprocess%5D%5B%5D=R5307&facets%5Bprocess%5D%5B%5D=R5307A&facets%5Bprocess%5D%5B%5D=R5308&facets%5Bprocess%5D%5B%5D=R5309&facets%5Bprocess%5D%5B%5D=R53R02&start=2007, https://www.eia.gov/naturalgas/crudeoilreserves/excel/ARR_2024_TABLES_ALL.xlsx | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-12-25T22:40:13Z, 2026-12-25T22:40:17Z, 2026-12-25T22:40:20Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | utc time | 2026-03-25T21:26:03Z | 4455 |
 
 Variables (11):
 
@@ -3852,8 +3853,8 @@ Variables (11):
 | `extensions_and_discoveries` | Extensions and discoveries of shale gas proved reserves, billion cubic feet | bcf | 226 | 2016-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
 | `new_field_discoveries` | New field discoveries of shale gas, billion cubic feet | bcf | 251 | 2009-01-01T00:00:00Z | 2015-01-01T00:00:00Z |
 | `new_reservoir_discoveries_in_old_fields` | New reservoir discoveries of shale gas in old fields (R5309), billion cubic feet | bcf | 251 | 2009-01-01T00:00:00Z | 2015-01-01T00:00:00Z |
-| `proved_reserves` | Shale gas proved reserves at the year's end, billion cubic feet | bcf | 543 | 2007-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
-| `reserves_based_production` | Shale gas production counted against reserves (R5302), billion cubic feet | bcf | 543 | 2007-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
+| `proved_reserves` | Shale gas proved reserves at the year's end, billion cubic feet | bcf | 627 | 2007-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `reserves_based_production` | Shale gas production counted against reserves (R5302), billion cubic feet | bcf | 627 | 2007-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
 | `revision_decreases` | Revision decreases of shale gas proved reserves, billion cubic feet | bcf | 478 | 2009-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
 | `revision_increases` | Revision increases of shale gas proved reserves, billion cubic feet | bcf | 478 | 2009-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
 | `sales` | Shale gas proved reserves sold, billion cubic feet | bcf | 478 | 2009-01-01T00:00:00Z | 2021-01-01T00:00:00Z |
@@ -4060,13 +4061,13 @@ Variables (1):
 
 ### `eia_uranium_facilities`
 
-One U.S. uranium mill or heap leach facility (Table 3) or in-situ recovery plant (Table 4) of EIA's Domestic Uranium Production Report, with its owner, place, capacity and operating status by period.
+One U.S. uranium mill or heap leach facility, or in-situ recovery plant, of Table 2 of EIA's Domestic Uranium Production Report, with its owner, place, capacity and operating status by period.
 
-Shape: entities. Keys: `entity_id`. License: public; tier: source. Rows read on 2026-11-20: 24.
+Shape: entities. Keys: `entity_id`. License: public; tier: source. Rows read on 2026-12-25: 24.
 
 - **Time:** No time column. Each x_status_ column holds EIA's status for one period; vintage is the workbook's last-modified time.
 - **Revisions:** Rewritten whole by each run (write_snapshot).
-- **Source:** eia:uranium_production_quarterly U.S. Energy Information Administration, Domestic Uranium Production Report (Quarterly), Forms EIA-851Q and EIA-851A, https://www.eia.gov/uranium/production/quarterly/ (Release Date: August 2026) (https://www.eia.gov/uranium/production/quarterly/)
+- **Source:** eia:uranium_production_quarterly U.S. Energy Information Administration, Domestic Uranium Production Report (Quarterly), Forms EIA-851Q and EIA-851A, https://www.eia.gov/uranium/production/quarterly/ (Release Date: November 2026) (https://www.eia.gov/uranium/production/quarterly/)
 - **Method note:** [`docs/methods/eia_uranium_production.md`](../methods/eia_uranium_production.md)
 - **Cite as:** U.S. Energy Information Administration (EIA). Domestic Uranium Production Report (Quarterly). Via the Energy Research Warehouse (ERW), table `eia_uranium_facilities`.
 
@@ -4074,26 +4075,26 @@ Shape: entities. Keys: `entity_id`. License: public; tier: source. Rows read on 
 |---|---|---|---|---|---|
 | `entity_id` | The identifier of the thing, as namespace:native_id. Here: eia_uranium_facility:<name> | none | text | eia_uranium_facility:alta_mesa_project, eia_uranium_facility:burke_hollow, eia_uranium_facility:crow_butte_operation, eia_uranium_facility:dewey_burdock_project, eia_uranium_facility:goliad_isr_uranium_project, eia_uranium_facility:hobson_isr_plant, eia_uranium_facility:jab_and_antelope, eia_uranium_facility:kingsville_dome_project, eia_uranium_facility:la_palangana, eia_uranium_facility:lost_creek_project, eia_uranium_facility:moore_ranch, eia_uranium_facility:nichols_ranch_isr_project, eia_uranium_facility:pathfinder_shirley_basin, eia_uranium_facility:reno_creek, eia_uranium_facility:rosita_project, eia_uranium_facility:ross_cpp, eia_uranium_facility:sheep_mountain, eia_uranium_facility:shootaring_canyon_uranium_mill, eia_uranium_facility:smith_ranch_highland_operation, eia_uranium_facility:sweetwater_uranium_inc, eia_uranium_facility:sweetwater_uranium_inc_isr, eia_uranium_facility:vasquez_project, eia_uranium_facility:white_mesa_mill, eia_uranium_facility:willow_creek_project_ludeman_christensen_ranch_and_irigaray | 0 |
 | `entity_type` | What kind of thing the row is (plant, generator, project, datacenter, utility, company and the others the standard lists). Here: plant on every row | none | text | plant | 0 |
-| `name` | The thing's name, as the publisher writes it. Here: The facility's name as EIA writes it | none | text | Alta Mesa Project, Burke Hollow, Crow Butte Operation, Dewey Burdock Project, Goliad Isr Uranium Project, Hobson Isr Plant, Jab And Antelope, Kingsville Dome Project, La Palangana, Lost Creek Project, Moore Ranch, Nichols Ranch Isr Project, Pathfinder Shirley Basin, Reno Creek, Rosita Project, Ross Cpp, Sheep Mountain, Shootaring Canyon Uranium Mill, Smith Ranch-Highland Operation, Sweetwater Uranium Inc., Sweetwater Uranium Inc. Isr, Vasquez Project, White Mesa Mill, Willow Creek Project (Ludeman, Christensen Ranch And Irigaray) | 0 |
+| `name` | The thing's name, as the publisher writes it. Here: The facility's name as EIA writes it | none | text | Alta Mesa Project, Burke Hollow, Crow Butte Operation, Dewey Burdock Project, Goliad ISR Uranium Project, Hobson ISR Plant, Jab And Antelope, Kingsville Dome Project, La Palangana, Lost Creek Project, Moore Ranch, Nichols Ranch ISR Project, Pathfinder Shirley Basin, Reno Creek, Rosita Project, Ross CPP, Sheep Mountain, Shootaring Canyon Uranium Mill, Smith Ranch-Highland Operation, Sweetwater Uranium Inc., Sweetwater Uranium Inc. ISR, Vasquez Project, White Mesa Mill, Willow Creek Project (Ludeman, Christensen Ranch and Irigaray) | 0 |
 | `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<state> of the facility | none | text | US-NE, US-SD, US-TX, US-UT, US-WY | 0 |
 | `lat` | Latitude, in decimal degrees (WGS84) | degree | empty | no cell holds a value | 24 |
 | `lon` | Longitude, in decimal degrees (WGS84) | degree | empty | no cell holds a value | 24 |
 | `capacity_mw` | Nameplate capacity, in megawatts, as the publisher states it. Here: Not filled: the capacity is in ore or pounds, in x_capacity | MW | empty | no cell holds a value | 24 |
 | `status` | The thing's state in the ERW's own words (operating, planned, under_construction, retired, withdrawn, active, completed, suspended). Here: Not filled: EIA's status of each period is in the x_status_ columns | none | empty | no cell holds a value | 24 |
 | `status_date` | The date the status took effect, or was reported where the effective date is unknown | none | empty | no cell holds a value | 24 |
-| `operator` | The operator or owner, as the publisher writes it. Here: The owner, as EIA writes it | none | text | Anfield Energy Inc., Cameco, Encore Alta Mesa, Llc, Encore Energy Corporation, Energy Fuels Resources (Usa) Inc., Lost Creek Isr Llc, Pathfinder Mines Company, Power Resources, Inc. Dba Cameco Resources, Strata Energy, Inc., Uranerz Energy Corporation Db For Energy Fuels, Uranium Energy Corp., Uranium Energy Corporation | 0 |
+| `operator` | The operator or owner, as the publisher writes it. Here: The owner, as EIA writes it | none | text | Anfield Energy Inc., Cameco, Encore Alta Mesa, LLC, Encore Energy Corporation, Energy Fuels Resources (Usa) Inc., Lost Creek ISR LLC, Pathfinder Mines Corporation, Power Resources, Inc. Dba Cameco Resources, Strata Energy, Inc., Uranerz Energy Corporation Db For Energy Fuels, Uranium Energy Corporation | 0 |
 | `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | eia:uranium_production_quarterly | 0 |
-| `source_url` | The address of the exact document the row was read from | none | text | https://www.eia.gov/uranium/production/quarterly/xls/qupd_tbl3.xlsx, https://www.eia.gov/uranium/production/quarterly/xls/qupd_tbl4.xlsx | 0 |
-| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-23T12:52:16Z | 0 |
-| `vintage` | When the publisher published the document the value came from, in UTC. Here: The workbook's last-modified time from EIA's server | none | utc time | 2026-08-19T13:52:39Z, 2026-08-19T13:54:03Z | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://www.eia.gov/uranium/production/quarterly/xls/qupd_tbl2.xlsx | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-12-25T22:35:52Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The workbook's last-modified time from EIA's server | none | utc time | 2026-11-09T15:49:26Z | 0 |
 | `x_kind` | mill (a mill or heap leach facility) or isr (an in-situ recovery plant) | none | text | isr, mill | 0 |
 | `x_location` | The facility's county and state as EIA writes them | none | text | Bee, Texas, Brooks, Texas, Campbell and Johnson, Wyoming, Campbell, Wyoming, Carbon, Wyoming, Converse, Wyoming, Crook, Wyoming, Dawes, Nebraska, Duval, Texas, Fall River and Custer, South Dakota, Fremont, Wyoming, Garfield, Utah, Goliad, Texas, Johnson and Campbell, Wyoming, Karnes, Texas, Kleberg, Texas, San Juan, Utah, Sweetwater, Wyoming | 0 |
-| `x_capacity` | The facility's capacity as EIA gives it, in x_capacity_unit | short tons of ore per day or pounds U3O8 per year | integer | 0, 1000000, 1300000, 1400000, 1500000, 2000, 2000000, 3000, 3000000, 4000000, 4100000, 5500000, 725, 750, 800000 | 0 |
+| `x_capacity` | The facility's capacity as EIA gives it, in x_capacity_unit | short tons of ore per day or pounds U3O8 per year | integer | 0, 725, 750, 2000, 3000, 800000, 1000000, 1300000, 1400000, 1500000, 2000000, 3000000, 4000000, 4100000, 5500000 | 0 |
 | `x_capacity_unit` | The unit of x_capacity: short tons of ore a day for a mill, pounds of U3O8 a year for a plant | none | text | pounds U3O8 per year, short tons of ore per day | 0 |
-| `x_status_2025` | EIA's operating status of the facility in 2025 (operating, standby, developing and the others) | none | text | developing, operating, partially permitted and licensed, permitted and licensed, reclamation, restoration, standby, undeveloped | 0 |
-| `x_status_first_quarter_2026` | EIA's operating status of the facility in the first quarter of 2026 | none | text | developing, inactive, operating, partially permitted and licensed, permitted and licensed, reclamation, restoration, standby, under construction, undeveloped | 0 |
-| `x_status_second_quarter_2026` | EIA's operating status of the facility in the second quarter of 2026 | none | text | developing, inactive, operating, partially permitted and licensed, permitted and licensed, reclamation, restoration, standby, undeveloped | 0 |
-| `x_status_third_quarter_2026` | EIA's operating status of the facility in the third quarter of 2026 | none | empty | no cell holds a value | 24: EIA writes - or nothing (the quarter not yet reported in this release: no cell holds a value) |
+| `x_status_2025` | EIA's operating status of the facility in 2025 (operating, standby, developing and the others) | none | text | developing, operating, partially permitted and licensed, reclamation, restoration, standby, undeveloped | 0 |
+| `x_status_first_quarter_2026` | EIA's operating status of the facility in the first quarter of 2026 | none | text | developing, inactive, operating, partially permitted and licensed, reclamation, restoration, standby, under construction, undeveloped | 0 |
+| `x_status_second_quarter_2026` | EIA's operating status of the facility in the second quarter of 2026 | none | text | developing, inactive, operating, partially permitted and licensed, reclamation, restoration, standby, undeveloped | 0 |
+| `x_status_third_quarter_2026` | EIA's operating status of the facility in the third quarter of 2026 | none | text | developing, inactive, operating, partially permitted and licensed, reclamation, restoration, standby, undeveloped | 0 |
 | `x_status_fourth_quarter_2026` | EIA's operating status of the facility in the fourth quarter of 2026 | none | empty | no cell holds a value | 24: EIA writes - or nothing (the quarter not yet reported in this release: no cell holds a value) |
 
 ### `eia_uranium_marketing_annual`

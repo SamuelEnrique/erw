@@ -1,4 +1,4 @@
-# Kazakhstan's electricity a year, 2022 to 2025, from the fuel and energy balances (the Bureau of National Statistics)
+# Kazakhstan's electricity a year, from 2022, from the fuel and energy balances (the Bureau of National Statistics)
 
 Energy Research Warehouse (ERW), method note written in session 2667 (chain 133) for a table first written on 25 October 2026 (session 2664).
 

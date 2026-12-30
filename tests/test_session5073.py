@@ -169,7 +169,8 @@ class Datacenter(Decision, unittest.TestCase):
             ("32.40", "67.02", "-34.62"), ("30.59", "70.70", "-40.11"), ("150.61", "221.52", "-70.91"),
             ("62.93", "77.30", "-14.37"), ("48.69", "78.01", "-29.32"), ("26.41", "30.42", "-4.01"),
             ("32.66", "35.34", "-2.68"), ("301.82", "332.87", "-31.05"),
-            ("39.47", "251.10", "-211.63"), ("77.45", "108.10", "-30.65")])
+            ("39.47", "251.10", "-211.63")])
+        self.assertIn("| held: license needed |", crosscheck(self.tool))   # session 30104: New York's price and gap are not given
 
     def test_the_carbon_against_egrid(self):
         text = crosscheck(self.tool)

@@ -17,13 +17,18 @@ whole-release text files:
               commercial and other, and industrial sales, N2212T gas transmission), and for comparison B50001 (all
               industrial production) and B50089 (energy, total); the detailed N series can end a few months before
               the aggregates
-    variable  production (unit index: the G.17 release's base, 2017 = 100; Decision 53) or utilization (pct of capacity)
+    variable  production (unit index: the G.17 release's base year = 100; Decision 53) or utilization (pct of capacity)
     ts_utc    the month's first day; freq P1M; geo US; node the series' title as the file gives it
 
 A month the file leaves empty has no row; nothing is filled. A file whose lines are not in the form read stops the run;
 so does a key given twice. Each release revises earlier months: the table is a snapshot of the release read.
 
-    python warehouse/connectors/frb_utility_output.py [--offline]
+The files do not name their base year, so it is read from the figures (session 30103): the one whole year in which both the
+total index and the utilities' average 100. The header names it; no such year, or two, stops the run. The Federal Reserve
+moves it now and then, and with it every figure of the history: 2017 = 100 until the annual revision of 24 November 2026,
+2022 = 100 from it. An index taken from an earlier snapshot compares with this one only after it is put on the same base.
+
+    python warehouse/connectors/frb_utility_output.py [--offline] [--out-dir DIR]
 
 Ceiling: two requests (the two files; saved in warehouse/raw/frb_utility_output/ and reused offline). The host has no
 robots file (HTTP 404, session 889). License: "Unless otherwise indicated, information on Board's website is in the
@@ -86,6 +91,18 @@ def parse(text, variable, unit, url, retrieved):
     return t
 
 
+def base_year(t):
+    """The year the release's indexes are set to 100 in: the one whole year in which the total index and the electric and gas
+    utilities' index both average 100."""
+    p = t[(t["variable"] == "production") & t["entity"].isin(["frb_g17:B50001", "frb_g17:G2211A2"])]
+    g = p.groupby([p["ts_utc"].str[:4], "entity"])["value"].agg(["mean", "size"])
+    at = g[(g["size"] == 12) & ((g["mean"] - 100).abs() < 0.005)].groupby(level=0).size()
+    years = sorted(at.index[at == 2])
+    if len(years) != 1:
+        raise RuntimeError(f"the base year does not read: the total and the utilities' index average 100 together in {years or 'no year'}")
+    return years[0]
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="The Federal Reserve's G.17: utilities' output and capacity utilization")
     ap.add_argument("--offline", action="store_true", help="the saved files only, no request")
@@ -110,12 +127,13 @@ def main(argv=None):
         if s.duplicated(["entity", "variable", "ts_utc"]).any():
             raise RuntimeError("a row in both files")
         s = s[ip.SERIES_COLS].sort_values(["entity", "variable", "ts_utc"]).reset_index(drop=True)
+        base = base_year(s)
         last = s["ts_utc"].max()[:7]
         ends = s.groupby("entity")["ts_utc"].max().str[:7]
         last_by = "; ".join(f"{m}: {', '.join(sorted(e.split(':')[1] for e in ends.index[ends == m]))}" for m in sorted(ends.unique(), reverse=True))
         header = [
             "Energy Research Warehouse (ERW): the Federal Reserve's G.17, industrial production and capacity utilization of electric and gas utilities, a month (session 889)",
-            "Shape: series (docs/datastandard.md v0). entity frb_g17:<G.17 series code>; variable production (unit index, the G.17 release's base 2017 = 100; "
+            f"Shape: series (docs/datastandard.md v0). entity frb_g17:<G.17 series code>; variable production (unit index, the G.17 release's base {base} = 100; "
             "Decision 53) or utilization (pct of capacity); seasonally adjusted; ts_utc the month's first day; freq P1M; geo US; node the series' title. "
             "Codes: G2211A2 electric and gas utilities; G2211 electric power; G22111 generation (N221112 fossil fuel, N221113 nuclear, G221111A4T8 "
             "hydroelectric, renewables and other, with N221111 hydroelectric and N221114T8 renewables and other); G22112 transmission and distribution "
@@ -139,7 +157,7 @@ def main(argv=None):
                                     report="G.17 Industrial Production and Capacity Utilization", report_url=RELEASE,
                                     document_list=RELEASE, license="public", tables=[NAME])])
         results.append(dict(table=NAME, market="all", status="ok", detail=f"{len(s):,} rows"))
-        print(f"{NAME}: {len(s):,} rows, {s['entity'].nunique()} series, months to {last}")
+        print(f"{NAME}: {len(s):,} rows, {s['entity'].nunique()} series, months to {last}, {base} = 100")
     except Exception:
         tb = ip.redact(traceback.format_exc())
         log(f"FAILED, no output file written:\n{tb}")

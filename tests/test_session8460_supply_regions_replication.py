@@ -24,6 +24,8 @@ import sys
 import tempfile
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
 REP = os.path.join(ROOT, "replication", "supply", "replicate_regions.py")
@@ -277,7 +279,7 @@ class TheSource(unittest.TestCase):
         self.assertIn("files Form EIA-930: a flow across the border stands by the report of the balancing authorities of the United States alone.", code)
         self.assertIn("export const SHOWN = { importShare: false };", code)
         self.assertIn("export const REGIONS_HELD: string[] = [];", code)
-        self.assertIn('"/supply": "review"', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/supply"), src("site", "lib", "release.ts"))
 
     def test_the_read_names_its_reader_its_cases_and_what_waits(self):
         # session 9001 (chain 601's desk): session 8490 read the five cases on the real files and the state table no

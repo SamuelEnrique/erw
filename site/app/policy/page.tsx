@@ -9,6 +9,7 @@ import { policyActions, policyReads, renderTime } from "@/lib/data";
 import { FIRST_VIEW_METHOD, METHOD, VIEWS, chosenOf, tagOf, viewHref, viewOf, type View } from "@/lib/policyweek";
 import { allTags, pausedSources, weekData } from "@/lib/policyweekdata";
 import { PausedLine } from "./Paused";
+import { licenseNeededTables } from "@/lib/license";
 import { attempt } from "@/lib/supabase";
 import { PolicyTable, type Row } from "./PolicyTable";
 import { TableDownloads } from "@/components/tool/TableDownloads";
@@ -80,7 +81,7 @@ async function Week({ q }: { q: Record<string, string | undefined> }) {
 export default async function PolicyPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const sp = await searchParams;
   const q = Object.fromEntries(Object.entries(sp).map(([k, v]) => [k, typeof v === "string" ? v : undefined]));
-  const view = viewOf(q);
+  const view = viewOf(q, licenseNeededTables().includes("policy_actions"));
   if (view === "monitor") {
     // session 3060 (chain 166): the monitor, from data/policy/monitor.json alone (warehouse/policy/monitor_site.py)
     const m = monitorFile as unknown as MonitorFile;
@@ -96,7 +97,7 @@ export default async function PolicyPage({ searchParams }: { searchParams: Promi
             laws={{ laws: ll.laws, held: ll.held_laws, built: ll.built, retrieved: ll.retrieved, searches: ll.law_searches ?? [],
               // session 7204: the utilities' rules and their changes by state, for the laws block's link to the All grids tab
               rules: countByState([...ll.rules, ...ll.held_rules].map((r) => r.state)), changes: countByState(ll.changes.map((c) => c.state)), window: changesInWords(ll) }} />
-          <Cite tables={["policy_actions", "policy_reads"]} note="One row a proceeding: the documents of policy_actions that name it, grouped by warehouse/policy/records.py; body, instrument, status, dates, next step and figure by the written rules of warehouse/policy/fields.py; the impact sentence's clause a model's, kept only when its words stand in the text" />
+          <Cite tables={["policy_actions", "policy_reads"]} note="One row a proceeding: the documents of policy_actions that name it, grouped by the docket or rule number they cite; body, instrument, status, dates, next step and figure by written rules; the impact sentence's clause a model's, kept only when its words stand in the text" />
         </Section>
         {/* session 7019 (done-line request 9): state_large_load_laws is in the Redivis draft but out of release v1 (its license verdict is
             unsettled), so the line would promise a release file that is not there; the laws block's own CSV hands over its rows */}
@@ -183,7 +184,7 @@ export default async function PolicyPage({ searchParams }: { searchParams: Promi
       </Section>
       <Section title="Every action">
         <PolicyTable rows={rows} tags={tagged.topics.map((t) => ({ key: t.key, label: t.label, why: t.why }))} tag={tag} missing={tagged.missing} pausedAgencies={paused.agencies} />
-        <Cite tables={["policy_actions", "policy_reads"]} note="Scores from warehouse/policy/score.py (the news rubric); reads from warehouse/policy/reads.py; the evidence spans are kept in the internal policy_reads_evidence" />
+        <Cite tables={["policy_actions", "policy_reads"]} note="Scored by the rubric the news is scored by; the words each read rests on are kept and not shown" />
       </Section>
       {/* session 332: the two public tables, as CSV with a Python and a Stata reader (session 328's shared line) */}
       <TableDownloads tables={["policy_actions", "policy_reads"]} />

@@ -104,6 +104,11 @@ those hours against 428.8 flat) [B3]: it cannot see that the margin in those hou
 | SPP | solar | 107,902 | 735.3 (Central, utility PV) | 789.2 |
 | SPP | wind | 13,389,378 | 730.1 (Central, onshore wind) | 789.2 |
 
+**Correction, 24 December 2026.** SPP's two rows, and every sum below that holds them, counted a part of SPP's curtailment twice
+(`docs/methods/curtailment.md`, "SPP"). SPP's 2025 is 11,507,106 MWh of wind and 93,236 of solar. CAISO and SPP together are then
+15,365,970 MWh, not 17,262,908; the base is about 10.09 million t, not 11.48, and the high about 10.93, not 12.42. The figures here
+stand as they were written until the document is worked again.
+
 - CAISO and SPP curtailed 17,262,908 MWh in 2025. Used in full: low 0 t (taken by a load that would not otherwise
   exist), base 11,475,924 t (AVERT's rate for the resource), high 12,422,906 t (AVERT's uniform rate, as if delivered
   flat) [C3].

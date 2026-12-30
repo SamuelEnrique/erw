@@ -175,8 +175,8 @@ def card(rows, meta, n):
         inside = sum(1 for r in rows if r["grid"] == "CAISO" and APART_FROM <= r["hour_utc"][:10] <= APART_TO)
         if inside:
             sub += ". CAISO's CO2 for its gas plants carries a caution, given below"
-            why_parts.append(f" A caution on CAISO's CO2, of which California's gas plants give the most. {cc.APART} The cause is not known, and "
-                             f"which rows are right is not settled. {fmt(inside, 0)} of the CAISO hours read here lie in that stretch; a CAISO total "
+            why_parts.append(f" A caution on CAISO's CO2, of which California's gas plants give the most. {cc.APART} The tons here are EIA's as it "
+                             f"prints them, not corrected. {fmt(inside, 0)} of the CAISO hours read here lie in that stretch; a CAISO total "
                              "from inside it is not comparable with one from outside it.")
     if meta["short"]:
         sub += ". Left out: " + "; ".join(f"{g}, which holds {c:,} of the {total:,} hours, under 95 percent" for g, c in meta["short"])

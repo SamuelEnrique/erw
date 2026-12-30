@@ -26,6 +26,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line, visitor_gets  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 WORDS = re.compile(r"batter|storage", re.I)
@@ -169,7 +171,7 @@ class LA10TheGamesRoutes(unittest.TestCase):
         self.assertIn('if (statusOf(PLAY_PAGE) === "live") return null;', g)
         self.assertIn('if (await internalOk(internalCookieOf(req.headers.get("cookie")))) return null;', g)
         self.assertIn("return new NextResponse(null, { status: 404,", g)
-        self.assertIn('"/play/battery": "review",', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/play/battery") + ",", src("site", "lib", "release.ts"))
 
 
 class LA11HeldGridsByAnyWord(unittest.TestCase):
@@ -197,7 +199,7 @@ class LA11HeldGridsByAnyWord(unittest.TestCase):
 
     def test_the_page_stops_a_held_grid_behind_the_proxy(self):
         p = src("site", "app", "grid", "page.tsx")
-        stop = 'if (!internal && (HELD_GRID.test(grid.slug) || heldWord(one(sp.node) ?? "") || heldWord(p.node ?? ""))) notFound();'
+        stop = 'if (!internal && (HELD_GRID.test(grid.slug) || heldWord(one(sp.node) ?? "") || heldWord(p.node ?? ""))) return <HeldGrid slug={HELD_GRID.test(grid.slug) ? grid.slug : null} />;'   # session 30039: a page of words, no longer a bare 404
         self.assertIn(stop, p)
         # before the region's tool and before any read
         self.assertLess(p.index(stop), p.index("if (inRegion) return <RegionTool "))
@@ -303,7 +305,7 @@ class LA48TheStories(unittest.TestCase):
             self.assertTrue(runs, p)
         # the route is a page path under /grid: the curtain for a visitor, open to a reviewer
         for p, visitor, reviewer, _runs in gets(["/grid/story/east_heat_2025", "/grid/authority/erco"]):
-            self.assertEqual(visitor, "curtain", p)
+            self.assertEqual(visitor, visitor_gets(p), p)
             self.assertTrue(reviewer, p)
         full = src("site", "app", "internal", "full", "grid", "story", "[event]", "route.ts")
         self.assertLess(full.index("if (!(await internalRequest())) return new Response(null, { status: 404"), full.index("storyBody(event)"))

@@ -63,6 +63,7 @@ import io
 import json
 import os
 import re
+import ssl
 import time
 import urllib.error
 import urllib.parse
@@ -234,7 +235,9 @@ def never(url, paused=None):
 # ---------------------------------------------------------------------------------------------
 
 def robots_rules(text):
-    """(rules, crawl delay) of the groups that address all agents ("User-agent: *"). rules: [[allow, pattern]]."""
+    """(rules, crawl delay) of the groups that address all agents ("User-agent: *"). rules: [[allow, pattern]].
+    A crawl delay above the first user-agent line belongs to no group, so it is read as said to everyone (chain 997, session
+    41201); of two delays the longer one holds."""
     rules, delay, agents, in_rules = [], None, [], False
     for raw in (text or "").splitlines():
         line = raw.split("#", 1)[0].strip()
@@ -251,10 +254,10 @@ def robots_rules(text):
             if "*" in agents and v:               # an empty Disallow allows everything: no rule
                 rules.append([k == "allow", v])
         elif k == "crawl-delay":
-            in_rules = True
-            if "*" in agents:
+            in_rules = bool(agents)
+            if "*" in agents or not agents:
                 try:
-                    delay = float(v)
+                    delay = max(delay or 0.0, float(v))
                 except ValueError:
                     pass
     return rules, delay
@@ -424,10 +427,28 @@ def request_of(url):
     return urllib.request.Request(url, headers=dict(HEADERS), method="GET")
 
 
+_context = {}
+
+
+def certificates():
+    """The context every request is checked with: this system's certificate authorities and certifi's, the list requests
+    and so every connector uses. Windows holds only the authorities it has met: three hosts in good order (GFZ, Destatis,
+    Statistics Denmark) failed here on 25 December 2026, and their tables stood two months still (session 30103)."""
+    if "ssl" not in _context:
+        ctx = ssl.create_default_context()
+        try:
+            import certifi
+            ctx.load_verify_locations(certifi.where())
+        except ImportError:
+            pass
+        _context["ssl"] = ctx
+    return _context["ssl"]
+
+
 def transport(url, headers=None, timeout=TIMEOUT, max_bytes=MAX_BYTES):
     """One plain GET. Returns (status, headers {lower name: value}, body, truncated). No cookie jar (the default
     opener has none), no redirect followed, at most max_bytes of body read, at most timeout seconds in all."""
-    opener = urllib.request.build_opener(_NoRedirect)
+    opener = urllib.request.build_opener(_NoRedirect, urllib.request.HTTPSHandler(context=certificates()))
     opener.addheaders = []
     req = urllib.request.Request(url, headers=dict(headers or HEADERS), method="GET")
     t0 = time.monotonic()

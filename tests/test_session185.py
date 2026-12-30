@@ -84,6 +84,11 @@ class TestTheRegisterScript(unittest.TestCase):
         self.assertIn("-MultipleInstances IgnoreNew", self.code)
         self.assertIn("-ExecutionTimeLimit (New-TimeSpan -Hours 20)", self.code)
 
+    def test_it_runs_at_normal_priority(self):
+        # session 30071: the default, 7, starves the run's disk reads whenever anything else reads the disk
+        self.assertIn("$settings.Priority = 5", self.code)
+        self.assertLess(self.code.index("$settings.Priority"), self.code.index("Register-ScheduledTask"))
+
     def test_a_dry_run_on_a_machine_whose_role_is_code_registers_nothing(self):
         if os.name != "nt" or not shutil.which("powershell") or not os.path.exists(BASH):
             self.skipTest("Windows PowerShell and Git Bash are not here")

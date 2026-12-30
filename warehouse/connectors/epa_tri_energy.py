@@ -5,7 +5,8 @@ the petroleum bulk terminals (session 2121, chain 079: beside the greenhouse gas
 toxic chemicals the same plants report).
 
 Energy Research Warehouse (ERW) connector. One series table, warehouse/output/epa_tri_energy_releases_annual.csv, from
-the TRI's basic data file of each reporting year on data.epa.gov (one form a facility and chemical, 122 columns):
+the TRI's basic data file of each reporting year on data.epa.gov (one form a facility and chemical, 127 columns since
+December 2026, 122 before):
 
     https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/<year>_US/csv
 
@@ -34,11 +35,17 @@ before (65 of them under 211130 itself, session 2129). Three of the form's total
 
 Values as published, zeros kept (a zero is what the form reports); a blank cell has no row; nothing is filled. A file
 without the columns named here, a year not the file's, a value that is not a number, a unit not Pounds or Grams or a
-form given twice stops the run. Each year's file is read in chunks.
+form given twice stops the run. Each year's file is read in chunks. A column is known by its name, not by the number EPA
+puts before it: a column added ("49. CSC", December 2026) moves every number after it (session 30103).
 
-    python warehouse/connectors/epa_tri_energy.py [--first-year 2015] [--last-year 2023] [--offline] [--out-dir DIR]
+    python warehouse/connectors/epa_tri_energy.py [--first-year 2015] [--last-year YEAR] [--offline] [--out-dir DIR]
 
-Ceiling: one request a year (nine for 2015 to 2023), each reused from warehouse/raw/epa_tri_energy/. data.epa.gov's
+The last year is by default the last that EPA has posted: it posts a year in the October after it. Facilities revise their
+forms of earlier years, and the files carry the revisions, so a refresh reads every year again. A revised form has a new
+document control number, so a held form that a year's file no longer gives leaves the table: beside the one that replaced it, it
+would count a site's releases twice.
+
+Ceiling: one request a year (62 MB each; eleven for 2015 to 2025), saved in warehouse/raw/epa_tri_energy/. data.epa.gov's
 robots file holds no rules (session 2121). License: public (EPA, record 55 of license_reads.csv; cite "U.S. EPA, Toxics
 Release Inventory, basic data files, reporting year <year>").
 """
@@ -78,6 +85,11 @@ COLS = ["entity", "variable", "ts_utc", "value", "unit", "freq", "geo", "market"
         "x_longitude", "x_parent", "x_carcinogen", "x_pbt", "x_pfas", "x_form_type"]
 
 
+def placeless(heading):
+    """A heading without its place in the file: "107. TOTAL RELEASES" and "108. TOTAL RELEASES" are one column."""
+    return re.sub(r"^\d+\.\s*", "", str(heading)).strip()
+
+
 def text(v):
     return re.sub(r"\s+", " ", str(v or "")).strip()
 
@@ -85,12 +97,14 @@ def text(v):
 def year_rows(content, year, url, retrieved, vintage, chunksize=20000):
     """One year's file, read in chunks: the energy sectors' forms as rows of COLS."""
     out = []
+    names = {placeless(k): k for k in KEEP}
     reader = pd.read_csv(io.BytesIO(content), dtype=str, keep_default_na=False, chunksize=chunksize, encoding="utf-8",
                          encoding_errors="replace")
     for chunk in reader:
-        missing = [c for c in KEEP if c not in chunk.columns]
+        chunk = chunk.rename(columns={c: names[placeless(c)] for c in chunk.columns if placeless(c) in names})
+        missing = [c for c in KEEP if list(chunk.columns).count(c) != 1]
         if missing:
-            raise RuntimeError(f"{url}: no column {missing[:3]}")
+            raise RuntimeError(f"{url}: no column, or two, of the name {missing[:3]}")
         c = chunk[list(KEEP)].rename(columns=KEEP)
         c = c[c.sector_code.map(text).isin(SECTORS)]
         for r in c.to_dict("records"):
@@ -137,10 +151,22 @@ def finish(rows):
     return t.sort_values(["ts_utc", "entity", "variable"]).reset_index(drop=True)
 
 
+def left(path, t):
+    """The keys of the held table's rows, in the years of t, that t does not give: forms withdrawn, or revised under a new number."""
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8", newline="") as f:
+        skip = next(i for i, line in enumerate(f) if not line.startswith("#"))
+    held = pd.read_csv(path, skiprows=skip, usecols=ip.SERIES_KEY, dtype=str, keep_default_na=False)[ip.SERIES_KEY]
+    held = held[held.ts_utc.isin(set(t.ts_utc))]
+    return list(held[~pd.MultiIndex.from_frame(held).isin(pd.MultiIndex.from_frame(t[ip.SERIES_KEY]))].itertuples(index=False, name=None))
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="EPA TRI: the energy industries' releases by facility, chemical and year")
     ap.add_argument("--first-year", type=int, default=2015)
-    ap.add_argument("--last-year", type=int, default=2023)
+    ap.add_argument("--last-year", type=int, default=(dt.date.today() - dt.timedelta(days=638)).year,
+                    help="default: the last year EPA has posted (a year comes in the October after it)")
     ap.add_argument("--offline", action="store_true", help="the saved files only, no request")
     ap.add_argument("--out-dir", help="a trial: the table under this folder, not warehouse/output")
     args = ap.parse_args(argv)
@@ -180,7 +206,10 @@ def main(argv=None):
             f"  access: {URL}",
             f"License: public (a work of the U.S. government). Cite: U.S. EPA, Toxics Release Inventory, basic data files, reporting years {args.first_year} to {args.last_year}.",
         ]
-        ip.write_csv(t, NAME, header, log, cols=COLS)
+        out = left(os.path.join(ip.OUT_DIR, NAME + ".csv"), t)
+        if out:
+            header.insert(3, f"{len({k[0] for k in out})} forms ({len(out)} rows) held before are no longer in EPA's files of these years (withdrawn, or revised under a new number) and left the table.")
+        ip.write_csv(t, NAME, header, log, cols=COLS, gone=out)
         if not args.out_dir:
             ip.update_sources([dict(source=SOURCE, publisher="U.S. Environmental Protection Agency (EPA)",
                                     report="Toxics Release Inventory (TRI) basic data files, US, by reporting year",

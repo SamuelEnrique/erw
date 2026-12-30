@@ -1,4 +1,4 @@
-# France's consumption, production by source and net physical exchanges every half hour, 2020 to August 2026 (RTE's eco2mix national files)
+# France's consumption, production by source and net physical exchanges every half hour, from 2020 (RTE's eco2mix national files)
 
 Energy Research Warehouse (ERW), method note written in session 2247 (chain 101) for a table first written on 24 October 2026 (session 2238 of chain 101, its report `archive/sessions/SESSION_2238_REPORT.md`).
 

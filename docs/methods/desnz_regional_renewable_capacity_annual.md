@@ -1,4 +1,4 @@
-# Installed renewable electricity capacity at year end by UK region and technology, 2003 to 2025 (DESNZ's Regional Renewable Statistics)
+# Installed renewable electricity capacity at year end by UK region and technology, from 2003 (DESNZ's Regional Renewable Statistics)
 
 Energy Research Warehouse (ERW), method note written in session 2695 (chain 135) for a table first written on 25 October 2026 (session 2692).
 

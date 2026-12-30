@@ -1,4 +1,4 @@
-# Portugal's public net electricity production by type, load and cross-border trading, an hour, 1 January 2020 to 22 October 2026 (Energy-Charts.info, Fraunhofer ISE, API public_power)
+# Portugal's public net electricity production by type, load and cross-border trading, an hour, from 1 January 2020 (Energy-Charts.info, Fraunhofer ISE, API public_power)
 
 Energy Research Warehouse (ERW), method note written in session 2289 (chain 104) for a table first written on 24 October 2026 (session 2282 of chain 104, its report `archive/sessions/SESSION_2282_REPORT.md`).
 

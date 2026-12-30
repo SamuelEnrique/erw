@@ -263,7 +263,9 @@ def main(argv=None):
     ap.add_argument("--held", help="with --extend-monthly: the held table to extend (default warehouse/output's)")
     ap.add_argument("--epm-tables", choices=["ab", "a", "b"], default="ab", help="with --extend-monthly: Tables 6.07.A, 6.07.B or both")
     args = ap.parse_args(argv)
-    held_path = args.held or os.path.join(ip.OUT_DIR, CF + ".csv")
+    # a trial whose folder holds the table (the refresh puts the held one there, session 30103) extends that one
+    held_path = args.held or next((p for p in (os.path.join(d, CF + ".csv") for d in (args.out_dir, ip.OUT_DIR) if d) if os.path.exists(p)),
+                                  os.path.join(ip.OUT_DIR, CF + ".csv"))
     if args.out_dir:
         raw_dir = ip.RAW_DIR
         ip.set_out_dir(args.out_dir)

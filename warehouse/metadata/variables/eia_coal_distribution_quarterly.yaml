@@ -5,10 +5,11 @@
 table: eia_coal_distribution_quarterly
 family: eia
 shape: series
-row: One quarter's domestic coal shipments of 2024 along one flow (origin, destination state, consuming sector, transport
-  mode), from EIA's Annual Coal Distribution Report.
+row: One quarter's domestic coal shipments along one flow (origin, destination state, consuming sector, transport mode), from
+  EIA's Annual Coal Distribution Report or, for the quarters after its last year, its Quarterly Coal Distribution Report.
 time: ts_utc is the first day of the quarter at 00:00:00Z (freq P3M).
-vintage_rule: Rewritten whole by each run (write_snapshot); vintage is the workbook's last-modified time.
+vintage_rule: Each run writes the newest annual report's four quarters and the quarterly report's after them; a quarter that
+  neither report gives any more stays as it was read. vintage is the workbook's last-modified time.
 keys:
 - entity
 - variable
@@ -18,20 +19,21 @@ tier: source
 interval: P3M
 source:
 - name: eia:coal_distribution U.S. Energy Information Administration, Annual Coal Distribution Report (domestic distribution
-    by origin and by destination state)
-  url: https://www.eia.gov/coal/distribution/annual/
+    by origin and by destination state), https://www.eia.gov/coal/distribution/annual/, and Quarterly Coal Distribution Report
+    (the same, preliminary)
+  url: https://www.eia.gov/coal/distribution/quarterly/
 cite: U.S. Energy Information Administration (EIA). Annual Coal Distribution Report (domestic distribution by origin and destination
   state). Via the Energy Research Warehouse (ERW), table `eia_coal_distribution_quarterly`.
 method: docs/methods/eia_coal_distribution_quarterly.md
 header_title: EIA, Annual Coal Distribution Report, U.S. domestic coal shipments by origin, destination state, consuming sector
-  and mode, a quarter, 2024 (session 957)
+  and mode, a quarter, 2025, and the Quarterly Coal Distribution Report, Q1 2026, Q2 2026, preliminary (session 957)
 header_shape: 'Shape: series (docs/datastandard.md v0). entity eia_coal_flow:<origin>:<destination>:<consumer type>:<mode>;
   variable shipments; unit short_ton; ts_utc the quarter''s first day; freq P3M; geo US-<destination state> (US for EIA''s
   U.S. rows); x_* EIA''s words. The origin is EIA''s coal-origin state or region; ''U.S. (All States)'' is EIA''s total level:
-  a sum takes one level.'
+  a sum takes one level. x_status preliminary for a quarter of the quarterly report, empty for a final one.'
 read:
-  date: '2026-11-20'
-  rows: 1207
+  date: '2026-12-25'
+  rows: 2878
   key_duplicates: 0
 columns:
 - name: entity
@@ -39,13 +41,13 @@ columns:
   particular: eia_coal_flow:<origin>:<destination>:<consumer type>:<mode>
   type: text
   values:
-    distinct: 351
+    distinct: 411
     examples:
+    - eia_coal_flow:alabama:alabama:coke_plant:railroad
     - eia_coal_flow:alabama:alabama:coke_plant:truck
     - eia_coal_flow:alabama:alabama:electric_power_sector:railroad
     - eia_coal_flow:alabama:alabama:industrial_plants_excluding_coke:railroad
     - eia_coal_flow:alabama:alabama:industrial_plants_excluding_coke:truck
-    - eia_coal_flow:alabama:south_carolina:industrial_plants_excluding_coke:railroad
   missing_cells: 0
 - name: variable
   shared: true
@@ -62,28 +64,34 @@ columns:
       '2024-04-01T00:00:00Z': 302
       '2024-07-01T00:00:00Z': 295
       '2024-10-01T00:00:00Z': 293
+      '2025-01-01T00:00:00Z': 284
+      '2025-04-01T00:00:00Z': 287
+      '2025-07-01T00:00:00Z': 277
+      '2025-10-01T00:00:00Z': 276
+      '2026-01-01T00:00:00Z': 280
+      '2026-04-01T00:00:00Z': 267
   missing_cells: 0
 - name: value
   shared: true
   type: number
   values:
-    distinct: 1185
+    distinct: 2820
     lowest: 1.0
-    highest: 70447035.0
+    highest: 75625662.0
   missing_cells: 0
 - name: unit
   shared: true
   type: text
   values:
     list:
-      short_ton: 1207
+      short_ton: 2878
   missing_cells: 0
 - name: freq
   shared: true
   type: text
   values:
     list:
-      P3M: 1207
+      P3M: 2878
   missing_cells: 0
 - name: geo
   shared: true
@@ -104,26 +112,26 @@ columns:
   type: empty
   values:
     note: no cell holds a value
-  missing_cells: 1207
+  missing_cells: 2878
 - name: node
   shared: true
   particular: <origin> to <destination>, consumer type, mode, in EIA's words
   type: text
   values:
-    distinct: 351
+    distinct: 411
     examples:
+    - Alabama to Alabama, Coke Plant, Railroad
     - Alabama to Alabama, Coke Plant, Truck
     - Alabama to Alabama, Electric Power Sector, Railroad
     - Alabama to Alabama, Industrial Plants Excluding Coke, Railroad
     - Alabama to Alabama, Industrial Plants Excluding Coke, Truck
-    - Alabama to South Carolina, Industrial Plants Excluding Coke, Railroad
   missing_cells: 0
 - name: source
   shared: true
   type: text
   values:
     list:
-      eia:coal_distribution: 1207
+      eia:coal_distribution: 2878
   missing_cells: 0
 - name: source_url
   shared: true
@@ -131,6 +139,9 @@ columns:
   values:
     list:
       https://www.eia.gov/coal/distribution/annual/xls/o_24state.xlsx: 1207
+      https://www.eia.gov/coal/distribution/annual/xls/o_25state.xlsx: 1124
+      https://www.eia.gov/coal/distribution/quarterly/xls/q1_origin.xlsx: 280
+      https://www.eia.gov/coal/distribution/quarterly/xls/q2_origin.xlsx: 267
   missing_cells: 0
 - name: retrieved_at
   shared: true
@@ -138,6 +149,9 @@ columns:
   values:
     list:
       '2026-10-23T12:47:50Z': 1207
+      '2026-12-25T22:11:29Z': 1124
+      '2026-12-25T22:31:47Z': 280
+      '2026-12-25T22:31:50Z': 267
   missing_cells: 0
 - name: vintage
   shared: true
@@ -146,6 +160,9 @@ columns:
   values:
     list:
       '2025-10-30T13:23:20Z': 1207
+      '2026-06-18T18:55:35Z': 280
+      '2026-09-23T03:05:17Z': 267
+      '2026-12-08T20:11:44Z': 1124
   missing_cells: 0
 - name: x_origin
   label: The coal-origin state or region as EIA writes it (U.S. (All States) is EIA's total level)
@@ -153,30 +170,30 @@ columns:
   type: text
   values:
     list:
-      Alabama: 19
-      Alaska: 13
-      Colorado: 89
-      Illinois: 114
-      Indiana: 46
-      Kentucky (East): 139
-      Kentucky (West): 54
-      Louisiana: 4
-      Maryland: 14
-      Mississippi: 4
-      Missouri: 8
-      Montana: 76
-      New Mexico: 8
-      North Dakota: 16
-      Ohio: 24
-      Pennsylvania (Anthracite): 13
-      Pennsylvania (Bituminous): 98
-      Texas: 8
-      U.S. (All States): 59
-      Utah: 28
-      Virginia: 60
-      West Virginia (Northern): 60
-      West Virginia (Southern): 87
-      Wyoming: 166
+      Alabama: 46
+      Alaska: 31
+      Colorado: 200
+      Illinois: 272
+      Indiana: 107
+      Kentucky (East): 308
+      Kentucky (West): 126
+      Louisiana: 10
+      Maryland: 35
+      Mississippi: 10
+      Missouri: 20
+      Montana: 170
+      New Mexico: 20
+      North Dakota: 40
+      Ohio: 59
+      Pennsylvania (Anthracite): 34
+      Pennsylvania (Bituminous): 259
+      Texas: 20
+      U.S. (All States): 139
+      Utah: 55
+      Virginia: 149
+      West Virginia (Northern): 157
+      West Virginia (Southern): 215
+      Wyoming: 396
   missing_cells: 0
   missing_meaning: never empty
   source_name: Origin State
@@ -204,10 +221,10 @@ columns:
   type: text
   values:
     list:
-      Coke Plant: 108
-      Commercial/Institutional: 58
-      Electric Power Sector: 548
-      Industrial Plants Excluding Coke: 493
+      Coke Plant: 287
+      Commercial/Institutional: 131
+      Electric Power Sector: 1299
+      Industrial Plants Excluding Coke: 1161
   missing_cells: 0
   missing_meaning: never empty
   source_name: Consumer Type
@@ -218,20 +235,31 @@ columns:
   type: text
   values:
     list:
-      Railroad: 612
-      River: 211
+      Railroad: 1475
+      River: 497
       Tidewater Piers: 8
-      Tramway and Conveyor: 32
-      Truck: 344
+      Tramway and Conveyor: 80
+      Truck: 818
   missing_cells: 0
   missing_meaning: never empty
   source_name: Transportation Mode
   documented_by: connector eia_coal_distribution.py
+- name: x_status
+  label: Preliminary where the quarter is from EIA's Quarterly Coal Distribution Report, which the annual report later replaces
+  unit: none
+  type: text
+  values:
+    list:
+      preliminary: 547
+  missing_cells: 2331
+  missing_meaning: final, from the annual report
+  source_name: null
+  documented_by: header; connector eia_coal_distribution.py
 variables:
 - name: shipments
   label: Coal shipped along the flow in the quarter, short tons
   unit: short_ton
-  rows: 1207
+  rows: 2878
   first: '2024-01-01T00:00:00Z'
-  last: '2024-10-01T00:00:00Z'
+  last: '2026-04-01T00:00:00Z'
 second_look: null

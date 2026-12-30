@@ -5,8 +5,8 @@
 table: eia_uranium_facilities
 family: eia
 shape: entities
-row: One U.S. uranium mill or heap leach facility (Table 3) or in-situ recovery plant (Table 4) of EIA's Domestic Uranium
-  Production Report, with its owner, place, capacity and operating status by period.
+row: One U.S. uranium mill or heap leach facility, or in-situ recovery plant, of Table 2 of EIA's Domestic Uranium Production
+  Report, with its owner, place, capacity and operating status by period.
 time: No time column. Each x_status_ column holds EIA's status for one period; vintage is the workbook's last-modified time.
 vintage_rule: Rewritten whole by each run (write_snapshot).
 keys:
@@ -16,18 +16,18 @@ tier: source
 interval: snapshot
 source:
 - name: 'eia:uranium_production_quarterly U.S. Energy Information Administration, Domestic Uranium Production Report (Quarterly),
-    Forms EIA-851Q and EIA-851A, https://www.eia.gov/uranium/production/quarterly/ (Release Date: August 2026)'
+    Forms EIA-851Q and EIA-851A, https://www.eia.gov/uranium/production/quarterly/ (Release Date: November 2026)'
   url: https://www.eia.gov/uranium/production/quarterly/
 cite: U.S. Energy Information Administration (EIA). Domestic Uranium Production Report (Quarterly). Via the Energy Research
   Warehouse (ERW), table `eia_uranium_facilities`.
 method: docs/methods/eia_uranium_production.md
-header_title: 'EIA, Domestic Uranium Production Report: U.S. uranium mills and heap leach facilities (Table 3) and in-situ
-  recovery plants (Table 4), owner, place, capacity and operating status (session 958)'
+header_title: 'EIA, Domestic Uranium Production Report: U.S. uranium mills and heap leach facilities and in-situ recovery
+  plants (Table 2), owner, place, capacity and operating status (session 958)'
 header_shape: 'Shape: entities (docs/datastandard.md v0). entity_id eia_uranium_facility:<name>; entity_type plant; geo US-<state>;
-  capacity_mw empty; status empty (EIA''s operating status of each period in x_status_*, as EIA writes it); operator the owner;
-  x_kind mill or isr; x_capacity and x_capacity_unit as EIA gives them.'
+  capacity_mw empty; status empty (EIA''s operating status of each period in x_status_*, in EIA''s words, in lower case);
+  operator the owner; x_kind mill or isr; x_capacity and x_capacity_unit as EIA gives them.'
 read:
-  date: '2026-11-20'
+  date: '2026-12-25'
   rows: 24
   key_duplicates: 0
 columns:
@@ -80,26 +80,26 @@ columns:
       Burke Hollow: 1
       Crow Butte Operation: 1
       Dewey Burdock Project: 1
-      Goliad Isr Uranium Project: 1
-      Hobson Isr Plant: 1
+      Goliad ISR Uranium Project: 1
+      Hobson ISR Plant: 1
       Jab And Antelope: 1
       Kingsville Dome Project: 1
       La Palangana: 1
       Lost Creek Project: 1
       Moore Ranch: 1
-      Nichols Ranch Isr Project: 1
+      Nichols Ranch ISR Project: 1
       Pathfinder Shirley Basin: 1
       Reno Creek: 1
       Rosita Project: 1
-      Ross Cpp: 1
+      Ross CPP: 1
       Sheep Mountain: 1
       Shootaring Canyon Uranium Mill: 1
       Smith Ranch-Highland Operation: 1
       Sweetwater Uranium Inc.: 1
-      Sweetwater Uranium Inc. Isr: 1
+      Sweetwater Uranium Inc. ISR: 1
       Vasquez Project: 1
       White Mesa Mill: 1
-      Willow Creek Project (Ludeman, Christensen Ranch And Irigaray): 1
+      Willow Creek Project (Ludeman, Christensen Ranch and Irigaray): 1
   missing_cells: 0
 - name: geo
   shared: true
@@ -153,16 +153,15 @@ columns:
     list:
       Anfield Energy Inc.: 1
       Cameco: 1
-      Encore Alta Mesa, Llc: 1
+      Encore Alta Mesa, LLC: 1
       Encore Energy Corporation: 4
       Energy Fuels Resources (Usa) Inc.: 2
-      Lost Creek Isr Llc: 1
-      Pathfinder Mines Company: 1
+      Lost Creek ISR LLC: 1
+      Pathfinder Mines Corporation: 1
       Power Resources, Inc. Dba Cameco Resources: 1
       Strata Energy, Inc.: 1
       Uranerz Energy Corporation Db For Energy Fuels: 1
-      Uranium Energy Corp.: 1
-      Uranium Energy Corporation: 9
+      Uranium Energy Corporation: 10
   missing_cells: 0
 - name: source
   shared: true
@@ -176,15 +175,14 @@ columns:
   type: text
   values:
     list:
-      https://www.eia.gov/uranium/production/quarterly/xls/qupd_tbl3.xlsx: 4
-      https://www.eia.gov/uranium/production/quarterly/xls/qupd_tbl4.xlsx: 20
+      https://www.eia.gov/uranium/production/quarterly/xls/qupd_tbl2.xlsx: 24
   missing_cells: 0
 - name: retrieved_at
   shared: true
   type: utc time
   values:
     list:
-      '2026-10-23T12:52:16Z': 24
+      '2026-12-25T22:35:52Z': 24
   missing_cells: 0
 - name: vintage
   shared: true
@@ -192,8 +190,7 @@ columns:
   type: utc time
   values:
     list:
-      '2026-08-19T13:52:39Z': 4
-      '2026-08-19T13:54:03Z': 20
+      '2026-11-09T15:49:26Z': 24
   missing_cells: 0
 - name: x_kind
   label: mill (a mill or heap leach facility) or isr (an in-situ recovery plant)
@@ -241,21 +238,21 @@ columns:
   type: integer
   values:
     list:
-      '0': 3
+      '0': 2
+      '725': 1
+      '750': 1
+      '2000': 1
+      '3000': 1
+      '800000': 1
       '1000000': 5
       '1300000': 1
       '1400000': 1
       '1500000': 1
-      '2000': 1
       '2000000': 3
-      '3000': 1
       '3000000': 2
-      '4000000': 1
+      '4000000': 2
       '4100000': 1
       '5500000': 1
-      '725': 1
-      '750': 1
-      '800000': 1
   missing_cells: 0
   missing_meaning: never empty
   source_name: null
@@ -280,8 +277,7 @@ columns:
     list:
       developing: 2
       operating: 6
-      partially permitted and licensed: 2
-      permitted and licensed: 3
+      partially permitted and licensed: 5
       reclamation: 2
       restoration: 1
       standby: 7
@@ -299,8 +295,7 @@ columns:
       developing: 2
       inactive: 1
       operating: 6
-      partially permitted and licensed: 1
-      permitted and licensed: 3
+      partially permitted and licensed: 4
       reclamation: 2
       restoration: 1
       standby: 6
@@ -319,8 +314,7 @@ columns:
       developing: 1
       inactive: 1
       operating: 8
-      partially permitted and licensed: 2
-      permitted and licensed: 3
+      partially permitted and licensed: 5
       reclamation: 2
       restoration: 1
       standby: 5
@@ -332,10 +326,18 @@ columns:
 - name: x_status_third_quarter_2026
   label: EIA's operating status of the facility in the third quarter of 2026
   unit: none
-  type: empty
+  type: text
   values:
-    note: no cell holds a value
-  missing_cells: 24
+    list:
+      developing: 1
+      inactive: 1
+      operating: 8
+      partially permitted and licensed: 6
+      reclamation: 2
+      restoration: 1
+      standby: 4
+      undeveloped: 1
+  missing_cells: 0
   missing_meaning: 'EIA writes - or nothing (the quarter not yet reported in this release: no cell holds a value)'
   source_name: null
   documented_by: connector eia_uranium_production.py; method eia_uranium_production.md

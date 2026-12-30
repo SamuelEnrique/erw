@@ -3,6 +3,7 @@ import json
 import os
 import sys
 import unittest
+from open_pages import OPEN  # noqa: E402  (session 30079: the one list)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 FILE = os.path.join(ROOT, "site", "data", "conditions", "congestion.json")
@@ -106,7 +107,7 @@ class ThePage(unittest.TestCase):
         self.assertIn("license needed", src("warehouse", "derived", "congestion_page.py"))
 
     def test_page_is_in_no_menu(self):
-        self.assertNotIn('"/congestion"', src("site", "lib", "release.ts"))   # in review without a line of its own
+        self.assertEqual('"/congestion"' in src("site", "lib", "release.ts"), "/congestion" in OPEN)   # in review without a line of its own; its line comes when it opens
 
     def test_page_is_in_the_route_check(self):
         self.assertIn('"/congestion"', src("site", "scripts", "check-routes.mjs"))

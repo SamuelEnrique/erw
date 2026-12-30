@@ -163,7 +163,7 @@ with "changed by you" and a reset named for it, once moved; its tip says the def
 | "they cross at X years" | the payback, drawn only when 0 < payback <= the years kept | years, one decimal |
 | The chart's hover | each car at the year pointed at | whole dollars (not drawn without a pointer: a browser read) |
 | "Every number, for your parents" | every input's value with its source, or "changed by you"; the credit; the day the prices were built | as the sliders |
-| In place of the results | when some charging is away from home and no valid public price is typed: "Type a public charger's price on the left to see the results."; when the state has no held price (none today): that the warehouse holds no price for it | words |
+| In place of the results | when some charging is away from home and no valid public price is typed: "Type a public charger's price to see the results."; when the state has no held price (none today): that the warehouse holds no price for it | words |
 
 ### The chart's axes
 

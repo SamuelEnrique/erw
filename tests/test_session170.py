@@ -15,6 +15,8 @@ import sys
 import tempfile
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIND = os.path.join(ROOT, "warehouse", "analysis", "findings")
 CARDS = os.path.join(ROOT, "site", "data", "findings")
@@ -328,7 +330,7 @@ class ThePageAndTheRoute(unittest.TestCase):
         self.assertIn("the joke bends to the data", v)
 
     def test_release_keeps_analysis_in_review(self):
-        self.assertIn('"/analysis": "review"', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/analysis"), src("site", "lib", "release.ts"))
 
 
 @unittest.skipUnless(os.environ.get("ERW_FINDINGS_FULL") == "1", "the full recomputation runs only with ERW_FINDINGS_FULL=1")

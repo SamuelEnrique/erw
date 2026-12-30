@@ -1,4 +1,4 @@
-# Brazil's hydro, thermal, wind and solar generation, load and net interchange an hour, by subsystem and for the national system, 2020 to 22 October 2026 (ONS's open data)
+# Brazil's hydro, thermal, wind and solar generation, load and net interchange an hour, by subsystem and for the national system, from 2020 (ONS's open data)
 
 Energy Research Warehouse (ERW), method note written in session 2247 (chain 101) for a table first written on 24 October 2026 (session 2240 of chain 101, its report `archive/sessions/SESSION_2240_REPORT.md`).
 

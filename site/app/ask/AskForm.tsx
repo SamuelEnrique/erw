@@ -88,7 +88,7 @@ export function AskForm({ grid = null, initial = "", placeholder, examples = [] 
           {examples.map((x) => <button key={x} type="button" onClick={() => setQ(x)} className="border border-rule bg-panel px-3 py-1 text-left text-sm hover:border-accent hover:text-accent">{x}</button>)}
         </div>
       ) : null}
-      {turns.length > 1 ? <p className="mt-1 text-xs text-muted" data-turns={turns.length}>The next question is read as a continuation of the last {Math.min(turns.length, MAX_HISTORY)} (session 1129).</p> : null}
+      {turns.length > 1 ? <p className="mt-1 text-xs text-muted" data-turns={turns.length}>The next question is read as a continuation of the last {Math.min(turns.length, MAX_HISTORY)}.</p> : null}
       {busy ? <p className="mt-3 text-xs text-muted">Each answer takes several queries; this can take up to a minute.</p> : null}
       {err ? (
         <div className="mt-4 border border-dashed border-rule bg-panel px-3 py-2 text-sm text-muted" role="status">

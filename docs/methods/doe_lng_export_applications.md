@@ -6,7 +6,7 @@ Tables: `doe_lng_export_applications`
 
 ## Publisher and address
 
-U.S. Department of Energy (DOE), Hydrocarbons and Geothermal Energy Office (formerly the Office of Fossil Energy and Carbon Management), Summary of LNG Export Applications of the Lower 48 States (`https://www.energy.gov/fecm/articles/summary-lng-export-applications-lower-48-states`). The connector reads the article page and the first PDF it links whose name holds "Summary" and "LNG"; this one is `https://www.energy.gov/sites/default/files/2026-09/Summary%20of%20LNG%20Export%20Applications_9.30.26_1.pdf`. Source id `doe:lng_export_applications`. Connector: `warehouse/connectors/doe_lng_exports.py` (session 2044).
+U.S. Department of Energy (DOE), Hydrocarbons and Geothermal Energy Office (formerly the Office of Fossil Energy and Carbon Management), Summary of LNG Export Applications of the Lower 48 States (`https://www.energy.gov/hgeo/articles/summary-lng-export-applications-lower-48-states`; until late 2026 under `/fecm/`, which redirects to it). The connector reads the article page and the first PDF it links whose name holds "Summary" and "LNG"; this one is `https://www.energy.gov/sites/default/files/2026-09/Summary%20of%20LNG%20Export%20Applications_9.30.26_1.pdf`. Source id `doe:lng_export_applications`. Connector: `warehouse/connectors/doe_lng_exports.py` (session 2044).
 
 ## Vintage and revision
 

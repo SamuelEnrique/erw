@@ -32,7 +32,7 @@ Session 65's run: 814 rows, against a ceiling of 5,000.
     USD/kW-month = USD/MW-day x 365 / 12 / 1000        (a year of 365 days; 30.4167 days per month)
     USD/MW-day   = USD/kW-month x 1000 x 12 / 365
 
-For a stated period use its own days, not the average month: a MISO season's price times the season's days, a PJM delivery year's price times 365 (366 in a leap year). Example: PJM's 2025/2026 RTO price of USD 269.92/MW-day is USD 8.21/kW-month. For a size of capacity over a month: USD/kW-month x kW; USD/MW-day x MW x the days of the month.
+For a stated period use its own days, not the average month: a MISO season's price times the season's days, a PJM delivery year's price times 365 (366 in a leap year). Example, with a round number: a yearly price of USD 100/MW-day is USD 3.04/kW-month (100 x 365 / 12 / 1,000). For a size of capacity over a month: USD/kW-month x kW; USD/MW-day x MW x the days of the month.
 
 **The prices are not on one basis.** PJM clears unforced capacity (UCAP), and from 2025/2026 accredits by marginal ELCC. NYISO's spot price is per kW of UCAP. ISO-NE clears qualified capacity. MISO clears zonal resource credits by season, accredited capacity, and since 2025/26 against a sloped demand curve. A megawatt in one market is not exactly a megawatt in another, and the auction prices are for the capacity cleared in the auction: in MISO and NYISO most capacity is self-supplied or contracted, and the auction prices the residual.
 

@@ -1,4 +1,4 @@
-# The UK's maximum load, plant load factors and thermal efficiency, 1996 to 2025 (DESNZ's DUKES 5.10)
+# The UK's maximum load, plant load factors and thermal efficiency, from 1996 (DESNZ's DUKES 5.10)
 
 Energy Research Warehouse (ERW), method note written in session 2731 (chain 137) for a table first written on 25 October 2026 (session 2728).
 

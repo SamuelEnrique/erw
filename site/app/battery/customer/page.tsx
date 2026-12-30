@@ -2,15 +2,17 @@ import type { Metadata } from "next";
 import { Brand } from "@/components/Brand";
 import { SiteLink } from "@/components/SiteLink";
 import { Fold, ToolHeader, ToolPage } from "@/components/tool/ToolPage";
+import { EXAMPLE } from "@/lib/customerbattery";
 import { Calc } from "./Calc";
 import { CustomerBatteryDecisions } from "./Decisions";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 88: "What a battery saves a customer". A customer with a demand charge types their peak, their rates and a
 // battery's size; the page works out the bill saved by shaving the peak and shifting energy. It reads no ERW table:
 // every number on it is the reader's own, and the arithmetic (lib/customerbattery.ts) runs in the reader's browser.
 // Nothing typed is sent, stored or put in the address (scripts/check-no-request.mjs proves it with a real browser).
 // In review (lib/release.ts). The page itself is static: the server renders the same words for everyone.
-export const metadata: Metadata = { title: "What a battery saves a customer", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/battery/customer", { title: "What a battery saves a customer", robots: { index: false, follow: false } });
 export const dynamic = "force-static";
 
 export default function CustomerBattery() {
@@ -22,11 +24,11 @@ export default function CustomerBattery() {
           lower, and by charging when energy is cheap and discharging when it is dear. Type your own bill and a battery&apos;s size to see what each is worth. What a
           battery earns selling to the grid is another question: <SiteLink href="/cost-of-power/battery">What a battery earns</SiteLink>.</>} />
       <div className="mb-8 border-l-2 border-accent bg-paper px-4 py-3 text-sm" data-own-numbers="1">
-        <p className="mb-1"><strong>This page uses your own numbers, not ERW data.</strong> The warehouse holds no customer&apos;s bill and no retail tariff for this page;
-          every figure below is arithmetic on what you type.</p>
+        <p className="mb-1"><strong>This page uses your own numbers, not ERW data.</strong> The warehouse holds no customer&apos;s bill, and no table of it is read here;
+          every figure below is arithmetic on what is typed. It opens on an example at one utility&apos;s published rates; clear it and type your own.</p>
         <p><strong>Nothing you type is sent or stored.</strong> The arithmetic runs in your browser. Close or reload the page and the numbers are gone.</p>
       </div>
-      <Calc />
+      <Calc opensWith={EXAMPLE} />
       <div className="mb-8 border-t border-rule">
         <Fold title="What this assumes">
           <ul className="max-w-3xl list-disc space-y-1.5 pl-5">
@@ -50,7 +52,7 @@ export default function CustomerBattery() {
           only, drawn by the server; no request, nothing stored (docs/methods/battery_customer.md). */}
       <CustomerBatteryDecisions />
       <p className="mt-8 border-t border-rule pt-3 text-xs leading-relaxed text-muted">
-        Source: none. No ERW table is read on this page and no number on it comes from the warehouse. The starting values of the last three fields (4 hours, 21 days, 86
+        Source: none. No ERW table is read on this page and no number on it comes from the warehouse. The example&apos;s rates are <a href="https://www.seattle.gov/city-light/business-solutions/business-billing-and-account-information/business-rates" rel="noreferrer">Seattle City Light&apos;s</a>, as read on 16 November 2026; its customer and battery are made up. The starting values of the last three fields (4 hours, 21 days, 86
         percent) are starting values, not data, each with its source under Decisions on this page; change them to yours.
       </p>
     </ToolPage>

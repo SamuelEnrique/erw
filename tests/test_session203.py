@@ -18,6 +18,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import OPEN  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 NODE = shutil.which("node")
@@ -145,7 +147,7 @@ class TheHeader(unittest.TestCase):
     def test_the_release_gate_is_as_it_was(self):
         r = src("site", "lib", "release.ts")
         # every page stays in review but the four the owner opened on 30 November 2026 (session 11808)
-        self.assertEqual([x.split('"')[1] for x in r.split("export const RELEASE")[1].split("\n") if '": "live",' in x], ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
+        self.assertEqual([x.split('"')[1] for x in r.split("export const RELEASE")[1].split("\n") if '": "live",' in x], OPEN)
         self.assertNotIn("session 203", r)
 
 

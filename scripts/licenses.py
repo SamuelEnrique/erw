@@ -320,7 +320,6 @@ def write(doc=None):
             standing = WAITS
         lines.append(dict(table=r["table"], pubs=pubs, v=v, why=why, unread=unread, flag=r["license"], standing=standing, vc=vc, whyc=whyc, own=own, rows=r["n_rows"]))
     n_ask = sum(1 for r in reads if not r["outcome"].startswith("not asked"))
-    n_read = sum(1 for r in reads if r["outcome"] == "read")
     count = lambda s: sum(1 for x in lines if x["standing"].startswith(s))  # noqa: E731
 
     w("# Licenses: what each publisher's own page allows")
@@ -344,8 +343,12 @@ def write(doc=None):
     ev = collections.Counter(erw_verdict(x["flag"], x["standing"]) for x in lines)
     w(f"- **The ERW's verdict (session 378): {ev['public']} public, {ev['internal']} internal, {ev['unsettled']} unsettled** "
       "(one word a table, in \"Every table\"; an unsettled table waits for a permission, a read, or a ruling).")
-    w(f"- **{len(reads)} publishers in the record: {n_ask} requests (each sweep under its own ceiling: session 205, 40; sessions 307 and 308, one each; session 311, 60; session 388, 16 with its robots files; sessions 484, 493 and 496, one each), {n_read} pages read, {n_ask - n_read} that could not be read, "
-      f"{len(reads) - n_ask} not asked (paused).**")
+    # session 30055 (row C910-F7): a row is a request, not a publisher, and "could not be read" counted rows whose outcome says "read: ..."
+    n_robots = sum(1 for r in reads if r["url"].rstrip("/").endswith("robots.txt"))
+    n_any = sum(1 for r in reads if r["outcome"].startswith("read"))
+    w(f"- **{len(reads)} rows in the record, each one address asked for: {n_robots} are robots files, the others pages of terms, "
+      f"licenses and catalogues, some read twice. {n_any} were read, {n_ask - n_any} were not (the outcome says why), {len(reads) - n_ask} not asked (paused).** "
+      "A publisher has several rows, so this is not a count of publishers.")
     loose = [x for x in lines if x["standing"] == "DISAGREES: the flag is looser"]
     strict = [x for x in lines if x["standing"] in ("DISAGREES: the flag is stricter", WAITS)]
     by = {}

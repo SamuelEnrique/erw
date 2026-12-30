@@ -3,6 +3,7 @@ import { Brand } from "@/components/Brand";
 import { SiteLink as Link } from "@/components/SiteLink";
 import { contextOf } from "@/lib/askContext";
 import { AskErcot } from "./AskErcot";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 92: Ask ERCOT, the reference version. Ask developed fully for one grid before any other: it knows every ERCOT
 // table (lib/chat/spec_ercot.json, exported from warehouse/chat/ercot.py), an answer that rests on a series comes with
@@ -16,7 +17,7 @@ import { AskErcot } from "./AskErcot";
 // how answers are made is in docs/methods/ask_ercot.md, linked under the box.
 // Session 156: the line under the title said that the panel spoke for one grid only. Since session 153 the tool answers
 // for the other grids what four pages show, so the line now says that (as a refusal's closing words do, lib/chat/ready.ts).
-export const metadata: Metadata = { title: "Ask ERCOT", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/ask/ercot", { title: "Ask ERCOT", robots: { index: false, follow: false } });
 
 export default async function AskErcotPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const sp = await searchParams;

@@ -54,7 +54,7 @@
    "file": "warehouse/chat/eval/eval_s267_fixtures.json",
    "sha256_16": "cb79f2587d82152f",
    "questions": 30,
-   "kept": 21,
+   "kept": 20,
    "left": [
     {
      "question_id": "q04",
@@ -83,6 +83,10 @@
     {
      "question_id": "q20",
      "why": "about batteries or storage, which are out of the review (Samuel's word of 4 December 2026)"
+    },
+    {
+     "question_id": "q21",
+     "why": "a total of SPP's curtailment from before session 41101 (24 December 2026), which counted a part twice"
     },
     {
      "question_id": "q24",
@@ -883,7 +887,7 @@
   },
   "spp": {
    "label": "SPP",
-   "usable": 4,
+   "usable": 3,
    "examples": [
     {
      "id": "s302:q17",
@@ -937,49 +941,6 @@
        ],
        "figures": [
         "23.33"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "s267:q21",
-     "grid": "spp",
-     "file": "warehouse/chat/eval/eval_s267_fixtures.json",
-     "session": 267,
-     "question_id": "q21",
-     "run": "session 267's evaluation, asked 2026-10-14 through POST /api/ask, the general chat of /ask",
-     "asked_at_utc": "2026-10-14T09:43:07.798Z",
-     "via": "general",
-     "model": "claude-sonnet-5-5",
-     "question": "How much wind did SPP curtail in total in 2023, in MWh?",
-     "answer": "SPP curtailed 11,423,441 MWh of wind in 2023. This is the sum of the 12 monthly values for entity spp:SPP, variable curtailed_wind_mwh, January to December 2023 (iso_curtailment_monthly, derived from SPP's VER curtailments). The monthly totals ran from 237,065 MWh in July to 1,921,222 MWh in April. The warehouse holds no 2023 wind rows for the separate spp:SWPW entity. The daily table spp_curtailment_daily has no 2023 rows in this live set, so the total comes from the monthly table. Months are UTC calendar months as the table labels them.",
-     "refusal": false,
-     "verdict": "right",
-     "sources": [
-      {
-       "tool": "query",
-       "tables": [
-        "iso_curtailment_monthly"
-       ],
-       "filter": "aggregation=sum, variable=curtailed_wind_mwh, start=2023-01-01, end=2024-01-01, group_by=entity",
-       "entities": [],
-       "figures": [
-        "11,423,441",
-        "12"
-       ]
-      },
-      {
-       "tool": "query",
-       "tables": [
-        "iso_curtailment_monthly"
-       ],
-       "filter": "aggregation=sum, variable=curtailed_wind_mwh, entity=spp:SPP, start=2023-01-01, end=2024-01-01, group_by=month",
-       "entities": [
-        "spp:SPP"
-       ],
-       "figures": [
-        "237,065",
-        "1,921,222"
        ]
       }
      ]

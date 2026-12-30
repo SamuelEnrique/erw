@@ -4,6 +4,16 @@
 // fails if the two differ. No other file of the site names the date.
 export const CAISO_JOIN = "2025-12-16T08:00:00Z";
 
+/** Session 30078 (Samuel's yes of 22 December 2026): from this hour to the join California's CO2 rate is the ERW's own computation from CAISO's
+ *  own gas (REBUILT_FROM in warehouse/derived/caiso_join.py; tests/test_session30078_california_rate.py fails if the two differ). */
+export const CAISO_REBUILT_FROM = "2023-12-12T08:00:00Z";
+
+const pacificDay = (t: number) => new Date(t).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "America/Los_Angeles" });
+
+/** What every page that draws California's CO2 rate says of those days: "From 12 December 2023 to 15 December 2025 ...". */
+export const caisoRebuiltWords = (): string =>
+  `From ${pacificDay(Date.parse(CAISO_REBUILT_FROM))} to ${pacificDay(Date.parse(CAISO_JOIN) - 3_600_000)} California's CO2 rate is ERW's own computation, not a figure EIA printed: CAISO's own gas generation at EIA's CO2 per MWh of gas, because EIA's file for those days counted geothermal and biomass plants and battery charging as gas`;
+
 /** The join as a reader sees it: the Pacific day it starts, "16 December 2025". */
 export function caisoJoinDay(): string {
   return new Date(CAISO_JOIN).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "America/Los_Angeles" });

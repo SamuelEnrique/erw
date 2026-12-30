@@ -20,6 +20,8 @@ import subprocess
 import tempfile
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 EM = chr(0x2014)
 KEYS = ["capex", "share", "rate", "term", "fom", "deg", "life", "hurdle"]
@@ -364,7 +366,7 @@ class ThePage(unittest.TestCase):
         self.assertLess(self.page.index('<ToolSection title="Is it worth building?"'), self.page.index("<SellerScenarios "))
         self.assertLess(self.page.index("<SellerScenarios "), self.page.index('<ToolSection title="What matters most"'))
         self.assertLess(self.page.index('<ToolSection title="What matters most"'), self.page.index("<SellerSensitivity "))
-        self.assertIn('"/cost-of-power/seller": "review",', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/cost-of-power/seller") + ",", src("site", "lib", "release.ts"))
 
     def test_the_form_carries_the_scenarios(self):
         form = src("site", "app", "cost-of-power", "seller", "SellerForm.tsx")

@@ -14,6 +14,8 @@ import unittest
 
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 OUT = os.path.join(ROOT, "warehouse", "output", "nlr_jedi_multipliers.csv")
@@ -30,7 +32,7 @@ class ThePage(unittest.TestCase):
         self.lib = read(SITE, "lib", "impact.ts")
 
     def test_in_review_and_in_the_economics_menu(self):
-        self.assertRegex(read(SITE, "lib", "release.ts"), r'"/impact": "review"')
+        self.assertRegex(read(SITE, "lib", "release.ts"), release_line("/impact"))
         pages = read(SITE, "lib", "pages.ts")
         econ = pages[pages.index('label: "Economics"'):pages.index('label: "Infrastructure Economics"')]
         # session 4213 (chain 239): the forecast's name, "Local impact" (a ruling for Samuel with that default), same place

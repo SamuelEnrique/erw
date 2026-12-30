@@ -29,6 +29,8 @@ import subprocess
 import tempfile
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 NODE = shutil.which("node")
@@ -139,7 +141,7 @@ class TheTags(unittest.TestCase):
 
 class ThePage(unittest.TestCase):
     def test_in_review(self):
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/policy": "review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/policy"))
 
     def test_one_page_two_views_and_the_first_as_it_was(self):
         page = src("site", "app", "policy", "page.tsx")
@@ -151,7 +153,7 @@ class ThePage(unittest.TestCase):
         # lead is looked for in pieces and the table's element by its opening.
         for said in ("Energy rules, proposed rules and notices of DOE,", "EPA, NRC, BLM and Interior from the Federal Register", "scored for significance", "read for its impact",
                      '<Section title="This week in policy">', '<Section title="Every action">', "<PolicyTable rows={rows} ", "Number(x.significance) >= 5",
-                     'tables={["policy_actions", "policy_reads"]} note="Scores from warehouse/policy/score.py (the news rubric)', '<Related href="/policy" />'):
+                     'tables={["policy_actions", "policy_reads"]} note="Scored by the rubric the news is scored by', '<Related href="/policy" />'):
             self.assertIn(said, page)
         table = src("site", "app", "policy", "PolicyTable.tsx")
         for label in ('sel("Agency"', 'sel("Type"', 'sel("Sector"', 'sel("State"', 'sel("Significance"', 'type="date"', "<Detail r={r} />"):

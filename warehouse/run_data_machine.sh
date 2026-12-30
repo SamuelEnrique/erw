@@ -115,6 +115,8 @@ PAGE_PATHS+=(site/data/curtailment/where_when.json)   # session 8014 (chain 581,
 PAGE_PATHS+=(site/data/conditions)   # session 9000 (chain 601, parts C and G): congestion and grid conditions (docs/state/page_files_conditions.md)
 PAGE_PATHS+=(site/data/storage/places.json)   # session 8014 (chain 581, part F1): batteries by authority and state
 PAGE_PATHS+=(site/data/supply.json site/data/data_faults.json)   # session 30034 (chain 970): dm_supply_page, dm_data_faults
+PAGE_PATHS+=(site/data/siting/regions)   # session 30094 (chain 970): dm_siting_regions; built each night since 28 November 2026 and left out of this list, so never committed
+PAGE_PATHS+=(site/data/siting/headroom.json)   # session 30103 (chain 970): dm_siting_headroom
 PAGE_PATHS+=(site/data/queue_places.json)   # session 8014 (chain 581, part F2): the queues outside the seven grids
 PAGE_PATHS+=(site/data/equities)   # session 10000 (chain 701, part D4): the equities page files (dm_equity_pages)
 PAGE_PATHS+=(site/data/predict)    # session 10000 (chain 701, data request 1 of chain 730): the ERW forecast (dm_predict)
@@ -130,7 +132,8 @@ META_PATHS=(warehouse/metadata/coverage.csv docs/coverage.md warehouse/metadata/
             package/llms.txt    # session 3298: the catalogue build_coverage.py rewrites (scripts/build_llms.py)
             warehouse/metadata/archive_manifest.csv warehouse/metadata/redivis_uploads.csv
             docs/grids/grid_tables.json    # session 314: the grids' tables by rule (dm_grid_tables)
-            warehouse/metadata/findings_recompute.csv)   # session 361: the daily recompute's record (dm_findings_recompute)
+            warehouse/metadata/findings_recompute.csv    # session 361: the daily recompute's record (dm_findings_recompute)
+            warehouse/metadata/refresh_status.csv)   # session 30103: when each table of the refresh list was last asked for (dm_refresh_due)
 
 # ---- where is this: the three refusals ------------------------------------------------------------------------------
 if [ "${GITHUB_ACTIONS:-}" = "true" ]; then
@@ -491,6 +494,9 @@ if [ "$RUN_WEEKDAY" = "7" ]; then
   soft_step dm_stores_eia930_more_emissions "$PYTHON" warehouse/table_stores.py eia930_more_emissions --no-redivis
 fi
 soft_step dm_siting_regions "$PYTHON" warehouse/derived/siting_regions.py
+# Session 30103: each grid's peak and capacity in the All grids tab's file, from grid_peak_vs_capacity as the refresh
+# step (dm_refresh_due) leaves it. That key alone: the file's other keys are still built by hand
+soft_step dm_siting_headroom "$PYTHON" warehouse/derived/siting_page.py --peak-capacity
 # Session 349: the project map's copy (site/data/map.json, and map_v2.json for /resources), rebuilt each day from the
 # energy_projects this machine holds after the sync, so the queue positions placed by a city or a town (session 349)
 # and the day's queues reach /map without waiting for the monthly run. The same builder the monthly run calls.
@@ -636,6 +642,7 @@ soft_step dm_seller_hybrid "$PYTHON" warehouse/scheduled.py seller_hybrid
 # Session 30001 (chain 970): the page files both daily runs build (the board, the data center years) are resolved by the
 # same script, and commits left here by earlier nights are replayed one after another, each with conflicts of its own, so
 # the resolver is asked again at each stop (it was asked once, and three nights' commits stayed here from 18 December).
+mains_kept=""
 resolve_stops() {
   local n
   for n in $(seq 1 20); do
@@ -645,6 +652,8 @@ resolve_stops() {
       echo "a conflict outside the generated files: $(tail -1 runs/data_machine_resolve_metadata.out | cut -c1-400)"
       return 1
     fi
+    # session 30091: the page sets a landing of the night rebuilt are main's; the record of the push names them
+    mains_kept="$mains_kept$(sed -n "s/^kept from main, the next run builds it again: / /p" runs/data_machine_resolve_metadata.out | tr -d '\r\n')"
     if GIT_EDITOR=true git rebase --continue > /dev/null 2>&1; then
       echo "the generated files' conflicts resolved (scripts/resolve_metadata.py), $n stops: rebase exit=0"
       return 0
@@ -718,6 +727,7 @@ group dm_test_states "dm_states_page" "tests.test_session8014_states tests.test_
 group dm_test_conditions "dm_congestion_page dm_conditions_page" "tests.test_session9000_congestion tests.test_session9000_conditions" -- site/data/conditions
 # Session 11200 (chain 760): the siting regions files, held to their contract; a refused build is put back whole
 group dm_test_siting_regions "dm_siting_regions" "tests.test_session11200_siting_regions" -- site/data/siting/regions
+group dm_test_siting_headroom "dm_siting_headroom" "tests.test_session30103_headroom" -- site/data/siting/headroom.json
 group dm_test_where_when "dm_where_when" "tests.test_session8014_where_when" -- site/data/curtailment/where_when.json
 group dm_test_storage_places "dm_storage_places dm_queue_places" "tests.test_session8014_storage_places" -- site/data/storage/places.json site/data/queue_places.json
 
@@ -838,6 +848,6 @@ done
 if [ "$rc" -ne 0 ]; then
   "$PYTHON" warehouse/health.py record --step "dm_commit" --status failed --reason "git push exit $rc"
 else
-  "$PYTHON" warehouse/health.py record --step "dm_commit" --status ok --reason "page files $day pushed to main"
+  "$PYTHON" warehouse/health.py record --step "dm_commit" --status ok --reason "page files $day pushed to main${mains_kept:+; kept from main:$mains_kept}"
 fi
 exit 0

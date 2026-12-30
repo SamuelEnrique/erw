@@ -24,6 +24,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 NODE = shutil.which("node")
@@ -73,7 +75,7 @@ class PureFunctions(unittest.TestCase):
 
 class ThePage(unittest.TestCase):
     def test_in_review(self):
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/cost-of-power": "review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/cost-of-power"))
 
     def test_the_block_stands_in_how_soon_after_its_table(self):
         # session 213 (the owner's chain prompt of 12 October 2026): "How soon" is the page's download, tables.csv, with the rules

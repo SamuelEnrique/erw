@@ -32,7 +32,7 @@ Series. `entity` `frb_g17:<G.17 series code>`. `ts_utc` the month's first day, 0
 
 | Variable | Unit | What it is |
 |---|---|---|
-| `production` | `index` | industrial production, an index on the G.17 release's base, 2017 = 100 |
+| `production` | `index` | industrial production, an index on the G.17 release's base: 2022 = 100 since the revision of 24 November 2026, 2017 = 100 before it. The header names the base, read from the figures: the one year in which the total index and the utilities' both average 100 (session 30103) |
 | `utilization` | `pct` | capacity utilization, percent of capacity |
 
 The unit `index` is Decision 53 (session 889), an index number on its source's base period, added to the validator and

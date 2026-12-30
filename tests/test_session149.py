@@ -14,6 +14,8 @@ import subprocess
 import sys
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 CONTACT = "ERW research project, github.com/SamuelEnrique/erw"
@@ -519,7 +521,7 @@ class NyisoLoadQueueIsHeld(unittest.TestCase):
         self.assertIn('if (x.grid === "nyiso" && NY_SHOWN) {', tables)
         self.assertEqual(page.count("<NyLoadCell"), 0)
         self.assertIn("export function NyLoadCell", src("site", "app", "cost-of-power", "grid-cells.tsx"))
-        self.assertIn('"/cost-of-power": "review"', src("site", "lib", "release.ts").replace("\n", " ").replace("  ", " "))
+        self.assertIn(release_line("/cost-of-power"), src("site", "lib", "release.ts").replace("\n", " ").replace("  ", " "))
 
     def test_the_registry_says_internal_and_the_live_set_holds_it(self):
         import csv

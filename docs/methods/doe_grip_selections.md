@@ -10,6 +10,8 @@ U.S. Department of Energy (DOE), Office of Electricity (GRIP moved there from th
 
 ## Vintage and revision
 
+By 25 December 2026 (session 30103) DOE had taken the Smart Grid Grants page down (HTTP 404), though the projects page still links it. The dates of its rounds are read from the copy saved on 23 October 2026, and the header says so; with no saved copy the run stops.
+
 The page says its content "reflects information available as of December 2024". The projects page was retrieved 2026-10-23T19:08:05Z; the table was written by run `20261023T192455Z` from the saved pages. Its data rows are identical, line for line, to the trial's (`runs/c059/s2050/trial/doe_grip_selections.csv`, run `20261023T190957Z`), as the write reused the same saved pages.
 
 The table is a snapshot, written whole each run; all four pages are asked fresh each run (unless `--offline`).

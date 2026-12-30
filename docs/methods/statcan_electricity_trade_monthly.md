@@ -1,4 +1,4 @@
-# Canada's electricity receipts, deliveries and availability by province a month, January 2008 to July 2026, the trade with the United States among them (Statistics Canada, table 25-10-0016-01)
+# Canada's electricity receipts, deliveries and availability by province a month, from January 2008, the trade with the United States among them (Statistics Canada, table 25-10-0016-01)
 
 Energy Research Warehouse (ERW), method note written in session 2331 (chain 108) for a table first written on 24 October 2026 (session 2328 of chain 108, its report `archive/sessions/SESSION_2328_REPORT.md`).
 

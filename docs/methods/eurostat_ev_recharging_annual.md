@@ -1,4 +1,4 @@
-# European electric vehicle recharging infrastructure, 2019 to 2025 (Eurostat's road_if_rchev)
+# European electric vehicle recharging infrastructure, from 2019 (Eurostat's road_if_rchev)
 
 Energy Research Warehouse (ERW), method note written in session 2801 (chain 142) for a table first written on 26 October 2026 (session 2804).
 

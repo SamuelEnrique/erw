@@ -53,7 +53,9 @@ def cross_rows():
         c = cells(l)
         m = re.match(r"^[+-]?\d+(?:\.\d+)?", c[g])
         gap = float(m.group(0)) if m else None
-        if not re.search(r"per MWh", c[o], re.I):
+        if re.search(r"license needed", c[o], re.I):
+            kind = "held"
+        elif not re.search(r"per MWh", c[o], re.I):
             kind = "assumption"
         elif gap is not None and abs(gap) <= 1:
             kind = "agree"
@@ -103,8 +105,9 @@ class D2WhatTheComparisonShows(unittest.TestCase):
         rows = cross_rows()
         kinds = [k for _, k in rows]
         self.assertEqual(len(rows), 8)
-        self.assertEqual((kinds.count("agree"), kinds.count("retail"), kinds.count("assumption"), kinds.count("differ")), (3, 3, 2, 0))
-        self.assertEqual(sorted(g for g, k in rows if k == "retail"), [-211.63, -40.11, -30.65])
+        self.assertEqual((kinds.count("agree"), kinds.count("retail"), kinds.count("assumption"), kinds.count("differ")), (2, 2, 2, 0))
+        self.assertEqual(kinds.count("held"), 2)   # session 30104: two grids' prices wait for a license
+        self.assertEqual(sorted(g for g, k in rows if k == "retail"), [-211.63, -40.11])
 
     def test_the_library_agrees_with_the_rule(self):
         n = shutil.which("node")
@@ -118,7 +121,7 @@ class D2WhatTheComparisonShows(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr)
         got = json.loads(r.stdout.strip().splitlines()[-1])
         self.assertEqual([tuple(x) for x in got["rows"]], cross_rows())
-        self.assertEqual(got["words"], "3 agree within USD 1; 3 are retail prices, which include delivery; 2 are assumptions, set beside the page's own")
+        self.assertEqual(got["words"], "2 agree within USD 1; 2 are retail prices, which include delivery; 2 are assumptions, set beside the page's own; 2 wait for a license")
 
 
 class P1TheReviewerCookie(unittest.TestCase):

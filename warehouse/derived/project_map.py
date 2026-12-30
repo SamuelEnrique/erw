@@ -122,6 +122,19 @@ DC_STATUS = [("operating", "Operating"), ("under_construction", "Under construct
 QUEUE_SHOWN = {"ercot": "ERCOT", "spp": "SPP", "caiso": "CAISO"}
 QUEUE_HELD = {"miso": ("MISO", "paused while terms are reviewed"), "nyiso": ("NYISO", "NYISO's terms do not allow it"),
               "isone": ("ISO-NE", "license needed")}
+# session 30042 (row C990-43 of the launch audit; the change of wip/alt-map-1, ruling 68): the page's copy of a table is held as
+# the license record holds the table. While site/data/license_status.json holds datacenter_facilities whole, its rows are
+# counted and never written; the day a person clears it there, the next build writes them again
+LICENSE_FILE = os.path.join(ROOT, "site", "data", "license_status.json")
+
+
+def held_whole(table):
+    """The words of a table the license record holds whole ("license needed"), or None."""
+    with open(LICENSE_FILE, encoding="utf-8") as fh:
+        s = json.load(fh)["all"].get(table) or {}
+    return s["status"] if s.get("hold") == "whole" else None
+
+
 PAGE_TECHS = TECHS[:-1] + [("queue_storage", "Storage (queue positions)"), ("hybrid", "Hybrid"), ("transmission", "Transmission"),
                            ("datacenter", "Datacenter (a load)"), TECHS[-1]]
 NO_GRID = ("none", "Grid not stated")
@@ -187,6 +200,9 @@ def page_rows(out=None):
     dc = read("datacenter_facilities", out)
     without_state = int((dc["state"] == "").sum())
     dc = dc[dc["state"] != ""].copy()                  # a US map: a facility the table places in no US state is counted, not written
+    if held_whole("datacenter_facilities"):
+        held.append({"grid": "datacenter", "name": "Datacenters", "words": held_whole("datacenter_facilities"), "rows": int(len(dc))})
+        dc = dc.iloc[0:0].copy()
     dc["source_kind"] = dc["kind"]                     # the table's own kind: news, operator or queue
     dc["kind"] = "datacenter"
     dc["grid"] = NO_GRID[0]
@@ -247,7 +263,7 @@ def build_page(out=None, card=True):
     is_kind = {k: r["kind"] == k for k in kinds}
     u = units(out)
     f = {
-        "tables": list(PAGE_TABLES), "vintage": vintages[0],
+        "tables": [t for t in PAGE_TABLES if t != "datacenter_facilities" or not held_whole(t)], "vintage": vintages[0],
         "vintages": {k: (r.loc[is_kind[k], "vintage"].max() if is_kind[k].any() else "") for k in kinds},
         "retrieved": eia["retrieved_at"].max(), "source_url": u["source_url"].iloc[0], "built": ip.utc_iso(pd.Timestamp.now(tz="UTC")),
         "kinds": [{"slug": k, "name": n, "start": int(is_kind[k].values.argmax()) if is_kind[k].any() else len(r), "rows": int(is_kind[k].sum())} for k, n in KINDS],
@@ -258,7 +274,8 @@ def build_page(out=None, card=True):
                    "batteries": int((r["tech"] == "battery").sum()), "under_1_mw": int((eia["mw"] < 1).sum()),
                    "without_balancing_authority": int((u["balancing_authority"] == "").sum()),
                    "without_mw": int(r["mw"].isna().sum()), "not_placed": int((r["precision"] == 4).sum()),
-                   "datacenters_without_state": without_state, "queue_rows_held": int(sum(h["rows"] for h in held))},
+                   "datacenters_without_state": without_state, "queue_rows_held": int(sum(h["rows"] for h in held if h["grid"] in QUEUE_HELD)),
+                   "datacenter_rows_held": int(sum(h["rows"] for h in held if h["grid"] == "datacenter"))},
         # one column a field, a row a position: a kind after another (kinds[].start), the largest first inside a kind
         "k": [kinds.index(x) for x in r["kind"]], "n": [name_i[x] for x in r["name"]], "s": [states.index(x) for x in r["state"]],
         "g": [grids.index(x) for x in r["grid"]], "t": [techs.index(x) for x in r["tech"]], "st": [st_i[x] for x in r["st_slug"]],
@@ -328,7 +345,7 @@ def main(argv=None):
     c = p["counts"]
     print(f"map.json: {c['rows']:,} rows ({c['operating']:,} operating and {c['planned']:,} planned units of EIA-860M {p['vintage']}; {c['queue']:,} queue positions, "
           f"vintage {p['vintages']['queue']}; {c['datacenter']:,} datacenters, vintage {p['vintages']['datacenter']}); held back: "
-          + (", ".join(f"{h['name']} {h['rows']:,} queue rows ({h['words']})" for h in p["held"]) or "none")
+          + (", ".join(f"{h['name']} {h['rows']:,} rows ({h['words']})" for h in p["held"]) or "none")
           + f"; {c['datacenters_without_state']:,} datacenters in no US state are not written; {os.path.getsize(PAGE_FILE):,} bytes"
           + ("" if wrote else "; unchanged, left as it is"))
     return 0

@@ -26,6 +26,23 @@ export function FacilitiesVsGrid({ read, held }: { read: Read; held: boolean }) 
   const hold = <span className="text-muted">license needed<sup>1</sup></span>;
   const none = <span className="text-muted">none stated</span>;
   const fig = (v: number | null, k: string) => (v === null ? none : <Num check={k} raw={v}>{whole(v)}</Num>);
+  // session 30049 (row C990-50): under the hold six of the ten columns said "license needed" on every row. The grids' public figures are
+  // drawn alone and the hold is said once
+  if (held) return (
+    <ToolSection title="Each grid's peak, capacity and reserve margin" id="facilities-vs-grid"
+      note={<>Peak hour of {h?.peak_capacity?.ercot?.year ?? "its last whole year"} and operating generators&apos; net summer capacity: EIA-930 and EIA-860M, <code className="font-mono">grid_peak_vs_capacity</code>. <Link href="/data/methods/grid_peak_vs_capacity">Method</Link>.</>}>
+      <p className="mb-3 max-w-3xl text-sm" data-facilities-columns-held="1">The megawatts the tracker&apos;s facilities state are held (license needed), so they are not set beside these. A reserve margin is held for ERCOT only.</p>
+      <ToolTable caption="Each grid's peak hour, capacity and reserve margin" minWidth={480} head={["Grid", "Peak hour MW", "Capacity MW", "Reserve margin"]}
+        rows={ORDER.map((g) => {
+          const id = GRID_ID[g], pc = h?.peak_capacity?.[id], rm = h?.reserve?.grids?.[id];
+          const no = <span className="text-muted">not held</span>;
+          return { key: g, cells: [g,
+            pc ? heldBy(gridKey("peak_mw", g)) ? hold : <Num key="p" check={gridKey("peak_mw", g)} raw={pc.peak_mw}>{whole(pc.peak_mw)}</Num> : no,
+            pc ? heldBy(gridKey("capacity_mw", g)) ? hold : <Num key="c" check={gridKey("capacity_mw", g)} raw={pc.capacity_mw}>{whole(pc.capacity_mw)}</Num> : no,
+            rm ? heldBy(gridKey("reserve_margin", g)) ? hold : <span key="r"><Num check={gridKey("reserve_margin", g)} raw={rm.peak.pct}>{rm.peak.pct.toFixed(1)}</Num>% ({rm.peak.label.toLowerCase()})</span> : no] };
+        })} />
+    </ToolSection>
+  );
   return (
     <ToolSection title="The facilities against each grid" id="facilities-vs-grid"
       note={<>The MW the tracker&apos;s facilities state (a named US state, not cancelled), by the grid a story names, else the facility&apos;s queue&apos;s ISO, else the grid that serves most of its state; beside each grid&apos;s peak hour of {h?.peak_capacity?.ercot?.year ?? "its last whole year"} and its operating generators&apos; net summer capacity (EIA-930 and EIA-860M, <code className="font-mono">grid_peak_vs_capacity</code>). The share is the planned and under-construction MW over the peak hour: what the facilities state, not what they will draw. <Link href="/data/methods/grid_peak_vs_capacity">Method</Link>.</>}>

@@ -6,9 +6,10 @@ table: eia_shale_gas_reserves_annual
 family: eia
 shape: series
 row: One year's shale gas proved reserves, reserves-based production, or a change in reserves, for the U.S., a state or a
-  reporting district (2007 to 2021).
+  reporting district (2007 to 2024; the changes end in 2021).
 time: ts_utc is 1 January of the year at 00:00:00Z (freq P1Y); reserves are as of 31 December.
-vintage_rule: Rewritten whole by each run (write_snapshot); EIA's route ends in 2021. vintage is not filled.
+vintage_rule: Rewritten whole by each run (write_snapshot). EIA's route ends in 2021; the later years of reserves and of reserves-based
+  production are from its yearly report. vintage is not filled.
 keys:
 - entity
 - variable
@@ -18,20 +19,20 @@ tier: source
 interval: P1Y
 source:
 - name: eia:natural-gas/enr/shalegas U.S. Energy Information Administration, U.S. Crude Oil and Natural Gas Proved Reserves,
-    shale gas (API v2, route natural-gas/enr/shalegas)
-  url: https://api.eia.gov/v2/natural-gas/enr/shalegas/
+    shale gas (API v2, route natural-gas/enr/shalegas, and the yearly report), https://api.eia.gov/v2/natural-gas/enr/shalegas/
+    and
+  url: https://www.eia.gov/naturalgas/crudeoilreserves/
 cite: U.S. Energy Information Administration (EIA). U.S. Crude Oil and Natural Gas Proved Reserves, shale gas (API v2). Via
   the Energy Research Warehouse (ERW), table `eia_shale_gas_reserves_annual`.
 method: docs/methods/eia_shale_gas_reserves_annual.md
 header_title: EIA, shale gas proved reserves and their changes, the U.S., the states and the reporting districts, a year,
-  2007 to 2021 (session 2250)
+  2007 to 2024 (session 2250)
 header_shape: 'Shape: series (docs/datastandard.md v0). entity eia_shale_gas_reserves:<series>; variable proved_reserves,
   reserves_based_production and the reserves'' changes, in bcf; ts_utc the year''s 1 January (as of 31 December); freq P1Y;
-  geo US or US-<state>; node EIA''s description. States and their districts overlap: a sum takes one level. EIA''s route ends
-  in 2021: a closed record.'
+  geo US or US-<state>; node EIA''s description. States and their districts overlap: a sum takes one level.'
 read:
-  date: '2026-11-20'
-  rows: 4455
+  date: '2026-12-25'
+  rows: 4623
   key_duplicates: 0
 columns:
 - name: entity
@@ -73,28 +74,31 @@ columns:
       '2019-01-01T00:00:00Z': 304
       '2020-01-01T00:00:00Z': 296
       '2021-01-01T00:00:00Z': 296
+      '2022-01-01T00:00:00Z': 56
+      '2023-01-01T00:00:00Z': 56
+      '2024-01-01T00:00:00Z': 56
   missing_cells: 0
 - name: value
   shared: true
   type: number
   values:
-    distinct: 1594
+    distinct: 1704
     lowest: -6298.0
-    highest: 393779.0
+    highest: 431413.0
   missing_cells: 0
 - name: unit
   shared: true
   type: text
   values:
     list:
-      bcf: 4455
+      bcf: 4623
   missing_cells: 0
 - name: freq
   shared: true
   type: text
   values:
     list:
-      P1Y: 4455
+      P1Y: 4623
   missing_cells: 0
 - name: geo
   shared: true
@@ -102,27 +106,27 @@ columns:
   type: text
   values:
     list:
-      US: 252
+      US: 264
       US-AK: 122
       US-AL: 55
-      US-AR: 122
+      US-AR: 128
       US-CA: 212
-      US-CO: 122
+      US-CO: 128
       US-KS: 88
       US-KY: 114
-      US-LA: 334
-      US-MI: 122
+      US-LA: 346
+      US-MI: 128
       US-MS: 88
-      US-MT: 122
-      US-ND: 122
-      US-NM: 350
-      US-OH: 106
-      US-OK: 122
-      US-PA: 122
-      US-TX: 1548
+      US-MT: 128
+      US-ND: 128
+      US-NM: 362
+      US-OH: 112
+      US-OK: 128
+      US-PA: 128
+      US-TX: 1620
       US-VA: 88
-      US-WV: 122
-      US-WY: 122
+      US-WV: 128
+      US-WY: 128
   missing_cells: 0
 - name: market
   shared: true
@@ -130,7 +134,7 @@ columns:
   type: empty
   values:
     note: no cell holds a value
-  missing_cells: 4455
+  missing_cells: 4623
 - name: node
   shared: true
   particular: EIA's description
@@ -149,7 +153,7 @@ columns:
   type: text
   values:
     list:
-      eia:natural-gas/enr/shalegas: 4455
+      eia:natural-gas/enr/shalegas: 4623
   missing_cells: 0
 - name: source_url
   shared: true
@@ -158,21 +162,24 @@ columns:
     list:
       ? https://api.eia.gov/v2/natural-gas/enr/shalegas/data/?api_key=REDACTED&frequency=annual&data%5B%5D=value&facets%5Bprocess%5D%5B%5D=R5301&facets%5Bprocess%5D%5B%5D=R5302&facets%5Bprocess%5D%5B%5D=R5303&facets%5Bprocess%5D%5B%5D=R5304&facets%5Bprocess%5D%5B%5D=R5305&facets%5Bprocess%5D%5B%5D=R5306&facets%5Bprocess%5D%5B%5D=R5307&facets%5Bprocess%5D%5B%5D=R5307A&facets%5Bprocess%5D%5B%5D=R5308&facets%5Bprocess%5D%5B%5D=R5309&facets%5Bprocess%5D%5B%5D=R53R02&start=2007
       : 4455
+      https://www.eia.gov/naturalgas/crudeoilreserves/excel/ARR_2024_TABLES_ALL.xlsx: 168
   missing_cells: 0
 - name: retrieved_at
   shared: true
   type: utc time
   values:
     list:
-      '2026-10-24T03:51:02Z': 4328
-      '2026-10-24T03:51:06Z': 127
+      '2026-12-25T22:40:13Z': 4328
+      '2026-12-25T22:40:17Z': 127
+      '2026-12-25T22:40:20Z': 168
   missing_cells: 0
 - name: vintage
   shared: true
   particular: 'Not filled: no cell holds a value'
-  type: empty
+  type: utc time
   values:
-    note: no cell holds a value
+    list:
+      '2026-03-25T21:26:03Z': 168
   missing_cells: 4455
 variables:
 - name: acquisitions
@@ -214,15 +221,15 @@ variables:
 - name: proved_reserves
   label: Shale gas proved reserves at the year's end, billion cubic feet
   unit: bcf
-  rows: 543
+  rows: 627
   first: '2007-01-01T00:00:00Z'
-  last: '2021-01-01T00:00:00Z'
+  last: '2024-01-01T00:00:00Z'
 - name: reserves_based_production
   label: Shale gas production counted against reserves (R5302), billion cubic feet
   unit: bcf
-  rows: 543
+  rows: 627
   first: '2007-01-01T00:00:00Z'
-  last: '2021-01-01T00:00:00Z'
+  last: '2024-01-01T00:00:00Z'
 - name: revision_decreases
   label: Revision decreases of shale gas proved reserves, billion cubic feet
   unit: bcf

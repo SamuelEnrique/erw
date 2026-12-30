@@ -10,7 +10,7 @@ for the local (Pacific) days the scorecard needs (warehouse/derived/flex_alert_s
 hottest tenth of non-alert days it holds out to measure its error. The days are scattered, so the table is not a
 window: its header lists how many days it holds.
 
-    python warehouse/connectors/caiso_alert_prices.py
+    python warehouse/connectors/caiso_alert_prices.py [--out-dir DIR]
 
 The pull is iso_prices.py's CAISO pull (OASIS PRC_LMP, market DAM, via gridstatus, raw responses saved under
 warehouse/raw/caiso_alert_prices/), one day at a time, one request at a time (CAISO's server is slow and resets under
@@ -21,6 +21,7 @@ are recorded in the header as not served and are not requested (session 60: 34 o
 California ISO), as for the live hub tables.
 """
 
+import argparse
 import datetime as dt
 import os
 import subprocess
@@ -89,7 +90,12 @@ def header(run_id, days, n_rows, gaps, reports):
     ]
 
 
-def main():
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="CAISO day-ahead hub prices on alert and emergency days")
+    ap.add_argument("--out-dir", help="a trial (session 30103): the table, its raw files and its log under this folder, resumed from the table there")
+    args = ap.parse_args(argv)
+    if args.out_dir:
+        ip.set_out_dir(args.out_dir)
     run_id = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     os.makedirs(ip.LOG_DIR, exist_ok=True)
     log = ip.Log(os.path.join(ip.LOG_DIR, f"caiso_alert_prices_{run_id}.log"))

@@ -10,6 +10,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 SITE = os.path.join(ROOT, "site")
 DASH = chr(0x2014)
@@ -42,10 +44,10 @@ class ThePage(unittest.TestCase):
         self.p = src(*PAGE)
 
     def test_it_is_in_review_and_not_in_the_menu(self):
-        self.assertIn('"/explore/demand-growth": "review",', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/explore/demand-growth") + ",", src("site", "lib", "release.ts"))
         self.assertNotIn("/explore/", src("site", "lib", "pages.ts"))
         # /demand stays as it was: in review, its own reader of the site's copy
-        self.assertIn('"/demand": "review",', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/demand") + ",", src("site", "lib", "release.ts"))
         self.assertIn('import fileJson from "@/data/demand_growth.json";', src("site", "app", "demand", "page.tsx"))
 
     def test_it_reads_one_table_and_every_figure_carries_its_row_key(self):

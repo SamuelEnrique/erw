@@ -5,6 +5,7 @@ import { Wordmark } from "@/components/Wordmark";
 import { Nav } from "@/components/Nav";
 import { GateRestore } from "@/components/GateRestore";
 import { Usage } from "@/components/Usage";  // session 177: the usage counts, with no cookie (docs/methods/usage_counts.md)
+import { MarkCard } from "@/components/MarkCard";  // session 30043: a chart whose marks speak through a <title> answers a finger
 import { ScrollRegions } from "@/components/ScrollRegions";  // session 412: a scrolling table is one stop of the keyboard (WCAG 2.1.1)
 import { TipPlace } from "@/components/largeload/TipPlace";  // session 7600: an open hover's box is kept inside the window
 import "./globals.css";
@@ -39,6 +40,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <GateRestore />
         <Usage />
         <ScrollRegions />
+        <MarkCard />
         <TipPlace />
         <footer className="border-t border-rule">
           <div className="mx-auto max-w-6xl px-4 py-4 text-xs text-muted">

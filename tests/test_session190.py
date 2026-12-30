@@ -20,6 +20,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import OPEN, release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 EM = chr(0x2014)
 NOTE = os.path.join(ROOT, "docs", "methods", "datacenter_pays_algorithm.md")
@@ -245,9 +247,9 @@ class ThePage(unittest.TestCase):
 
     def test_the_status_is_unchanged_and_the_note_is_in_review(self):
         rel = src("site", "lib", "release.ts")
-        self.assertIn('"/cost-of-power": "review",', rel)
-        self.assertIn('"/data/methods/datacenter_pays_algorithm": "review"', rel)
-        self.assertEqual(re.findall(r'"(/[^"]*)": "live"', rel), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
+        self.assertIn(release_line("/cost-of-power") + ",", rel)
+        self.assertIn(release_line("/data/methods/datacenter_pays_algorithm"), rel)
+        self.assertEqual(re.findall(r'"(/[^"]*)": "live"', rel), OPEN)  # the owner's four of 30 November 2026 (session 11808), none this page
         self.assertIn('"/data/methods/datacenter_pays_algorithm"', src("site", "scripts", "check-routes.mjs"))
 
     def test_the_three_tabs_read_alike(self):

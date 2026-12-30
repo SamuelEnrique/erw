@@ -28,6 +28,7 @@ sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
 import caiso_curtailment_intervals as cc  # noqa: E402
 import curtailment_profile as cp  # noqa: E402
+from open_pages import status_of  # noqa: E402  (session 30079: the one list)
 
 OUT = os.path.join(ROOT, "warehouse", "output")
 COPY = os.path.join(SITE, "data", "curtailment_profile.json")
@@ -119,7 +120,7 @@ class TheConnector(unittest.TestCase):
         self.assertEqual((cc.CEILING, cc.FIRST_YEAR), (500_000, 2019))
         code = src("warehouse", "connectors", "caiso_curtailment_intervals.py")
         self.assertLess(code.index('if ip.paused("caiso")'), code.index("books = workbooks("))                 # before any request
-        self.assertLess(code.index("if len(out) > CEILING"), code.index("ip.write_csv(out"))                   # and it stops before it writes
+        self.assertLess(code.index("if total > CEILING"), code.index("ip.write_csv(out"))                      # and it stops before it writes (session 30103: the rows of the table, not of the run)
         self.assertIn("credit the California ISO", cc.TERMS)
 
 
@@ -254,7 +255,7 @@ class ThePage(unittest.TestCase):
 
     def test_the_page_is_in_review_and_what_it_said_of_what_is_not_located_is_kept(self):
         d = node("import { statusOf } from './lib/release.ts'; console.log(JSON.stringify([statusOf('/curtailment'), statusOf('/curtailment/v2'), statusOf('/data/methods/caiso_curtailment_intervals')]));")
-        self.assertEqual(d, ["review", "review", "review"])
+        self.assertEqual(d, [status_of(p) for p in ("/curtailment", "/curtailment/v2", "/data/methods/caiso_curtailment_intervals")])
         # session 144: version 2 is part of /curtailment. Its page is kept, not routed (app/_retired); what it said of
         # what the data does not locate moved, whole, to the Method note; the one page carries the credit
         self.assertFalse(os.path.exists(os.path.join(SITE, "app", "curtailment", "v2")))

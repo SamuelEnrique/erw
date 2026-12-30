@@ -1,5 +1,7 @@
 import { ToolHeader } from "@/components/tool/ToolPage";
-import { DOCS, render } from "@/lib/markdown";
+import { SiteLink as Link } from "@/components/SiteLink";
+import { DOCS } from "@/lib/markdown";
+import { publicText } from "@/lib/publicwords";
 import { filesOf, hoverPairs, pyramidsOf, toggleGroups, KX, MIN_CELL_PX, QUEUE_GRIDS, type Layer } from "@/lib/resources";
 import { readManifest } from "@/lib/resourcesdata";
 import { ResourceDecisions } from "./Decisions";
@@ -49,7 +51,7 @@ function LayerNote({ l }: { l: Layer }) {
         <dt className="text-muted">Terms</dt>
         <dd>{quotes.length ? quotes.map((q, i) => <span key={i}>{i ? " " : ""}<q>{q}</q></span>) : "not quoted in the list of layers"}{l.terms_url ? <> (<a href={l.terms_url} rel="noreferrer">the publisher&apos;s terms</a>)</> : null}</dd>
         {credit.length ? <><dt className="text-muted">Credit</dt><dd>{credit.join("; ")}</dd></> : null}
-        {l.notes_for_method ? <><dt className="text-muted">What it is not</dt><dd>{l.notes_for_method}</dd></> : null}
+        {l.notes_for_method ? <><dt className="text-muted">What it is not</dt><dd>{publicText(l.notes_for_method)}</dd></> : null}
       </dl>
     </section>
   );
@@ -110,8 +112,8 @@ export function ResourcesView() {
           {doc ? (
             <section data-method-doc="1">
               <h3 className="mb-1 font-serif text-base text-accent">The method document</h3>
-              <p className="mb-2 text-xs text-muted"><code className="font-mono">docs/methods/resources.md</code>, as committed.</p>
-              <article className="prose-erw" dangerouslySetInnerHTML={{ __html: render(doc, "docs/methods/resources.md", { under: true }) }} />
+              {/* session 30058: the whole document stood here a second time, with the log of the sessions that wrote it; it has its own page */}
+              <p className="max-w-3xl">Each file&apos;s own page, the checks made on it and how to draw a layer again from its publisher&apos;s file: <Link href="/data/methods/resources" className="underline">the resources method note</Link>.</p>
             </section>
           ) : (
             <p className="text-xs text-muted" data-method-doc="0">The method document <code className="font-mono">docs/methods/resources.md</code> was not in the repository when this page was built.</p>

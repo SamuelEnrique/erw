@@ -1,3 +1,4 @@
+import { Said } from "@/components/Internal";
 import { Tip } from "@/components/tool/ToolPage";
 
 // Session 7509 (chain 304): the choices the interconnection queue explorer rests on that move its figures, in the form
@@ -43,8 +44,8 @@ export const INTERCONNECTION_DECISIONS: InterconnectionDecision[] = [
     def: "No total. The four statuses of a year make up its positions entered (checked for every queue and year by replication/interconnection/replicate.py).",
     source: "Session 405; site/scripts/check-values.mjs reads each figure's row again on the built site." },
   { key: "years",
-    text: "With no year named the page draws every entry year the queue holds, to the newest one that is over. An entry year at or after the year the queue was pulled is marked partial and is never the default last year.",
-    def: "The first year held to the newest complete year. CAISO's dated positions end with those that entered in 2023, so CAISO opens on 2023; ERCOT and SPP open on 2025.",
+    text: "With no year named the page draws every entry year the queue holds, to the newest one that is over and holds 50 positions or more. An entry year at or after the year the queue was pulled is marked partial and is never the default last year.",
+    def: "The first year held to the newest complete year with 50 positions or more. CAISO's list holds 361 positions that entered in 2021 and 6 since, so CAISO opens on 2021 and the page says so; ERCOT and SPP open on 2025.",
     source: "Session 405; the header line \"Inputs read\" of iso_queue_statistics gives the day each queue was pulled." },
   { key: "queues",
     text: "The page opens on CAISO and offers six queues. PJM is not among them: the ERW holds no PJM queue table. A queue whose publisher asks for permission is not read and reads \"license needed\".",
@@ -67,10 +68,10 @@ export function InterconnectionDecisions() {
       <ul className="mt-2 max-w-3xl list-disc space-y-1 pl-5 text-sm" data-decision-count={INTERCONNECTION_DECISIONS.length}>
         {INTERCONNECTION_DECISIONS.map((d) => (
           <li key={d.key} data-decision={d.key}>
-            {d.text}
+            <Said text={d.text} />
             <Tip id={`decision-7509-${d.key}`} label="this choice's default and source">
-              <span className="block" data-decision-default={d.key}><strong>Default:</strong> {d.def}</span>
-              <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
+              <span className="block" data-decision-default={d.key}><strong>Default:</strong> <Said text={d.def} /></span>
+              <span className="block" data-decision-source={d.key}><strong>Source:</strong> <Said text={d.source} source /></span>
             </Tip>
           </li>
         ))}

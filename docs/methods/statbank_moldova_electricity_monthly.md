@@ -1,4 +1,4 @@
-# Moldova's electricity balance a month, January 2015 to August 2026 (StatBank table ENE010100)
+# Moldova's electricity balance a month, from January 2015 (StatBank table ENE010100)
 
 Energy Research Warehouse (ERW), method note written in session 2366 (chain 110) for a table first written on 24 October 2026 (session 2358, `archive/sessions/SESSION_2358_REPORT.md`, "Bangladesh closed, Moldova's electricity in its place (StatBank)", commit `b98a2967`). Session 2362 (`archive/sessions/SESSION_2362_REPORT.md`, "the licenses' thirty-third round", commit `76809bc3`) made it public under the bureau's CC BY 4.0 terms and wrote it again offline, the same 980 rows. Eurostat's monthly figures for Moldova, the table this one is checked against, are in `eurostat_electricity_monthly` (`docs/methods/eurostat_electricity_monthly.md`). North Macedonia's monthly balance, read the same way in the session before, is `makstat_macedonia_electricity_monthly` (`docs/methods/makstat_macedonia_electricity_monthly.md`).
 

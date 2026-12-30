@@ -19,6 +19,7 @@ import citations from "@/data/table_citations.json";
 import { downloadFilter, type Shape } from "@/lib/downloadfilter";
 import { limited } from "@/lib/guard";
 import { licenseNeeded, licensePublishers } from "@/lib/license";
+import { siteOpen } from "@/lib/openpages";
 import { refusal, verdictOf } from "@/lib/packages";
 import { COOKIE, cookieOpens } from "@/lib/release";
 
@@ -200,11 +201,11 @@ async function* pages(shape: string, table: string, select: string, filters = ""
 export async function GET(req: Request) {
   const table = new URL(req.url).searchParams.get("table") ?? "";
   if (!/^[a-z0-9_]{3,64}$/.test(table)) return text("table must be an ERW table name", 400);
-  // session 1009 (chain 070): whether the downloads are public or the owner's is his to rule (the rule of 12 October
-  // 2026); until he does, the route answers only a request that carries the internal view's cookie
+  // session 30076 (the owner's yes of 22 December 2026): a visitor may download a public table once the site is open
+  // (lib/openpages.ts, siteOpen); until then the route answers only a request that carries the internal view's cookie
   const cookie = (req.headers.get("cookie") ?? "").split(/;\s*/).find((c) => c.startsWith(`${COOKIE}=`))?.slice(COOKIE.length + 1);
-  if (!(await cookieOpens(cookie, process.env.INTERNAL_COSTS_TOKEN))) {
-    return text("the download is open to the internal view only, until the owner rules whether it is public", 403);
+  if (!siteOpen() && !(await cookieOpens(cookie, process.env.INTERNAL_COSTS_TOKEN))) {
+    return text("the downloads open with the site; it is in review", 403);
   }
   // session 282: the download refuses what /data holds back, a table marked "license
   // needed" on the day (lib/license.ts, the rule of session 207 from 20 October 2026); until now only the link was hidden

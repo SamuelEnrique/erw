@@ -22,6 +22,8 @@ import unittest
 
 import pandas as pd
 
+from open_pages import OPEN, release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 os.environ.setdefault("ERW_LOCK_EXEMPT", "1")
 for p in ("warehouse/connectors", "warehouse/derived"):
@@ -299,9 +301,9 @@ class TheLivePageIsAsItWas(unittest.TestCase):
         self.assertNotIn("completeHour", live)
         rel = src("site", "lib", "release.ts")
         # session 166 (the owner's instruction of 8 October 2026): the network page is in review; no page is live
-        self.assertIn('"/network": "review"', rel)
-        self.assertIn('"/network/v3": "review"', rel)   # its line stays: an address typed by hand never reads as a page with no status
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
+        self.assertIn(release_line("/network"), rel)
+        self.assertIn(release_line("/network/v3"), rel)   # its line stays: an address typed by hand never reads as a page with no status
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), OPEN)  # the owner's four of 30 November 2026 (session 11808), none this page
         self.assertIn('{ source: "/network/v3", destination: "/grid?view=network", permanent: true }', src("site", "next.config.ts"))   # session 237, the finishing pass: in one step to the Network view of /grid (it went to /network, which redirects there)
 
     def test_the_new_page_says_which_hour_and_that_miso_is_paused(self):

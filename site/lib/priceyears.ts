@@ -74,10 +74,10 @@ const eventWords = (id: string) => {
 /** A window's name in the choice and in a sentence. */
 export function windowWords(w: PriceYear): { label: string; sentence: string } {
   const span = `${monthWords(w.from)} to ${monthWords(w.to)}`;
-  if (w.kind === "last_12") return { label: "The last twelve months (default)", sentence: `over the last twelve months (${span})` };
+  if (w.kind === "last_12") return { label: `The last twelve months, ${span} (default)`, sentence: `over the last twelve months (${span})` };
   if (w.kind === "year") return w.whole
     ? { label: `${w.id.slice(5)}`, sentence: `in ${w.id.slice(5)}` }
-    : { label: `${w.id.slice(5)}, ${w.months} months held (their sum, not a full year)`, sentence: `in the ${w.months} months held of ${w.id.slice(5)} (${span}), their sum and not a full year` };
+    : { label: `${w.id.slice(5)}, ${w.months} months held, ${MONTHS[Number(w.from.slice(5, 7)) - 1]} to ${MONTHS[Number(w.to.slice(5, 7)) - 1]} (their sum, not a full year)`, sentence: `in the ${w.months} months held of ${w.id.slice(5)} (${span}), their sum and not a full year` };
   if (w.kind === "avg_3y") return { label: "The last three full years, averaged", sentence: `on the average year of ${w.from.slice(0, 4)} to ${w.to.slice(0, 4)}` };
   if (w.kind === "avg_7y") return { label: "The last seven full years, averaged", sentence: `on the average year of ${w.from.slice(0, 4)} to ${w.to.slice(0, 4)}` };
   if (w.kind === "all") return { label: "Every month held", sentence: `on the average year of every month held (${span})` };

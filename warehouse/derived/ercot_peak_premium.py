@@ -187,8 +187,8 @@ def with_load(d, log, path=None):
     return d
 
 
-def build(d, log):
-    now_local = pd.Timestamp.now(tz=TZ)
+def build(d, log, now=None):
+    now_local = now or pd.Timestamp.now(tz=TZ)
     last = d["ts"].max()
     last_local = last.tz_convert(TZ)
     annual, monthly = [], []
@@ -200,6 +200,8 @@ def build(d, log):
         for y in range(FIRST_YEAR, now_local.year + 1):
             gy = g[years == y]
             if gy.empty:
+                if y == now_local.year and last_local.year < y:
+                    continue  # session 30104, row C1003-132: the year has begun and no price of it has come yet
                 raise RuntimeError(f"{hub} {y}: no intervals")
             s = pd.Timestamp(f"{y}-01-01").tz_localize(TZ)
             e = pd.Timestamp(f"{y + 1}-01-01").tz_localize(TZ)

@@ -11,6 +11,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 SITE = os.path.join(ROOT, "site")
 DASH = chr(0x2014)
@@ -41,11 +43,11 @@ class ThePage(unittest.TestCase):
 
     def test_it_is_in_review_and_not_in_the_menu(self):
         rel = src("site", "lib", "release.ts")
-        self.assertIn('"/explore/ercot-peak-premium": "review",', rel)
+        self.assertIn(release_line("/explore/ercot-peak-premium") + ",", rel)
         self.assertNotIn("/explore/", src("site", "lib", "pages.ts"))
         # the older explorer's redirect to the ERCOT tab of /prices stands (removing it is a ruling)
         self.assertIn('{ source: "/explorer/ercot-peak-premium", destination: "/prices?tab=ercot", permanent: true }', src("site", "next.config.ts"))
-        self.assertIn('"/explorer/ercot-peak-premium": "review",', rel)
+        self.assertIn(release_line("/explorer/ercot-peak-premium") + ",", rel)
 
     def test_it_reads_the_two_tables_and_every_figure_carries_its_row_key(self):
         p = self.p

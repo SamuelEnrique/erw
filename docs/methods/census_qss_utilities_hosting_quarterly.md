@@ -14,6 +14,8 @@ www.census.gov has no robots file (HTTP 404, read 460). www2.census.gov's robots
 
 ## Vintage and revision
 
+Since session 30103 (25 December 2026) the connector reads the dataset of the current release, in the same format, from the Census Bureau's list of economic datasets (`https://www.census.gov/econ_datasets/`): `https://www.census.gov/econ_getzippedfile/?programCode=QSS`, one CSV in a zip, one request a run. It reaches the release's newest quarter (the third of 2026 on that day), and `vintage` is the day its "DATA UPDATED ON" section gives. The release restates the history: of the 784 figures of the 2024 benchmark, described below, 481 changed, the not adjusted revenues of 2024 by -0.65 to +8.65 percent. It equals the release's own workbook (`all_2026Q3.xlsx`) in the 90 cells compared.
+
 The 2024 benchmark was published in March 2025: its "DATA UPDATED ON" section reads Thursday, 13 March 2025. The next benchmark revises the history and reaches the fourth quarter of 2025. The quarters after the benchmark's last are in the current release's workbook (`qss-all-current.xlsx`, six quarters), which this table does not take. The connector asks the 2024 file again on each run unless `--offline`. A later benchmark has a new address, so the connector's `URL` must be moved to it.
 
 ## Shape and variables

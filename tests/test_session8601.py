@@ -23,6 +23,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line, status_of  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 NODE = shutil.which("node")
@@ -159,7 +161,7 @@ class TheNetworkWhenTheMapHasNeverBeenOpened(unittest.TestCase):
         for words in (
             '<div ref={box} className="w-full min-w-0 cursor-grab overflow-hidden border border-rule" style={{ height: "min(72vh, 620px)", minHeight: 420 }}',
             'aria-label="A 3D network of the US balancing authorities and their interchange; drag to rotate, scroll to zoom, click a grid for its panel" role="img" />',
-            '"Drag to rotate, scroll to zoom, click a grid; it turns slowly until touched."',
+            '"Drag to rotate, scroll or pinch to zoom, click or tap a grid; it turns slowly until touched."',
             "<span>Sphere: demand (the seven ISOs) or interchange volume (the others)</span>",
             '{batteriesOn && shape === "network" ? <span>Ring: batteries reported for the hour, fuller as they discharge, emptier as they charge.</span> : null}',
             '(["map", "network", "gravity"] as const)',
@@ -224,13 +226,14 @@ class ThePageAroundTheMap(unittest.TestCase):
         self.assertIn("JSON.stringify({ held: false,", r)
         self.assertIn('path.join(process.cwd(), "data", "regions", rel)', src("site", "lib", "regionsdata.ts"))
         rel = src("site", "lib", "release.ts")
-        self.assertIn('  "/grid": "review",', rel)
+        self.assertIn(release_line("/grid") + ",", rel)
         self.assertNotIn("/grid/boundaries", rel)      # no line of its own: an address under a page takes the page's status
 
     @unittest.skipUnless(NODE, "node is not installed")
     def test_the_address_is_in_review_as_the_page_is(self):
         got = node("import { statusOf, exempt } from './lib/release.ts'; console.log(JSON.stringify([statusOf('/grid/boundaries'), statusOf('/grid'), exempt('/grid/boundaries')]));")
-        self.assertEqual(got, ["review", "review", False])
+        self.assertEqual(got, [status_of("/grid/boundaries"), status_of("/grid"), False])
+        self.assertEqual(got[0], got[1])
 
     def test_a_switch_that_is_on_can_be_read(self):
         css = src("site", "app", "tokens.css")

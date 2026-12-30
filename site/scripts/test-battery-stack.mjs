@@ -125,7 +125,7 @@ try {
     if (q.startsWith("grid=ercot")) await shot("battery-ercot-4h-desktop", 1280);
     // session 71: the last twelve months lead, every span is labeled, the upper bound is said once, under the chart
     const ercot = q.startsWith("grid=ercot");
-    check(/^\s*Over the last twelve months a 100 MW, 4-hour battery in (ERCOT|CAISO) earned USD [\d.,]+ per kW, \d+ percent\s+of it from ancillary services, and covered its debt [\d.]+ times\.\s*$/.test(s4.summary),
+    check(/^\s*Over the last twelve months a 100 MW, 4-hour battery in (ERCOT|CAISO) would have earned USD [\d.,]+ per kW (with perfect foresight of prices|on a schedule set by the day-ahead prices), \d+ percent\s+of it from ancillary services, and would have covered its debt [\d.]+ times\.\s*$/.test(s4.summary),
       `${q}: the summary sentence leads with the last twelve months`, s4.summary.replace(/\s+/g, " ").trim());
     check(/per kW/.test(s4.headline[0]), `${q}: the first headline number is the last twelve months, per kW`, s4.headline[0]);
     const wantHeads = ercot

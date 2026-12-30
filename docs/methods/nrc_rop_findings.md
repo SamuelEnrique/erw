@@ -1,4 +1,4 @@
-# Inspection findings and violations at operating reactor sites, a finding, issued 29 July 1999 to 12 May 2025 (the NRC's Reactor Oversight Process: Findings and Violations)
+# Inspection findings and violations at operating reactor sites, a finding, issued from 29 July 1999 (the NRC's Reactor Oversight Process: Findings and Violations)
 
 Energy Research Warehouse (ERW), method note written in session 2185 (chain 097) for a table first written on 24 October 2026 (session 2178).
 

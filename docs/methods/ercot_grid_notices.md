@@ -35,4 +35,4 @@ ERCOT publishes no single history of its notices. Three of its pages were read o
 
 - Before May 2026 the control room's own messages are not served; an Advisory, Watch or OCN of an earlier day is in the table only where a release announced it. A day may have had a notice the table does not hold.
 - The classification reads words, not a code ERCOT assigns. Each counted row can be checked against its `x_text` and its `source_url`.
-- The daily window of the operations messages is six months, so each run keeps the rows it read before (the table only grows).
+- The daily window of the operations messages is six months, so each run keeps the control room's rows it read before. A release is built again in every run from its page, which is asked once and then kept, and its rows replace the ones held (session 30103, 25 December 2026: until then a release whose kind was read better would have stood beside its earlier reading, as the Conservation Alert "extended" on 3 March 2014, held as ended, would have).

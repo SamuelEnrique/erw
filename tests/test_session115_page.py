@@ -23,6 +23,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import OPEN, release_line, status_of  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 PAGE = ("site", "app", "cost-of-power", "battery", "awards", "page.tsx")
 LIB = ("site", "lib", "storageawards.ts")
@@ -65,13 +67,13 @@ def model(m, total, days_held, days_in_month):
 class Release(unittest.TestCase):
     def test_the_page_is_in_review(self):
         release = src("site", "lib", "release.ts")
-        self.assertRegex(release, r'"/cost-of-power/battery/awards": "review"')
+        self.assertRegex(release, release_line("/cost-of-power/battery/awards"))
         # session 166 (the owner's instruction of 8 October 2026): the battery page is in review too; no page is live
-        self.assertRegex(release, r'"/cost-of-power/battery": "review"')
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
+        self.assertRegex(release, release_line("/cost-of-power/battery"))
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), OPEN)  # the owner's four of 30 November 2026 (session 11808), none this page
         got = node("const r = await import('./lib/release.ts'); console.log(JSON.stringify({a: r.statusOf('/cost-of-power/battery/awards'), "
                    "b: r.statusOf('/cost-of-power/battery'), m: r.statusOf('/data/methods/ercot_storage_dam_awards')}));")
-        self.assertEqual(got, {"a": "review", "b": "review", "m": "review"})
+        self.assertEqual(got, {"a": status_of("/cost-of-power/battery/awards"), "b": status_of("/cost-of-power/battery"), "m": status_of("/data/methods/ercot_storage_dam_awards")})
 
     def test_the_route_check_asks_for_it(self):
         self.assertIn('"/cost-of-power/battery/awards"', src("site", "scripts", "check-routes.mjs"))

@@ -194,7 +194,7 @@ class MapQueue(unittest.TestCase):
         f = js("site", "data", "map.json")
         held = {h["grid"]: h["rows"] for h in f["held"]}
         self.assertEqual(held.get("isone"), 414)
-        self.assertEqual(f["counts"]["queue_rows_held"], sum(held.values()))
+        self.assertEqual(f["counts"]["queue_rows_held"], sum(n for g, n in held.items() if g != "datacenter"))   # session 30042: a held table has its own count
         self.assertEqual(f["counts"]["rows"], len(f["k"]))
         for j, kd in enumerate(f["kinds"]):
             self.assertEqual(kd["rows"], f["k"].count(j))

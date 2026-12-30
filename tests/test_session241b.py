@@ -229,7 +229,7 @@ class TheWordsStay(unittest.TestCase):
         self.assertLess(page.index("This tool is in review"), page.index('<ToolSection title="Open now">'))
         self.assertIn('<ToolSection title="Open now">', page)
         self.assertIn('<li><Link href="/">Home</Link></li>', page)
-        self.assertIn('<li key={p.href}><Link href={p.href}>{p.label}</Link><span className="text-muted">: {p.line}</span></li>', page)
+        self.assertIn('<li key={p.href}><Link href={p.href}>{p.label}</Link><span className="text-muted">: {p.line.replace(', page)
         self.assertIn('data-in-review="1"', page)
         self.assertIn('robots: { index: false, follow: false }', page)
 

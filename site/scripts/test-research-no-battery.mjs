@@ -94,7 +94,9 @@ test("the committed cards and catalogue: the battery ones go, the others stay", 
   for (const id of ["batteries_curtailment", "batteries_curtailment_hourly", "batteries_lunch", "batteries_lunch_grids", "siting_battery_swing"]) {
     if (cards.some((c) => c.card_id === id)) assert.ok(gone.includes(id), id);
   }
-  for (const id of ["gas_sets_price", "who_rescues_whom", "negative_prices_west", "siting_gigawatt"]) {
+  // session 30080: the two cards that hold the Texas commission's transmission charge go too, until its permission or the owner's word
+  for (const id of ["siting_gigawatt", "siting_flexible"]) assert.ok(gone.includes(id), id);
+  for (const id of ["gas_sets_price", "who_rescues_whom", "negative_prices_west"]) {
     if (cards.some((c) => c.card_id === id)) assert.ok(!gone.includes(id), id);
   }
   for (const c of cards.filter((x) => h.cardShown(x))) assert.equal(/batter|storage/i.test(`${c.card_id} ${c.title} ${(c.tables ?? []).join(" ")}`), false, c.card_id);

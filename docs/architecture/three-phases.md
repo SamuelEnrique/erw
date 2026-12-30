@@ -109,7 +109,7 @@ A person asks a decision in their own words, such as which site, which battery o
 
 - **The decision record (`/internal/decisions`).** It sets two options side by side for one question. For each it gives the dollars over a stated period, the tons of CO2 over the same period, B less A for both, and every table read (`docs/methods/decision_record.md`).
   - The battery tab records any comparison a reader sets.
-  - Three worked records are built from real rows by `warehouse/derived/decision_records.py`, and no figure is typed by hand.
+  - Four worked records are built from real rows by `warehouse/derived/decision_records.py`, and no figure is typed by hand.
   - The tons are at the balancing authority's average rate each hour; where a record holds it, a second figure gives EPA AVERT's marginal rate.
 - **Research by typed question (`/internal/research`).** A question in a person's own words goes to one of 37 question modules (`warehouse/analysis/research/q_*.py`).
   - Each answer writes its CSV, a Python file and a Stata do-file. The engine runs the Python file and compares every number with the card's (`docs/methods/research_typed_questions.md`).
@@ -127,7 +127,7 @@ A person asks a decision in their own words, such as which site, which battery o
 
 ### 3.3 What is missing
 
-- **Dollars and tons together, for any decision.** Only the decision record gives both, and only for the comparisons the battery tab records and its three worked records.
+- **Dollars and tons together, for any decision.** Only the decision record gives both, and only for the comparisons the battery tab records and its four worked records.
 - **Reach.** The general path's planner reads only the live set. 17 of the 47 answerable test questions were refused, most of them because their tables are on Redivis and not in the live set. A figure the planner works out that no read returns, such as a sum or a share, cannot be shown. The Stata files are written and not run on the data machine.
 - **Readers.** `/internal/research` and `/internal/decisions` open only in the internal view, behind its cookie.
 - **The two halves joined.** The decision record gives dollars and tons, and Research gives the files that reproduce an answer. No answer has both yet.

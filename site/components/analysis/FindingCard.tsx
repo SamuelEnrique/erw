@@ -10,6 +10,7 @@ import type { Card, Callout } from "@/lib/findings";
 import { Num } from "@/components/Num";
 import type { ReactNode } from "react";
 import { licenseGridTitle, licenseHeldGrid } from "@/lib/license";
+import { cardReuse } from "@/lib/reuse";
 import type { ChartSpec } from "@/lib/findingchart";
 import type { MultiSpec } from "./MultiChart";
 
@@ -197,6 +198,8 @@ export function FindingCard({ card, render = false, roundup = true, found, files
       ) : null}
       {!render && held && !card.downloads && files ? <p className="mt-2 text-xs text-muted" data-not-held="all">Downloads: data (CSV), Python and Stata do-file: not held.</p> : null}
       <p className="mt-1 break-words text-xs text-muted">{card.source_line} Computed {computedDay}.</p>
+      {/* session 30074 (row AF7): the words Samuel approved on 22 December 2026; none on a card that names no publisher, or rests on a held grid */}
+      {!render && cardReuse(card.source_line) ? <p className="mt-1 break-words text-xs text-muted" data-reuse={card.card_id}>{cardReuse(card.source_line)}</p> : null}
     </article>
   );
 }

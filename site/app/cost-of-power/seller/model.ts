@@ -375,6 +375,9 @@ export async function modelOf(q: Record<string, string | undefined>) {
   const pyWs: PriceYear[] = pyRead?.ok ? pyRead.ws.filter((w) => w.kind !== "all_less") : [];
   const pyId = q.py && WINDOW_RE.test(q.py) ? q.py : DEFAULT_WINDOW;
   const win = chosen(pyWs, pyId);
+  // session 30046 (row C990-10): the menu's default is the page's own twelve months. The table's row is built apart from the page's
+  // snapshot and stood a month behind it: 59.85 in the menu beside 58.54 in the headline
+  const pyShown = s.twelve ? pyWs.map((w) => (w.id === DEFAULT_WINDOW ? { ...w, value: s.twelve!.revenue_kw, from: s.twelve!.from, to: s.twelve!.to } : w)) : pyWs;
   // the window's energy, from the page's own months per MW over the window, averaged over the years it covers (the table
   // was built by the same spanOf, so its revenue equals the span's)
   const winSpan = win ? (() => {
@@ -466,7 +469,7 @@ export async function modelOf(q: Record<string, string | undefined>) {
     q, snap, open, iso, asked, costsOf, A, x, scenarioParams, g, a, cg, hub, mainHub, he, atHub, at, key, k, D, sizeLabel, fuel, peaker, money, bmw, dur, strat,
     ms, sm, st, held, monthRows, annual, ms1, ms1Main, s, ys, line, belowZero, cap, mk, other, why, mine, yearRows, capCut, capHubs, capHub, capSpan, capWords, capView, plant, hybrid, bg, batt, battWhy, plantTotal, both, COMBINED,
     hf, pair, pairSpan, fromPlant, plantName, DA_PLANT, DA_BATTERY, DA_PAIR, DA_ADDED, above, KEPT, grids, defaults, threeWhy, everyWhy, twelveWhy, facts,
-    pyWs, pyRead: pyRead?.ok ?? false, pyOffered: !!pyConfig, win,
+    pyWs, pyShown, pyRead: pyRead?.ok ?? false, pyOffered: !!pyConfig, win,
     node, nodeOffered, nodeWhy, nodeReadWhy, nbAsked, shape,
   };
 }

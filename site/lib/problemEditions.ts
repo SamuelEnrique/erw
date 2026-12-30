@@ -17,9 +17,22 @@ const DIR = () => path.join(process.cwd(), "data", "problem_editions");
 export function editions(): string[] {
   return (JSON.parse(fs.readFileSync(path.join(DIR(), "index.json"), "utf-8")) as { editions: string[] }).editions;
 }
+/** Session 30083: a figure of a held grid's own market (isone:, miso:, nyiso:, pjm:) that an edition froze before the hold is
+ *  drawn as the words, never the number; the file keeps what was built. EIA's figures of those grids (eia930:) are public and stay. */
+const HELD_FIGURE = /\|(?:isone|miso|nyiso|pjm):/i;
+const HELD_KEY = /"k":"[^"]*\|(?:isone|miso|nyiso|pjm):/i;
+function withoutHeld<T>(x: T): T {
+  if (Array.isArray(x)) return x.map(withoutHeld) as T;
+  if (!x || typeof x !== "object") return x;
+  if ("k" in x && "v" in x && HELD_FIGURE.test(String(x.k))) return "license needed" as T;
+  return Object.fromEntries(Object.entries(x).map(([k, v]) => [k, withoutHeld(v)])) as T;
+}
 export function edition(date: string): Edition | null {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !editions().includes(date)) return null;
-  return JSON.parse(fs.readFileSync(path.join(DIR(), `${date}.json`), "utf-8")) as Edition;
+  const e = JSON.parse(fs.readFileSync(path.join(DIR(), `${date}.json`), "utf-8")) as Edition;
+  // session 30084: nor is the file of such a question offered: its rows hold the figures (site/proxy.ts keeps it shut)
+  for (const s of e.sets) for (const q of s.questions) if (HELD_KEY.test(JSON.stringify(q))) q.csv = "";
+  return withoutHeld(e);
 }
 /** Session 8901: whether an edition holds a set. A set added after the edition was built (the four of the whole country,
  *  after the edition of 15 October 2026) has no copy in it, so no page links to one. */

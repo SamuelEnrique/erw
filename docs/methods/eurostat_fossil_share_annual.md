@@ -1,4 +1,4 @@
-# The share of fossil fuels in Europe's gross available energy, 1990 to 2024 (Eurostat's nrg_ind_ffgae)
+# The share of fossil fuels in Europe's gross available energy, from 1990 (Eurostat's nrg_ind_ffgae)
 
 Energy Research Warehouse (ERW), method note written in session 2829 (chain 144) for a table first written on 26 October 2026 (session 2826).
 

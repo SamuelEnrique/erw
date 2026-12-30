@@ -15,7 +15,8 @@ import { SiteLink as Link } from "@/components/SiteLink";  // session 46: no pre
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { useInternal } from "@/components/Internal";
-import { useReviewer } from "@/components/Reviewer";
+import { useReviewer, useReviewerState } from "@/components/Reviewer";
+import { namedMenus, siteOpen } from "@/lib/openpages";  // session 30077: a page in review leaves the menu once the site is open
 import { REVIEWER_NAV } from "@/lib/reviewer";
 import { GROUPS, NEWSLETTERS_PAUSED, type Page } from "@/lib/pages";
 
@@ -37,7 +38,11 @@ export function Nav() {
   // 2026): useReviewer() is true on the server and until /api/reviewer answers, so the menu in the HTML every browser
   // receives is the reviewer's (REVIEWER_NAV since session 14000), with no battery, storage, seller or game name; the visitor's MENUS are drawn once the
   // answer is "not a reviewer", the internal view's at once
-  const reviewer = useReviewer() && !internal;
+  // session 30077: once the site is open, the menu in the HTML every browser receives is the visitor's, of open pages only
+  const narrow = useReviewer() && !internal;
+  const known = useReviewerState() === "reviewer" && !internal;
+  const reviewer = siteOpen() ? known : narrow;
+  const menus = internal ? MENUS : namedMenus(MENUS);
   const box = useRef<HTMLElement>(null);
   useEffect(() => {
     box.current?.querySelectorAll("details[open]").forEach((d) => d.removeAttribute("open"));
@@ -57,13 +62,13 @@ export function Nav() {
         <Link key={n.href} href={n.href} data-reviewer-nav={n.href} aria-current={hereOf(path, n.href) ? "page" : undefined} className={`text-[15px] text-ink! no-underline hover:text-accent! ${hereOf(path, n.href) ? "border-b-2 border-accent pb-0.5 font-semibold" : ""}`}>
           {n.label}
         </Link>
-      )) : MENUS.map((g, gi) => {
+      )) : menus.map((g, gi) => {
         const here = [...g.pages, ...(g.sub?.pages ?? [])].some((p) => path === p.href || path.startsWith(p.href + "/"));
-        if (g.pages.length === 1) {
+        if (g.pages.length === 1 && !g.sub) {
           const p = g.pages[0];
           return (
             <Link key={g.label} href={p.href} aria-current={path === p.href ? "page" : undefined} className={`no-underline ${here ? "text-accent" : "text-ink hover:text-accent"}`}>
-              {g.label}
+              {MENUS.find((m) => m.label === g.label)!.pages.length === 1 ? g.label : name(p)}
             </Link>
           );
         }

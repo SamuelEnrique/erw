@@ -19,6 +19,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import OPEN, release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 NODE = shutil.which("node")
@@ -157,9 +159,9 @@ class TheRedirects(unittest.TestCase):
     def test_the_page_stays_in_review_and_the_old_addresses_keep_their_lines(self):
         rel = src("site", "lib", "release.ts")
         for h in ("/grid", "/network", "/mix", "/emissions", "/mix/clean", "/mix/stress", "/grid/ercot", "/grid/spp"):
-            self.assertIn(f'  "{h}": "review",', rel, h)
+            self.assertIn(release_line(h) + ",", rel, h)
         # but the four the owner opened on 30 November 2026 (session 11808)
-        self.assertEqual([x.split('"')[1] for x in rel.split("export const RELEASE")[1].split("};")[0].split("\n") if '": "live",' in x], ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
+        self.assertEqual([x.split('"')[1] for x in rel.split("export const RELEASE")[1].split("};")[0].split("\n") if '": "live",' in x], OPEN)
 
 
 class ThePage(unittest.TestCase):

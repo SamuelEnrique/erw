@@ -17,6 +17,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import OPEN  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 
@@ -100,7 +102,7 @@ class TheSwitchAndTheTokens(unittest.TestCase):
 class TheSiteStaysPrivate(unittest.TestCase):
     def test_no_live_line_beyond_the_four_demo_pages(self):
         live = re.findall(r'"(/[^"]*)": "live"', src("site", "lib", "release.ts"))
-        self.assertEqual(live, ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
+        self.assertEqual(live, OPEN)
 
     def test_no_em_or_en_dash(self):
         for parts in (("site", "lib", "reviewer.ts"), ("site", "proxy.ts"), ("site", "components", "Reviewer.tsx"), ("site", "app", "api", "reviewer", "route.ts"),

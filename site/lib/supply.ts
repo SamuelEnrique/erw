@@ -6,6 +6,7 @@
 // a short placeholder. Method, sources and gaps: docs/methods/supply_and_trade.md.
 
 import { CAISO_JOIN, caisoJoinDay } from "./caisoJoin";
+import { holidayOf } from "./holidays";
 
 // Session 7541: "held" is a row of a grid held for a license on the day (holdRows below); its figures never reach the page.
 export type Status = "ok" | "paused" | "licensed" | "not_held" | "working" | "held";
@@ -221,6 +222,9 @@ export function easternNow(now: Date): string {
   const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(now).map((x) => [x.type, x.value]));
   return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}`;
 }
+/** Session 30073: the holiday a report's standing day falls on, where its publisher's file moves no date for it: the page said the CFTC's
+ *  report was due on Christmas Day. The new day is the publisher's to name, so none is worked out here. Null on every other day. */
+export const onHoliday = (n: { next: string; moved: string | null }): string | null => (n.moved ? null : holidayOf(`${n.next}:00Z`, "UTC"));
 /** A report's next release as of an Eastern wall clock: this week's standing day, or the date its publisher moved this
  *  week's to; when that has passed, the same for the week after. The file's own "next" (worked out when the file was
  *  built, by the same rule: warehouse/derived/supply_page.py) stands in when the file carries no rule. */

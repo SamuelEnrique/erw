@@ -166,6 +166,9 @@ class TheBlock(unittest.TestCase):
         self.assertTrue(set(only) <= set(weekly))
         for name, table, cadence, cmd in self.steps:
             for t in ([] if table == "-" else table.split(",")):
+                if t in ("large_load_waits", "large_load_wait_summary"):   # internal: never handed to the live set's loader (session 30095)
+                    self.assertNotIn(t, weekly, t)
+                    continue
                 self.assertIn(t, weekly, t)
 
     def test_a_step_of_several_tables_stores_each(self):

@@ -5,7 +5,7 @@
 // is called and no question is sent: these are stored texts, not figures read from the database, so they carry no
 // data-check key (check-values has nothing to recompute in them). An example whose figures come from a table held for
 // the grid today is not shown; in its place stand the live Ask's words for that read (lib/license.ts licenseReason).
-import { examplesLine, gridAskExamples } from "@/lib/gridask";
+import { examplesLine, gridAskExamples, runWords } from "@/lib/gridask";
 import type { GridChoice } from "@/lib/gridtool";
 import { Tip } from "@/components/tool/ToolPage";
 
@@ -49,7 +49,7 @@ export function AskExamples({ grid, now = new Date() }: { grid: GridChoice; now?
             </>
           )}
           <p className="mt-2 text-xs text-muted" data-ask-example-run={e.file}>
-            From {e.run}: <code className="font-mono">{e.file}</code>, question {e.question_id}.
+            From {runWords(e.run)}: <code className="font-mono">{e.file}</code>, question {e.question_id}.
           </p>
         </details>
       ))}

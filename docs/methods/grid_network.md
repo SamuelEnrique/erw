@@ -754,6 +754,8 @@ Since session 5005 (13 November 2026) `figures_of_the_page.py` keeps the snapsho
 **What it found on 14 November 2026** (session 3962, chain 278, five-tools request 3; the snapshot built 2026-11-12T21:46:53Z, hour shown 2026-11-09T23:00 UTC; the tables of `warehouse/output` on the data machine, the EIA-930 tables retrieved 13 November):
 
 - 203 figures; 181 computed, **178 met**; 22 license needed; **0 not held in the tables given**.
+- Since 24 December 2026 (session 30098) the list holds 199: the four of SPP's stored answer on wind curtailed in 2023 are out. SPP's total had counted a part twice
+  (docs/methods/curtailment.md), so the answer is no longer shown. The other figures stand as they were written.
 - **Network 70 of 70, Gravity 30 of 30.** With `eia930_all_generation` held, the gravity shape's generation for the seven grids and the Lower 48, and each grid's net import as a share of its generation, are computed by `replicate.py` and, since this session, by `replicate.do` (section 1b).
 - **Carbon: 21 of 21** (the months and the network's hourly colours).
 - **Ask: 57 of 60 met; 3 a known difference** (SPP's answers asked on 14 October, against copies of their tables made on 5 November and 26 October).

@@ -13,6 +13,8 @@ import unittest
 
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
@@ -175,7 +177,7 @@ class ThePage(unittest.TestCase):
         self.assertIn('title="ERCOT: large load approved and energized, over time"', page)
         self.assertIn('title="Beside it: the facilities the ERW holds"', page)
         self.assertIn("so no number is shown", page)
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/datacenters/v2":\s*"review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/datacenters/v2", r"\s*"))
         r = subprocess.run(["git", "log", "--format=%s", "-1", "--", "site/app/datacenters/page.tsx"], cwd=ROOT, capture_output=True, text=True)
         self.assertNotIn("Session 106", r.stdout)
 

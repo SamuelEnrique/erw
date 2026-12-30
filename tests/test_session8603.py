@@ -23,6 +23,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 REP = os.path.join(ROOT, "replication", "resources")
@@ -230,7 +232,7 @@ class TheWords(unittest.TestCase):
             self.assertNotIn(EM, src(*parts), parts)
 
     def test_the_page_stays_in_review_and_a_tab(self):
-        self.assertIn('  "/resources": "review",', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/resources") + ",", src("site", "lib", "release.ts"))
         self.assertIn('{ source: "/resources", destination: "/map?tab=resources", permanent: true },', src("site", "next.config.ts"))
 
 

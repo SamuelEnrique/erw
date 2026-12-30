@@ -35,9 +35,10 @@ export const metadata: Metadata = { title: "Datacenter tracker" };  // session 2
 // Session 241: the one tracker. What /datacenters/v2 showed (session 106: ERCOT's large-load status, and the Texas sites
 // beside it) is drawn here, between the top block and the words about the list (./LargeLoad.tsx); /datacenters/v2
 // redirects to this page (next.config.ts). The section is drawn whether or not the facilities table could be read.
-// Session 468: two views, the facilities (the page's own address) and the tracker by grid (?view=grids, lib/tabs.ts).
+// Session 468: two views, by grid (the page's own address since session 30049) and the facilities (?view=facilities, lib/tabs.ts).
 export default async function DatacentersPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
-  const view = one(await searchParams).view === "grids" ? "grids" : "facilities";
+  // session 30049 (row C990-50): the page opens by grid. The facilities are held for a license, so the page and the menu opened on a refusal
+  const view = one(await searchParams).view === "facilities" ? "facilities" : "grids";
   const queues = await attempt(queueSites);   // session 467: the sites a public source names, read from the queues themselves
   const header = (
     <ToolHeader
@@ -71,9 +72,9 @@ export default async function DatacentersPage({ searchParams }: { searchParams: 
         <ToolPage>
           {header}
           <Tabs page="/datacenters" active="grids" />
-          <GridsView sites={queues} active={active} />
-          {/* session 30010: the utilities' own SEC filings, and who has signed a gigawatt */}
+          {/* session 30010: the utilities' own SEC filings, and who has signed a gigawatt; session 30049 (row C990-21): first */}
           <UtilityFilings />
+          <GridsView sites={queues} active={active} />
           <FacilitiesVsGrid read={facs} held={facsHeld} />
           {decisions}
           <TableDownloads tables={[...grids.map((g) => `${g}_interconnection_queue`), ...priceTables]} />
@@ -109,7 +110,7 @@ export default async function DatacentersPage({ searchParams }: { searchParams: 
         {header}
         <Tabs page="/datacenters" active="facilities" />
         {!res.ok ? (
-          <>{isLicenseReason(res.reason) ? <FacilitiesHeld /> : <NoData what="datacenters" reason={res.reason} />}<LargeLoad read={res} />{words}</>
+          <>{isLicenseReason(res.reason) ? null : <NoData what="datacenters" reason={res.reason} />}<LargeLoad read={res} />{isLicenseReason(res.reason) ? <FacilitiesHeld /> : null}{words}</>
         ) : res.data.length === 0 ? (
           <>
             {/* session 500: a table held by row with no public row says so, then how many are held */}

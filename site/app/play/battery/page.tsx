@@ -5,7 +5,7 @@ import { Cite } from "@/components/Cite";
 import { NoData } from "@/components/NoData";
 import { Num } from "@/components/Num";
 import { Section } from "@/components/Section";
-import { shown } from "@/lib/format";
+import { amount, shown } from "@/lib/format";
 import { redirect } from "next/navigation";
 import { ADDONS, DEFAULT_SETTINGS, DIFFICULTIES, EMERGENCY, FLEET, FLEET_MW, FLEET_MWH, LIGHTS_OUT, presetOf, SETTINGS, SOLAR, SPIKE_LABEL, START_MONEY, type Difficulty } from "@/lib/battery";
 import { storageUnits, type StorageUnit } from "@/lib/data";
@@ -41,10 +41,10 @@ function RealFleet({ units }: { units: StorageUnit[] }) {
       </div>
       <div className={cell}>
         <div className="text-xs text-muted">ERCOT&apos;s real battery fleet, operating (EIA-860M)</div>
-        <div className="text-2xl tabular-nums"><Num check="storage|iso_mw|ERCOT|operating" raw={mw}>{shown(mw)}</Num> <span className="text-sm text-muted">MW</span></div>
+        <div className="text-2xl tabular-nums"><Num check="storage|iso_mw|ERCOT|operating" raw={mw}>{amount(mw)}</Num> <span className="text-sm text-muted">MW</span></div>
         <div className="text-sm">
           <Num check="storage|iso_n|ERCOT|operating" raw={op.length}>{op.length.toLocaleString("en-US")}</Num> units;{" "}
-          <Num check="storage|iso_mwh|ERCOT|operating" raw={mwh}>{shown(mwh)}</Num> MWh where EIA gives the energy capacity (
+          <Num check="storage|iso_mwh|ERCOT|operating" raw={mwh}>{amount(mwh)}</Num> MWh where EIA gives the energy capacity (
           <Num check="storage|iso_n_mwh|ERCOT|operating" raw={withMwh.length}>{withMwh.length.toLocaleString("en-US")}</Num> units)
         </div>
       </div>

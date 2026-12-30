@@ -13,6 +13,7 @@ suite the way GitHub's runner does and says which tests failed:
                                                        warehouse/output, no .env, no untracked file, as on GitHub's runner
     python scripts/suite_gate.py --ref HEAD --log runs/suite.out --summary "$GITHUB_STEP_SUMMARY"
     python scripts/suite_gate.py --ref HEAD --batch 40   in processes of at most 40 modules (session 4000: 8 GB)
+    python scripts/suite_gate.py --batch 40 --jobs 4     four of those processes at a time (session 30087: GitHub's runner)
 
 The tests run as `python -m unittest discover -s tests` with ERW_LOCK_EXEMPT=1 and every key taken out of the
 environment (the names scripts/land_check.py takes out: Supabase, Anthropic, tokens, secrets), so a test cannot reach a
@@ -100,7 +101,7 @@ def git(args, cwd):
     return subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace", stdin=subprocess.DEVNULL)
 
 
-def run_suite(root, log, python=sys.executable, env=None, timeout=None, batch=0):
+def run_suite(root, log, python=sys.executable, env=None, timeout=None, batch=0, jobs=1):
     """The suite in root, its output into log. Returns (exit code or None at the timeout, the log's lines). Session 4000:
     with batch > 0, the same tests through this repository's scripts/suite_batches.py, at most `batch` modules a process
     (a machine with 8 GB); its closing lines are unittest's own, so the reading below is the same."""
@@ -108,6 +109,8 @@ def run_suite(root, log, python=sys.executable, env=None, timeout=None, batch=0)
     argv = [python, "-m", "unittest", "discover", "-s", "tests"]
     if batch and batch > 0:
         argv = [python, os.path.join(HERE, "suite_batches.py"), "--batch", str(batch)]
+        if jobs and jobs > 1:                              # session 30087: the same tests, some batches at a time
+            argv += ["--jobs", str(jobs)]
     with open(log, "w", encoding="utf-8", errors="replace") as f:
         try:
             p = subprocess.run(argv, cwd=root, env=clean_env(env),
@@ -169,6 +172,8 @@ def main(argv):
     ap.add_argument("--timeout-min", type=float, default=90.0)
     ap.add_argument("--batch", type=int, default=0,
                     help="run the suite at most this many modules a process (scripts/suite_batches.py; 40 suits 8 GB); 0, the default, one process")
+    ap.add_argument("--jobs", type=int, default=1,
+                    help="with --batch: up to this many batches at once, as the memory allows; one that fails beside others is run again alone (suite_batches.py)")
     a = ap.parse_args(argv)
     root = os.path.abspath(a.root)
     head = git(["rev-parse", a.ref or "HEAD"], root)
@@ -178,7 +183,7 @@ def main(argv):
     sha = head.stdout.strip()
     log = a.log or os.path.join(root, "runs", "suite_gate", f"{sha}.out")
     if not a.ref:
-        code, lines = run_suite(root, log, timeout=a.timeout_min * 60, batch=a.batch)
+        code, lines = run_suite(root, log, timeout=a.timeout_min * 60, batch=a.batch, jobs=a.jobs)
         return report(code, lines, a.summary, a.names)
     tmp = tempfile.mkdtemp(prefix="erw-suite-")
     work = os.path.join(tmp, "checkout")
@@ -188,7 +193,7 @@ def main(argv):
         shutil.rmtree(tmp, ignore_errors=True)
         return 2
     try:
-        code, lines = run_suite(work, log, timeout=a.timeout_min * 60, batch=a.batch)
+        code, lines = run_suite(work, log, timeout=a.timeout_min * 60, batch=a.batch, jobs=a.jobs)
         return report(code, lines, a.summary, a.names, f" on {sha[:9]}")
     finally:
         git(["worktree", "remove", "--force", work], root)

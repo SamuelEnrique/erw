@@ -14,8 +14,8 @@ ships it (package/src/erw/data/tables.csv: public, internal or unsettled). A tab
 
 A table held "license needed" is shown as those words, so it does not count as reaching the site through the live set.
 The findings cards built from a table that is not public when this test was written are named in CARDS_WAITING: each
-waits for the owner's ruling (archive/sessions/SESSION_4109_REPORT.md), the list only shrinks, and no page that draws the
-cards may open while one is named.
+waits for the owner's ruling (archive/sessions/SESSION_4109_REPORT.md), the list only shrinks, and a card named there is shut to
+a visitor, its page, its pictures and its file (session 30080; until then no page drawing the cards could open at all).
 """
 
 import csv
@@ -38,7 +38,6 @@ CARDS_WAITING = {
     "siting_flexible": {"texas_transmission_matrix"},     # the PUCT's transmission charge matrices, internal
     "siting_gigawatt": {"texas_transmission_matrix"},
 }
-PAGES_DRAWING_CARDS = ("/", "/research")   # site/app/page.tsx and site/app/research (its cards' pages under /research/card)
 
 
 def rows(*parts):
@@ -130,15 +129,31 @@ class FindingsCards(unittest.TestCase):
                 still = {t for t in cards[c] if not shown(t, v, h, fl)}
                 self.assertTrue(still, f"{c} is built only from public tables now: take it off CARDS_WAITING")
 
-    def test_no_page_drawing_the_cards_opens_while_one_waits(self):
-        if not CARDS_WAITING:
-            return
+    def test_a_card_that_waits_is_shut_page_picture_and_file(self):
+        """Session 30080: a visitor and a reviewer are drawn no card that waits, so a page of the library may open without them."""
+        with open(os.path.join(ROOT, "site", "lib", "reviewer.ts"), encoding="utf-8") as f:
+            never = re.compile(re.search(r"export const NEVER = /(.*)/i;", f.read()).group(1), re.I)
+        with open(os.path.join(ROOT, "site", "proxy.ts"), encoding="utf-8") as f:
+            held = re.compile(re.search(r"export const HELD_FILES = /(.*)/i;", f.read()).group(1), re.I)
+        with open(os.path.join(ROOT, "site", "lib", "researchhide.ts"), encoding="utf-8") as f:
+            self.assertIn("return !heldWords(c.id, c.card_id, c.title, c.tables ?? []);", f.read())   # NEVER decides what /research draws
+        with open(os.path.join(ROOT, "site", "app", "research", "page.tsx"), encoding="utf-8") as f:
+            self.assertIn("loadCards().filter((c) => inside || cardShown(c));", f.read())
+        with open(os.path.join(ROOT, "site", "app", "page.tsx"), encoding="utf-8") as f:
+            self.assertNotIn("loadCards", f.read())   # the home page draws no card
+        with open(os.path.join(ROOT, "site", "lib", "release.ts"), encoding="utf-8") as f:
+            rel = f.read()
+        for c in CARDS_WAITING:
+            self.assertTrue(never.search(c), c)
+            self.assertRegex(rel, rf'(?m)^\s*"/research/card/{c}"\s*:\s*"review"')
+            files = [os.path.basename(p) for p in glob.glob(os.path.join(ROOT, "site", "public", "findings", c + "*"))]
+            self.assertTrue(files, c)
+            for name in files:
+                self.assertTrue(held.search("/findings/" + name), name)
+
+    def test_no_card_of_the_library_is_opened_by_a_line_of_its_own(self):
         with open(os.path.join(ROOT, "site", "lib", "release.ts"), encoding="utf-8") as f:
             src = f.read()
-        for page in PAGES_DRAWING_CARDS:
-            m = re.search(r'^\s*"' + re.escape(page) + r'"\s*:\s*"(live|review)"', src, re.M)
-            self.assertTrue(m, page)
-            self.assertEqual(m.group(1), "review", f"{page} draws the findings cards; it may not open while {sorted(CARDS_WAITING)} wait")
         self.assertNotRegex(src, r'"/research/[^"]*"\s*:\s*"live"')
 
 

@@ -6,10 +6,12 @@ import { Num, heldBy } from "@/components/Num";
 import { SourceLine, ToolHeader, ToolPage, ToolSection } from "@/components/tool/ToolPage";
 import * as BS from "@/lib/batterystack";
 import { MARKETS, latestPrices, newest, storageUnits } from "@/lib/data";
-import { day, node, price, shown, utc } from "@/lib/format";
+import { amount, day, node, price, shown, utc } from "@/lib/format";
 import { DOCS, digestChartDays, digestTitle, render, topItems } from "@/lib/markdown";
 import { dayWords } from "@/lib/digest";
 import { GROUPS, NEWSLETTERS_PAUSED } from "@/lib/pages";
+import { named, namedLine, namedMenus } from "@/lib/openpages";
+import { label } from "@/lib/pricecompare";  // session 30037 (row C990-9): a hub as a reader names it
 import { HOURLY, required, rest } from "@/lib/supabase";
 import findings from "@/data/findings/catalogue.json";
 import markets from "@/data/markets.json";
@@ -36,7 +38,7 @@ const n2 = (v: number) => v.toLocaleString("en-US", { minimumFractionDigits: 2, 
 function Figure({ label, value, unit, when, sub }: { label: string; value: ReactNode; unit?: string; when: string; sub?: string }) {
   return (
     <Link href="/board" className="block bg-panel px-3 py-2 no-underline" gate="plain" data-home-figure={label}>
-      <span className="block text-xs text-muted">{label}{sub ? <span className="font-mono"> {sub}</span> : null}</span>
+      <span className="block text-xs text-muted">{label}{sub ? <span data-home-hub="1">, {sub}</span> : null}</span>
       <span className="mt-0.5 block font-serif text-xl tabular-nums text-ink">{value}{unit ? <span className="ml-1 font-sans text-xs text-muted">{unit}</span> : null}</span>
       <span className="block text-xs text-muted">{when}</span>
     </Link>
@@ -58,7 +60,7 @@ async function RightNow() {
           // reads "license needed" with no unit and no interval time, so nothing of the held row is described
           const held = p ? heldBy(`latest_prices|${p.entity}|${p.variable}|${p.ts_utc}`) !== null : false;
           return (
-            <Figure key={m.iso} label={m.iso} sub={node(m.main)}
+            <Figure key={m.iso} label={m.iso} sub={label({ entity: m.main, grid: m.iso, node: node(m.main) }).slice(m.iso.length + 2)}
               value={p ? <Num check={`latest_prices|${p.entity}|${p.variable}|${p.ts_utc}`} raw={p.value}>{price(p.value)}</Num> : <NoData reason={latest.ok ? `latest_prices has no row for ${m.main}` : latest.reason} />}
               unit={p && !held ? p.unit : undefined} when={p && !held ? `real time, the interval from ${utc(p.ts_utc)}` : "real time"} />
           );
@@ -69,7 +71,7 @@ async function RightNow() {
             unit={r.ok && r.data ? r.data.unit : undefined} when={r.ok && r.data ? `daily spot, ${day(r.data.ts_utc)}` : "daily spot"} />
         ))}
       </div>
-      <p className="mt-1 text-xs text-muted">Each figure opens the <Link href="/board">price board</Link>, which holds every price with its moves. Prices as each ISO and EIA publish them.</p>
+      <p className="mt-1 text-xs text-muted">{named("/board") ? <>Each figure opens the <Link href="/board">price board</Link>, which holds every price with its moves. </> : null}Prices as each ISO and EIA publish them.</p>
     </section>
   );
 }
@@ -90,8 +92,7 @@ function TodayChart() {
             <h3>{today.title}</h3>
             <p className="lead-fact" data-today-fact="1">{today.fact}</p>
             <p className="lead-source text-xs text-muted" data-today-source="1">
-              Source: {today.source ? <>{today.source}, </> : null}ERW table <code className="font-mono">{today.table}</code>. Drawn by code from the scanner&apos;s strongest flag of the day;{" "}
-              <Link href="/research">today&apos;s and every day&apos;s chart</Link>.
+              Source: {today.source ? <>{today.source}, </> : null}ERW table <code className="font-mono">{today.table}</code>. Drawn by code from the scanner&apos;s strongest flag of the day{named("/research") ? <>; <Link href="/research">today&apos;s and every day&apos;s chart</Link></> : null}.
             </p>
           </figcaption>
         </figure>
@@ -130,11 +131,11 @@ async function groupNumbers() {
   if (fleet.ok) {
     const mw = (rows: typeof fleet.data) => Math.round(rows.reduce((a, u) => a + (u.capacity_mw ?? 0), 0) * 10) / 10;
     const op = fleet.data.filter((u) => u.status === "operating");
-    out.Infrastructure = { value: <Num check="storage|mw|operating" raw={mw(op)}>{shown(mw(op))}</Num>, unit: "MW",
+    out.Infrastructure = { value: <Num check="storage|mw|operating" raw={mw(op)}>{amount(mw(op))}</Num>, unit: "MW",
       // session 10236 (audit finding 5): "operating" holds EIA's standby and out-of-service units (codes SB, OA, OS)
       note: "Batteries EIA lists as operating in the US, a few standby and out-of-service units among them, nameplate power, from its monthly generator inventory.", table: "storage_capacity" };
     const tx = op.filter((u) => u.iso === "ERCOT");
-    out.Games = { value: <Num check="storage|iso_mw|ERCOT|operating" raw={mw(tx)}>{shown(mw(tx))}</Num>, unit: "MW",
+    out.Games = { value: <Num check="storage|iso_mw|ERCOT|operating" raw={mw(tx)}>{amount(mw(tx))}</Num>, unit: "MW",
       note: "Batteries EIA lists as operating in ERCOT, standby and out-of-service units among them, the real fleet the battery game sets beside your own.", table: "storage_capacity" };
   }
   // Analysis: the findings in the library (site/data/findings/catalogue.json, checked by the value checker from the file)
@@ -144,31 +145,42 @@ async function groupNumbers() {
   return out;
 }
 
-/** The five top-level groups of the menu (lib/pages.ts), each with one line and one live number; the sub-tools are the menu's. */
-const GROUP_LINES: Record<string, string> = {
-  Economics: "What energy costs and earns: every price on one board, the cost of power, what a battery or a generator earns, and the tax on a barrel.",
-  Grid: "The grid as it runs: one grid at a time, the network of balancing authorities and the power they trade, demand growth and curtailment.",
-  Infrastructure: "What is built, where and by whom: the project map, the datacenter tracker, the battery fleet and the deals.",
+/** The five top-level groups of the menu (lib/pages.ts), each with one line and one live number; the sub-tools are the menu's. Session 30077
+ *  (Samuel's yes of 22 December 2026): once the site is open the line names open pages only (lib/openpages.ts), a page returns to it as it
+ *  opens, the number stands while the page it comes from (`of`) is open, and a group with no page open is not drawn. */
+const GROUP_LINES: Record<string, { lead: string; parts: [string, string][]; of: string }> = {
+  Economics: { lead: "What energy costs and earns", of: "/cost-of-power/battery", parts: [["/board", "every price on one board"], ["/cost-of-power", "the cost of power"],
+    ["/cost-of-power/battery", "what a battery earns"], ["/cost-of-power/seller", "what a generator earns"], ["/severance", "the tax on a barrel"]] },
+  Grid: { lead: "The grid as it runs", of: "/grid", parts: [["/grid", "one grid at a time"], ["/grid", "the network of balancing authorities and the power they trade"],
+    ["/demand", "demand growth"], ["/curtailment", "curtailment"]] },
+  Infrastructure: { lead: "What is built, where and by whom", of: "/storage", parts: [["/map", "the project map"], ["/datacenters", "the datacenter tracker"],
+    ["/storage", "the battery fleet"], ["/deals", "the deals"]] },
   // session 10236 (audit finding 2): the Thesis Builder's reports rest on web pages and public series, not the tables
-  Analysis: "Research on demand, a warehouse you can ask, the events and policy, every answer from the tables; and the Thesis Builder, internal, whose market reports cite the web pages and public series they rest on.",
-  Games: "The battery game and the EV game, the tour, a bill built line by line, and eleven problem sets for a class.",
+  Analysis: { lead: "Every answer from the tables", of: "/research", parts: [["/research", "research on demand"], ["/ask", "a warehouse you can ask"], ["/events", "events"],
+    ["/policy", "policy"]] },
+  Games: { lead: "Learn by playing", of: "/play/battery", parts: [["/play/battery", "the battery game"], ["/play/ev", "the EV game"], ["/tour", "the tour"],
+    ["/learn/bill", "a bill built line by line"], ["/learn/problems", "eleven problem sets for a class"]] },
 };
+const THESIS_LINE = " And the Thesis Builder, internal, whose market reports cite the web pages and public series they rest on.";
+const COUNT = ["", "", "two ", "three ", "four ", "five "];
 const HOME_GROUPS = ["Economics", "Grid", "Infrastructure", "Analysis", "Games"];
 
 function Groups({ N }: { N: Awaited<ReturnType<typeof groupNumbers>> }) {
-  const groups = HOME_GROUPS.map((label) => GROUPS.find((g) => g.label === label)!);
+  const open = namedMenus(GROUPS);
+  const groups = HOME_GROUPS.flatMap((label) => open.filter((g) => g.label === label));
   return (
-    <ToolSection title="The five groups" id="groups">
+    <ToolSection title={`The ${COUNT[groups.length]}group${groups.length === 1 ? "" : "s"}`} id="groups">
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5" data-home-groups={groups.length}>
         {groups.map((g) => {
-          const n = N[g.label];
+          const line = GROUP_LINES[g.label], counted = named(line.of);
+          const n = counted ? N[g.label] : undefined;
           return (
             <div key={g.label} className="flex flex-col border-t-2 border-accent pt-2" data-home-group={g.label}>
-              <Link href={g.pages[0].href} className="font-serif text-lg">{g.label}</Link>
-              <p className="mt-1 flex-1 text-sm leading-snug text-muted">{GROUP_LINES[g.label]}</p>
-              <div className="mt-3 font-serif text-2xl tabular-nums text-ink">
+              <Link href={[...g.pages, ...(g.sub?.pages ?? [])][0].href} className="font-serif text-lg">{g.label}</Link>
+              <p className="mt-1 flex-1 text-sm leading-snug text-muted">{namedLine(line.lead, line.parts)}{g.label === "Analysis" && named("/thesis") ? THESIS_LINE : null}</p>
+              {counted ? <div className="mt-3 font-serif text-2xl tabular-nums text-ink">
                 {n ? <>{n.value}{n.unit ? <span className="ml-1 font-sans text-xs text-muted">{n.unit}</span> : null}</> : <NoData reason="the table was read and holds no row for this figure" />}
-              </div>
+              </div> : null}
               {n ? <p className="mt-1 text-xs leading-snug text-muted">{n.note}</p> : null}
             </div>
           );
@@ -180,6 +192,7 @@ function Groups({ N }: { N: Awaited<ReturnType<typeof groupNumbers>> }) {
 
 /** The latest Digest: its title, its opening line and its first five stories (docs/digest/latest.md). */
 function Digest() {
+  if (!named("/digest")) return null;  // session 30077
   const items = topItems(DOCS.latest, 5);
   // session 10236: the issues since 12 November are titled "ERW Daily Digest, <date>"; the link names the date alone, as before
   const title = digestTitle(DOCS.latest).replace(/^(?:(?:ERW's )?Energy|ERW Daily) Digest,\s*/, "");
@@ -190,7 +203,7 @@ function Digest() {
   if (NEWSLETTERS_PAUSED)
     return (
       <ToolSection title="ERW's Energy Digest" id="digest" note={<>The brief of energy news, scored and ranked.</>}>
-        <p className="text-sm text-muted" data-home-digest={title} data-newsletters-paused="home">Paused: no Digest is written for now. The newest is of {dayWords(title)}: <Link href="/digest">read it and the archive</Link>. Every past <Link href="/roundup">Roundup</Link> stays too.</p>
+        <p className="text-sm text-muted" data-home-digest={title} data-newsletters-paused="home">Paused: no Digest is written for now. The newest is of {dayWords(title)}: <Link href="/digest">read it and the archive</Link>.{named("/roundup") ? <> Every past <Link href="/roundup">Roundup</Link> stays too.</> : null}</p>
       </ToolSection>
     );
   return (
@@ -222,8 +235,8 @@ export default async function Home() {
           <TodayChart />
           <Groups N={N} />
           <Digest />
-          <SourceLine tables={[...new Set(["latest_prices", markets.fuels.table, ...(chartTable ? [chartTable] : []), ...HOME_GROUPS.map((g) => N[g]?.table).filter((t): t is string => !!t && !t.includes(" "))])]}
-            note={<>Every figure of the strip and the five groups is read from the ERW&apos;s tables and checked against them, and today&apos;s chart from its table; the analyses are counted from the library&apos;s own catalogue; {NEWSLETTERS_PAUSED ? null : <>the Digest&apos;s stories are the news as each source reported it. </>}<Link href="/data">Data and methods</Link>.</>} />
+          <SourceLine tables={[...new Set(["latest_prices", markets.fuels.table, ...(chartTable ? [chartTable] : []), ...HOME_GROUPS.filter((g) => named(GROUP_LINES[g].of)).map((g) => N[g]?.table).filter((t): t is string => !!t && !t.includes(" "))])]}
+            note={<>Every figure of the strip and the groups is read from the ERW&apos;s tables and checked against them, and today&apos;s chart from its table; {named("/research") ? <>the analyses are counted from the library&apos;s own catalogue; </> : null}{NEWSLETTERS_PAUSED ? null : <>the Digest&apos;s stories are the news as each source reported it. </>}<Link href="/data">Data and methods</Link>.</>} />
         </div>
       </ToolPage>
     </Brand>

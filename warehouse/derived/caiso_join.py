@@ -48,6 +48,20 @@ row there on the wrong side), and only then replaces the three files in warehous
 meant to run directly after warehouse/derived/carbon_intensity.py, which must first stop writing California's
 intensity_generation from JOIN (before_join, one line there), so that a day on which this step fails leaves those rows
 absent, never EIA's. Making the correction live is a listed step (archive/sessions/SESSION_78_REPORT.md, "To finish").
+
+Session 30078 (Samuel's yes of 22 December 2026, docs/reviews/rulings-2026-12-22.md): from REBUILT_FROM to JOIN EIA's file counted
+California's geothermal and biomass plants and the charging of its batteries as natural gas, and so gave CO2 to power that burned none
+(docs/methods/eia930_caiso_break.md, "When it began"). In those hours both of California's rates are the ERW's own computation
+(rebuilt_hours, called by carbon_intensity.py and by join_extract):
+
+    CO2 generated         EIA's, less EIA's gas CO2, plus CAISO's own gas MWh x F_GAS
+    CO2 consumed          that, plus EIA's imported, less EIA's exported scaled as the pool it is drawn from (generated plus imported)
+    intensity_generation  the CO2 generated over CAISO's own net generation, as from JOIN
+    intensity_demand      the CO2 consumed over EIA's demand
+
+CAISO's hours are read from one file kept with the code (WINDOW_FILE), so that a runner needs no seven-year table:
+
+    python warehouse/derived/caiso_join.py --window-file         # writes it from caiso_fuel_supply_history and caiso_fuel_supply
 """
 
 import argparse
@@ -79,6 +93,8 @@ def _header_rows(path):
     return n
 
 JOIN = "2025-12-16T08:00:00Z"  # the one constant: the first hour that is CAISO's own (midnight Pacific, 16 December 2025)
+REBUILT_FROM = "2023-12-12T08:00:00Z"  # session 30078: the first hour rebuilt (midnight Pacific, 12 December 2023); the last is the hour before JOIN
+WINDOW_FILE = os.path.join(ROOT, "warehouse", "metadata", "caiso_gas_window.csv")
 JOIN_DAY, JOIN_MONTH = JOIN[:10], JOIN[:7]  # the UTC day and month that lie on both sides, and are not written
 
 ENTITY, BA, GEO = "eia930:CISO", "ciso", "US-CA"
@@ -163,6 +179,82 @@ def gas_ratio(eia, caiso):
     if not len(j) or j["natural_gas_mw"].sum() <= 0:
         return None, 0
     return float(j["co2_emissions_natural_gas"].sum() / j["natural_gas_mw"].sum()), len(j)
+
+
+def rebuilt(ts_utc):
+    """Whether hours, given as "YYYY-MM-DDTHH:MM:SSZ" text, lie in the rebuilt window (session 30078)."""
+    return (ts_utc >= REBUILT_FROM) & (ts_utc < JOIN)
+
+
+def write_window_file(in_dir=OUT_DIR, path=WINDOW_FILE):
+    """WINDOW_FILE: CAISO's own gas and net generation in each hour of the window that holds all of CAISO's sources."""
+    parts = []
+    for name in (SUPPLY + "_history", SUPPLY):
+        p = os.path.join(in_dir, name + ".csv")
+        f = pd.read_csv(p, skiprows=_header_rows(p), usecols=["variable", "ts_utc", "value"])
+        parts.append(f[rebuilt(f["ts_utc"])])
+    f = pd.concat(parts).drop_duplicates(["variable", "ts_utc"], keep="last")
+    w = f.pivot(index="ts_utc", columns="variable", values="value").dropna(subset=ALL).sort_index()
+    w["net_generation_mwh"] = w[OWN].sum(axis=1)
+    due = int((pd.Timestamp(JOIN) - pd.Timestamp(REBUILT_FROM)) / pd.Timedelta(hours=1))
+    head = ["Energy Research Warehouse (ERW): CAISO's own gas and net generation by hour, for the rebuild of California's CO2 rate (session 30078)",
+            f"Written by warehouse/derived/caiso_join.py --window-file from {SUPPLY}_history and {SUPPLY} (California ISO, Today's Outlook, supply by fuel "
+            "source history files, https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv; CAISO public system data)",
+            "ts_utc: the hour's start. natural_gas_mw: CAISO's gas. net_generation_mwh: every source of its supply but imports, batteries net. The hour's mean MW is its MWh",
+            f"{len(w)} of the {due} hours from {REBUILT_FROM} to {JOIN} (not included); an hour CAISO's file does not hold whole is absent, never filled"]
+    with open(path, "w", encoding="utf-8", newline="") as out:
+        out.write("".join(f"# {h}\n" for h in head))
+        w[["natural_gas_mw", "net_generation_mwh"]].round(4).to_csv(out, lineterminator="\n")
+    return len(w), due
+
+
+def rebuilt_hours(x, path=WINDOW_FILE):
+    """California's hours with the window rebuilt. x: a frame indexed by the hour's true start (UTC timestamps, after true_hours) with
+    net_generation_mwh and EIA's co2_emissions_generated, _natural_gas, _imported, _exported and _consumed. In the window the CO2 generated and
+    consumed and the net generation are replaced as the module's note says; an hour CAISO's file does not hold is blank in all three, never EIA's."""
+    w = pd.read_csv(path, skiprows=_header_rows(path))
+    w.index = pd.to_datetime(w["ts_utc"], utc=True)
+    x = x.copy()
+    for c in ("net_generation_mwh", "co2_emissions_generated", "co2_emissions_consumed"):
+        x[c] = pd.to_numeric(x[c], errors="coerce").astype(float)
+    inside = (x.index >= pd.Timestamp(REBUILT_FROM)) & (x.index < pd.Timestamp(JOIN))
+    if not inside.any():
+        return x
+    own, e = w.reindex(x.index[inside]), x[inside]
+    made = e["co2_emissions_generated"] - e["co2_emissions_natural_gas"] + F_GAS * own["natural_gas_mw"]
+    was, now = e["co2_emissions_generated"] + e["co2_emissions_imported"], made + e["co2_emissions_imported"]
+    x.loc[inside, "co2_emissions_generated"] = made
+    x.loc[inside, "co2_emissions_consumed"] = now - e["co2_emissions_exported"] * now / was
+    x.loc[inside, "net_generation_mwh"] = own["net_generation_mwh"]
+    return x
+
+
+def rebuild_rate(j, var, own):
+    """For carbon_intensity.py: j, California's hours of one intensity (ts_utc, co2, mwh, in time order), with the window's CO2, and for
+    intensity_generation its generation, taken from own (rebuilt_hours). An hour of the window with either blank is left out. The UTC hours
+    of the first day before the window are kept as hours; that day and its month are mixed for intensity_generation (mixed, below)."""
+    inside = rebuilt(j["ts_utc"]).values
+    at = own.reindex(pd.to_datetime(j["ts_utc"], utc=True))
+    j = j.copy()
+    j["co2"] = j["co2"].where(~inside, at[{VARIABLE: "co2_emissions_generated"}.get(var, "co2_emissions_consumed")].values)
+    if var == VARIABLE:
+        j["mwh"] = j["mwh"].where(~inside, at["net_generation_mwh"].values)
+    return j.dropna(subset=["co2", "mwh"]).reset_index(drop=True)
+
+
+def mixed(period, var):
+    """Whether a UTC day ("YYYY-MM-DD") or month ("YYYY-MM") of an intensity lies on both sides of the window's first hour, so that it would
+    divide by two generation series: such a period of intensity_generation is not written, as the join's own is not."""
+    return (period == REBUILT_FROM[:10]) | (period == REBUILT_FROM[:7]) if var == VARIABLE else period != period
+
+
+def source_of(period):
+    """Each row's source: the CAISO mark for a period with any hour of the window in it, else EIA's."""
+    p = period.astype(str)
+    n = p.str.len()
+    first = n.map({20: REBUILT_FROM, 10: REBUILT_FROM[:10], 7: REBUILT_FROM[:7]})
+    last = n.map({20: JOIN, 10: JOIN_DAY + "~", 7: JOIN_MONTH + "~"})   # the day and the month of JOIN hold hours of the window
+    return pd.Series([SOURCE_JOIN if a <= x < b else SOURCE_EIA for x, a, b in zip(p, first, last)], index=period.index)
 
 
 def joined(eia, caiso):
@@ -291,7 +383,9 @@ def join_extract(x, in_dir=None, tz="America/Los_Angeles"):
     """California's hours for a builder that reads EIA's workbook extract (session 82, for cost_of_power.py). x: the CISO
     extract indexed by the hour's start (UTC timestamps), with net_generation_mwh. From JOIN the net generation is CAISO's
     own, and absent where CAISO does not hold the hour; in the local month that holds JOIN it is absent throughout, so a
-    monthly figure is never built on both sources. Demand and the CO2 columns are EIA's, unchanged."""
+    monthly figure is never built on both sources. Demand is EIA's. Session 30078: in the window before JOIN (rebuilt_hours) the CO2 is the ERW's own
+    computation and the net generation CAISO's; the local month that holds the window's first hour has no net generation, as JOIN's has none."""
+    x = rebuilt_hours(x)
     caiso = caiso_hours(in_dir or OUT_DIR)
     own = pd.Series(caiso["net_generation_mwh"].values, index=pd.to_datetime(caiso.index, utc=True))
     x = x.copy()
@@ -299,7 +393,7 @@ def join_extract(x, in_dir=None, tz="America/Los_Angeles"):
     start = pd.Timestamp(JOIN)
     post = x.index >= start
     x.loc[post, "net_generation_mwh"] = own.reindex(x.index[post]).values
-    held = x.index.tz_convert(tz).strftime("%Y-%m") == start.tz_convert(tz).strftime("%Y-%m")
+    held = x.index.tz_convert(tz).strftime("%Y-%m").isin([pd.Timestamp(t).tz_convert(tz).strftime("%Y-%m") for t in (JOIN, REBUILT_FROM)])
     x.loc[held, "net_generation_mwh"] = float("nan")
     return x
 
@@ -327,8 +421,12 @@ def check_joined(in_dir, out_dir):
         side = cb["ts_utc"].map(lambda ts: period_side(ts, freq))
         if (side == "both").any():
             bad.append(f"{name}: {int((side == 'both').sum())} rows in a period that holds the join")
-        if set(cb.loc[side == "before", "source"]) - {SOURCE_EIA}:
-            bad.append(f"{name}: a row before the join does not carry {SOURCE_EIA}")
+        ours_now = cb["ts_utc"].str[:len(REBUILT_FROM) if freq == "PT1H" else 10 if freq == "P1D" else 7] >= (
+            REBUILT_FROM if freq == "PT1H" else REBUILT_FROM[:10] if freq == "P1D" else REBUILT_FROM[:7])   # session 30078
+        if set(cb.loc[(side == "before") & ~ours_now, "source"]) - {SOURCE_EIA}:
+            bad.append(f"{name}: a row before the rebuilt window does not carry {SOURCE_EIA}")
+        if set(cb.loc[(side == "before") & ours_now, "source"]) - {SOURCE_JOIN}:
+            bad.append(f"{name}: a row of the rebuilt window does not carry {SOURCE_JOIN}")
         if set(cb.loc[side == "after", "source"]) - {SOURCE_JOIN}:
             bad.append(f"{name}: a row from the join does not carry {SOURCE_JOIN}")
         pre_a = ca[ca["ts_utc"].map(lambda ts: period_side(ts, freq)) == "before"].reset_index(drop=True)
@@ -358,8 +456,8 @@ def apply(log=print):
         for name in TABLES:
             os.replace(os.path.join(tmp, name + ".csv"), os.path.join(OUT_DIR, name + ".csv"))
         ip.update_sources([{"source": SOURCE_JOIN, "publisher": "Energy Research Warehouse (ERW), derived",
-                            "report": "California's carbon intensity of generation from the join of 16 December 2025 "
-                                      "(docs/methods/eia930_caiso_break.md)",
+                            "report": "California's carbon intensity on CAISO's own supply: the ERW's own computation from 12 "
+                                      "December 2023, and of generation from the join of 16 December 2025 (docs/methods/eia930_caiso_break.md)",
                             "report_url": METHOD_URL, "document_list": "", "license": "public", "tables": list(TABLES)}])
         log(f"caiso_join: applied to {', '.join(TABLES)}")
     finally:
@@ -394,7 +492,8 @@ def build(in_dir=OUT_DIR, out_dir=None, log=print):
         f"over CAISO's own net generation ({SUPPLY}: every source of its supply but imports, batteries net). EIA's CO2 "
         f"generated stays the numerator: from the join EIA's California gas series is CAISO's own (EIA's gas CO2 over CAISO's "
         f"gas MWh {ratio:.4f} tCO2/MWh over {n:,} hours, EIA's factor {F_GAS}). Before the join, intensity_demand on both "
-        "sides, and every other balancing authority: EIA-930, the held rows as they stand. The UTC day "
+        "sides, and every other balancing authority: the held rows as they stand (EIA-930, and for California from "
+        f"{REBUILT_FROM} to the join the ERW's own computation, session 30078). The UTC day "
         f"{JOIN_DAY} and the month {JOIN_MONTH} hold the join and are not written for California's {VARIABLE}; an hour, day or "
         "month CAISO's supply does not hold completely is not written and never taken from EIA.",
         f"Join method: docs/methods/eia930_caiso_break.md, {METHOD_URL}",
@@ -415,7 +514,12 @@ def main(argv=None):
     ap.add_argument("--in-dir", default=OUT_DIR)
     ap.add_argument("--out-dir", default=os.path.join(ROOT, "runs", "session78"))
     ap.add_argument("--apply", action="store_true", help="replace the three tables in warehouse/output (the data lock)")
+    ap.add_argument("--window-file", action="store_true", help="write WINDOW_FILE from the two supply tables (session 30078)")
     a = ap.parse_args(argv)
+    if a.window_file:
+        n, due = write_window_file()
+        print(f"caiso_join: {os.path.relpath(WINDOW_FILE, ROOT)}: {n} of {due} hours")
+        return 0
     if a.apply:
         return apply()
     build(a.in_dir, a.out_dir)

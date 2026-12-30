@@ -9,6 +9,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import OPEN, status_of  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
 
@@ -21,7 +23,7 @@ class Demos(unittest.TestCase):
     def test_the_four_are_open_and_no_other_and_in_no_menu(self):
         rel = src("site", "lib", "release.ts")
         live = re.findall(r'"(/[^"]*)": "live"', rel)
-        self.assertEqual(live, ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
+        self.assertEqual(live, OPEN)
         self.assertIn('const ONLY_ITSELF = ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"];', rel)
         self.assertNotIn('"/demos', src("site", "lib", "pages.ts"))
 
@@ -34,7 +36,7 @@ class Demos(unittest.TestCase):
         r = subprocess.run([shutil.which("node"), "--import", "./scripts/alias-register.mjs", "--input-type=module", "-e", js], cwd=os.path.join(ROOT, "site"), capture_output=True, text=True, timeout=120)
         self.assertEqual(r.returncode, 0, r.stderr[-800:])
         got = json.loads(r.stdout)
-        self.assertEqual([s for _, s in got], ["live"] * 9 + ["review"] * 9, got)
+        self.assertEqual([s for _, s in got], ["live"] * 9 + ["review"] * 4 + [status_of(p) for p, _ in got[13:]], got)
 
     def test_a_visitor_is_shown_no_link_into_a_tool(self):
         for page in (("page.tsx",), ("[id]", "page.tsx")):

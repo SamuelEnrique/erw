@@ -48,7 +48,7 @@ class G6CaisoCleanCite(unittest.TestCase):
         self.assertIn(': "EIA\'s hourly CO2 estimates over EIA\'s net generation and demand, the latest 24 hours"} />', y)
         # the join's date is read from the site's one copy of it (tests/test_session78.py), never typed
         e = grid("Emissions.tsx")
-        self.assertIn('import { CAISO_JOIN, caisoJoinDay } from "@/lib/caisoJoin";', e)
+        self.assertIn('import { CAISO_JOIN, caisoJoinDay, caisoRebuiltWords } from "@/lib/caisoJoin";', e)
         self.assertIn("California's intensity of generation from ${caisoJoinDay()} over CAISO's own supply, imports excluded", e)
         self.assertIn("California's intensity of generation from ${joinFirstMonth} over CAISO's own supply, imports excluded", e)
         self.assertIn("from {caisoJoinDay()} California&apos;s is over CAISO&apos;s own supply, imports excluded.", e)

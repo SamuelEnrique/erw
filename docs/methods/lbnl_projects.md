@@ -15,7 +15,7 @@ Each connector asks nothing while the saved file is on the machine (ceiling one 
 
 ## Vintage and revision
 
-The solar file retrieved 2026-10-23T08:30:21Z (last modified 15 October 2025); the wind file the same morning. Snapshots, replaced whole by a run. LBNL publishes each report once a year at a new address; the connectors' `URL` then needs the new file's.
+The solar file retrieved 2026-10-23T08:30:21Z (last modified 15 October 2025); the wind file the same morning. Snapshots, replaced whole by a run. LBNL publishes each report once a year at a new address. Since session 30103 (25 December 2026) the solar connector finds the newest edition as `lbnl_ppa_prices.py` does (2,005 projects in the 2026 Edition). The columns that name a year (`ppa_2024_usd_mwh` and the like) stay as held, for that year's dollars, and the new year's are added beside them (`x_ppa_2025_usd_mwh`). The wind connectors' `URL` still needs a new file's address.
 
 ## Shape and variables
 

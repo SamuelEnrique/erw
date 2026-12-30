@@ -61,8 +61,9 @@ batteries and flywheels.
 grid_stress_yearly (series, freq P1Y, ts_utc the local year's first day at 00:00:00Z, entity iso:<grid>; x_at: the hour
 (UTC, its start) a record or a stretch begins at, blank otherwise):
     hours_held, hours_in_year, months_held        what the year rests on (a year is written when it holds at least nine tenths of its hours to date)
-    wind_reported, solar_reported                 1 when the file reports that source in the year; a source it does not report is no part of the year's
-                                                  net load or of its installed wind and solar capacity (New York's solar)
+    wind_reported, solar_reported                 1 when the file reports that source from the year's first month held; a source it does not report, or
+                                                  begins to report later in the year, is no part of the year's net load or of its installed wind and
+                                                  solar capacity (New York's solar, which the file gives from 23 November 2026)
     peak_demand_mw (x_at), net_load_peak_mw (x_at)
     evening_ramp_max_mw_per_h (x_at: the hour the rise starts), evening_ramp_median_mw_per_h, evening_ramp_3h_max_mw (x_at)
     evening_ramp_max_share_of_peak_pct, evening_ramp_3h_max_share_of_peak_pct      of the year's peak demand
@@ -211,14 +212,21 @@ def grid_rows(grid, x, caps, fleet_mw, fleet_mwh, retrieved, log):
     d = d[~unbalanced.values & ~stale].copy()
     # wind and solar, hour by hour. A source the file does not report in a year (blank or zero in every hour: New York's
     # solar) is no part of that year's net load or of its installed capacity here, and the page says so. In a year that
-    # does report it, an hour in which it is blank is not used: taken as zero, a blank would be a jump in net load
+    # does report it, an hour in which it is blank is not used: taken as zero, a blank would be a jump in net load.
+    # Session 30103: a source first above zero after the year's first held month (New York's solar, on 23 November 2026)
+    # counts from the next year. Its zeros before that are hours not reported: set against its capacity they made 4,005
+    # dark, calm hours of 1,795, and a solar of 0 MW in the tightest hours
     d["cap_ws"] = 0.0
     d["ws"] = 0.0
     reported, dropped = {}, 0
     keep = pd.Series(True, index=d.index)
     for k in ("wind", "solar"):
         for year, y in d.groupby("year"):
-            if not (y[k].fillna(0.0) > 0).any():
+            given = y["month"][y[k].fillna(0.0) > 0]
+            if not len(given):
+                continue
+            if given.iloc[0] != y["month"].iloc[0]:
+                log(f"  {grid} {year}: {k} is first above zero in {given.iloc[0]}, after the year's first month: no part of this year's figures")
                 continue
             reported.setdefault(year, []).append(k)
             blank = y.index[y[k].isna()]
@@ -276,7 +284,7 @@ def grid_rows(grid, x, caps, fleet_mw, fleet_mwh, retrieved, log):
         tight = y.nlargest(TIGHT, "net")
         add(year, "tight_net_load_mw", tight["net"].mean(), "MW")
         for fuel in FUELS:
-            if not (y[fuel].fillna(0.0) > 0).any():
+            if not (y[fuel].fillna(0.0) > 0).any() or (fuel in ("wind", "solar") and fuel not in reported.get(year, [])):
                 continue  # the file does not report this source in this year: no figure, never a zero
             out = tight[fuel].clip(lower=0).fillna(0.0).mean()
             add(year, f"tight_{fuel}_mw", out, "MW")

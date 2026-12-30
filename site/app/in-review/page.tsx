@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { cookies } from "next/headers";
 import { Brand } from "@/components/Brand";
 import { SiteLink as Link } from "@/components/SiteLink";
-import { PAGES } from "@/lib/pages";
+import { GROUPS, PAGES, type Page } from "@/lib/pages";
 import { RELEASE } from "@/lib/release";
 import { REVIEWER_COOKIE, reviewerMay, reviewerOf } from "@/lib/reviewer";
 import { ToolSection } from "@/components/tool/ToolPage";
@@ -20,9 +20,15 @@ import { ToolSection } from "@/components/tool/ToolPage";
 export const metadata: Metadata = { title: "In review", robots: { index: false, follow: false } };
 export const dynamic = "force-dynamic";
 
+const GROUPED_ABOVE = 8;
+
 export default async function InReview() {
   const reviewer = (await reviewerOf((await cookies()).get(REVIEWER_COOKIE)?.value, process.env, new Date())) !== null;
   const live = PAGES.filter((p) => RELEASE[p.href] === "live" && (!reviewer || reviewerMay(p.href)));
+  // session 30040 (row C990-37): once more than a few tools are open the list stands under the menu's own groups; about 35
+  // stood in one column. A word for the owner ("Internal.") is not a visitor's
+  const entry = (p: Page) => <li key={p.href}><Link href={p.href}>{p.label}</Link><span className="text-muted">: {p.line.replace(/^Internal\.\s*/, "")}</span></li>;
+  const groups = GROUPS.map((g) => ({ label: g.label, pages: [...g.pages, ...(g.sub?.pages ?? [])].filter((p) => live.includes(p)) })).filter((g) => g.pages.length);
   return (
     <Brand>
     <div data-in-review="1" className="max-w-2xl">
@@ -34,10 +40,14 @@ export default async function InReview() {
       <ToolSection title="Open now">
       <ul className="space-y-2 text-sm">
         <li><Link href="/">Home</Link></li>
-        {live.map((p) => (
-          <li key={p.href}><Link href={p.href}>{p.label}</Link><span className="text-muted">: {p.line}</span></li>
-        ))}
+        {live.length > GROUPED_ABOVE ? null : live.map(entry)}
       </ul>
+      {live.length > GROUPED_ABOVE ? groups.map((g) => (
+        <div key={g.label} data-open-group={g.label}>
+          <h3 className="mb-1 mt-5 font-serif text-lg">{g.label}</h3>
+          <ul className="space-y-2 text-sm">{g.pages.map(entry)}</ul>
+        </div>
+      )) : null}
       </ToolSection>
     </div>
     </Brand>

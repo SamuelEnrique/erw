@@ -45,7 +45,7 @@ export default function EastHeat2025({ searchParams }: PageProps = {}) {
           </p>
           <p>
             The warehouse&apos;s other heat events are in California and Texas; this is its first in the East, and its prices come from the second year of the hub price
-            history (session 64). PJM&apos;s prices are not public in the warehouse.
+            history. PJM&apos;s prices are not public in the warehouse.
           </p>
         </>
       }

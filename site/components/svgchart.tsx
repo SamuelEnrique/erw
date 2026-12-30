@@ -117,9 +117,12 @@ export type CatSeries = {
   /** a per-category opacity (a year short of twelve months drawn pale) */
   faint?: boolean[];
 };
-export function CategoryChart({ id, x, series, unit, unit2 = "", label, height = 300, notes, dim, every, zero = true, scale2 = true, refLines, children, nameOf, table: tableFirst = false, shade, marks, small = false, yMax, y2Max, band }: {
+export function CategoryChart({ id, x: allX, series: allSeries, unit, unit2 = "", label, height = 300, notes: allNotes, dim: allDim, phoneLast, every, zero = true, scale2 = true, refLines, children, nameOf, table: tableFirst = false, shade, marks, small = false, yMax, y2Max, band }: {
   id: string; x: string[]; series: CatSeries[]; unit: string; unit2?: string; label: string; height?: number;
   notes?: (string | null)[]; dim?: boolean[]; every?: number; zero?: boolean; scale2?: boolean;
+  /** session 30036 (row C990-14): on a phone the drawing shows the last so many categories (150 months stood in 358 px) and
+   *  says so; the Table keeps them all. For a chart with none of nameOf, shade, marks and band, which count from the first */
+  phoneLast?: number;
   /** horizontal reference lines on the left axis, each named (a month of debt payments; coverage at 1 and 1.25) */
   refLines?: { value: number; name: string; dashed?: boolean }[];
   children?: ReactNode; nameOf?: (i: number) => string; table?: boolean;
@@ -133,6 +136,9 @@ export function CategoryChart({ id, x, series, unit, unit2 = "", label, height =
   const [wrap, W] = useWidth<HTMLDivElement>();
   const [table, setTable] = useState(tableFirst);
   const [hover, setHover] = useState<number | null>(null);
+  const cut = phoneLast && !table && W < 480 && allX.length > phoneLast ? allX.length - phoneLast : 0;
+  const x = cut ? allX.slice(cut) : allX, notes = cut ? allNotes?.slice(cut) : allNotes, dim = cut ? allDim?.slice(cut) : allDim;
+  const series = cut ? allSeries.map((s) => ({ ...s, values: s.values.slice(cut), faint: s.faint?.slice(cut) })) : allSeries;
   const n = x.length;
   const two = series.some((s) => s.axis === 1);
   const gutter = small ? 4 : Math.min(150, Math.max(60, Math.max(0, ...series.filter((s) => (s.kind ?? "bar") !== "bar").map((s) => textWidth(s.name))) + 8));
@@ -181,7 +187,9 @@ export function CategoryChart({ id, x, series, unit, unit2 = "", label, height =
   // each other, each wider than its column. A chart of twelve or fewer in which two neighbours' labels would stand
   // on each other (half of each, together, wider than a column by more than 15 percent) writes every k-th; one whose
   // neighbours have room, or nearly, writes all, as before: a long name beside a short one is left alone
-  const widestX = Math.max(1, ...x.map((s) => textWidth(s, 11)));
+  // session 30036 (row C990-14): measured at the 12 px the brand draws them at, and 6 px kept between one and the next, as
+  // the band chart keeps: "2026-09-212026-09-29" stood under /curtailment's days
+  const widestX = Math.max(1, ...x.map((s) => textWidth(s))) + 6;
   const clashX = x.some((s, i) => i > 0 && (textWidth(x[i - 1], 11) + textWidth(s, 11)) / 2 > bw * 1.15);
   const everyK = every ?? (n > 12 || clashX ? Math.ceil(widestX / bw) : 1);
   // session 11808 (five-tools request 101): of twelve names or fewer, only a name that would stand on the last one
@@ -220,6 +228,7 @@ export function CategoryChart({ id, x, series, unit, unit2 = "", label, height =
   return (
     <div ref={wrap} className="relative w-full min-w-0" data-chart={id} data-svg-chart="category" data-chart-width={W}>
       {small ? null : <Toggle label={label} table={table} setTable={setTable} id={id} />}
+      {cut ? <p className="mb-1 text-xs text-muted" data-phone-last={n}>The last {n} of {allX.length} are drawn at this width; the Table has every one.</p> : null}
       {table && !small ? <DataTable label={label} id={id} head={["Period", ...series.map((s) => `${s.name}, ${unitOf(s)}`)]} rows={rows} /> : (
         <>
           <svg viewBox={`0 0 ${W} ${height}`} width={W} height={height} className="block max-w-full" role="img" aria-label={label} onMouseMove={small ? undefined : onMove} onMouseLeave={() => setHover(null)}

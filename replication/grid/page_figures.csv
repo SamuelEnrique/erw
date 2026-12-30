@@ -173,10 +173,6 @@ ask,ask|s267:q26|0|0,"isone: s267:q26, source 1, figure 1: What was ISO-NE's car
 ask,ask|s302:q17|0|0,"spp: s302:q17, source 1, figure 1: What was the load-weighted real-time price at SPP's North hub in February 2025?",24.78,24.78,0.005,0
 ask,ask|s302:q17|1|0,"spp: s302:q17, source 2, figure 1: What was the load-weighted real-time price at SPP's North hub in February 2025?",672,672.0,0.5,0
 ask,ask|s302:q17|2|0,"spp: s302:q17, source 3, figure 1: What was the load-weighted real-time price at SPP's North hub in February 2025?",23.33,23.33,0.005,0
-ask,ask|s267:q21|0|0,"spp: s267:q21, source 1, figure 1: How much wind did SPP curtail in total in 2023, in MWh?","11,423,441",11423441.0,0.5,0
-ask,ask|s267:q21|0|1,"spp: s267:q21, source 1, figure 2: How much wind did SPP curtail in total in 2023, in MWh?",12,12.0,0.5,0
-ask,ask|s267:q21|1|0,"spp: s267:q21, source 2, figure 1: How much wind did SPP curtail in total in 2023, in MWh?","237,065",237065.0,0.5,0
-ask,ask|s267:q21|1|1,"spp: s267:q21, source 2, figure 2: How much wind did SPP curtail in total in 2023, in MWh?","1,921,222",1921222.0,0.5,0
 ask,ask|s267:q22|0|0,"spp: s267:q22, source 1, figure 1: What was the flat, time-weighted price at SPP's North hub in February 2025?",23.33,23.33,0.005,0
 ask,ask|s267:q22|0|1,"spp: s267:q22, source 1, figure 2: What was the flat, time-weighted price at SPP's North hub in February 2025?",672,672.0,0.5,0
 ask,ask|s267:q22|0|2,"spp: s267:q22, source 1, figure 3: What was the flat, time-weighted price at SPP's North hub in February 2025?",26.75,26.75,0.005,0

@@ -15,6 +15,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 NODE = shutil.which("node")
@@ -85,8 +87,8 @@ class TheAddress(unittest.TestCase):
 
     def test_both_addresses_are_in_review(self):
         rel = src("site", "lib", "release.ts")
-        self.assertIn('"/analysis": "review"', rel)
-        self.assertIn('"/research": "review"', rel)
+        self.assertIn(release_line("/analysis"), rel)
+        self.assertIn(release_line("/research"), rel)
 
     def test_the_menu_names_it_research_under_analysis(self):
         pages = src("site", "lib", "pages.ts")

@@ -103,7 +103,7 @@ class TheLists(unittest.TestCase):
 
     def test_the_board_line_and_the_downloads_take_one_list_the_page_reads(self):
         page = src("site", "app", "board", "page.tsx")
-        self.assertIn("under={<TableLicenses tables={TABLES} />} footer={<>", page)   # session 1137: the rows' own CSV, then the downloads
+        self.assertIn("<TableLicenses tables={TABLES} /></Fold>} footer={<>", page)   # session 1137: the rows' own CSV, then the downloads
         self.assertIn("<TableDownloads tables={TABLES} /></>}", page)
         found = set(page_tables.read()["/board"]["tables"])
         self.assertEqual(sorted(board_list()), sorted(found))
@@ -111,8 +111,8 @@ class TheLists(unittest.TestCase):
     def test_the_prices_tabs_lines_and_downloads_take_one_list_each(self):
         page = src("site", "app", "prices", "page.tsx")
         self.assertIn("<TableDownloads tables={tab === \"ercot\" ? ERCOT_TABLES : NOW_TABLES} />", page)
-        self.assertIn("<PeakPremiumView under={<TableLicenses tables={ERCOT_TABLES} />} />", page)
-        self.assertRegex(page, r'<h1 className="mb-1 text-3xl">Power prices</h1>\s*<TableLicenses tables=\{NOW_TABLES\} />')
+        self.assertIn("<TableLicenses tables={ERCOT_TABLES} /></Fold>} />", page)
+        self.assertRegex(page, r'<h1 className="mb-1 text-3xl">Power prices</h1>\s*\{/\*[^\n]*\*/\}\s*<div className="mb-3"><Fold label="Tables and licenses" value=\{`\$\{new Set\(NOW_TABLES\)\.size\} tables`\}><TableLicenses tables=\{NOW_TABLES\} /></Fold></div>')
         self.assertIn("const NOW_TABLES = MARKETS.flatMap((m) => [m.rt?.table, m.da.table]).filter((t): t is string => Boolean(t));", page)
         now, ercot = prices_lists()
         found = set(page_tables.read()["/prices"]["tables"])

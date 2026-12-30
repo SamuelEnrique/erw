@@ -24,7 +24,7 @@ export async function FacilitiesHeld() {
         <>Every row of <code className="font-mono">datacenter_facilities</code> is</>
       )}{" "}
       held from {LICENSE_FROM}: the facilities rest on news stories and the operators&apos; own pages, whose terms ask for permission, which is not yet
-      recorded. So the list, the rollups by grid and operator, the timeline and the charts are not drawn; ERCOT&apos;s own large-load report and the
+      recorded. So the list, the rollups by grid and operator, the timeline and the charts are not drawn; ERCOT&apos;s own large-load report is above and the
       sites the public queues name are below. Which rows rest on a source whose terms the ERW reads as public is counted in{" "}
       <Link href="/data/methods/datacenter_facilities" className="underline">the method note</Link>. The table on{" "}
       <Link href="/data#datacenter_facilities" className="underline">the data page</Link>.

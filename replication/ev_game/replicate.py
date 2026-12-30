@@ -192,7 +192,7 @@ def expected(key, c, prices):
     if key == "waiting":
         if c["gas"] is None or c["power"] is None:
             return ("contains", "holds no")
-        return "Type a public charger's price on the left to see the results."
+        return "Type a public charger's price to see the results."
     if key == "payback":
         return "never" if r["payback"] is None else "at once" if r["payback"] == 0 else r["payback"]
     if key == "payback_tip_extra":

@@ -39,7 +39,6 @@ file is carried into the next, as eia930_region_hourly.py does, so an hour split
 import argparse
 import csv
 import datetime as dt
-import glob
 import os
 import re
 import sys
@@ -50,6 +49,7 @@ import pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import iso_prices as ip  # noqa: E402
+from eia930_region_hourly import newest_csv, posted  # noqa: E402
 
 NAME = "eia930_region_fuel_hourly"
 CONNECTOR = "eia930_region_fuel_hourly"
@@ -101,10 +101,9 @@ def tag(name):
 
 
 def saved_copy(name):
-    found = sorted(glob.glob(os.path.join(RAW_READ, RAW_FROM, "*", f"*{name}")))
-    if not found:
+    path = newest_csv(os.path.join(RAW_READ, RAW_FROM), name)
+    if not path:
         return None
-    path = found[-1]
     man = pd.read_csv(os.path.join(os.path.dirname(path), "manifest.csv"), dtype=str)
     m = man[man["file"] == os.path.basename(path)].iloc[-1]
     return path, ip.utc_iso(pd.Timestamp(m["retrieved_at"])), m.get("last_modified"), m.get("url", BASE + name)
@@ -208,6 +207,7 @@ def main(argv=None):
     ip._require_lock(path, f"writing {NAME}")
     parts, src_lines, short_total, carry, after = [], [], 0, None, None
     whole = not a.files
+    names = posted(names, saved_copy, log)
     for i, name in enumerate(names):
         got = saved_copy(name)
         if not got:

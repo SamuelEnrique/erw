@@ -10,6 +10,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 SITE = os.path.join(ROOT, "site")
 DASH = chr(0x2014)
@@ -38,7 +40,7 @@ class ThePage(unittest.TestCase):
         self.p = src(*PAGE)
 
     def test_it_is_in_review_and_not_in_the_menu(self):
-        self.assertIn('"/explore/interconnection": "review",', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/explore/interconnection") + ",", src("site", "lib", "release.ts"))
         self.assertNotIn("/explore/", src("site", "lib", "pages.ts"))
 
     def test_it_stands_on_the_shared_frame_and_charts(self):

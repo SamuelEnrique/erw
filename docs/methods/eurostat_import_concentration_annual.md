@@ -1,4 +1,4 @@
-# The EU's energy import origin concentration by fuel, 2015 to 2024 (Eurostat's nrg_ind_ioc)
+# The EU's energy import origin concentration by fuel, from 2015 (Eurostat's nrg_ind_ioc)
 
 Energy Research Warehouse (ERW), method note written in session 2829 (chain 144) for a table first written on 26 October 2026 (session 2827).
 

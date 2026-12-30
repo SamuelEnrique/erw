@@ -59,7 +59,8 @@ const open = draw("view=allgrids");
 ok(open.includes('data-sr-state="files"'), "on files that are not examples the section draws them");
 ok(JSON.stringify(rowIds(open)) === JSON.stringify(index.places.map((p) => p.id)), "as it opens: a row a place, in the file's order");
 const firstOfEach = L.defaultCols(table.columns);
-ok(firstOfEach.length === 10 && JSON.stringify(colKeys(open)) === JSON.stringify(firstOfEach), `as it opens: the first column of each of the ten sections (${colKeys(open).join(", ")})`);
+// session 30049: a column the site holds for every place is named once under the table and not drawn
+ok(firstOfEach.length === 10 && JSON.stringify(colKeys(open)) === JSON.stringify(firstOfEach.filter((k) => k !== "datacenters.facilities_n")) && open.includes('data-sr-cols-held="datacenters.facilities_n"'), `as it opens: the first column of each of the ten sections, less the one held for every place (${colKeys(open).join(", ")})`);
 ok(open.includes('data-sr-shown="4|4"') && open.includes('data-sr-sorted="name|asc"') && words(open).includes("The order is the file's, not a ranking of places.") && !words(open).includes("The order is the column's"), "the line above the table says how many places, the order (the file's, as it opens), and that it is no ranking");
 ok(words(draw("view=allgrids&srsort=tightness.peak_mw")).includes("The order is the column's, not a ranking of places."), "sorted by a column, the line says the order is the column's");
 // every figure: its key leads to the same value in its file, and its words are the value whole or to two decimals
@@ -79,7 +80,8 @@ const soco = rowHtml(open, "ba-soco"), socoPrice = cellHtml(soco, "price.mean_da
 ok(words(socoPrice) === "not a market" && socoPrice.includes('data-sr-held="not a market"') && tips(socoPrice)[0].startsWith("not a market: Southern Company's area"), "an authority that is no market says so in a word, with the reason on hover");
 ok(words(cellHtml(tex, "congestion.share_pct")) === "not published", "a count the operator does not print says not published");
 // the site's own hold wins over the file: the fixture carries the held datacenter tables' counts as if shown
-const dcCells = index.places.map((p) => cellHtml(rowHtml(open, p.id), "datacenters.facilities_n"));
+const byDc = draw("view=allgrids&srsort=datacenters.facilities_n");   // drawn when the table is sorted by it
+const dcCells = index.places.map((p) => cellHtml(rowHtml(byDc, p.id), "datacenters.facilities_n"));
 ok(dcCells.every((c) => c.includes('data-license-held="datacenter_facilities"') && words(c) === "license needed") && !figs(open).some((f) => /\/v\/2[34]$/.test(f.key)), "a count of a table the site holds for a license reads license needed whatever the file carries (datacenter_facilities)");
 ok(tips(dcCells[0])[0].startsWith("license needed: the site holds datacenter_facilities for a license"), "its hover says the site holds the table");
 // a cell whose period and source are its own says so in a hover of its own

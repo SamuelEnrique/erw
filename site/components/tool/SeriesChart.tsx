@@ -69,6 +69,18 @@ export const nice = (span: number): number => {
 const plain = (v: number) => Math.round(v).toLocaleString("en-US");
 /** The width of a text in the axis face, estimated (the chart is laid out before it is drawn). */
 const textWidth = (s: string, size = 11) => s.length * size * 0.56;
+/** Session 30062: the heights of the names at the lines' ends, each at its own line's end and at least `gap` above the one
+ *  below it: where two lines end together ("Entered" and "Operating" at 4 and 0 of 361) the names stood one on the other. */
+export function spread(ys: (number | null)[], gap = 13): (number | null)[] {
+  const out = [...ys];
+  let below = Infinity;
+  for (const k of ys.map((_, i) => i).filter((i) => ys[i] !== null).sort((a, b) => ys[b]! - ys[a]! || a - b)) {
+    out[k] = Math.min(ys[k]!, below - gap);
+    below = out[k]!;
+  }
+  return out;
+}
+
 /** A label wrapped by words to a width: each line as wide as fits; a word wider than the width stands alone. */
 export function wrapLabel(label: string, width: number, size = 11): string[] {
   const lines: string[] = [];
@@ -160,6 +172,7 @@ export function SeriesChart({ id, title, unit, categories, series, kind, scale, 
     names.unshift(<text key={s.name} x={right} y={14} textAnchor="end" fontSize="12" fill={s.color}>{s.name}</text>);
     right -= textWidth(s.name, 12) + 16;
   }
+  const nameY = spread(series.map((s) => { const v = s.values.findLast((x) => x !== null); return v === undefined || v === null ? null : y(capped(v)) - 4; }));
   // the category under the pointer, from its share of the plot's width (the SVG is drawn at the width it has)
   const onMove = (e: MouseEvent<SVGSVGElement>) => {
     const r = e.currentTarget.getBoundingClientRect();
@@ -270,7 +283,7 @@ export function SeriesChart({ id, title, unit, categories, series, kind, scale, 
                 return (
                   <g key={s.name} data-line={k}>
                     <path d={d} fill="none" stroke={s.color} strokeWidth="1.5" />
-                    {last ? <text x={Math.min(last[0] + 4, W - R - 2)} y={last[1] - 4} textAnchor={last[0] > W - R - 80 ? "end" : "start"} fontSize="12" fill={s.color}>{s.name}</text> : null}
+                    {last ? <text x={Math.min(last[0] + 4, W - R - 2)} y={nameY[k] ?? last[1] - 4} textAnchor={last[0] > W - R - 80 ? "end" : "start"} fontSize="12" fill={s.color}>{s.name}</text> : null}
                     {pts.map((p, i) => (p ? <circle key={i} cx={p[0]} cy={p[1]} r="2" fill={s.color}><title>{`${categories[i].label}: ${s.name} ${fmt(s.values[i]!)} ${unit}`}</title></circle> : null))}
                   </g>
                 );

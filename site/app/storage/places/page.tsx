@@ -1,3 +1,4 @@
+import { SiteLink } from "@/components/SiteLink";
 import type { Metadata } from "next";
 import { Brand } from "@/components/Brand";
 import { AutoSubmitSelect } from "@/components/AutoSubmit";
@@ -8,12 +9,13 @@ import { TableDownloads } from "@/components/tool/TableDownloads";
 import { STATES } from "@/lib/regions";
 import raw from "@/data/storage/places.json";
 import { PlacesDecisions } from "./Decisions";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 8014 (chain 581, part F1): batteries by balancing authority and by state, any one or two side by side,
 // beside the seven grids' figures /storage has. Reads data/storage/places.json (warehouse/derived/storage_places.py,
 // method docs/methods/storage_places.md): every battery unit of EIA-860M (prime mover BA, the units /storage counts),
 // placed by its own authority and state. Nothing is estimated: MWh only where EIA gives it. In review, in no menu.
-export const metadata: Metadata = { title: "Batteries in every authority and state", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/storage/places", { title: "Batteries in every authority and state", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 type Year = { mw: number | null; mwh?: number | null; units: number; under_construction_mw?: number | null };
@@ -32,7 +34,7 @@ const ids = ["us", ...Object.keys(F.authorities).map((c) => `ba:${c}`), ...Objec
 const placeOf = (id: string): Place => (id === "us" ? F.us : id.startsWith("ba:") ? F.authorities[id.slice(3)] : F.states[id.slice(3)]);
 const nameOf = (id: string): string => {
   if (id === "us") return "United States";
-  if (id.startsWith("ba:")) { const p = F.authorities[id.slice(3)]; return p.code === "not named" ? "No authority named in EIA-860M" : `${p.name ?? p.code} (${p.code})${p.grid ? `, ${p.grid}` : ""}`; }
+  if (id.startsWith("ba:")) { const p = F.authorities[id.slice(3)]; return p.code === "not named" ? "No authority named in EIA-860M" : `${p.name && p.name !== p.code ? `${p.name} (${p.code})` : p.code}${p.grid ? `, ${p.grid}` : ""}`; }
   return STATES[id.slice(3)] ?? id.slice(3);
 };
 
@@ -113,7 +115,7 @@ export default async function StoragePlaces({ searchParams }: { searchParams: Pr
 
       <PlacesDecisions />
       <TableDownloads tables={F.tables} />
-      <SourceLine tables={F.tables} note={<>Method: <a href="/data/methods/storage_places">the page&apos;s method note</a>. EIA-860M&apos;s figures summed by place; nothing estimated.</>} />
+      <SourceLine tables={F.tables} note={<>Method: <SiteLink href="/data/methods/storage_places">the page&apos;s method note</SiteLink>. EIA-860M&apos;s figures summed by place; nothing estimated.</>} />
       </div>
     </ToolPage>
     </Brand>

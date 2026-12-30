@@ -1,4 +1,4 @@
-# The French island grids' electricity by source a year, 2018 to 2024 (EDF SEI's open data)
+# The French island grids' electricity by source a year, from 2018 (EDF SEI's open data)
 
 Energy Research Warehouse (ERW), method note written in session 2656 (chain 132) with the table, first written on 25 October 2026.
 

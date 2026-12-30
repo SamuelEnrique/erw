@@ -72,7 +72,8 @@ What a record counts, so that a faulty hour is not a record:
   CAISO's own hours (from the join) are not put to this test: each holds all thirteen of CAISO's sources, and EIA's
   demand is not CAISO's sum.
 - an hour is not ranked for carbon intensity when its intensity is less than half of what its own natural gas
-  generation alone implies at EIA's factor for gas (caiso_join.F_GAS): its CO2 and its generation do not agree.
+  generation alone implies at EIA's factor for gas (caiso_join.F_GAS): its CO2 and its generation do not agree. California's
+  hours of 12 December 2023 to the join are not put to it: their rate is made from CAISO's own gas, not EIA's (session 30078).
 The log counts the hours each rule leaves out. Nothing is corrected or filled.
 """
 
@@ -347,6 +348,9 @@ def record_rows(grid, x, ci, retrieved, log=None):
     ci = ci.reindex(h.index)
     implied = 1000 * cj.F_GAS * v["natural_gas"].clip(lower=0) / h["net_generation"]
     low = ci.notna() & (ci < 0.5 * implied)
+    if grid == "caiso":
+        # session 30078: from 12 December 2023 to the join the rate rests on CAISO's own gas, and EIA's gas here is not the gas it was made of
+        low &= ~((h.index >= pd.Timestamp(cj.REBUILT_FROM)) & (h.index < pd.Timestamp(cj.JOIN)))
     h["intensity"] = ci.where(~low & ~odd)
     if grid == "caiso":
         # session 133: the generation of the hydro gap's months is CAISO's own now, but EIA's carbon intensity of those

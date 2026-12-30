@@ -1,4 +1,4 @@
-# Canada's installed electricity generating capacity by type of generation and class of producer, by province, a year, 2006 to 2025 without 2012 (Statistics Canada, table 25-10-0022-01, the Annual Electric Power Generating Stations Survey)
+# Canada's installed electricity generating capacity by type of generation and class of producer, by province, a year, from 2006 without 2012 (Statistics Canada, table 25-10-0022-01, the Annual Electric Power Generating Stations Survey)
 
 Energy Research Warehouse (ERW), method note written in session 2415 (chain 114) for a table first written on 24 October 2026 (session 2418 of chain 114, its report `archive/sessions/SESSION_2418_REPORT.md`).
 

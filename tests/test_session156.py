@@ -38,6 +38,8 @@ import unittest
 from urllib.parse import parse_qs, urlparse
 from zoneinfo import ZoneInfo
 
+from open_pages import OPEN, release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DASH = chr(0x2014)
 CENTRAL = ZoneInfo("America/Chicago")
@@ -280,11 +282,11 @@ class TheSwitchesAndTheLayers(unittest.TestCase):
         limits = json.loads(src("site", "lib", "chat", "limits.json"))
         self.assertEqual((limits["daily_usd"], limits["monthly_usd"], limits["per_visitor_per_day"]), (3, 30, 15))
         release = src("site", "lib", "release.ts")
-        self.assertIn('"/ask/ercot": "review"', release)
+        self.assertIn(release_line("/ask/ercot"), release)
         # session 166 (the owner's instruction of 8 October 2026): the three pages that were open are in review; no page is live
         for path in ("/cost-of-power/battery", "/network", "/storage"):
-            self.assertIn(f'"{path}": "review"', release)
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
+            self.assertIn(release_line(path), release)
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), OPEN)  # the owner's four of 30 November 2026 (session 11808), none this page
         # the three forms were made with the database's existing interface: the tool sends reads of its tables and nothing else
         tools = src("site", "lib", "chat", "tools.ts")
         self.assertNotIn("rpc(", tools)

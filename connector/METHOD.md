@@ -1,6 +1,6 @@
 # The ERW connector: method
 
-A first working version (chain 980, 22 December 2026). It lets an AI client on your own computer ask the ERW's public live set for a figure, and get the figure with its table, publisher, license and vintage. It is a local server that speaks the Model Context Protocol (MCP) over standard input and output. It uses only Python's standard library, so there is nothing to install.
+A working version (chain 980, 22 December 2026; chain 997, 24 December 2026). It lets an AI client on your own computer ask the ERW for a figure, and get the figure with its table, publisher, license and vintage. It is a local server that speaks the Model Context Protocol (MCP) over standard input and output. It uses only Python's standard library, so there is nothing to install.
 
 ## Start it
 
@@ -18,16 +18,27 @@ For a client with a settings file:
 
 It reads the live set's address and the public (anon) key from `ERW_LIVE_URL` and `ERW_LIVE_KEY`, or from the repository's `.env`. It needs the repository beside it: the publishers, the licenses and the list of held tables come from there.
 
-## The four tools
+## Where it reads
+
+1. **The live set,** which holds some of the public tables and only the latest part of the long ones.
+2. **The warehouse's own table files,** for everything else that is public (since 24 December 2026). It looks in the folder `ERW_TABLES` names, then in `warehouse/output` of the repository, then in that of the main checkout beside it. Every answer says which of the two it came from (`read_from`).
+
+Without the files it still answers from the live set, and says plainly when a public table is not on the computer.
+
+## The six tools
 
 | Tool | What it answers |
 |---|---|
 | `find_tables` | Which tables match some words, with publisher, period, and whether the table is held |
 | `describe_table` | The series, units and steps a table holds, or its columns |
 | `get_figure` | One value, or a sum, mean, minimum, maximum or count, over whole days in a time zone you name |
+| `list_values` | The values a column holds, each as the publisher writes it, with its rows |
+| `read_table` | Without a table: every table anyone may read, each with its publisher and license. With one: its rows, or one figure of them across all entities, for example every reactor on one day |
 | `count_rows` | How many projects or generators meet your conditions, and the total of one column |
 
 A figure that needs two tables takes two calls. The client does the arithmetic.
+
+**Publishers spell one thing several ways.** SPP's queue writes "Wind", "Wind - Wind", "WIND" and "wind - wind". `list_values` shows them all, so that `count_rows` can be given every one. It was added on 24 December 2026 after an AI model counted only the first. A wrong entity name (`TX`) is now answered with the right ones (`eia:retail_sales:TX:ALL` and the others).
 
 ## What comes with every figure
 
@@ -45,12 +56,14 @@ A figure that needs two tables takes two calls. The client does the arithmetic.
 
 ## Checked
 
-- `tests/test_c980_connector.py`: 16 tests, no network.
+- `tests/test_c980_connector.py`: 18 tests, no network. `tests/test_session41301_connector_files.py`: 13 tests of the table files, no network.
+- **Every table asked once** (24 December 2026, `connector/every_table.py`): all 733 tables of the record, by the tools' own door and reader, the first 200 rows of each. The result is in `connector/every_table.json`.
 - `connector/ten_questions.py` starts the server as a client does and answers ten questions of the [context benchmark](../docs/benchmark/README.md). All ten agree with their keys (`docs/benchmark/connector_ten.json`). The script chose the calls; no AI model did.
 
 ## Limits
 
-- **It has not been tried with an AI model.** That is for the paid runs of January.
-- **It reads the live set only,** which keeps about the last 35 days of hourly tables and 100 days of most daily ones. The full history is on Redivis.
+- **It has been tried with one AI model only,** Claude Opus 5.6, on 24 December 2026, and called through a command line rather than a chat client ([the benchmark's run](../docs/benchmark/run/RULE.md)).
+- **The full history needs the table files on the computer.** The live set alone keeps about the last 35 days of hourly tables and 100 days of most daily ones. The connector does not read Redivis.
+- **A large file takes time:** about 25 seconds for a gigabyte.
 - **It is not hosted.** Each user runs it on their own computer.
 - **It does not know the known faults** in a publisher's data. Table `known_data_faults` lists them.

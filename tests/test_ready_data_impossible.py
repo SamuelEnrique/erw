@@ -16,6 +16,8 @@ import re
 import sys
 import unittest
 
+from open_pages import OPEN  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
@@ -41,7 +43,7 @@ class TheRuleIsAppliedToAllNine(unittest.TestCase):
         # session 12204 (chain 800): since session 11808 (the owner's instruction of 30 November 2026) the four demo
         # pages are live and every other page is in review; the rule's pages are none of the four
         live = set(re.findall(r'"([^"]+)":\s*"live"', rel))
-        self.assertEqual(live, {"/demos", "/demos/battery", "/demos/network", "/demos/datacenter"})
+        self.assertEqual(live, set(OPEN))
 
     def test_the_page_and_the_note_say_it(self):
         self.assertIn("none is held for approval any longer", src("site", "app", "data", "faults", "page.tsx"))

@@ -60,7 +60,7 @@ columns:
   values:
     distinct: more than 5000
     lowest: 0.0
-    highest: 225848.743
+    highest: 192243.262
   missing_cells: 0
 - name: unit
   shared: true
@@ -133,7 +133,7 @@ columns:
   missing_cells: 38800
 variables:
 - name: curtailed_solar_economic_mwh
-  label: Solar energy SPP reports 'curtailed for energy' (economic dispatch) in the day, MWh
+  label: Solar energy SPP reports 'curtailed for energy' (economic dispatch) in the day, a part of redispatch, MWh
   unit: MWh
   rows: 4850
   first: '2014-03-01T00:00:00Z'
@@ -145,7 +145,7 @@ variables:
   first: '2014-03-01T00:00:00Z'
   last: '2026-11-15T00:00:00Z'
 - name: curtailed_solar_mwh
-  label: Solar energy curtailed in the day, the sum of redispatch, manual and economic, MWh
+  label: Solar energy curtailed in the day, redispatch plus manual, MWh
   unit: MWh
   rows: 4850
   first: '2014-03-01T00:00:00Z'
@@ -157,7 +157,7 @@ variables:
   first: '2014-03-01T00:00:00Z'
   last: '2026-11-15T00:00:00Z'
 - name: curtailed_wind_economic_mwh
-  label: Wind energy SPP reports 'curtailed for energy' (economic dispatch) in the day, MWh
+  label: Wind energy SPP reports 'curtailed for energy' (economic dispatch) in the day, a part of redispatch, MWh
   unit: MWh
   rows: 4850
   first: '2014-03-01T00:00:00Z'
@@ -169,7 +169,7 @@ variables:
   first: '2014-03-01T00:00:00Z'
   last: '2026-11-15T00:00:00Z'
 - name: curtailed_wind_mwh
-  label: Wind energy curtailed in the day, the sum of redispatch, manual and economic, MWh
+  label: Wind energy curtailed in the day, redispatch plus manual, MWh
   unit: MWh
   rows: 4850
   first: '2014-03-01T00:00:00Z'

@@ -41,8 +41,8 @@ Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `intensity_demand` | kg of CO2 per MWh of demand: EIA's CO2 emissions consumed (generated plus imported less exported) over EIA's demand, the day's CO2 over the day's MWh | kgCO2/MWh | 23668 | 2018-07-02T00:00:00Z | 2026-11-12T00:00:00Z |
-| `intensity_generation` | kg of CO2 per MWh generated: EIA's CO2 emissions generated over EIA's net generation, the day's CO2 over the day's MWh (California from 2025-12-16T08:00Z over CAISO's own net generation) | kgCO2/MWh | 23657 | 2018-07-02T00:00:00Z | 2026-11-12T00:00:00Z |
+| `intensity_demand` | kg of CO2 per MWh of demand: EIA's CO2 emissions consumed (generated plus imported less exported) over EIA's demand, the day's CO2 over the day's MWh; California from 2023-12-12T08:00Z to 2025-12-16T08:00Z is the ERW's own computation from CAISO's own gas, not a figure EIA printed | kgCO2/MWh | 23668 | 2018-07-02T00:00:00Z | 2026-11-12T00:00:00Z |
+| `intensity_generation` | kg of CO2 per MWh generated: EIA's CO2 emissions generated over EIA's net generation, the day's CO2 over the day's MWh (California from 2023-12-12T08:00Z over CAISO's own net generation); California from 2023-12-12T08:00Z to 2025-12-16T08:00Z is the ERW's own computation from CAISO's own gas, not a figure EIA printed | kgCO2/MWh | 23657 | 2018-07-02T00:00:00Z | 2026-11-12T00:00:00Z |
 
 ### `carbon_intensity_hourly`
 
@@ -77,8 +77,8 @@ Variables (2):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `intensity_demand` | kg of CO2 per MWh of demand: EIA's CO2 emissions consumed (generated plus imported less exported) over EIA's demand | kgCO2/MWh | 568211 | 2018-07-02T00:00:00Z | 2026-11-12T23:00:00Z |
-| `intensity_generation` | kg of CO2 per MWh generated: EIA's CO2 emissions generated over EIA's net generation (California from 2025-12-16T08:00Z over CAISO's own net generation) | kgCO2/MWh | 568037 | 2018-07-02T00:00:00Z | 2026-11-12T23:00:00Z |
+| `intensity_demand` | kg of CO2 per MWh of demand: EIA's CO2 emissions consumed (generated plus imported less exported) over EIA's demand; California from 2023-12-12T08:00Z to 2025-12-16T08:00Z is the ERW's own computation from CAISO's own gas, not a figure EIA printed | kgCO2/MWh | 568211 | 2018-07-02T00:00:00Z | 2026-11-12T23:00:00Z |
+| `intensity_generation` | kg of CO2 per MWh generated: EIA's CO2 emissions generated over EIA's net generation (California from 2023-12-12T08:00Z over CAISO's own net generation); California from 2023-12-12T08:00Z to 2025-12-16T08:00Z is the ERW's own computation from CAISO's own gas, not a figure EIA printed | kgCO2/MWh | 568037 | 2018-07-02T00:00:00Z | 2026-11-12T23:00:00Z |
 
 ### `carbon_intensity_monthly`
 
@@ -113,10 +113,10 @@ Variables (6):
 
 | Variable | Label | Unit | Rows | First | Last |
 |---|---|---|---|---|---|
-| `intensity_demand` | kg of CO2 per MWh of demand over a UTC month whose every day is complete: the month's CO2 consumed over its demand | kgCO2/MWh | 644 | 2018-08-01T00:00:00Z | 2026-10-01T00:00:00Z |
+| `intensity_demand` | kg of CO2 per MWh of demand over a UTC month whose every day is complete: the month's CO2 consumed over its demand; California from 2023-12-12T08:00Z to 2025-12-16T08:00Z is the ERW's own computation from CAISO's own gas, not a figure EIA printed | kgCO2/MWh | 644 | 2018-08-01T00:00:00Z | 2026-10-01T00:00:00Z |
 | `intensity_demand_hours_held` | Hours of the month with intensity_demand written (of 24 times its days, UTC) | count | 803 | 2018-07-01T00:00:00Z | 2026-11-01T00:00:00Z |
 | `intensity_demand_over_held_hours` | The month's CO2 consumed over its demand in the hours held, written where at least 90 percent of the month's hours are held | kgCO2/MWh | 755 | 2018-07-01T00:00:00Z | 2026-10-01T00:00:00Z |
-| `intensity_generation` | kg of CO2 per MWh generated over a UTC month whose every day is complete: the month's CO2 generated over its net generation | kgCO2/MWh | 641 | 2018-08-01T00:00:00Z | 2026-10-01T00:00:00Z |
+| `intensity_generation` | kg of CO2 per MWh generated over a UTC month whose every day is complete: the month's CO2 generated over its net generation; California from 2023-12-12T08:00Z to 2025-12-16T08:00Z is the ERW's own computation from CAISO's own gas, not a figure EIA printed | kgCO2/MWh | 641 | 2018-08-01T00:00:00Z | 2026-10-01T00:00:00Z |
 | `intensity_generation_hours_held` | Hours of the month with intensity_generation written (of 24 times its days, UTC) | count | 792 | 2018-07-01T00:00:00Z | 2026-11-01T00:00:00Z |
 | `intensity_generation_over_held_hours` | The month's CO2 generated over its net generation in the hours held, written where at least 90 percent of the month's hours are held | kgCO2/MWh | 745 | 2018-07-01T00:00:00Z | 2026-10-01T00:00:00Z |
 

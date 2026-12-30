@@ -5,6 +5,7 @@ import { SiteLink } from "@/components/SiteLink";
 import { AskForm } from "@/app/ask/AskForm";
 import boardQuestions from "@/data/board_questions.json";
 import { TableDownloads } from "@/components/tool/TableDownloads";
+import { Fold } from "@/components/look";  // session 30037 (row C990-8): the license lines in one fold, as on /grid
 import { TableLicenses } from "@/components/tool/TableLicenses";
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { BOARD_DECISIONS } from "@/lib/decisions";
@@ -13,6 +14,7 @@ import { holdRows, type BoardFile } from "@/lib/board";
 import { withEquities } from "@/lib/equities";
 import { equitiesBoard } from "@/lib/equitiesfiles";
 import { gridName, licenseHeldGrids } from "@/lib/license";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 132: the price board and its markets workbench, one page at one address. It holds what the first board,
 // version 3, the version 4 work and /markets showed (those addresses now redirect here: next.config.ts; their pages
@@ -22,7 +24,7 @@ import { gridName, licenseHeldGrids } from "@/lib/license";
 // when a row is opened (public/board/). Method, sources and gaps: docs/methods/price_board.md.
 // Session 240: on the brand (components/Brand.tsx, app/tokens.css). A top block of the twelve numbers a trader checks first
 // (lib/board.ts, TOP_TWELVE: the one list), then the wall as it was, folded by group, with the workbench beside it.
-export const metadata: Metadata = { title: "Price board", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/board", { title: "Price board", robots: { index: false, follow: false } });
 
 // session 1116: the rows of the grids held for a license on the day are made "license needed" here, on the server, so no
 // held figure is in what the browser receives (lib/board.ts, holdRows)
@@ -53,5 +55,5 @@ export default function Board() {
   const file = holdRows(raw, licenseHeldGrids().map(gridName));
   // session 502: the same list, with each table's license, under the title
   // session 1137: the rows drawn here, as one CSV (app/board/rows/route.ts), beside each table's own download
-  return <Brand><BoardView file={file} under={<TableLicenses tables={TABLES} />} footer={<><p className="mb-2 text-sm" data-board-rows="1"><SiteLink href="/board/rows">The rows drawn here, as one CSV</SiteLink> (every figure of this page, each with its source; a held row with none), with a reader in <SiteLink href="/board/rows/python">Python</SiteLink> and in <SiteLink href="/board/rows/stata">Stata</SiteLink></p><section className="mb-6" aria-label="Ask the board" data-board-ask="1"><h2 className="mb-1 text-lg">Ask the board</h2><p className="mb-2 max-w-3xl text-sm">Questions of the board's own derived tables, answered by the general chat: every number from a query, each hub's value with its own date.</p><AskForm examples={BOARD_QUESTIONS} placeholder="For example: which hub is highest today?" /></section><DecisionsBlock id="7018" title="Decisions on this page (each with its default and its source on hover)" items={BOARD_DECISIONS} /><TableDownloads tables={TABLES} /></>} /></Brand>;
+  return <Brand><BoardView file={file} under={<Fold label="Tables and licenses" value={`${new Set(TABLES).size} tables`}><TableLicenses tables={TABLES} /></Fold>} footer={<><p className="mb-2 text-sm" data-board-rows="1"><SiteLink href="/board/rows">The rows drawn here, as one CSV</SiteLink> (every figure of this page, each with its source; a held row with none), with a reader in <SiteLink href="/board/rows/python">Python</SiteLink> and in <SiteLink href="/board/rows/stata">Stata</SiteLink></p><section className="mb-6" aria-label="Ask the board" data-board-ask="1"><h2 className="mb-1 text-lg">Ask the board</h2><p className="mb-2 max-w-3xl text-sm">Questions of the board's own derived tables, answered by the general chat: every number from a query, each hub's value with its own date.</p><AskForm examples={BOARD_QUESTIONS} placeholder="For example: which hub is highest today?" /></section><DecisionsBlock id="7018" title="Decisions on this page (each with its default and its source on hover)" items={BOARD_DECISIONS} /><TableDownloads tables={TABLES} /></>} /></Brand>;
 }

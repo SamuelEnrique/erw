@@ -12,7 +12,7 @@ U.S. Energy Information Administration (EIA), U.S. Liquefaction Capacity, a quar
 
 The 2026 third quarter's file, last modified 1 October 2026 20:44:22 UTC, retrieved 23 October 2026 18:59:44 UTC and written by run `20261023T190257Z` from the saved file (`--offline`).
 
-Each quarter's file has a new name: the connector reads the one named in `FILE` or given with `--file`, from the saved file once a run has saved it. The table is written whole each time, so a project dropped from a later quarter's file leaves the table.
+Each quarter's file has a new name. Since session 30103 the connector asks EIA's natural gas data page at each run and reads the newest quarter's workbook it links, whichever way its name is written (`_2026_Q3`, `_2024_3Q`); a workbook there whose name tells no year and quarter stops the run, so that a new quarter is not passed over (until then the quarter was named in the code). `--file` reads a quarter named by hand. The table is written whole each time, so a project dropped from a later quarter's file leaves the table.
 
 ## Shape and variables
 
@@ -46,8 +46,9 @@ Entities, 48 rows, `entity_type` project, each `entity_id` once:
 - Status: a project of the Approved sheet is planned; otherwise "Commercial operation" is operating, "Under construction" (in any case) under_construction, and "Commissioning" has no standard status (`status` empty). Any other status stops the run.
 - `status_date` is filled only where the in-service cell is a date; a commercial operation date that is neither empty nor a date stops the run.
 - A location must be one of the states in the connector's map (AK, AL, FL, GA, LA, MD, MS, OR, TX, WA) or begin "offshore" in any case (geo US), or the run stops.
-- Names, train labels and statuses are kept as EIA prints them, footnote letters included ("Train 1B", "Gulf LNGE"). An `entity_id` given twice stops the run. Nothing is filled.
-- Ceiling: one request, the quarter's file. EIA's robots file does not disallow `/naturalgas/importsexports/`.
+- An empty column in a sheet is passed over (the third-quarter 2026 file has one, the three before it none); a column with values under no heading stops the run.
+- Names, train labels and statuses are kept as EIA prints them, footnote letters included ("Train 1B", "Gulf LNGE"), so an `entity_id` changes when EIA puts a letter to a name or takes it away (Rio Grande's five trains, from the fourth quarter of 2025 to the first of 2026). An `entity_id` given twice stops the run. Nothing is filled.
+- Ceiling: two requests, the page and the quarter's file. EIA's robots file disallows neither.
 
 ## License
 
@@ -60,6 +61,7 @@ Public: a work of the U.S. government. The table's header: "License: public (EIA
 - For the eight approved projects with figures, the number of trains times the baseload per train equals the proposed design capacity within 0.01 bcf/d (Alaska LNG: 3 times 0.85 = 2.55).
 - Mtpa over bcf/d lies between 6.6 and 9.2 (median 7.6 for baseload, 7.6 for peak) in all 47 rows with both: the two units are read in their own columns throughout.
 - The commercial operation date is on or after the in-service date in all 20 operating rows.
+- Session 30103 (25 December 2026): the third quarter's file is still EIA's newest and gives the held table again, row for row. The same reader read the files of the fourth quarter of 2025 and the first and second of 2026 (46, 47 and 48 rows); nothing but the empty column differed in their form.
 
 ## What it does not hold
 

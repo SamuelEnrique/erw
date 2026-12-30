@@ -10,6 +10,8 @@ import os
 import re
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -38,7 +40,7 @@ class OneAddress(unittest.TestCase):
 
     def test_the_old_address_redirects_and_keeps_its_status_line(self):
         self.assertIn('{ source: "/network/v3", destination: "/grid?view=network", permanent: true }', src("site", "next.config.ts"))   # session 237, the finishing pass: in one step to the Network view of /grid (it went to /network, which redirects there)
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/network/v3":\s*"review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/network/v3", r"\s*"))
         self.assertNotIn('"/network/v3"', src("site", "lib", "audience.ts"))
         self.assertNotIn('page="/network/v3"', src("warehouse", "scheduled.py"))
 

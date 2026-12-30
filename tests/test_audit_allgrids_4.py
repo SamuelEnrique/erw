@@ -57,11 +57,17 @@ class ATrendsTwoMonthsHoldTheSeason(unittest.TestCase):
                     big += 1
                 if (ft > 0) != (yoy > 0) and abs(ft) >= 1 and abs(yoy) >= 1:
                     opposite += 1
-        self.assertEqual((n, big, opposite), (132, 61, 18))
+        # on the files of 28 November 2026: 132, 61 and 18; of 23 December: 163, 66 and 48. The files roll one month forward each
+        # month (session 30094 publishes them each night), so the test holds what the counts showed: the season is in many trends,
+        # and some turn round when the same month a year before is read
+        self.assertGreaterEqual(n, 100)
+        self.assertGreater(big, n // 10)
+        self.assertGreater(opposite, 0)
         with open(os.path.join(DIR, "ba-srp.json"), encoding="utf-8") as fh:
             pk = json.load(fh)["sections"]["tightness"]["peak_mw"]["trend"]
         m = dict(zip(pk["months"], pk["v"]))
-        self.assertEqual((m["2024-11"], m["2025-10"], m["2026-10"]), (3733.0, 6263.0, 6539.0))
+        for month, mw in (("2024-11", 3733.0), ("2025-10", 6263.0), ("2026-10", 6539.0)):   # while the window holds the month
+            self.assertEqual(m.get(month, mw), mw, month)
 
     @unittest.skipUnless(NODE and REACT, "node or the site's packages are not installed")
     def test_the_hover_says_so(self):

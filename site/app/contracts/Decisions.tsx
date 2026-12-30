@@ -6,6 +6,7 @@
 // it, and it is drawn whether or not the server holds the internal token, since it describes the method and no row.
 // docs/methods/contracts.md, section 9, carries the same list; site/scripts/test-contracts-render.mjs holds the two
 // to one list.
+import { InternalOnly, Said } from "@/components/Internal";
 import { Tip } from "@/components/tool/ToolPage";
 
 export type ContractDecision = { key: string; text: string; session: string; ruling?: string; def: string; source: string };
@@ -100,10 +101,10 @@ export function ContractsDecisions() {
       <ul className="mt-2 max-w-3xl list-disc space-y-1 pl-5 text-sm" data-decision-count={CONTRACTS_DECISIONS.length}>
         {CONTRACTS_DECISIONS.map((d) => (
           <li key={d.key} data-decision={d.key}>
-            {d.text} <span className="text-xs text-muted">({d.session}{d.ruling ? `; ${d.ruling}` : ""})</span>
+            <Said text={d.text} /> <InternalOnly><span className="text-xs text-muted">({d.session}{d.ruling ? `; ${d.ruling}` : ""})</span></InternalOnly>
             <Tip id={`decision-7501-${d.key}`} label="this choice's default and source">
-              <span className="block" data-decision-default={d.key}><strong>Default:</strong> {d.def}</span>
-              <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
+              <span className="block" data-decision-default={d.key}><strong>Default:</strong> <Said text={d.def} /></span>
+              <span className="block" data-decision-source={d.key}><strong>Source:</strong> <Said text={d.source} source /></span>
             </Tip>
           </li>
         ))}

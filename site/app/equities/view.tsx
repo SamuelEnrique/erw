@@ -552,7 +552,7 @@ export function EquitiesView({ query }: { query: Raw }) {
               <li><SiteLink href="/board#equities" className="inline-block py-0.5">The price board&apos;s energy equities group</SiteLink></li>
             </ul>
           </ToolSection>
-          {tables.length ? <SourceLine tables={tables} note={list.method ? <>Method: <a href={`/data/methods/${list.method.replace(/^docs\/methods\//, "").replace(/\.md$/, "")}`}>the method note</a>.</> : undefined} /> : null}
+          {tables.length ? <SourceLine tables={tables} note={list.method ? <>Method: <SiteLink href={`/data/methods/${list.method.replace(/^docs\/methods\//, "").replace(/\.md$/, "")}`}>the method note</SiteLink>.</> : undefined} /> : null}
         </div>
       </div>
     </div>

@@ -1,0 +1,1033 @@
+{
+ "note": "the middle page of each run; a page is ten questions",
+ "runs": {
+  "a1x": {
+   "pages": 15,
+   "minutes": 0.3,
+   "steps": 2,
+   "written": 1699,
+   "context": 70237
+  },
+  "a1y": {
+   "pages": 15,
+   "minutes": 0.3,
+   "steps": 2,
+   "written": 1694,
+   "context": 70210
+  },
+  "a2x": {
+   "pages": 15,
+   "minutes": 2.7,
+   "steps": 66,
+   "written": 13826,
+   "context": 128169
+  },
+  "a3x": {
+   "pages": 15,
+   "minutes": 8.5,
+   "steps": 45,
+   "written": 9411,
+   "context": 126833
+  },
+  "a3y": {
+   "pages": 15,
+   "minutes": 8.0,
+   "steps": 49,
+   "written": 10099,
+   "context": 125778
+  },
+  "a4x": {
+   "pages": 15,
+   "minutes": 4.4,
+   "steps": 14,
+   "written": 10946,
+   "context": 109075
+  },
+  "b1x": {
+   "pages": 3,
+   "minutes": 0.3,
+   "steps": 2,
+   "written": 1995,
+   "context": 70934
+  },
+  "b1y": {
+   "pages": 3,
+   "minutes": 0.3,
+   "steps": 2,
+   "written": 2039,
+   "context": 70747
+  },
+  "b2x": {
+   "pages": 3,
+   "minutes": 3.2,
+   "steps": 82,
+   "written": 16134,
+   "context": 146689
+  },
+  "b3x": {
+   "pages": 3,
+   "minutes": 4.2,
+   "steps": 71,
+   "written": 15231,
+   "context": 156179
+  },
+  "b3y": {
+   "pages": 3,
+   "minutes": 4.4,
+   "steps": 78,
+   "written": 16473,
+   "context": 145047
+  },
+  "c1x": {
+   "pages": 4,
+   "minutes": 0.2,
+   "steps": 2,
+   "written": 1593,
+   "context": 70456
+  },
+  "c3x": {
+   "pages": 4,
+   "minutes": 4.7,
+   "steps": 100,
+   "written": 22512,
+   "context": 241780
+  },
+  "c3y": {
+   "pages": 4,
+   "minutes": 4.6,
+   "steps": 120,
+   "written": 25704,
+   "context": 231807
+  },
+  "c4x": {
+   "pages": 4,
+   "minutes": 5.7,
+   "steps": 46,
+   "written": 15976,
+   "context": 140830
+  },
+  "c4y": {
+   "pages": 4,
+   "minutes": 5.2,
+   "steps": 12,
+   "written": 10695,
+   "context": 116418
+  },
+  "d3x": {
+   "pages": 4,
+   "minutes": 4.1,
+   "steps": 62,
+   "written": 16302,
+   "context": 214200
+  },
+  "d3y": {
+   "pages": 4,
+   "minutes": 3.6,
+   "steps": 62,
+   "written": 15466,
+   "context": 188689
+  },
+  "d4x": {
+   "pages": 4,
+   "minutes": 6.7,
+   "steps": 33,
+   "written": 16291,
+   "context": 172565
+  },
+  "d4y": {
+   "pages": 4,
+   "minutes": 4.6,
+   "steps": 22,
+   "written": 14514,
+   "context": 127858
+  }
+ },
+ "pages": {
+  "a2x": {
+   "b01": {
+    "minutes": 3.4,
+    "steps": 85,
+    "written": 18504,
+    "context": 138415
+   },
+   "b08": {
+    "minutes": 5.1,
+    "steps": 121,
+    "written": 25045,
+    "context": 169336
+   },
+   "b06": {
+    "minutes": 3.3,
+    "steps": 98,
+    "written": 17611,
+    "context": 147267
+   },
+   "b05": {
+    "minutes": 2.6,
+    "steps": 76,
+    "written": 14709,
+    "context": 120921
+   },
+   "b09": {
+    "minutes": 2.0,
+    "steps": 50,
+    "written": 9779,
+    "context": 110188
+   },
+   "b07": {
+    "minutes": 2.4,
+    "steps": 62,
+    "written": 12511,
+    "context": 132302
+   },
+   "b12": {
+    "minutes": 2.7,
+    "steps": 66,
+    "written": 13826,
+    "context": 122659
+   },
+   "b04": {
+    "minutes": 1.9,
+    "steps": 47,
+    "written": 10547,
+    "context": 112047
+   },
+   "b13": {
+    "minutes": 4.6,
+    "steps": 95,
+    "written": 17688,
+    "context": 153200
+   },
+   "b03": {
+    "minutes": 3.1,
+    "steps": 63,
+    "written": 11978,
+    "context": 125829
+   },
+   "b10": {
+    "minutes": 1.7,
+    "steps": 41,
+    "written": 8247,
+    "context": 108157
+   },
+   "b15": {
+    "minutes": 2.7,
+    "steps": 66,
+    "written": 12477,
+    "context": 128169
+   },
+   "b11": {
+    "minutes": 3.9,
+    "steps": 105,
+    "written": 20336,
+    "context": 145343
+   },
+   "b02": {
+    "minutes": 3.3,
+    "steps": 72,
+    "written": 19554,
+    "context": 135417
+   },
+   "b14": {
+    "minutes": 2.2,
+    "steps": 60,
+    "written": 12031,
+    "context": 123365
+   }
+  },
+  "c4x": {
+   "b01": {
+    "minutes": 20.8,
+    "steps": 52,
+    "written": 26975,
+    "context": 202157
+   },
+   "b04": {
+    "minutes": 5.7,
+    "steps": 30,
+    "written": 10857,
+    "context": 112882
+   },
+   "b03": {
+    "minutes": 4.5,
+    "steps": 46,
+    "written": 15976,
+    "context": 140830
+   },
+   "b02": {
+    "minutes": 4.9,
+    "steps": 26,
+    "written": 13072,
+    "context": 120978
+   }
+  },
+  "a1y": {
+   "b12": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1837,
+    "context": 70397
+   },
+   "b05": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 2077,
+    "context": 70519
+   },
+   "b07": {
+    "minutes": 0.2,
+    "steps": 2,
+    "written": 1521,
+    "context": 70154
+   },
+   "b04": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1694,
+    "context": 70210
+   },
+   "b15": {
+    "minutes": 0.2,
+    "steps": 2,
+    "written": 1514,
+    "context": 69716
+   },
+   "b01": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1684,
+    "context": 70161
+   },
+   "b11": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1985,
+    "context": 70458
+   },
+   "b08": {
+    "minutes": 0.2,
+    "steps": 2,
+    "written": 1637,
+    "context": 70129
+   },
+   "b09": {
+    "minutes": 0.2,
+    "steps": 2,
+    "written": 1530,
+    "context": 70024
+   },
+   "b13": {
+    "minutes": 0.2,
+    "steps": 2,
+    "written": 1474,
+    "context": 70060
+   },
+   "b03": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1749,
+    "context": 70249
+   },
+   "b14": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 2200,
+    "context": 70747
+   },
+   "b10": {
+    "minutes": 0.2,
+    "steps": 2,
+    "written": 1488,
+    "context": 69963
+   },
+   "b02": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1826,
+    "context": 70288
+   },
+   "b06": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1931,
+    "context": 70419
+   }
+  },
+  "a1x": {
+   "b08": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1797,
+    "context": 70237
+   },
+   "b06": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1827,
+    "context": 70309
+   },
+   "b09": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1908,
+    "context": 70432
+   },
+   "b10": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1679,
+    "context": 70186
+   },
+   "b03": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1833,
+    "context": 70291
+   },
+   "b04": {
+    "minutes": 0.2,
+    "steps": 2,
+    "written": 1652,
+    "context": 70142
+   },
+   "b01": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1908,
+    "context": 70434
+   },
+   "b11": {
+    "minutes": 0.2,
+    "steps": 2,
+    "written": 1621,
+    "context": 70233
+   },
+   "b07": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1640,
+    "context": 70206
+   },
+   "b05": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1699,
+    "context": 70305
+   },
+   "b15": {
+    "minutes": 0.2,
+    "steps": 2,
+    "written": 1248,
+    "context": 69428
+   },
+   "b02": {
+    "minutes": 0.2,
+    "steps": 2,
+    "written": 1580,
+    "context": 70036
+   },
+   "b13": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1917,
+    "context": 70411
+   },
+   "b12": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1676,
+    "context": 70150
+   },
+   "b14": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1879,
+    "context": 70412
+   }
+  },
+  "c1x": {
+   "b04": {
+    "minutes": 0.2,
+    "steps": 2,
+    "written": 1575,
+    "context": 70369
+   },
+   "b01": {
+    "minutes": 0.2,
+    "steps": 2,
+    "written": 1391,
+    "context": 70255
+   },
+   "b02": {
+    "minutes": 0.2,
+    "steps": 2,
+    "written": 1593,
+    "context": 70456
+   },
+   "b03": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1934,
+    "context": 70712
+   }
+  },
+  "a4x": {
+   "b08": {
+    "minutes": 4.1,
+    "steps": 10,
+    "written": 7988,
+    "context": 108321
+   },
+   "b10": {
+    "minutes": 4.9,
+    "steps": 13,
+    "written": 12207,
+    "context": 109403
+   },
+   "b02": {
+    "minutes": 4.5,
+    "steps": 12,
+    "written": 9719,
+    "context": 107645
+   },
+   "b05": {
+    "minutes": 6.6,
+    "steps": 17,
+    "written": 15460,
+    "context": 112351
+   },
+   "b09": {
+    "minutes": 4.1,
+    "steps": 12,
+    "written": 9166,
+    "context": 105582
+   },
+   "b14": {
+    "minutes": 4.3,
+    "steps": 13,
+    "written": 9650,
+    "context": 103759
+   },
+   "b01": {
+    "minutes": 18.6,
+    "steps": 58,
+    "written": 25609,
+    "context": 174464
+   },
+   "b15": {
+    "minutes": 3.0,
+    "steps": 12,
+    "written": 10058,
+    "context": 96479
+   },
+   "b03": {
+    "minutes": 14.9,
+    "steps": 26,
+    "written": 18573,
+    "context": 157200
+   },
+   "b13": {
+    "minutes": 2.8,
+    "steps": 15,
+    "written": 11303,
+    "context": 113548
+   },
+   "b06": {
+    "minutes": 4.4,
+    "steps": 18,
+    "written": 14295,
+    "context": 115638
+   },
+   "b11": {
+    "minutes": 2.4,
+    "steps": 14,
+    "written": 10054,
+    "context": 113721
+   },
+   "b04": {
+    "minutes": 6.6,
+    "steps": 14,
+    "written": 10946,
+    "context": 103013
+   },
+   "b07": {
+    "minutes": 6.2,
+    "steps": 17,
+    "written": 12635,
+    "context": 109075
+   },
+   "b12": {
+    "minutes": 3.0,
+    "steps": 11,
+    "written": 9412,
+    "context": 106066
+   }
+  },
+  "a3y": {
+   "b15": {
+    "minutes": 5.0,
+    "steps": 33,
+    "written": 6274,
+    "context": 122151
+   },
+   "b07": {
+    "minutes": 9.6,
+    "steps": 86,
+    "written": 19069,
+    "context": 141519
+   },
+   "b01": {
+    "minutes": 1.3,
+    "steps": 43,
+    "written": 8947,
+    "context": 125019
+   },
+   "b02": {
+    "minutes": 11.2,
+    "steps": 63,
+    "written": 12861,
+    "context": 130479
+   },
+   "b05": {
+    "minutes": 10.1,
+    "steps": 51,
+    "written": 10099,
+    "context": 125778
+   },
+   "b09": {
+    "minutes": 8.0,
+    "steps": 47,
+    "written": 9367,
+    "context": 125678
+   },
+   "b04": {
+    "minutes": 10.6,
+    "steps": 58,
+    "written": 12209,
+    "context": 154320
+   },
+   "b13": {
+    "minutes": 4.8,
+    "steps": 29,
+    "written": 6498,
+    "context": 91768
+   },
+   "b03": {
+    "minutes": 10.7,
+    "steps": 53,
+    "written": 13146,
+    "context": 159286
+   },
+   "b11": {
+    "minutes": 5.8,
+    "steps": 44,
+    "written": 9326,
+    "context": 120492
+   },
+   "b08": {
+    "minutes": 6.7,
+    "steps": 34,
+    "written": 7275,
+    "context": 96931
+   },
+   "b12": {
+    "minutes": 6.3,
+    "steps": 55,
+    "written": 11484,
+    "context": 139691
+   },
+   "b06": {
+    "minutes": 8.1,
+    "steps": 49,
+    "written": 10418,
+    "context": 127895
+   },
+   "b14": {
+    "minutes": 6.3,
+    "steps": 44,
+    "written": 9586,
+    "context": 111315
+   },
+   "b10": {
+    "minutes": 8.3,
+    "steps": 59,
+    "written": 12087,
+    "context": 147167
+   }
+  },
+  "c3y": {
+   "b02": {
+    "minutes": 4.6,
+    "steps": 120,
+    "written": 25704,
+    "context": 231807
+   },
+   "b04": {
+    "minutes": 3.6,
+    "steps": 64,
+    "written": 12253,
+    "context": 129483
+   },
+   "b01": {
+    "minutes": 3.1,
+    "steps": 64,
+    "written": 12913,
+    "context": 156046
+   },
+   "b03": {
+    "minutes": 18.4,
+    "steps": 206,
+    "written": 47826,
+    "context": 258778
+   }
+  },
+  "b3y": {
+   "b01": {
+    "minutes": 4.4,
+    "steps": 78,
+    "written": 16473,
+    "context": 145047
+   },
+   "b03": {
+    "minutes": 3.9,
+    "steps": 70,
+    "written": 15306,
+    "context": 139637
+   },
+   "b02": {
+    "minutes": 4.9,
+    "steps": 89,
+    "written": 19930,
+    "context": 167716
+   }
+  },
+  "c3x": {
+   "b02": {
+    "minutes": 4.7,
+    "steps": 100,
+    "written": 22512,
+    "context": 241780
+   },
+   "b01": {
+    "minutes": 4.1,
+    "steps": 76,
+    "written": 16263,
+    "context": 144167
+   },
+   "b03": {
+    "minutes": 18.7,
+    "steps": 220,
+    "written": 51249,
+    "context": 286144
+   },
+   "b04": {
+    "minutes": 3.5,
+    "steps": 72,
+    "written": 15310,
+    "context": 161517
+   }
+  },
+  "a3x": {
+   "b06": {
+    "minutes": 6.8,
+    "steps": 45,
+    "written": 9411,
+    "context": 134948
+   },
+   "b02": {
+    "minutes": 8.5,
+    "steps": 53,
+    "written": 11157,
+    "context": 128636
+   },
+   "b10": {
+    "minutes": 8.6,
+    "steps": 39,
+    "written": 9102,
+    "context": 125590
+   },
+   "b05": {
+    "minutes": 6.7,
+    "steps": 43,
+    "written": 9385,
+    "context": 113012
+   },
+   "b13": {
+    "minutes": 8.9,
+    "steps": 42,
+    "written": 8688,
+    "context": 111447
+   },
+   "b14": {
+    "minutes": 9.3,
+    "steps": 45,
+    "written": 8662,
+    "context": 126833
+   },
+   "b03": {
+    "minutes": 9.4,
+    "steps": 53,
+    "written": 11786,
+    "context": 135643
+   },
+   "b04": {
+    "minutes": 5.8,
+    "steps": 20,
+    "written": 7351,
+    "context": 117192
+   },
+   "b07": {
+    "minutes": 7.5,
+    "steps": 46,
+    "written": 9945,
+    "context": 112322
+   },
+   "b08": {
+    "minutes": 8.0,
+    "steps": 43,
+    "written": 8632,
+    "context": 138303
+   },
+   "b01": {
+    "minutes": 2.0,
+    "steps": 51,
+    "written": 10835,
+    "context": 140241
+   },
+   "b11": {
+    "minutes": 11.9,
+    "steps": 64,
+    "written": 13703,
+    "context": 142201
+   },
+   "b15": {
+    "minutes": 7.1,
+    "steps": 32,
+    "written": 7087,
+    "context": 120755
+   },
+   "b09": {
+    "minutes": 10.6,
+    "steps": 53,
+    "written": 10861,
+    "context": 126251
+   },
+   "b12": {
+    "minutes": 9.8,
+    "steps": 48,
+    "written": 10568,
+    "context": 138802
+   }
+  },
+  "c4y": {
+   "b02": {
+    "minutes": 5.5,
+    "steps": 60,
+    "written": 20520,
+    "context": 195074
+   },
+   "b03": {
+    "minutes": 1.4,
+    "steps": 9,
+    "written": 6900,
+    "context": 102016
+   },
+   "b04": {
+    "minutes": 5.2,
+    "steps": 12,
+    "written": 10695,
+    "context": 116418
+   },
+   "b01": {
+    "minutes": 1.3,
+    "steps": 11,
+    "written": 7909,
+    "context": 97421
+   }
+  },
+  "b1y": {
+   "b02": {
+    "minutes": 0.4,
+    "steps": 2,
+    "written": 2390,
+    "context": 71331
+   },
+   "b03": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1749,
+    "context": 70639
+   },
+   "b01": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 2039,
+    "context": 70747
+   }
+  },
+  "b1x": {
+   "b02": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 2320,
+    "context": 71060
+   },
+   "b01": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1995,
+    "context": 70934
+   },
+   "b03": {
+    "minutes": 0.3,
+    "steps": 2,
+    "written": 1928,
+    "context": 70788
+   }
+  },
+  "b3x": {
+   "b01": {
+    "minutes": 4.4,
+    "steps": 68,
+    "written": 15231,
+    "context": 156179
+   },
+   "b02": {
+    "minutes": 4.2,
+    "steps": 73,
+    "written": 17726,
+    "context": 190214
+   },
+   "b03": {
+    "minutes": 3.7,
+    "steps": 71,
+    "written": 14729,
+    "context": 146122
+   }
+  },
+  "b2x": {
+   "b02": {
+    "minutes": 3.2,
+    "steps": 77,
+    "written": 16134,
+    "context": 146689
+   },
+   "b01": {
+    "minutes": 5.3,
+    "steps": 90,
+    "written": 31672,
+    "context": 154590
+   },
+   "b03": {
+    "minutes": 2.9,
+    "steps": 82,
+    "written": 15024,
+    "context": 142828
+   }
+  },
+  "d4x": {
+   "b04": {
+    "minutes": 5.7,
+    "steps": 33,
+    "written": 16149,
+    "context": 153962
+   },
+   "b01": {
+    "minutes": 5.1,
+    "steps": 28,
+    "written": 15932,
+    "context": 172565
+   },
+   "b02": {
+    "minutes": 9.0,
+    "steps": 28,
+    "written": 16291,
+    "context": 138529
+   },
+   "b03": {
+    "minutes": 6.7,
+    "steps": 45,
+    "written": 26067,
+    "context": 187105
+   }
+  },
+  "d3y": {
+   "b01": {
+    "minutes": 3.6,
+    "steps": 57,
+    "written": 13153,
+    "context": 188689
+   },
+   "b03": {
+    "minutes": 2.0,
+    "steps": 47,
+    "written": 12011,
+    "context": 169437
+   },
+   "b02": {
+    "minutes": 4.1,
+    "steps": 63,
+    "written": 16559,
+    "context": 204351
+   },
+   "b04": {
+    "minutes": 2.9,
+    "steps": 62,
+    "written": 15466,
+    "context": 187765
+   }
+  },
+  "d3x": {
+   "b04": {
+    "minutes": 3.6,
+    "steps": 62,
+    "written": 15777,
+    "context": 214200
+   },
+   "b02": {
+    "minutes": 2.6,
+    "steps": 54,
+    "written": 11365,
+    "context": 167689
+   },
+   "b01": {
+    "minutes": 4.1,
+    "steps": 58,
+    "written": 16302,
+    "context": 182839
+   },
+   "b03": {
+    "minutes": 5.4,
+    "steps": 67,
+    "written": 18322,
+    "context": 245723
+   }
+  },
+  "d4y": {
+   "b02": {
+    "minutes": 3.9,
+    "steps": 17,
+    "written": 11775,
+    "context": 116807
+   },
+   "b03": {
+    "minutes": 4.6,
+    "steps": 22,
+    "written": 14514,
+    "context": 127858
+   },
+   "b04": {
+    "minutes": 6.5,
+    "steps": 43,
+    "written": 23602,
+    "context": 181646
+   },
+   "b01": {
+    "minutes": 3.2,
+    "steps": 17,
+    "written": 11409,
+    "context": 120382
+   }
+  }
+ }
+}

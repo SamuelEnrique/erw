@@ -6,7 +6,7 @@ Tables: `noaa_climdiv_state_monthly`
 
 ## Publisher and address
 
-NOAA's National Centers for Environmental Information (NCEI), nClimDiv (Vose et al. 2014), the statewide files behind Climate at a Glance, in the directory `https://www.ncei.noaa.gov/pub/data/cirs/climdiv/`: `climdiv-tmpcst-v1.0.0-<YYYYMMDD>` (temperature), `climdiv-pcpnst-v1.0.0-<YYYYMMDD>` (precipitation) and the two `climdiv-norm-` files of the means of special periods. The newest of each name in the directory's listing is read. Source id `noaa:climdiv`. Connector: `warehouse/connectors/noaa_climdiv_states.py` (session 2045).
+NOAA's National Centers for Environmental Information (NCEI), nClimDiv (Vose et al. 2014), the statewide files behind Climate at a Glance, in the directory `https://www.ncei.noaa.gov/monitoring-content/data/us/climdiv/monthly/current/` (until late 2026 `/pub/data/cirs/climdiv/`, which redirects to it): `climdiv-tmpcst-v1.0.0-<YYYYMMDD>` (temperature), `climdiv-pcpnst-v1.0.0-<YYYYMMDD>` (precipitation) and the two `climdiv-norm-` files of the means of special periods. The newest of each name in the directory's listing is read. Source id `noaa:climdiv`. Connector: `warehouse/connectors/noaa_climdiv_states.py` (session 2045).
 
 ## Vintage and revision
 

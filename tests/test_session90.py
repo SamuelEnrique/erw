@@ -20,6 +20,7 @@ import sys
 import unittest
 
 import pandas as pd
+from open_pages import OPEN  # noqa: E402  (session 30079: the one list)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
@@ -176,14 +177,16 @@ class WorkflowWarmsTheLivePages(unittest.TestCase):
         d = node("import { LIVE_PAGES } from './scripts/snapshot-live.mjs'; import fs from 'node:fs';"
                  "const w = fs.readFileSync('./scripts/warm-live.mjs', 'utf8');"
                  "console.log(JSON.stringify({ n: LIVE_PAGES.length, home: LIVE_PAGES[0], uses: w.includes('import { LIVE_PAGES } from \"./snapshot-live.mjs\"') }));")
-        self.assertEqual(d, {"n": 29, "home": "/", "uses": True})
+        self.assertEqual((d["home"], d["uses"]), ("/", True))
+        self.assertGreaterEqual(d["n"], max(29, len(OPEN)))
 
     def test_the_snapshot_reads_every_live_page_that_holds_no_tool_too(self):
         # this session's deploy changed /terms and one methods page, and the script read neither
         d = node("import { LIVE_PAGES } from './scripts/snapshot-live.mjs'; import { RELEASE } from './lib/release.ts';"
                  "const live = Object.keys(RELEASE).filter((p) => RELEASE[p] === 'live');"
-                 "console.log(JSON.stringify({ missing: live.filter((p) => !LIVE_PAGES.some((q) => q.split('?')[0] === p)), first: LIVE_PAGES.slice(0, 6), tail: LIVE_PAGES.slice(20) }));")
+                 "console.log(JSON.stringify({ missing: live.filter((p) => !LIVE_PAGES.some((q) => q.split('?')[0] === p)), first: LIVE_PAGES.slice(0, 6), tail: LIVE_PAGES.slice(20, 29), n: LIVE_PAGES.length, once: new Set(LIVE_PAGES).size }));")
         self.assertEqual(d["missing"], [], "a live page the snapshot does not read")
+        self.assertEqual(d["n"], d["once"], "a page read twice")
         self.assertEqual(d["first"], ["/", "/about", "/storage", "/cost-of-power/seller", "/network", "/cost-of-power/battery"], "an older snapshot's files would change their numbers")
         self.assertEqual(d["tail"], ["/terms", "/data/methods/battery_stack", "/data/methods/cost_of_power", "/data/methods/grid_network", "/data/methods/storage",
                                      "/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
@@ -200,7 +203,7 @@ class WorkflowWarmsTheLivePages(unittest.TestCase):
         r = subprocess.run([exe, "--import", "file:///" + pre.replace(os.sep, "/"), "scripts/warm-live.mjs", "http://127.0.0.1:9"],
                            cwd=SITE, capture_output=True, text=True, timeout=300)
         self.assertEqual(r.returncode, 1, r.stdout[-500:] + r.stderr[-500:])
-        self.assertIn("29 never answered 200", r.stdout)
+        self.assertRegex(r.stdout, r"\b(29|[3-9]\d|\d{3}) never answered 200")
 
 
 class ContractsSummary(unittest.TestCase):

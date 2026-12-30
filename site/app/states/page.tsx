@@ -1,3 +1,4 @@
+import { SiteLink } from "@/components/SiteLink";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Brand } from "@/components/Brand";
@@ -12,6 +13,7 @@ import {
   peopleShare, price12, readIndex, readState, retailNewest, share12, sharePoints, wholeGenYears, yearOfMonths, yearPoints, type Arr, type Retail, type StateFile,
 } from "@/lib/states";
 import { StatesDecisions } from "./Decisions";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 8014 (chain 581, part B): "Every state on one page". A reader chooses a state, or two side by side, and sees
 // what it runs on and how that changed since 2001, what its homes, businesses and industry buy and pay, what is built
@@ -21,7 +23,7 @@ import { StatesDecisions } from "./Decisions";
 // draws the figures as they stand; every figure says its source on hover; a figure the file does not hold is "not
 // held" with the reason. Monthly: no public source gives a state's generation by the hour, and the page says so once.
 // Facts and no view. In review (no line in lib/release.ts), in no menu (chain 581).
-export const metadata: Metadata = { title: "Every state", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/states", { title: "Every state", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 type Query = Record<string, string | string[] | undefined>;
@@ -33,7 +35,7 @@ const whole = (v: number) => Math.round(v).toLocaleString("en-US");
 const one1 = (v: number) => v.toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const twh = (v: number) => (v / 1e6).toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const gw = (v: number) => (v / 1e3).toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-const pct = (v: number) => `${v.toFixed(1)}%`;
+const pct = (v: number) => `${(Math.abs(v) < 0.05 ? 0 : v).toFixed(1)}%`;  // session 30053: a share just under zero reads 0.0%, not -0.0%
 const cents = (v: number) => `${(v / 10).toFixed(2)}`;
 const bn = (v: number) => `$${(v / 1e9).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} bn`;
 const mt = (v: number) => (v / 1e6).toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
@@ -424,7 +426,7 @@ export default async function StatesPage({ searchParams }: { searchParams: Promi
 
       <StatesDecisions />
       <TableDownloads tables={tables} />
-      <SourceLine tables={tables} note={<>Method: <a href="/data/methods/states_page">the page&apos;s method note</a>. EIA&apos;s and the Census Bureau&apos;s figures as published; the page sums months into years and twelve-month windows and computes only the shares and the revenue it names.</>} />
+      <SourceLine tables={tables} note={<>Method: <SiteLink href="/data/methods/states_page">the page&apos;s method note</SiteLink>. EIA&apos;s and the Census Bureau&apos;s figures as published; the page sums months into years and twelve-month windows and computes only the shares and the revenue it names.</>} />
       </div>
     </ToolPage>
     </Brand>

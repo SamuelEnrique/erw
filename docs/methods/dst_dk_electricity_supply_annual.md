@@ -1,4 +1,4 @@
-# Denmark's electricity supply, production and imports, and its wind, hydro and solar power, 1966 to 2025 (Statistics Denmark's ENE1HT)
+# Denmark's electricity supply, production and imports, and its wind, hydro and solar power, from 1966 (Statistics Denmark's ENE1HT)
 
 Energy Research Warehouse (ERW), method note written in session 2759 (chain 139) for a table first written on 25 October 2026 (session 2756).
 

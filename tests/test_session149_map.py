@@ -27,6 +27,8 @@ import tempfile
 import unittest
 from unittest import mock
 
+from open_pages import OPEN, release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
 import zone_boundaries as zb  # noqa: E402
@@ -259,11 +261,11 @@ class ThePage(unittest.TestCase):
 
     def test_the_page_stays_in_review_and_the_live_list_is_unchanged(self):
         r = src("site", "lib", "release.ts")
-        self.assertRegex(r, r'"/curtailment": "review"')
+        self.assertRegex(r, release_line("/curtailment"))
         # session 166 (the owner's instruction of 8 October 2026): the three pages that were open are in review; no page is live
         for path in ("/cost-of-power/battery", "/network", "/storage"):
-            self.assertRegex(r, rf'"{path}": "review"')
-        self.assertEqual(re.findall(r'"(/[^"]*)": "live"', r), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
+            self.assertRegex(r, release_line(path))
+        self.assertEqual(re.findall(r'"(/[^"]*)": "live"', r), OPEN)  # the owner's four of 30 November 2026 (session 11808), none this page
 
     def test_the_method_note_states_the_rule_and_quotes_the_terms(self):
         m = src("docs", "methods", "curtailment.md")

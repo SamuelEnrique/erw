@@ -30,9 +30,12 @@ class TheAnalysisLine(unittest.TestCase):
         self.assertIn("if (!viewer) notFound();", page)
 
     def test_the_line_says_so(self):
-        line = re.search(r'  Analysis: "([^"]+)",', src("site", "app", "page.tsx")).group(1)
-        self.assertNotIn("the Thesis Builder, every answer from the tables", line)
-        self.assertIn("the events and policy, every answer from the tables; and the Thesis Builder, internal, whose market reports cite the web pages and public series they rest on.", line)
+        # session 30077: the line is in parts, a page each; the Thesis Builder stands apart from what the tables answer
+        page = src("site", "app", "page.tsx")
+        line = re.search(r"  Analysis: \{ (.+?)\] \},", page, re.S).group(1)
+        self.assertIn('lead: "Every answer from the tables"', line)
+        self.assertNotIn("Thesis Builder", line)
+        self.assertIn('const THESIS_LINE = " And the Thesis Builder, internal, whose market reports cite the web pages and public series they rest on.";', page)
 
 
 if __name__ == "__main__":

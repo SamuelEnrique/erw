@@ -4,12 +4,17 @@
 import fs from "node:fs";
 import path from "node:path";
 
-export type Demo = { id: "battery" | "network" | "datacenter"; title: string; line: string; href: string };
+/** `note` (session 30104, rows C1003-71 to 73): what a film's figures leave unsaid, printed under it. A film is a recording and
+ * is not redrawn, so the line says it; tests/test_session30104_films.py counts each figure again. */
+export type Demo = { id: "battery" | "network" | "datacenter"; title: string; line: string; note: string; href: string };
 
 export const DEMOS: Demo[] = [
-  { id: "battery", title: "What a battery earns", line: "Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled.", href: "/cost-of-power/battery" },
-  { id: "network", title: "The power grid as a network", line: "Who sends power to whom, hour by hour: California's evening on the map, then Texas during Uri in three dimensions.", href: "/network" },
-  { id: "datacenter", title: "What a datacenter pays", line: "Describe a load and what it pays changes: when it turns off, then its size; then the hubs of two grids side by side.", href: "/cost-of-power" },
+  { id: "battery", title: "What a battery earns", line: "Change an assumption and the answer changes: how long the battery lasts, then how it is scheduled.",
+    note: "A model, not a real battery; the first two results know every price ahead. Debt is 20 percent of cost. Over 20 years at these revenues, all three lose money.", href: "/cost-of-power/battery" },
+  { id: "network", title: "The power grid as a network", line: "Who sends power to whom, hour by hour: California's evening on the map, then Texas during Uri in three dimensions.",
+    note: "California's net imports here use some neighbors' reports. The California operator's own report to EIA is higher: 6,931 MW at 17:00 and 7,434 MW at 18:00 (31.46 percent of demand).", href: "/network" },
+  { id: "datacenter", title: "What a datacenter pays", line: "Describe a load and what it pays changes: when it turns off, then its size; then the hubs of two grids side by side.",
+    note: "The load follows a rule using day-ahead prices; it caught 38 of the 100 dearest hours. Avoiding all 100 would give USD 30.10. The foreseen figure turns off 125 hours.", href: "/cost-of-power" },
 ];
 export const demoOf = (id: string): Demo | null => DEMOS.find((d) => d.id === id) ?? null;
 

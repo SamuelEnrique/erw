@@ -105,8 +105,11 @@ def owns_coming(op, pl, rt, bas, vint):
                      "why": "EIA-860M names no operating generator with this balancing authority"})
     p = pl[pl["balancing_authority"].isin(bas)].copy()
     p["year"] = num(p["planned_operation_date"].str[:4])
-    r_ = o[o["planned_retirement_date"].str.len() >= 4].copy()
-    r_["year"] = num(r_["planned_retirement_date"].str[:4])
+    # session 30072: the year EIA prints for a planned closing with no month (seven coal units of the 2026-10 issue) counts in its year
+    going = o["planned_retirement_date"].str[:4]
+    if "planned_retirement_year" in o.columns:
+        going = going.where(going.str.len() == 4, o["planned_retirement_year"].fillna("").astype(str))
+    r_ = o.assign(year=num(going.where(going.str.len() == 4, "")))
     gone = rt[rt["balancing_authority"].isin(bas)].copy()
     gone["year"] = num(gone["retirement_date"].str[:4])
     coming = {"table": "eia860m_planned_generators, eia860m_operating_generators, eia860m_retired_generators", "vintage": vint, "source": src,

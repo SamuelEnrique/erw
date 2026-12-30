@@ -28,6 +28,8 @@ import sys
 import tempfile
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DERIVED = os.path.join(ROOT, "warehouse", "derived")
 STEPS = os.path.join(ROOT, "site", "data", "battery_scenario_steps.json")
@@ -439,7 +441,7 @@ class ThePage(unittest.TestCase):
             self.assertNotIn(gone, self.page)
         self.assertIn('chart={null}', self.block)                                        # the block is handed no chart
         self.assertIn("export function Sensitivity(", self.shared)
-        self.assertIn('"/cost-of-power/battery": "review",', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/cost-of-power/battery") + ",", src("site", "lib", "release.ts"))
 
     def test_the_other_links_carry_the_scenarios(self):
         form = src("site", "app", "cost-of-power", "battery", "BatteryForm.tsx")

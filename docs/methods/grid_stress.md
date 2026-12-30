@@ -48,9 +48,14 @@ are not used:
    2,568 of them, in runs: on 6 December 2023 the same three figures stand for four hours while wind then doubles.
 3. **Wind or solar blank** in a year that reports it. Taken as zero, a blank would be a jump in net load.
 
-**A source the file does not report.** New York's solar is zero or blank in every hour of every year. A source like
-that is no part of that year's net load or of the installed capacity in the dark, calm measure, and the page says
-so. New York's net load is therefore demand less wind only.
+**A source the file does not report.** New York's solar is zero in every hour until 23 November 2026, when EIA's file
+begins to give it. A source like that is no part of that year's net load or of the installed capacity in the dark,
+calm measure, and the page says so. New York's net load is therefore demand less wind only.
+
+**A source the file begins to report within a year** (since 25 December 2026) counts from the next year, so that a year
+has one definition from its first month to its last. New York's 2026 is demand less wind only, as the years before it.
+With its solar taken in, some 3,000 MW of solar capacity would have stood against zeros until 23 November: 4,005 dark,
+calm hours in the year to 22 December, where wind alone gives 1,795.
 
 A year is written when it holds at least nine tenths of its hours to date. The newest year is not a whole year.
 

@@ -2,7 +2,7 @@
 pages, counts each visitor's questions by the hour in the database, and asks the database before every model call
 whether the day's and the month's ceilings hold; the service key is read only by server-only code and is in no file the browser is sent; the
 download route refuses a held table by name, a table not public, and everything outside the internal view until the
-owner rules.
+site is open (session 30076, the owner's yes of 22 December 2026).
 
 No network, no model. The built files are read where this copy holds a build (site/.next), and the test is skipped
 otherwise. Nothing here sets the environment at import, and no key is printed.
@@ -70,7 +70,8 @@ class TheServiceKey(unittest.TestCase):
 class TheDownloads(unittest.TestCase):
     def test_the_refusals(self):
         t = src("site", "app", "api", "download", "route.ts")
-        self.assertIn('return text("the download is open to the internal view only, until the owner rules whether it is public", 403);', t)
+        self.assertIn("if (!siteOpen() && !(await cookieOpens(cookie, process.env.INTERNAL_COSTS_TOKEN))) {", t)
+        self.assertIn('return text("the downloads open with the site; it is in review", 403);', t)
         self.assertIn("if (licenseNeeded(table)) return text(`${table} is held: license needed", t)
         self.assertIn('if (!cat.length || cat[0].license !== "public") return text(`${table} is not a public ERW table`, 404);', t)
 

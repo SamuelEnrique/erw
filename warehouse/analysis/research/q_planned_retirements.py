@@ -65,7 +65,12 @@ def compute(in_dir=None, question=None):
     question, month_named = month_taken_out(question)
     year, tech, state = read_question(question)
     d = read_table(TABLES[0], in_dir)
-    d = d[d["technology"].notna() & d["planned_retirement_date"].fillna("").astype(str).str[:4].eq(year)]
+    # session 30072: EIA prints some planned closings as a year with no month; the row counts in its year and its month stays blank
+    planned = d["planned_retirement_date"].fillna("").astype(str)
+    in_year = planned.str[:4]
+    if "planned_retirement_year" in d.columns:
+        in_year = in_year.where(in_year.str.len() == 4, d["planned_retirement_year"].fillna("").astype(str).str[:4])
+    d = d.assign(planned_retirement_date=planned)[d["technology"].notna() & in_year.eq(year)]
     if tech:
         d = d[d["technology"].astype(str).str.lower().apply(lambda t: any(w in t for w in tech[1]))]
     if state:
@@ -99,7 +104,7 @@ def numbers(rows):
     ranked = sorted(by.items(), key=lambda x: (-x[1][1], x[0]))
     out = {"units": len(rows), "plants": len({r["plant_id"] for r in rows}), "nameplate_mw": round(sum(r["nameplate_mw"] for r in rows), 6),
            "net_summer_mw": round(sum(r["net_summer_mw"] or 0 for r in rows), 6), "units_no_summer": sum(1 for r in rows if r["net_summer_mw"] is None),
-           "states": len(by), "past_due": sum(1 for r in rows if r["planned_retirement_month"] < r["month"])}
+           "states": len(by), "past_due": sum(1 for r in rows if r["planned_retirement_month"] and r["planned_retirement_month"] < r["month"])}
     for k, (s, (u, mw)) in enumerate(ranked[:TOP], 1):
         out[f"state{k}"], out[f"state{k}_mw"], out[f"state{k}_units"] = s, round(mw, 6), u
     return out
@@ -118,9 +123,10 @@ def card(rows, meta, n):
     months = {}
     for r in rows:
         months[r["planned_retirement_month"]] = months.get(r["planned_retirement_month"], 0) + r["nameplate_mw"]
-    when = ", ".join(f"{pd.Period(m, 'M').strftime('%B')} {fmt(v, 1)} MW" for m, v in sorted(months.items()))
+    when = ", ".join([f"{pd.Period(m, 'M').strftime('%B')} {fmt(v, 1)} MW" for m, v in sorted(months.items()) if m]
+                     + ([f"no month given {fmt(months[''], 1)} MW"] if "" in months else []))
     why = (f"EIA's Preliminary Monthly Electric Generator Inventory (Form EIA-860M) for {meta['label']}, its operating generators "
-           f"(eia860m_operating_generators): those whose planned retirement month is in {meta['year']}"
+           f"(eia860m_operating_generators): those whose planned retirement is in {meta['year']}"
            + (f" and whose technology names {meta['tech']}" if meta["tech"] else "") + f", by planned month: {when}. "
            "A planned date is what the operator reported to EIA and can move; a generator already retired is not in this table. "
            "Nameplate MW is the generator's rating as EIA lists it; net summer MW is what it can deliver at the summer peak."

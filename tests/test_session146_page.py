@@ -24,6 +24,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 NODE = shutil.which("node")
@@ -63,7 +65,7 @@ class PureFunctions(unittest.TestCase):
 
 class ThePage(unittest.TestCase):
     def test_in_review_and_under_projects(self):
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/resources": "review",\s*// session 146')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/resources") + r",\s*// session 146")
         pages = src("site", "lib", "pages.ts")
         # session 203: the Projects menu is Infrastructure now, and Thesis Builder went from Tools to Analysis
         projects = pages[pages.index('label: "Infrastructure"'):pages.index('label: "Analysis"')]

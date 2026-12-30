@@ -1,4 +1,4 @@
-# Brazil's central generation plants, operating, under construction and not yet begun, as of 1 October 2026 (ANEEL, SIGA)
+# Brazil's central generation plants, operating, under construction and not yet begun (ANEEL, SIGA)
 
 Energy Research Warehouse (ERW), method note written in session 2326 (chain 108) for a table first written on 24 October 2026 (session 2324 of chain 108, its report `archive/sessions/SESSION_2324_REPORT.md`).
 

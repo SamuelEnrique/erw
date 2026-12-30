@@ -56,7 +56,7 @@ Internal, held from publication. The table's header: "License: internal. EIA: "T
 - The low is at or below the weighted average, and the weighted average at or below the high, in all 1,008 hub-days (114 with one price, low equal to high). Trades are at least 1 and counterparties from 2 to 41 in every hub-day; volume at least 400 MWh.
 - The 144 packages counted from the rows equal the header's 144 hub-days.
 - `price_change` equals the weighted average less that of the product's previous row by trade date, within a cent, in 888 of the 1,001 hub-days that have a previous row; 61 of the other 113 are a package or follow one. The column is kept as the file gives it.
-- The weighted average is below zero in 11 hub-days (SP15 10, Mid-C 1; lowest -2.80 USD/MWh at SP15 on 24 April 2026) and highest at PJM West on 27 January 2026, 1,014.40 USD/MWh.
+- The weighted average is below zero in 11 hub-days (SP15 10, Mid-C 1; the lowest at SP15 on 24 April 2026) and highest at PJM West on 27 January 2026.
 
 ## What it does not hold
 

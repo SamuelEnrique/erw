@@ -1,4 +1,4 @@
-# Mauritius's electricity generated, its renewable share and electricity sold, a year, 2017 to 2025, and its capacity, peak demand and generation by source, 2022 to 2025 (Statistics Mauritius, Energy and Water Statistics 2023 and 2025)
+# Mauritius's electricity generated, its renewable share and electricity sold, a year, from 2017, and its capacity, peak demand and generation by source, from 2022 (Statistics Mauritius, Energy and Water Statistics 2023 and 2025)
 
 Energy Research Warehouse (ERW), method note written in session 2410 (chain 114) for a table first written on 24 October 2026 (session 2409 of chain 114, its report `archive/sessions/SESSION_2409_REPORT.md`).
 

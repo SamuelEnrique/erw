@@ -168,6 +168,21 @@ def chart(rows, hr):
             "y_left_label": f"percent of hours below {hr:g} x Henry Hub", "placeholders": PLACEHOLDERS}
 
 
+def swing_words(rows, hr, last):
+    """The headline when the first and the last whole year are close (session 30050): the years between are in it. It said
+    "the share barely moved" from its two ends alone, over a chart that runs from 33 to 52 percent. Percents are whole."""
+    by = {r["year"]: r[key(hr)] for r in rows if r["grid"] == "ercot" and r["year"] <= last and r[key(hr)] is not None}
+    if len(by) < 2 or max(by.values()) - min(by.values()) <= 5:
+        return "In ERCOT the share barely moved"
+    top = max(by, key=by.get)
+    after = {y: v for y, v in by.items() if top < y < last}
+    low = min(after, key=after.get) if after else None
+    if low is None or last not in by or top == min(by) or not by[low] < by[last] < by[top]:
+        least = min(by, key=by.get)
+        return f"In ERCOT the share ran from {fmt(by[least], 0)} percent in {least} to {fmt(by[top], 0)} percent in {top}"
+    return f"In ERCOT the share rose to {fmt(by[top], 0)} percent in {top}, fell to {fmt(by[low], 0)} in {low} and stood at {fmt(by[last], 0)} in {last}"
+
+
 def card(rows, params, meta):
     hr = float(params.get("heat_rate", 7.0))
     n = numbers_from_rows(rows, params)
@@ -178,7 +193,7 @@ def card(rows, params, meta):
     elif e1 is not None and e0 is not None and e1 < e0 - 5:
         sub = "In ERCOT, no: the hub cleared below a gas plant's fuel cost less often"
     else:
-        sub = "In ERCOT the share barely moved; the sensitivity moves it more than the years do"
+        sub = swing_words(rows, hr, y1)
     spans = meta.get("spans", {})
     others = [(g, w) for g, w, _, _ in GRIDS if g != "ercot" and n.get(f"{g}_first") is not None and n.get(f"{g}_last") is not None]
     other_words = "; ".join(f"{w}'s hub {fmt(n[f'{g}_first'], 1)} percent in {n[f'{g}_first_year']} and {fmt(n[f'{g}_last'], 1)} in {y1}"

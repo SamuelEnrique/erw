@@ -1,4 +1,4 @@
-# Eurostat's electricity production capacity by fuel group and operator: net maximum capacity, with the capacity commissioned and decommissioned, 38 European countries and the EU and euro area aggregates, a year from 1990 to 2024 (nrg_inf_epc)
+# Eurostat's electricity production capacity by fuel group and operator: net maximum capacity, with the capacity commissioned and decommissioned, 38 European countries and the EU and euro area aggregates, a year from 1990 (nrg_inf_epc)
 
 Energy Research Warehouse (ERW), method note written in session 2366 (chain 110) for a table first written on 24 October 2026 (session 2356 of chain 105, there numbered 2306, `archive/sessions/SESSION_2356_REPORT.md`, commit `34278d17`). The renewables and wastes part of the same statistics, from Eurostat's `nrg_inf_epcrw`, is `eurostat_renewable_capacity_annual` (`docs/methods/eurostat_renewable_capacity_annual.md`, session 2129, which also describes Eurostat's terms and the shared country lists); Eurostat's monthly generation is `eurostat_electricity_monthly` (`docs/methods/eurostat_electricity_monthly.md`).
 

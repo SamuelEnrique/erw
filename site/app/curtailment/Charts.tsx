@@ -18,7 +18,7 @@ export type S = {
   digits?: number;
 };
 
-export function XY({ id, x, series, unit, unit2, label, height = 280, notes, dim, every, zero = true }: {
+export function XY({ id, x, series, unit, unit2, label, height = 280, notes, dim, every, zero = true, phoneLast }: {
   /** the chart's name in the page (data-chart) */
   id: string; x: string[]; series: S[]; unit: string; unit2?: string; label: string; height?: number;
   /** one more hover line per category */
@@ -27,8 +27,10 @@ export function XY({ id, x, series, unit, unit2, label, height = 280, notes, dim
   dim?: boolean[];
   /** a range slider under a long axis (session 317: the table stands in for it) */
   zoom?: boolean; every?: number; zero?: boolean;
+  /** on a phone, the last so many categories (components/svgchart.tsx) */
+  phoneLast?: number;
 }) {
-  return <CategoryChart id={id} x={x} series={series as CatSeries[]} unit={unit} unit2={unit2} label={label} height={height} notes={notes} dim={dim} every={every} zero={zero} />;
+  return <CategoryChart id={id} x={x} series={series as CatSeries[]} unit={unit} unit2={unit2} label={label} height={height} notes={notes} dim={dim} every={every} zero={zero} phoneLast={phoneLast} />;
 }
 
 export function Heat({ id, hours, months, values, tips, most, label }: {

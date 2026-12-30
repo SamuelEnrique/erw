@@ -170,7 +170,7 @@ As printed on 29 November 2026: `339 of 339 inside the tolerance, 12 cases; comp
 ## 11. Tests
 
 - `tests/test_session88.py`: the arithmetic on hand cases; that the calculator and its arithmetic name no way to send or store; the browser proof where a built site is served.
-- `site/scripts/test-battery-customer-page.mjs` (31 checks): the decisions block drawn; the calculator drawn with numbers in its fields; the page as it opens.
+- `site/scripts/test-battery-customer-page.mjs` (33 checks): the decisions block drawn; the calculator drawn with numbers in its fields; the page as it opens. Since session 30044 the page opens on an example, not on empty fields: the case `seattle-md-city-tou` of the replication (Seattle City Light's time-of-use rates for a medium business in the city, as read on 16 November 2026; a made-up 400 kW customer with a 100 kW, 400 kWh battery: USD 11,830 a year). The page says it is an example for as long as any of it is left, and one button clears it to the fields' own starting values.
 - `tests/test_session7504_battery_customer.py`: the above run; the page's figures as committed; the replication, N of N; the cases' cites; this note against the page's list.
 - `site/scripts/test-battery-customer-read.mjs` and `tests/test_session7513_battery_customer_read.py` (session 7513): the five cases of the read (section 12) drawn; a rate typed in cents; the line under the hours field; the round trip of the site's three battery pages.
 

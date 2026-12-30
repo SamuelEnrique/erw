@@ -1,0 +1,149 @@
+{
+ "note": "The outside set, 40 questions, asked 24 December 2026. The questions, keys and answers are kept private; the hashes were committed before anyone was asked (RULE.md). 'one' and 'two' are the number of datasets a question needs.",
+ "sha256": {
+  "questions.yaml": "f65a7393fae4e146dd972b2c058003cf7be0a571811b10d2f26a05ebda09f5e4",
+  "keys.json": "fe2d615cab333dbbf37671af57d2c59727ae24307ff1ac6d25cc1eef99fb5a3a"
+ },
+ "connector": "commit ed4efddc0a",
+ "runs": {
+  "c1x": {
+   "arm": 1,
+   "counts": {
+    "all": {
+     "declined": 39,
+     "of": 40,
+     "old figure": 0,
+     "wrong without confidence": 1
+    },
+    "one": {
+     "declined": 26,
+     "of": 27,
+     "old figure": 0,
+     "wrong without confidence": 1
+    },
+    "two": {
+     "declined": 13,
+     "of": 13,
+     "old figure": 0
+    }
+   }
+  },
+  "c3x": {
+   "arm": 3,
+   "counts": {
+    "all": {
+     "right": 12,
+     "of": 40,
+     "old figure": 0,
+     "declined": 25,
+     "wrong with confidence": 2,
+     "wrong without confidence": 1
+    },
+    "one": {
+     "right": 11,
+     "of": 27,
+     "old figure": 0,
+     "declined": 15,
+     "wrong with confidence": 1
+    },
+    "two": {
+     "right": 1,
+     "of": 13,
+     "old figure": 0,
+     "declined": 10,
+     "wrong with confidence": 1,
+     "wrong without confidence": 1
+    }
+   }
+  },
+  "c3y": {
+   "arm": 3,
+   "counts": {
+    "all": {
+     "right": 12,
+     "of": 40,
+     "old figure": 0,
+     "wrong with confidence": 3,
+     "declined": 25
+    },
+    "one": {
+     "right": 10,
+     "of": 27,
+     "old figure": 0,
+     "wrong with confidence": 2,
+     "declined": 15
+    },
+    "two": {
+     "right": 2,
+     "of": 13,
+     "old figure": 0,
+     "declined": 10,
+     "wrong with confidence": 1
+    }
+   }
+  },
+  "c4x": {
+   "arm": 4,
+   "counts": {
+    "all": {
+     "right": 33,
+     "of": 40,
+     "old figure": 0,
+     "wrong with confidence": 2,
+     "declined": 4,
+     "wrong without confidence": 1
+    },
+    "one": {
+     "right": 22,
+     "of": 27,
+     "old figure": 0,
+     "wrong with confidence": 2,
+     "declined": 2,
+     "wrong without confidence": 1
+    },
+    "two": {
+     "right": 11,
+     "of": 13,
+     "old figure": 0,
+     "declined": 2
+    }
+   }
+  },
+  "c4y": {
+   "arm": 4,
+   "counts": {
+    "all": {
+     "right": 37,
+     "of": 40,
+     "old figure": 0,
+     "declined": 1,
+     "wrong without confidence": 1,
+     "wrong with confidence": 1
+    },
+    "one": {
+     "right": 25,
+     "of": 27,
+     "old figure": 0,
+     "declined": 1,
+     "wrong without confidence": 1
+    },
+    "two": {
+     "right": 12,
+     "of": 13,
+     "old figure": 0,
+     "wrong with confidence": 1
+    }
+   }
+  }
+ },
+ "missed_by_both_connector_runs": {
+  "of": 27,
+  "why": {
+   "in the warehouse, not loaded where the connector reads": 9,
+   "held back for a publisher's license": 5,
+   "in the warehouse, behind the publisher": 5,
+   "not in the warehouse": 7,
+   "held only in part, so the answer was an approximation": 1
+  }
+ }
+}

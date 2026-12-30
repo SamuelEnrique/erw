@@ -26,6 +26,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 PAGE = ("site", "app", "cost-of-power", "battery", "awards", "page.tsx")
 SECTION = ("site", "app", "cost-of-power", "battery", "awards", "RealTime.tsx")
@@ -86,7 +88,7 @@ console.log(JSON.stringify({{ ms, total: rtTotal(ms), energy: rtEnergy(ms), anc:
 class Release(unittest.TestCase):
     def test_the_page_and_its_method_are_in_review_and_no_live_page_knows_of_them(self):
         rel = src("site", "lib", "release.ts")
-        self.assertIn('"/cost-of-power/battery/awards": "review"', rel)
+        self.assertIn(release_line("/cost-of-power/battery/awards"), rel)
         self.assertNotIn("ercot_storage_realtime", rel)                       # a method page is in review unless it is named live
         for f in LIVE:
             if not os.path.exists(os.path.join(ROOT, *f.split("/"))):

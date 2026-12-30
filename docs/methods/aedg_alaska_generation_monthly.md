@@ -1,4 +1,4 @@
-# Alaska's electricity generation a month by service area and fuel, 2001 to 2021 (the Alaska Energy Data Gateway)
+# Alaska's electricity generation a month by service area and fuel, from 2001 (the Alaska Energy Data Gateway)
 
 Energy Research Warehouse (ERW), method note written in session 2667 (chain 133) for a table first written on 25 October 2026 (session 2665).
 

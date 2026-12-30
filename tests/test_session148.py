@@ -31,6 +31,8 @@ from zoneinfo import ZoneInfo
 import pandas as pd
 import yaml
 
+from open_pages import OPEN, release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
 import ercot_as_prices_rollup as rb  # noqa: E402
@@ -454,7 +456,7 @@ class AskReadsTheRollup(unittest.TestCase):
         self.assertNotIn("ercot_as_prices_monthly", stack)
         self.assertNotIn("ercot_as_prices_rollup", stack)
         for path in (("site", "lib", "release.ts"),):
-            self.assertIn('"/ask/ercot": "review"', src(*path))
+            self.assertIn(release_line("/ask/ercot"), src(*path))
 
 
 class PagesReadTogether(unittest.TestCase):
@@ -504,8 +506,8 @@ class PagesReadTogether(unittest.TestCase):
         # session 166 (the owner's instruction of 8 October 2026): the three pages the comparison reads for are in review
         # now; the comparison still reads what they read
         for path in ("/cost-of-power/battery", "/network", "/storage"):
-            self.assertIn(f'"{path}": "review"', release)
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
+            self.assertIn(release_line(path), release)
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), OPEN)  # the owner's four of 30 November 2026 (session 11808), none this page
 
     def test_the_recorded_read_is_three_pages_of_real_rows(self):
         with open(os.path.join(ROOT, "tests", "fixtures", "session148", "paged_reads.json"), encoding="utf-8") as f:
@@ -576,9 +578,9 @@ class TheRuleAndTheSwitches(unittest.TestCase):
         for f in (("site", "lib", "chat", "rollup.ts"), ("site", "lib", "chat", "plan.ts"), ("site", "lib", "supabase.ts"), ("site", "scripts", "compare-paged-reads.mjs")):
             self.assertNotRegex(src(*f), r"ASK_DAILY_USD|ASK_MONTHLY_USD|ASK_PER_VISITOR")
         release = src("site", "lib", "release.ts")
-        self.assertIn('"/ask/ercot": "review"', release)
+        self.assertIn(release_line("/ask/ercot"), release)
         # session 166 (the owner's instruction of 8 October 2026): no page is open; this session opened none either
-        self.assertEqual(release.count('": "live"'), 4)  # the owner's four of 30 November 2026 (session 11808), none this page
+        self.assertEqual(release.count('": "live"'), len(OPEN))  # the owner's four of 30 November 2026 (session 11808), none this page
 
     def test_the_method_note_says_what_was_added_and_that_two_are_off(self):
         note = src("docs", "methods", "ask_ercot.md")

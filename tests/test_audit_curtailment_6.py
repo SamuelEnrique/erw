@@ -30,7 +30,10 @@ class ClockWords(unittest.TestCase):
 
     def test_the_peak_hour_moves_on_standard_time(self):
         prof = json.loads(read("site", "data", "curtailment_profile.json"))
-        ms = [m for m in prof["months"] if m.startswith("2026")]
+        # January to October 2026, the months the audit read: from November the year's own peak moves (14:00 on the clock too, on
+        # the file of 22 December 2026), and the page reads its peak from the file
+        ms = [m for m in prof["months"] if "2026-01" <= m <= "2026-10"]
+        self.assertEqual(len(ms), 10)
         clock = [sum(prof["months"][m].get(f"curtailed_solar_mwh_h{h:02d}", 0) + prof["months"][m].get(f"curtailed_wind_mwh_h{h:02d}", 0) for m in ms) for h in range(24)]
         dst = {"03": 24 / 31, "04": 1, "05": 1, "06": 1, "07": 1, "08": 1, "09": 1, "10": 1}
         std = [0.0] * 24

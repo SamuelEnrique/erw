@@ -68,8 +68,8 @@ class TheComponentsDrawn(unittest.TestCase):
         self.assertTrue(m and m.group(1) == m.group(2) and int(m.group(2)) >= 50, self.out[-500:])
 
     def test_the_blank_cells_are_counted_in_the_drawn_pages(self):
-        self.assertRegex(self.out, r"(?m)^ok   the rules table draws 238 blank cells that say license needed: 230 of the 23 held rows, 8 fields of public rows")
-        self.assertRegex(self.out, r"(?m)^ok   the changes open on the newest 12 of 95, and the 4 held are drawn blank \(16 cells\)")
+        self.assertRegex(self.out, r"(?m)^ok   the rules table draws 31 blank cells that say license needed: one a held row \(session 30049; ten until then\), 23 rows, 8 fields of public rows")
+        self.assertRegex(self.out, r"(?m)^ok   the changes open on the newest 12 of 95, and the 4 held are drawn blank \(8 cells\)")
         self.assertRegex(self.out, r"(?m)^ok   the 27 laws and bills and the 1 held, whose four cells are blank")
         self.assertRegex(self.out, r"(?m)^ok   \d+ values and cites of held rows and withheld fields, searched for in the drawn pages: none found")
 
@@ -126,7 +126,7 @@ class TheTab(unittest.TestCase):
         self.assertIn("text-xs italic text-muted\">{label}</button>", blank, "the cell reads its word")
         self.assertIn('if (d.kind === "withheld" || d.kind === "held") return <Blank', parts)
         t = src("site", "app", "cost-of-power", "LargeLoadRules.tsx")
-        self.assertIn('{["Status", "Date", ...FIELDS.map((f) => FIELD_HEAD[f])].map((h) => <td key={h} className="px-2 py-1.5"><Blank tip={HELD_ROW_TIP(l.utility)} what={h} /></td>)}', t)
+        self.assertIn('<td colSpan={2 + FIELDS.length} className="px-2 py-1.5"><Blank tip={HELD_ROW_TIP(l.utility)} what="Every field of this rule" /></td>', t)   # session 30049: once a row
         self.assertIn("<HeldCard rule={l} />", t)
         # a held row's ten cells and the eight fields of public rows: what the table draws blank when every rule is drawn
         with open(os.path.join(SITE, "data", "siting", "large_load_rules.json"), encoding="utf-8") as fh:

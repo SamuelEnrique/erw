@@ -16,7 +16,8 @@ site's own code draws (a figures file written by site/scripts/events-regions-fig
   many with a baseline.
 
 A sum or a mean is taken over the hours the event and the baseline both hold (a pair's own figure: over the hours it
-holds). A figure passes when ours is within half the last digit the page shows. Exit 0 when every figure of every
+holds). A region that holds under nine tenths of the window's hours of demand has no total, percent or highest hour, and is
+not among the regions counted (the method note's rule of session 30047, followed here since session 30070). A figure passes when ours is within half the last digit the page shows. Exit 0 when every figure of every
 event with a file passes (also when no file is on the site yet: nothing to compare, said so), 1 when one does not,
 2 on bad input.
 
@@ -35,6 +36,9 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 REGIONS = ["CAL", "CAR", "CENT", "FLA", "MIDA", "MIDW", "NE", "NW", "NY", "SE", "SW", "TEN", "TEX"]
 SOURCES = ["natural_gas", "coal", "nuclear", "wind", "solar", "hydro", "storage", "other"]
+
+
+HOURS_ENOUGH = 0.9  # docs/methods/events.md: under this share of the window's hours a region is told no total
 
 
 def num(v):
@@ -76,8 +80,9 @@ def expected(file):
         base = r.get("baseline") or {}
         demand = r.get("demand_mw") or []
         out[f"wc|{code}|hours"] = float(sum(1 for v in demand if num(v)))
+        enough = out[f"wc|{code}|hours"] >= HOURS_ENOUGH * file["hours"]["n"]
         d = both(demand, base.get("demand_mw"))
-        if d:
+        if d and enough:
             n, a, b = d
             out[f"wc|{code}|demand_gwh"] = a * step / 1000
             if b != 0:
@@ -87,7 +92,7 @@ def expected(file):
                 if abs(pct) >= 5:
                     hit += 1
         held = [(v, i) for i, v in enumerate(demand) if num(v)]
-        if held:
+        if held and enough:
             top = max(v for v, _ in held)
             at = next(i for v, i in held if v == top)  # the first hour at the highest value
             out[f"wc|{code}|peak_mw"] = top

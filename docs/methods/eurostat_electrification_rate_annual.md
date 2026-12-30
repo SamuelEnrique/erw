@@ -1,4 +1,4 @@
-# Europe's rate of electrification, 1990 to 2023 (Eurostat's nrg_ind_re)
+# Europe's rate of electrification, from 1990 (Eurostat's nrg_ind_re)
 
 Energy Research Warehouse (ERW), method note written in session 2815 (chain 143) for a table first written on 26 October 2026 (session 2806).
 

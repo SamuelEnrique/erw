@@ -21,7 +21,7 @@ Exports are domestic and foreign merchandise together, which is what the Bureau 
 the commodity's own totals of the same file, and a year's months to the year-to-date figure of its newest file. A zero is the
 Bureau's own (a country with exports earlier in the year and none in the month); a country the file does not list has no row.
 
-    python warehouse/connectors/census_wood_pellet_exports.py [--offline | --fresh] [--start 2023-01]
+    python warehouse/connectors/census_wood_pellet_exports.py [--offline | --whole] [--start 2023-01]
 
 A file is about 130 MB, most of it a program for Windows. It is read as it arrives and the connection is closed once the four
 members are in, after some 35 MB; the wood pellet records alone are kept in warehouse/raw. A month the table already holds is not
@@ -208,7 +208,7 @@ def off(frame, year, ytd):
 def main(argv=None):
     ap = argparse.ArgumentParser(description="US exports of wood pellets by country, a month (US Census Bureau)")
     ap.add_argument("--offline", action="store_true", help="the saved records only, no request")
-    ap.add_argument("--fresh", action="store_true", help="ask every month again")
+    ap.add_argument("--whole", action="store_true", help="ask every month again (not --fresh: the refresh gives that, and the held months stand)")
     ap.add_argument("--start", default=FIRST, help="the first month, YYYY-MM")
     ap.add_argument("--out-dir", help="a trial: the table under this folder, not warehouse/output")
     args = ap.parse_args(argv)
@@ -230,6 +230,7 @@ def main(argv=None):
         if asked[0] >= CEILING:
             raise RuntimeError(f"the ceiling of {CEILING} requests is reached; run again, the months read are saved")
         asked[0] += 1
+        ip.refresh_gate(url)      # session 30103: the plain session goes round the shared check of robots, pauses and closed hosts
         time.sleep(PAUSE)
         return web.request(method, url, headers=UA, timeout=ip.budget_timeout(url, 180), stream=True, allow_redirects=False)
 
@@ -237,7 +238,7 @@ def main(argv=None):
         """The records of one month and where they came from; SourceGap when the Bureau has no such file."""
         url = url_of(month)
         saved = url + "#wood_pellets"      # the records kept, not the file
-        hit = None if (again or args.fresh) and not args.offline else ip.raw_cached(CONNECTOR, saved)
+        hit = None if (again or args.whole) and not args.offline else ip.raw_cached(CONNECTOR, saved)
         if hit:
             log(f"  {month}: the saved records")
             return unpack(hit[0]), hit[1]
@@ -265,7 +266,7 @@ def main(argv=None):
         if ip.paused(CONNECTOR) or ip.paused("census") or ip.paused_host(HOST):
             raise RuntimeError(f"{HOST} is paused (warehouse/metadata/paused_sources.csv): no request made")
         path = os.path.join(ip.OUT_DIR, NAME + ".csv")
-        old = ip.read_series(path, COLS) if os.path.exists(path) and not args.fresh else pd.DataFrame(columns=COLS)
+        old = ip.read_series(path, COLS) if os.path.exists(path) and not args.whole else pd.DataFrame(columns=COLS)
         for y in (str(now.year - 1), str(now.year - 2)):      # an ended year the Bureau has issued again
             v = old.loc[old["ts_utc"].str[:7] == f"{y}-12", "vintage"]
             if args.offline or not len(v):

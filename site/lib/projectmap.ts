@@ -259,6 +259,7 @@ type SourceFace = Pick<MapFile, "tables" | "vintage" | "vintages" | "built">;
 export function sourceTables(f: SourceFace, kind: SourceKind): string[] {
   if (kind === "all") return f.tables;
   if (kind === "units") return f.tables.filter((t) => t.startsWith("eia860m"));
+  // session 30042: while datacenter_facilities is held for a license the file neither holds nor names it
   return f.tables.filter((t) => (kind === "queue" ? t === "energy_projects" : t === "datacenter_facilities"));
 }
 /** The vintage of a kind's rows: EIA's month for the units, the day of the queue's and the tracker's rows, the build day for all. */
@@ -271,7 +272,7 @@ export function sourceVintage(f: SourceFace, kind: SourceKind): string {
 export const sourceOf = (f: SourceFace, kind: SourceKind, rule: string): string => `${sourceTables(f, kind).join(",")}|${sourceVintage(f, kind)}|${rule}`;
 /** The tip's words for the same figure. */
 export function sourceWords(f: SourceFace, kind: SourceKind, rule: string): string {
-  const what = kind === "units" ? "EIA-860M's operating and planned generators" : kind === "queue" ? "the interconnection queue positions" : kind === "datacenter" ? "the datacenter tracker's facilities" : "the four tables";
+  const what = kind === "units" ? "EIA-860M's operating and planned generators" : kind === "queue" ? "the interconnection queue positions" : kind === "datacenter" ? "the datacenter tracker's facilities" : `the ${f.tables.length === 4 ? "four" : "three"} tables`;
   const tables = sourceTables(f, kind).join(" and ");
   const when = kind === "units" ? `EIA's inventory of ${f.vintage}` : kind === "all" ? `built ${f.built.slice(0, 10)}` : `vintage ${sourceVintage(f, kind)}`;
   return `Computed in your browser from the page's own copy of ${what} (${tables}, ${when}, the copy built ${f.built.slice(0, 10)}), ${rule}. Nothing is read from the live set for this figure.`;

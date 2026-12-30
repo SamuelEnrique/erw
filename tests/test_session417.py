@@ -59,7 +59,7 @@ class TheYearAxis(unittest.TestCase):
         s = src("site", "components", "TimeChart.tsx")
         self.assertIn('return x === "year" ? yearTicks(t0, t1, n) : Array.from({ length: n }, (_, i) => t0 + ((t1 - t0) * i) / (n - 1));', s)
         # a label is anchored to an edge on a year axis only where its tick is that edge; other axes as they were
-        self.assertIn('textAnchor={x === "year" ? (t === t0 ? "start" : t === t1 ? "end" : "middle") : i === 0 ? "start" : i === xTicks.length - 1 ? "end" : "middle"}', s)
+        self.assertIn('textAnchor={x === "year" || x === "minute" ? (t === t0 ? "start" : t === t1 ? "end" : "middle") : i === 0 ? "start" : i === xTicks.length - 1 ? "end" : "middle"}', s)
 
     def test_every_caller_puts_a_years_point_on_1_january(self):
         for parts in CALLERS:
