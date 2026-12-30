@@ -4,14 +4,16 @@ Energy Research Warehouse (ERW). Everything is on the branch `wip/c1002-thesis-l
 
 **30 December (chain 1012, the lab desktop):** you said you cannot judge a design from stills and want to click through real pages. The branch now holds main as of 29 December, the full build passes, and the pages are made ready for the landing desk to put on the live site as pages in review: nothing a visitor can open, in no menu, kept from search engines. When they are landed, open `/internal/unlock` on the live site once and then the addresses in the table below. Whether the desk may land them is the first line of `docs/state/progress_c1002.md` on this branch. The LNG pages were read once more, across pages, and mended.
 
+**The new look replaces nothing, so two addresses moved.** `/thesis` and `/thesis/us-lng-export-terminals` are pages main already draws, and the desk lands only what replaces nothing. They draw as before. The new front page is `/thesis/paper`, and the LNG report in the new look is `/thesis/paper/us-lng-export-terminals`; you can open the old and the new side by side. Geothermal and AI power keep their addresses, which are new. When you pick the look, moving it onto the two old addresses is a small change, and it is yours to order.
+
 **The five steps you set on 25 December:** AI power is drawn, all twenty pages; geothermal stands on version 7; the theses and the fifteen tools carry the front page's own head, foot and type as they stood at its pass 48; the reads of AI power are below; every page has a still.
 
 ## What there is
 
 | Page | Address on a local build, with the internal cookie | Stills, desk beside phone |
 |---|---|---|
-| The landing page, now with three theses | `/thesis` | `design-2026-12-25/stills/landing/` |
-| US LNG export terminals, nine pages, finished | `/thesis/us-lng-export-terminals` | `design-2026-12-25/stills/lng/` |
+| The landing page, now with three theses | `/thesis/paper` (it opens `/thesis?look=paper`; until 30 December it stood at `/thesis`) | `design-2026-12-25/stills/landing/` |
+| US LNG export terminals, nine pages, finished | `/thesis/paper/us-lng-export-terminals` (until 30 December at `/thesis/us-lng-export-terminals`) | `design-2026-12-25/stills/lng/` |
 | Next-generation geothermal, 22 pages, draft | `/thesis/next-generation-geothermal` | `design-2026-12-25/stills/geothermal/` |
 | **On-site power for AI datacenters, 20 pages, draft, new** | `/thesis/on-site-power-for-ai-datacenters` | `design-2026-12-25/stills/aipower/` |
 | Fifteen tool pages in the same look | `/design/look/ev` and fourteen more | `design-2026-12-25/stills/tools/`; the account is `design-2026-12-24/look_pages.md` |

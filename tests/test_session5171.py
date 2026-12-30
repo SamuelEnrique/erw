@@ -68,6 +68,7 @@ class ARedirectGoesWhereTheCodeSays(unittest.TestCase):
         self.assertEqual(sorted(seen), ["app/data/methods/page.tsx", "app/play/battery/page.tsx", "app/thesis/paper/page.tsx"], "a page now redirects: read where to, then list it here")
         self.assertTrue(all(a.startswith('"/play/battery?mode=normal"') for a in seen["app/play/battery/page.tsx"]))
         self.assertTrue(all(a.startswith('"/data#methods"') for a in seen["app/data/methods/page.tsx"]))
+        self.assertTrue(all(a.startswith('"/thesis?look=paper"') for a in seen["app/thesis/paper/page.tsx"]))
 
     def test_no_destination_is_read_from_the_address(self):
         for f in site_files():
