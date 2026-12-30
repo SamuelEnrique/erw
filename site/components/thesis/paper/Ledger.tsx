@@ -1,0 +1,7 @@
+// Energy Research Warehouse (ERW) site, chain 1002 (session 44025; in a file of its own since 44101): a table of short words. On a phone each
+// row is a small block with its heads in front of the cells.
+import { Fragment, type ReactNode } from "react";
+
+export function Ledger({ cap: name, cols, rows, num = [], say = [], group, ids }: { ids?: string[]; cap: string; cols: string[]; rows: ReactNode[][]; num?: number[]; say?: number[]; group?: { col: number; of: string[]; part?: { at: number; say: string } } }) {
+  return <table className="ledger"><caption className="sr">{name}</caption><thead><tr>{cols.map((c, i) => <th key={c} scope="col" data-in={group?.col === i ? 1 : undefined} data-num={num.includes(i) ? 1 : undefined}>{c}</th>)}</tr></thead><tbody>{rows.map((r, k) => <Fragment key={k}>{group?.part?.at === k ? <tr className="grp part" aria-hidden="true"><th colSpan={cols.length}>{group.part.say}</th></tr> : null}{group && (group.of[k] !== group.of[k - 1] || group.part?.at === k) ? <tr className="grp" aria-hidden="true"><th colSpan={cols.length}>{group.of[k]}</th></tr> : null}<tr id={ids?.[k]} tabIndex={ids ? -1 : undefined}>{r.map((q, i) => (i ? <td key={i} data-in={group?.col === i ? 1 : undefined} data-h={cols[i]} data-num={num.includes(i) ? 1 : undefined} data-say={say.includes(i) ? 1 : undefined} data-none={q === "" ? 1 : undefined}>{q}</td> : <th key={i} scope="row">{q}</th>))}</tr></Fragment>)}</tbody></table>;
+}
