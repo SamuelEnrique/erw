@@ -56,3 +56,29 @@ Session 203 (12 October 2026) was the first to use Impeccable, UI/UX Pro Max, fr
 - **Two of them fetch at use.** web-design-guidelines reads its rules from `raw.githubusercontent.com` each time; AccessLint's MCP server starts through `npx` and can download a newer version. In a session whose prompt says "Pulls: none", say so in the report or use the copy kept in `runs/session201/vercel-skills/guidelines_command.md`.
 - **A tool's finding is a reading, not a ruling.** Pages recommend nothing; a change of words or structure a tool asks for goes under "For Samuel's ruling".
 - **shadcn MCP and Bencium are not installed** (session 540, `docs/reviews/tooling-shadcn-bencium-2026-10-21.md`: evaluated, both "no", the installation Samuel's). UI/UX Pro Max's `ui-styling` skill tells a session to run `npx shadcn@latest init` and `add`: a session does not, since that writes a second theme beside `site/app/tokens.css` (round corners, a dark mode, animation). Its `shadcn_add.py` refuses while `site/components.json` does not exist; no session creates that file.
+
+## Skills in the repository (chain 985, session 33000, 21 December 2026)
+
+Samuel's word of 21 December 2026: these at project level, in `.claude/skills/`, never at user level. NVIDIA SkillSpector
+(static, `--no-llm`) was to scan each first. It does not install on `samueloldlaptop`: its YARA part has no build for
+Python 3.14, there is no compiler, and Windows Application Control refuses the Python 3.13 it could use. So, by the same
+word, every file was read whole instead and what it runs, fetches and writes was written down
+(`docs/state/c985/skills/`). `detect.js`'s long patterns were skimmed as patterns; every line was looked at for code. The
+copies hold a comma or a colon where the originals had an em dash (161 of them); each folder carries its license (MIT).
+
+| Skill | From, at commit | Used for | Runs, fetches, writes |
+|---|---|---|---|
+| `hallmark` | nutlope/hallmark, `04977e1` | `audit` and `polish` of a page, started by name only. The SKILL.md is the ERW's own wrapper: no theme, photograph, font or stamp of Hallmark's, and the brand waives any gate it differs from | `sloplint.mjs`, static: reads the given files, no request, no write. Its render check needs puppeteer-core, which is not here |
+| `unslop-anything` | erkamyaman/unslop-anything, `59542e4` | `review` of a page, no edits. Told each time to save no visit (it would write `.unslop-anything/`) | `detect.js`: reads the given folder, no request, no write without `--sarif` (not used). Exit 2 is findings |
+| `animate`, `animation-performance`, `choreograph`, `review-animations` | emilkowalski/skills, `82d613b` | Motion: what to move, how long, which easing, when not to; a review of a motion before it is shown | Words only |
+| `gsap-core`, `gsap-react`, `gsap-performance`, `gsap-timeline` | greensock/gsap-skills, `aed9cfd` | Reading, if a motion needs a timeline CSS cannot hold | Words only. **The gsap library is not installed**: it would be a new dependency, its license is its maker's own and has not been read here, and it is for Samuel to allow |
+
+**Left out, and why.** genjutsu (AThevon/genjutsu): its condition was a clean scan, and no scan ran. Of Hallmark: its
+installers and its edit hook, its image generation (asks for `TOGETHER_API_KEY`), its capture script, themes and photo
+library. Of unslop-anything: its hook, its record script, its styles and mobile guides. Of emilkowalski/skills:
+`fix-layout-shift` (installs packages and keeps a login), `learn-taste` (reads past conversations in the home folder),
+`break-ui` and `prototype` (put invented data in a page), `pick-ui-library` (installs packages), `ui-research` (browses
+other products), and the ones for Expo, Swift and Sonner. Of gsap-skills: ScrollTrigger, plugins, utils and other
+frameworks: nothing here needs them.
+
+None of these is a gate. Their findings on words or structure go to Samuel, as every tool's do.

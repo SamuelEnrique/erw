@@ -1,0 +1,23 @@
+"use client";
+// Chain 985 (session 33034), What a battery saves a customer, direction A: the battery grows from nothing to one and a half times the peak, and the line says what each size
+// saves in a year. The arithmetic is the full page's own function.
+import { useRef } from "react";
+import { Note, Say, Slide, useRun } from "../_lib/stage";
+import { Boxes, dollars, useBill, year } from "../_lib/battery";
+
+const N = 24;
+export function Size() {
+  const bill = useBill(), P = bill.x.peakKw, box = useRef<HTMLDivElement>(null), run = useRun(box, N, 8400), MAX = 1.5 * P, kw = (i: number) => (MAX * i) / N, at = (k: number) => (k <= 0 ? { all: 0, peak: 0, shift: 0, kw: 0 } : year({ ...bill.x, batteryKw: k, batteryKwh: 4 * k })), pts = Array.from({ length: N + 1 }, (_, i) => at(kw(i))), i = run.at, v = pts[i], top = Math.max(1, ...pts.map((p) => p.all)) * 1.08, per = i ? v.all / kw(i) : 0, x = run.calm || run.ended ? i : run.x, now = at((MAX * x) / N), most = pts[N].all, enough = Array.from({ length: 301 }, (_, q) => (MAX * q) / 300).find((q) => at(q).all >= most - 1) ?? MAX, past = i > 0 && kw(i) > enough, size = Math.round(kw(i)).toLocaleString("en-US");
+  return (
+    <div ref={box}>
+      <div className="min-h-[182px] sm:min-h-[90px]"><Say wide={60}>{i === 0 ? <>No battery yet. The demand charge alone is {dollars(12 * P * bill.x.demandCharge)} a year.</> : past ? <>A battery of {size} kW takes off <span className="whitespace-nowrap tabular-nums text-accent">{dollars(v.all)}</span> a year. One of about {Math.round(enough).toLocaleString("en-US")} kW would do the same.</> : <>A battery of {size} kW, full for four hours, takes <span className="whitespace-nowrap tabular-nums text-accent">{dollars(v.all)}</span> a year off the bill: {dollars(per)} for each kW.</>}</Say></div>
+      <div className="mt-3 flex gap-2"><div aria-hidden="true" className="relative text-right text-xs tabular-nums text-muted" style={{ flex: "0 0 58px" }}>{[0, 0.5, 1].map((q) => <span key={q} className="absolute right-0" style={{ top: `${100 - (100 * q) / 1.08}%`, transform: "translateY(-60%)" }}>{dollars((q * top) / 1.08)}</span>)}</div>
+        <div className="relative min-w-0 flex-1" style={{ height: "clamp(190px, 20vw, 240px)" }}><svg viewBox="0 0 1000 300" preserveAspectRatio="none" role="img" aria-label={`Saved in a year by size of battery, up to ${Math.round(MAX)} kW: it stops growing at ${dollars(most)}, near ${Math.round(enough)} kW`} className="absolute inset-0 h-full w-full"><path d={`M0,300L${pts.slice(0, Math.floor(x) + 1).map((p, q) => `${(1000 * q) / N},${300 - (300 * p.peak) / top}`).join("L")}L${(1000 * x) / N},${300 - (300 * now.peak) / top}L${(1000 * x) / N},300Z`} fill="var(--color-ink)" /><path d={`M${pts.slice(0, Math.floor(x) + 1).map((p, q) => `${(1000 * q) / N},${300 - (300 * p.all) / top}`).join("L")}L${(1000 * x) / N},${300 - (300 * now.all) / top}L${(1000 * x) / N},${300 - (300 * now.peak) / top}L${pts.slice(0, Math.floor(x) + 1).map((p, q) => `${(1000 * q) / N},${300 - (300 * p.peak) / top}`).reverse().join("L")}Z`} fill="var(--color-accent)" /><path d={`M${pts.map((p, q) => `${(1000 * q) / N},${300 - (300 * p.all) / top}`).join("L")}`} fill="none" stroke="#CFC5B4" strokeWidth={2} vectorEffect="non-scaling-stroke" /><line x1="0" x2="1000" y1="299.5" y2="299.5" stroke="var(--color-ink)" vectorEffect="non-scaling-stroke" /></svg></div></div>
+      <div aria-hidden="true" className="mt-1 flex justify-between text-xs" style={{ marginLeft: 66 }}><span>no battery</span><span>{Math.round(MAX / 2).toLocaleString("en-US")} kW</span><span>{Math.round(MAX).toLocaleString("en-US")} kW</span></div>
+      <p className="m-0 mt-1 flex flex-wrap gap-x-6 text-sm"><span className="flex items-center gap-2"><span aria-hidden="true" className="inline-block bg-ink" style={{ width: 12, height: 12 }} />a lower peak</span><span className="flex items-center gap-2"><span aria-hidden="true" className="inline-block bg-accent" style={{ width: 12, height: 12 }} />cheaper hours</span><span className="text-muted">saved in a year</span></p>
+      <Boxes bill={bill} />
+      <Slide run={run} now={`${size} kW`}><strong>{size} kW</strong></Slide>
+      <Note>What the battery saves, not what it costs. It holds four hours, runs once on 21 days a month and gives back 86 percent of what it takes. 85 percent of its power is counted off the peak, after a study of 98 buildings (NREL, 2015). Here every kW earns the same until the peak is gone; in a real building the peak gets wider as it gets lower, so each kW earns less than the one before. A real tariff has seasons, ratchets and riders that this does not know. The arithmetic is that of the full calculator.</Note>
+    </div>
+  );
+}
