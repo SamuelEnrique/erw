@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { cookies } from "next/headers";
 import { notFound } from "next/navigation";
 import { News } from "@/components/news/News";
-import { BlockView } from "@/components/thesis/reportview/Blocks";
+import { BlockView } from "@/components/thesis/paper/Blocks";
 import { ReportFoot, ReportHead } from "@/components/thesis/paper/Head";
 import { PaperShell, type PaperPage } from "@/components/thesis/paper/PaperShell";
 import { Sources } from "@/components/thesis/paper/Pages";
