@@ -99,7 +99,10 @@ def read_day_ahead(in_dir, tables, entities, log):
 
 def shapes(iso, raw_dir, in_dir, gens, mr, cj, log):
     """The fuel's output per MW of nameplate by hour (UTC), as the seller's model builds it."""
-    found = sorted(glob.glob(os.path.join(raw_dir, "*", f"*_{BA[iso]}.xlsx")))
+    # Chain 1013 (session 49302): a file of no bytes is no workbook (warehouse/scheduled.py counts them the same way). On
+    # 28 December 2026 the drive was full, the week's download left two folders holding only empty CISO files, and this
+    # took the newest of them: "File is not a zip file" each night after, with the workbook of 22 December beside it
+    found = sorted(p for p in glob.glob(os.path.join(raw_dir, "*", f"*_{BA[iso]}.xlsx")) if os.path.getsize(p) > 0)
     if not found:
         raise RuntimeError(f"{iso}: no workbook of {BA[iso]} under {raw_dir}")
     wb = found[-1]
