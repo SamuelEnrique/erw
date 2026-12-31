@@ -1,6 +1,6 @@
 {
- "built_at_utc": "2026-12-19T16:31:10Z",
- "as_of": "2026-12-19",
+ "built_at_utc": "2026-12-31T16:49:49Z",
+ "as_of": "2026-12-31",
  "tables": {
   "large_load_rules": 44,
   "large_load_rules_internal": 79
@@ -2825,7 +2825,7 @@
    ],
    "all_grids": false,
    "why_here": "A statewide rule. Virginia's investor-owned utilities (Dominion Energy Virginia, Appalachian Power) are in PJM.",
-   "in_motion": true
+   "in_motion": false
   },
   {
    "id": "papuc:L-2025-3059032:proceeding:0ebb127b0c",
