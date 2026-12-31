@@ -1,0 +1,330 @@
+# The design roadmap: what the sitting of 31 December needs
+
+Energy Research Warehouse (ERW), chain 1014, sessions 34200 to 34204, portable-laptop, 31 December 2026. For Samuel and Claude, to set the roadmap of the build of 1 to 3 January. It builds nothing and lands nothing. Model spend USD 0.
+
+## The answers, in one screen
+
+1. **The count.** The pages are as crowded as he says, and the new designs are more crowded than the pages they replace: the new front page holds 2,553 words against the old home page's 578, with 322 on the first screen and 815 in its sources block. The median working page shows 1,180 words.
+2. **News.** There is no current news to reuse: nothing has been scored since 12 November and outlets' headlines are under a license hold. What is fresh and good-looking is the warehouse's own: the daily chart (to 30 December), 14 approved findings, 16 more that wait for his yes.
+3. **The grid.** The design is an article about one week, not the tool. Of the tool's 26 routes it draws 4, links to none and leaves 20 unreachable.
+4. **The tools.** He is right. The eight motion skills were read once and applied to no page. Of the visual skills only two ran, as checkers after the drawing. And the rules forbade motion: "No motion" in the brand, "Motion only where it is the data" in the spec of 24 December.
+5. **Ten sites.** On all ten one visual owns the first screen and the words are a few dozen. Sources are never a section.
+6. **Proposals.** Three home pages that differ in kind (the map as the page, the news as the page, the tools as the page); six tabs with sub-tabs in place of ten links; a word budget by page type held by a test, and every source behind its citation.
+7. **The build.** Three days finish the home page, the menu, the citation card and about fifteen pages cut to budget. Not the whole site's text, not outlets' news, not the reports.
+
+**What needs his word on 31 December** is listed at the head of section 7: six decisions.
+
+## 1. The count
+
+**The answer.** Samuel is right, and the new designs made it worse, not better. The median working page shows 1,180 words and puts 263 of them on the first screen of a laptop. Each new design holds more words than the page it would replace:
+
+| The page | Main today | The new design | Its sources block |
+|---|---|---|---|
+| Home | `/`: 578 words | `/design/front`: 2,553 words, 322 on the first screen | 815 words |
+| The grid | `/grid`: 850 | `/design/grid`: 2,824, 399 on the first screen | 726 |
+| The price board | `/board`: 1,642 | `/design/board`: 3,281, and 357 controls | 993 |
+| Thesis Builder | `/thesis`: 1,595 | `/thesis/paper`: 3,681 | 209 |
+| A tool in the frame | `/cost-of-power`: 2,522 | `/design/look/datacenters`: 2,592, 66 controls | 901 |
+
+Five more facts from the table:
+
+- **Words.** Of 124 working pages (main, the new designs and the frame, without the reference pages under `/data`, `/terms` and `/privacy`), 111 hold over 300 words, 68 over 1,000 and 35 over 2,000.
+- **First screen.** 121 of the 124 show more than 70 words on the first screen at 1440. All 124 show more than 40 at 390. The sites of section 5 keep the words around their first visual to a few dozen.
+- **Sources and methods.** 106 of the 124 carry such a block. Together the blocks hold 72,880 words, against 196,772 words a reader sees on those pages with nothing opened: more than a third as much again, most of it in folds at the foot.
+- **Controls.** 13 working pages hold more than 50 controls. `/policy` holds 416, the new board 357, `/research` 162.
+- **Motion.** No working page had one CSS or browser animation running when read. Nine of chain 985's drafts did. The map's dots on the front and grid designs are drawn by script on a canvas and are the only motion.
+
+**How it was counted.** Session 34200, 31 December 2026, 06:22 to 06:43 UTC, from the live site through the internal view, in headless Chrome at 1440 by 900 and 390 by 844, each page scrolled once to its foot and back (`runs/c1014/count.mjs`, kept outside git). 285 addresses were asked: every page of `site/app` with no parameter, every line of the release list, the fifteen framed tool pages, and one example of each page with a parameter. 272 different pages were read; 11 addresses redirect to a page already counted; `/reports` is not a page; `/companies/rows` did not load.
+
+- **Words** are the words a reader sees with nothing opened, the menu bar and foot included (a closed menu or fold adds nothing).
+- **First screen** is the words inside the first window before any scroll, at each width. The head's own words are in it: 30 to 150 at 1440 on main, where the menu and the grid tabs stand, about 37 on the new head.
+- **Charts** are drawings, canvases and pictures at least 160 by 90 pixels.
+- **Controls** are buttons, selects, inputs, tabs, sliders and folds outside the head and foot. Links are not counted.
+- **Sources and methods words** are every word, closed folds included, under a heading such as "Sources and methods", "Tables and fine print", "Tables and licenses", "Decisions on this page", "what each figure counts", "A confession", "Faults in our sources", "Method", "Notes", or in a line that begins "Source:". So this column can pass the Words column on a page that folds its sources away (`/datacenters`: 1,666 against 1,682).
+- **Limits.** A tabbed page is counted as it opens, on its first tab: a thesis report or `/storage` holds more behind its tabs. A draft of chain 985 is one screen by design, which is why its counts are small. The sources rule is by heading, so a methods paragraph under an unlisted heading is missed and the true figure is higher.
+
+**By kind of page:**
+
+| Kind | Pages | Median words | Most words | Median first screen, 1440 | Median first screen, 390 | Median charts | Median controls | Median sources words | Pages with a sources block | Median screens tall |
+|---|---|---|---|---|---|---|---|---|---|---|
+| main | 118 | 1,195 | 117,934 | 268 | 135 | 1 | 8 | 438 | 93 | 4.3 |
+| new design | 5 | 2,824 | 3,681 | 305 | 128 | 9 | 16 | 726 | 5 | 6.5 |
+| new frame | 15 | 1,267 | 4,723 | 274 | 124 | 1 | 27 | 736 | 13 | 4.6 |
+| draft (chain 985) | 134 | 235 | 774 | 179 | 83 | 0 | 3 | 0 | 2 | 1.2 |
+
+**Every page, most words first** (272 rows; "from" names the address asked where it redirects):
+
+| # | Page | Kind | Words | First screen, 1440 | First screen, 390 | Charts | Controls | Sources and methods words | Screens tall, 1440 / 390 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | `/data/licenses` | main | 117,934 | 286 | 265 | 0 | 0 | 9 | 426.5 / 695.1 |
+| 2 | `/data/methods/generator_earns_algorithm` | main | 27,769 | 371 | 179 | 0 | 0 | 110 | 63.9 / 136.3 |
+| 3 | `/data/methods/battery_earns_algorithm` | main | 24,343 | 398 | 180 | 0 | 0 | 0 | 55.9 / 115.4 |
+| 4 | `/data/methods/grid_network` | main | 19,940 | 231 | 105 | 0 | 0 | 0 | 49.9 / 93.5 |
+| 5 | `/data/methods/datacenter_pays_algorithm` | main | 16,938 | 409 | 183 | 0 | 0 | 0 | 41.5 / 81.3 |
+| 6 | `/data/standard` | main | 11,845 | 285 | 181 | 0 | 0 | 0 | 30.0 / 58.3 |
+| 7 | `/data/methods/battery_stack` | main | 10,185 | 258 | 156 | 0 | 0 | 0 | 27.9 / 56.8 |
+| 8 | `/data/faults` | main | 8,571 | 334 | 220 | 0 | 0 | 20 | 21.8 / 36.3 |
+| 9 | `/policy` | main | 7,639 | 583 | 164 | 2 | 416 | 64 | 25.6 / 49.7 |
+| 10 | `/equities` | main | 6,978 | 142 | 71 | 2 | 17 | 16 | 34.8 / 40.2 |
+| 11 | `/contracts` | main | 6,570 | 343 | 204 | 0 | 4 | 1,434 | 32.1 / 36.4 |
+| 12 | `/design/look/research` | new frame | 4,723 | 122 | 83 | 21 | 162 | 1,840 | 17.0 / 25.5 |
+| 13 | `/research` (from `/analysis`) | main | 4,659 | 87 | 62 | 21 | 162 | 1,840 | 16.0 / 23.2 |
+| 14 | `/supply` | main | 4,407 | 361 | 145 | 14 | 38 | 807 | 11.1 / 17.3 |
+| 15 | `/forecast` | main | 4,254 | 178 | 81 | 6 | 30 | 36 | 14.4 / 23.5 |
+| 16 | `/data/methods/cost_of_power` | main | 3,998 | 283 | 187 | 0 | 0 | 0 | 12.2 / 21.0 |
+| 17 | `/cost-of-power/battery/awards` | main | 3,799 | 354 | 160 | 1 | 8 | 1,475 | 9.3 / 14.4 |
+| 18 | `/design/look/generators` | new frame | 3,762 | 327 | 154 | 2 | 74 | 1,180 | 9.7 / 15.6 |
+| 19 | `/data/methods/storage` | main | 3,742 | 176 | 111 | 0 | 0 | 0 | 12.0 / 20.9 |
+| 20 | `/cost-of-power/seller` (from `/cost-of-power/seller/v2`) | main | 3,686 | 301 | 121 | 2 | 74 | 1,180 | 9.4 / 16.6 |
+| 21 | `/thesis?look=paper` (from `/thesis/paper`) | new design | 3,681 | 246 | 123 | 5 | 7 | 209 | 7.9 / 16.7 |
+| 22 | `/design/look/batteries` | new frame | 3,550 | 371 | 144 | 1 | 73 | 798 | 8.7 / 13.9 |
+| 23 | `/cost-of-power/battery` | main | 3,477 | 334 | 124 | 1 | 73 | 798 | 8.4 / 14.9 |
+| 24 | `/reports/draft/ai-gigawatts` | main | 3,311 | 476 | 260 | 4 | 0 | 90 | 8.3 / 11.8 |
+| 25 | `/design/board` | new design | 3,281 | 300 | 130 | 11 | 357 | 993 | 9.6 / 22.2 |
+| 26 | `/grid?grid=caiso` (from `/grid/caiso`) | main | 3,179 | 298 | 69 | 3 | 37 | 717 | 12.4 / 18.6 |
+| 27 | `/design/grid` | new design | 2,824 | 399 | 128 | 19 | 34 | 726 | 6.5 / 16.1 |
+| 28 | `/grid/caiso/alerts` | main | 2,763 | 398 | 190 | 40 | 2 | 978 | 8.6 / 19.1 |
+| 29 | `/design/look/datacenters` | new frame | 2,592 | 171 | 114 | 1 | 66 | 901 | 8.9 / 14.9 |
+| 30 | `/design/look/curtailment` | new frame | 2,578 | 407 | 146 | 8 | 19 | 817 | 12.5 / 17.3 |
+| 31 | `/design/front` | new design | 2,553 | 322 | 112 | 9 | 16 | 815 | 5.3 / 14.0 |
+| 32 | `/curtailment` (from `/curtailment/v2`) | main | 2,539 | 372 | 176 | 8 | 19 | 817 | 12.0 / 17.7 |
+| 33 | `/events/elliott-2022` | main | 2,529 | 379 | 255 | 16 | 36 | 1,246 | 8.7 / 14.4 |
+| 34 | `/cost-of-power` | main | 2,522 | 150 | 78 | 1 | 66 | 901 | 8.6 / 14.8 |
+| 35 | `/events/cold-2026` | main | 2,409 | 383 | 249 | 14 | 31 | 1,317 | 9.0 / 13.6 |
+| 36 | `/events/cold-2025` | main | 2,382 | 357 | 224 | 14 | 31 | 1,317 | 9.0 / 13.6 |
+| 37 | `/grid?grid=ercot` (from `/grid/ercot`) | main | 2,267 | 242 | 75 | 5 | 39 | 752 | 10.5 / 15.6 |
+| 38 | `/events/covid-2020` | main | 2,185 | 316 | 200 | 14 | 31 | 1,363 | 8.3 / 12.7 |
+| 39 | `/congestion` | main | 2,119 | 255 | 91 | 3 | 14 | 782 | 7.6 / 11.0 |
+| 40 | `/grid?grid=spp` (from `/grid/spp`) | main | 2,113 | 233 | 92 | 5 | 38 | 747 | 10.5 / 15.2 |
+| 41 | `/severance` | main | 2,091 | 394 | 233 | 0 | 13 | 1,305 | 3.4 / 7.5 |
+| 42 | `/design/look/home-battery` | new frame | 2,088 | 199 | 141 | 0 | 5 | 134 | 4.6 / 7.8 |
+| 43 | `/grid?grid=pjm` (from `/grid/pjm`) | main | 2,033 | 212 | 91 | 5 | 35 | 656 | 9.9 / 14.4 |
+| 44 | `/events/caiso-heat-2020` | main | 2,011 | 399 | 236 | 7 | 18 | 1,217 | 7.1 / 9.6 |
+| 45 | `/play/battery` | main | 2,003 | 317 | 139 | 0 | 5 | 134 | 4.3 / 6.8 |
+| 46 | `/events/ercot-heat-2023` | main | 1,997 | 361 | 240 | 8 | 20 | 1,228 | 7.7 / 10.1 |
+| 47 | `/prices/compare` | main | 1,954 | 317 | 161 | 1 | 6 | 921 | 5.5 / 9.2 |
+| 48 | `/events/east-heat-2025` | main | 1,952 | 319 | 200 | 10 | 23 | 1,215 | 7.4 / 10.8 |
+| 49 | `/grid?grid=nyiso` (from `/grid/nyiso`) | main | 1,950 | 222 | 75 | 5 | 35 | 659 | 9.7 / 14.1 |
+| 50 | `/grid?grid=miso` (from `/grid/miso`) | main | 1,941 | 199 | 74 | 5 | 34 | 681 | 9.9 / 14.2 |
+| 51 | `/grid?grid=isone` (from `/grid/isone`) | main | 1,940 | 225 | 73 | 5 | 36 | 693 | 9.8 / 14.2 |
+| 52 | `/events/uri-2021` | main | 1,933 | 337 | 217 | 8 | 21 | 1,257 | 7.5 / 9.7 |
+| 53 | `/events/caiso-heat-2022` | main | 1,885 | 282 | 145 | 7 | 17 | 1,198 | 7.4 / 9.8 |
+| 54 | `/thesis/next-generation-geothermal` | main | 1,808 | 278 | 128 | 1 | 24 | 2,051 | 4.3 / 9.6 |
+| 55 | `/ai-energy` | main | 1,786 | 304 | 125 | 0 | 4 | 360 | 4.6 / 5.8 |
+| 56 | `/reports/draft/shape-premium` | main | 1,767 | 363 | 218 | 5 | 0 | 39 | 5.2 / 7.8 |
+| 57 | `/design/look/prices` | new frame | 1,721 | 392 | 116 | 0 | 78 | 918 | 4.3 / 8.9 |
+| 58 | `/datacenters` | main | 1,682 | 287 | 168 | 1 | 10 | 1,666 | 6.9 / 8.5 |
+| 59 | `/board` | main | 1,642 | 488 | 129 | 1 | 78 | 918 | 4.3 / 8.8 |
+| 60 | `/attention` | main | 1,620 | 185 | 129 | 3 | 31 | 59 | 5.4 / 9.7 |
+| 61 | `/thesis/on-site-power-for-ai-datacenters` | main | 1,620 | 429 | 141 | 0 | 21 | 457 | 4.1 / 8.9 |
+| 62 | `/thesis` | main | 1,595 | 314 | 88 | 0 | 5 | 0 | 1.9 / 3.3 |
+| 63 | `/industry` | main | 1,573 | 155 | 113 | 4 | 27 | 544 | 8.9 / 11.6 |
+| 64 | `/states` | main | 1,478 | 170 | 92 | 6 | 22 | 791 | 8.6 / 11.7 |
+| 65 | `/thesis/paper/us-lng-export-terminals` | new design | 1,456 | 305 | 152 | 1 | 11 | 584 | 3.7 / 7.6 |
+| 66 | `/grid?view=clean` (from `/emissions`) | main | 1,390 | 362 | 151 | 4 | 21 | 507 | 5.6 / 8.0 |
+| 67 | `/queues/places` | main | 1,339 | 171 | 111 | 1 | 6 | 192 | 5.5 / 7.3 |
+| 68 | `/shoulder` | main | 1,324 | 399 | 176 | 2 | 3 | 1,236 | 4.3 / 6.6 |
+| 69 | `/learn/problems` | main | 1,308 | 483 | 231 | 0 | 2 | 1,870 | 2.2 / 4.9 |
+| 70 | `/design/look/queue` | new frame | 1,267 | 367 | 165 | 3 | 4 | 736 | 5.0 / 6.9 |
+| 71 | `/storage/places` | main | 1,203 | 187 | 107 | 1 | 6 | 253 | 5.7 / 7.6 |
+| 72 | `/grid?view=mix&mix=stress` (from `/mix/stress`) | main | 1,195 | 206 | 71 | 2 | 22 | 438 | 5.3 / 7.8 |
+| 73 | `/queues` | main | 1,180 | 325 | 146 | 3 | 4 | 736 | 4.7 / 6.9 |
+| 74 | `/thesis/us-lng-export-terminals` | main | 1,163 | 330 | 134 | 0 | 8 | 104 | 3.0 / 6.1 |
+| 75 | `/design/look/storage` | new frame | 1,153 | 159 | 124 | 4 | 7 | 560 | 4.6 / 6.6 |
+| 76 | `/learn/bill` | main | 1,117 | 485 | 231 | 0 | 30 | 1,248 | 2.8 / 5.5 |
+| 77 | `/demand?view=consumption` (from `/consumption`) | main | 1,115 | 233 | 138 | 0 | 0 | 208 | 3.8 / 5.3 |
+| 78 | `/privacy` | main | 1,091 | 463 | 268 | 0 | 0 | 0 | 2.5 / 3.8 |
+| 79 | `/explore/interconnection` | main | 1,087 | 277 | 135 | 3 | 17 | 1,216 | 4.5 / 6.3 |
+| 80 | `/storage` | main | 1,068 | 161 | 107 | 4 | 7 | 560 | 4.0 / 5.6 |
+| 81 | `/design/look/grid` | new frame | 943 | 213 | 85 | 3 | 27 | 438 | 5.2 / 8.5 |
+| 82 | `/explore/ercot-peak-premium` | main | 934 | 221 | 144 | 3 | 17 | 1,157 | 4.5 / 6.6 |
+| 83 | `/design/look/companies` | new frame | 922 | 301 | 141 | 0 | 14 | 77 | 3.0 / 3.9 |
+| 84 | `/impact` | main | 919 | 270 | 85 | 4 | 68 | 0 | 3.8 / 6.5 |
+| 85 | `/terms` | main | 890 | 328 | 182 | 0 | 1 | 0 | 2.5 / 3.7 |
+| 86 | `/storage?tab=owners` (from `/storage/owners`) | main | 859 | 225 | 108 | 1 | 3 | 562 | 3.9 / 5.5 |
+| 87 | `/grid?view=mix` (from `/mix`) | main | 850 | 206 | 71 | 3 | 27 | 438 | 4.8 / 7.7 |
+| 88 | `/grid` | main | 850 | 206 | 71 | 3 | 27 | 438 | 4.8 / 7.7 |
+| 89 | `/companies` | main | 840 | 263 | 62 | 0 | 14 | 77 | 3.2 / 4.6 |
+| 90 | `/roundup` | main | 836 | 338 | 136 | 1 | 2 | 227 | 3.5 / 5.4 |
+| 91 | `/demand` | main | 828 | 347 | 145 | 4 | 1 | 629 | 3.6 / 5.3 |
+| 92 | `/explore/demand-growth` | main | 823 | 225 | 145 | 3 | 8 | 1,365 | 4.4 / 5.3 |
+| 93 | `/design/look/map` | new frame | 804 | 239 | 155 | 5 | 26 | 831 | 3.9 / 5.1 |
+| 94 | `/grid?view=mix&mix=day` (from `/mix/v2`) | main | 796 | 206 | 71 | 2 | 22 | 438 | 4.3 / 6.7 |
+| 95 | `/research/card/batteries_lunch` | main | 793 | 245 | 94 | 1 | 5 | 35 | 2.1 / 3.5 |
+| 96 | `/design/less-a` | draft (chain 985) | 774 | 684 | 125 | 0 | 2 | 0 | 1.4 / 2.9 |
+| 97 | `/battery/customer` | main | 763 | 428 | 188 | 0 | 21 | 1,101 | 2.9 / 4.8 |
+| 98 | `/about` | main | 751 | 254 | 135 | 0 | 22 | 22 | 2.8 / 4.7 |
+| 99 | `/roundup/2026-W45` | main | 735 | 237 | 126 | 1 | 2 | 227 | 3.5 / 4.9 |
+| 100 | `/tour` | main | 728 | 302 | 212 | 0 | 0 | 0 | 2.3 / 3.2 |
+| 101 | `/conditions` | main | 725 | 185 | 149 | 6 | 18 | 626 | 4.3 / 5.4 |
+| 102 | `/severance?tab=lease` (from `/severance/lease`) | main | 720 | 441 | 247 | 0 | 7 | 1,287 | 1.8 / 3.3 |
+| 103 | `/map` (from `/map/v2`) | main | 717 | 263 | 128 | 5 | 26 | 831 | 3.4 / 5.2 |
+| 104 | `/home/v2` | main | 711 | 430 | 119 | 0 | 0 | 0 | 1.7 / 4.2 |
+| 105 | `/storage?tab=buildout` (from `/storage/buildout`) | main | 704 | 257 | 108 | 2 | 5 | 552 | 3.1 / 4.6 |
+| 106 | `/demand?view=weather` (from `/demand/weather`) | main | 703 | 226 | 151 | 1 | 4 | 48 | 3.3 / 4.4 |
+| 107 | `/design/research-b` | draft (chain 985) | 688 | 144 | 80 | 1 | 2 | 38 | 2.4 / 5.0 |
+| 108 | `/prices` | main | 650 | 308 | 131 | 0 | 2 | 709 | 2.4 / 4.7 |
+| 109 | `/data` | main | 628 | 268 | 152 | 0 | 8 | 64 | 2.6 / 3.7 |
+| 110 | `/learn/problems/know-your-grid` | main | 582 | 361 | 232 | 0 | 6 | 333 | 2.3 / 3.2 |
+| 111 | `/` | main | 578 | 206 | 94 | 1 | 0 | 76 | 2.1 / 4.0 |
+| 112 | `/design/home-b` | draft (chain 985) | 569 | 182 | 76 | 0 | 32 | 0 | 2.3 / 4.3 |
+| 113 | `/design/shut-b` | draft (chain 985) | 552 | 459 | 151 | 0 | 2 | 0 | 1.4 / 2.7 |
+| 114 | `/digest/2026-11-12` | main | 543 | 251 | 134 | 1 | 2 | 167 | 2.6 / 3.7 |
+| 115 | `/curtailment/where-when` | main | 538 | 162 | 108 | 1 | 8 | 502 | 2.9 / 3.7 |
+| 116 | `/events` | main | 536 | 375 | 151 | 0 | 1 | 1,222 | 1.6 / 3.3 |
+| 117 | `/subscribe` | main | 535 | 299 | 251 | 0 | 14 | 0 | 1.4 / 2.3 |
+| 118 | `/grid?grid=us48&view=network` (from `/network`) | main | 530 | 286 | 125 | 1 | 30 | 294 | 2.9 / 4.5 |
+| 119 | `/prices?tab=ercot` (from `/explorer/ercot-peak-premium`) | main | 529 | 192 | 137 | 3 | 9 | 119 | 2.9 / 3.8 |
+| 120 | `/research/card/siting_flexible` | main | 528 | 258 | 112 | 1 | 5 | 24 | 1.6 / 2.4 |
+| 121 | `/design/home-a` | draft (chain 985) | 523 | 208 | 102 | 2 | 17 | 0 | 2.1 / 3.6 |
+| 122 | `/design/thesis-a` | draft (chain 985) | 513 | 234 | 88 | 1 | 7 | 0 | 2.0 / 4.3 |
+| 123 | `/design/thesis-b` | draft (chain 985) | 502 | 151 | 71 | 2 | 3 | 0 | 2.1 / 4.1 |
+| 124 | `/map?tab=resources` (from `/resources`) | main | 499 | 163 | 145 | 1 | 33 | 730 | 3.2 / 3.6 |
+| 125 | `/design/thesis-c` | draft (chain 985) | 491 | 191 | 95 | 1 | 11 | 0 | 1.9 / 3.6 |
+| 126 | `/design/home-c` | draft (chain 985) | 490 | 215 | 92 | 1 | 3 | 0 | 1.7 / 3.9 |
+| 127 | `/design/fault-b` | draft (chain 985) | 481 | 290 | 142 | 0 | 2 | 0 | 1.7 / 2.7 |
+| 128 | `/start` | main | 473 | 248 | 95 | 1 | 6 | 74 | 2.4 / 3.7 |
+| 129 | `/research/card/siting_gigawatt` | main | 459 | 239 | 104 | 1 | 5 | 31 | 1.5 / 2.3 |
+| 130 | `/research/2026-W49` | main | 446 | 264 | 79 | 1 | 3 | 128 | 1.4 / 2.2 |
+| 131 | `/design/ask-a` | draft (chain 985) | 429 | 240 | 100 | 0 | 9 | 0 | 1.4 / 3.2 |
+| 132 | `/design/board-a` | draft (chain 985) | 413 | 196 | 119 | 0 | 2 | 0 | 1.7 / 2.7 |
+| 133 | `/design/look/ev` | new frame | 395 | 232 | 114 | 1 | 30 | 0 | 2.0 / 3.6 |
+| 134 | `/design/research-a` | draft (chain 985) | 368 | 232 | 93 | 1 | 1 | 38 | 1.8 / 3.0 |
+| 135 | `/design/look/policy` | new frame | 368 | 274 | 120 | 0 | 39 | 35 | 1.5 / 2.7 |
+| 136 | `/design/look/ask` | new frame | 365 | 281 | 76 | 0 | 9 | 0 | 1.4 / 2.7 |
+| 137 | `/design/tabl-a` | draft (chain 985) | 356 | 284 | 144 | 0 | 2 | 0 | 1.3 / 2.0 |
+| 138 | `/prices/ercot%3AHB_BUSAVG` | main | 345 | 282 | 135 | 1 | 4 | 34 | 1.2 / 2.0 |
+| 139 | `/design/gen-b` | draft (chain 985) | 315 | 234 | 107 | 0 | 2 | 0 | 1.3 / 1.9 |
+| 140 | `/design/policy-b` | draft (chain 985) | 312 | 172 | 70 | 0 | 7 | 0 | 1.4 / 2.1 |
+| 141 | `/design/about-a` | draft (chain 985) | 311 | 230 | 112 | 0 | 4 | 0 | 1.2 / 2.0 |
+| 142 | `/design/bat-b` | draft (chain 985) | 308 | 198 | 83 | 0 | 7 | 0 | 1.5 / 2.2 |
+| 143 | `/design/outq-a` | draft (chain 985) | 307 | 259 | 96 | 0 | 2 | 0 | 1.3 / 2.2 |
+| 144 | `/play/ev` | main | 307 | 229 | 134 | 1 | 30 | 0 | 1.6 / 2.9 |
+| 145 | `/design/ask-b` | draft (chain 985) | 302 | 156 | 79 | 0 | 12 | 0 | 1.5 / 2.6 |
+| 146 | `/design/pset-b` | draft (chain 985) | 301 | 206 | 146 | 0 | 2 | 0 | 1.4 / 2.2 |
+| 147 | `/design/bat-a` | draft (chain 985) | 300 | 222 | 100 | 0 | 7 | 0 | 1.2 / 2.0 |
+| 148 | `/design/stpol-a` | draft (chain 985) | 298 | 195 | 98 | 0 | 54 | 0 | 1.4 / 2.0 |
+| 149 | `/design/board-b` | draft (chain 985) | 298 | 192 | 85 | 0 | 2 | 0 | 1.4 / 1.9 |
+| 150 | `/design/sales-b` | draft (chain 985) | 296 | 237 | 109 | 0 | 54 | 0 | 1.3 / 2.0 |
+| 151 | `/design/jam-b` | draft (chain 985) | 294 | 190 | 93 | 0 | 2 | 0 | 1.4 / 2.2 |
+| 152 | `/design/state-b` | draft (chain 985) | 294 | 239 | 109 | 0 | 54 | 0 | 1.3 / 2.0 |
+| 153 | `/design/ev-a` | draft (chain 985) | 293 | 227 | 123 | 0 | 4 | 0 | 1.2 / 1.8 |
+| 154 | `/design/stpol-b` | draft (chain 985) | 293 | 241 | 95 | 0 | 3 | 0 | 1.3 / 2.2 |
+| 155 | `/design/evts-a` | draft (chain 985) | 292 | 247 | 88 | 0 | 11 | 0 | 1.3 / 2.2 |
+| 156 | `/design/policy-a` | draft (chain 985) | 285 | 215 | 63 | 0 | 4 | 0 | 1.3 / 2.1 |
+| 157 | `/design/grid-b` | draft (chain 985) | 285 | 196 | 92 | 0 | 2 | 0 | 1.3 / 2.2 |
+| 158 | `/design/clean-a` | draft (chain 985) | 284 | 225 | 71 | 0 | 2 | 0 | 1.2 / 2.1 |
+| 159 | `/ask` | main | 283 | 257 | 102 | 0 | 9 | 0 | 1.0 / 2.0 |
+| 160 | `/design/fault-a` | draft (chain 985) | 282 | 239 | 63 | 0 | 3 | 0 | 1.2 / 2.5 |
+| 161 | `/design/waste-b` | draft (chain 985) | 282 | 201 | 93 | 0 | 4 | 0 | 1.3 / 1.8 |
+| 162 | `/deals` | main | 278 | 252 | 212 | 0 | 2 | 1,046 | 1.1 / 1.5 |
+| 163 | `/design/about-b` | draft (chain 985) | 275 | 188 | 85 | 1 | 2 | 0 | 1.3 / 2.0 |
+| 164 | `/design/gen-a` | draft (chain 985) | 271 | 190 | 94 | 0 | 7 | 0 | 1.2 / 1.7 |
+| 165 | `/design/supply-b` | draft (chain 985) | 271 | 221 | 80 | 0 | 2 | 0 | 1.2 / 2.0 |
+| 166 | `/deals?tab=tracker` (from `/deals/v2`) | main | 269 | 238 | 186 | 0 | 2 | 1,088 | 1.2 / 1.6 |
+| 167 | `/design/cheap-b` | draft (chain 985) | 268 | 216 | 89 | 0 | 3 | 0 | 1.3 / 2.5 |
+| 168 | `/design/ev-b` | draft (chain 985) | 268 | 207 | 84 | 1 | 3 | 0 | 1.3 / 2.0 |
+| 169 | `/design/big-b` | draft (chain 985) | 265 | 199 | 77 | 0 | 2 | 0 | 1.4 / 2.1 |
+| 170 | `/design/jam-a` | draft (chain 985) | 265 | 211 | 102 | 0 | 2 | 0 | 1.2 / 2.1 |
+| 171 | `/demos` | main | 264 | 238 | 79 | 3 | 0 | 0 | 1.0 / 2.9 |
+| 172 | `/design/clean-b` | draft (chain 985) | 262 | 203 | 108 | 0 | 3 | 0 | 1.2 / 1.9 |
+| 173 | `/design/dc-b` | draft (chain 985) | 261 | 178 | 97 | 0 | 5 | 0 | 1.3 / 1.9 |
+| 174 | `/design/tour-a` | draft (chain 985) | 261 | 217 | 103 | 0 | 2 | 0 | 1.3 / 2.2 |
+| 175 | `/design/prices-a` | draft (chain 985) | 256 | 198 | 89 | 0 | 3 | 0 | 1.2 / 2.0 |
+| 176 | `/design/stor-b` | draft (chain 985) | 254 | 204 | 101 | 0 | 54 | 0 | 1.3 / 1.9 |
+| 177 | `/design/ercot-a` | draft (chain 985) | 253 | 135 | 97 | 0 | 2 | 0 | 1.4 / 2.0 |
+| 178 | `/design/cust-a` | draft (chain 985) | 252 | 209 | 88 | 1 | 6 | 0 | 1.3 / 2.0 |
+| 179 | `/design/dcg-a` | draft (chain 985) | 251 | 203 | 80 | 0 | 2 | 0 | 1.2 / 2.1 |
+| 180 | `/design/grid-a` | draft (chain 985) | 250 | 163 | 96 | 1 | 2 | 0 | 1.2 / 2.1 |
+| 181 | `/design/firm-b` | draft (chain 985) | 250 | 179 | 102 | 0 | 2 | 0 | 1.2 / 1.7 |
+| 182 | `/design/bill-a` | draft (chain 985) | 249 | 223 | 81 | 0 | 2 | 0 | 1.1 / 1.8 |
+| 183 | `/design/impact-a` | draft (chain 985) | 249 | 191 | 76 | 0 | 5 | 0 | 1.2 / 2.0 |
+| 184 | `/design/tour-b` | draft (chain 985) | 248 | 203 | 107 | 0 | 16 | 0 | 1.1 / 1.9 |
+| 185 | `/design/outq-b` | draft (chain 985) | 248 | 200 | 101 | 0 | 54 | 0 | 1.3 / 2.0 |
+| 186 | `/design/play-b` | draft (chain 985) | 248 | 172 | 129 | 0 | 11 | 0 | 1.2 / 1.5 |
+| 187 | `/design/sever-b` | draft (chain 985) | 248 | 211 | 82 | 0 | 5 | 0 | 1.1 / 1.9 |
+| 188 | `/design/fore-b` | draft (chain 985) | 247 | 190 | 81 | 0 | 2 | 0 | 1.3 / 1.9 |
+| 189 | `/design/cheap-a` | draft (chain 985) | 245 | 194 | 90 | 0 | 3 | 0 | 1.3 / 1.8 |
+| 190 | `/design/demand-a` | draft (chain 985) | 244 | 179 | 85 | 0 | 2 | 0 | 1.1 / 1.9 |
+| 191 | `/design/aiq-b` | draft (chain 985) | 243 | 200 | 102 | 0 | 2 | 0 | 1.2 / 1.9 |
+| 192 | `/design/bill-b` | draft (chain 985) | 241 | 194 | 92 | 0 | 3 | 0 | 1.2 / 2.0 |
+| 193 | `/design/award-b` | draft (chain 985) | 240 | 180 | 91 | 0 | 2 | 0 | 1.2 / 1.8 |
+| 194 | `/design/term-a` | draft (chain 985) | 240 | 214 | 87 | 0 | 5 | 0 | 1.1 / 1.9 |
+| 195 | `/design/impact-b` | draft (chain 985) | 237 | 171 | 68 | 0 | 3 | 0 | 1.2 / 1.8 |
+| 196 | `/design/storage-a` | draft (chain 985) | 235 | 172 | 99 | 0 | 4 | 0 | 1.3 / 1.8 |
+| 197 | `/design/peak-a` | draft (chain 985) | 234 | 177 | 97 | 0 | 2 | 0 | 1.3 / 1.7 |
+| 198 | `/design/cust-b` | draft (chain 985) | 234 | 189 | 92 | 0 | 6 | 0 | 1.1 / 2.0 |
+| 199 | `/design/cond-a` | draft (chain 985) | 233 | 180 | 81 | 0 | 2 | 0 | 1.2 / 1.9 |
+| 200 | `/design/demo-a` | draft (chain 985) | 231 | 191 | 83 | 3 | 2 | 0 | 1.1 / 2.8 |
+| 201 | `/design/priv-a` | draft (chain 985) | 231 | 190 | 78 | 0 | 8 | 0 | 1.1 / 2.2 |
+| 202 | `/design/sever-a` | draft (chain 985) | 231 | 159 | 81 | 1 | 2 | 0 | 1.1 / 1.8 |
+| 203 | `/design/award-a` | draft (chain 985) | 231 | 205 | 75 | 0 | 2 | 0 | 1.1 / 1.7 |
+| 204 | `/design/map-a` | draft (chain 985) | 228 | 159 | 67 | 1 | 3 | 0 | 1.3 / 2.0 |
+| 205 | `/design/storage-b` | draft (chain 985) | 228 | 155 | 76 | 0 | 4 | 0 | 1.3 / 1.7 |
+| 206 | `/design/ind-b` | draft (chain 985) | 227 | 184 | 89 | 0 | 2 | 0 | 1.3 / 1.8 |
+| 207 | `/digest` | main | 226 | 147 | 113 | 0 | 0 | 0 | 1.4 / 1.8 |
+| 208 | `/design/evts-b` | draft (chain 985) | 224 | 135 | 71 | 0 | 2 | 0 | 1.4 / 2.1 |
+| 209 | `/design/dc-a` | draft (chain 985) | 223 | 197 | 88 | 0 | 17 | 0 | 1.0 / 1.6 |
+| 210 | `/design/qmap-a` | draft (chain 985) | 222 | 172 | 69 | 0 | 2 | 0 | 1.2 / 2.0 |
+| 211 | `/design/peak-b` | draft (chain 985) | 221 | 160 | 70 | 3 | 1 | 0 | 1.2 / 1.7 |
+| 212 | `/design/ercot-b` | draft (chain 985) | 220 | 157 | 85 | 0 | 4 | 0 | 1.2 / 2.0 |
+| 213 | `/design/gnd-a` | draft (chain 985) | 219 | 169 | 71 | 1 | 3 | 0 | 1.3 / 1.7 |
+| 214 | `/design/spare-b` | draft (chain 985) | 219 | 169 | 79 | 0 | 2 | 0 | 1.3 / 2.0 |
+| 215 | `/design/dcg-b` | draft (chain 985) | 217 | 167 | 89 | 0 | 3 | 0 | 1.2 / 1.8 |
+| 216 | `/design/waste-a` | draft (chain 985) | 216 | 142 | 81 | 0 | 2 | 0 | 1.2 / 1.7 |
+| 217 | `/design/fore-a` | draft (chain 985) | 215 | 160 | 75 | 1 | 3 | 0 | 1.1 / 1.7 |
+| 218 | `/design/card-a` | draft (chain 985) | 213 | 166 | 79 | 1 | 3 | 0 | 1.2 / 1.7 |
+| 219 | `/design/alrt-b` | draft (chain 985) | 212 | 162 | 162 | 1 | 2 | 0 | 1.1 / 1.4 |
+| 220 | `/design/queue-b` | draft (chain 985) | 211 | 147 | 79 | 0 | 4 | 0 | 1.2 / 1.7 |
+| 221 | `/design/map-b` | draft (chain 985) | 210 | 137 | 68 | 1 | 2 | 0 | 1.2 / 1.8 |
+| 222 | `/design/alrt-a` | draft (chain 985) | 209 | 157 | 73 | 1 | 2 | 0 | 1.2 / 1.8 |
+| 223 | `/design/demand-b` | draft (chain 985) | 208 | 144 | 91 | 0 | 3 | 0 | 1.2 / 1.5 |
+| 224 | `/design/own-b` | draft (chain 985) | 208 | 182 | 67 | 0 | 2 | 0 | 1.1 / 1.8 |
+| 225 | `/design/priv-b` | draft (chain 985) | 208 | 166 | 80 | 0 | 2 | 0 | 1.1 / 1.9 |
+| 226 | `/design/trade-a` | draft (chain 985) | 207 | 160 | 90 | 0 | 2 | 0 | 1.2 / 1.7 |
+| 227 | `/design/queue-a` | draft (chain 985) | 206 | 206 | 61 | 0 | 3 | 0 | 1.0 / 1.9 |
+| 228 | `/design/prices-b` | draft (chain 985) | 201 | 151 | 80 | 0 | 4 | 0 | 1.2 / 1.6 |
+| 229 | `/design/big-a` | draft (chain 985) | 200 | 151 | 45 | 0 | 3 | 0 | 1.1 / 2.0 |
+| 230 | `/design/stop-b` | draft (chain 985) | 200 | 159 | 87 | 0 | 5 | 0 | 1.1 / 1.9 |
+| 231 | `/design/supply-a` | draft (chain 985) | 199 | 148 | 94 | 1 | 2 | 0 | 1.2 / 1.6 |
+| 232 | `/design/play-a` | draft (chain 985) | 198 | 135 | 116 | 0 | 3 | 0 | 1.2 / 1.5 |
+| 233 | `/design/wire-a` | draft (chain 985) | 198 | 146 | 72 | 0 | 2 | 0 | 1.2 / 1.9 |
+| 234 | `/design/firm-a` | draft (chain 985) | 197 | 128 | 54 | 0 | 2 | 0 | 1.2 / 1.7 |
+| 235 | `/design/spare-a` | draft (chain 985) | 197 | 147 | 86 | 0 | 3 | 0 | 1.2 / 1.7 |
+| 236 | `/design/hub-b` | draft (chain 985) | 196 | 138 | 86 | 0 | 2 | 0 | 1.1 / 1.6 |
+| 237 | `/design/aiq-a` | draft (chain 985) | 196 | 196 | 67 | 0 | 2 | 0 | 1.0 / 2.0 |
+| 238 | `/design/gnd-b` | draft (chain 985) | 195 | 75 | 68 | 1 | 3 | 0 | 1.4 / 1.7 |
+| 239 | `/design/own-a` | draft (chain 985) | 195 | 169 | 70 | 1 | 2 | 0 | 1.1 / 1.8 |
+| 240 | `/design/comp-a` | draft (chain 985) | 192 | 137 | 76 | 0 | 3 | 0 | 1.1 / 1.7 |
+| 241 | `/design/evnt-a` | draft (chain 985) | 189 | 139 | 81 | 0 | 2 | 0 | 1.2 / 1.6 |
+| 242 | `/design/term-b` | draft (chain 985) | 188 | 162 | 64 | 0 | 7 | 0 | 1.1 / 1.9 |
+| 243 | `/design/comp-b` | draft (chain 985) | 187 | 138 | 64 | 0 | 2 | 0 | 1.2 / 2.1 |
+| 244 | `/design/pset-a` | draft (chain 985) | 186 | 139 | 58 | 0 | 7 | 0 | 1.1 / 2.0 |
+| 245 | `/design/wire-b` | draft (chain 985) | 185 | 137 | 73 | 1 | 3 | 0 | 1.2 / 1.8 |
+| 246 | `/design/card-b` | draft (chain 985) | 182 | 136 | 60 | 0 | 3 | 0 | 1.2 / 1.9 |
+| 247 | `/design/cond-b` | draft (chain 985) | 182 | 136 | 69 | 0 | 2 | 0 | 1.2 / 1.6 |
+| 248 | `/design/hub-a` | draft (chain 985) | 182 | 126 | 77 | 1 | 2 | 0 | 1.1 / 1.6 |
+| 249 | `/design/askt-b` | draft (chain 985) | 180 | 136 | 65 | 1 | 3 | 0 | 1.2 / 1.6 |
+| 250 | `/design/less-b` | draft (chain 985) | 179 | 139 | 81 | 0 | 4 | 0 | 1.1 / 1.9 |
+| 251 | `/design/ind-a` | draft (chain 985) | 179 | 133 | 73 | 1 | 2 | 0 | 1.1 / 1.7 |
+| 252 | `/design/sales-a` | draft (chain 985) | 178 | 127 | 62 | 1 | 3 | 0 | 1.2 / 1.6 |
+| 253 | `/design/plac-b` | draft (chain 985) | 178 | 130 | 68 | 0 | 2 | 0 | 1.2 / 1.7 |
+| 254 | `/design/stor-a` | draft (chain 985) | 177 | 128 | 70 | 0 | 2 | 0 | 1.1 / 1.6 |
+| 255 | `/design/qmap-b` | draft (chain 985) | 172 | 125 | 62 | 0 | 3 | 0 | 1.1 / 1.6 |
+| 256 | `/design/askt-a` | draft (chain 985) | 169 | 169 | 64 | 0 | 7 | 0 | 1.0 / 1.8 |
+| 257 | `/design/state-a` | draft (chain 985) | 168 | 113 | 74 | 0 | 3 | 0 | 1.1 / 1.6 |
+| 258 | `/design/trade-b` | draft (chain 985) | 162 | 117 | 62 | 1 | 3 | 0 | 1.1 / 1.6 |
+| 259 | `/design/tabl-b` | draft (chain 985) | 161 | 117 | 70 | 0 | 5 | 0 | 1.1 / 1.8 |
+| 260 | `/design/demo-b` | draft (chain 985) | 160 | 134 | 68 | 1 | 5 | 0 | 1.1 / 1.7 |
+| 261 | `/design/evnt-b` | draft (chain 985) | 160 | 111 | 58 | 1 | 3 | 0 | 1.2 / 1.6 |
+| 262 | `/design/plac-a` | draft (chain 985) | 158 | 112 | 58 | 0 | 4 | 0 | 1.2 / 1.7 |
+| 263 | `/design/stop-a` | draft (chain 985) | 152 | 112 | 60 | 0 | 2 | 0 | 1.3 / 1.8 |
+| 264 | `/design/shut-a` | draft (chain 985) | 148 | 148 | 106 | 0 | 2 | 0 | 1.0 / 1.4 |
+| 265 | `/deals/capital` | main | 139 | 139 | 139 | 0 | 1 | 23 | 1.0 / 1.0 |
+| 266 | `/tour/1` | main | 133 | 133 | 133 | 0 | 0 | 0 | 1.0 / 1.0 |
+| 267 | `/demos/network` | main | 115 | 18 | 83 | 1 | 0 | 0 | 1.5 / 1.2 |
+| 268 | `/demos/datacenter` | main | 115 | 16 | 89 | 1 | 0 | 0 | 1.5 / 1.1 |
+| 269 | `/demos/battery` | main | 108 | 16 | 82 | 1 | 0 | 0 | 1.4 / 1.1 |
+| 270 | `/severance/lease/real` | main | 105 | 105 | 105 | 0 | 0 | 0 | 1.0 / 1.0 |
+| 271 | `/severance/finder` | main | 98 | 98 | 98 | 0 | 0 | 0 | 1.0 / 1.0 |
+| 272 | `/ask/ercot` | main | 95 | 95 | 95 | 0 | 2 | 0 | 1.0 / 1.0 |
