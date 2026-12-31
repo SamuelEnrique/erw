@@ -533,3 +533,75 @@ On the machines: `docs/tooling.md` names `samueloldlaptop`, `lab-desktop` and th
 - Hallmark's `polish` and its render check (the static lint alone ran)
 
 Not checked: the ignored `runs/` folders of the old laptops (the detectors' JSON outputs and the readers' briefs of chain 1001 are there, not here); whether a session read a skill file without writing it down; when Impeccable's agents and `dataviz` reached this laptop.
+
+## 5. Ten sites that do this well (read 31 December 2026 UTC)
+
+The answer: on all ten, one visual thing owns the first screen (a silent video loop, a live map, a drawn product, a big picture) and the words sit on top of it or under it in a few dozen; the ERW's front page still leads with sentences and keeps its motion for the tool pages.
+
+How these were read: each host's robots file, then its terms, then its home page as text and once in a browser to count what the source holds (videos, canvases, running animations, style rules). No animation was watched. "From source" means counted in the page that night; word counts are the whole home page as a browser draws it.
+
+### Energy and climate data
+
+**1. Ember** - https://ember-energy.org/
+- Home page: a three-word headline and one line over a full-width picture band, then a row of five number tiles (clean share, solar growth, wind growth, fossil change, methane), then four insight cards with pictures, one wide highlight, and a "Graphic of the week". About 60 words before the first cards; about 940 on the page.
+- Motion: one muted, looping, autoplaying video the full width of the page at the top; Flourish's live chart loader for charts further down; slider classes on the card rows. From source.
+- Take: the lead fact over a silent ten-second loop of the ERW map, with five live number tiles directly under it, each tile a link into its tool.
+
+**2. Climate TRACE** - https://climatetrace.org/
+- Home page: a full-screen live map sits behind the headline, a short paragraph, three large counts and an "Ask" box; next a three by three grid of sector cards with satellite pictures; case studies as three photo cards much lower. About 1,290 words on a very long page.
+- Motion: two Mapbox GL canvases fill the first screen and a third canvas draws a picture mosaic on the second; one small looping "bob" animation invites the scroll; a line counts sources as they load. From source.
+- Take: put the ERW network map behind the lead fact as the background of the first screen, and let the fact's number count up as the data arrives.
+
+**3. Open Infrastructure Map** - https://openinframap.org/
+- Home page: the map is the page. Seventeen words in all: the name, three links, a scale bar and the credit line. No stories.
+- Motion: one MapLibre canvas the size of the window; movement is the reader's own pan and zoom. From source.
+- Take: the ERW map page stripped to the map, a legend and three links, with everything else behind a click on the thing itself.
+
+**4. Canary Media** - https://www.canarymedia.com/
+- Home page: one lead story with a wide photograph, a one-line deck and a small author portrait; beside it three or four smaller cards; then numbered editors' picks as large picture cards and a "Chart of the week" column. About 1,760 words, nearly all of it headlines.
+- Motion: Lottie is loaded for small drawn accents, Alpine.js opens the menus, five style rules move or scale a card under the pointer; no video, no canvas. From source.
+- Take: ERW news as picture cards of three sizes, the largest carrying the day's lead, with the weekly chart in its own standing column beside them.
+
+### Data journalism and visual essays
+
+**5. The Pudding** - https://pudding.cool/
+- Home page: no hero at all. A tagline whose ending is built to change, a row of sticker-shaped filters, then the archive: each story a numbered, dated card with a picture, a lowercase title and one line. 27 cards, about 570 words.
+- Motion: built with SvelteKit; 22 style rules tilt, turn or scale something under the pointer; no video on the home page. From source. The scroll-driven stories themselves: known by reputation, not seen tonight.
+- Take: number and date every ERW finding ("no. 231, Dec 2026") and give each card one sentence and a small tilt or lift on hover, so the list reads as a collection and not a feed.
+
+**6. Our World in Data** - https://ourworldindata.org/
+- Home page: a one-line mission, four counters (charts, topics, explorers, articles), two large article cards, then "Data Insights": a chart, a date, a bold sentence and an "Explore" link each. About 1,510 words.
+- Motion: little and quiet: a carousel for the insights, one slide-in running on load, charts drawn as SVG that come alive on their own pages. From source.
+- Take: the data insight as the ERW's unit of news: one chart, one sentence, and the source and licence in the chart's caption line, reached by a click and nowhere else.
+
+**7. Works in Progress** - https://worksinprogress.co/
+- Home page: a magazine front: a lead essay with a wide illustration, large cards that shrink to text-only notes as the page goes down, a custom serif beside a light monospace for labels. Long: about 9,400 words, the one page here that does not ration text.
+- Motion: the style sheets carry view-transition rules (4) and scroll-timeline rules (3), so page changes and scroll effects are done in CSS alone; five "shimmer" placeholders run while pictures load. From source.
+- Take: view transitions from an ERW news card to its article, the picture growing into the article's head, with no animation library added.
+
+### Products admired for motion and restraint
+
+**8. Linear** - https://linear.app/
+- Home page: a two-line headline, two buttons, and the product itself drawn below in HTML and SVG (336 SVG elements, no video, no canvas). About 620 words on the whole page; features are a title, one line and an arrow.
+- Motion: 128 keyframe sets in the CSS, three running on load (a frame settling into place, a parallax on the composer, a blinking caret), and 75 reduced-motion blocks that switch them off. From source.
+- Take: show a working ERW tool (the price board or the battery page) as the hero in place of a description of it, and write a reduced-motion rule beside every animation.
+
+**9. Vercel** - https://vercel.com/
+- Home page: about 250 words in total. A two-word headline, two buttons, three one-line statements, and one drawn graphic in the middle of the first screen; customer numbers lower down as short lines.
+- Motion: a single 1080 by 720 canvas carries the hero graphic; 99 keyframe sets and 42 reduced-motion blocks in the CSS. From source. What the canvas draws: not seen tonight.
+- Take: a word budget. Vercel says what it is in 250 words; give the ERW home page the same ceiling and move the rest behind cards.
+
+**10. Datawrapper** - https://www.datawrapper.de/
+- Home page: a headline, one sentence and one button over a collage of real charts with the editor layered on top; then rows of example charts and a strip of charts made by named newsrooms. About 890 words.
+- Motion: five muted looping videos of the tool in use, a fade-and-zoom entrance on the hero, and eight marquee tracks that scroll the chart strip on their own; five reduced-motion blocks. From source.
+- Take: a slow marquee of real ERW charts, each a link to its page, and short silent loops of the tools (the demo recorder already makes them).
+
+### Patterns seen in most of the ten
+
+1. One visual owns the first screen: a video loop, a live map, a canvas or the product itself; the headline is two to eight words (nine of ten, The Pudding the exception).
+2. Numbers come as tiles or counters straight under the headline, three to five of them, each a link (Ember, Climate TRACE, Our World in Data; Global Energy Monitor too).
+3. Stories are picture cards with one line each, in two or three sizes, and a weekly chart has a standing slot (Ember, Canary Media, Our World in Data, The Pudding).
+4. Motion is small and native: CSS keyframes, muted loops, marquees, a lift on hover. Only Canary Media showed an animation library (Lottie); the rest showed none by name, though a bundled one cannot be ruled out. The careful ones pair motion with reduced-motion rules.
+5. Sources are never a home page section: they sit in a chart's caption or one click away (Our World in Data, Climate TRACE, Ember).
+
+Closed and skipped: Electricity Maps (terms could not be read, 403), Kontinentalist (terms bar automated access), Rest of World and Flourish (robots name Anthropic's agents), Stripe (terms bar robots), Visual Capitalist and FlowingData (robots refused, 403), Observable (429). Read but not chosen: Global Energy Monitor. Never asked: Grid Status, Modo Energy, Halcyon, Reuters Graphics.
