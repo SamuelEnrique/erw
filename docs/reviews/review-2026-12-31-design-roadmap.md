@@ -467,3 +467,69 @@ By state: drawn 4 (1 whole, 3 in part), linked 0, head only 2, absent 20.
 - Eight numbered notes on sources and method at the foot.
 
 **What follows for the roadmap.** The design is a front for the grid section, not a replacement for the tool. The least that closes Samuel's finding is a row of links on `/design/grid` to the network, the mix, clean, Ask, the map and the Grid menu's pages, and a link from each region's panel to that grid's page on main.
+
+## 4. The design tools on hand, and which were used
+
+Chain 1014, session 34204, 31 December 2026, read only. Sources: the records and commit subjects of chains 985, 1001 and 1002 on their branches, `docs/tooling.md`, `.claude/skills/`, this laptop's user folder, the pages' CSS and components on `origin/main`.
+
+**The answer.** Samuel's belief is right for motion: the eight motion skills were installed and read once in chain 985 (21 December) and after that no record and no commit of chains 985, 1001 or 1002 names one of them. For the visual skills it is mostly right: only Impeccable and Hallmark's static lint were run, both as checkers after a page was drawn, almost only on `/design/front`; frontend-design, UI/UX Pro Max and unslop-anything were never applied to any page. No tool shaped a design: every page was drawn by hand from the spec and then read by Claude agents in the roles of readers.
+
+| Tool | Kind | What it is for | On this laptop? | Chain 985 | Chain 1001 | Chain 1002 |
+|---|---|---|---|---|---|---|
+| `animate` | skill, repository | Build one motion: whether, why, curve, duration | yes (`.claude/skills/`) | installed and read, not applied | no trace | no trace |
+| `choreograph` | skill, repository | Order several moving parts as one motion | yes | installed and read, not applied | no trace | no trace |
+| `animation-performance` | skill, repository | Keep a motion inside the frame budget | yes | installed and read, not applied | no trace | no trace |
+| `review-animations` | skill, repository | Review a motion before it is shown. Only a person can start it (`disable-model-invocation`) | yes | installed and read, not applied | no trace | no trace |
+| `gsap-core`, `gsap-react`, `gsap-performance`, `gsap-timeline` | 4 skills, repository | How to write GSAP tweens and timelines | yes, words only | installed and read; "the gsap library is not installed" | no trace | no trace |
+| `hallmark` (`sloplint.mjs`) | skill, repository | Audit and polish of a page; a static lint for machine-made tells. By name only | yes; its render check cannot run (no puppeteer-core) | static lint once, "on the home and Thesis Builder pages only" (README:1222) | static lint in every pass of the front page (`pass.sh:13`, 48 passes; findings: kickers over headings, small spacing steps, "as in pass 1" after). Grid and board: no trace | not run: "No tool named Hallmark is on this machine" (thesis_passes.md:6). Done by hand by a reader |
+| `unslop-anything` (`detect.js`) | skill, repository | Review a page for generic, machine-made UI | yes | installed and read, never run | no trace | no trace |
+| Impeccable | skill, user level | `critique` (design review, scored) and `detect` (static scan) | yes, since 30 December 2026 | no trace | front page only: critique about 21 times (passes 1 to 19 at 23 to 30 of 36 or 40, then 21, 28, 29, one later), detector every pass ("Impeccable: nothing"). Grid and board: no trace | thesis pages: 4 critiques (passes 1, 2, 3, 7), all "DEGRADED: single-context"; 2 without the detector; detector ran twice, 1 finding, a false positive. A fifth was "stopped without a report". Look frame: no trace |
+| frontend-design | skill, user level | Direction for a new surface: principles against templated looks | yes, since 30 December | no trace | no trace | no trace |
+| UI/UX Pro Max | plugin, user level | Lookup of styles, palettes, font pairings, chart types, 20 GSAP presets | yes, 2.15.0, since 30 December | no trace | no trace | no trace |
+| web-design-guidelines | skill, user level | Code review against interface rules | yes, since 30 December | no trace | no trace | no trace |
+| react-best-practices | skill, user level | React and Next.js performance rules | yes, since 30 December | no trace | no trace | no trace |
+| chrome-devtools-mcp | MCP server, user level | Browser check: screenshots, console, trace | yes (the only user MCP server) | no trace (own scripts over `site/scripts/browser.mjs`) | no trace (own `see.mjs`, `touch.mjs`) | no trace (own `paper_check.mjs`) |
+| AccessLint | plugin and MCP, user level | Accessibility of a drawn page, WCAG 2.2 | yes, 0.10.3, since 30 December | used on every design page, through its engine in a script, not `audit_live`: four faults mended (README:1220); the report view "finds nothing" at both widths | no trace | no trace |
+| `dataviz` | skill, user level (synced) | Chart form, colour and mark rules | yes | no trace | no trace | no trace |
+| Impeccable's five agents (motion reviewer, finish reviewer and others) | agents, user level | Review captured motion; review a finished build | yes | no trace | no trace | no trace |
+| Remotion 4.0.535 (`motion/`) | library, own folder | The Roundup's video and post films, drawn from chart rows | in the repository; not checked whether installed | no trace (films by own recorder, `record10.mjs`) | no trace (`film.sh`) | no trace |
+| `site/components/research/motion/` (Stage) | own component | A finding's chart that draws itself, with Replay | yes | reused in one Research direction (README:182) | no trace | shows inside `/design/look/research`; readers found it "caught half drawn" |
+| framer-motion, motion, gsap, lottie, react-spring | library | Animation in React | none is a dependency of `site/package.json` | none | none | none |
+
+Counted by `runs/c1014/grep_tools.py` (output `grep_tools.out`): of the 26 names, commit subjects of the three branches hold one hit in all, "AccessLint" (`fbfe25aa7b`, chain 985). `frontend-design`, `ui-ux-pro-max`, `web-design-guidelines`, `react-best-practices`, `chrome-devtools`, `audit_live`, `remotion`, `lottie`, `dataviz`, `keyframes`: 0 lines in every chain's records. `animate`, `choreograph`, `gsap`: only in chain 985's install script and its read-through `docs/state/c985/skills/kowalski-gsap.md`.
+
+By page: `/design/front` had Impeccable and Hallmark's lint, as checks. `/design/grid` and `/design/board` (10 passes each): three readers, no tool. `/thesis/paper`: Impeccable four times, weakened each time. The `/design/look` frame: readers only. Motion skills: none on any of the five.
+
+On the machines: `docs/tooling.md` names `samueloldlaptop`, `lab-desktop` and the old `portable-laptop` and says "a third machine has none until the installs ... are repeated there". This laptop is not in it. Here the four user skills, two plugins and the MCP server are present, all installed on 30 December 2026 (about 01:54 to 02:02 UTC), after the three chains ended their design work. The eleven repository skills reached `main` only with landing 88 (30 December, 13:40 UTC); before that they were on the chain 985 and 1001 branches alone, which is why chain 1002's machine had no Hallmark.
+
+### What motion the pages have today
+
+- `/design/front` and `/design/grid`: one motion each, the map. Dots move along the exchange arcs on a canvas (`requestAnimationFrame`, `Lead.tsx:111`, `Map.tsx:113`), with "Play the week", a scrubber and "Pause motion". Under reduced motion nothing moves by itself.
+- `/design/board`, `/thesis/paper`, the `/design/look` frame: no motion. Their CSS (`board.css`, `news.css`, `look.css`, `paper.css`) holds 0 `@keyframes`, 0 `animation:`, 0 `transition:`.
+- All seven CSS files of the five pages together (1,571 lines): 0 keyframes, 0 animations, 0 transitions, 0 view transitions, 1 `prefers-reduced-motion` rule (`front.css:210`), 45 `:hover` rules that change at once.
+- No entrance animation, no eased hover, no transition between pages, no scroll effect anywhere in them.
+- The only eased motion in the site's design code is older: `research/motion/motion.css:45`, a 0.45 s fade.
+
+### What the rules said about motion
+
+- `docs/brand.md:96`: "No motion. A change the reader makes is shown at once." Chain 985's own note: "The brand document forbids motion" (`kowalski-gsap.md:29`).
+- `docs/design/front_spec.md:52` (Samuel's spec of 24 December, which replaced the brand on that branch): "Motion only where it is the data; with reduced motion the finished picture shows."
+- `docs/tooling.md:74`: GSAP "would be a new dependency ... and it is for Samuel to allow". So the rules, not only neglect, kept motion out; no chain asked for them to be lifted.
+
+### Not used at all (chains 985, 1001, 1002)
+
+- `animate`, `choreograph`, `animation-performance`, `review-animations` (read once, applied to no page)
+- `gsap-core`, `gsap-react`, `gsap-performance`, `gsap-timeline` (read once; no library)
+- `unslop-anything` (installed, never run)
+- frontend-design
+- UI/UX Pro Max
+- web-design-guidelines
+- react-best-practices
+- chrome-devtools-mcp
+- AccessLint's `audit_live` (its engine was run by script in chain 985 only)
+- `dataviz`
+- Impeccable's motion reviewer and finish reviewer agents
+- Remotion
+- Hallmark's `polish` and its render check (the static lint alone ran)
+
+Not checked: the ignored `runs/` folders of the old laptops (the detectors' JSON outputs and the readers' briefs of chain 1001 are there, not here); whether a session read a skill file without writing it down; when Impeccable's agents and `dataviz` reached this laptop.
