@@ -138,11 +138,10 @@ CLIENT_DATA = {"data/license_status.json": "the license status of each table: pu
                "data/severance_collections.json": "Texas's oil tax collections beside the base rate: published totals",
                # chain 1011 (session 49200, 30 December 2026): the design pages that came with wip/c1001-front, all in review. Each file read
                # (runs/c1011/peek.py: its keys, and no name of a held grid in it) and passed by warehouse/held_public.py:
+               # (chain 1013, session 49301, 31 December 2026: three more files were listed here for chain 985's design drafts, bill_rules.json,
+               # design985/where.json and severance_rules.json; the drafts left main and no browser-side file imports any of the three now)
                "data/design1001/board_open.json": "the price board's 1,114 prices for /design/board's search: the open grids, fuels and derived prices; "
-                                                  "the rows of NYISO, ISO-NE, MISO and PJM are left out by its builder (warehouse/derived/design_pages.py)",
-               "data/bill_rules.json": "two residential bills' published tariff rates for /learn/bill, each with its citation: public (a design draft's panel reads it)",
-               "data/design985/where.json": "EIA's published retail sales by state, spare capacity, lines and trade for a design draft: public figures",
-               "data/severance_rules.json": "the severance tax rules of Texas, Louisiana and New Mexico, each with its statute: public (a design draft's panel reads it)"}
+                                                  "the rows of NYISO, ISO-NE, MISO and PJM are left out by its builder (warehouse/derived/design_pages.py)"}
 IMPORT = re.compile(r"""(?:^|\n)\s*(?:import|export)\s+(?!type\b)(?:[^'";]*?\sfrom\s+)?['"]([^'"]+)['"]|\bimport\(\s*['"]([^'"]+)['"]\s*\)""")
 
 

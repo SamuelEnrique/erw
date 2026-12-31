@@ -54,7 +54,9 @@ Files:
                   (ISORTO); and from carbon_intensity_hourly (public), intensity_demand in kg CO2 per MWh, each priced
                   grid's hours of the years its price window covers, in the grid's standard time (as the price files),
                   {"s": the first hour held, "v": the values}, to one decimal; an hour not held is null.
-    tariffs.json  (session 3764) from utility_large_load_tariffs (public, row-level holds): each utility's filed
+                  Chain 1013 (session 49302): --carbon-hourly levels that key alone with the table, each night
+                  (dm_siting_carbon), every year from 2025 to the table's newest; "hourly_built" says when.
+    tariffs.json (session 3764) from utility_large_load_tariffs (public, row-level holds): each utility's filed
                   large-load schedules with every figure, its page and words, the filing and the status; "held" lists
                   the EIA ids of schedules held for a license (ruling 4 of 6 November 2026).
     conn_rules.json (session 3764) from large_load_connection_rules (public): by grid, each step a document states.
@@ -529,6 +531,18 @@ def carbon_file(epath, hpath, index):
                 "plants_no_co2": int(x["co2"].isna().sum())}
     areas = {sub: area(e[e["egrid_subregion"] == sub]) for sub in SUBREGIONS}
     areas["PJM"] = area(e[e["iso_rto"] == "PJM"])
+    return {"built": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "egrid_table": EGRID_TABLE, "vintage": str(e["vintage"].iloc[0]),
+            "data_year": int(e["data_year"].iloc[0]), "areas": areas, "hourly_table": HOURLY_TABLE, "hourly_variable": HOURLY_VAR,
+            "hourly": carbon_hourly(hpath, index)}
+
+
+HOURLY_FIRST_YEAR = 2025   # the first year of hourly intensity carbon.json carries (session 707)
+
+
+def carbon_hourly(hpath, index):
+    """carbon.json's `hourly` (session 707): each priced grid's intensity_demand by hour of its standard-time year, every
+    year from HOURLY_FIRST_YEAR to the newest the table holds. Chain 1013 (session 49302): the years were fixed at 2025
+    and 2026, so a price window that reaches January 2027 would have found no hour of that month."""
     hourly = {}
     want = {f"eia930:{ba}": g for g, ba in HOURLY_GRIDS.items()}
     keep = []
@@ -548,14 +562,57 @@ def carbon_file(epath, hpath, index):
         x["y"] = x["std"].dt.year
         x["i"] = ((x["std"] - pd.to_datetime(x["y"].astype(str) + "-01-01", utc=True)) / pd.Timedelta(hours=1)).astype(int)
         hourly[g] = {}
-        for y in (2025, 2026):
+        for y in range(HOURLY_FIRST_YEAR, (int(x["y"].max()) if len(x) else HOURLY_FIRST_YEAR - 1) + 1):
             z = x[x["y"] == y].drop_duplicates("i").set_index("i")["value"].astype(float)
             if not len(z):
                 continue
             s, last = int(z.index.min()), int(z.index.max())
             hourly[g][str(y)] = {"s": s, "v": [None if pd.isna(z.get(i)) else round(float(z.get(i)), 1) for i in range(s, last + 1)]}
-    return {"built": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "egrid_table": EGRID_TABLE, "vintage": str(e["vintage"].iloc[0]),
-            "data_year": int(e["data_year"].iloc[0]), "areas": areas, "hourly_table": HOURLY_TABLE, "hourly_variable": HOURLY_VAR, "hourly": hourly}
+    return hourly
+
+
+def hourly_reach(hourly):
+    """For each grid of carbon.json's `hourly`: (its newest year, the last hour of that year held, the hours held)."""
+    out = {}
+    for g, ys in (hourly or {}).items():
+        held = sum(1 for ser in ys.values() for v in ser["v"] if v is not None)
+        last = (0, -1)
+        for y, ser in ys.items():
+            idx = [i for i, v in enumerate(ser["v"]) if v is not None]
+            if idx:
+                last = max(last, (int(y), ser["s"] + idx[-1]))
+        out[g] = (last[0], last[1], held)
+    return out
+
+
+def level_carbon_hourly(out_dir, dirs=(), first=False):
+    """carbon.json with `hourly` from carbon_intensity_hourly as it now stands, every other key as it was (chain 1013,
+    session 49302). No schedule built this key: it stood as a session left it on 16 November 2026 (hours to 12 November)
+    while the price windows it must cover moved on each night, and on 30 December 2026 California's window (January to
+    December 2026) found it covering 88.7 percent of the electrolyzer's hours, under the 90 percent lib/siting.ts asks:
+    the tab fell back to the annual rate and tests/test_session707.py refused the night's commit. A table whose newest
+    hour for a grid is older than the file's is refused, and the file is left as it was."""
+    with open(os.path.join(out_dir, "carbon.json"), encoding="utf-8") as f:
+        cb = json.load(f)
+    with open(os.path.join(ROOT, "site", "data", "datacenter", "index.json"), encoding="utf-8") as fh:
+        index = json.load(fh)
+    hpath = find(HOURLY_TABLE, list(dirs), first)
+    print(f"reading {hpath}")
+    now = carbon_hourly(hpath, index)
+    was, new = hourly_reach(cb.get("hourly")), hourly_reach(now)
+    older = [f"{g}: the table reaches hour {new.get(g, (0, -1, 0))[1]} of {new.get(g, (0, -1, 0))[0]}, the file hour {was[g][1]} of {was[g][0]}"
+             for g in sorted(was) if new.get(g, (0, -1, 0))[:2] < was[g][:2]]
+    if older:
+        raise ValueError(f"{HOURLY_TABLE} is older than carbon.json ({'; '.join(older)}): carbon.json is left as it was")
+    for g in sorted(new):
+        w = was.get(g, (0, -1, 0))
+        print(f"  {g}: hour {w[1]} of {w[0]} ({w[2]:,} hours held) to hour {new[g][1]} of {new[g][0]} ({new[g][2]:,} hours held)")
+    if {g: v for g, v in (cb.get("hourly") or {}).items() if v} == {g: v for g, v in now.items() if v}:   # a grid with no hour is no difference
+        print(f"kept {os.path.join(out_dir, 'carbon.json')}: the same hours")
+        return
+    cb["hourly"] = now
+    cb["hourly_built"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    write("carbon.json", cb, out_dir)
 
 
 def county_utilities(tpath, spath):
@@ -900,7 +957,15 @@ def main(argv=None):
     ap.add_argument("--internal", help="session 704: write the capacity prices per row to this file (outside the repository)")
     ap.add_argument("--rows", help="with --internal: the tab's rows and their capacity zones as JSON (node scripts/siting-files.mjs capzones)")
     ap.add_argument("--peak-capacity", action="store_true", help="session 30103: level headroom.json's peak_capacity with its table and write nothing else")
+    ap.add_argument("--carbon-hourly", action="store_true", help="chain 1013: level carbon.json's hourly with its table and write nothing else")
     a = ap.parse_args(argv)
+    if a.carbon_hourly:
+        try:
+            level_carbon_hourly(a.out_dir, a.in_dir, a.in_dir_first)
+        except Exception as e:  # loud: the file stays as it was
+            print(f"FAILED: {e}", file=sys.stderr)
+            return 1
+        return 0
     if a.peak_capacity:
         try:
             level_peak_capacity(a.out_dir, a.in_dir, a.in_dir_first)

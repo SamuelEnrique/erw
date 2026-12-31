@@ -208,7 +208,10 @@ class TheErcotHistory(unittest.TestCase):
                     f.write("# a stand-in\n")
                     frame[ip.SERIES_COLS].to_csv(f, index=False, lineterminator="\n")
             calls = []
-            with mock.patch.object(ip, "write_status"):
+            # Chain 1013 (session 49300): the day is held at one of 2026. From 31 December 2026 the calendar made 2027 a
+            # running year (hub_history.running_years counts tomorrow's), the step began its file as session 30104 meant
+            # (tests/test_session30104_new_year.py), and this test, which reads a year that is not running, failed on main.
+            with mock.patch.object(ip, "write_status"), mock.patch.object(hub_history, "running_years", lambda: {2026}):
                 rc = hub_history.append_ercot(run=lambda a: calls.append(a) or 0)
             self.assertEqual(rc, 1)                                                                # 2027 has no member: the step stops loudly
             self.assertEqual(calls, [["split", "--family", hub_history.ERCOT_HISTORY]])            # and nothing is built
