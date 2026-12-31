@@ -328,3 +328,76 @@ Five more facts from the table:
 | 270 | `/severance/lease/real` | main | 105 | 105 | 105 | 0 | 0 | 0 | 1.0 / 1.0 |
 | 271 | `/severance/finder` | main | 98 | 98 | 98 | 0 | 0 | 0 | 1.0 / 1.0 |
 | 272 | `/ask/ercot` | main | 95 | 95 | 95 | 0 | 2 | 0 | 1.0 / 1.0 |
+
+## 2. News: what already exists to reuse
+
+Session 34201, chain 1014. Read from files and git log on main at d941b3e249, 31 December 2026, 06:17 UTC. Nothing was built, run or changed. Counts: `runs/c1014/news_stats.out`, `runs/c1014/findings_stats.out`.
+
+**The answer.** The pictures are fresh and the words are not. The no-model daily chart ran through 30 December and the stories are still collected every day, but nothing has been scored since 12 November. No Digest has been written since 12 November and no Roundup since 8 November. A News block built tomorrow from the newsletter's own output would show news seven weeks old. Publishers' headlines and links are also under a license hold on the site since 21 October, so "scattered articles" from outlets needs a ruling as well as a restart. What can stand tomorrow is the lead fact with a visual: the daily chart, the approved findings, and the finding cards.
+
+**What "paused newsletter" means.** Not one pause but five dated events (a license hold, a spent key, two rulings, a second spent key):
+
+| When | What stopped | Where it is written |
+|---|---|---|
+| 21 Oct 2026 | `news_index` held whole ("license needed"): story sections of a Digest read as held to a visitor | `site/data/license_status.json`, `site/lib/digest.ts` line 304, `docs/licenses.md` line 17 |
+| 12 to 14 Nov 2026 | Last scoring run (12 Nov, 22:06 UTC), last Digest (12 Nov). The Anthropic key hit its console limit on 14 Nov | `news_stories.scored_at`; a session note of 14 Nov |
+| 29 Nov 2026 | Samuel's rulings of 16, 28 and 29 Nov: `NEWSLETTERS=off` and `MODEL_STEPS=off` (commit bc039a5974, session 11802). Digest and Roundup neither written nor sent | `warehouse/config/switches.env`, `warehouse/run_daily.sh` lines 569 to 602 |
+| 30 Nov 2026 | Samuel's ruling, item 9: `NEWSLETTERS_PAUSED = true`. Digest, Roundup and Email buttons leave the header; pages say "paused" | `site/lib/pages.ts` line 21 |
+| 14 Dec 2026 | The key hit its limit again; the API says access returns 1 Jan 2027, 00:00 UTC | a session note of 14 Dec |
+
+### Inventory
+
+| Item | What it holds | How many | Newest | Where | License or hold | Home page with no new data work? |
+|---|---|---|---|---|---|---|
+| Daily chart ("today's chart") | Title, one-sentence fact with numbers, table, why chosen, points, PNG at two widths (full and 600 px) | 34 records, 20 in December | 30 Dec 2026, weekdays, still running | `docs/digest/charts/<day>.json` and `.png`; `warehouse/analysis/findings/daily_chart.py`; copied to `site/public/digest-charts/` at build; `digestChartDays()` in `site/lib/markdown.ts` | Public federal tables (EIA, ONRR and so on) in the 34 read. 5 records carry a held or proof flag: not examined. `held.json` holds back records a check refused | **Yes.** No model. The home page (`site/app/page.tsx`, "Today's chart") already draws it |
+| Daily findings (Research, one a day) | id, date, topic, title, chart (12 chart types, with points), one sentence, source line, table, publisher, read day, CSV | 14 approved | Dated 4 to 17 Dec; approved 5 Dec. Ran out on 17 Dec | `site/data/findings/daily/findings.json`; `site/lib/daily.ts`, `dailyrules.ts`; `components/research/Daily.tsx`, `motion/Stage.tsx`, `HeadlineFigure` in `components/look` | All public tables (Census, EIA and so on), per the file | **Yes.** Best fit for "a lead fact with a visual": figure first, animated chart, sentence. But the newest is 13 days old |
+| Thirty new finding candidates | Headline, stake, chart PNG, six-test and reader scores | 30 (16 advised for approval) | 22 Dec 2026; none approved yet | `docs/reviews/review-2026-12-22-findings.md` and its folder of 30 PNGs | "Every table is public" per the review. Internal until approved | **A little:** Samuel's yes on numbers 1 to 16, then they are written into `findings.json`. No model |
+| Finding cards (library) | Title, subtitle, chart, callouts (before and after), why, numbers, source line, CSV, Python and Stata files, pictures 1600x900 and 1080x1350 | 14 cards, 11 in the catalogue | Recomputed 26 Dec 2026 | `site/data/findings/*.json`, `site/public/findings/` (65 files); `components/analysis/FindingCard.tsx`, `CardChart.tsx`; `site/lib/findings.ts`; `/research/card/[id]` | Some panels are of held grids and are dropped (`heldMultiples`); `siting_gigawatt` and `siting_flexible` stay shut. Battery cards are hidden from a reviewer (`researchhide.ts`) | **Yes** for the non-held, non-battery cards (gas sets the price, queue, peak hour, negative prices). Evergreen, not news |
+| Chart of the week | Template, title, subtitle, model-written note and caption, headline figure, notability score, source line; email and two social PNGs | 7 weeks (W39 to W49, gaps) | W49, made 6 Dec 2026 | `docs/analysis/<week>/`; `warehouse/analysis/run.py`; gallery of 41 templates in `docs/analysis/gallery/` (computed 6 Dec); `ChartOfWeekView` in `site/app/research/view.tsx` | Some templates are of held grids (NYISO regulation): filter needed. Not checked per week | **A little:** stale by 3.5 weeks. Rerunning needs the data lock; the note needs a model (it can run with `--no-model`) |
+| Daily Digest | Opening number, four numbers with tables, "What moved" and top ten stories (own headline, sector, why it matters, outlet links), chart, fun fact; email HTML and text | 17 day files | 12 Nov 2026. Stopped | `docs/digest/<day>.md`, `latest.md`, `email/`; `warehouse/news/brief.py`, `email_digest.py`; pages `/digest`, `/digest/[date]`; `renderDigest`, `topItems`, `digestTitle` | Story sections held on the site while `news_index` is held. The numbers block is from public tables | **No** as news: 7 weeks old. The home page now prints "Paused" with a link to the archive |
+| Weekly Roundup | Opening number, the week in five numbers, "What mattered" (3), five stories of the week, weekend, chart of the week | 6 issues (W39, W40, W41, W43, W44, W45) | W45, week ending 8 Nov 2026. Stopped | `docs/roundup/<week>.md`; `warehouse/news/roundup.py`; `.github/workflows/roundup.yml`; `/roundup`, `/roundup/[week]`; `renderRoundup` | `/roundup` is "dark: all" in `license_status.json` (news, deals, datacenter tables held) | **No** |
+| Stories, raw | Outlet title and summary, link, feed, sector, region, publish time | 40,522 rows, 38 feeds, 81 outlets | 30 Dec 2026: about 370 a day, still ingested | `warehouse/output/news_stories.csv`; `warehouse/news/ingest.py`, `feeds.yaml` | **Internal.** "Outlets' text, kept for scoring and linking, not for republication." Never on a page | **No** |
+| Stories, scored | Own headline (model-written), significance, AI and power relevance, sector, region, why, cluster, MW and price where stated | 20,852 scored; 20,220 with a headline | Scored to 12 Nov 2026. 19,670 rows wait unscored | `news_stories` score columns; public companion `warehouse/output/news_index.csv` (`index.py`); rubric `warehouse/news/rubric.md`; `score.py`, `topics.py` | `news_index`: held whole since 21 Oct. Verdicts for Bloomberg, Reuters, FT, WSJ, Utility Dive, Canary, Google: "needs written permission"; Bloomberg's sentence names linking. World Nuclear News: may be public | **No.** Stale and held |
+| Shadow scores | A second model's scores of the same stories | 4,748 | 5 Oct 2026 | `news_scores_shadow.csv`; `shadow.py` | Internal, never shown | No, and not needed |
+| Fun fact | One verified fact, an optional second line (a pun), sources with saved raw text, kind (history or warehouse) | 53 in the bank: 44 verified, 9 dropped; 32 used; 26 day items | Newest made 12 Nov; newest day item 27 Nov | `warehouse/news/facts/bank.csv`, `items/`; `funfact.py` | Sources are Wikipedia and ERW tables. Rights not checked fact by fact | **A little:** about 12 verified facts are unused (44 verified less 32 used, not matched row by row) and could be drawn from the bank file with no model. A new fact needs a model |
+| Newspaper look (components) | `News`, `Plate`, `Key`, `Masthead` wrappers, serif and mono type, `news.css`, `paper.css` | 3 components | Chain 1002, late December | `site/components/news/`; used by `site/app/design/look/*` | Ours | **Yes.** The frame for "scattered, good-looking articles" exists; it holds no news yet |
+| Hunt drafts and audit | Candidate findings by family, with charts | 2,751 files, 549 PNGs | 20 Nov 2026 | `docs/findings/`, `warehouse/analysis/findings/hunt.py`, `worker.py`; `/internal/findings` | Drafts: "drafts stay drafts" | No. Internal raw material |
+| Email and subscribe | Sign-up form with topics, double opt-in, unsubscribe | 1 page | Sending is off | `site/app/subscribe/page.tsx`, `site/lib/topics.ts`; Resend keys in workflow secrets | Subscriber count not checked | No. Not content |
+
+### Pages that already draw these (all `review` in `site/lib/release.ts`)
+
+- `/` (`site/app/page.tsx`): today's chart, the findings count, and a Digest block that now says "Paused".
+- `/digest`, `/digest/[date]`, `/roundup`, `/roundup/[week]`: stored markdown through `renderDigest` and `renderRoundup`, with held story sections replaced by "license needed".
+- `/research`: the daily finding (`Daily`), the library (`Library`, `FindingCard`), the chart of the week, the Digest's chart days. `/research/card/[id]` for one card.
+- `/internal/findings`, `/internal/research`: the queue of findings that await approval.
+- `/subscribe`: the email form.
+- `site/app/design/front` (the new front design of 29 and 30 December): reads `todayPacific` and EIA-930 weeks. It holds no news or findings block yet.
+
+### What could stand on a home page tomorrow with no new data work
+
+1. **The daily chart as the lead fact with a visual.** Fresh to 30 December, made every weekday with no model, already has a title, a one-sentence fact and a phone-width picture.
+2. **The 14 approved daily findings, as scattered cards.** They are the best-looking pieces in the repository (figure first, animated chart, one sentence, source) and all are from public tables. Honest label needed: dated 4 to 17 December.
+3. **The open finding cards** (gas sets the price, queue outcomes, peak hour, negative prices). Recomputed 26 December, with ready pictures in two sizes. Evergreen "analysis", not news.
+4. **The newspaper look's frame** (`components/news`). It gives the article layout at once; the content must come from 1 to 3.
+5. **Unused fun facts from the bank** (12 verified, unused). A small reader is needed to pick one; no model.
+
+With one decision and no data work: **the sixteen advised findings of 22 December**. Samuel's yes turns them into sixteen more days of lead facts, the first new ones since 17 December.
+
+### What is stale or missing
+
+- **There is no current news.** The newest scored story, the newest Digest and the newest own headline are of 12 November; the newest Roundup is of 8 November. A News block from them would show old news.
+- **To restart, three things, in order.** (1) The key: at its limit until 1 January 2027, 00:00 UTC. (2) `MODEL_STEPS=on` in `warehouse/config/switches.env`, landed: Samuel's rule of 16 November asks for an amount approved in chat first. This restarts `news_score` (step in `warehouse/run_daily.sh` line 338), which scores the last two days of stories, at most 400 a run, under the daily cap of USD 1.50 for all model steps. The 19,670 unscored older rows would stay unscored unless a backfill is paid for: cost not estimated here. (3) `NEWSLETTERS=on` (same file) for `brief.py`, `funfact.py` and the Roundup, and `NEWSLETTERS_PAUSED = false` in `site/lib/pages.ts` for the pages. A scored-stories block alone needs only (1) and (2).
+- **The license hold is the harder gap.** Even freshly scored, outlets' headlines and links are held on the site since 21 October, and most verdicts are "needs written permission". Model-written headlines with an outlet's name and link are exactly what `news_index` holds and what is held. Showing "articles" from outlets needs Samuel's ruling or permissions; ERW's own findings and charts do not.
+- **No article pictures exist.** No story has a photo or illustration, and outlets' pictures are not ours. Every visual in the repository is an ERW chart.
+- **The approved findings ran out on 17 December** and the chart of the week stopped at W49 (6 December).
+- **`/roundup` is dark in full** under the hold, and the weekly chart's note needs a model.
+
+### Not checked
+
+- The live set (Supabase) was not read; all of this is from files and git log.
+- Which 5 daily chart records carry a held or proof flag, and why.
+- Each chart-of-the-week template against the held grids.
+- The subscriber count, and whether any email was sent after 12 November.
+- Whether the findings worker and the weekly hunt are running on the data machine today.
+- The rights of each fun fact's source text.
+- What a backfill of the 19,670 unscored stories would cost.
