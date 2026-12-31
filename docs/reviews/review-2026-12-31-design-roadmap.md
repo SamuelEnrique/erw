@@ -401,3 +401,69 @@ With one decision and no data work: **the sixteen advised findings of 22 Decembe
 - Whether the findings worker and the weekly hunt are running on the data machine today.
 - The rights of each fun fact's source text.
 - What a backfill of the 19,670 unscored stories would cost.
+
+## 3. What the grid design left out of main's /grid
+
+**Answer.** `/design/grid` is a new article about one week, not main's tool in a new look. It draws again about a third of `/grid` (the mix, the trade between regions, a regional map that plays) and links to none of the rest: no link on the page leads to main's `/grid`, the network, the project map, Ask, or any of the Grid menu's other pages. Its head's "The grid" link points at the design itself, so Samuel's "could not find the network, the map and the rest of the tool" is exact: of 26 routes, 4 are drawn (3 only in part), 0 are linked, 2 are reached by the head, 20 are absent.
+
+Read from the code of main at `d941b3e249` on 31 December 2026 (UTC). Nothing was built or run.
+
+**How the design links out.** Every outward link of `/design/grid` is in `site/app/design/grid/Sheet.tsx`: the head's ten (Prices to `/design/board`, The grid to `/design/grid` itself, Datacenters `/cost-of-power`, Storage `/storage`, Policy `/policy`, Research `/research`, Forecast `/forecast`, Games `/play/battery`, Data `/data`, About `/about`), the paper's name and mark (`/design/front`), and the foot (`/data`, `/terms`, `/privacy`). `Grid.tsx`, `Map.tsx` and `page.tsx` hold only `#note-n` and `#region` links. Main's `/grid` is two clicks away: the paper's name, then "The grid" under "Inside the warehouse" on `/design/front`, which also lists `/map`, `/demand`, `/curtailment`, `/conditions`, `/congestion`, `/supply`, `/states`, `/industry` and `/queues/places`.
+
+**Main's Grid menu today** (`site/lib/pages.ts`, drawn by `site/components/Nav.tsx`): The grid, Grid conditions, Congestion, Demand growth, Forecast, Industry, Curtailment, Spare power. Every one is `review` in `site/lib/release.ts`. A reviewer's menu is six plain links, of which "Grid" is `/grid`.
+
+| Route on main | What it does for a reader | In the design | What is lost |
+|---|---|---|---|
+| `/grid` (the frame) | One address for eight grids (ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE, SPP, Lower 48) as tabs, a select of EIA's 13 regions, four view tabs (Network, Mix, Clean, Gravity), an Ask panel beside every tab, a "Tables and licenses" fold. Grid and view are in the address | Absent. The head's "The grid" is the design itself | The eight grid tabs, the four views, every shareable address `/grid?grid=..&view=..` |
+| `/grid?view=mix` (also `/mix`, `/mix/v2`, `/mix/stress`) | Opens on the latest hour held (demand, exchange, carbon, the mix in that hour), then nine mix views: Now and by state, The average day, Year after year, Records, How hard the system works, Availability by source, Wind and solar forecasts, Since 2001; "Select grids", any month or year, two grids side by side; a table of every region | Drawn in part: one week's mix by source and hour, the average day of one month in 2019 and now, the yearly mix from 2019, each region's record hour | The latest hour; choice of month, year or grids; by state; since 2001; availability; wind and solar forecasts; the stress view |
+| `/grid?view=network` (also `/network`, `/network/v3`) | Every balancing authority of EIA-930 with Canada and Mexico as a network; a panel for each authority; the live week; replay of any day since 2019 with a date picker and "Play the year"; storm views (Uri 2021, the 2025 eastern heat); Prices and Batteries switches; "Trace the power"; the whole state in the address | Drawn in part: a map of 13 regions with the flows between them, "Play the week", tap a region | The authority level; any day but the one week; the storms; prices on the map; the trace; the shareable moment |
+| `/grid?view=clean` (also `/emissions`, `/mix/clean`) | CO2 per MWh for each grid: the latest hour EIA has estimated, the last 24 hours, monthly since 2018, the cleanest hours, hourly against annual matching | Absent. Kin only: "Without burning fuel", the share from nuclear, wind, water and sun, 2019 against now | Every carbon figure |
+| `/grid?view=gravity` (old `view=exchange`) | The seven grids sized by generation and pulled by imports; the chosen grid's trade with each neighbour, newest hour, last week and last twelve months | Drawn in part: "Its borders" for a region, borders year by year, Canada's exports | The gravity shape; trade by grid operator; the twelve-month table |
+| `/grid?grid=<iso>` (the seven `/grid/<iso>` redirect here) | One grid operator's own page: its mix and clean blocks, with "license needed" where a table is held, and a plain page for a held grid | Absent. Texas, California, New York and New England exist as EIA regions; PJM, MISO and SPP have no like | A grid operator as the unit; the held-grid notice |
+| `/grid?region=<code>` | One of EIA's 13 regions in the same four tabs, its authorities listed, 35 days hour by hour, any month | Drawn: the "One region at a time" panel, with `?region=` kept in the address | The 35 days and the month picker; the region's authority panels |
+| Ask panel on `/grid` (and `/ask`, `/ask/ercot`) | A question box that knows the grid and tab on screen; ERCOT's deep answers; stored example answers | Absent. The front page design has "Ask the warehouse"; this page has none and no link to one | Ask the grid |
+| `/grid/caiso/alerts` | The Flex Alert scorecard: how far California's demand fell in alert hours against the model | Absent | The whole page |
+| `/conditions` | For one operator: demand against forecast, megawatts out, constraints binding, the scarcity adder and alerts as strips on one time axis; any day or event; two operators side by side; downloads | Absent | The whole page |
+| `/congestion` | Binding constraints with shadow prices by operator and year; when a constraint binds; the congestion part of hub and zone prices; downloads | Absent | The whole page |
+| `/demand` | Four tabs: As metered (growth since 2019 by year, month and hour), With the weather taken out, Consumption (sales by state and sector), The whole country; downloads | Absent. Kin only: "Its use each year" and the change on last year | The weather view, consumption, month-by-hour growth |
+| `/forecast` | The ERW's day-ahead forecast of demand and price for a place with the operator's beside it; any past day against what happened; the report card; two places side by side; downloads | Head only: "Forecast" | Nothing, but nothing on the page says the grid has a forecast |
+| `/industry` | Energy use by industry, fuel, state and EIA's projections; two side by side | Absent | The whole page |
+| `/curtailment` | Wind and solar curtailed by grid, day, month and hour; where power is under USD 5; what it was worth; downloads | Absent | The whole page |
+| `/curtailment/where-when` | Hour by month for a chosen place: curtailed energy or hours below zero; two places; downloads | Absent | The whole page |
+| `/map` (Projects) | Every EIA generator and queue position on a US map; filters for kind, grid, technology, status, state and size; a card for each unit; a table by technology; downloads | Absent | The plant map |
+| `/map?tab=resources` (also `/resources`) | Wind, sun, geothermal, basins, hydropower and biomass as layers, with plants, queue and datacenters over them | Absent | The resource map |
+| `/map?tab=queues` | Each grid's queue by entry year: operating, withdrawn, the median wait | Absent | The queue view |
+| `/queues`, `/queues/places` | The queue by grid and technology, what became of past requests, years to operation; the queues outside the seven grids; downloads | Absent | Both pages |
+| `/storage` | Three tabs: the battery fleet and its hourly charge and discharge, the build-out, the owners; downloads | Head only: "Storage" | Nothing |
+| `/storage/places` | Batteries by balancing authority and state, two side by side | Absent | The whole page |
+| `/supply` | Gas storage, stocks, production, trade and positioning against last week, last year and five years; links into the grid's Mix and Network | Absent | The whole page |
+| `/states` | One state or two: its mix since 2001, sales and prices, what is built and coming, who runs its grid | Absent | The whole page |
+| `/events` | Nine events (Uri, Elliott, the heat waves, COVID) day by day against earlier years; downloads | Absent | The whole page; the network's storm replays have no way in either |
+| `/explore/demand-growth`, `/explore/interconnection`, `/explore/ercot-peak-premium` | The three explorers: one table each behind a form of filters, every figure with its source | Absent | All three |
+
+By state: drawn 4 (1 whole, 3 in part), linked 0, head only 2, absent 20.
+
+**The two pages of main in the new frame.** `/design/look/grid` and `/design/look/map` import main's `app/grid/page.tsx` and `app/map/page.tsx` whole inside the newspaper frame (`site/components/news/Look.tsx`), so they keep everything: the eight tabs, the four views, the network, Ask, the map's three tabs and filters. Under "The grid" that frame lists four pages: The grid, Curtailment, The queue, The map. Two faults to know. `/design/grid` links to neither. And the tool's own tabs write `/grid?...` addresses (`gridHref` in `site/lib/gridtool.ts`), so the first click on a grid or a view leaves the new frame for main's page.
+
+**Lost if it replaced /grid today**
+- Picking one grid operator from eight tabs. PJM, MISO and SPP have no page at all; California the region is not CAISO the operator.
+- The live hour. Main opens on the latest hour held and refreshes hourly; the design shows the last whole week, Sunday to Saturday.
+- The Ask the grid panel, with ERCOT's deep answers and the stored examples.
+- The network of balancing authorities: the replay of any day since 2019, "Play the year", the storm views, prices and batteries on the map, "Trace the power", an address for any moment.
+- The Clean tab: every CO2 figure, hourly and since 2018.
+- The mix's history and choices: any month or year, two grids side by side, by state, since 2001, records, availability, wind and solar forecasts.
+- The gravity shape and the twelve-month trade table by operator.
+- Every old address. `/network`, `/mix`, `/emissions` and the seven `/grid/<iso>` redirect into `/grid?view=..`, which the design does not read; only `?region=` survives.
+- The way to the plant map and to every other Grid menu page except Forecast and Storage.
+- The "Tables and licenses" fold with each table's license (the design names its tables in "Tables and fine print", with no license beside them).
+
+**Added by the design**
+- One instrument: the map, the table, thirteen small weeks and the region's panel share one hour and one region. Main shows one grid at a time.
+- A headline that states the week's finding, with the same seven days of earlier years.
+- "Who makes it, who uses it": every region in one table, with its mix, made, used, the change on last year, net sent and the gap between the three reports.
+- "Play the week" on a map of regions, with a keyboard slider and a phone layout of its own.
+- Honest reporting faults said on the page: borders whose two sides disagree, charging counted as use, the over-reported nuclear plant, hours not reported.
+- Records by region, the share made without burning fuel in 2019 and now, Canada's exports and every border year by year.
+- Eight numbered notes on sources and method at the foot.
+
+**What follows for the roadmap.** The design is a front for the grid section, not a replacement for the tool. The least that closes Samuel's finding is a row of links on `/design/grid` to the network, the mix, clean, Ask, the map and the Grid menu's pages, and a link from each region's panel to that grid's page on main.
