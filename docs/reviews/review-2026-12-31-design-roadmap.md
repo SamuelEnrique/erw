@@ -605,3 +605,163 @@ How these were read: each host's robots file, then its terms, then its home page
 5. Sources are never a home page section: they sit in a chart's caption or one click away (Our World in Data, Climate TRACE, Ember).
 
 Closed and skipped: Electricity Maps (terms could not be read, 403), Kontinentalist (terms bar automated access), Rest of World and Flourish (robots name Anthropic's agents), Stripe (terms bar robots), Visual Capitalist and FlowingData (robots refused, 403), Observable (429). Read but not chosen: Global Energy Monitor. Never asked: Grid Status, Modo Energy, Halcyon, Reuters Graphics.
+
+## 6. Three proposals
+
+In words and boxes. Nothing here is built. Each ends with what Samuel picks.
+
+### 6a. The home page, three versions that differ in kind
+
+**The answer.** Pick the kind first: an instrument (A), an edition (B) or a front door (C). The recommendation is A's first screen with B's cards under it. All three drop the same things from the home page: the fourteen-price board, the two feature studies, the index of every tool, "Sources and methods", "A confession" and "Faults in our sources".
+
+Why "A confession" is there: Samuel's own spec of 24 December asked for it (`docs/design/front_spec.md`, order 7: "one confession in ERW's voice"). It can move to About or go.
+
+What "news" can honestly be on 1 to 3 January: the warehouse's own findings and charts, dated. Outlets' stories cannot stand yet (section 2: nothing scored since 12 November, and their headlines are under a license hold). So the cards below are findings, the daily chart, the chart of the week and policy items. A band named "News" that holds them should be named for what it is: "From the warehouse" or "This week".
+
+**Version A. The instrument: the map is the page.**
+
+```
++----------------------------------------------------------------+
+| ERW   Prices  Grid  Build  Tools  News  Learn        [ Ask ]   |
++----------------------------------------------------------------+
+|                                                                |
+|   THE WEEK ON THE WIRES                (the map, full width,   |
+|   New England imported                  in ink, playing the    |
+|   18% of its power                      week by itself)        |
+|   [ Play ]  20 to 26 December  (1)                             |
+|                                                                |
++-------------+-------------+-------------+-----------+----------+
+| Texas power | Gas         | Oil         | Demand    | Batteries|
+| $ figure    | $ figure    | $ figure    | GW now    | GW now   |
++-------------+-------------+-------------+-----------+----------+
+|  second screen: three cards (one large, two small) + the       |
+|  chart of the day                                              |
++----------------------------------------------------------------+
+```
+
+- First screen: the map behind one fact of twelve words at most, a play button, five number tiles that are doors into tools.
+- News: the second screen, one large card and two small, with today's chart in a standing slot.
+- What moves: the map plays the week on a loop (the data itself); the lead number counts up once; a tile ticks when its price refreshes; a card grows into its page (a view transition, CSS only).
+- Word budget: 250 on the page; first screen 40 at 1440 and 25 at 390.
+- Kin among the ten: Climate TRACE, Ember, Open Infrastructure Map.
+
+**Version B. The edition: the news is the page.**
+
+```
++----------------------------------------------------------------+
+| ERW   Prices  Grid  Build  Tools  News  Learn        [ Ask ]   |
++----------------------------------------------------------------+
+|  Wednesday, 31 December                                        |
+| +------------------------------------+ +---------------------+ |
+| | LEAD FINDING                       | | card: chart of the  | |
+| | one sentence with its number       | | week                | |
+| | [ its chart, large, drawing itself ]| +---------------------+ |
+| |                                (1) | | card: policy, due   | |
+| +------------------------------------+ +----------+----------+ |
+| +-----------+ +-----------+ +--------+ | card     | card     | |
+| | finding   | | finding   | | price  | | finding  | the map  | |
+| | no. 31    | | no. 30    | | mover  | |          | (small)  | |
+| +-----------+ +-----------+ +--------+ +----------+----------+ |
++----------------------------------------------------------------+
+```
+
+- First screen: one lead finding with its chart, and four to six cards in three sizes around it, each one sentence and one picture. Numbered and dated, like a collection.
+- News: all of it. The home page and the News tab are the same thing at two lengths.
+- What moves: the lead chart draws itself once; cards lift on hover; a card opens into its article with its picture growing into the head; a thin strip of prices slides under the menu.
+- Word budget: 350 on the page; first screen 70 at 1440 and 35 at 390.
+- Keeps the newspaper look Samuel liked. Its risk: it needs a new lead every weekday. The daily chart gives one with no model; the findings give sixteen more once approved.
+- Kin: Canary Media, Our World in Data, The Pudding.
+
+**Version C. The front door: the tools are the page.**
+
+```
++----------------------------------------------------------------+
+| ERW   Prices  Grid  Build  Tools  News  Learn        [ Ask ]   |
++----------------------------------------------------------------+
+|        The live record of the US energy system.                |
+|        [ Ask the warehouse a question ............. ]          |
+|                                                                |
+| +-----------+ +-----------+ +-----------+ +-----------+        |
+| | Prices    | | Grid      | | Datacenters| | Batteries |       |
+| | (a silent | | (a silent | | (a silent | | (a silent |        |
+| |  loop of  | |  loop)    | |  loop)    | |  loop)    |        |
+| |  the tool)| |           | |           | |           |        |
+| +-----------+ +-----------+ +-----------+ +-----------+        |
+|  TODAY: one fact, one small chart ........................ (1) |
++----------------------------------------------------------------+
+```
+
+- First screen: one line on what the ERW is, the Ask box, four or five doors, each a silent ten-second loop of the real tool (the demo recorder in `motion/demos` already makes these).
+- News: one "Today" band under the doors, one fact and one chart; the rest is on the News tab.
+- What moves: the loops (play on hover on a desktop, the first plays by itself); a slow strip of real charts further down.
+- Word budget: 200 on the page; first screen 30 at 1440 and 20 at 390.
+- Best for the investor who arrives cold. Its risk: it shows no finding of its own on the first screen, and Samuel "loves a lead fact with a visual".
+- Kin: Linear, Vercel, Datawrapper.
+
+**How far can it be pushed?** Further than these pages went, because the rules held it back and not the tools (section 4: the brand says "No motion", the spec of 24 December "Motion only where it is the data"; no page has one eased transition). Lifting that one rule allows, with CSS alone and no new library: entrances, drawn charts, count-ups, eased hovers, view transitions between pages, scroll-driven scenes. With a library (GSAP: its license is unread and it is Samuel's to allow) timelines and scroll stories of the Pudding's kind become cheap. The limit is not technique. It is three things: every motion needs a reduced-motion twin, the map must still work at 390, and a number may not move in a way that misstates it.
+
+**For Samuel:** A, B or C, or A's top with B's cards (recommended). Whether "Motion only where it is the data" is lifted. Whether GSAP is allowed or CSS only (recommended for 1 to 3 January: CSS only).
+
+### 6b. The menu
+
+**The answer.** Six tabs in place of ten links, each with three to five sub-tabs, and About and Data in the foot. With a News tab the newsletter's pages have a home; without one they sit under Research. Recommended: with News, named "News" only once outlets' stories may be shown, "This week" until then.
+
+| Tab | Sub-tabs | Pages given a place here |
+|---|---|---|
+| **Prices** | Board, Power, Fuels, Equities | `/board`; `/prices`, `/prices/compare`, `/explore/ercot-peak-premium`; `/supply`; `/equities`; `/contracts` (internal) |
+| **Grid** | Now (network, mix, clean, trade), Conditions, Demand, Curtailment, Events | `/grid` and its four views and seven operators, `/grid/caiso/alerts`; `/conditions`, `/congestion`; `/demand`, `/forecast`, `/industry`, `/explore/demand-growth`; `/curtailment`, `/curtailment/where-when`, `/shoulder`; `/events` and its nine |
+| **Build** | Map, Datacenters, Storage, Companies and deals, States | `/map` (projects, resources, queues), `/queues`, `/queues/places`, `/explore/interconnection`; `/datacenters`, `/ai-energy`; `/storage`, `/storage/places`; `/companies`, `/deals`, `/deals/capital`; `/states`; `/policy` |
+| **Tools** | Batteries, Generators, Datacenters, Thesis Builder, More | `/cost-of-power/battery`, `/cost-of-power/battery/awards`, `/battery/customer`; `/cost-of-power/seller`; `/cost-of-power`; `/thesis`, the three theses, `/reports/draft/*`; `/impact`, `/severance`, `/severance/finder` |
+| **News** (or **This week**) | Today, Findings, Digest, Roundup | the day's lead and chart; `/research`, `/research/[week]`, `/research/card/[id]`; `/digest`; `/roundup`; `/subscribe` |
+| **Learn** | Games, Tour, Bills, Problem sets | `/play/battery`, `/play/ev`; `/tour`; `/learn/bill`; `/learn/problems` |
+| *(the head's right)* | Ask | `/ask`, `/ask/ercot` |
+| *(the foot)* | About, Data and methods, Terms, Privacy | `/about`, `/data`, `/data/methods/*`, `/data/standard`, `/data/licenses`, `/data/faults`, `/terms`, `/privacy`, `/start`, `/demos` |
+
+Without a News tab: five tabs. `/research` goes under Tools as "Research", the lead and the cards live on the home page only, and `/digest`, `/roundup` and `/subscribe` go to the foot under "Newsletters (paused)".
+
+Three things this settles:
+
+- **Policy** moves from a head link to Build. If Samuel wants it on top, it is the natural seventh tab.
+- **Sub-tabs are a second row under the head**, the same on every page of a tab, so the grid's network and map are one click from any grid page. This is the mend for "could not find the network, the map and the rest of the tool".
+- **Not placed, to retire or keep out of the menu:** `/home/v2`, `/attention`, and the 134 drafts of chain 985 under `/design/` (half of the 272 pages counted in section 1).
+
+**For Samuel:** with or without News; its name; whether Policy is a tab; whether the drafts come off main.
+
+### 6c. One rule for text and sources
+
+**The answer.** A word budget by page type, held by a test, and no sources or methods section on any page: a source is reached by clicking its citation.
+
+**The budget** (words a reader sees with nothing opened, the menu and foot not counted):
+
+| Page type | Examples | Whole page | First screen, 1440 | First screen, 390 |
+|---|---|---|---|---|
+| Home | `/` | 250 to 350 | 40 to 70 | 25 to 35 |
+| Section front | `/grid`, `/board`, News | 400 | 60 | 35 |
+| Tool | batteries, datacenters, the map, the games | 300 before a reader acts | 50 | 30 |
+| Finding or article | a card's page, a digest item | 300 | 60 | 40 |
+| Report | a thesis, an event study | 150 a screen, and a first page of 250 | 60 | 40 |
+| Reference | `/data`, methods, terms, privacy | no budget; never in a tab, reached from the foot or a citation | | |
+
+Beside it, four plain rules: one idea a screen; a headline of twelve words at most; no paragraph over three lines at 1440; a control's label is two words, its help is behind an "i".
+
+**Sources behind the citation.**
+
+```
+   Texas power fell to [its price] (1)    <- the figure and a small mark
+                              |
+                              v   click or tap
+              +---------------------------------------+
+              | ERCOT hub average, real time          |
+              | Table: iso_rtm_hub_prices             |
+              | Read: [the day and hour it was read]  |
+              | Method  .  Download CSV  .  License   |
+              +---------------------------------------+
+```
+
+- Every figure, chart and table carries one small mark. A click opens a card with the source, the table, when it was read, and links to the method, the file and the license.
+- The "Sources and methods", "Tables and fine print", "Decisions on this page" and "what each figure counts" blocks leave the pages. Their words move to the methods pages, which stay and are linked from the card and the foot.
+- A tool's assumptions ("decisions") become one drawer opened from a single button, "Assumptions", in place of a tab.
+- This keeps the repository's rule that every number traces to its source: the trace is one click from the number, where today it is a screen or more away at the foot.
+- What it costs: tests pin some of these blocks by their words (the build must find and mend them), and a held grid's "license needed" notice must stay visible on the page, not behind a click.
+
+**For Samuel:** the numbers in the budget; whether the test fails a build or only warns for the first month (recommended: warns on old pages, fails on new ones).
