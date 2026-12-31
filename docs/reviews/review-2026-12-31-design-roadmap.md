@@ -765,3 +765,56 @@ Beside it, four plain rules: one idea a screen; a headline of twelve words at mo
 - What it costs: tests pin some of these blocks by their words (the build must find and mend them), and a held grid's "license needed" notice must stay visible on the page, not behind a click.
 
 **For Samuel:** the numbers in the budget; whether the test fails a build or only warns for the first month (recommended: warns on old pages, fails on new ones).
+
+## 7. What a build of 1 to 3 January could finish
+
+**The answer.** Three days finish a new home page, the menu with sub-tabs, the citation card in place of every sources section on the new designs, and a cut of the worst pages to budget: about fifteen pages done well, not the whole site. They do not finish the text of every page, real news from outlets, or the reports.
+
+Sizes are for chains of agents on two machines, with each landing held to the full gate (about 40 minutes) and rule 8's snapshot. "Half a day" is about six hours of a window.
+
+**Before anything, on 31 December (Samuel's words, no build):**
+
+1. Home page: A, B or C (6a). Motion rule lifted or not. CSS only or GSAP.
+2. Menu: with or without News, its name (6b).
+3. The budget's numbers (6c).
+4. Yes or no on the sixteen advised findings of 22 December (they are the home page's news).
+5. Whether these land as the real pages (`/`, `/grid`, `/board`, `/thesis`) or stay previews.
+6. Room on lab-desktop's drive C. It is the only machine that lands, it had 4 to 10 GB free on 30 December, and a gate needs about 6.
+
+**The order, with honest sizes:**
+
+| # | Piece | Size | Day | Depends on |
+|---|---|---|---|---|
+| 1 | The shared kit: the citation card, the motion pieces in CSS (count-up, drawn chart, card lift, view transition, each with a reduced-motion twin), the word-budget test that reads drawn pages | half a day | 1 Jan | decisions 1 and 3 |
+| 2 | The head with six tabs and a sub-tab row, every page given its place, on the new frame | half a day | 1 Jan | decision 2 |
+| 3 | The home page in the picked version, its cards fed by the daily chart and the approved findings | one day, with two rounds of Samuel's eyes | 1 to 2 Jan | 1, 2, decision 4 |
+| 4 | Sources behind citations on the front, grid, board and thesis front: their four blocks removed, the words moved to methods pages, the pinned tests mended | half a day | 2 Jan | 1 |
+| 5 | The grid: the design becomes the tab's front, with the sub-tab row leading to the network, mix, clean, trade, map and Ask on main's tool in the new frame; the tool's own links kept inside the frame | half a day | 2 Jan | 2 |
+| 6 | The price board: one screen of what moved, the tables behind sub-tabs, text cut to budget | half a day | 2 Jan | 1, 2 |
+| 7 | The Thesis Builder front: one screen an investor can be sent (what it is, one finding with its chart, three theses as cards, one button) | half a day | 3 Jan | 1 |
+| 8 | The tool frame, made quiet: one row of sub-tabs, "Decisions" renamed "Assumptions" and moved to a drawer, on the fifteen framed tool pages | half a day for the frame, then about an hour a page for its text: five to eight pages | 3 Jan | 1, 2 |
+| 9 | Landings: three to four in the three days, each with its gate, snapshot and a phone read | about an hour each, in the windows the daily runs leave | each day | drive C |
+
+**What it could not finish:**
+
+- **The text of every page.** Section 1 finds 111 of 124 working pages over 300 words and 68 over 1,000. At an hour a page by hand, the three days reach the home page, four section fronts and five to eight tools. The rest wait, with the budget test warning on each.
+- **News from outlets.** The key returns on 1 January, scoring needs an approved amount, and the license hold needs a ruling or permissions. The home page ships with the warehouse's own findings.
+- **A new lead every weekday without a person.** The daily chart gives one. A finding a day needs approvals to keep coming, or a rule that lets the best-scored one stand by itself.
+- **Reports** (LNG and the other theses): later, by his word.
+- **The network and the plant map drawn again in the new look.** They are kept whole inside the new frame, not redrawn. A redraw of the network alone is a week.
+- **Scroll stories and timelines.** Possible with GSAP, which is not allowed yet. CSS carries the first build.
+- **The 134 drafts of chain 985.** Not worth budget work. Take them off main or leave them unlisted.
+- **The phone at the same polish.** Every piece is checked at 390, but three days buy one careful phone pass, on the home page.
+- **A proof it no longer looks machine-made.** That is Samuel's eye. Plan two looks a day at fixed hours, and use the visual skills this time as makers, not as checkers after the fact (section 4).
+
+**Risks that could take a day away:** drive C on lab-desktop; Vercel's deployment limit (every push of a `wip/` or `task/` branch counts; it stopped deployments on 21 October and 10 December); tests that pin the old words and blocks; the daily runs' hours, 14:00 to 16:15 UTC, when nothing lands.
+
+## How this was made, and what to know
+
+- **Sessions.** 34200 (the count, sections 6 and 7, the assembly), 34201 (news), 34202 (the grid), 34203 (the ten sites), 34204 (the tools). The range 34200 to 34299 was free: no report, prompt, branch or queue file named one.
+- **Read only.** Nothing was built, landed or loaded. No model call was made. The live site was read through the internal view: 285 addresses at two widths, and ten headings reads. No question was sent to Ask.
+- **The web.** For section 5 each host's robots file and terms were read before its home page; eight hosts were found closed and left. The hosts table is in the main checkout at `runs/c1014/part5_hosts.md` (outside git).
+- **Sync.** `scripts/sync.py` pulled main (270 commits) and began restoring 54 tables that were behind, at about eleven minutes a table. The system stopped it for low memory after the first. It was not started again: this chain reads no table. A part-written file, `warehouse/output/eia930_all_interchange.csv.restore`, is left in the main checkout. The next sync restores the rest.
+- **Memory.** The same stop ended the count at 270 of 285 pages; the last 15 were read in the foreground and nothing was lost.
+- **Readers.** The agents in sections 2 to 5 are Claude agents. Their claims were read, not each checked again: section 3's "left the frame on the first click" is from code, not seen in a browser; section 5 watched no animation.
+- **Choices made without a person.** The count reads the live site, not a local server. "Every page a visitor can reach" was taken as every page of the site as the internal view shows it, since a visitor reaches only the four demo pages. Reference pages are counted but kept out of the sums. The 134 drafts of chain 985 are in the table because they are design pages in review.
