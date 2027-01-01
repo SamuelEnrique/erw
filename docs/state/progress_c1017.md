@@ -1,4 +1,4 @@
-ready for the desk: route `/design/home` (and the pages its cards open, `/design/home/[id]`), branch `wip/c1017-home`, commit `f51aad8447` (pass 3). Passes go on until 18:30 UTC and this line is moved to each newer commit that passes the same checks: land the commit this line names when you read it, at 18:45 UTC for the last one.
+ready for the desk: route `/design/home` (and the pages its cards open, `/design/home/[id]`), branch `wip/c1017-home`, commit `44f7badf3b` (pass 4). Passes go on until 18:30 UTC and this line is moved to each newer commit that passes the same checks: land the commit this line names when you read it, at 18:45 UTC for the last one.
 
 # Chain 1017: the new home page as a preview at /design/home
 
@@ -6,14 +6,14 @@ Energy Research Warehouse (ERW). lab-desktop, window 3, 1 January 2027, sessions
 note on origin/main names one). Worktree `C:/Users/Shared/Documents/erw-c1017`, branch `wip/c1017-home` from origin/main at
 `6efb17e842`. It lands nothing; window 1 (chain 1015) lands it. Model spend USD 0. Ends 21:45 UTC.
 
-**If this window stops here:** pass 3 is committed and pushed (`f51aad8447`), its stills, film and counts are in
-`docs/state/c1017/pass-03/`, and three fresh readers were reading it when this was written (their answers are under "Passes" once they
-are in; if pass 3 has none there, they were lost). To go on: in the worktree's `site/`,
+**If this window stops here:** pass 4 is committed and pushed (`44f7badf3b`), its stills, film and counts are in
+`docs/state/c1017/pass-04/`, and three fresh readers were reading it when this was written (their answers are under "Passes" once they
+are in; if pass 4 has none there, they were lost). To go on: in the worktree's `site/`,
 `npm run dev -- -p 4317`, then `bash docs/state/c1017/tools/capture.sh 03` (a card's own page: add `--page <card id>`; a look that is
 not a pass: add `--no-film --out <a folder outside the repository>`). After a dev server start,
 `git checkout -- site/AGENTS.md site/data/policy/paused.json` (the dev server rewrites both).
 
-**What the desk should know.** Checked at `f51aad8447`: `npx tsc --noEmit` exit 0; `tests/test_session49600_home_preview.py` (24
+**What the desk should know.** Checked at `44f7badf3b`: `npx tsc --noEmit` exit 0; `tests/test_session49600_home_preview.py` (24
 tests) exit 0; the site-wide tests a new page must pass (408, 469, 177, 5153, 5161, 5171, 30064, 49200, 49201, 147) exit 0. Not run
 here, because two other windows share this machine's memory: the whole suite and a production build (the page has only been drawn by
 the dev server). Files outside the page's own folder that the branch changes: `site/lib/release.ts` (one line, `/design/home` as
@@ -79,6 +79,26 @@ and the Pacific date at the left, six tabs, Ask at the right, About and Data in 
 19. **Batteries has no small line** (pass 3 looked): the live set holds no series of the fleet through time, only the newest list.
 20. **The pictures on paper draw themselves as they come up the screen** (pass 3), tied to the scroll (CSS `animation-timeline: view()`),
     so none is seen empty and none replays. With reduced motion they are simply there.
+21. **The head stays on paper with the mark in ink** (pass 4), as rule 4 asks. Two of pass 3's readers wanted it laid over the map in
+    light type; that would put the mark in a light colour.
+22. **One accent to a ground** (pass 4, replacing the rule of pass 2): amber on ink, cardinal on paper, each only on the thing a
+    picture is about and that figure in its sentence, or, on the first screen, on what is live. All three of pass 3's readers read
+    amber above and cardinal below as two sites joined; the band of ink down the sheet now carries amber a second time.
+23. **The card led by one figure takes a band of ink across the whole page** (pass 4), its figure as tall as a headline can stand,
+    between two paper rows set opposite ways (7 and 5 columns, then 5 and 7). The day's chart still comes first (rule 1).
+24. **Only the region's own ties are on the map** (pass 4). The country's other ties, kept faint in pass 3, were read by two readers
+    as leftovers of the drawing; they are not drawn.
+25. **The camera is closer and Maine runs off the top** (pass 4), so the tie from the north comes in from beyond the frame. A reader
+    asked for Quebec and New Brunswick to be drawn; the warehouse's map holds no ground outside the United States and none was made up.
+26. **The number still counts up once** (pass 4), as rule 3 asks, against one reader who called it a stock move.
+27. **One picture to a row draws with the scroll** (pass 4): the day's chart, the band's, the tall one. The line first; its last
+    point and figure only when the line has arrived.
+28. **Number pairs in a sentence stay on one line** (pass 4): "USD 6.29", "14 to 20 December", "362 kg" are joined by spaces that do
+    not break. No word is changed.
+29. **A figure's recent run leads to the figure** (pass 4): name, run, figure, mark, the run in amber and ending on a point at the
+    figure's left, as the day's chart ends on its value. Batteries closes the line with no run (decision 19).
+30. **The week is a curve along the foot of the map** (pass 4), about a seventh of the first screen's height, with the hour written
+    at the line that travels along it. The player's separate strip is gone.
 
 ## The design, in short (made with frontend-design, choreograph and animate from the first pass)
 
@@ -163,8 +183,42 @@ least and most.
 Words between head and foot: 214 at 1440 (first screen 38 of 40), 200 at 390 (first screen 24 of 25). No sideways scroll.
 The first try at the capture stopped on the browser's "Screencast is already active"; the second, unchanged, ran.
 
-Readers: three fresh ones (a magazine's creative director, a partner at an energy investment firm, a senior designer of data-story
-sites) were reading when this was written.
+Three fresh readers (a magazine's creative director, a partner at an energy investment firm, a senior designer of data-story
+sites). Made by a machine: "partly", all three ("the first screen mostly does not; everything under it does"). Would an energy
+investor stay: "maybe", all three (one "leaning yes for the first screen"). What they shared, in the order they weighed it:
+
+1. Under the fold still one recipe (chart, sentence, one red figure), closing on three equal columns, nothing large, a hole under
+   the second card, and "14 to / 20 December" broken across lines.
+2. The map's motion too quiet: 924 MW and 2,876 MW still looked alike; about 700 by 400 px of empty ink over the headline; the week's
+   curve, "the best control on the page", squeezed into 40 px.
+3. The five figures as the stock row of a dashboard: small grey lines that say nothing, marks loose after them, Batteries without one.
+4. Amber above and cardinal below, cut hard: "two sites joined at one line".
+5. Faint stray lines on the map read as leftovers; both ties ending on one dot read as a diagram; no Canada under the northern tie.
+6. Every chart drawing itself the same way; end labels showing before their lines had arrived; the CO2 chart a beige slab.
+7. On the phone the hour's figure adrift in the sea; six modules marching.
+
+What they said worked and is kept: the headline's face, size and amber 18%; the region with its state lines and two ties; the week
+turning amber as it plays; the day's chart ending on its serif value; the large 73%; the two-sided bars; the date in the head; no
+cards, shadows, gradients or icons.
+
+### Pass 4 (commit `44f7badf3b`), `docs/state/c1017/pass-04/`
+
+What changed, each answering a number above: the sheet is a paper row (the day's chart with its sentence under it, beside a table
+under its own sentence, its bars let out to the chart's height), a band of ink across the page for the 73% card (the figure about
+250 px tall in amber, the slope it ends beside it), and a paper row set the other way round (two cards one over the other beside the
+two-sided bars let out to their height); number pairs no longer break (1, 4). The camera is a quarter closer; the region is amber from
+dim to bright with light around it at a full hour; each tie is a track as wide as its megawatts with points of light, slow and far
+apart in a quiet hour, quick and close in a full one; the week is a curve 116 px tall across the foot of the map, amber with an
+amber ground as far as the hour, the hour written at the travelling line (2). The figures are a stock line: name, run in amber,
+figure, mark tight at its shoulder, thin rules between (3). Only the region's ties are drawn, each landing at a place of its own;
+Maine and the northern tie run off the top (5). One picture to a row draws, label after line; the wash under a line from zero is a
+thin tint; every end value is in the serif (6). On the phone the hour's figure stands beside the region and the cards come in five
+different forms (7). Mended on the way: the week's label read "20 to 26 December December" where less motion is asked for.
+
+Words between head and foot: 217 at 1440 (first screen 38 of 40), 203 at 390 (first screen 24 of 25). No sideways scroll.
+
+Readers: three fresh ones (a visual-journalism desk's art director, an infrastructure fund's head of research, a typographer who
+judges web awards) were reading when this was written.
 
 ## For Samuel's ruling
 
