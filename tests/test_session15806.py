@@ -4,11 +4,16 @@ No model call and no network. The three oil answers (crude stocks, pump prices, 
 small fixture tables written here, so the test does not depend on the warehouse's own copy. A row a figure needs and the
 fixture does not hold makes the engine refuse, naming what is missing; it is never filled.
 """
+import datetime as dt
 import json
 import os
 import sys
 import tempfile
 import unittest
+
+# Session 49400 (chain 1015): "a year to come" is counted from the clock, as engine.pick counts it. The test named 2027
+# and failed on a clean copy of main from 00:00 UTC on 1 January 2027, the day 2027 stopped being a year to come.
+NEXT_YEAR = dt.datetime.now(dt.timezone.utc).year + 1
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 RES = os.path.join(ROOT, "warehouse", "analysis", "research")
@@ -589,7 +594,8 @@ class Bw32(unittest.TestCase):
         import engine
         m, why = engine.pick("What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report give for summer 2027?")
         self.assertEqual(m.NAME, "ercot_reserve_margin", why)
-        for q in ("What will ERCOT's reserve margin be in summer 2028?", "What was ERCOT's peak demand in 2027?", "What will Henry Hub cost in 2027?"):
+        for q in (f"What will ERCOT's reserve margin be in summer {NEXT_YEAR + 1}?", f"What was ERCOT's peak demand in {NEXT_YEAR}?",
+                  f"What will Henry Hub cost in {NEXT_YEAR}?"):
             m, why = engine.pick(q)
             self.assertIsNone(m, q)
             self.assertIn("the ERW answers from what was published, not forecasts", why[1], q)

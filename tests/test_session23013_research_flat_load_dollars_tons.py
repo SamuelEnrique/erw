@@ -86,7 +86,8 @@ class ThePick(General):
     def test_what_it_must_not_answer_is_refused_before_any_table_is_read(self):
         for question, kind in (
                 ("What would a flat 100 MW load have paid in New York over the last twelve months?", "held"),
-                ("What would a flat 100 MW load pay in ERCOT in 2027?", "none"),
+                # session 49400 (chain 1015): a year to come by the clock (this named 2027, and failed from 1 January 2027)
+                (f"What would a flat 100 MW load pay in ERCOT in {dt.datetime.now(dt.timezone.utc).year + 1}?", "none"),
                 ("Should I put my flat 100 MW load in ERCOT or in SPP?", "none"),
                 ("What would a flat 100 MW load have paid in Arizona over the last twelve months?", "place"),
                 ("What would a flat 100 MW load have paid for delivered power under the utility tariff in Texas over the last twelve months?", "none")):

@@ -1,0 +1,10 @@
+d8b8c535a6	SIT-05	tests/test_c1010_sit02.py: SIT-05 changed one line of the test SIT-02 (OWNER) added; the file is not on this branch, so that change is dropped. SIT-05 own test and test_audit_queues_1 exit 0.
+498dcd44dc	SIT-04	conflict in docs/methods/datacenter_cost.md, site/app/cost-of-power/model.ts, site/lib/datacenter.ts with SIT-03 (OWNER) lines; pick aborted, item LEFT
+5aff777b7a	SIT-10	docs/methods/siting.md: SIT-10 wrote its decision (numbered 40) under the decision SIT-01 (OWNER) wrote (39); SIT-10 line kept with its own number, SIT-01 three lines not brought. Tests sit10, 704, 710 exit 0.
+c20703e991	TEA-11	conflict in site/lib/problems.ts with BAT-14 (OWNER) lines; pick aborted, item LEFT
+27c94fba34	TAX-09	site/data/severance_rules.json: the "changes" list, where TAX-09 line follows the line of TAX-06 (OWNER); TAX-09 line kept, TAX-06 line not brought. Tests tax09, tax01 exit 0.
+185d59cc82	TAX-10	site/data/severance_rules.json "changes" list as for TAX-09: TAX-10 line kept, TAX-06 line not brought. Tests tax10, audit_severance_3, tax01, tax09 exit 0.
+c65ed5630e	TAX-12, TAX-22	docs/methods/severance.md and site/app/severance/page.tsx: in each, two lines side by side, the first carrying TAX-06 (OWNER) words "and condensate", the second TAX-12 own change of the table dates; this branch first line kept, TAX-12 second line taken. Tests tax12, 7502, tax11, tax10 exit 0.
+620b8e4c74	TAX-02 to TAX-20 (Part 2, /severance)	site/app/severance/page.tsx: one line where the pick adds <MarketingCosts /> to a line that also carried TAX-06 (OWNER) words "and condensate"; the tag is added to this branch line and the two words are not brought. Tests p2_severance, severance_collections, tax15, tax14, tax12 exit 0.
+af6c670db5	BIL-07	conflict in five files with BIL-04 (OWNER), the kept figures among them; pick aborted, item LEFT
+2462a001b4	TAX-13	conflict: it changes the edition files TEA-18 (OWNER) adds, and replication/problem_sets/replicate.py; pick aborted, item LEFT

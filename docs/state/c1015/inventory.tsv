@@ -1,0 +1,221 @@
+ids	kind	commit	test	class	reason
+FOR-01, FOR-02	W	3257b55fb3	tests/test_c1010_for01.py	LAND	
+FOR-14	W, then B	308f1485ae	tests/test_c1010_for14.py	LAND	
+FOR-06	W, then B	82bfe3a323	tests/test_c1010_for06.py	LAND	
+FOR-04	W	2bc2d9cf86	tests/test_c1010_for04.py	LAND	
+FOR-05	W	ddefe492ce	tests/test_c1010_for05.py	LAND	
+FOR-07	W	03385b7b90	tests/test_c1010_for07.py	LAND	
+FOR-08	W	f513cea040	tests/test_c1010_for08.py	LAND	
+FOR-09	B	none	none	REBUILD	no commit; a builder's run is owed
+FOR-12	W	0976e665a9	tests/test_c1010_for12.py	LAND	
+FOR-16	W	a4621dc1b7	tests/test_c1010_for16.py	LAND	
+FOR-17	B, or W in the page	d13c9e93bd	tests/test_c1010_for17.py	LAND	
+FOR-18	W	c362a48398	tests/test_c1010_for18.py	LAND	
+FOR-21	W	65f0ec5f43	tests/test_c1010_for21.py	LAND	
+LIB-01	W first, then B	03fbdae78c	tests/test_c1010_lib01.py	LAND	
+ECO-01	W, then B	74281e580f	tests/test_c1010_eco01.py	LAND	
+ECO-04	W, then B	5737107762	tests/test_c1010_eco04.py	LAND	
+ECO-02	W by 4 January; B is OWNER	8f5ec63261	tests/test_c1010_eco02.py	OWNER	in the OWNER table
+LIB-17	W, then B	f767c41e11	tests/test_c1010_lib17.py	LAND	
+LIB-04	B, after LIB-01 and ECO-02	none	none	REBUILD	no commit; a builder's run is owed
+BIL-03	W	124b4da89b	tests/test_c1010_bil03.py	OWNER	in the OWNER table
+QRY-08	W	bc3a1d7fce	tests/test_c1010_qry08.py	OWNER	in the OWNER table
+ECO-03	W	69c4c69fe6	tests/test_c1010_eco03.py	LAND	
+ECO-06	W	c253a9d61d	tests/test_c1010_eco06.py	LAND	
+ECO-09	W	3bf16e63a3	tests/test_c1010_eco09.py	LAND	
+PRI-01	W	38aa2c0044	tests/test_c1010_pri01.py	LAND	
+PRI-02	W, then B	439ff172ad	tests/test_c1010_pri02.py	LAND	
+TAX-04	W and B	73306058b6	tests/test_c1010_tax04.py	LAND	
+PRI-03	W	81f22d6d7a	tests/test_c1010_pri03.py (runs site/scripts/test-c1010-pri03.mjs)	LAND	
+PRI-14	W	648729ab97	tests/test_c1010_pri14.py	LAND	
+GEN-05	W	none	none	NOTDONE	no commit; also in the OWNER table
+GEN-01	B; reuse C1003-19	dddbbcfbf3	tests/test_c1010_gen01.py (runs site/scripts/test-c1010-gen01.mjs)	LAND	
+GEN-13	W, with GEN-01	5d8fe48bc6	tests/test_c1010_gen13.py	LAND	
+GEN-04	W	8f2a3fe7d3	tests/test_c1010_gen04.py (runs site/scripts/test-c1010-gen04.mjs)	OWNER	in the OWNER table
+GEN-06	W	eab66ee1a3	tests/test_c1010_gen06.py (runs site/scripts/test-c1010-gen06.mjs)	LAND	
+GEN-10	W	0ae891d1dc	tests/test_c1010_gen10.py (runs site/scripts/test-c1010-gen10.mjs)	LAND	
+GEN-12	W	997b7de87f	tests/test_c1010_gen12.py (runs site/scripts/test-c1010-gen12.mjs)	LAND	
+GEN-14	W	61ffb0e2a3	tests/test_c1010_gen14.py (runs site/scripts/test-c1010-gen14.mjs)	OWNER	in the OWNER table
+BAT-07	W, after GEN-05	35371ae624	tests/test_c1010_bat07.py (runs site/scripts/test-c1010-bat07.mjs)	OWNER	in the OWNER table
+BAT-01	W	1bc823fdbe	tests/test_c1010_bat01.py (runs site/scripts/test-c1010-bat01.mjs)	LAND	
+BAT-03	W; reuse C1003-25	745925a046	tests/test_c1010_bat03.py (runs site/scripts/test-c1010-bat03.mjs)	LAND	
+BAT-04	W; reuse C1003-24	f5abe3d3d7	tests/test_c1010_bat04b.py	OWNER	in the OWNER table
+BAT-14	W	d2e66163b8	tests/test_c1010_bat14.py	OWNER	in the OWNER table
+TAX-01	W	34dda97f1d	tests/test_c1010_tax01.py	LAND	
+TAX-06	W, OWNER: it reverses his landing of 29 November	fdca050b00	tests/test_c1010_tax06.py	OWNER	in the OWNER table
+TAX-09	W	27c94fba34	tests/test_c1010_tax09.py	LAND	
+TAX-10	W	185d59cc82	tests/test_c1010_tax10.py	LAND	
+TAX-11	W	466bd572c7	tests/test_c1010_tax11.py	LAND	
+TAX-12	W	c65ed5630e	tests/test_c1010_tax12.py	LAND	
+TAX-22	W	c65ed5630e	tests/test_c1010_tax12.py	LAND	
+TAX-13	W	2462a001b4	tests/test_c1010_tax13.py	LEFT	needs TEA-18 (5e5721d2e7, OWNER): it rebuilds the edition of 29 December 2026 (site/data/problem_editions/2026-12-29.json and its 66 downloads), which only TEA-18 makes, and conflicts in replication/problem_sets/replicate.py
+TAX-14	W	848dbed04a	tests/test_c1010_tax14.py	LAND	
+TAX-15	W	73d91d180c	tests/test_c1010_tax15.py	LAND	
+IMP-04	W	4945c1f429	tests/test_c1010_imp04.py	LAND	
+IMP-08, IMP-14	W	409fc2f32f	tests/test_c1010_imp08.py	LAND	
+IMP-06	W	a9a981ac6e	tests/test_c1010_imp06.py	LAND	
+IMP-07	W	40b5f98b09	tests/test_c1010_imp07.py	LAND	
+IMP-09	W	2b54f6e53e	tests/test_c1010_imp09.py	LAND	
+IMP-11	W	f459202f38	tests/test_c1010_imp11.py	LAND	
+BIL-01	B once, after EIA's release of 29 December	none	none	REBUILD	no commit; a builder's run is owed
+BIL-10	B once, after EIA's release of 29 December	none	none	REBUILD	no commit; a builder's run is owed
+BIL-12	W	707bc35668	tests/test_c1010_bil12.py	LAND	
+BIL-04	W	8e6e1ba680	tests/test_c1010_bil04.py	OWNER	in the OWNER table
+BIL-07	W	af6c670db5	tests/test_c1010_bil07.py	LEFT	needs BIL-04 (8e6e1ba680, OWNER): conflicts in docs/methods/bill.md, replication/bill/page_figures.csv and .json, site/app/learn/bill/BillCalc.tsx and site/scripts/test-bill-render.mjs; its kept figures are computed on the San Diego bill BIL-04 changed (287.84 for 332.91)
+BIL-08	W, after BIL-07	e58ecba086	tests/test_c1010_bil08.py	OWNER	in the OWNER table
+BIL-09	W	8900db658e	tests/test_c1010_bil09.py	OWNER	in the OWNER table
+AST-02	B	none	none	REBUILD	no commit; a builder's run is owed
+AST-01	W	5d86ef2837	tests/test_c1010_ast01.py	LAND	
+AST-07	W	75c365ac9f	tests/test_c1010_ast07.py	LAND	
+AST-03	B	none	none	REBUILD	no commit; a builder's run is owed
+AST-04	W, then B	1914dcde99	tests/test_c1010_ast04.py	LAND	
+AST-09	B	none	none	REBUILD	no commit; a builder's run is owed
+AST-06	W	3dfa322d7a	tests/test_c1010_ast06.py	LAND	
+SIT-02	W	75fbbb73ce	tests/test_c1010_sit02.py	OWNER	in the OWNER table
+SIT-05	W	d8b8c535a6	tests/test_c1010_sit05.py	LAND	
+SIT-06	W	a844598cfb	tests/test_c1010_sit06.py	LAND	
+SIT-01	W, OWNER: his open question 8 of 21 December	4df9fb0ef7	tests/test_c1010_sit01.py	OWNER	in the OWNER table
+SIT-03	W	7ac75bf70a	tests/test_c1010_sit03.py	OWNER	in the OWNER table
+SIT-04	W	498dcd44dc	tests/test_c1010_sit04.py	LEFT	needs SIT-03 (7ac75bf70a, OWNER): its lines in site/lib/datacenter.ts, site/app/cost-of-power/model.ts and docs/methods/datacenter_cost.md are written over SIT-03 lines, and its test forbids the words "most expensive hours" that only SIT-03 takes out of the shifting load
+SIT-07	B	none	none	REBUILD	no commit; a builder's run is owed
+SIT-10	W	5aff777b7a	tests/test_c1010_sit10.py	LAND	
+SIT-12	W	c52eadced1	tests/test_c1010_sit12.py	LAND	
+SIT-11	W, OWNER: his open question 5 of 21 December	f4a2331727	tests/test_c1010_sit11.py	OWNER	in the OWNER table
+QRY-01, QRY-02, QRY-04	B	none	none	REBUILD	no commit; a builder's run is owed
+AIE-14	W	827b469f1c	tests/test_c1010_aie14.py	LAND	
+TEA-05	W	acf037e0e8	tests/test_c1010_tea05.py	LAND	
+TEA-25	W	0507a4fcef	tests/test_c1010_tea25.py	LAND	
+TEA-23	W	1a94220c5a	tests/test_c1010_tea23.py	LAND	
+LIB-07	W	3981d82338	tests/test_c1010_lib07.py	LAND	
+LIB-06	W	d6d3afb937	tests/test_c1010_lib06.py	LAND	
+LIB-05	W	0f036a9fb0	tests/test_c1010_lib05.py	LAND	
+LIB-08	OWNER	cd6a0df22d	tests/test_c1010_lib08.py	OWNER	in the OWNER table
+LIB-13	a list, no change to any table	07652b2258	tests/test_c1010_lib13.py	LAND	
+TEA-04	W	9e9c14070b	tests/test_c1010_tea04.py	LAND	
+TEA-07	W	d13c383d93	tests/test_c1010_tea07.py	LAND	
+TEA-01	W	ece49a4451	tests/test_c1010_tea01.py	LAND	
+TEA-02	W	6134f0616e	tests/test_c1010_tea02.py	LAND	
+TEA-03	W	0ece10ff1c	tests/test_c1010_tea03.py	LAND	
+TEA-06	W	baaaedbe97	tests/test_c1010_tea06.py	LAND	
+TEA-08	W	a04638a661	tests/test_c1010_tea08.py	LAND	
+TEA-09	B	acf5c345bf	tests/test_c1010_tea09.py	LAND	
+TEA-10	W	bc3456a494	tests/test_c1010_tea10.py	LAND	
+TEA-16	W	3fe839c4c2	tests/test_c1010_tea16.py	LAND	
+TEA-11	W	c20703e991	tests/test_c1010_tea11.py	LEFT	needs BAT-14 (d2e66163b8, OWNER): its steps in site/lib/problems.ts are written over BAT-14 words and its own test asserts "optimistic and not an upper bound" stays
+TEA-12	W	edd048bec0	tests/test_c1010_tea12.py	LAND	
+TEA-15	W	4907bb0f5d	tests/test_c1010_tea15.py	LAND	
+TEA-18	last of all, once every set fix is in	5e5721d2e7	tests/test_c1010_tea18.py	OWNER	in the OWNER table
+AIE-01	W	a03bdadf71	tests/test_c1010_aie01.py	LAND	
+AIE-08	W	01f8d70aa0	tests/test_c1010_aie08.py	LAND	
+AIE-07	W	682c152133	tests/test_c1010_aie07.py	LAND	
+AIE-09	W	b9074e30ab	tests/test_c1010_aie09.py	LAND	
+AIE-02	W	38e9011083	tests/test_c1010_aie02.py	LAND	
+AIE-13	W	30913a3c65	tests/test_c1010_aie13.py	LAND	
+ECO-05	B	none	none	REBUILD	no commit; a builder's run is owed
+PRI-05	B	none	none	REBUILD	no commit; a builder's run is owed
+PRI-06	W	89cd266401	tests/test_c1010_pri06.py	LAND	
+PRI-07	W	1f6c718b90	tests/test_c1010_pri07.py	LAND	
+QRY-03	W	d4a867c72e	tests/test_c1010_qry03.py	LAND	
+FOR-03	W	326056285f	tests/test_c1010_forecast_sentences.py (test_for03_after_the_lead)	LEFT	its commit 326056285f also holds OWNER FOR-19
+FOR-10	W	326056285f	tests/test_c1010_forecast_sentences.py (test_for10_under_the_peak_table)	LEFT	its commit 326056285f also holds OWNER FOR-19
+FOR-11	W	326056285f	tests/test_c1010_forecast_sentences.py (test_for11_under_the_band_table)	LEFT	its commit 326056285f also holds OWNER FOR-19
+FOR-13	W	326056285f	tests/test_c1010_forecast_sentences.py (test_for13_beside_the_download)	LEFT	its commit 326056285f also holds OWNER FOR-19
+FOR-15	W	326056285f	tests/test_c1010_forecast_sentences.py (test_for15_what_the_line_with_the_weather_known_shows)	LEFT	its commit 326056285f also holds OWNER FOR-19
+FOR-19	W	326056285f	tests/test_c1010_forecast_sentences.py (test_for19_beside_the_price_line)	OWNER	in the OWNER table
+FOR-20	W	326056285f	tests/test_c1010_forecast_sentences.py (test_for20_under_the_wind_scores)	LEFT	its commit 326056285f also holds OWNER FOR-19
+ECO-07	W	81d83b808c	tests/test_c1010_eco07.py	OWNER	in the OWNER table
+ECO-10	W	41e5ba888c	tests/test_c1010_eco10.py	LAND	
+ECO-12	W	bde4fbcc6e	tests/test_c1010_eco12.py	OWNER	in the OWNER table
+ECO-11	W	8da3dd6a3c	tests/test_c1010_eco11.py	OWNER	in the OWNER table
+LIB-09	W	cb6db2b8b6	tests/test_c1010_lib09.py	LAND	
+LIB-10	W	cf5d296118	tests/test_c1010_lib10.py	OWNER	in the OWNER table
+LIB-15	W	7e54257a2b	tests/test_c1010_lib15.py	OWNER	in the OWNER table
+PRI-04	W	9e6dad4f76	tests/test_c1010_pri04.py (class Pri04AnyHours)	LAND	
+PRI-09	W	9e6dad4f76	tests/test_c1010_pri04.py (class Pri09LinedUp)	LAND	
+PRI-10	W	9e6dad4f76	tests/test_c1010_pri04.py (class Pri10WestHub)	LAND	
+PRI-13	W	9e6dad4f76	tests/test_c1010_pri04.py (class Pri13ReportShare)	LAND	
+PRI-15	W	14bd1f332e	tests/test_c1010_pri15.py (class Pri15TexasGas)	LEFT	its commit 14bd1f332e also holds OWNER TAX-16
+PRI-16	W	59b606a1de	tests/test_c1010_pri16.py	OWNER	in the OWNER table
+PRI-17	W	09d8892f94	tests/test_c1010_pri17.py (classes Pri17OtherHours, Pri17DayShape)	LAND	
+TEA-22	W	09d8892f94	tests/test_c1010_pri17.py (class Tea22FourthFigure)	LAND	
+TAX-16	W	14bd1f332e	tests/test_c1010_pri15.py (class Tax16GrossCracks)	OWNER	in the OWNER table
+PRI-08	W	703542d944	tests/test_c1010_pri08.py	OWNER	in the OWNER table
+GEN-02	W	a7a6128f69	tests/test_c1010_gen02.py (test_gen02 twice)	LEFT	its commit a7a6128f69 also holds OWNER GEN-03, GEN-08
+GEN-03	W	a7a6128f69	tests/test_c1010_gen02.py (test_gen03)	OWNER	in the OWNER table
+GEN-07	W	a7a6128f69	tests/test_c1010_gen02.py (test_gen07)	LEFT	its commit a7a6128f69 also holds OWNER GEN-03, GEN-08
+GEN-08	W	a7a6128f69	tests/test_c1010_gen02.py (test_gen08)	OWNER	in the OWNER table
+GEN-09	W	a7a6128f69	tests/test_c1010_gen02.py (test_gen09)	LEFT	its commit a7a6128f69 also holds OWNER GEN-03, GEN-08
+GEN-11	W	a7a6128f69	tests/test_c1010_gen02.py (test_gen11)	LEFT	its commit a7a6128f69 also holds OWNER GEN-03, GEN-08
+GEN-15	W	a7a6128f69	tests/test_c1010_gen02.py (test_gen15 twice)	LEFT	its commit a7a6128f69 also holds OWNER GEN-03, GEN-08
+GEN-16	W	8b0aaeef34	tests/test_c1010_gen02.py	LEFT	needs GEN-11 (a7a6128f69, left with OWNER GEN-03 and GEN-08): it is only the pin of the paragraph that commit draws
+GEN-17	W	a7a6128f69	tests/test_c1010_gen02.py (test_gen17)	LEFT	its commit a7a6128f69 also holds OWNER GEN-03, GEN-08
+GEN-18	W	a7a6128f69	tests/test_c1010_gen02.py (test_gen18)	LEFT	its commit a7a6128f69 also holds OWNER GEN-03, GEN-08
+GEN-19	W	a7a6128f69	tests/test_c1010_gen02.py (test_gen19 twice)	LEFT	its commit a7a6128f69 also holds OWNER GEN-03, GEN-08
+GEN-20	W	a7a6128f69	tests/test_c1010_gen02.py (test_gen20)	LEFT	its commit a7a6128f69 also holds OWNER GEN-03, GEN-08
+BAT-02	W	de9d7dc1cc	tests/test_c1010_bat02.py (test_bat02_what_banks_ask)	OWNER	in the OWNER table
+BAT-05	W	de9d7dc1cc	tests/test_c1010_bat02.py (test_what_was_not_reproduced_is_not_printed)	OWNER	in the OWNER table
+BAT-08	W	de9d7dc1cc	tests/test_c1010_bat02.py (test_bat08_the_credit)	LEFT	its commit de9d7dc1cc also holds OWNER BAT-02, BAT-05, BAT-09, BAT-11, BAT-13
+BAT-09	W	de9d7dc1cc	tests/test_c1010_bat02.py (test_what_was_not_reproduced_is_not_printed)	OWNER	in the OWNER table
+BAT-11	W	de9d7dc1cc	tests/test_c1010_bat02.py (test_bat11_always_available, TheTelemetry)	OWNER	in the OWNER table
+BAT-13	W	de9d7dc1cc	tests/test_c1010_bat02.py (test_bat13_regulation_is_called, TheTelemetry)	OWNER	in the OWNER table
+BAT-15	W	de9d7dc1cc	tests/test_c1010_bat02.py (test_bat15_a_visitor_is_shown_where_ercots_months_end)	LEFT	its commit de9d7dc1cc also holds OWNER BAT-02, BAT-05, BAT-09, BAT-11, BAT-13
+BAT-16	W	de9d7dc1cc	tests/test_c1010_bat02.py (test_bat16_held_flat)	LEFT	its commit de9d7dc1cc also holds OWNER BAT-02, BAT-05, BAT-09, BAT-11, BAT-13
+BAT-17	W	de9d7dc1cc	tests/test_c1010_bat02.py (test_bat17_degradation_and_cycles)	LEFT	its commit de9d7dc1cc also holds OWNER BAT-02, BAT-05, BAT-09, BAT-11, BAT-13
+BAT-20	W	3d75db88e5	tests/test_c1010_bat20.py	LAND	
+BAT-19	W	ae281a216a	tests/test_c1010_bat19.py (test_bat19_bil06_not_a_return)	OWNER	in the OWNER table
+BIL-06	W	ae281a216a	tests/test_c1010_bat19.py (test_bat19_bil06_not_a_return)	LEFT	its commit ae281a216a also holds OWNER BAT-19
+BIL-05	W	ae281a216a	tests/test_c1010_bat19.py (test_bil05_a_bigger_battery)	LEFT	its commit ae281a216a also holds OWNER BAT-19
+TAX-02	W	620b8e4c74	tests/test_c1010_p2_severance.py (test_tax02_beside_the_texas_gas_price)	LAND	
+TAX-03	W	620b8e4c74	tests/test_c1010_p2_severance.py (test_tax03_the_hover_on_the_base_rate)	LAND	
+TAX-07	W	620b8e4c74	tests/test_c1010_p2_severance.py (test_tax07_marketing_costs)	LAND	
+TAX-08	W	620b8e4c74	tests/test_c1010_p2_severance.py (test_tax08_the_volume_tip)	LAND	
+TAX-17	W	620b8e4c74	tests/test_c1010_p2_severance.py (test_tax17_the_rules_this_page_holds)	LAND	
+TAX-18	W	620b8e4c74	tests/test_c1010_p2_severance.py (test_tax18_the_tip_on_who_pays)	LAND	
+TAX-19	W	620b8e4c74	tests/test_c1010_p2_severance.py (test_tax19_new_mexico_condensate)	LAND	
+TAX-20	W	620b8e4c74	tests/test_c1010_p2_severance.py (test_tax20_louisianas_mcf)	LAND	
+TAX-21	W	4d06eea456	tests/test_c1010_tax21.py	LAND	
+IMP-01	W	1267af4bfc	tests/test_c1010_p2_impact.py	LAND	
+IMP-02	W	1267af4bfc	tests/test_c1010_p2_impact.py	LAND	
+IMP-03	W	1267af4bfc	tests/test_c1010_p2_impact.py	LAND	
+IMP-05	W	1267af4bfc	tests/test_c1010_p2_impact.py	LAND	
+IMP-10	W	1267af4bfc	tests/test_c1010_p2_impact.py	LAND	
+IMP-12	W	none	none	NOTDONE	no commit
+IMP-15	W	none	none	NOTDONE	no commit
+IMP-16	W	none	none	NOTDONE	no commit; also in the OWNER table
+SIT-08	W	ba9cb2ab04	tests/test_c1010_p2_queues.py	LAND	
+SIT-13	W	cfec95b493	tests/test_c1010_p2_costofpower.py	OWNER	in the OWNER table
+SIT-14	W	cfec95b493	tests/test_c1010_p2_costofpower.py	OWNER	in the OWNER table
+SIT-15	W	cfec95b493	tests/test_c1010_p2_costofpower.py	LEFT	its commit cfec95b493 also holds OWNER SIT-13, SIT-14, SIT-16, SIT-17
+SIT-16	W	cfec95b493	tests/test_c1010_p2_costofpower.py	OWNER	in the OWNER table
+SIT-17	W	cfec95b493	tests/test_c1010_p2_costofpower.py	OWNER	in the OWNER table
+QRY-10	W	436e3390fb	tests/test_c1010_p2_start.py	LEFT	needs cfec95b493 (the /cost-of-power sentences, which hold OWNER SIT-13, SIT-14, SIT-16, SIT-17): its constant RATED_MAX_WORDS in site/lib/datacenter.ts and its drawing script are made there
+QRY-11	W	cfec95b493	tests/test_c1010_p2_costofpower.py	LEFT	its commit cfec95b493 also holds OWNER SIT-13, SIT-14, SIT-16, SIT-17
+QRY-05	W	743eeb5c6c	tests/test_c1010_p2_aienergy.py	LAND	
+QRY-06	W	743eeb5c6c	tests/test_c1010_p2_aienergy.py	LAND	
+QRY-07	W	743eeb5c6c	tests/test_c1010_p2_aienergy.py	LAND	
+QRY-12	W	2d04d90e43	tests/test_c1010_qry12.py	OWNER	in the OWNER table
+BIL-02	W	3b187a8e88	tests/test_c1010_bil02.py	OWNER	in the OWNER table
+BIL-13	W	bea76b58f2	tests/test_c1010_bil13.py	LEFT	its commit bea76b58f2 also holds OWNER BIL-14
+BIL-14	W	bea76b58f2	tests/test_c1010_bil14.py	OWNER	in the OWNER table
+TEA-13	W	ec6e6b427c	tests/test_c1010_tea13.py	LEFT	needs BAT-04 (f3379f6391, OWNER): its test reads the two offer-cap sentences that BAT-04 wrote into docs/methods/battery_stack.md
+TEA-14	W	ec6e6b427c	tests/test_c1010_tea14.py	LEFT	one commit (ec6e6b427c) with TEA-13, which needs BAT-04 (OWNER)
+TEA-17	W	0c9cf07227	tests/test_c1010_tea17.py	LAND	
+TEA-19	W	f8386dec95	tests/test_c1010_tea19.py	LAND	
+TEA-20	W	986b7fc661	tests/test_c1010_tea20.py	LAND	
+TEA-21	W	986b7fc661	tests/test_c1010_tea21.py	LAND	
+TEA-24	W	e176c21cfb	tests/test_c1010_tea24.py	LAND	
+AST-10	W	5bab591828	tests/test_c1010_ast10.py	OWNER	in the OWNER table
+AST-05	W	a44fb70216	tests/test_c1010_ast05.py	OWNER	in the OWNER table
+AST-08	W	afce1884d9	tests/test_c1010_ast08.py	LAND	
+AST-11	W	6b790b7e3c	tests/test_c1010_ast11.py	LAND	
+AST-12	W	6b790b7e3c	tests/test_c1010_ast11.py	LAND	
+AST-13	W	1f801036ba	tests/test_c1010_ast13.py	OWNER	in the OWNER table
+AST-14	W	492c3808a3	tests/test_c1010_ast14.py	LAND	
+LIB-12	W	d25bc8c116	tests/test_c1010_lib12.py	OWNER	in the OWNER table
+LIB-14	OWNER	16504075af	tests/test_c1010_lib14.py	OWNER	in the OWNER table
+AIE-06	W	67205b73a9	tests/test_c1010_aie06.py	OWNER	in the OWNER table
+AIE-04	W	0ebdff3fd9	tests/test_c1010_labs_brief.py	LAND	
+AIE-05	W	0ebdff3fd9	tests/test_c1010_labs_brief.py	LAND	
+AIE-10	W	0ebdff3fd9	tests/test_c1010_labs_brief.py	LAND	
+AIE-11	W	0ebdff3fd9	tests/test_c1010_labs_brief.py	LAND	
+AIE-15	W	f1233cb5eb	tests/test_c1010_aie15.py	LAND	

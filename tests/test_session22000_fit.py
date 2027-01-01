@@ -196,8 +196,11 @@ class NewSeries(unittest.TestCase):
     def test_queue_summary_offers_its_yearly_rows_only(self):
         d = tempfile.mkdtemp()
         try:
+            # session 49400 (chain 1015): the year not ended is the clock's year (series.pull reads the clock). The rows
+            # stopped at 2026 and the test failed on a clean copy of main from 00:00 UTC on 1 January 2027, when 2026 ended.
+            this_year = dt.datetime.now(dt.timezone.utc).year
             rows = ["entity,variable,ts_utc,value,unit,freq"]
-            for y in range(2010, 2027):
+            for y in range(2010, this_year + 1):
                 rows.append(f"iso_queue:caiso,withdrawn_count,{y}-01-01T00:00:00Z,{y - 2000},count,P1Y")
             for i in range(9):
                 rows.append(f"iso_queue:caiso:gas,active_mw,2026-10-{10 + i}T00:00:00Z,{i},MW,")
@@ -207,7 +210,7 @@ class NewSeries(unittest.TestCase):
             ids = [e["id"] for e in cat if e["table"] == "iso_queue_snapshot_summary"]
             self.assertEqual(ids, ["erw:iso_queue_snapshot_summary|iso_queue:caiso|withdrawn_count"])
             s = SR.pull(cat[[e["id"] for e in cat].index(ids[0])], SR.Count(None), d)
-            self.assertEqual(s["points"][-1][0][:4], "2025")      # the year not ended is not drawn
+            self.assertEqual(s["points"][-1][0][:4], str(this_year - 1))      # the year not ended is not drawn
         finally:
             shutil.rmtree(d, ignore_errors=True)
 

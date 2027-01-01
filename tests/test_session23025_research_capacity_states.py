@@ -12,10 +12,15 @@ of states asked; the refusals; the Python file reprinting every number; and the 
 questions found ("which twenty states" given five; "which state generated the most" given the country's total by the
 generation mix answer). RESEARCH_GENERAL is set to off for each test and put back after.
 """
+import datetime as dt
 import os
 import sys
 import tempfile
 import unittest
+
+# Session 49400 (chain 1015): a year to come by the clock, as engine.pick counts it (the test named 2027 and failed on a
+# clean copy of main from 00:00 UTC on 1 January 2027).
+NEXT_YEAR = dt.datetime.now(dt.timezone.utc).year + 1
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "analysis", "research"))
@@ -66,7 +71,7 @@ class ThePick(General):
         self.assertEqual(self.name("Which states have the most battery storage operating?"), "battery_states")
         self.assertEqual(self.name("How many MW of solar generators were operating in Texas in the latest month EIA-860M lists?"), "capacity_by_technology")
         # session 23155: "added in 2025" is read now (test 23155); capacity planned for a year is not
-        for q in ("Which states plan to add the most solar capacity in 2027?", "Which states have the least coal capacity operating?",
+        for q in (f"Which states plan to add the most solar capacity in {NEXT_YEAR}?", "Which states have the least coal capacity operating?",
                   "Which states have the most solar capacity planned?", "Which states have the most solar capacity per capita?",
                   "Which Texas counties have the most solar capacity operating?"):
             self.assertNotEqual(self.name(q), "capacity_states", q)
