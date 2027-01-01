@@ -1,4 +1,4 @@
-ready for the desk: route `/design/home` (and the pages its cards open, `/design/home/[id]`), branch `wip/c1017-home`, commit `ff286171ae` (pass 2). Passes go on until 18:30 UTC and this line is moved to each newer commit that passes the same checks: land the commit this line names when you read it, at 18:45 UTC for the last one.
+ready for the desk: route `/design/home` (and the pages its cards open, `/design/home/[id]`), branch `wip/c1017-home`, commit `f51aad8447` (pass 3). Passes go on until 18:30 UTC and this line is moved to each newer commit that passes the same checks: land the commit this line names when you read it, at 18:45 UTC for the last one.
 
 # Chain 1017: the new home page as a preview at /design/home
 
@@ -6,14 +6,14 @@ Energy Research Warehouse (ERW). lab-desktop, window 3, 1 January 2027, sessions
 note on origin/main names one). Worktree `C:/Users/Shared/Documents/erw-c1017`, branch `wip/c1017-home` from origin/main at
 `6efb17e842`. It lands nothing; window 1 (chain 1015) lands it. Model spend USD 0. Ends 21:45 UTC.
 
-**If this window stops here:** pass 2 is committed and pushed (`ff286171ae`), its stills, film and counts are in
-`docs/state/c1017/pass-02/`, and three fresh readers were reading it when this was written (their answers are under "Passes" once they
-are in; if that part is empty, they were lost and pass 2 has no reader's answer). To go on: in the worktree's `site/`,
+**If this window stops here:** pass 3 is committed and pushed (`f51aad8447`), its stills, film and counts are in
+`docs/state/c1017/pass-03/`, and three fresh readers were reading it when this was written (their answers are under "Passes" once they
+are in; if pass 3 has none there, they were lost). To go on: in the worktree's `site/`,
 `npm run dev -- -p 4317`, then `bash docs/state/c1017/tools/capture.sh 03` (a card's own page: add `--page <card id>`; a look that is
 not a pass: add `--no-film --out <a folder outside the repository>`). After a dev server start,
 `git checkout -- site/AGENTS.md site/data/policy/paused.json` (the dev server rewrites both).
 
-**What the desk should know.** Checked at `ff286171ae`: `npx tsc --noEmit` exit 0; `tests/test_session49600_home_preview.py` (24
+**What the desk should know.** Checked at `f51aad8447`: `npx tsc --noEmit` exit 0; `tests/test_session49600_home_preview.py` (24
 tests) exit 0; the site-wide tests a new page must pass (408, 469, 177, 5153, 5161, 5171, 30064, 49200, 49201, 147) exit 0. Not run
 here, because two other windows share this machine's memory: the whole suite and a production build (the page has only been drawn by
 the dev server). Files outside the page's own folder that the branch changes: `site/lib/release.ts` (one line, `/design/home` as
@@ -62,6 +62,23 @@ and the Pacific date at the left, six tabs, Ask at the right, About and Data in 
 12. **"N MW in" on the map** (pass 2) is the sum, for the hour showing, of the region's ties in the week file the map is drawn from
     (positive into the region), so it is the same figure the moving lines show. It is not a price, and the region's price is nowhere.
 13. **The clock's hour is written "8am"** (pass 2), one word, to keep the phone's first screen at 25 words.
+14. **The five figures stand inside the ink** (pass 3), along the foot of the first screen, so the first screen is one poster and the
+    page turns to paper once. One pass 2 reader asked for it; the other two liked the figures and did not speak to their ground.
+15. **The fact's number is amber and no larger** (pass 3). All three pass 2 readers wanted "18%" tied to the map, two by setting it
+    three or four times the size. Colour alone was chosen: amber already means this region's power, and a giant numeral over a small
+    label is the stock first screen of a generated page.
+16. **The fact still rises, and everything else is in place at first paint** (pass 3). Two readers, judging the film's first frame,
+    wanted the fact there from the start. The rise takes 0.7 s and is the page's one entrance; the player and the figures no longer
+    have one.
+17. **A card's form follows its picture** (pass 3): the day's chart beside its sentence; ranked bars beside theirs; a slope led by the
+    one figure it ends on, set large (the picture's own value, its small copy at the line's end not shown twice); anything else a
+    picture over a sentence. The day's chart stays first, against one reader who would have led with the Northwest's flows: rule 1
+    names it first, and it is the day's.
+18. **The figure a picture is about is set in cardinal in its sentence** (pass 3): the one whole word of the approved sentence that
+    holds the value the picture's strong mark stands on. No word is added, cut, moved or split.
+19. **Batteries has no small line** (pass 3 looked): the live set holds no series of the fleet through time, only the newest list.
+20. **The pictures on paper draw themselves as they come up the screen** (pass 3), tied to the scroll (CSS `animation-timeline: view()`),
+    so none is seen empty and none replays. With reduced motion they are simply there.
 
 ## The design, in short (made with frontend-design, choreograph and animate from the first pass)
 
@@ -114,8 +131,46 @@ sea, the figures are a sliding strip (6). The map is drawn at first paint (4).
 Words between head and foot: 217 at 1440 (first screen 38 of 40), 203 at 390 (first screen 25 of 25). No sideways scroll.
 A card's own page was looked at in a browser for the first time (`capture.sh --page chart-2026-12-31`, a look, not kept): it draws.
 
-Readers: three fresh ones (a graphics desk's design director, a power fund's portfolio manager, a motion designer) were reading when
-this was written.
+Three fresh readers (a graphics desk's design director, a power fund's portfolio manager, a motion designer). Made by a machine:
+"partly", all three ("the hero does not; most of what sits under it does"). Would an energy investor stay: "maybe", all three (held by
+the first screen and the five figures, lost on the second screen). What they shared, in the order they weighed it:
+
+1. Below the fold one recipe ran six times: picture, sentence, asterisk, only the size changing.
+2. Twelve asterisks, each as loud as the figure it follows.
+3. On the map: the flow looked the same at 924 MW as at 3,304 MW; grey lines ran under the headline and a dot sat after "imported"
+   like a full stop; the hour's figure lay across Cape Cod's coast; "18%" had no tie to the map.
+4. The Brent plate was a second dark slab under the dark first screen, empty for a moment as it scrolled in.
+5. The small lines beside the figures were noise at 50 px, and Batteries had none.
+6. Two accent systems with no visible rule; a ragged last row and dead paper above the foot.
+7. The film's first frame showed a map with no headline, player or figures.
+8. Two of them took the three bars of the ERW mark for a menu button on the phone (see "For Samuel's ruling").
+
+What they said worked and is kept: the headline's face, size and three lines; the ink ground with one lit region; the player with the
+week's own line; the slope chart and the two-sided bars; values at the ends of the lines with no legend or grid; the phone's order.
+
+### Pass 3 (commit `f51aad8447`), `docs/state/c1017/pass-03/`
+
+What changed, each answering a number above: cards in four forms by their pictures, the figure each picture is about set in cardinal
+in its sentence (1); the asterisk is 7 px, grey, hung at the figure's shoulder (2); the camera is closer, only the region's own ties
+move, each a band as wide as its megawatts with dashes running into the region, the region itself lit by what is coming in, the
+other ties faint still lines put out behind the headline, the hour's figure in the Gulf of Maine with its unit fixed in place, and
+"18%" in the region's amber (3); the day's chart is on paper beside its sentence, its last value large at the line's end, and every
+picture draws with the scroll (4); the figures' lines are 84 px and the figures stand inside the ink (5); amber is now only on the
+first screen and cardinal only on paper, the last row's pictures are one height and its sentences start level (6); the player and
+the figures are there at first paint (7). The player's line is amber as far as the hour showing and is drawn between the week's own
+least and most.
+
+Words between head and foot: 214 at 1440 (first screen 38 of 40), 200 at 390 (first screen 24 of 25). No sideways scroll.
+The first try at the capture stopped on the browser's "Screencast is already active"; the second, unchanged, ran.
+
+Readers: three fresh ones (a magazine's creative director, a partner at an energy investment firm, a senior designer of data-story
+sites) were reading when this was written.
+
+## For Samuel's ruling
+
+- **The ERW mark on a phone.** Two of pass 2's three readers took the mark's three bars, at the top left of a phone's screen, for a
+  menu button. The mark is the brand's and rule 4 asks for it there in ink, so it is as asked. If it is to read as a mark on a phone
+  it needs either more room around it or the word beside it larger; that is a ruling on the brand, not on this page.
 
 ## Seen and not mended
 
