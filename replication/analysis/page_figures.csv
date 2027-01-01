@@ -67,10 +67,10 @@ siting_flexible,1,before,0,finding|siting_flexible|callout|1|before|ercot,"Hours
 siting_flexible,1,after,0,finding|siting_flexible|callout|1|after|ercot,"Hours given up in the twelve months, fewest and most, ERCOT LZ_CPS",15,15.0,0,0.5,lost_most,siting_flexible.csv,0,
 siting_flexible,2,before,0,finding|siting_flexible|callout|2|before|-,"All-in at HB_HUBAVG, USD per MWh, flat and flexible, flat",43.21,43.21,2,0.005,hub_flat,siting_flexible.csv,0,
 siting_flexible,2,after,0,finding|siting_flexible|callout|2|after|-,"All-in at HB_HUBAVG, USD per MWh, flat and flexible, flexible",32.54,32.54,2,0.005,hub_flex,siting_flexible.csv,0,
-siting_gigawatt,0,before,0,finding|siting_gigawatt|callout|0|before|ercot,"All-in, USD per MWh, least and most, ERCOT LZ_SOUTH",43.53,43.53,2,0.005,least_allin,siting_gigawatt.csv,0,
-siting_gigawatt,0,after,0,finding|siting_gigawatt|callout|0|after|ercot,"All-in, USD per MWh, least and most, ERCOT LZ_AEN",47.25,47.25,2,0.005,most_allin,siting_gigawatt.csv,0,
-siting_gigawatt,1,before,0,finding|siting_gigawatt|callout|1|before|-,"A year at 1 GW, USD, LZ_SOUTH","343,198,764",343198764.0,0,0.5,least_year_usd,siting_gigawatt.csv,0,
-siting_gigawatt,1,after,0,finding|siting_gigawatt|callout|1|after|-,"A year at 1 GW, USD, LZ_AEN","372,496,203",372496203.0,0,0.5,most_year_usd,siting_gigawatt.csv,0,
+siting_gigawatt,0,before,0,finding|siting_gigawatt|callout|0|before|ercot,"All-in, USD per MWh, least and most, ERCOT LZ_SOUTH",42.55,42.55,2,0.005,least_allin,siting_gigawatt.csv,0,
+siting_gigawatt,0,after,0,finding|siting_gigawatt|callout|0|after|ercot,"All-in, USD per MWh, least and most, ERCOT LZ_AEN",46.13,46.13,2,0.005,most_allin,siting_gigawatt.csv,0,
+siting_gigawatt,1,before,0,finding|siting_gigawatt|callout|1|before|-,"A year at 1 GW, USD, LZ_SOUTH","335,443,356",335443356.0,0,0.5,least_year_usd,siting_gigawatt.csv,0,
+siting_gigawatt,1,after,0,finding|siting_gigawatt|callout|1|after|-,"A year at 1 GW, USD, LZ_AEN","363,667,878",363667878.0,0,0.5,most_year_usd,siting_gigawatt.csv,0,
 siting_gigawatt,2,before,0,finding|siting_gigawatt|callout|2|before|ercot,"Median months to connect, generators, ERCOT",45.80,45.8,2,0.005,connect_least,siting_gigawatt.csv,0,"the months to connect are read from interconnection_durations by the All grids tab, not written to siting_gigawatt.csv"
 siting_gigawatt,2,after,0,finding|siting_gigawatt|callout|2|after|caiso,"Median months to connect, generators, CAISO",100.00,100.0,2,0.005,connect_most,siting_gigawatt.csv,0,"the months to connect are read from interconnection_durations by the All grids tab, not written to siting_gigawatt.csv"
 chart_of_the_week,0,,0,"not keyed: the finding sentence of the chart of 2026-W45 (chart_of_the_week.json, finding)","Lower 48 battery discharge, daily mean of the week, 2026-10-26 to 2026-11-01: the headline value, MWh a day",47682.1,47682.14,1,0.05,value,/analysis-files/2026-W45/chart_of_the_week.json,0,

@@ -18,11 +18,11 @@
   "x": [
    "LZ_SOUTH",
    "LZ_NORTH",
-   "LZ_HOUSTON",
    "LZ_RAYBN",
+   "LZ_HOUSTON",
    "LZ_WEST",
-   "LZ_LCRA",
    "LZ_CPS",
+   "LZ_LCRA",
    "LZ_AEN"
   ],
   "x_label": "ERCOT load zone",
@@ -32,14 +32,14 @@
     "type": "bar",
     "unit": "USD per MWh",
     "values": [
-     34.90921118721461,
-     35.56028881278539,
-     35.75860273972603,
-     35.825205479452045,
-     37.229070776255696,
-     38.288216894977175,
-     38.59677283105021,
-     38.625273972602734
+     33.92552168949772,
+     34.49742694063927,
+     34.70988926940639,
+     35.274422374429214,
+     35.66573630136986,
+     37.02009246575342,
+     37.05674315068494,
+     37.50549657534247
     ]
    },
    {
@@ -66,11 +66,11 @@
    "label": "All-in, USD per MWh, least and most",
    "before": {
     "period": "ERCOT LZ_SOUTH",
-    "text": "43.53"
+    "text": "42.55"
    },
    "after": {
     "period": "ERCOT LZ_AEN",
-    "text": "47.25"
+    "text": "46.13"
    },
    "unit": ""
   },
@@ -78,11 +78,11 @@
    "label": "A year at 1 GW, USD",
    "before": {
     "period": "LZ_SOUTH",
-    "text": "343,198,764"
+    "text": "335,443,356"
    },
    "after": {
     "period": "LZ_AEN",
-    "text": "372,496,203"
+    "text": "363,667,878"
    },
    "unit": ""
   },
@@ -99,7 +99,7 @@
    "unit": ""
   }
  ],
- "why": "A 1 GW datacenter load, drawing 0.90 of its size in every hour, paid least all-in at ERCOT LZ_SOUTH: USD 43.53 per MWh, USD 343,198,764 a year, and most at ERCOT LZ_AEN: USD 47.25 per MWh, USD 372,496,203 a year, among ERCOT's 8 load zones. A load in ERCOT pays its load zone's price, so the 6 trading hubs are left out of the ranking. All-in is the day-ahead price over the last twelve whole months, the four-peak transmission charge at the Commission's rate, and capacity, of which ERCOT has none. Only 14 of the 48 hubs and load zones listed on \"Datacenters\" hold every part, all of them ERCOT's: elsewhere transmission is not held, or capacity is held under a license. Generators took a median of 45.80 months from request to operation in ERCOT and 100.00 in CAISO, over the requests that came online from 2023 to 2025.",
+ "why": "A 1 GW datacenter load, drawing 0.90 of its size in every hour, paid least all-in at ERCOT LZ_SOUTH: USD 42.55 per MWh, USD 335,443,356 a year, and most at ERCOT LZ_AEN: USD 46.13 per MWh, USD 363,667,878 a year, among ERCOT's 8 load zones. A load in ERCOT pays its load zone's price, so the 6 trading hubs are left out of the ranking. All-in is the day-ahead price over the last twelve whole months, the four-peak transmission charge at the Commission's rate, and capacity, of which ERCOT has none. Only 14 of the 48 hubs and load zones listed on \"Datacenters\" hold every part, all of them ERCOT's: elsewhere transmission is not held, or capacity is held under a license. Generators took a median of 45.80 months from request to operation in ERCOT and 100.00 in CAISO, over the requests that came online from 2023 to 2025.",
  "footnote": "Data: the All grids view of \"Datacenters\" (/cost-of-power?view=allgrids&mw=1000), computed by site/lib/siting.ts from the page's own files: the hourly hub and zone prices (ercot_all_hub_prices_history, ercot_zone_prices_history), ercot_4cp_intervals and the Commission's approved rate (texas_transmission_matrix), and interconnection_durations (Berkeley Lab's Queued Up, 2026 edition (through 2025)). Method: docs/methods/siting.md. The replication: warehouse/replication/siting.py.",
  "numbers": {
   "rows": 48,
@@ -107,16 +107,16 @@
   "rows_not_held": 34,
   "zones_ranked": 8,
   "hubs_left_out": 6,
-  "least_allin": 43.53104566210045,
+  "least_allin": 42.547356164383565,
   "least_row": "ercot:LZ_SOUTH",
-  "least_energy": 34.90921118721461,
+  "least_energy": 33.92552168949772,
   "least_tx": 8.621834474885846,
-  "least_year_usd": 343198764,
-  "most_allin": 47.24710844748858,
+  "least_year_usd": 335443356,
+  "most_allin": 46.127331050228314,
   "most_row": "ercot:LZ_AEN",
-  "most_energy": 38.625273972602734,
+  "most_energy": 37.50549657534247,
   "most_tx": 8.621834474885846,
-  "most_year_usd": 372496202.99999994,
+  "most_year_usd": 363667878,
   "year_mwh": 7884000,
   "connect_least": 45.8,
   "connect_least_grid": "ercot",
@@ -131,7 +131,7 @@
   "texas_transmission_matrix",
   "interconnection_durations"
  ],
- "computed_at": "2026-12-26T01:10:55Z",
+ "computed_at": "2027-01-01T19:30:57Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/siting.md",
  "downloads": {
   "csv": "siting_gigawatt.csv",

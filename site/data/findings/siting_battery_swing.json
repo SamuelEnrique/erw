@@ -100,7 +100,7 @@
  "tables": [
   "node_basis_daily"
  ],
- "computed_at": "2026-12-26T01:10:55Z",
+ "computed_at": "2027-01-01T19:30:57Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/siting.md",
  "downloads": {
   "csv": "siting_battery_swing.csv",

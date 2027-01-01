@@ -39,20 +39,20 @@
     "type": "bar",
     "unit": "USD per MWh",
     "values": [
-     43.53104566210045,
-     44.380437214611874,
+     42.547356164383565,
+     43.89625684931506,
      44.22745662100457,
      43.39260045662101,
      43.21042694063928,
      43.319851598173514,
      43.387787671232886,
-     44.44703995433789,
-     44.18212328767123,
-     46.91005136986302,
+     43.33172374429223,
+     43.119261415525116,
+     45.67857762557078,
      41.83385844748859,
-     45.85090525114154,
-     47.24710844748858,
-     47.218607305936054
+     44.287570776255706,
+     46.127331050228314,
+     45.641926940639266
     ]
    },
    {
@@ -60,20 +60,20 @@
     "type": "bar",
     "unit": "USD per MWh",
     "values": [
-     34.129810394060534,
-     34.4544440635356,
+     33.14555910908052,
+     33.969765741058154,
      34.29081247857388,
      33.45037481430693,
      32.53561971186829,
      32.61911045049166,
      32.57986622455981,
-     33.59899153898924,
-     33.31162245597988,
-     35.945216098788016,
+     32.48189000686027,
+     32.24705922707524,
+     34.71177109535788,
      30.850317859592963,
-     34.818162588611926,
-     36.086364779874216,
-     35.64295826186391
+     33.252325634575804,
+     34.964666666666666,
+     34.0635734705546
     ]
    }
   ],
@@ -118,14 +118,14 @@
    "unit": ""
   }
  ],
- "why": "A 1 GW load that steps off in ERCOT's four summer peak intervals and in every hour at or above USD 1,000 per MWh gave up 5 to 15 hours of the twelve whole months 2025-12 to 2026-11, row by row, and paid USD 9.40 (LZ_SOUTH) to USD 11.58 (LZ_CPS) per MWh less all-in than a flat load at the same row. At HB_HUBAVG: USD 32.54 against 43.21, of which USD 8.62 is the four-peak transmission charge. That charge is set by the four peak intervals of summer 2025, before the twelve months, so no hour of them is given up for it: the saving assumes the load knew those four intervals in advance and was off in each, though they are known only once the summer is over. The rest of the saving is energy: every hour given up was priced at or above the strike, and all of them fell on 25 and 26 January 2026, inside one event the warehouse records, the cold of 23 January 2026 to 2 February 2026, so the energy saved is one event's, not a pattern of the year. All-in is energy over the hours the load runs, the four-peak charge at the Commission's rate, and capacity, of which ERCOT has none.",
+ "why": "A 1 GW load that steps off in ERCOT's four summer peak intervals and in every hour at or above USD 1,000 per MWh gave up 5 to 15 hours of the twelve whole months 2026-01 to 2026-12, row by row, and paid USD 9.40 (LZ_SOUTH) to USD 11.58 (LZ_CPS) per MWh less all-in than a flat load at the same row. At HB_HUBAVG: USD 32.54 against 43.21, of which USD 8.62 is the four-peak transmission charge. That charge is set by the four peak intervals of summer 2025, before the twelve months, so no hour of them is given up for it: the saving assumes the load knew those four intervals in advance and was off in each, though they are known only once the summer is over. The rest of the saving is energy: every hour given up was priced at or above the strike, and all of them fell on 25 and 26 January 2026, inside one event the warehouse records, the cold of 23 January 2026 to 2 February 2026, so the energy saved is one event's, not a pattern of the year. All-in is energy over the hours the load runs, the four-peak charge at the Commission's rate, and capacity, of which ERCOT has none.",
  "footnote": "Data: the All grids view of \"Datacenters\" (/cost-of-power?view=allgrids&profile=flexible&mw=1000), computed by site/lib/siting.ts from the page's own files: the hourly hub and zone prices (ercot_all_hub_prices_history, ercot_zone_prices_history), ercot_4cp_intervals and the Commission's approved rate (texas_transmission_matrix). Method: docs/methods/siting.md. The replication: warehouse/replication/siting.py.",
  "numbers": {
   "rows": 14,
   "strike": 1000,
-  "saved_least": 9.401235268039919,
+  "saved_least": 9.401797055303042,
   "saved_least_row": "ercot:LZ_SOUTH",
-  "saved_most": 11.575649044072144,
+  "saved_most": 11.578353470084664,
   "saved_most_row": "ercot:LZ_CPS",
   "lost_fewest": 5,
   "lost_fewest_row": "ercot:LZ_SOUTH",
@@ -137,8 +137,8 @@
   "hub_tx_saved": 8.621834474885846,
   "cp_summer": 2025,
   "peaks_in_window": 0,
-  "window_from": "2025-12",
-  "window_to": "2026-11",
+  "window_from": "2026-01",
+  "window_to": "2026-12",
   "lost_first_day": "2026-01-25",
   "lost_last_day": "2026-01-26",
   "lost_days": 2
@@ -150,7 +150,7 @@
   "ercot_4cp_intervals",
   "texas_transmission_matrix"
  ],
- "computed_at": "2026-12-26T01:10:55Z",
+ "computed_at": "2027-01-01T19:30:57Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/siting.md",
  "downloads": {
   "csv": "siting_flexible.csv",
