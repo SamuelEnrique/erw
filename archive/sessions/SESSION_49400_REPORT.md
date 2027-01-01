@@ -1,6 +1,6 @@
 # Session 49400 report: chain 1015 (the nightly run, chain 1010's fixes, the preview routes)
 
-Energy Research Warehouse (ERW). lab-desktop, window 1, 1 January 2027, 12:28 UTC to 15:00 UTC and 22:00 to 22:20 UTC. Sessions 49400 (this one), 49401, 49402 and 49403 (agents). Model spend USD 0 (no model call by any script). The full record, hour by hour, is [`docs/state/progress_c1015.md`](../../docs/state/progress_c1015.md); this report is its summary.
+Energy Research Warehouse (ERW). lab-desktop, window 1, 1 January 2027, 12:28 UTC to about 15:00 UTC and 22:00 to 22:10 UTC. Sessions 49400 (this one), 49401, 49402 and 49403 (agents). Model spend USD 0 (no model call by any script). The full record, hour by hour, is [`docs/state/progress_c1015.md`](../../docs/state/progress_c1015.md); this report is its summary.
 
 ## At the top
 
