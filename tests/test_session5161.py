@@ -140,6 +140,8 @@ CLIENT_DATA = {"data/license_status.json": "the license status of each table: pu
                # the file read whole before it was listed: no held grid's id, no address
                # the /severance sentences (TAX-02 and after): the calculator turns a gas price into USD per Mcf with EIA's heat content
                "data/forecast/gas.json": "the gas plant's fuel figures and EIA's heat content of gas: published figures with their links",
+               # IMP-02: which states the JEDI wind model gives local property taxes by default, read from the model's workbook
+               "data/forecast/jedi_wind_property_tax.json": "the JEDI wind model's default property taxes by state: the public model's own cells",
                # chain 1011 (session 49200, 30 December 2026): the design pages that came with wip/c1001-front, all in review. Each file read
                # (runs/c1011/peek.py: its keys, and no name of a held grid in it) and passed by warehouse/held_public.py:
                # (chain 1013, session 49301, 31 December 2026: three more files were listed here for chain 985's design drafts, bill_rules.json,
