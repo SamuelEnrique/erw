@@ -1,4 +1,4 @@
-ready for the desk: route `/design/home` (and the pages its cards open, `/design/home/[id]`), branch `wip/c1017-home`, commit `3b6cd4f206` (pass 7). Passes go on until 18:30 UTC and this line is moved to each newer commit that passes the same checks: land the commit this line names when you read it, at 18:45 UTC for the last one.
+ready for the desk: route `/design/home` (and the pages its cards open, `/design/home/[id]`), branch `wip/c1017-home`, commit `22755cdc0e` (pass 8). Passes go on until 18:30 UTC and this line is moved to each newer commit that passes the same checks: land the commit this line names when you read it, at 18:45 UTC for the last one.
 
 # Chain 1017: the new home page as a preview at /design/home
 
@@ -6,14 +6,14 @@ Energy Research Warehouse (ERW). lab-desktop, window 3, 1 January 2027, sessions
 note on origin/main names one). Worktree `C:/Users/Shared/Documents/erw-c1017`, branch `wip/c1017-home` from origin/main at
 `6efb17e842`. It lands nothing; window 1 (chain 1015) lands it. Model spend USD 0. Ends 21:45 UTC.
 
-**If this window stops here:** pass 7 is committed and pushed (`3b6cd4f206`), its stills, film and counts are in
-`docs/state/c1017/pass-07/`, and three fresh readers were reading it when this was written (their answers are under "Passes" once they
-are in; if pass 7 has none there, they were lost). To go on: in the worktree's `site/`,
+**If this window stops here:** pass 8 is committed and pushed (`22755cdc0e`), its stills, film and counts are in
+`docs/state/c1017/pass-08/`, and three fresh readers were reading it when this was written (their answers are under "Passes" once they
+are in; if pass 8 has none there, they were lost). To go on: in the worktree's `site/`,
 `npm run dev -- -p 4317`, then `bash docs/state/c1017/tools/capture.sh 03` (a card's own page: add `--page <card id>`; a look that is
 not a pass: add `--no-film --out <a folder outside the repository>`). After a dev server start,
 `git checkout -- site/AGENTS.md site/data/policy/paused.json` (the dev server rewrites both).
 
-**What the desk should know.** Checked at `3b6cd4f206`: `npx tsc --noEmit` exit 0; `tests/test_session49600_home_preview.py` (24
+**What the desk should know.** Checked at `22755cdc0e`: `npx tsc --noEmit` exit 0; `tests/test_session49600_home_preview.py` (24
 tests) exit 0; the site-wide tests a new page must pass (408, 469, 177, 5153, 5161, 5171, 30064, 49200, 49201, 147) exit 0. Not run
 here, because two other windows share this machine's memory: the whole suite and a production build (the page has only been drawn by
 the dev server). Files outside the page's own folder that the branch changes: `site/lib/release.ts` (one line, `/design/home` as
@@ -158,6 +158,30 @@ and the Pacific date at the left, six tabs, Ask at the right, About and Data in 
 53. **The other states are named in the band, and a sentence beside a giant figure says it in ink** (pass 7): two readers took
     the nine grey lines for texture and two the figure coloured twice for a stock block. A line measured from zero says so at
     its foot (the CO2 brief).
+54. **The region is a gauge** (pass 8, replacing decisions 39 and 48): fine hatching enters from the side the power comes in by
+    and stops at one straight front, and the inked part of the region's area is the part of its demand that came in over its
+    ties in that hour (`eia930_all_demand` beside the ties' megawatts; over the week, the fact's own 18%). Pass 7's readers
+    read two hatched discs as a Venn diagram and one called their radius an invented quantity. The share is the fact's own
+    quantity. Where in the region the ink lies says nothing about where the power is used, and the fact's source card says so.
+55. **The hour's megawatts are written with the hour, at the travelling line** (pass 8, replacing decision 49's place): one
+    instrument, not a figure adrift in the sea. The player's mark is a small glyph at the margin beside them, with no ring,
+    and the curve keeps the page's margins. A rest at the week's emptiest hour too.
+56. **The five figures are a set table** (pass 8, on decision 51): five equal measures on the page's margins, a slot before
+    every figure for the mark of which way it moved (a triangle; a small dot where the two read the same; empty where the
+    earlier reading is not held), a hairline under each figure because it is a door. On a phone five rows, name left and figure
+    right, two in the first screen (25 words allow no more) and three under it on the ink. A bar for "the same" was tried and
+    read as a minus sign.
+57. **Three briefs stand on one ground line** (pass 8, replacing decision 52's stack): the wide one and two narrow ones, picture
+    over sentence, the pictures' feet level and the sentences starting level in one size, end figures one size.
+58. **The band's figure is smaller and its names are led to their lines** (pass 8, on decision 53): 152 px at most, not 252, so
+    the fact's 18% is not outshouted from below; each state's name is joined to its line's true end by a hair; the names stay
+    on a phone.
+59. **From the accessibility review** (by hand: AccessLint's audit starts a browser it leaves running, so it was not run): the
+    week's most and least say what they are to a screen reader; the slider's spoken value changes only when the written figure
+    does (every third hour, not eleven times a second); each card is named by its sentence; a source card's tables are
+    separated. Left as they are, with the reason: a card's link is named by its sentence and not by the figures drawn in its
+    picture (the card's own page holds them); no heading under the page's one (the page has five sentences and no sections to
+    name without adding words a reader sees).
 
 ## The design, in short (made with frontend-design, choreograph and animate from the first pass)
 
@@ -374,6 +398,39 @@ Not done, with the reason: the briefs' facts are the approved findings, newest f
 Words between head and foot: 218 at 1440 by the counter, which leaves out words not yet drawn (the ten states' names appear as
 the band comes up the screen): 230 with them (first screen 38 of 40); 213 at 390 (first screen 22 of 25). No sideways scroll.
 The type check, this page's 24 tests and the site-wide set pass.
+
+Three fresh readers (a Sunday paper's art director, a hedge fund's power and gas portfolio manager, a typographer). Made by a
+machine: "partly", all three. Would an energy investor stay: "maybe", all three. Praised and kept: the headline, the Brent plate,
+the closing bars with their sentence in the empty quarter (two of three), the phone's first screen, no cards or shadows or icons,
+the dots on the ties, the hour told in Eastern time. What they shared, in the order they weighed it:
+
+1. The five figures set by their content and not on a grid; the triangle before the figure at a desk and after it on a phone, on
+   two of five; the marks floating at different places ("dirt", "every number looks qualified"); figures that do not look like
+   links; a fifth figure alone on a third row on the phone (all three).
+2. The two hatched discs a Venn diagram, a mesh at the fullest hour, a shimmer on a phone (two); the radius an invented
+   quantity, the ink in the north while the load is in the south, a third tie missing (one).
+3. The player's ring pushing the curve off the margin (two); the curve's two labels crossed by it (two).
+4. The hour's figure floating in the sea, off the headline's baseline (two).
+5. The two small briefs thumbnails or widgets: three sentence sizes, two caption places, four sizes of end figure (all three).
+6. The band's names apart from their lines' ends, gone on a phone; 73% far louder than the fact's 18% (two).
+7. The closing bars: thick red against thin grey, eleven unnamed (one; two praised them).
+8. Brent for 14 to 20 December under a 1 January date; facts an almanac holds (one; for Samuel below).
+
+### Pass 8 (commit `22755cdc0e`), `docs/state/c1017/pass-08/`
+
+What changed, each answering a number above: the five figures on five equal measures with a slot for the direction mark, a
+hairline under each, on a phone five rows (1); the region as a gauge, one straight front and one direction of hatching, its inked
+part the share of demand that came in that hour (2); the curve on the page's margins, the player's mark a small glyph beside the
+hour, the curve's labels clear of it on a halo (3); the hour's megawatts with the hour at the travelling line (4); three briefs on
+one ground line, one sentence size, one end-figure size (5); names led to their lines and kept on a phone, the band's figure
+smaller (6). The accessibility review's mends are decision 59.
+
+Not done, with the reason: the closing bars stay (two of three praised them); a third tie is not drawn (the week's file holds
+two neighbours for New England: New York, and Canada as one); the briefs' facts are for Samuel below.
+
+Words between head and foot: 218 at 1440 and 213 at 390 by the counter, which leaves out the ten states' names until the band
+comes up the screen: 230 and 225 with them (first screen 38 of 40 at 1440, 22 of 25 at 390). No sideways scroll. The type check,
+this page's 24 tests and the site-wide set pass.
 
 Readers: three fresh ones were reading when this was written.
 
