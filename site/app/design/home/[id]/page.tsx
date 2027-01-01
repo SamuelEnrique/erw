@@ -7,7 +7,6 @@ import { notFound } from "next/navigation";
 import { IBM_Plex_Sans, Source_Serif_4 } from "next/font/google";
 import { cards, day } from "../facts";
 import { Foot, Head } from "../Head";
-import { TONE } from "../pic";
 import { Picture } from "../Picture";
 import "../home.css";
 
@@ -29,7 +28,7 @@ export default async function CardPage({ params }: { params: Promise<{ id: strin
     <div className={`hp hp-article ${serif.variable} ${sans.variable}`} data-design="home-card">
       <Head home={FRONT} />
       <div className="ha-main">
-        <div className={`ha-band hc-l hc-${TONE[at] ?? "paper"}`}>
+        <div className="ha-band">
           <div className="ha-plate hc-plate" style={vars({ viewTransitionName: `hp-${c.id}` })}><Picture pic={c.pic} /></div>
         </div>
         <article className="ha-text">

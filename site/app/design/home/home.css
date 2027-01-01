@@ -1,13 +1,15 @@
 /* Chain 1017 (session 49600): the home page preview's looks and motion, all scoped to .hp.
-   The first screen is one picture in ink: the map seen from beside the region the fact is about, that region's ties bright and moving,
-   the fact set on the quiet ground to its west, the player under it. Then, on paper, one ruled line of five live figures, and the cards
-   set in columns with hairlines between them as a newspaper sets them: the day's chart on an ink plate, the findings on the paper itself.
+   The first screen is one poster in ink: the map seen from close by the region the fact is about, that region lit and its ties moving,
+   the fact set on the quiet ground to its west with its number in the region's own amber, the player under it, and along the foot the
+   five live figures. Then the page turns to paper once: cards in ruled columns as a newspaper sets them, each in the form its picture
+   asks for (the day's chart beside its sentence, ranked bars beside theirs, a slope led by its one large figure, the rest a picture
+   over a sentence).
    Two accents and a rule for each: amber is only ever power moving or a figure that is live, and only on ink; cardinal is only ever the
-   one mark that matters in a picture, and only on paper.
+   one mark a picture is about and that same figure in the sentence, and only on paper.
    Motion is CSS only and each piece has a reduced-motion twin at the end of this file. The first screen's timeline, by role
-   (choreograph): the map is simply there; the fact leads (its lines rise, 0, 90 and 160 ms), its number counts up as they land (250 ms,
-   once); the player and the five figures follow in one wave whose gaps shrink (300 to 520 ms). After that the only thing that moves by
-   itself is the data. The site's own header and footer step aside: the page has its own. */
+   (choreograph): everything is in its place at first paint except the fact, which leads (its lines rise, 0, 90 and 160 ms) while its
+   number counts up (250 ms, once). After that the only thing that moves by itself is the data. On paper a picture draws itself as it
+   comes up the screen, tied to the scroll and nothing else. The site's own header and footer step aside: the page has its own. */
 body:has(.hp) > header, body:has(.hp) > footer { display: none; }
 html:has(.hp), body:has(.hp) { background: #FFFFFF; }
 body:has(.hp) > #content { max-width: none; padding: 0; }
@@ -16,18 +18,20 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 @view-transition { navigation: auto; }
 
 .hp {
-  --ink: #2E2D29; --fog: #F7F3EA; --paper: #FFFFFF; --cardinal: #8C1515; --amber: #F2A33A; --rule: #D9D3C5; --quiet: #5F5B53; --dusk: #B5AE9E;
+  --ink: #2E2D29; --fog: #F7F3EA; --paper: #FFFFFF; --cardinal: #8C1515; --amber: #F2A33A; --rule: #D9D3C5; --quiet: #5F5B53; --dusk: #B5AE9E; --mark: #8F897B;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
   --serif: var(--f-serif), Georgia, serif; --sans: var(--f-sans), system-ui, sans-serif;
-  --head: 68px; --tiles: 66px; --bar: 56px; --pad: clamp(20px, 4vw, 56px);
-  --band: clamp(440px, calc(100svh - var(--head) - var(--tiles)), 780px);
+  --head: 68px; --tiles: 64px; --bar: 52px; --pad: clamp(20px, 4vw, 56px);
+  --band: clamp(540px, calc(100svh - var(--head)), 860px);
+  /* a picture's colours on paper: its marks, the one that matters, the quiet ones, a wash, the baseline, its small words */
+  --plate: var(--paper); --pm: var(--ink); --ph: var(--cardinal); --pd: #CFC8B8; --pw: #F3EFE4; --pb: #BDB5A2; --pq: var(--quiet);
   background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.5; font-optical-sizing: auto; font-feature-settings: "kern" 1;
 }
 .hp :where(h1, h2, h3, p, ol, ul, li, figure, figcaption, dl, dd, dt) { margin: 0; padding: 0; }
 .hp :is(ol, ul) { list-style: none; }
 .hp a { color: inherit; text-decoration: none; }
 .hp :focus-visible { outline: 2px solid var(--cardinal); outline-offset: 3px; }
-.hp :is(.hp-first, .hc-ink) :focus-visible { outline-color: var(--amber); }
+.hp .hp-first :focus-visible { outline-color: var(--amber); }
 .hp-skip { position: absolute; left: -9999px; }
 .hp-skip:focus { left: var(--pad); top: 6px; background: var(--paper); padding: 4px 8px; z-index: 9; }
 
@@ -42,83 +46,94 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 
 /* ---- the first screen */
 .hp-first { position: relative; height: var(--band); background: var(--ink); color: var(--fog); overflow: hidden; isolation: isolate; }
-.hm { position: absolute; inset: 0; }
+.hm { position: absolute; inset: 0 0 var(--tiles) 0; }
 .hm-plane { position: absolute; inset: 0 0 var(--bar) 0; }
 .hm-plane svg { display: block; width: 100%; height: 100%; }
-.hm-ground { fill: #383732; stroke: var(--ink); stroke-width: 0.7; }
-.hm-home { fill: #6A5225; }
-.hm-states { fill: none; stroke: #46453F; stroke-width: 0.3; }
-.hm-outline { fill: none; stroke: #6B695F; stroke-width: 0.45; }
-/* every tie of the country, faint: the ground the story stands on */
-.hm-line { fill: none; stroke: var(--fog); stroke-opacity: 0.08; stroke-linecap: round; transition: stroke-width 140ms linear, opacity 140ms linear; }
-.hm-dots { fill: none; stroke: var(--fog); stroke-opacity: 0.4; stroke-linecap: round; stroke-dasharray: 0.01 9; animation: hm-flow 620ms linear infinite; transition: stroke-width 140ms linear, opacity 140ms linear; }
-/* the region's own ties: the only amber on the map */
-.hm-line.hm-story { stroke: var(--amber); stroke-opacity: 0.26; }
-.hm-dots.hm-story { stroke: var(--amber); stroke-opacity: 1; stroke-dasharray: 0.01 12; animation-name: hm-flow-own; animation-duration: 520ms; }
-.hm[data-playing="false"] .hm-dots, .hm[data-seen="false"] .hm-dots { animation-play-state: paused; }
-@keyframes hm-flow { to { stroke-dashoffset: -9.01; } }
-@keyframes hm-flow-own { to { stroke-dashoffset: -12.01; } }
-/* the region's name and, under it, what is coming in this hour; set in the map's own units, so they keep their place on it */
-.hm-name { fill: var(--fog); font: 500 6.3px var(--sans); }
-.hm-now { fill: var(--amber); font: 480 12.5px var(--serif); font-variant-numeric: tabular-nums lining-nums; letter-spacing: -0.01em; }
-.hm-unit { fill: var(--dusk); font: 400 5.6px var(--sans); letter-spacing: 0; }
-/* the fact reads on quiet ink to the map's west */
-.hp-first::after { content: ""; position: absolute; inset: 0 auto var(--bar) 0; width: 56%; background: linear-gradient(90deg, var(--ink) 0, rgba(46, 45, 41, 0.9) 45%, rgba(46, 45, 41, 0) 100%); pointer-events: none; z-index: 1; }
+.hm-ground { fill: #383732; stroke: var(--ink); stroke-width: 0.6; }
+/* the fact's region: lit more when more is coming in */
+.hm-home { fill: #9A7426; transition: fill-opacity 140ms linear; }
+.hm-states { fill: none; stroke: #46453F; stroke-width: 0.25; }
+.hm-outline { fill: none; stroke: #6B695F; stroke-width: 0.4; }
+/* every other tie of the country: a faint still line, the ground the story stands on */
+.hm-line { fill: none; stroke: var(--fog); stroke-opacity: 0.07; stroke-linecap: round; transition: stroke-width 140ms linear, opacity 140ms linear; }
+/* the region's own ties, the only amber on the map: a band as wide as the power crossing, and dashes running along it */
+.hm-line.hm-story { stroke: var(--amber); stroke-opacity: 0.22; }
+.hm-dots { fill: none; stroke: var(--amber); stroke-linecap: round; stroke-dasharray: 2.5 9; animation: hm-flow 560ms linear infinite; transition: stroke-width 140ms linear, opacity 140ms linear; }
+.hm[data-playing="false"] :is(.hm-dots, .hm-ring), .hm[data-seen="false"] :is(.hm-dots, .hm-ring) { animation-play-state: paused; }
+@keyframes hm-flow { to { stroke-dashoffset: -11.5; } }
+/* where the ties end: a point on the region, and a ring leaving it as the power arrives */
+.hm-node { fill: var(--fog); }
+.hm-ring { fill: none; stroke: var(--fog); stroke-width: 0.5; transform-box: fill-box; transform-origin: center; animation: hm-ring 1680ms var(--ease-out) infinite; }
+@keyframes hm-ring { from { transform: scale(0.6); opacity: 0.7; } to { transform: scale(3.2); opacity: 0; } }
+/* the region's name and, under it, what is coming in this hour: set in the map's own units, so they keep their place on it; the figure
+   ends at one place and its unit starts at one place, so nothing shifts as the digits change */
+.hm-name { fill: var(--fog); font: 500 5.1px var(--sans); }
+.hm-now { fill: var(--amber); font: 480 10.6px var(--serif); font-variant-numeric: tabular-nums lining-nums; letter-spacing: -0.01em; }
+.hm-unit { fill: var(--dusk); font: 400 4.6px var(--sans); }
+/* the fact reads on quiet ink to the map's west: the ground and its faint lines are put out behind it */
+.hp-first::after { content: ""; position: absolute; inset: 0 auto calc(var(--bar) + var(--tiles)) 0; width: 62%; background: linear-gradient(90deg, var(--ink) 0, var(--ink) 52%, rgba(46, 45, 41, 0) 100%); pointer-events: none; z-index: 1; }
 
-.hp-lead { position: absolute; left: var(--pad); bottom: calc(var(--bar) + clamp(24px, 5vh, 52px)); z-index: 2; }
+.hp-lead { position: absolute; left: var(--pad); bottom: calc(var(--bar) + var(--tiles) + clamp(24px, 5vh, 52px)); z-index: 2; }
 .hp-fact { font-family: var(--serif); font-weight: 480; font-size: clamp(40px, 4.9vw, 76px); line-height: 1.03; letter-spacing: -0.022em; }
 .hp-l { display: block; overflow: hidden; padding: 0.12em 0 0.09em; margin: -0.12em 0 -0.09em; }
 .hp-l > span { display: block; animation: hp-rise 700ms var(--ease-out) both; }
 .hp-l:nth-child(2) > span { animation-delay: 90ms; }
 .hp-l:nth-child(3) > span { animation-delay: 160ms; }
-/* the number counts up once, in CSS: the real figure holds its place and is what a screen reader hears; the counter is drawn over it */
+/* the fact's number is the region's colour: the two are one thing. It counts up once, in CSS: the real figure holds its place and is
+   what a screen reader hears; the counter is drawn over it */
+.hp-figure { color: var(--amber); }
 .hp-count { position: relative; display: inline-block; font-variant-numeric: tabular-nums lining-nums; }
 .hp-count > span { color: transparent; }
-.hp-count::after { counter-reset: n var(--hp-n); content: counter(n); content: counter(n) / ""; position: absolute; right: 0; top: 0; color: var(--fog); animation: hp-count 1000ms var(--ease-out) 250ms both; }
+.hp-count::after { counter-reset: n var(--hp-n); content: counter(n); content: counter(n) / ""; position: absolute; right: 0; top: 0; color: var(--amber); animation: hp-count 1000ms var(--ease-out) 250ms both; }
 @keyframes hp-count { from { --hp-n: 0; } to { --hp-n: var(--to); } }
 @keyframes hp-rise { from { transform: translateY(105%); } }
 @keyframes hp-fade { from { opacity: 0; } }
-@keyframes hp-in { from { opacity: 0; transform: translateY(8px); } }
 
-/* the player: the control, the hour, and what was coming into the region through the week as the line the hour runs along */
-.hm-bar { position: absolute; left: 0; right: 0; bottom: 0; height: var(--bar); z-index: 3; display: flex; align-items: center; gap: 18px; padding: 0 var(--pad); border-top: 1px solid rgba(247, 243, 234, 0.16); background: var(--ink); animation: hp-fade 500ms var(--ease-out) 300ms both; }
-.hm-play { display: inline-grid; place-items: center; width: 38px; height: 38px; padding: 0; border: 1px solid rgba(247, 243, 234, 0.5); border-radius: 50%; background: none; color: var(--fog); cursor: pointer; transition: background-color 160ms ease, color 160ms ease, transform 120ms var(--ease-out); }
+/* the player: the control, the hour, and what was coming into the region through the week as the line the hour runs along, amber
+   as far as the hour showing */
+.hm-bar { position: absolute; left: 0; right: 0; bottom: 0; height: var(--bar); z-index: 3; display: flex; align-items: center; gap: 18px; padding: 0 var(--pad); border-top: 1px solid rgba(247, 243, 234, 0.16); background: var(--ink); }
+.hm-play { display: inline-grid; place-items: center; flex: none; width: 36px; height: 36px; padding: 0; border: 1px solid rgba(247, 243, 234, 0.5); border-radius: 50%; background: none; color: var(--fog); cursor: pointer; transition: background-color 160ms ease, color 160ms ease, transform 120ms var(--ease-out); }
 .hm-play svg { fill: currentColor; }
 .hm-play:active { transform: scale(0.95); }
-.hm-clock { min-width: 11.4em; font-size: 14px; font-variant-numeric: tabular-nums; color: var(--fog); white-space: nowrap; }
+.hm-clock { min-width: 10.6em; font-size: 14px; font-variant-numeric: tabular-nums; color: var(--fog); white-space: nowrap; }
 .hm-clock abbr { text-decoration: none; color: var(--dusk); }
-.hm-track { position: relative; flex: 1; height: 38px; }
+.hm-track { position: relative; flex: 1; height: 34px; }
 .hm-track svg { display: block; width: 100%; height: 100%; overflow: visible; }
-.hm-track path { fill: none; stroke: var(--amber); stroke-opacity: 0.75; stroke-width: 1.25; vector-effect: non-scaling-stroke; }
+.hm-track path { fill: none; stroke: var(--fog); stroke-opacity: 0.32; stroke-width: 1.25; vector-effect: non-scaling-stroke; }
+.hm-track .hm-under { fill: var(--fog); fill-opacity: 0.05; stroke: none; }
 .hm-track line { stroke: var(--fog); stroke-opacity: 0.25; stroke-width: 1; vector-effect: non-scaling-stroke; }
-.hm-head { position: absolute; inset: 0; border-left: 2px solid var(--fog); opacity: 0; pointer-events: none; transition: transform 140ms linear; }
+.hm-done { position: absolute; inset: 0; transition: clip-path 140ms linear; }
+.hm-done path { stroke: var(--amber); stroke-opacity: 1; stroke-width: 1.5; }
+.hm-head { position: absolute; inset: 0; opacity: 0; pointer-events: none; transition: transform 140ms linear; }
+.hm-head::before { content: ""; position: absolute; left: -1px; top: -3px; bottom: -3px; width: 2px; background: var(--fog); }
 .hm-track input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
 .hm-track:has(input:focus-visible) { outline: 2px solid var(--amber); outline-offset: 3px; }
 
-/* ---- the five figures: one ruled line on the paper, each a door into a tool */
-.hp-tiles { display: flex; justify-content: space-between; align-items: center; gap: 26px; height: var(--tiles); padding: 0 var(--pad); border-bottom: 1px solid var(--ink); overflow-x: auto; scrollbar-width: none; }
-.hp-tile { display: flex; align-items: center; flex: none; animation: hp-in 500ms var(--ease-out) both; animation-delay: calc(340ms + var(--i) * 62ms - var(--i) * var(--i) * 4.5ms); }
-.hp-door { display: flex; align-items: baseline; gap: 9px; padding: 9px 0 7px; white-space: nowrap; background: linear-gradient(var(--cardinal), var(--cardinal)) 0 100% / 0 2px no-repeat; transition: background-size 220ms var(--ease-out); }
-.t-label { font-size: 14px; color: var(--quiet); }
-.t-fig { font-family: var(--serif); font-size: 25px; line-height: 1; letter-spacing: -0.012em; font-variant-numeric: tabular-nums lining-nums; }
-.t-fig small { font-family: var(--sans); font-size: 12.5px; letter-spacing: 0; color: var(--quiet); margin-left: 4px; }
-.t-none { font-family: var(--sans); font-size: 15px; color: var(--quiet); }
-.t-spark { align-self: center; margin-left: 2px; overflow: visible; }
-.t-spark polyline { fill: none; stroke: var(--ink); stroke-width: 1.1; stroke-linejoin: round; stroke-linecap: round; }
-.t-spark circle { fill: var(--cardinal); }
+/* ---- the five figures: the foot of the poster, each a door into a tool */
+.hp-tiles { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; display: flex; justify-content: space-between; align-items: center; gap: 26px; height: var(--tiles); padding: 0 var(--pad); border-top: 1px solid rgba(247, 243, 234, 0.16); background: var(--ink); overflow-x: auto; scrollbar-width: none; }
+.hp-tile { display: flex; align-items: center; flex: none; }
+.hp-door { display: flex; align-items: baseline; gap: 9px; padding: 9px 0 7px; white-space: nowrap; background: linear-gradient(var(--fog), var(--fog)) 0 100% / 0 1px no-repeat; transition: background-size 220ms var(--ease-out); }
+.t-label { font-size: 13.5px; color: var(--dusk); }
+.t-fig { font-family: var(--serif); font-size: 24px; line-height: 1; letter-spacing: -0.012em; font-variant-numeric: tabular-nums lining-nums; color: var(--fog); }
+.t-fig small { font-family: var(--sans); font-size: 12px; letter-spacing: 0; color: var(--dusk); margin-left: 4px; }
+.t-none { font-family: var(--sans); font-size: 15px; color: var(--dusk); }
+.t-spark { align-self: center; margin-left: 4px; overflow: visible; }
+.t-spark polyline { fill: none; stroke: var(--fog); stroke-opacity: 0.62; stroke-width: 1.25; stroke-linejoin: round; stroke-linecap: round; }
+.t-spark circle { fill: var(--amber); }
 .hp-tick > span { display: inline-block; }
 .hp-tick > [data-new] { animation: hp-roll 260ms var(--ease-out) both; }
 @keyframes hp-roll { from { transform: translateY(45%); opacity: 0; } }
 
-/* ---- the mark after a figure, a footnote's asterisk, and the source card it opens */
-.hp-mark { position: relative; top: -0.5em; display: inline-grid; place-items: center; width: 15px; height: 11px; margin: 0 -3px 0 1px; padding: 0; border: 0; background: none; color: var(--quiet); font-size: 16px; line-height: 0; vertical-align: baseline; cursor: pointer; transition: color 160ms ease; }
-.hp-mark::before { content: ""; position: absolute; inset: -11px -7px; }
-.hp-mark svg { width: 10px; height: 10px; }
-.hp-mark path { fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; }
+/* ---- the mark after a figure, a footnote's asterisk hung at its shoulder, and the source card it opens */
+.hp-mark { position: relative; top: -0.62em; display: inline-grid; place-items: center; width: 11px; height: 9px; margin: 0 -2px 0 2px; padding: 0; border: 0; background: none; color: var(--mark); font-size: 16px; line-height: 0; vertical-align: baseline; cursor: pointer; transition: color 160ms ease; }
+.hp-mark::before { content: ""; position: absolute; inset: -12px -9px; }
+.hp-mark svg { width: 7px; height: 7px; }
+.hp-mark path { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; }
 .hp-mark:has(+ .hp-source:popover-open), .hp-mark:focus-visible { color: var(--cardinal); }
-.hp-first .hp-mark { top: -0.56em; color: var(--dusk); font-size: inherit; width: 0.26em; height: 0.2em; margin: 0 0 0 0.05em; animation: hp-fade 500ms var(--ease-out) 520ms both; }
-.hp-first .hp-mark svg { width: 0.2em; height: 0.2em; }
-.hp-first .hp-mark:focus-visible, .hp-first:has(.hp-source:popover-open) .hp-mark { color: var(--amber); }
+.hp-first .hp-mark:has(+ .hp-source:popover-open), .hp-first .hp-mark:focus-visible { color: var(--amber); }
+.hp-fact .hp-mark { top: -0.58em; font-size: inherit; width: 0.2em; height: 0.16em; margin: 0 0 0 0.05em; animation: hp-fade 500ms var(--ease-out) 520ms both; }
+.hp-fact .hp-mark svg { width: 0.15em; height: 0.15em; }
+.hp-first:has(.hp-lead .hp-source:popover-open) .hp-fact .hp-mark { color: var(--amber); }
 .hp-source { position: fixed; inset: auto; top: anchor(bottom); left: anchor(left); margin: 6px 0 0; position-try-fallbacks: flip-inline, flip-block, flip-block flip-inline; width: min(340px, calc(100vw - 32px)); padding: 16px 18px 14px; border: 1px solid var(--ink); background: var(--paper); color: var(--ink); font: 400 14px/1.45 var(--sans); letter-spacing: 0; text-align: left;
   opacity: 0; transform: scale(0.96); transform-origin: top left; transition: opacity 150ms var(--ease-out), transform 150ms var(--ease-out), overlay 150ms allow-discrete, display 150ms allow-discrete; }
 .hp-source:popover-open { opacity: 1; transform: none; }
@@ -133,91 +148,108 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 .hp-source .s-links { display: flex; gap: 18px; }
 .hp-source .s-links a { color: var(--cardinal); text-decoration: underline; text-underline-offset: 3px; }
 
-/* ---- the cards: columns with hairlines between them. The day's chart takes eight columns and two rows; beside it a column of two;
-   under them a wide one and two narrow ones. A card is one link: its picture's link is stretched over the whole of it. */
-.hp-cards { --g: clamp(18px, 2.3vw, 34px); display: grid; grid-template-columns: repeat(12, 1fr); max-width: 1440px; margin: 0 auto; padding: clamp(34px, 4.4vw, 60px) var(--pad) clamp(56px, 8vw, 112px); }
+/* ---- the cards: twelve columns, rules between the rows and hairlines between the columns. First the day's chart across the sheet, its
+   sentence beside it; then two cards whose widths follow their forms; then three of a kind on one line. A card is one link: its
+   picture's link is stretched over the whole of it. */
+.hp-cards { --g: clamp(20px, 2.4vw, 36px); display: grid; grid-template-columns: repeat(12, 1fr); max-width: 1440px; margin: 0 auto; padding: clamp(36px, 4.6vw, 64px) var(--pad) clamp(36px, 4.4vw, 60px); }
 .hc { position: relative; min-width: 0; }
-.hc:nth-child(1) { grid-column: 1 / 9; grid-row: 1 / span 2; padding-right: var(--g); }
-.hc:nth-child(2) { grid-column: 9 / 13; grid-row: 1; padding: 0 0 var(--g) var(--g); border-left: 1px solid var(--rule); }
-.hc:nth-child(3) { grid-column: 9 / 13; grid-row: 2; padding: var(--g) 0 0 var(--g); border-left: 1px solid var(--rule); }
-.hc:nth-child(3)::before { content: ""; position: absolute; inset: 0 0 auto var(--g); border-top: 1px solid var(--rule); }
-.hc:nth-child(n + 4) { grid-row: 3; margin-top: calc(var(--g) * 1.3); padding-top: calc(var(--g) * 1.1); border-top: 1px solid var(--ink); }
-.hc:nth-child(4) { grid-column: 1 / 7; padding-right: var(--g); }
-.hc:nth-child(5) { grid-column: 7 / 10; padding-inline: var(--g); }
-.hc:nth-child(6) { grid-column: 10 / 13; padding-left: var(--g); }
-.hc:nth-child(5)::before, .hc:nth-child(6)::before { content: ""; position: absolute; inset: calc(var(--g) * 1.1) auto 0 0; border-left: 1px solid var(--rule); }
-/* the day's chart fills the two rows it stands beside: its plate grows, its sentence keeps its place under it */
-.hc:nth-child(1), .hc:nth-child(1) .hc-open, .hc:nth-child(1) .hc-plate { display: flex; flex-direction: column; }
-.hc:nth-child(1) :is(.hc-open, .hc-frame, .hc-plate, .hp-plot) { flex: 1 0 auto; }
-.hc:nth-child(1) .hc-frame { display: flex; }
-.hc:nth-child(1) .hc-plate { width: 100%; }
 .hc-open { display: block; }
 .hc-open::after { content: ""; position: absolute; inset: 0; z-index: 1; }
-.hc .hp-mark { position: relative; z-index: 2; }
-/* the day's chart is a plate of ink sitting on its own printed shadow, a solid edge shown as the plate lifts */
-.hc-frame { background: var(--edge, transparent); }
-.hc-plate { padding: var(--in, 0); background: var(--plate); color: var(--pm); transition: transform 200ms var(--ease-out); }
-.hc-ink { --plate: var(--ink); --edge: var(--cardinal); --pm: var(--fog); --ph: var(--amber); --pd: rgba(247, 243, 234, 0.34); --pw: rgba(247, 243, 234, 0.1); --pb: rgba(247, 243, 234, 0.3); --pq: var(--dusk); }
-.hc-fog { --plate: var(--paper); --pm: var(--ink); --ph: var(--cardinal); --pd: #CFC8B8; --pw: #F1ECE0; --pb: #BDB5A2; --pq: var(--quiet); }
-.hc-l { --in: clamp(22px, 2.8vw, 44px) clamp(8px, 1vw, 16px) clamp(18px, 2vw, 30px); --shape: 16 / 7; --gut: 4.4em; --tag: 15px; }
-.hc-m { --shape: 16 / 8; --gut: 3.6em; --tag: 13.5px; }
-.hc-s { --shape: 16 / 11; --gut: 3.3em; --tag: 13px; }
-.hc-say { font-family: var(--serif); margin-top: 16px; text-wrap: pretty; text-decoration: underline transparent 1px; text-underline-offset: 0.18em; transition: text-decoration-color 160ms ease; }
-.hc-l .hc-say { font-size: clamp(23px, 2.35vw, 34px); line-height: 1.16; letter-spacing: -0.014em; max-width: 27em; margin-top: 22px; }
-.hc-m .hc-say { font-size: clamp(19px, 1.55vw, 22.5px); line-height: 1.24; letter-spacing: -0.008em; }
-.hc-s .hc-say { font-size: 17.5px; line-height: 1.3; }
+.hc .hp-mark { z-index: 2; }
+.hc-plate { color: var(--pm); transition: transform 200ms var(--ease-out); }
+.hc-say { font-family: var(--serif); font-size: 18px; line-height: 1.3; margin-top: 14px; text-wrap: pretty; text-decoration: underline transparent 1px; text-underline-offset: 0.18em; transition: text-decoration-color 160ms ease; }
+/* the figure the picture is about, in the picture's strong colour: the sentence and the mark say the same thing */
+.hc-fig { font-weight: inherit; color: var(--cardinal); font-variant-numeric: lining-nums; }
+
+/* the day's chart: its sentence at the left as a headline, its picture wide beside it, its last value set large at the line's end */
+.hc-lead { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 2fr; column-gap: var(--g); align-items: start; padding-bottom: calc(var(--g) * 1.25); --shape: 16 / 5.6; --gut-l: 3.7em; --gut-r: 7.2em; --tag: 15px; }
+.hc-lead .hc-open { grid-column: 2; grid-row: 1; }
+.hc-lead .hc-say { grid-column: 1; grid-row: 1; margin-top: -0.12em; font-size: clamp(25px, 2.45vw, 36px); line-height: 1.14; letter-spacing: -0.016em; }
+.hc-lead .p-tag-r { font: 480 clamp(26px, 2.7vw, 40px)/1 var(--serif); letter-spacing: -0.02em; margin-left: 13px; }
+.hc-lead .p-dot { width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; }
+.hc-lead .hp-axis { font-size: 14px; margin-top: 10px; }
+
+/* the second row, under the sheet's one ink rule */
+.hc:nth-child(2), .hc:nth-child(3) { padding-block: calc(var(--g) * 1.1) calc(var(--g) * 1.25); border-top: 1px solid var(--ink); }
+.hc:nth-child(2) { padding-right: var(--g); }
+.hc:nth-child(3) { padding-left: var(--g); }
+.hc:nth-child(3)::before, .hc:nth-child(5)::before, .hc:nth-child(6)::before { content: ""; position: absolute; inset: calc(var(--g) * 1.1) auto calc(var(--g) * 1.25) 0; border-left: 1px solid var(--rule); }
+.hc-w7 { grid-column: span 7; } .hc-w5 { grid-column: span 5; } .hc-w6 { grid-column: span 6; }
+/* ranked bars stand beside their sentence */
+.hc-b { display: grid; grid-template-columns: 1.35fr 1fr; column-gap: var(--g); align-items: start; }
+.hc-b .hc-say { margin-top: -0.1em; font-size: clamp(19px, 1.5vw, 22px); line-height: 1.25; letter-spacing: -0.008em; }
+/* a slope is led by the one figure it ends on, set large, its lines beside it */
+.hc-n .hc-open { display: grid; grid-template-columns: auto 1fr; column-gap: calc(var(--g) * 0.7); align-items: end; }
+.hc-n { --shape: 16 / 10.5; --gut-l: 2.9em; --gut-r: 9px; --tag: 13px; }
+.hc-num { font: 480 clamp(84px, 9.2vw, 136px)/0.8 var(--serif); letter-spacing: -0.04em; color: var(--cardinal); font-variant-numeric: lining-nums; padding-bottom: 0.2em; }
+.hc-n .p-tag-r { display: none; }
+.hc-n .hc-say { font-size: clamp(19px, 1.5vw, 22px); line-height: 1.25; letter-spacing: -0.008em; margin-top: 18px; }
+/* the third row: three of a kind, their pictures one height, their sentences starting on one line */
+.hc:nth-child(n + 4) { grid-column: span 4; padding-block: calc(var(--g) * 1.1) 0; border-top: 1px solid var(--rule); }
+.hc:nth-child(4) { padding-right: var(--g); }
+.hc:nth-child(5) { padding-inline: var(--g); }
+.hc:nth-child(6) { padding-left: var(--g); }
+.hc:nth-child(5)::before, .hc:nth-child(6)::before { bottom: 0; }
+.hc-s { --gut: 3.5em; --tag: 13px; }
+.hc-s .hp-plot:not(.hp-hundred) { aspect-ratio: auto; height: clamp(150px, 13.5vw, 196px); }
 
 /* ---- a card's picture: its figures stand beside the plot at the height of their marks */
-.hp-plot { position: relative; aspect-ratio: var(--shape); }
-.hp-gut { margin-inline: var(--gut); }
+.hp-plot { position: relative; aspect-ratio: var(--shape, 16 / 9); }
+.hp-gut { margin-left: var(--gut-l, var(--gut, 3.5em)); margin-right: var(--gut-r, var(--gut, 3.5em)); }
 .hp-plot svg { display: block; width: 100%; height: 100%; overflow: visible; }
 .hp-plot :is(path, line, rect) { vector-effect: non-scaling-stroke; }
-.p-line { fill: none; stroke: var(--pm); stroke-width: 2.25; stroke-linejoin: round; stroke-linecap: round; }
-.hc-s .p-line { stroke-width: 1.9; }
-.p-hotline { stroke: var(--ph); stroke-width: 3; }
-.p-thin { fill: none; stroke: var(--pd); stroke-width: 1.25; }
+.p-line { fill: none; stroke: var(--pm); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.p-hotline { stroke: var(--ph); stroke-width: 2.75; }
+.p-thin { fill: none; stroke: var(--pd); stroke-width: 1; }
+.p-second { fill: none; stroke: var(--pm); stroke-width: 1; stroke-linejoin: round; }
 .p-base { stroke: var(--pb); stroke-width: 1; }
-.p-wash, .p-gap { fill: var(--pw); stroke: none; }
+.p-wash { fill: var(--pw); stroke: none; }
+/* the space between two lines, when the space is what the picture is about */
+.p-gap { fill: var(--ph); fill-opacity: 0.13; stroke: none; }
 .p-fill { fill: var(--pd); }
 .p-hot { fill: var(--ph); }
 .p-layer { fill: var(--pd); stroke: var(--plate); stroke-width: 1; }
 .p-l1 { fill-opacity: 0.72; } .p-l2 { fill-opacity: 0.5; } .p-l3 { fill-opacity: 0.86; }
 .p-dot { position: absolute; width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; border-radius: 50%; background: var(--ph); }
-.p-tag { position: absolute; transform: translateY(-50%); font: 600 var(--tag)/1 var(--sans); font-variant-numeric: tabular-nums; color: var(--pm); white-space: nowrap; }
+.p-tag { position: absolute; transform: translateY(-50%); font: 600 var(--tag, 13px)/1 var(--sans); font-variant-numeric: tabular-nums; color: var(--pm); white-space: nowrap; }
 .p-tag-l { right: 100%; margin-right: 9px; font-weight: 400; color: var(--pq); }
 .p-tag-r { left: 100%; margin-left: 11px; color: var(--ph); }
-.hp-axis { display: flex; justify-content: space-between; margin: 7px var(--gut) 0; font-size: 12.5px; line-height: 1.2; color: var(--pq); font-variant-numeric: tabular-nums; }
-.hc-l .hp-axis { font-size: 14px; margin-top: 10px; }
+.hp-axis { display: flex; justify-content: space-between; min-height: 1.2em; margin: 7px var(--gut-r, var(--gut, 3.5em)) 0 var(--gut-l, var(--gut, 3.5em)); font-size: 12.5px; line-height: 1.2; color: var(--pq); font-variant-numeric: tabular-nums; }
 .p-side { position: absolute; transform: translateY(-50%); display: grid; font-size: 12.5px; line-height: 1.15; color: var(--pq); white-space: nowrap; }
 .p-side b { font-weight: 600; color: var(--ph); font-variant-numeric: tabular-nums; }
 .p-side-l { right: 50%; margin-right: 9px; text-align: right; }
 .p-side-r { left: 50%; margin-left: 9px; }
 .hp-ends { display: flex; justify-content: space-between; gap: 12px; margin-top: 10px; font-size: 13px; line-height: 1.2; color: var(--pq); font-variant-numeric: tabular-nums; }
 .hp-ends b { font-weight: 600; color: var(--pm); }
-.hp-bars { display: grid; gap: 13px; padding: 2px 0 6px; font-size: 14.5px; line-height: 1.15; }
-.hp-bars li { display: grid; grid-template-columns: minmax(5.4em, auto) 1fr auto; align-items: center; gap: 10px; }
-.hp-bars i { display: block; height: 20px; }
-.hp-bars i > i { background: var(--pd); }
+.hp-bars { display: grid; gap: 18px; padding: 3px 0; font-size: 15px; line-height: 1.15; }
+.hp-bars li { display: grid; grid-template-columns: minmax(6.2em, auto) 1fr minmax(3em, auto); align-items: center; gap: 12px; }
+.hp-bars i { display: block; height: 26px; }
+.hp-bars i > i { background: var(--pd); transform-origin: left; }
 .hp-bars .b-hot i > i { background: var(--ph); }
 .hp-bars .b-hot :is(span, b) { color: var(--ph); }
-.hp-bars b { font-weight: 600; font-variant-numeric: tabular-nums; }
+.hp-bars b { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
 .hp-hundred { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; aspect-ratio: auto; max-width: 260px; }
 .hp-hundred i { aspect-ratio: 1; background: var(--pw); }
 .hp-hundred .g-both { background: var(--pm); }
 .hp-hundred .g-now { background: var(--ph); }
 .hp-hundred .g-then { box-shadow: inset 0 0 0 1.5px var(--pm); }
-/* the day's line draws itself as its card comes up the screen, tied to the scroll and nothing else */
+/* a picture draws itself as its card comes up the screen: its lines from the left, then its last point and figure; bars grow from
+   their names; a two-sided picture opens from its middle. Each is tied to the scroll, so it is never seen empty and never replays. */
 @supports (animation-timeline: view()) {
-  .hc-l .hp-plot svg { animation: hp-wipe linear both; animation-timeline: view(); animation-range: entry 10% cover 42%; }
-  .hc-l :is(.p-dot, .p-tag-r) { animation: hp-fade linear both; animation-timeline: view(); animation-range: cover 38% cover 46%; }
+  .hc .hp-gut svg { animation: hp-wipe linear both; animation-timeline: view(); animation-range: entry 0% entry 105%; }
+  .hc .hp-gut :is(.p-dot, .p-tag-r) { animation: hp-fade linear both; animation-timeline: view(); animation-range: entry 95% entry 130%; }
+  .hc .hp-plot:not(.hp-gut, .hp-hundred) svg { animation: hp-part linear both; animation-timeline: view(); animation-range: entry 0% entry 105%; }
+  .hc .hp-bars i > i { animation: hp-grow linear both; animation-timeline: view(); animation-range: entry 0% entry 220%; }
 }
 @keyframes hp-wipe { from { clip-path: inset(-8% 100% -8% 0); } to { clip-path: inset(-8% -2% -8% 0); } }
+@keyframes hp-part { from { clip-path: inset(0 50% 0 50%); } to { clip-path: inset(0 0 0 0); } }
+@keyframes hp-grow { from { transform: scaleX(0); } }
 
 /* ---- a card's own page: the picture grown to the page's head, the sentence as the headline */
-.ha-band { background: var(--plate); }
-.ha-band.hc-fog { --plate: var(--fog); }
-.ha-band .ha-plate { max-width: 1180px; margin: 0 auto; padding: clamp(32px, 5vw, 76px) var(--pad) clamp(24px, 4vw, 56px); transition: none; --gut: 4.6em; --tag: 16px; }
+.ha-band { background: var(--fog); --plate: var(--fog); --pw: #ECE6D6; }
+.ha-band .ha-plate { max-width: 1180px; margin: 0 auto; padding: clamp(32px, 5vw, 76px) var(--pad) clamp(24px, 4vw, 56px); transition: none; --shape: 16 / 6.4; --gut: 4.6em; --tag: 16px; }
 .ha-band .hp-axis { font-size: 14.5px; }
+.ha-band .hp-bars { max-width: 720px; margin: 0 auto; }
 .ha-text { max-width: 820px; margin: 0 auto; padding: clamp(32px, 5vw, 64px) var(--pad) clamp(56px, 8vw, 112px); }
 .ha-date { font-size: 14px; color: var(--quiet); }
 .ha-say { font-family: var(--serif); font-weight: 480; font-size: clamp(28px, 3.5vw, 46px); line-height: 1.12; letter-spacing: -0.018em; margin-top: 10px; text-wrap: balance; }
@@ -232,7 +264,7 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 220ms; }
 
 /* ---- the foot */
-.hp-foot { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 26px var(--pad) 34px; border-top: 1px solid var(--rule); font-size: 15px; }
+.hp-foot { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 24px var(--pad) 30px; border-top: 1px solid var(--rule); font-size: 15px; }
 .hp-foot nav { display: flex; gap: 28px; }
 .hp-foot a { font-weight: 500; }
 
@@ -242,84 +274,84 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   .hp-foot a { background: linear-gradient(var(--cardinal), var(--cardinal)) 0 100% / 0 2px no-repeat; padding: 6px 0; transition: background-size 180ms var(--ease-out); }
   .hp-ask:hover { background-color: var(--cardinal); }
   .hm-play:hover { background-color: var(--fog); color: var(--ink); }
-  .hp-door:hover { background-size: 100% 2px; }
+  .hp-door:hover { background-size: 100% 1px; }
   .hp-mark:hover { color: var(--cardinal); }
   .hp-first .hp-mark:hover { color: var(--amber); }
-  .hc-open:hover .hc-plate { transform: translate(0, -5px); }
-  .hc-ink .hc-open:hover .hc-plate { transform: translate(-6px, -6px); }
+  .hc-open:hover .hc-plate { transform: translate(0, -4px); }
   .hc:has(.hc-open:hover) .hc-say { text-decoration-color: currentColor; }
 }
-.hc-open:focus-visible .hc-plate { transform: translate(0, -5px); }
-.hc-ink .hc-open:focus-visible .hc-plate { transform: translate(-6px, -6px); }
-.hc-open:active .hc-plate { transform: translate(0, -2px); transition-duration: 120ms; }
-.hc-ink .hc-open:active .hc-plate { transform: translate(-2px, -2px); }
+.hc-open:focus-visible .hc-plate { transform: translate(0, -4px); }
+.hc-open:active .hc-plate { transform: translate(0, -1px); transition-duration: 120ms; }
 
 /* ---- narrower sheets */
 @media (max-width: 1180px) {
   .hp-tiles { justify-content: flex-start; gap: 34px; }
+  .t-spark { width: 56px; }
 }
 @media (max-width: 1020px) {
-  .hc:nth-child(1) { grid-column: 1 / -1; grid-row: auto; padding-right: 0; }
-  .hc:nth-child(2) { grid-column: 1 / 8; grid-row: auto; padding: calc(var(--g) * 1.1) var(--g) 0 0; margin-top: calc(var(--g) * 1.3); border-left: 0; border-top: 1px solid var(--ink); }
-  .hc:nth-child(3) { grid-column: 8 / 13; grid-row: auto; padding: calc(var(--g) * 1.1) 0 0 var(--g); margin-top: calc(var(--g) * 1.3); border-left: 0; border-top: 1px solid var(--ink); }
-  .hc:nth-child(3)::before { inset: calc(var(--g) * 1.1) auto 0 0; border-top: 0; border-left: 1px solid var(--rule); }
-  .hc:nth-child(n + 4) { grid-row: auto; }
-  .hc:nth-child(4) { grid-column: 1 / -1; padding-right: 0; }
-  .hc:nth-child(5) { grid-column: 1 / 7; padding-left: 0; }
-  .hc:nth-child(5)::before { content: none; }
-  .hc:nth-child(6) { grid-column: 7 / 13; }
+  .hc-lead { grid-template-columns: 1fr 1.5fr; --gut-r: 6em; }
+  .hc-w7, .hc-w5, .hc-w6 { grid-column: 1 / -1; }
+  .hc:nth-child(2), .hc:nth-child(3) { padding-inline: 0; }
+  .hc:nth-child(3) { border-top-color: var(--rule); }
+  .hc:nth-child(3)::before { content: none; }
 }
 @media (max-width: 700px) {
-  .hp { --head: 88px; --tiles: 78px; --bar: 50px; --band: clamp(430px, 124vw, 540px); }
+  .hp { --head: 88px; --tiles: 76px; --bar: 50px; --band: clamp(500px, calc(100svh - var(--head)), 700px); }
   .hp-head { grid-template-columns: 1fr auto; grid-template-rows: 46px 42px; gap: 0 12px; }
   .hp-head nav { grid-column: 1 / -1; grid-row: 2; margin: 0 calc(var(--pad) * -1); padding: 0 var(--pad); overflow-x: auto; scrollbar-width: none; border-top: 1px solid var(--rule); }
   .hp-head nav ul { gap: 22px; height: 42px; align-items: center; }
   .hp-head nav a { font-size: 15px; padding: 10px 0; }
   .hp-head [data-edition] { gap: 10px; font-size: 12.5px; }
   .hp-ask { padding: 6px 16px; }
-  /* on a phone the fact stands above the map */
+  /* on a phone the fact stands above the map, and the hour's figure in the sea below the region */
   .hp-lead { left: var(--pad); right: var(--pad); top: 20px; bottom: auto; }
   .hp-fact { font-size: clamp(28px, 8.5vw, 42px); }
   .hm-plane { inset: 118px 0 var(--bar) 0; }
   .hm-name { display: none; }
-  .hm-tag { translate: 6px 30px; }
-  .hm-now { font-size: 22px; }
-  .hm-unit { font-size: 11.5px; }
+  .hm-tag { translate: -8px 66px; }
+  .hm-unit { font-size: 5.2px; }
   .hp-first::after { display: none; }
   .hm-bar { gap: 12px; }
-  .hm-clock { min-width: 5.6em; font-size: 13.5px; }
+  .hm-clock { min-width: 5.2em; font-size: 13.5px; }
   .hm-date, .hm-clock abbr { display: none; }
-  /* the five figures: a strip that slides, two and a part of a third in view, each with its name above it */
-  .hp-tiles { justify-content: flex-start; gap: 0; padding: 0; scroll-snap-type: x mandatory; }
+  /* the five figures: a strip that slides, two and a part of a third in view, each with its name above it, its far edge fading */
+  .hp-tiles { justify-content: flex-start; gap: 0; padding: 0; scroll-snap-type: x mandatory; mask-image: linear-gradient(90deg, #000 84%, transparent); }
   .hp-tile { flex: 0 0 45%; padding-left: var(--pad); scroll-snap-align: start; align-items: flex-end; }
-  .hp-tile .hp-mark { top: 0; margin-bottom: 15px; }
+  .hp-tile .hp-mark { top: 0; margin-bottom: 17px; }
   .hp-door { display: grid; gap: 5px; padding: 0; background: none; }
   .t-spark { display: none; }
-  .t-fig { font-size: 24px; }
-  .hp-cards { display: block; padding-top: 28px; }
-  .hc:nth-child(n) { padding: 0; margin: 0; border: 0; }
+  .t-fig { font-size: 23px; }
+  /* the cards, one under another, each still in its own form */
+  .hp-cards { display: block; padding-top: 30px; }
+  .hc:nth-child(n) { padding: 0; border: 0; }
   .hc:nth-child(n)::before { content: none; }
-  .hc + .hc { margin-top: 30px; padding-top: 28px; border-top: 1px solid var(--rule); }
-  .hc:first-child { margin-inline: calc(var(--pad) * -1); }
-  .hc:first-child .hc-say { padding: 0 var(--pad); }
-  .hc-l { --shape: 16 / 10; --gut: 3.7em; --tag: 13px; } .hc-m, .hc-s { --shape: 16 / 9; }
-  .hc-l .hc-say { font-size: 23px; } .hc-m .hc-say, .hc-s .hc-say { font-size: 19px; line-height: 1.26; }
+  .hc + .hc { margin-top: 28px; padding-top: 26px; border-top: 1px solid var(--rule); }
+  .hc:nth-child(2) { border-top-color: var(--ink); }
+  .hc-lead, .hc-b { display: block; }
+  .hc-lead { --shape: 16 / 8.5; --gut-l: 3.1em; --gut-r: 5.2em; --tag: 13px; }
+  .hc-lead .hc-say { margin-top: 18px; font-size: 24px; }
+  .hc-lead .p-tag-r { font-size: 25px; margin-left: 10px; }
+  .hc-b .hc-say, .hc-n .hc-say { margin-top: 16px; font-size: 20px; }
+  .hc-num { font-size: 88px; }
+  .hc-s .hp-plot:not(.hp-hundred) { height: 168px; }
+  .hc-s .hc-say { font-size: 18.5px; }
 }
 
 /* ---- the reduced-motion twins: nothing travels; what appeared by moving appears by a short fade, all together; the map stands at the
-   week's average until the reader presses Play (Wires.tsx), and then its lines change hour by hour with no dots running */
+   week's average until the reader presses Play (Wires.tsx), and then it changes hour by hour with no dashes running and no ring; the
+   pictures on paper are simply there */
 @media (prefers-reduced-motion: reduce) {
   @view-transition { navigation: none; }
-  .hp-l > span, .hp-tile, .hm-bar, .hp-first .hp-mark { animation: hp-fade 200ms ease-out both; animation-delay: 0ms; }
+  .hp-l > span, .hp-fact .hp-mark { animation: hp-fade 200ms ease-out both; animation-delay: 0ms; }
   .hp-count > span { color: inherit; }
   .hp-count::after { content: none; animation: none; }
   .hm-dots { animation: none; }
-  .hm-line, .hm-dots, .hm-head { transition: none; }
+  .hm-ring { animation: none; opacity: 0; }
+  .hm-line, .hm-dots, .hm-head, .hm-home, .hm-done { transition: none; }
   .hp-tick > [data-new] { animation: hp-fade 200ms ease-out both; }
   .hc-plate, .hm-play, .hp-door, .hp-head nav a, .hp-foot a, .hp-ask, .hp-mark, .hc-say { transition: none; }
   .hc-open:hover .hc-plate, .hc-open:focus-visible .hc-plate, .hc-open:active .hc-plate { transform: none; }
-  .hc-ink .hc-open:hover .hc-plate, .hc-ink .hc-open:focus-visible .hc-plate { transform: none; outline: 2px solid var(--amber); outline-offset: -8px; }
   .hp-source { transform: none; transition: opacity 120ms ease-out, overlay 120ms allow-discrete, display 120ms allow-discrete; }
   @starting-style { .hp-source:popover-open { transform: none; } }
-  .hc-l .hp-plot svg, .hc-l :is(.p-dot, .p-tag-r) { animation: none; }
+  .hc .hp-gut svg, .hc .hp-gut :is(.p-dot, .p-tag-r), .hc .hp-plot:not(.hp-gut, .hp-hundred) svg, .hc .hp-bars i > i { animation: none; }
 }

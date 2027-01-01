@@ -15,7 +15,7 @@ import { attempt, required } from "@/lib/supabase";
 import { todayPacific } from "@/lib/dailyrules";
 import { cards, day, fact, factSource, factWhen, mapData, weekWords } from "./facts";
 import { Foot, Head } from "./Head";
-import { SIZE, TONE, type SourceInfo } from "./pic";
+import { figureOf, formOf, spanOf, type SourceInfo } from "./pic";
 import { Picture } from "./Picture";
 import { Source, SourceCard, SourceMark } from "./Source";
 import { Refresh, Tick } from "./Tick";
@@ -40,9 +40,9 @@ type Tile = { id: string; label: string; href: string; unit: string; figure: Rea
 /** A figure's recent run as a small line with no number on it: which way it has been going. Drawn only from rows the live set holds. */
 function Spark({ values }: { values: number[] }) {
   const lo = Math.min(...values), hi = Math.max(...values), n = values.length;
-  const pt = (v: number, i: number) => `${((i / (n - 1)) * 46 + 1).toFixed(1)},${(15 - ((v - lo) / (hi - lo || 1)) * 12).toFixed(1)}`;
+  const pt = (v: number, i: number) => `${((i / (n - 1)) * 80 + 2).toFixed(1)},${(17 - ((v - lo) / (hi - lo || 1)) * 14).toFixed(1)}`;
   const [ex, ey] = pt(values[n - 1], n - 1).split(",");
-  return <svg className="t-spark" viewBox="0 0 50 18" width="50" height="18" aria-hidden="true" focusable="false"><polyline points={values.map(pt).join(" ")} /><circle cx={ex} cy={ey} r="1.800" /></svg>;
+  return <svg className="t-spark" viewBox="0 0 84 20" width="84" height="20" aria-hidden="true" focusable="false"><polyline points={values.map(pt).join(" ")} /><circle cx={ex} cy={ey} r="2" /></svg>;
 }
 /** The values of a run in time order, thinned to sixty at most; null when the read failed or holds fewer than eight. A trail is an
  *  ornament to a figure: its read may fail without failing the page (attempt), where the figure's own may not (required). */
@@ -96,9 +96,21 @@ async function tiles(): Promise<Tile[]> {
 
 const vars = (o: Record<string, string | number>) => o as CSSProperties;
 
+/** A card's sentence as approved, with the one figure its picture is about set in the picture's own strong colour: the whole word
+ *  that holds the figure is marked (its closing comma or full stop left outside), so no word is added, cut or split. */
+function Said({ text, figure }: { text: string; figure?: string }) {
+  if (!figure) return <>{text}</>;
+  const words = text.split(" "), is = new RegExp(`^\\D*${figure.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\D*$`);
+  const parts = words.map((w) => /^([(]*)(.*?)([.,;:)]*)$/.exec(w) ?? ["", "", w, ""]), at = parts.findIndex((p) => is.test(p[2]));
+  if (at < 0) return <>{text}</>;
+  const before = words.slice(0, at).join(" "), after = words.slice(at + 1).join(" ");
+  return <>{before && `${before} `}{parts[at][1]}<b className="hc-fig">{parts[at][2]}</b>{parts[at][3]}{after && ` ${after}`}</>;
+}
+
 export default async function Home() {
   const five = await tiles(), when = factWhen(todayPacific());
   const said = `${fact.who} ${fact.verb} ${fact.n}% ${fact.after}${when ? ` ${when}` : ""}`;
+  const forms = cards.map((c, i) => formOf(c.pic, i)), spans = spanOf(forms[1], forms[2]);
   return (
     <div className={`hp ${serif.variable} ${sans.variable}`} data-design="home">
       <a href="#hp-fact" className="hp-skip">Skip to the lead</a>
@@ -109,16 +121,14 @@ export default async function Home() {
         <div className="hp-lead">
           <h1 id="hp-fact" className="hp-fact" aria-label={`${said}.`}>
             <span className="hp-l"><span>{fact.who} {fact.verb}</span></span>{" "}
-            <span className="hp-l"><span><span className="hp-count" style={vars({ "--to": fact.n })}><span>{fact.n}</span></span>% {fact.after}{!when && <SourceMark id="fact" what={said} />}</span></span>
+            <span className="hp-l"><span><span className="hp-figure"><span className="hp-count" style={vars({ "--to": fact.n })}><span>{fact.n}</span></span>%</span> {fact.after}{!when && <SourceMark id="fact" what={said} />}</span></span>
             {when && <>{" "}<span className="hp-l"><span>{when}<SourceMark id="fact" what={said} /></span></span></>}
           </h1>
           <SourceCard id="fact" what={`${said} (${weekWords})`} info={factSource} />
         </div>
-      </section>
-
-      <ul className="hp-tiles" aria-label="Right now">
-        {five.map((t, i) => (
-          <li key={t.id} className="hp-tile" style={vars({ "--i": i })}>
+        <ul className="hp-tiles" aria-label="Right now">
+        {five.map((t) => (
+          <li key={t.id} className="hp-tile">
             <a href={t.href} className="hp-door" title={t.what}>
               <span className="t-label">{t.label}</span>
               <span className="t-fig">{t.figure ?? <span className="t-none">no data</span>}{t.figure !== null && <small>{t.unit}</small>}</span>
@@ -127,18 +137,23 @@ export default async function Home() {
             <Source id={`tile-${t.id}`} what={t.what} info={t.source} when={t.trail ? `${t.when}; ${t.trail.span}` : t.when} />
           </li>
         ))}
-      </ul>
+        </ul>
+      </section>
 
       <section className="hp-cards" data-home-cards="1" aria-label="From the warehouse">
-        {cards.map((c, i) => (
-          <article key={c.id} data-home-card={c.id} className={`hc hc-${SIZE[i] ?? "s"} hc-${TONE[i] ?? "fog"}`}>
-            <a href={c.href} className="hc-open" aria-labelledby={`say-${c.id}`}>
-              <div className="hc-frame"><div className="hc-plate" style={vars({ viewTransitionName: `hp-${c.id}` })}><Picture pic={c.pic} /></div></div>
-            </a>
-            <p className="hc-say" style={vars({ viewTransitionName: `hp-say-${c.id}` })}><span id={`say-${c.id}`}>{c.sentence}</span><SourceMark id={`card-${c.id}`} what={c.sentence} /></p>
-            <SourceCard id={`card-${c.id}`} what={`${day(c.date)} ${c.date.slice(0, 4)}`} info={c.source} />
-          </article>
-        ))}
+        {cards.map((c, i) => {
+          const form = forms[i], fig = figureOf(c.pic);
+          return (
+            <article key={c.id} data-home-card={c.id} className={`hc hc-${form}${i === 1 || i === 2 ? ` hc-w${spans[i - 1]}` : ""}`}>
+              <a href={c.href} className="hc-open" aria-labelledby={`say-${c.id}`}>
+                {form === "n" && fig && <b className="hc-num" aria-hidden="true">{fig.said}</b>}
+                <div className="hc-frame"><div className="hc-plate" style={vars({ viewTransitionName: `hp-${c.id}` })}><Picture pic={c.pic} /></div></div>
+              </a>
+              <p className="hc-say" style={vars({ viewTransitionName: `hp-say-${c.id}` })}><span id={`say-${c.id}`}><Said text={c.sentence} figure={fig?.digits} /></span><SourceMark id={`card-${c.id}`} what={c.sentence} /></p>
+              <SourceCard id={`card-${c.id}`} what={`${day(c.date)} ${c.date.slice(0, 4)}`} info={c.source} />
+            </article>
+          );
+        })}
       </section>
 
       <Foot />

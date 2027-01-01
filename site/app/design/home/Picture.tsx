@@ -1,6 +1,7 @@
 // Chain 1017 (session 49600): a card's one picture, drawn from its finding's own figures. The marks are an SVG that stretches to its
 // plate (strokes keep their width); the few figures beside them are HTML, so no letter is ever stretched. Colours come from the plate:
-// --pm the marks, --ph the one that matters, --pd the quiet ones. `draw` lets the lead card's line draw itself as it comes into view.
+// --pm the marks, --ph the one that matters, --pd the quiet ones. On the front page a picture draws itself as it comes up the screen
+// (home.css, tied to the scroll); a picture with no time under it still keeps an empty line there, so a row's sentences start level.
 import type { Chart, Fmt, Point } from "@/components/research/motion/types";
 import { say, type Pic } from "./pic";
 
@@ -29,7 +30,7 @@ function Series({ kind, points, fmt, zero }: { kind: "line" | "area" | "columns"
   let marks: React.ReactNode;
   if (kind === "columns") { const band = W / n; marks = v.map((q, i) => <rect key={i} x={f2(i * band + band * 0.14)} width={f2(band * 0.72)} y={f2(y(q))} height={f2(BOT - y(q))} className={i === n - 1 ? "p-hot" : "p-fill"} />); }
   else if (kind === "stairs") { const band = W / n, d = v.map((q, i) => `${i ? "V" : `M0,${f2(y(q))}V`}${f2(y(q))}H${f2((i + 1) * band)}`).join(""); marks = <><path d={`${d}V${BOT}H0Z`} className="p-wash" /><path d={d} className="p-line p-draw" pathLength={1} /></>; }
-  else { const d = v.map((q, i) => `${i ? "L" : "M"}${f2(x(i))},${f2(y(q))}`).join(""); marks = <>{kind === "area" && <path d={`${d}V${BOT}H0Z`} className="p-wash" />}<path d={d} className="p-line p-draw" pathLength={1} /></>; }
+  else { const d = v.map((q, i) => `${i ? "L" : "M"}${f2(x(i))},${f2(y(q))}`).join(""); marks = <>{(kind === "area" || zero) && <path d={`${d}V${BOT}H0Z`} className="p-wash" />}<path d={d} className="p-line p-draw" pathLength={1} /></>; }
   return (
     <>
       <div className="hp-plot hp-gut"><Svg><line x1="0" x2={W} y1={BOT} y2={BOT} className="p-base" />{marks}</Svg>{kind !== "columns" && kind !== "stairs" && <i className="p-dot" style={{ left: "100%", top: `${(y(last.value) / H) * 100}%` }} />}
@@ -64,7 +65,7 @@ function Ribbon({ c }: { c: Extract<Chart, { type: "ribbon" }> }) {
   const gap = (i: number) => c.upper.values[i] - c.lower.values[i];
   return (
     <>
-      <div className="hp-plot hp-gut"><Svg><line x1="0" x2={W} y1={BOT} y2={BOT} className="p-base" /><path d={`${up}${back}Z`} className="p-gap" /><path d={down} className="p-thin" /><path d={up} className="p-line p-draw" pathLength={1} /></Svg>
+      <div className="hp-plot hp-gut"><Svg><line x1="0" x2={W} y1={BOT} y2={BOT} className="p-base" /><path d={`${up}${back}Z`} className="p-gap" /><path d={down} className="p-second" /><path d={up} className="p-line p-draw" pathLength={1} /></Svg>
         <Tag side="l" y={y((c.upper.values[0] + c.lower.values[0]) / 2)}>{say(gap(0), c.fmt)}</Tag><Tag side="r" y={y((c.upper.values[n - 1] + c.lower.values[n - 1]) / 2)}>{say(gap(n - 1), c.fmt)}</Tag></div>
       <Axis a={c.x[0]} b={c.x[n - 1]} />
     </>
@@ -79,6 +80,7 @@ function Diverging({ c }: { c: Extract<Chart, { type: "diverging" }> }) {
       <div className="hp-plot"><Svg><line x1={W / 2} x2={W / 2} y1={TOP - 2} y2={BOT + 1} className="p-base" />{rows.map((r, i) => { const w = (Math.abs(r.value) / far) * (W / 2); return <rect key={r.label} x={f2(r.value >= 0 ? W / 2 : W / 2 - w)} width={f2(w)} y={f2(TOP + i * band + band * 0.16)} height={f2(band * 0.68)} className={r === top || r === low ? "p-hot" : "p-fill"} />; })}</Svg>
         <span className="p-side p-side-l" style={{ top: `${((TOP + band * 0.5) / H) * 100}%` }}>{top.label} <b>+{say(top.value, c.fmt)}</b></span>
         <span className="p-side p-side-r" style={{ top: `${((TOP + (rows.length - 0.5) * band) / H) * 100}%` }}>{low.label} <b>{say(low.value, c.fmt).replace("-", MINUS)}</b></span></div>
+      <p className="hp-axis" aria-hidden="true" />
     </>
   );
 }
