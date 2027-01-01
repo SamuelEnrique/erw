@@ -6,7 +6,7 @@ import "server-only";
 import { heldBy } from "@/components/Num";
 import { approvedFindings } from "@/lib/daily";
 import { DOCS, digestChartDays } from "@/lib/markdown";
-import { day, hours, lead, links, map, regions, span, the, usDemand, week } from "../front/facts";
+import { day, hours, lead, links, map, regions, span, the, week } from "../front/facts";
 import { DRAWN, type Pic, type SourceInfo } from "./pic";
 
 const Cap = (s: string) => s[0].toUpperCase() + s.slice(1);
@@ -39,7 +39,7 @@ export const mapData = {
   outline: map.outline, states: map.states,
   regions: regions.map((r) => ({ id: r.id, name: r.name, x: r.x, y: r.y, ground: r.ground })),
   links: links.map((l) => ({ a: l.a, b: l.b, abroad: l.abroad, from: l.from, to: l.to, mw: l.mw })),
-  hours, demand: usDemand, home: lead.taker.id, homeName: lead.taker.name,
+  hours, home: lead.taker.id, homeName: lead.taker.name,
 };
 
 // ---- the cards
@@ -59,12 +59,12 @@ function firstSentence(factText: string): string {
   return `${plain(one.replace(/(\d{4}-\d{2}-\d{2}) to (\d{4}-\d{2}-\d{2})/g, (_, a: string, b: string) => span(a, b)).replace(ISO_DAY, (t) => day(t)))}.`;
 }
 
-/** A price as a reader writes it, the record's own digits: "87.2" with "USD/bbl" is "$87.20 a barrel". */
+/** A price as the approved findings write one, the record's own digits: "87.2" with "USD/bbl" is "USD 87.20 a barrel". */
 const PER: Record<string, string> = { "USD/bbl": "a barrel", "USD/MMBtu": "per MMBtu", "USD/MWh": "per MWh", "USD/gal": "a gallon" };
-const dollars = (v: string) => `$${/\.\d$/.test(v) ? `${v}0` : v}`;
+const dollars = (v: string) => `USD ${/\.\d$/.test(v) ? `${v}0` : v}`;
 /** The watch list words its fact as a label: "Brent spot price, weekly mean: 87.2 USD/bbl in the week of 14 to 20 December, down 6.29
- *  from 93.49 the week before". The same figures in the same order as a sentence: "The Brent spot price averaged $87.20 a barrel in the
- *  week of 14 to 20 December, down $6.29 from $93.49 the week before". A fact worded any other way is left as the record has it. */
+ *  from 93.49 the week before". The same figures in the same order as a sentence: "The Brent spot price averaged USD 87.20 a barrel in the
+ *  week of 14 to 20 December, down USD 6.29 from USD 93.49 the week before". A fact worded any other way is left as the record has it. */
 function plain(one: string): string {
   const m = /^([A-Z][^,:]+), (?:weekly|monthly|daily) mean: ([\d,]+(?:\.\d+)?) (USD\/[A-Za-z]+) in (.+?), (down|up) ([\d,]+(?:\.\d+)?) from ([\d,]+(?:\.\d+)?) the (week|month|day) before$/.exec(one);
   if (!m || !PER[m[3]]) return one;
@@ -88,7 +88,7 @@ function dayChart(): Card | null {
 
 /** The longest sentence a card may carry: the page's whole budget is 300 words. */
 export const SENTENCE_MAX = 26;
-export const CARDS_MAX = 8;
+export const CARDS_MAX = 6;
 /** The cards, the day's chart first, then approved findings newest first. Only approved findings are ever read (lib/daily.ts). */
 export const cards: Card[] = (() => {
   const first = dayChart(), out: Card[] = first ? [first] : [];

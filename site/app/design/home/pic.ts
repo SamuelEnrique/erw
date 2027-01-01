@@ -11,8 +11,8 @@ export const DRAWN: ReadonlySet<Chart["type"]> = new Set(["line", "area", "colum
 /** A figure as its finding writes it: 49.7 with prefix "$" and suffix "B" is "$49.7B". */
 export const say = (v: number, f: Fmt) => `${f.prefix ?? ""}${v.toLocaleString("en-US", { minimumFractionDigits: f.decimals, maximumFractionDigits: f.decimals })}${f.suffix ?? ""}`;
 
-/** A card's size and its plate, by its place: the day's chart is the large one, on ink; the findings take two middles and five smalls. */
-export const SIZE = ["l", "m", "s", "s", "m", "s", "s", "s"], TONE = ["ink", "fog", "paper", "cardinal", "fog", "paper", "fog", "paper"];
+/** A card's size and its plate, by its place: the day's chart is the large one, on ink; the findings take two middles and three smalls, on the paper itself. */
+export const SIZE = ["l", "m", "s", "m", "s", "s"], TONE = ["ink", "fog", "fog", "fog", "fog", "fog"];
 
 /** What a source card says: who published it, the warehouse tables it was computed from, and the day it was read. */
 export type SourceInfo = { name: string; tables: string[]; read: string; note?: string };

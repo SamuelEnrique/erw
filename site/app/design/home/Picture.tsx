@@ -6,9 +6,18 @@ import { say, type Pic } from "./pic";
 
 const W = 100, H = 60, TOP = 6, BOT = 57;
 const f2 = (v: number) => v.toFixed(2);
+const MINUS = String.fromCharCode(0x2212);
 
 function Ends({ a, b }: { a: [string, string]; b: [string, string] }) {
   return <p className="hp-ends"><span>{a[0]} <b>{a[1]}</b></span><span>{b[0]} <b>{b[1]}</b></span></p>;
+}
+/** A figure beside the plot, at the height of the mark it belongs to: to the left of the plot's first point or to the right of its last. */
+function Tag({ side, y, children }: { side: "l" | "r"; y: number; children: React.ReactNode }) {
+  return <b className={`p-tag p-tag-${side}`} style={{ top: `${(y / H) * 100}%` }}>{children}</b>;
+}
+/** The two ends of the plot's time, under it. */
+function Axis({ a, b }: { a: string; b: string }) {
+  return <p className="hp-axis"><span>{a}</span><span>{b}</span></p>;
 }
 const Svg = ({ children }: { children: React.ReactNode }) => <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" aria-hidden="true" focusable="false">{children}</svg>;
 
@@ -23,8 +32,9 @@ function Series({ kind, points, fmt, zero }: { kind: "line" | "area" | "columns"
   else { const d = v.map((q, i) => `${i ? "L" : "M"}${f2(x(i))},${f2(y(q))}`).join(""); marks = <>{kind === "area" && <path d={`${d}V${BOT}H0Z`} className="p-wash" />}<path d={d} className="p-line p-draw" pathLength={1} /></>; }
   return (
     <>
-      <div className="hp-plot"><Svg><line x1="0" x2={W} y1={BOT} y2={BOT} className="p-base" />{marks}</Svg>{kind !== "columns" && kind !== "stairs" && <i className="p-dot" style={{ left: "100%", top: `${(y(last.value) / H) * 100}%` }} />}</div>
-      <Ends a={[first.label, say(first.value, fmt)]} b={[last.label, say(last.value, fmt)]} />
+      <div className="hp-plot hp-gut"><Svg><line x1="0" x2={W} y1={BOT} y2={BOT} className="p-base" />{marks}</Svg>{kind !== "columns" && kind !== "stairs" && <i className="p-dot" style={{ left: "100%", top: `${(y(last.value) / H) * 100}%` }} />}
+        <Tag side="l" y={y(first.value)}>{say(first.value, fmt)}</Tag><Tag side="r" y={y(last.value)}>{say(last.value, fmt)}</Tag></div>
+      <Axis a={first.label} b={last.label} />
     </>
   );
 }
@@ -40,8 +50,9 @@ function Slope({ c }: { c: Extract<Chart, { type: "slope" }> }) {
   const hot = c.rows.find((r) => r.label === c.mark) ?? c.rows[0];
   return (
     <>
-      <div className="hp-plot"><Svg>{c.rows.filter((r) => r !== hot).map((r) => <line key={r.label} x1="0" x2={W} y1={f2(y(r.a))} y2={f2(y(r.b))} className="p-thin" />)}<line x1="0" x2={W} y1={f2(y(hot.a))} y2={f2(y(hot.b))} className="p-line p-hotline" /></Svg><i className="p-dot" style={{ left: "0%", top: `${(y(hot.a) / H) * 100}%` }} /><i className="p-dot" style={{ left: "100%", top: `${(y(hot.b) / H) * 100}%` }} /></div>
-      <Ends a={[c.left, say(hot.a, c.fmt)]} b={[c.right, say(hot.b, c.fmt)]} />
+      <div className="hp-plot hp-gut"><Svg>{c.rows.filter((r) => r !== hot).map((r) => <line key={r.label} x1="0" x2={W} y1={f2(y(r.a))} y2={f2(y(r.b))} className="p-thin" />)}<line x1="0" x2={W} y1={f2(y(hot.a))} y2={f2(y(hot.b))} className="p-line p-hotline" /></Svg><i className="p-dot" style={{ left: "0%", top: `${(y(hot.a) / H) * 100}%` }} /><i className="p-dot" style={{ left: "100%", top: `${(y(hot.b) / H) * 100}%` }} />
+        <Tag side="l" y={y(hot.a)}>{say(hot.a, c.fmt)}</Tag><Tag side="r" y={y(hot.b)}>{say(hot.b, c.fmt)}</Tag></div>
+      <Axis a={c.left} b={c.right} />
     </>
   );
 }
@@ -53,8 +64,9 @@ function Ribbon({ c }: { c: Extract<Chart, { type: "ribbon" }> }) {
   const gap = (i: number) => c.upper.values[i] - c.lower.values[i];
   return (
     <>
-      <div className="hp-plot"><Svg><line x1="0" x2={W} y1={BOT} y2={BOT} className="p-base" /><path d={`${up}${back}Z`} className="p-gap" /><path d={down} className="p-thin" /><path d={up} className="p-line p-draw" pathLength={1} /></Svg></div>
-      <Ends a={[c.x[0], say(gap(0), c.fmt)]} b={[c.x[n - 1], say(gap(n - 1), c.fmt)]} />
+      <div className="hp-plot hp-gut"><Svg><line x1="0" x2={W} y1={BOT} y2={BOT} className="p-base" /><path d={`${up}${back}Z`} className="p-gap" /><path d={down} className="p-thin" /><path d={up} className="p-line p-draw" pathLength={1} /></Svg>
+        <Tag side="l" y={y((c.upper.values[0] + c.lower.values[0]) / 2)}>{say(gap(0), c.fmt)}</Tag><Tag side="r" y={y((c.upper.values[n - 1] + c.lower.values[n - 1]) / 2)}>{say(gap(n - 1), c.fmt)}</Tag></div>
+      <Axis a={c.x[0]} b={c.x[n - 1]} />
     </>
   );
 }
@@ -64,8 +76,9 @@ function Diverging({ c }: { c: Extract<Chart, { type: "diverging" }> }) {
   const top = rows[0], low = rows[rows.length - 1];
   return (
     <>
-      <div className="hp-plot"><Svg><line x1={W / 2} x2={W / 2} y1={TOP - 2} y2={BOT + 1} className="p-base" />{rows.map((r, i) => { const w = (Math.abs(r.value) / far) * (W / 2); return <rect key={r.label} x={f2(r.value >= 0 ? W / 2 : W / 2 - w)} width={f2(w)} y={f2(TOP + i * band + band * 0.16)} height={f2(band * 0.68)} className={r === top || r === low ? "p-hot" : "p-fill"} />; })}</Svg></div>
-      <Ends a={[low.label, say(low.value, c.fmt).replace("-", "\u2212")]} b={[top.label, `+${say(top.value, c.fmt)}`]} />
+      <div className="hp-plot"><Svg><line x1={W / 2} x2={W / 2} y1={TOP - 2} y2={BOT + 1} className="p-base" />{rows.map((r, i) => { const w = (Math.abs(r.value) / far) * (W / 2); return <rect key={r.label} x={f2(r.value >= 0 ? W / 2 : W / 2 - w)} width={f2(w)} y={f2(TOP + i * band + band * 0.16)} height={f2(band * 0.68)} className={r === top || r === low ? "p-hot" : "p-fill"} />; })}</Svg>
+        <span className="p-side p-side-l" style={{ top: `${((TOP + band * 0.5) / H) * 100}%` }}>{top.label} <b>+{say(top.value, c.fmt)}</b></span>
+        <span className="p-side p-side-r" style={{ top: `${((TOP + (rows.length - 0.5) * band) / H) * 100}%` }}>{low.label} <b>{say(low.value, c.fmt).replace("-", MINUS)}</b></span></div>
     </>
   );
 }
@@ -92,8 +105,9 @@ function Stack({ c }: { c: Extract<Chart, { type: "stack" }> }) {
   const hot = c.series.find((s) => s.name === c.mark) ?? c.series[0];
   return (
     <>
-      <div className="hp-plot"><Svg>{layers.map((l, i) => <path key={l.name} d={l.d} className={l.name === hot.name ? "p-hot" : `p-layer p-l${i % 4}`} />)}</Svg></div>
-      <Ends a={[c.x[0], say(hot.values[0], c.fmt)]} b={[c.x[n - 1], say(hot.values[n - 1], c.fmt)]} />
+      <div className="hp-plot hp-gut"><Svg>{layers.map((l, i) => <path key={l.name} d={l.d} className={l.name === hot.name ? "p-hot" : `p-layer p-l${i % 4}`} />)}</Svg>
+        <Tag side="l" y={BOT - (hot.values[0] / (total[0] || 1)) * (BOT - TOP)}>{say(hot.values[0], c.fmt)}</Tag><Tag side="r" y={BOT - (hot.values[n - 1] / (total[n - 1] || 1)) * (BOT - TOP)}>{say(hot.values[n - 1], c.fmt)}</Tag></div>
+      <Axis a={c.x[0]} b={c.x[n - 1]} />
     </>
   );
 }

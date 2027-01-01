@@ -9,15 +9,15 @@ import type { Metadata } from "next";
 import { IBM_Plex_Sans, Source_Serif_4 } from "next/font/google";
 import { Num } from "@/components/Num";
 import markets from "@/data/markets.json";
-import { latestPrices, newest, storageUnits } from "@/lib/data";
+import { daysAgo, latestPrices, newest, renderTime, series, storageUnits, type SeriesRow } from "@/lib/data";
 import { utc } from "@/lib/format";
-import { required } from "@/lib/supabase";
+import { attempt, required } from "@/lib/supabase";
 import { todayPacific } from "@/lib/dailyrules";
 import { cards, day, fact, factSource, factWhen, mapData, weekWords } from "./facts";
 import { Foot, Head } from "./Head";
 import { SIZE, TONE, type SourceInfo } from "./pic";
 import { Picture } from "./Picture";
-import { Source } from "./Source";
+import { Source, SourceCard, SourceMark } from "./Source";
 import { Refresh, Tick } from "./Tick";
 import { Wires } from "./Wires";
 import "./home.css";
@@ -34,18 +34,43 @@ const usd = (v: number) => `${v < 0 ? MINUS : ""}$${Math.abs(v).toFixed(2)}`;
 const gw = (mw: number, places: number) => (mw / 1000).toLocaleString("en-US", { minimumFractionDigits: places, maximumFractionDigits: places });
 const monthOf = (ym: string) => `${["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][Number(ym.slice(5, 7)) - 1]} ${ym.slice(0, 4)}`;
 
-type Tile = { id: string; label: string; href: string; unit: string; figure: ReactNode | null; what: string; when: string; source: SourceInfo };
+type Trail = { values: number[]; span: string };
+type Tile = { id: string; label: string; href: string; unit: string; figure: ReactNode | null; what: string; when: string; source: SourceInfo; trail: Trail | null };
+
+/** A figure's recent run as a small line with no number on it: which way it has been going. Drawn only from rows the live set holds. */
+function Spark({ values }: { values: number[] }) {
+  const lo = Math.min(...values), hi = Math.max(...values), n = values.length;
+  const pt = (v: number, i: number) => `${((i / (n - 1)) * 46 + 1).toFixed(1)},${(15 - ((v - lo) / (hi - lo || 1)) * 12).toFixed(1)}`;
+  const [ex, ey] = pt(values[n - 1], n - 1).split(",");
+  return <svg className="t-spark" viewBox="0 0 50 18" width="50" height="18" aria-hidden="true" focusable="false"><polyline points={values.map(pt).join(" ")} /><circle cx={ex} cy={ey} r="1.800" /></svg>;
+}
+/** The values of a run in time order, thinned to sixty at most; null when the read failed or holds fewer than eight. A trail is an
+ *  ornament to a figure: its read may fail without failing the page (attempt), where the figure's own may not (required). */
+function trailOf(r: { ok: true; data: SeriesRow[] } | { ok: false; reason: string }, last?: { ts_utc: string; value: number }): Trail | null {
+  if (!r.ok) return null;
+  const rows = [...r.data].sort((a, b) => a.ts_utc.localeCompare(b.ts_utc)).filter((x) => typeof x.value === "number" && Number.isFinite(x.value));
+  if (rows.length < 8) return null;
+  // the figure itself ends its line when it is newer than the run's last row (a table loaded daily under a price read every 15 minutes)
+  const later = last && Date.parse(last.ts_utc) > Date.parse(rows[rows.length - 1].ts_utc) ? last : null;
+  const step = Math.ceil(rows.length / 60), v = rows.filter((_, i) => i % step === (rows.length - 1) % step).map((x) => x.value);
+  const from = day(rows[0].ts_utc), to = day((later ?? rows[rows.length - 1]).ts_utc);
+  return { values: later ? [...v, later.value] : v, span: from === to ? `the line: ${from}` : `the line: ${from} to ${to}` };
+}
 
 /** The five figures, each read from the live set on this render and checked by scripts/check-values.mjs under its key. A figure the
  *  live set does not hold reads "no data"; none is ever filled in. Power is Texas's: the grids whose prices are held show none here. */
 async function tiles(): Promise<Tile[]> {
-  const f = markets.fuels, TEXAS = "ercot:HB_HUBAVG";
-  const [latest, gas, oil, demand, fleet] = await Promise.all([
+  const f = markets.fuels, TEXAS = "ercot:HB_HUBAVG", rt = markets.isos.find((m) => m.main === TEXAS)?.rt, now = renderTime();
+  const [latest, gas, oil, demand, fleet, powerRun, gasRun, oilRun, demandRun] = await Promise.all([
     required(latestPrices),
     required(() => newest(f.table, "eia:henry_hub", f.variable)),
     required(() => newest(f.table, "eia:wti_cushing", f.variable)),
     required(() => newest("eia930_all_demand", "eia930:US48", "demand_mw")),
     required(storageUnits),
+    attempt(() => (rt ? series(rt.table, { entity: TEXAS, variable: rt.variable, market: rt.market, since: daysAgo(3, now) }) : Promise.resolve([]))),
+    attempt(() => series(f.table, { entity: "eia:henry_hub", variable: f.variable, since: daysAgo(60, now) })),
+    attempt(() => series(f.table, { entity: "eia:wti_cushing", variable: f.variable, since: daysAgo(60, now) })),
+    attempt(() => series("eia930_all_demand", { entity: "eia930:US48", variable: "demand_mw", since: daysAgo(7, now) })),
   ]);
   const p = latest.ok ? latest.data.find((r) => r.entity === TEXAS) : undefined;
   const op = fleet.ok ? fleet.data.filter((u) => u.status === "operating") : [], opMw = Math.round(op.reduce((a, u) => a + (u.capacity_mw ?? 0), 0) * 10) / 10, vintage = op.map((u) => u.vintage ?? "").sort().pop() ?? "";
@@ -53,19 +78,19 @@ async function tiles(): Promise<Tile[]> {
   return [
     { id: "power", label: "Texas power", href: "/prices?tab=ercot", unit: "/MWh", what: "Texas wholesale power, ERCOT's hub average, real time",
       figure: p ? <Num check={`latest_prices|${p.entity}|${p.variable}|${p.ts_utc}`} raw={p.value}><Tick text={usd(p.value)} /></Num> : null,
-      when: p ? `the interval from ${utc(p.ts_utc)}` : "not held", source: { name: "Electric Reliability Council of Texas (ERCOT)", tables: ["latest_prices"], read: "" } },
+      when: p ? `the interval from ${utc(p.ts_utc)}` : "not held", source: { name: "Electric Reliability Council of Texas (ERCOT)", tables: ["latest_prices"], read: "" }, trail: trailOf(powerRun, p ? { ts_utc: p.ts_utc, value: p.value } : undefined) },
     { id: "gas", label: "Natural gas", href: "/board", unit: "/MMBtu", what: "Natural gas at Henry Hub, daily spot price",
       figure: gas.ok && gas.data ? <Num check={`series|${f.table}|eia:henry_hub|${f.variable}|newest`} raw={gas.data.value}><Tick text={usd(gas.data.value)} /></Num> : null,
-      when: gas.ok && gas.data ? day(gas.data.ts_utc) : "not held", source: { name: EIA, tables: [f.table], read: "" } },
+      when: gas.ok && gas.data ? day(gas.data.ts_utc) : "not held", source: { name: EIA, tables: [f.table], read: "" }, trail: trailOf(gasRun) },
     { id: "oil", label: "US oil", href: "/supply", unit: "/bbl", what: "Crude oil, WTI at Cushing, daily spot price",
       figure: oil.ok && oil.data ? <Num check={`series|${f.table}|eia:wti_cushing|${f.variable}|newest`} raw={oil.data.value}><Tick text={usd(oil.data.value)} /></Num> : null,
-      when: oil.ok && oil.data ? day(oil.data.ts_utc) : "not held", source: { name: EIA, tables: [f.table], read: "" } },
+      when: oil.ok && oil.data ? day(oil.data.ts_utc) : "not held", source: { name: EIA, tables: [f.table], read: "" }, trail: trailOf(oilRun) },
     { id: "demand", label: "US demand", href: "/grid", unit: "GW", what: "Power in use across the Lower 48, the newest hour held",
       figure: demand.ok && demand.data ? <Num check="series|eia930_all_demand|eia930:US48|demand_mw|newest" raw={demand.data.value}><Tick text={gw(demand.data.value, 0)} /></Num> : null,
-      when: demand.ok && demand.data ? `the hour from ${utc(demand.data.ts_utc)}` : "not held", source: { name: `${EIA}, Form EIA-930`, tables: ["eia930_all_demand"], read: "" } },
+      when: demand.ok && demand.data ? `the hour from ${utc(demand.data.ts_utc)}` : "not held", source: { name: `${EIA}, Form EIA-930`, tables: ["eia930_all_demand"], read: "" }, trail: trailOf(demandRun) },
     { id: "batteries", label: "Batteries", href: "/storage", unit: "GW", what: "Batteries operating in the US, nameplate power, a few standby and out-of-service units among them",
       figure: fleet.ok && op.length ? <Num check="storage|mw|operating" raw={opMw}><Tick text={gw(opMw, 1)} /></Num> : null,
-      when: vintage ? `EIA's list of ${monthOf(vintage)}` : "EIA's newest monthly list", source: { name: `${EIA}, monthly generator inventory (Form EIA-860M)`, tables: ["storage_capacity"], read: "" } },
+      when: vintage ? `EIA's list of ${monthOf(vintage)}` : "EIA's newest monthly list", source: { name: `${EIA}, monthly generator inventory (Form EIA-860M)`, tables: ["storage_capacity"], read: "" }, trail: null },
   ];
 }
 
@@ -73,6 +98,7 @@ const vars = (o: Record<string, string | number>) => o as CSSProperties;
 
 export default async function Home() {
   const five = await tiles(), when = factWhen(todayPacific());
+  const said = `${fact.who} ${fact.verb} ${fact.n}% ${fact.after}${when ? ` ${when}` : ""}`;
   return (
     <div className={`hp ${serif.variable} ${sans.variable}`} data-design="home">
       <a href="#hp-fact" className="hp-skip">Skip to the lead</a>
@@ -81,12 +107,12 @@ export default async function Home() {
       <section className="hp-first" aria-labelledby="hp-fact">
         <Wires data={mapData} weekWords={weekWords} />
         <div className="hp-lead">
-          <h1 id="hp-fact" className="hp-fact">
+          <h1 id="hp-fact" className="hp-fact" aria-label={`${said}.`}>
             <span className="hp-l"><span>{fact.who} {fact.verb}</span></span>{" "}
-            <span className="hp-l"><span><span className="hp-count" style={vars({ "--to": fact.n })}><span>{fact.n}</span></span>% {fact.after}</span></span>
-            {when && <>{" "}<span className="hp-l"><span>{when}</span></span></>}
+            <span className="hp-l"><span><span className="hp-count" style={vars({ "--to": fact.n })}><span>{fact.n}</span></span>% {fact.after}{!when && <SourceMark id="fact" what={said} />}</span></span>
+            {when && <>{" "}<span className="hp-l"><span>{when}<SourceMark id="fact" what={said} /></span></span></>}
           </h1>
-          <Source id="fact" what={`${fact.who} ${fact.verb} ${fact.n}% ${fact.after}, ${weekWords}`} info={factSource} />
+          <SourceCard id="fact" what={`${said} (${weekWords})`} info={factSource} />
         </div>
       </section>
 
@@ -96,20 +122,21 @@ export default async function Home() {
             <a href={t.href} className="hp-door" title={t.what}>
               <span className="t-label">{t.label}</span>
               <span className="t-fig">{t.figure ?? <span className="t-none">no data</span>}{t.figure !== null && <small>{t.unit}</small>}</span>
+              {t.figure !== null && t.trail && <Spark values={t.trail.values} />}
             </a>
-            <Source id={`tile-${t.id}`} what={t.what} info={t.source} when={t.when} />
+            <Source id={`tile-${t.id}`} what={t.what} info={t.source} when={t.trail ? `${t.when}; ${t.trail.span}` : t.when} />
           </li>
         ))}
       </ul>
 
       <section className="hp-cards" data-home-cards="1" aria-label="From the warehouse">
         {cards.map((c, i) => (
-          <article key={c.id} data-home-card={c.id} className={`hc hc-${SIZE[i] ?? "s"} hc-${TONE[i] ?? "paper"}`}>
-            <a href={c.href} className="hc-open">
+          <article key={c.id} data-home-card={c.id} className={`hc hc-${SIZE[i] ?? "s"} hc-${TONE[i] ?? "fog"}`}>
+            <a href={c.href} className="hc-open" aria-labelledby={`say-${c.id}`}>
               <div className="hc-frame"><div className="hc-plate" style={vars({ viewTransitionName: `hp-${c.id}` })}><Picture pic={c.pic} /></div></div>
-              <p className="hc-say" style={vars({ viewTransitionName: `hp-say-${c.id}` })}>{c.sentence}</p>
             </a>
-            <div className="hc-meta"><time dateTime={c.date}>{day(c.date)}</time><Source id={`card-${c.id}`} what={c.sentence} info={c.source} /></div>
+            <p className="hc-say" style={vars({ viewTransitionName: `hp-say-${c.id}` })}><span id={`say-${c.id}`}>{c.sentence}</span><SourceMark id={`card-${c.id}`} what={c.sentence} /></p>
+            <SourceCard id={`card-${c.id}`} what={`${day(c.date)} ${c.date.slice(0, 4)}`} info={c.source} />
           </article>
         ))}
       </section>

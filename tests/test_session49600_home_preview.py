@@ -97,10 +97,12 @@ class WhatThePageLeavesOut(unittest.TestCase):
 
     def test_every_figure_has_its_mark(self):
         page = home("page.tsx")
-        # the fact, each tile and each card: a Source beside it
-        self.assertIn('<Source id="fact"', page)
+        # the fact, each tile and each card: a mark after it and the source card the mark opens. In a headline and in a card's
+        # sentence the mark stands inside the words and its card outside them (pass 2), so the two are written apart there
+        for figure in ('id="fact"', "id={`card-${c.id}`}"):
+            self.assertIn(f"<SourceMark {figure}", page)
+            self.assertIn(f"<SourceCard {figure}", page)
         self.assertIn("<Source id={`tile-${t.id}`}", page)
-        self.assertIn("<Source id={`card-${c.id}`}", page)
         # the card opens with the browser's own popover and no script of the page's
         card = home("Source.tsx")
         self.assertIn('popover="auto"', card)
