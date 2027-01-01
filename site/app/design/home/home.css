@@ -7,7 +7,7 @@
    One accent to a ground, and one job for it: amber on ink, cardinal on paper, each only on the thing a picture is about (and that
    same figure in the sentence) or, on the first screen, on what is live.
    Motion is CSS only and each piece has a reduced-motion twin at the end of this file. Everything is in its place at first paint;
-   the fact's number counts up once (250 ms in), and after that the only thing that moves by itself is the data. Down the sheet the
+   the fact's number counts up once, from the first frame, and after that the only thing that moves by itself is the data. Down the sheet the
    large pictures draw themselves as they come up the screen, tied to the scroll and nothing else: a line first, then its last point
    and figure; in the band the other states' lines, then the one the figure belongs to, the figure climbing with it.
    The site's own header and footer step aside: the page has its own. */
@@ -89,7 +89,7 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 .hp-figure { color: var(--amber); }
 .hp-count { position: relative; display: inline-block; font-variant-numeric: tabular-nums lining-nums; }
 .hp-count > span { color: transparent; }
-.hp-count::after { counter-reset: n var(--hp-n); content: counter(n); content: counter(n) / ""; position: absolute; right: 0; top: 0; color: var(--amber); animation: hp-count 1000ms var(--ease-out) 250ms both; }
+.hp-count::after { counter-reset: n var(--hp-n); content: counter(n); content: counter(n) / ""; position: absolute; right: 0; top: 0; color: var(--amber); animation: hp-count 900ms var(--ease-out) both; }
 @keyframes hp-count { from { --hp-n: 0; } to { --hp-n: var(--to); } }
 @keyframes hp-fade { from { opacity: 0; } }
 
