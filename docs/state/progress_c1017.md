@@ -1,4 +1,4 @@
-ready for the desk: route `/design/home` (and the pages its cards open, `/design/home/[id]`), branch `wip/c1017-home`, commit `22755cdc0e` (pass 8). Passes go on until 18:30 UTC and this line is moved to each newer commit that passes the same checks: land the commit this line names when you read it, at 18:45 UTC for the last one.
+ready for the desk: route `/design/home` (and the pages its cards open, `/design/home/[id]`), branch `wip/c1017-home`, commit `22755cdc0e` (pass 8), the last pass that has its stills, its film and its readers. Land that commit, not the branch's head: pass 9 (`7128bdbacd`) is on the branch after it and passes the same checks, but a usage limit stopped this window from about 15:02 to 22:00 UTC, past the chain's end at 21:45 UTC, so pass 9 has no stills, no film and no readers and is not offered.
 
 # Chain 1017: the new home page as a preview at /design/home
 
@@ -6,9 +6,12 @@ Energy Research Warehouse (ERW). lab-desktop, window 3, 1 January 2027, sessions
 note on origin/main names one). Worktree `C:/Users/Shared/Documents/erw-c1017`, branch `wip/c1017-home` from origin/main at
 `6efb17e842`. It lands nothing; window 1 (chain 1015) lands it. Model spend USD 0. Ends 21:45 UTC.
 
-**If this window stops here:** pass 8 is committed and pushed (`22755cdc0e`), its stills, film and counts are in
-`docs/state/c1017/pass-08/`, and three fresh readers were reading it when this was written (their answers are under "Passes" once they
-are in; if pass 8 has none there, they were lost). To go on: in the worktree's `site/`,
+**If this window stops here:** it has stopped. The chain ended at 21:45 UTC on 1 January 2027 while this window was held by a usage
+limit (about 15:02 to 22:00 UTC); nothing was built after the end, and this file and one push of the branch were the only steps
+taken after it. Pass 8 is committed and pushed (`22755cdc0e`), its stills, film and counts are in `docs/state/c1017/pass-08/`, and its
+three readers' answers are under "Passes". Pass 9 (`7128bdbacd`) is committed and pushed after it with no pass folder: see "Pass 9" for
+what it changes and what it still owes (stills at 1440 and 390, a film, three readers). The dev server was stopped by the harness
+for low memory during the pause and was not started again. To go on: in the worktree's `site/`,
 `npm run dev -- -p 4317`, then `bash docs/state/c1017/tools/capture.sh 03` (a card's own page: add `--page <card id>`; a look that is
 not a pass: add `--no-film --out <a folder outside the repository>`). After a dev server start,
 `git checkout -- site/AGENTS.md site/data/policy/paused.json` (the dev server rewrites both).
@@ -182,6 +185,32 @@ and the Pacific date at the left, six tabs, Ask at the right, About and Data in 
     separated. Left as they are, with the reason: a card's link is named by its sentence and not by the figures drawn in its
     picture (the card's own page holds them); no heading under the page's one (the page has five sentences and no sections to
     name without adding words a reader sees).
+60. **The map stands upright** (pass 9): the country's map is one cone, on which north leans fifteen degrees in New England; the
+    picture is turned about the fact's region until north there is straight up, and the window is cut to the region and the
+    places its ties set out from, so nothing of either is under the head at a desk. One of pass 8's readers, a cartographer,
+    named the lean as the mark of a national map reused.
+61. **The region's tone is the share, and no part of it is a place** (pass 9, replacing decision 54): hatching over the whole
+    region, its lines as heavy as the part of demand that came in that hour (a line as wide as 18% of the lines' pitch inks 18%
+    of the ground). All three of pass 8's readers read the moving front as geography: northern Maine, hatched first, is outside
+    New England's grid.
+62. **The ties are bands as wide as their megawatts, and named** (pass 9): "New York" and "Canada" where each sets out (EIA's
+    week holds Canada as one neighbour). To keep the first screen at 40 words the week's least is no longer written on the curve
+    (the travelling line rests there and reads it) and "US oil" is "WTI"; "Batteries" is "Battery fleet", which says the figure is
+    what is built. The first screen now stands at exactly 40 words at 1440 and 25 at 390.
+63. **One outline for the region** (pass 9): the country's outline is not drawn and the states' borders are left out near the
+    region's own edge; the two files do not meet along a coast and drew it twice.
+64. **The cards follow one thread, electricity** (pass 9, replacing "newest first" alone): an approved finding about electricity
+    comes before one about oil, coal or gas as fuels, newest first within each; seven cards, not six. All three of pass 8's
+    readers, and two passes before them, said the facts had no thread. Today that is the day's chart (Brent), CO2 per MWh, the
+    generation mix, Florida's gas share, datacenter construction, Virginia's commercial sales and the regions' interchange;
+    India's coal and the gasoline spread wait. It is a choice among his approvals, so it is also under "For Samuel's ruling".
+65. **Two pairs of briefs, the band's figure at its line's end, every closing bar named** (pass 9): a wide card and a narrow one
+    before the band and the same turned round after it, the two pictures of a pair one height; 73% stands at the end of
+    Florida's line as 87.20 does at Brent's; all thirteen regions are named at the axis and the two figures are written without
+    signs (which way a bar runs is the sign, and the first screen counts "MW in" the other way).
+66. **Small ones** (pass 9): a tick at each midnight on the week's curve; the player's mark in a ring again, 36 px, under the
+    fact; the fact's number dim while it counts and amber only once it is true; "Energy Research Warehouse" beside the mark in
+    the foot; Texas's figure marked against the interval before it when the live set holds one within the hour.
 
 ## The design, in short (made with frontend-design, choreograph and animate from the first pass)
 
@@ -432,7 +461,52 @@ Words between head and foot: 218 at 1440 and 213 at 390 by the counter, which le
 comes up the screen: 230 and 225 with them (first screen 38 of 40 at 1440, 22 of 25 at 390). No sideways scroll. The type check,
 this page's 24 tests and the site-wide set pass.
 
-Readers: three fresh ones were reading when this was written.
+Three fresh readers (a newspaper graphics desk's cartographer, an infrastructure fund's partner, an identity studio's creative
+director). Made by a machine: "partly", all three. Would an energy investor stay: "maybe", all three ("for the first screen; no
+after the first scroll", two of them). Praised and kept: the first screen and its scrubber with the hour and megawatts at the
+travelling line, the Brent plate, the slope chart with its names led to their lines ("the best graphic on the page", two), the
+closing bars' sentence in the empty quarter, the phone's first screen, no cards, shadows, gradients or icons. What they shared:
+
+1. The hatched front reads as geography: northern Maine, hatched first, is outside New England's grid; two patches read as a
+   fault; nobody can judge 18% of an irregular shape (all three).
+2. The map leans (a national map reused) and its coast is drawn twice; the head cuts Maine's top and the northern tie's origin
+   at a desk; the ties are hairlines whatever they carry and are not named (two to three).
+3. A mark after every figure, about a dozen: "a rule being obeyed", "every number looks qualified" (all three).
+4. The count shows 10% before 18%: a false sentence for a moment (all three).
+5. The facts have no thread and read as an almanac: Brent, a 1987 gasoline spread, India's coal, 2022 emissions under a page
+   dated today and a map of last week; one sentence mould, "against X in 2001" (all three).
+6. The row of three: ragged heads, a dead hole over the two small pictures (all three); the gasoline picture's end figures are
+   the gap, not the lines (two).
+7. The closing picture: eleven of thirteen bars unnamed (all three); its signs run the other way from the first screen's (one).
+8. The figures' strip: marks of direction on three of five, "$" where the sentences write USD, "US oil" beside Brent, "Batteries
+   58.0 GW" unreadable as built or running, no hour (two to three).
+9. 73% a stock big number with dead ink between it and its sentence; it belongs at the end of Florida's line (two).
+10. "548" written twice at the week's least; the player's glyph small and alone; no days on a seven-day curve; grey labels of
+    10 to 11 px (two).
+11. The page just stops: a mark and two links in the foot; "ERW" never spelled out (all three).
+
+### Pass 9 (commit `7128bdbacd`): committed and checked, with no pass folder
+
+A usage limit stopped this window at about 15:02 UTC, after this pass's page was committed and its checks had passed, and held it
+until 22:00 UTC, past the chain's end. So pass 9 has **no stills in the repository, no film and no readers**, and the first line
+of this file does not offer it. What it changes is decisions 60 to 66, each answering a number above: the tone over the whole
+region (1); the map upright, one outline, cut clear of the head, the ties as named bands (2); the number dim until it lands (4);
+the cards on one thread, and so no gasoline picture (5, 6); two pairs of briefs with level heads and feet (6); every bar named
+and no signs (7); "WTI", "Battery fleet", a mark for Texas when its earlier interval is held (8); 73% at its line's end (9); the
+least written once, the player's ring, the days ticked (10); the warehouse's name in the foot (11). Not answered: the marks (3)
+and the count itself (4) are rules 2 and 3 of this page, and "$" against USD would take the first screen over 40 words.
+
+Checked at `7128bdbacd`: `npx tsc --noEmit` exit 0; this page's 24 tests exit 0 (the test's own pick of the cards now follows the
+thread); the site-wide set exit 0. Words by the capture tool, from two looks that were not kept in the repository: 253 between
+head and foot at 1440 and 249 at 390 (12 more once the band's names are drawn), 281 and 277 on the whole page with them; first
+screen 40 of 40 at 1440 and 25 of 25 at 390; no sideways scroll. Seen in the first look and mended before the commit (the second look shows the mends): the closing
+picture's two figures lay on their neighbours' names (now name and figure on one line); a figure with its unit was cut at a
+phone's edge beside the Virginia picture (more room); the foot's name wrapped on a phone (now under the mark). Not seen by anyone
+else, and not seen moving: the region's tone changing with the hour, the bands widening, the turned map on a wide screen.
+
+To finish pass 9 (a later window): start the dev server, `bash docs/state/c1017/tools/capture.sh 09`, then
+`python docs/state/c1017/tools/frames.py docs/state/c1017/pass-09`, look at all five pictures, send three fresh readers the two
+questions, and only then move this file's first line to the commit that holds the pass folder.
 
 ## For Samuel's ruling
 
@@ -446,6 +520,12 @@ Readers: three fresh ones were reading when this was written.
 - **Which findings the page shows.** The cards are the day's chart and the approved findings, newest first. Readers of passes 6
   and 7 took India's coal in 2024, a gasoline spread since 1987 and CO2 to 2022 for an almanac on a page dated today. The page
   could prefer approved findings about power, gas and prices, or the newest period; that is a choice among his approvals.
+  Pass 9 makes that choice for now (decision 64: electricity first), because five passes of readers asked for a thread; it is
+  one regular expression in `facts.ts` (`THREAD`) and one number (`CARDS_MAX`), and his to overrule.
+- **A mark after every figure.** Rule 2 asks that each figure carry a small mark that opens a source card, and the page has
+  twelve. All three of pass 8's readers read them as hedges ("every number looks qualified") and as a rule being obeyed. One
+  mark to a block (one for the five figures, one to a card) or marks that show when a figure is pointed at would answer them;
+  neither was done, because the rule says each figure.
 
 ## Seen and not mended
 
