@@ -17,7 +17,13 @@ const whom = the(lead.taker.name);
 /** The fact in its parts, a line each, so that its number can count up: "New England", "imported", 18, "of its power". */
 export const fact = { who: Cap(whom), verb: "imported", n: Math.round(share), after: `of ${whom.endsWith("s") ? "their" : "its"} power` };
 export const FACT_MAX = 12;
-export const factWords = `${fact.who} ${fact.verb} ${fact.n}% ${fact.after}`.trim().split(/\s+/).length;
+/** When, in the fact's own words: "last week" while today is in the Sunday-to-Saturday week after the fact's week, and nothing once
+ *  the file is older than that (the player's clock names the days either way). today: a day as YYYY-MM-DD. */
+export function factWhen(today: string): string {
+  const days = Math.round((Date.parse(`${today}T00:00:00Z`) - Date.parse(`${week.to}T00:00:00Z`)) / 864e5);
+  return days >= 1 && days <= 7 ? "last week" : "";
+}
+export const factWords = `${fact.who} ${fact.verb} ${fact.n}% ${fact.after} last week`.trim().split(/\s+/).length;
 if (factWords > FACT_MAX) throw new Error(`home: the lead fact has ${factWords} words, over ${FACT_MAX}`);
 /** The week the fact and the map are of: "20 to 26 December". */
 export const weekWords = span(week.from, week.to);
@@ -50,7 +56,19 @@ const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct
 /** The first sentence of a daily chart's fact, its dates as a reader writes them: "the week of 14 to 20 December". */
 function firstSentence(factText: string): string {
   const one = factText.split(/(?<=[a-z0-9)])\. (?=[A-Z])/)[0].replace(/\.$/, "");
-  return `${one.replace(/(\d{4}-\d{2}-\d{2}) to (\d{4}-\d{2}-\d{2})/g, (_, a: string, b: string) => span(a, b)).replace(ISO_DAY, (t) => day(t))}.`;
+  return `${plain(one.replace(/(\d{4}-\d{2}-\d{2}) to (\d{4}-\d{2}-\d{2})/g, (_, a: string, b: string) => span(a, b)).replace(ISO_DAY, (t) => day(t)))}.`;
+}
+
+/** A price as a reader writes it, the record's own digits: "87.2" with "USD/bbl" is "$87.20 a barrel". */
+const PER: Record<string, string> = { "USD/bbl": "a barrel", "USD/MMBtu": "per MMBtu", "USD/MWh": "per MWh", "USD/gal": "a gallon" };
+const dollars = (v: string) => `$${/\.\d$/.test(v) ? `${v}0` : v}`;
+/** The watch list words its fact as a label: "Brent spot price, weekly mean: 87.2 USD/bbl in the week of 14 to 20 December, down 6.29
+ *  from 93.49 the week before". The same figures in the same order as a sentence: "The Brent spot price averaged $87.20 a barrel in the
+ *  week of 14 to 20 December, down $6.29 from $93.49 the week before". A fact worded any other way is left as the record has it. */
+function plain(one: string): string {
+  const m = /^([A-Z][^,:]+), (?:weekly|monthly|daily) mean: ([\d,]+(?:\.\d+)?) (USD\/[A-Za-z]+) in (.+?), (down|up) ([\d,]+(?:\.\d+)?) from ([\d,]+(?:\.\d+)?) the (week|month|day) before$/.exec(one);
+  if (!m || !PER[m[3]]) return one;
+  return `The ${m[1]} averaged ${dollars(m[2])} ${PER[m[3]]} in ${m[4]}, ${m[5]} ${dollars(m[6])} from ${dollars(m[7])} the ${m[8]} before`;
 }
 
 /** The day's chart: the newest record the chart-maker left whose table is not held and not barred. */
@@ -62,7 +80,7 @@ function dayChart(): Card | null {
     if (!c || c.proof || !c.points?.series?.[0] || barred([c.table], c.fact) || heldBy(`digest_chart|${c.date}|${c.table}|${c.key ?? ""}`) !== null) continue;
     const s = c.points.series[0], points = c.points.x.flatMap((x, i) => (s.values[i] === null || s.values[i] === undefined ? [] : [{ label: `${MON[Number(x.slice(5, 7)) - 1]} ${x.slice(0, 4)}`, value: s.values[i] as number }]));
     if (points.length < 8) continue;
-    return { id: `chart-${c.date}`, kind: "chart", date: c.date, sentence: firstSentence(c.fact), pic: { type: "line", fmt: { decimals: c.points.decimals ?? 1 }, points }, href: "/research",
+    return { id: `chart-${c.date}`, kind: "chart", date: c.date, sentence: firstSentence(c.fact), pic: { type: "line", fmt: { decimals: c.points.decimals ?? 1 }, points }, href: `/design/home/chart-${c.date}`,
       source: { name: c.source || "The warehouse's daily scan of its own tables", tables: [c.table], read: day((c.rendered_at ?? c.date).slice(0, 10)) } };
   }
   return null;
@@ -77,7 +95,7 @@ export const cards: Card[] = (() => {
   for (const f of approvedFindings()) {
     if (out.length >= CARDS_MAX) break;
     if (f.approved !== true || !DRAWN.has(f.chart.type) || barred(f.table, `${f.title} ${f.sentence}`) || f.sentence.trim().split(/\s+/).length > SENTENCE_MAX) continue;
-    out.push({ id: f.id, kind: "finding", date: f.date, sentence: f.sentence, pic: f.chart, href: "/research", source: { name: f.publisher, tables: f.table, read: day(f.read), note: f.source.replace(/^Source:\s*/, "") } });
+    out.push({ id: f.id, kind: "finding", date: f.date, sentence: f.sentence, pic: f.chart, href: `/design/home/${f.id}`, source: { name: f.publisher, tables: f.table, read: day(f.read), note: f.source.replace(/^Source:\s*/, "") } });
   }
   return out;
 })();

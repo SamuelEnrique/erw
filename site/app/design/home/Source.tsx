@@ -9,7 +9,7 @@ export function Source({ id, what, info, when }: { id: string; what: string; inf
   return (
     <>
       <button type="button" className="hp-mark" popoverTarget={`src-${id}`} aria-label={`Source: ${what}`} style={{ ["anchorName" as string]: name } as CSSProperties}>
-        <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="4.500" /></svg>
+        <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1.500v9M1.500 6h9" /></svg>
       </button>
       <div popover="auto" id={`src-${id}`} className="hp-source" style={{ ["positionAnchor" as string]: name } as CSSProperties}>
         <p className="s-what">{what}</p>

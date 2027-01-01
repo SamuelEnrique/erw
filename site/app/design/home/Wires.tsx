@@ -13,10 +13,10 @@ export type WireData = { outline: string; states: string; regions: WireRegion[];
 const W = 975, TOP = -14, H = 632, HOUR_MS = 140;
 const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const NY = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", timeZoneName: "longOffset" });
-/** EIA's hour, told on New York's clock, summer or winter: "Tue 22 Dec, 6 pm". */
-function clock(iso: string) {
+/** EIA's hour, told on New York's clock, summer or winter, in three pieces (a phone shows the first and the last): "Tue", "22 Dec,", "6 pm". */
+function clock(iso: string): [string, string, string] {
   const t = new Date(iso), off = Number(/GMT([+-]\d\d)/.exec(NY.formatToParts(t).find((p) => p.type === "timeZoneName")!.value)?.[1] ?? -5), d = new Date(t.getTime() + off * 3600e3), h = d.getUTCHours();
-  return `${DAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MON[d.getUTCMonth()]}, ${h % 12 === 0 ? 12 : h % 12} ${h < 12 ? "am" : "pm"}`;
+  return [DAYS[d.getUTCDay()], `${d.getUTCDate()} ${MON[d.getUTCMonth()]},`, `${h % 12 === 0 ? 12 : h % 12} ${h < 12 ? "am" : "pm"}`];
 }
 
 /** A pair's arc: a quadratic curve bowed to one side, and further out where it would pass close by a third region (as ../front/Lead.tsx bows it). */
@@ -49,8 +49,9 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
       if (a) { a.style.strokeWidth = lineW(v).toFixed(2); a.style.opacity = none ? "0" : ""; }
       if (d) { d.style.strokeWidth = dotW(v).toFixed(2); d.style.opacity = none ? "0" : ""; d.style.animationDirection = v >= 0 ? "normal" : "reverse"; }
     });
-    const words = k < 0 ? weekWords : clock(hours[k]);
-    if (clockEl.current) clockEl.current.textContent = words;
+    const parts: [string, string, string] = k < 0 ? [weekWords, "", ""] : clock(hours[k]), words = parts.filter(Boolean).join(" ");
+    const kids = clockEl.current?.children;
+    if (kids) parts.forEach((p, i) => { kids[i].textContent = p; });
     if (headEl.current) { headEl.current.style.transform = `translateX(${k < 0 ? 0 : (k / (n - 1)) * 100}%)`; headEl.current.style.opacity = k < 0 ? "0" : "1"; }
     if (rangeEl.current) { rangeEl.current.value = String(Math.max(0, k)); rangeEl.current.setAttribute("aria-valuetext", words); }
   }, [links, mean, hours, n, weekWords]);
@@ -86,7 +87,7 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
           <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">{playing ? <path d="M5 3h3.500v14H5zM11.500 3H15v14h-3.500z" /> : <path d="M5 2.500 17 10 5 17.500z" />}</svg>
           <span>{playing ? "Pause" : "Play"}</span>
         </button>
-        <p className="hm-clock"><span ref={clockEl} suppressHydrationWarning>{weekWords}</span> <abbr title="Eastern time, the clock EIA's hours are told on">ET</abbr></p>
+        <p className="hm-clock"><span ref={clockEl} suppressHydrationWarning><span>{weekWords}</span> <span className="hm-date" /> <span /></span> <abbr title="Eastern time, the clock EIA's hours are told on">ET</abbr></p>
         <div className="hm-track">
           <svg viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><path d={line} /></svg>
           <i ref={headEl} className="hm-head" aria-hidden="true" />

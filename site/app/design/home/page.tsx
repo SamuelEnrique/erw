@@ -8,15 +8,14 @@ import type { CSSProperties, ReactNode } from "react";
 import type { Metadata } from "next";
 import { IBM_Plex_Sans, Source_Serif_4 } from "next/font/google";
 import { Num } from "@/components/Num";
-import { Wordmark } from "@/components/Wordmark";
 import markets from "@/data/markets.json";
 import { latestPrices, newest, storageUnits } from "@/lib/data";
-import { todayPacific } from "@/lib/dailyrules";
 import { utc } from "@/lib/format";
 import { required } from "@/lib/supabase";
-import { Edition } from "../front/Edition";
-import { cards, day, fact, factSource, mapData, weekWords } from "./facts";
-import type { SourceInfo } from "./pic";
+import { todayPacific } from "@/lib/dailyrules";
+import { cards, day, fact, factSource, factWhen, mapData, weekWords } from "./facts";
+import { Foot, Head } from "./Head";
+import { SIZE, TONE, type SourceInfo } from "./pic";
 import { Picture } from "./Picture";
 import { Source } from "./Source";
 import { Refresh, Tick } from "./Tick";
@@ -29,9 +28,6 @@ const sans = IBM_Plex_Sans({ variable: "--f-sans", subsets: ["latin"], weight: [
 // the newest prices refresh every 15 minutes (latest_prices); the rest of the page reads hourly or daily data
 export const revalidate = 900;
 export const metadata: Metadata = { title: { absolute: "Energy Research Warehouse" }, robots: { index: false, follow: false } };
-
-/** The six tabs of the roadmap's menu (section 6b), each at its section's first page. About and Data are in the foot. */
-const TABS: [string, string][] = [["Prices", "/board"], ["Grid", "/grid"], ["Build", "/map"], ["Tools", "/cost-of-power/battery"], ["News", "/research"], ["Learn", "/tour"]];
 
 const MINUS = String.fromCharCode(0x2212);
 const usd = (v: number) => `${v < 0 ? MINUS : ""}$${Math.abs(v).toFixed(2)}`;
@@ -73,28 +69,22 @@ async function tiles(): Promise<Tile[]> {
   ];
 }
 
-/** A card's size and its plate, by its place: the day's chart is the large one, on ink; the findings take two middles and five smalls. */
-const SIZE = ["l", "m", "s", "s", "m", "s", "s", "s"], TONE = ["ink", "fog", "paper", "cardinal", "fog", "paper", "fog", "paper"];
 const vars = (o: Record<string, string | number>) => o as CSSProperties;
 
 export default async function Home() {
-  const today = todayPacific(), five = await tiles();
+  const five = await tiles(), when = factWhen(todayPacific());
   return (
     <div className={`hp ${serif.variable} ${sans.variable}`} data-design="home">
       <a href="#hp-fact" className="hp-skip">Skip to the lead</a>
-      <header className="hp-head" data-home-head="1">
-        <Edition day={today} />
-        <nav aria-label="Sections"><ul>{TABS.map(([name, href]) => <li key={name}><a href={href}>{name}</a></li>)}</ul></nav>
-        <a href="/ask" className="hp-ask"><span>Ask</span></a>
-      </header>
+      <Head />
 
       <section className="hp-first" aria-labelledby="hp-fact">
         <Wires data={mapData} weekWords={weekWords} />
         <div className="hp-lead">
           <h1 id="hp-fact" className="hp-fact">
-            <span className="hp-l"><span>{fact.who}</span></span>{" "}
-            <span className="hp-l"><span>{fact.verb} <span className="hp-count" style={vars({ "--to": fact.n })}><span>{fact.n}</span></span>%</span></span>{" "}
-            <span className="hp-l"><span>{fact.after}</span></span>
+            <span className="hp-l"><span>{fact.who} {fact.verb}</span></span>{" "}
+            <span className="hp-l"><span><span className="hp-count" style={vars({ "--to": fact.n })}><span>{fact.n}</span></span>% {fact.after}</span></span>
+            {when && <>{" "}<span className="hp-l"><span>{when}</span></span></>}
           </h1>
           <Source id="fact" what={`${fact.who} ${fact.verb} ${fact.n}% ${fact.after}, ${weekWords}`} info={factSource} />
         </div>
@@ -112,22 +102,19 @@ export default async function Home() {
         ))}
       </ul>
 
-      <section className="hp-cards" aria-label="From the warehouse">
+      <section className="hp-cards" data-home-cards="1" aria-label="From the warehouse">
         {cards.map((c, i) => (
-          <article key={c.id} className={`hc hc-${SIZE[i] ?? "s"} hc-${TONE[i] ?? "paper"}`}>
+          <article key={c.id} data-home-card={c.id} className={`hc hc-${SIZE[i] ?? "s"} hc-${TONE[i] ?? "paper"}`}>
             <a href={c.href} className="hc-open">
               <div className="hc-frame"><div className="hc-plate" style={vars({ viewTransitionName: `hp-${c.id}` })}><Picture pic={c.pic} /></div></div>
-              <p className="hc-say">{c.sentence}</p>
+              <p className="hc-say" style={vars({ viewTransitionName: `hp-say-${c.id}` })}>{c.sentence}</p>
             </a>
-            <p className="hc-meta"><time dateTime={c.date}>{day(c.date)}</time><Source id={`card-${c.id}`} what={c.sentence} info={c.source} /></p>
+            <div className="hc-meta"><time dateTime={c.date}>{day(c.date)}</time><Source id={`card-${c.id}`} what={c.sentence} info={c.source} /></div>
           </article>
         ))}
       </section>
 
-      <footer className="hp-foot" data-home-foot="1">
-        <Wordmark height={18} />
-        <nav aria-label="About the warehouse"><a href="/about">About</a><a href="/data">Data</a></nav>
-      </footer>
+      <Foot />
       <Refresh />
     </div>
   );

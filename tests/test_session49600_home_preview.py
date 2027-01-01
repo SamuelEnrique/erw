@@ -38,7 +38,7 @@ def home(name):
         return f.read()
 
 
-FILES = sorted(os.listdir(HOME)) if os.path.isdir(HOME) else []
+FILES = sorted(f for f in os.listdir(HOME) if os.path.isfile(os.path.join(HOME, f))) + [os.path.join("[id]", "page.tsx")] if os.path.isdir(HOME) else []
 
 
 class APreviewThatReplacesNothing(unittest.TestCase):
@@ -62,7 +62,12 @@ class APreviewThatReplacesNothing(unittest.TestCase):
 
 class TheHead(unittest.TestCase):
     def setUp(self):
-        self.page = home("page.tsx")
+        self.page = home("Head.tsx")
+
+    def test_both_pages_wear_it(self):
+        for page in (home("page.tsx"), home(os.path.join("[id]", "page.tsx"))):
+            self.assertIn("<Head ", page)
+            self.assertIn("<Foot />", page)
 
     def test_six_tabs_in_the_roadmaps_order(self):
         tabs = re.search(r"const TABS[^=]*=\s*(\[\[.*?\]\]);", self.page, re.S).group(1)
@@ -70,9 +75,8 @@ class TheHead(unittest.TestCase):
 
     def test_the_mark_and_the_pacific_date_at_the_left_and_ask_at_the_right(self):
         head = self.page[self.page.index('className="hp-head"'):self.page.index("</header>")]
-        self.assertLess(head.index("<Edition day={today}"), head.index("<nav"))
+        self.assertLess(head.index("<Edition day={todayPacific()}"), head.index("<nav"))
         self.assertLess(head.index("</nav>"), head.index('href="/ask"'))
-        self.assertIn("todayPacific()", self.page)
         # the mark is drawn in the dark ink on this page
         self.assertRegex(home("home.css"), r"\.hp-head \[data-mark\] rect[^{]*\{\s*fill: var\(--ink\)")
 
@@ -115,12 +119,23 @@ class TheFiguresAreTheWarehousesOwn(unittest.TestCase):
         self.page, self.facts = home("page.tsx"), home("facts.ts")
 
     def test_five_tiles_each_a_checked_number_and_a_door(self):
-        tiles = self.page[self.page.index("async function tiles()"):self.page.index("/** A card's size")]
+        tiles = self.page[self.page.index("async function tiles()"):self.page.index("const vars")]
         self.assertEqual(len(re.findall(r"\{ id: \"[a-z]+\", label: ", tiles)), 5)
         self.assertEqual(len(re.findall(r"<Num check=", tiles)), 5)
         self.assertEqual(len(re.findall(r'href: "/[a-z?=/-]+"', tiles)), 5)
         # a failed read is never filled in
         self.assertIn("no data", self.page)
+
+    def test_a_card_opens_into_a_page_of_its_own_and_only_the_front_pages_cards_have_one(self):
+        card = home(os.path.join("[id]", "page.tsx"))
+        self.assertIn("export const dynamicParams = false;", card)
+        self.assertIn("return cards.map((c) => ({ id: c.id }));", card)
+        self.assertIn("robots: { index: false, follow: false }", card)
+        # the same two names on the card and on its page: the plate and the sentence travel between them
+        for name in ("viewTransitionName: `hp-${c.id}`", "viewTransitionName: `hp-say-${c.id}`"):
+            self.assertIn(name, card)
+            self.assertIn(name, self.page)
+        self.assertNotIn("lib/supabase", card)
 
     def test_the_only_power_price_is_texass(self):
         text = "\n".join(home(f) for f in FILES)
@@ -130,7 +145,7 @@ class TheFiguresAreTheWarehousesOwn(unittest.TestCase):
 
     def test_no_number_of_the_lead_is_typed(self):
         self.assertIn('from "../front/facts"', self.facts)
-        self.assertNotRegex(self.facts, r"n:\s*\d")
+        self.assertNotRegex(self.facts, r"\bn:\s*\d")
         self.assertIn("if (factWords > FACT_MAX) throw", self.facts)
         self.assertIn("FACT_MAX = %d" % FACT_WORDS, self.facts)
 
@@ -237,13 +252,15 @@ class TheDrawnPageAsMeasured(unittest.TestCase):
             return json.load(f)
 
     def test_the_word_budget(self):
-        m = self.newest()
+        # "between": the words under the page's root less its head and foot, as the roadmap counts them (section 6c)
+        m = self.newest()["widths"]
         wide, phone = m["1440"], m["390"]
         for width in (wide, phone):
-            self.assertLessEqual(width["words"]["page"] - width["words"]["head"] - width["words"]["foot"], WORDS_PAGE)
-            self.assertLessEqual(width["scrollWidth"], width["clientWidth"])
-        self.assertLessEqual(wide["words"]["first"] - wide["words"]["firstHead"], WORDS_FIRST_1440)
-        self.assertLessEqual(phone["words"]["first"] - phone["words"]["firstHead"], WORDS_FIRST_390)
+            self.assertTrue(width["head_found"] and width["foot_found"])
+            self.assertLessEqual(width["words"]["page"]["between"], WORDS_PAGE)
+            self.assertFalse(width["sideways_scroll"])
+        self.assertLessEqual(wide["words"]["first_screen"]["between"], WORDS_FIRST_1440)
+        self.assertLessEqual(phone["words"]["first_screen"]["between"], WORDS_FIRST_390)
 
 
 if __name__ == "__main__":
