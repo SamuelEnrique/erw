@@ -180,7 +180,11 @@ def swing_words(rows, hr, last):
     if low is None or last not in by or top == min(by) or not by[low] < by[last] < by[top]:
         least = min(by, key=by.get)
         return f"In ERCOT the share ran from {fmt(by[least], 0)} percent in {least} to {fmt(by[top], 0)} percent in {top}"
-    return f"In ERCOT the share rose to {fmt(by[top], 0)} percent in {top}, fell to {fmt(by[low], 0)} in {low} and stood at {fmt(by[last], 0)} in {last}"
+    # chain 1010 (PRI-07): it read "the share rose to ..., fell to ... and stood at ...". The share of what was not
+    # said, and under the card's title a reader took it for the hours in which gas set the price. It counts the
+    # opposite, the hours below a gas plant's fuel cost, and now says so. The title is left
+    return (f"ERCOT's price sat below a gas plant's fuel cost in {fmt(by[top], 0)} percent of hours in {top}, "
+            f"{fmt(by[low], 0)} in {low} and {fmt(by[last], 0)} in {last}")
 
 
 def card(rows, params, meta):

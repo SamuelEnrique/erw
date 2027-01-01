@@ -21,7 +21,8 @@ import { SellerForm } from "./SellerForm";
 import { SellerProfile } from "./SellerProfile";
 import { CoverHeadline, SellerDecisions, SellerScenarios, SellerSensitivity } from "./SellerScenarios";
 import { BATTERY_GRIDS, CAPTURE, HUBS, HYBRID, STANDARD, ZONES, modelOf, type CapRow } from "./model";
-import { Missing } from "./nums";
+import { Missing, longMonth } from "./nums";
+import { aboutTen, fleetCheck } from "@/lib/seller/fleetcheck";  // chain 1010, item GEN-01
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { GENERATOR_DECISIONS } from "@/lib/decisions";
 import { internalRequest } from "@/lib/internalview";  // chain 800, session 14100: the internal view alone (GeneratorElection.tsx)
@@ -199,6 +200,8 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
   // session 264: the model's spans carry ms|<inputs>|<span>|<stat> at the main hub (the inputs name the grid, iso=)
   const spanNum = (span: "twelve" | "three" | "every", stat: string, v: number, text: string) =>
     atHub ? <>{text}</> : <Num check={`ms|${key}|${span}|${stat}`} raw={stat === "energy" || stat === "rate" ? Math.round(v) : v}>{text}</Num>;
+  // chain 1010, item GEN-01: the fleet's energy per MW against EIA's plant reports (ERCOT solar; lib/seller/fleetcheck.ts); M.ms1 is per MW
+  const fleetGap = fuel ? fleetCheck(iso, x.asset, M.ms1, 1, s.twelve ? { from: s.twelve.from, to: s.twelve.to } : null) : null;
   // session 264: a typed value outside its bounds is held at the bound, and the panel says so in one line
   const clamped = M.clampedWords;
   // session 264: the downloads, where the grid's prices may be redistributed (lib/license.ts; no verdict changed here)
@@ -227,7 +230,9 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
               {M.nodeOffered ? (
                 <ParamChoice name="nb" value={M.nbAsked ?? ""} dflt="" label="At a node" path="/cost-of-power/seller"
                   options={[["", "No node: the hub (default)"], ["p10", "A node at the 10th percentile of basis"], ["p50", "A node at the median basis"], ["p90", "A node at the 90th percentile of basis"]]}
-                  note={<>Default: no node, the hub&apos;s price. A plant is paid at its own node: the percentile is of ERCOT&apos;s {x.asset === "wind" ? "wind" : peaker ? "gas" : "solar"} nodes&apos; day-ahead basis to the hub average, month by month (node_basis_summary). It moves scenarios A and B only.</>} />
+                  note={<>Default: no node, the hub&apos;s price. A plant is paid at its own node: the percentile is of ERCOT&apos;s {x.asset === "wind" ? "wind" : peaker ? "gas" : "solar"} nodes&apos; day-ahead basis to the hub average, month by month (node_basis_summary). It moves scenarios A and B only.{" "}
+                    {/* chain 1010, item GEN-06: the basis is a mean over the day, and a solar plant sells at midday */}
+                    <span data-node-day="1">This is the node&apos;s average over the whole day.{x.asset === "solar" ? " A solar plant sells at midday, when nodes in the West sit lower." : ""}</span></>} />
               ) : iso === "ercot" || M.nbAsked ? <p className="mt-3 text-xs leading-snug text-muted" data-param-choice="nb-none">At a node: {M.nodeWhy}</p> : null}
               {fuel ? (
                 <ParamChoice name="ps" value={M.shape} dflt="generated" label="PPA shape" path="/cost-of-power/seller"
@@ -308,6 +313,19 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
                       <Num check={capKey("flat")} raw={mine.flat}>{two(mine.flat)}</Num> for every hour.
                     </p>
                   ) : null}
+                  {/* chain 1010, item GEN-01: the fleet's energy per MW beside EIA's plant reports for the same twelve months
+                      (lib/seller/fleetcheck.ts; both figures worked out from files, none typed). Drawn while the page's figure
+                      stands 5 percent or more above EIA's; the page's own figure carries the table's check key when the months
+                      are the table's */}
+                  {fleetGap ? (
+                    <p className="mt-2 max-w-3xl text-sm" data-fleet-gap={`${iso}|${x.asset}`} data-fleet-months={`${fleetGap.from}|${fleetGap.to}`} data-fleet-eia={fleetGap.eia.toFixed(1)} data-fleet-page={fleetGap.page.toFixed(1)}>
+                      Energy per MW is {fleetGap.howMuch} too high here. The fleet&apos;s output counts plants that EIA does not yet list as operating, and the megawatts do not.{" "}
+                      {fleetGap.same && s.twelve
+                        ? <>EIA&apos;s plant reports give about {whole(aboutTen(fleetGap.eia))} MWh per MW for these months, not {spanNum("twelve", "energy", s.twelve.energy, whole(s.twelve.energy))}.</>
+                        : <>EIA&apos;s plant reports give about {whole(aboutTen(fleetGap.eia))} MWh per MW for {longMonth(fleetGap.from)} to {longMonth(fleetGap.to)}, the newest twelve months they hold, not the {whole(fleetGap.page)} this page counts for those months.</>}
+                      {" "}<Link href={`${ALGORITHM}#fleet-check`}>How this was measured</Link>.
+                    </p>
+                  ) : null}
                   {/* chain 795 (29 November 2026, the generator audit's finding 6): the merchant plant sells every hour, and in California
                       that is a fifth of its revenue; the audit's figures, their window named. No figure of the page reads them */}
                   {iso === "caiso" && x.asset === "solar" ? (
@@ -322,7 +340,7 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
               ) : null}
               {/* session 212: one sentence of what the model cannot see; the rest is in the methods note */}
               <p className="mt-2 max-w-3xl text-xs text-muted" data-income-note="1">
-                Per kW of nameplate, priced at {at}. {fuel ? `The plant is ${g.name}'s whole ${fuel} fleet by the hour, scaled to ${sizeLabel}, not one site, and is paid the hub's price, not its own node's; nothing is curtailed, and no capacity or ancillary payment is counted.` : peaker ? `The peaker runs in every hour the hub's price is above its fuel and variable cost, and is paid the hub's price, not its own node's; no start cost, no minimum run, no capacity or ancillary payment is counted.` : `The battery sells energy alone at the hub's price, not its own node's, with no ancillary service and no capacity payment; energy and ancillary services together are on What a battery earns.`}
+                Per kW of nameplate, priced at {at}. {fuel ? `The plant is ${g.name}'s whole ${fuel} fleet by the hour, scaled to ${sizeLabel}, not one site, and is paid the hub's price, not its own node's; the output is what the fleet sold after curtailment, and the model stops nothing more, so it also sells at prices below zero, and no capacity or ancillary payment is counted.` : peaker ? `The peaker runs in every hour the hub's price is above its fuel and variable cost, and is paid the hub's price, not its own node's; no start cost, no minimum run, no capacity or ancillary payment is counted.` : `The battery sells energy alone at the hub's price, not its own node's, with no ancillary service and no capacity payment; energy and ancillary services together are on What a battery earns.`}
                 {" "}<Link href={`${ALGORITHM}#cannot-see`}>What else the model cannot see</Link>.
                 {fuel ? <> <span data-free-energy="1">Hours when power here was free or cost less than nothing: <Link href={freeEnergyHref(iso, hub.id)}>where free energy is, for {hubAt(hub.id)}</Link>.</span></> : null}
               </p>

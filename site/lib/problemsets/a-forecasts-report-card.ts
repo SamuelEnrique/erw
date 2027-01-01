@@ -23,8 +23,13 @@ type ScoresFile = {
   methods: { id: string; what: string }[]; cuts: Record<string, string>; rows_columns: string[]; rows: Cell[][];
 };
 
-/** The place the set asks about: the one /forecast opens on. And the second place of the last question. */
-export const PLACE = "region-tex", PLACE_NAME = "Texas", SECOND = "region-cal", SECOND_NAME = "California";
+/** The place the set asks about: the one /forecast opens on. And the second place of the last question: since chain
+ *  1010 (FOR-18) the Carolinas, the next region in the file's own order after the first. The first is left out because
+ *  its operator's forecast and EIA's demand for it do not measure the same demand (the batteries' charging), so the
+ *  last question would have set two figures side by side that are not scored against the same thing. */
+export const PLACE = "region-tex", PLACE_NAME = "Texas", SECOND = "region-car", SECOND_NAME = "the Carolinas";
+/** The second place's name where it opens a sentence. */
+const SECOND_START = SECOND_NAME.charAt(0).toUpperCase() + SECOND_NAME.slice(1);
 
 export const META: Meta = {
   slug: "a-forecasts-report-card", title: "A forecast's report card: the ERW forecast against the operator's and two simple rules",
@@ -35,7 +40,7 @@ export const META: Meta = {
 
 export const GUIDE_ENTRY: SetGuide = {
   can: "read a forecast's score table, tell an error in megawatts from an error in percent, compare two forecasts on the same hours, and say where and when a forecast is furthest off",
-  grids: ["Texas (EIA's region of the lower 48)", "California", "any region or balancing authority the file scores"],
+  grids: ["Texas (EIA's region of the lower 48)", SECOND_NAME, "any region or balancing authority the file scores"],
   tables: [],
   skills: ["mean absolute error", "mean absolute percent error", "percentage points", "a ratio", "a share of a total", "a benchmark rule"],
   order: ["f1", "f2", "f6", "f3", "f4", "f5"],
@@ -45,7 +50,7 @@ export const GUIDE_ENTRY: SetGuide = {
 /** The choices that move this set's figures, in the form of the sets' decisions (app/learn/problems/Decisions.tsx). */
 export const DECISIONS = [
   { key: "report-card-place", sets: [META.slug], text: `The set asks about ${PLACE_NAME}, and compares it with ${SECOND_NAME} in its last question.`,
-    def: `${PLACE_NAME} (${PLACE}) and ${SECOND_NAME} (${SECOND}), fixed in the set's module.`, source: `${PLACE_NAME} is the place /forecast opens on; ${SECOND_NAME} is the first region in the file's own order. Neither was chosen by its score.`, session: "session 10404 (chain 720)" },
+    def: `${PLACE_NAME} (${PLACE}) and ${SECOND_NAME} (${SECOND}), fixed in the set's module.`, source: `${PLACE_NAME} is the place /forecast opens on; the second place is ${SECOND_NAME}, the next region in the file's own order after California. California is left out because EIA's demand for California counts the power the grid's batteries take to charge and CAISO's forecast does not, so the two are not scored against the same demand. Neither place was chosen by its score.`, session: "session 10404 (chain 720); the second place since chain 1010 (29 December 2026)" },
   { key: "report-card-hours", sets: [META.slug], text: "The hour of the day with the largest error and the one with the smallest are found from the file's 24 rows, the first on a tie.",
     def: "The largest and the smallest mean absolute percent error of the ERW forecast among the 24 rows of the cut \"hour\".", source: "site/data/predict/scores.json, the cut \"hour\" (over the last two years, in the place's own clock).", session: "session 10404 (chain 720)" },
   { key: "report-card-same-hours", sets: [META.slug], text: "Every method of a row is scored on the same hours, so two methods of one row can be set side by side.",
@@ -135,9 +140,9 @@ export async function build(): Promise<Built> {
   const q5: Question = {
     id: "f5", tables: [],
     q: `Take the worked example again for ${SECOND_NAME}: over every hour scored, the ERW forecast's mean absolute percent error less the operator's. Set it beside ${PLACE_NAME}'s. In which of the two regions was the ERW forecast further from the operator's, and on which side?`,
-    answer: [`${SECOND_NAME}: `, se, " - ", so, " = ", ds, `. ${PLACE_NAME}: `, xd, `. The two forecasts were further apart in ${Math.abs(xd.v) > Math.abs(ds.v) ? PLACE_NAME : SECOND_NAME}. Above zero the ERW forecast was further off than the operator's; below zero, closer.`],
+    answer: [`${SECOND_START}: `, se, " - ", so, " = ", ds, `. ${PLACE_NAME}: `, xd, `. The two forecasts were further apart in ${Math.abs(xd.v) > Math.abs(ds.v) ? PLACE_NAME : SECOND_NAME}. Above zero the ERW forecast was further off than the operator's; below zero, closer.`],
     line: [se, " - ", so, " = ", ds, "; ", xe, " - ", xo, " = ", xd],
-    steps: [[`rows: ${where("erw", "all", "", SECOND)}, and ${where("operator", "all", "", SECOND)}.`], [`${SECOND_NAME}: the ERW forecast `, se, ", the operator's ", so, ": ", ds, "."],
+    steps: [[`rows: ${where("erw", "all", "", SECOND)}, and ${where("operator", "all", "", SECOND)}.`], [`${SECOND_START}: the ERW forecast `, se, ", the operator's ", so, ": ", ds, "."],
       [`${PLACE_NAME}, from the worked example: `, xd, "."]],
     why: "One method does not score alike everywhere: a region's weather, its size and how its operator forecasts all move the comparison, so a score is read place by place.",
   };

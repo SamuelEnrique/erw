@@ -2,7 +2,7 @@
  "id": "gas_sets_price",
  "title": "GAS SETS THE PRICE LESS OFTEN?",
  "kind": "visual",
- "subtitle": "In ERCOT the share rose to 52 percent in 2021, fell to 33 in 2024 and stood at 41 in 2025",
+ "subtitle": "ERCOT's price sat below a gas plant's fuel cost in 52 percent of hours in 2021, 33 in 2024 and 41 in 2025",
  "params": {
   "heat_rate": 7.0,
   "first_year": 2019

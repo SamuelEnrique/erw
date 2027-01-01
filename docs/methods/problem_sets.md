@@ -129,7 +129,7 @@ no input, so nothing is editable in place.
 | `layer-by-id` | Under the ground and in the wind: the layer | found by its id; the legend's range as the map draws it, from the lowest low to the highest high over the layer's parts (the contiguous states, and Alaska and Hawaii where the list gives them; session 9601), and the totals as the list of layers gives them | `site/data/resources/manifest.json` |
 | `industry-pick` | Where energy goes: the month, the industries, the year | the newest month with a total and the same month a year before; the first two ranked industries; the newest year both states hold | `site/data/industry.json` |
 | `authority-pick` | Your own balancing authority: the authority, the plant, the rows and the partner | the Tennessee Valley Authority; the first of its ten plants; the retirement and the addition with the most MW; the partner with the largest gross exchange; ERCOT and CAISO for carbon | `site/data/regions/authority/*.json`; session 8905 |
-| `report-card-place` | The ERW forecast's report card: the places | Texas (`region-tex`), and California (`region-cal`) in the last question | Texas is the place `/forecast` opens on; California the first region in the file's order; neither chosen by its score (session 10404; listed on Samuel's ruling of 30 November 2026) |
+| `report-card-place` | The ERW forecast's report card: the places | Texas (`region-tex`), and the Carolinas (`region-car`) in the last question | Texas is the place `/forecast` opens on; the Carolinas the next region in the file's order after California, which is left out because EIA's demand for California counts the power the grid's batteries take to charge and CAISO's forecast does not; neither chosen by its score (session 10404; listed on Samuel's ruling of 30 November 2026; the second place since chain 1010, 29 December 2026) |
 | `report-card-hours` | The report card: the hours of the day | the largest and the smallest error of the ERW forecast among the 24 rows of the cut "hour", the first on a tie | `site/data/predict/scores.json`, the cut "hour" |
 | `report-card-same-hours` | The report card: two methods side by side | an hour enters a comparison only when every method in it has a forecast and what happened is held | `docs/state/page_files_predict.md`, section 3 |
 
@@ -262,7 +262,8 @@ from the two years before it (`docs/methods/predict.md`).
   smaller error in every question that sets the two side by side, and the set says so in figures. Its test refuses a
   word that ranks or advises.
 - **The choices** (drawn on the set's page, each with its default and source): the place is Texas, the place
-  `/forecast` opens on, and the second is California, the first region in the file's order, neither chosen by its score;
+  `/forecast` opens on, and the second is the Carolinas, the next region in the file's order after California (left out since chain 1010:
+  EIA's demand for California counts the batteries' charging and CAISO's forecast does not), neither chosen by its score;
   the hours of the day are the largest and the smallest of the file's 24 rows, the first on a tie; two methods of a row
   are scored on the same hours, as the file is built.
 - **Tests:** `site/scripts/test-problem-set-forecast.mjs` (every figure recomputed from the file by its key, and found

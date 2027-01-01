@@ -1,0 +1,16 @@
+{
+ "_about": "Chain 1010 (AIE-15): counts of the held-out set asked through the site's Ask loop, written by warehouse/chat/eval/heldout_summary.py from the grades file. Not typed.",
+ "day": "2026-11-14",
+ "in_set": 35,
+ "asked": 25,
+ "answered": 24,
+ "right": 23,
+ "wrong": 1,
+ "no_answer": 1,
+ "not_asked": 10,
+ "source": [
+  "warehouse/chat/eval/eval_s6192_site_heldout_grades.json",
+  "warehouse/chat/eval/eval_s6192_site_heldout_run.json",
+  "warehouse/chat/eval/questions_heldout.yaml"
+ ]
+}

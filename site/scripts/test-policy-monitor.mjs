@@ -143,13 +143,20 @@ ok(M.nextOf(n16, T).date === "2026-11-20" && !M.nextOf(n16, T).passed, "row 16: 
 ok(M.nextOf(p16, T).date === "2026-05-27" && M.nextOf(p16, T).passed, "row 16: all past: the last step, marked passed");
 ok(M.nextOf(R({}), T) === null, "row 16: no step, no next step");
 ok(M.sortRows([p16, R({ id: "z" }), n16], "next", "asc", T).map((r) => r.id).join() === "n,m,z" && M.sortRows([p16, R({ id: "z" }), n16], "next", "desc", T).map((r) => r.id).join() === "n,m,z", "row 16: a step ahead sorts before a passed one, either way; none last");
-const drawn16 = file.rows.map((r) => M.nextOf(r, T)).filter(Boolean);
+// chain 1010, AST-04: a step whose date is not printed (DATES_NOT_READ) is neither ahead nor passed, and has no key
+const drawn16 = file.rows.map((r) => M.nextOf(r, T)).filter((x) => x && !x.undated);
 ok(drawn16.every((x) => x.date >= T || x.passed), "row 16: on the file no step before today is drawn as ahead");
 if (of6Nov) ok(drawn16.filter((x) => !x.passed).length === file.rows.filter((r) => (r.steps ?? []).some((s) => s.date >= T)).length, "row 16 (file of 6 November): a step ahead exactly where the record holds one");
 
 // row 17: the next step cell's key is one the tracer knows
 const known = new Set(M.keysOf(file).map((k) => k.key));
-const keyed17 = file.rows.filter((r) => M.nextOf(r, T));
+const keyed17 = file.rows.filter((r) => { const x = M.nextOf(r, T); return x && !x.undated; });
+// chain 1010, AST-04: a withdrawn record has no next step and no line in the month ahead; a record of DATES_NOT_READ prints no date
+const w17 = R({ id: "w", status: "withdrawn", steps: [{ kind: "effective", date: "2026-11-20", words: "w", event_id: "federalregister:5" }] });
+ok(M.nextOf(w17, T) === null && M.calendarOf([w17, n16], "2026-11-01").ahead.map((a) => a.row.id).join() === "n", "chain 1010, AST-04: a withdrawn record has no next step and no line in the month ahead");
+ok(file.rows.filter((r) => r.status === "withdrawn").every((r) => M.nextOf(r, T) === null), "chain 1010, AST-04: no withdrawn record of the file has a next step");
+const u17 = file.rows.filter((r) => r.id in M.DATES_NOT_READ);
+ok(u17.every((r) => { const x = M.nextOf(r, T); return x.undated && x.date === "" && !x.passed; }) && M.calendarOf(file.rows, T).ahead.every((a) => !(a.row.id in M.DATES_NOT_READ)), `chain 1010, AST-04: the ${u17.length} records whose dates are not read print no date`);
 ok(keyed17.length > 0 && keyed17.every((r) => { const x = M.nextOf(r, T); return x.event_id && known.has(M.stepKey(r, x)); }), `row 17: each of the ${keyed17.length} next steps drawn has a key of keysOf and its document`);
 
 // row 19: the figure sort compares within a unit

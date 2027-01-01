@@ -21,6 +21,8 @@ What is new here, and nothing else: the hour by month grid over every year held 
 
 A cell's share below zero is the hours below zero over the hours held, for that month and hour of the day. With "every year held", the counts of every year are summed before the share is taken. Nothing is estimated or filled.
 
+**The trend by year draws one line for each stretch of years counted on one market (chain 1010, item PRI-03).** A place's year is counted on real-time prices or on day-ahead prices by the rule above, so a place can change market from one year to the next. The chart joined such years in one line: the SPP South hub's line ran from 4.42 percent in 2023, a day-ahead year, to 13.18 percent in 2024, a real-time year. A line now ends where the market changes and a new one starts, each labelled "day-ahead" or "real time", and a sentence under the chart names the years of each. The ranking has a Market column: the market of each place's ranked year. In the file built on 25 December 2026 two places change market between years held: the SPP South hub (day-ahead 2019 to 2023, real time from 2024) and CAISO's ZP26 hub (2023, a year not whole and so not drawn, then real time from 2024). No figure changes.
+
 ## Run
 
 `python warehouse/derived/where_when.py` (about 35 seconds); `--out-dir DIR` writes elsewhere for a trial.

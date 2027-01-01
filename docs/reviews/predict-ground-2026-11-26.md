@@ -81,7 +81,7 @@ Places with no hub of their own (CAR, FLA, NW, SE, SW, TEN and their authorities
 
 **The hours fixed from this:**
 
-- **Demand:** the ERW forecast for a place's day T is made at **20:00 UTC on day T-1**, from demand through 23:00 local on day T-2 (the last whole day the warehouse holds after its EIA-930 refresh of about 18:30 UTC). This is a forecast made between 28 and 52 hours ahead of its hours, from data older than the operator's: the operator files by the morning of T-1 with its own demand of that morning. The comparison is made on these terms and says so.
+- **Demand:** the ERW forecast for a place's day T is made at **20:00 UTC on day T-1**, from demand through 23:00 local on day T-2 (the last whole day the warehouse holds after its EIA-930 refresh of about 18:30 UTC). This is a forecast whose hours are 25 to 48 hours after the last hour it reads (corrected by chain 1010, 29 December 2026: this line said 28 and 52, which no clock gives), from data older than the operator's: the operator files by the morning of T-1 with its own demand of that morning. The comparison is made on these terms and says so.
 - **Price:** made at **14:00 UTC on day T-1**, before the earliest day-ahead results of any grid forecast, from the day-ahead prices through day T-1 (published on T-2), demand through 23:00 local on day T-3, and Henry Hub as of ten days before.
 - Every method, the simple ones included, is held to the same information: "the same hour yesterday" means the same hour of the latest whole day held when the forecast is made (day T-2 for demand, day T-1 for the price, whose day-ahead prices of T-1 are known on T-2).
 

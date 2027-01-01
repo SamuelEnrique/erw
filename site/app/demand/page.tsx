@@ -9,6 +9,8 @@ import { FIT_YEARS, WeatherView } from "@/components/demand/Weather";
 import { SiteLink } from "@/components/SiteLink";
 import { ChartFrame, HeadlineNumber, HeadlineRow, InputPanel, SourceLine, ToolHeader, ToolPage, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import fileJson from "@/data/demand_growth.json";
+import chargingJson from "@/data/demand_growth_charging.json";
+import { CHARGING_AREA, lessCharging, lessChargingWhy, lessChargingWords, type ChargingFile } from "@/lib/demandgrowth";
 import { caisoJoinDay } from "@/lib/caisoJoin";
 import {
   RANKS, TABLE, byHour, byMonth, cells, choices, extremes, hourName, href, localHour, monthName, ranking, signed, slugOf, whole, wholeYears, yearToDate,
@@ -61,6 +63,10 @@ const CA_2019 = faults.rows.find((f) => f.id === CA_BASE_FAULT);
 export const metadata: Metadata = untilLive("/demand", { title: "Demand growth", robots: { index: false, follow: false } });
 
 const file = fileJson as unknown as DemandFile;
+// chain 1010 (ECO-01): California's growth without the power its batteries draw to charge, worked out from the two
+// files (lib/demandgrowth.ts lessCharging); the headline stays EIA's demand as published
+const charging = chargingJson as unknown as ChargingFile;
+const LESS = lessCharging(file, file.areas[CHARGING_AREA], charging, file.last_year);
 const N = ({ k, children }: { k: string; children: string }) => <span data-n={k}>{children}</span>;
 const NOT = <span className="text-muted">not held</span>;
 /** The first view: growth as metered (what /demand showed before session 152). */
@@ -107,7 +113,12 @@ function MeteredView({ q }: { q: Record<string, string | undefined> }) {
         <div className="min-w-0">
           <p className="mb-6 max-w-3xl font-serif text-xl leading-snug" data-summary="1">
             From {first.year} to {last.year}, {area.name}&apos;s average demand went from <N k="sum|avg0">{whole(first.row.avg_demand_mw)}</N> MW to <N k="sum|avg1">{whole(last.row.avg_demand_mw)}</N> MW, a change of <N k="sum|avg_growth">{signed(last.row.avg_demand_growth_since_2019_pct)}</N> percent
-            {last.row.peak_demand_mw !== undefined ? <>, and its highest hour from <N k="sum|peak0">{whole(first.row.peak_demand_mw)}</N> MW to <N k="sum|peak1">{whole(last.row.peak_demand_mw)}</N> MW (<N k="sum|peak_growth">{signed(last.row.peak_demand_growth_since_2019_pct)}</N> percent)</> : null}.{" "}
+            {ba === CHARGING_AREA && LESS && LESS.year === last.year
+              // chain 1010 (ECO-01): the figure without the charging stands beside the change it qualifies, so California's
+              // highest hour gets a sentence of its own
+              ? <>. <span data-less-charging="sum" className="cursor-help border-b border-dotted border-muted" title={lessChargingWhy(file, LESS, charging)}>{lessChargingWords(LESS)}</span>
+                {last.row.peak_demand_mw !== undefined ? <> Its highest hour went from <N k="sum|peak0">{whole(first.row.peak_demand_mw)}</N> MW to <N k="sum|peak1">{whole(last.row.peak_demand_mw)}</N> MW (<N k="sum|peak_growth">{signed(last.row.peak_demand_growth_since_2019_pct)}</N> percent).</> : null}</>
+              : <>{last.row.peak_demand_mw !== undefined ? <>, and its highest hour from <N k="sum|peak0">{whole(first.row.peak_demand_mw)}</N> MW to <N k="sum|peak1">{whole(last.row.peak_demand_mw)}</N> MW (<N k="sum|peak_growth">{signed(last.row.peak_demand_growth_since_2019_pct)}</N> percent)</> : null}.</>}{" "}
             {ytd ? <>January to {through} of {ytd.year} ran <N k="sum|ytd_growth">{signed(ytd.row.ytd_avg_demand_growth_since_2019_pct)}</N> percent against the same months of {file.base}.</> : null}{" "}
             {ex ? <>Of the cells of month and hour, the one that grew most is {monthName(ex.most.month)} at {hourName(ex.most.hour)} (<N k="sum|cell_most">{signed(ex.most.pct)}</N> percent), one month of {file.last_year} against the same month of {file.base}: a cold or hot month can make it, and the cell that grows most moves from year to year.</> : null} Weather is not removed.
           </p>
@@ -156,7 +167,10 @@ function MeteredView({ q }: { q: Record<string, string | undefined> }) {
             <ToolTable minWidth={620} caption={`The grids ranked by growth in ${rank.name.toLowerCase()} since ${file.base}`}
               head={["", "Grid", ...RANKS.map((r) => <Link key={r.slug} href={`${href(slug, r.slug)}#ranking`} className="underline" data-rank={r.slug}>{r.name}{r.slug === rank.slug ? " ↓" : ""}</Link>)]}
               rows={ranked.map((r, i) => ({ key: r.ba, highlight: r.ba === ba, muted: r.ba === "US48", cells: [r.ba === "US48" ? "" : String(ranked.filter((x) => x.ba !== "US48").findIndex((x) => x.ba === r.ba) + 1), <Link key="l" href={href(slugOf(r.ba), rank.slug)} className="text-ink" data-ranked={`${i}|${r.ba}`}>{r.name}</Link>,
-                g(r.avg, `rank|${r.ba}|avg`), g(r.peak, `rank|${r.ba}|peak`), g(r.ytd, `rank|${r.ba}|ytd`)] }))} />
+                r.ba === CHARGING_AREA && LESS && String(file.last_year) === LESS.year && r.avg !== undefined
+                  ? <span key="avg">{g(r.avg, `rank|${r.ba}|avg`)}<span className="block text-xs text-muted" data-less-charging="rank" title={lessChargingWhy(file, LESS, charging)}>{lessChargingWords(LESS)}</span></span>
+                  : g(r.avg, `rank|${r.ba}|avg`),
+                g(r.peak, `rank|${r.ba}|peak`), g(r.ytd, `rank|${r.ba}|ytd`)] }))} />
           </ToolSection>
 
           {ba === "CISO" ? (

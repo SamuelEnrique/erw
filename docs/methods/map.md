@@ -84,7 +84,7 @@ The plane is the Albers projection the state outlines are drawn with (us-atlas: 
 
 | Figure | Rule |
 |---|---|
-| The sentence: generating units and their MW | the count of the operating and planned units chosen; the sum of their megawatts, rounded once to the megawatt |
+| The sentence: operating units and planned units, each with its MW | the count of the operating units chosen and the sum of their megawatts, then the count of the planned units chosen and the sum of theirs, each sum rounded once to the megawatt. The two are printed apart and not added (chain 1010: one count of "generating units" and one MW until then); where only one of the two kinds is chosen the sentence holds that kind's count and MW |
 | The sentence: queue positions and MW requested | the count of the queue positions chosen; the sum of their megawatts |
 | The sentence: datacenters, MW stated, at how many | the count; the sum over the facilities that state megawatts; how many state them |
 | A tile, by status | for each status with a row chosen: the sum of megawatts, and the count under it. Units are grouped under "by EIA's status", queue positions and datacenters each under their own heading |

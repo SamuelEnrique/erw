@@ -161,6 +161,32 @@ export const plainMethods = (words: string) => words.replace(/\b[a-z]+(?:_[a-z0-
 /** A method's name at the head of a table's column, where its full name is on hover. The model's keeps its two words. */
 export const METHOD_SHORT: Record<string, string> = { erw: LABEL, operator: "Operator", yesterday: "Yesterday", week_ago: "Week ago", regression: "Regression", flexible: "Flexible", regression_recent: "Regression, recent" };
 export const methodShort = (id: string, series?: string) => (twoDaysBefore(id, series) ? TWO_DAYS_SHORT : METHOD_SHORT[id] ?? methodWords(id, series));
+/** Chain 1010 (FOR-12): a day-ahead price whose chosen method is the plain rule, the day before's price, is not an ERW
+ *  forecast set beside a rival: the line drawn is the day before's price, and the page says so and names the line so.
+ *  True where the entry's own method is `yesterday` and none of the methods the rule reads has a lower mean absolute
+ *  error over the two years (the entry's method_mae_last_2_years); a place file's price series and a hub of the hubs
+ *  file are judged alike, each by its own method. */
+export function dayBeforeDrawn(x: { method?: string | null; method_mae_last_2_years?: Record<string, number | null> | null } | null | undefined): boolean {
+  if (!x || x.method !== "yesterday") return false;
+  const two = x.method_mae_last_2_years ?? {}, y = two.yesterday;
+  return typeof y === "number" && Object.entries(two).every(([m, v]) => m === "yesterday" || typeof v !== "number" || v >= y);
+}
+export const DAY_BEFORE_WORDS = "At this hub no ERW method has beaten the day before's price over two years, so the line drawn is the day before's price.";
+export const DAY_BEFORE_LINE = "The day before's price";
+/** The hover of that sentence: each method's two year error, from the entry. */
+export function dayBeforeWhy(x: { method_mae_last_2_years?: Record<string, number | null> | null }, unit: string, file: string): string {
+  const two = Object.entries(x.method_mae_last_2_years ?? {}).filter((e): e is [string, number] => typeof e[1] === "number");
+  return `Mean absolute error over the two years the rule reads, ${unit}: ${two.map(([m, v]) => `${m === "yesterday" ? "the day before's price" : methodWords(m, "price").toLowerCase()} ${v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`).join(", ")}. The rule draws the method with the lowest. site/data/${file}, method_mae_last_2_years.`;
+}
+/** The method of one scored day, from the entry's runs of days (first day, last day, method); null where no run holds
+ *  the day or the file carries none. */
+export function methodOn(x: Chosen | null | undefined, day: string | null | undefined): string | null {
+  const cols = x?.method_runs_columns ?? [], at = (n: string) => cols.indexOf(n);
+  if (!day || at("method") < 0) return null;
+  const run = (x?.method_runs ?? []).find((r) => String(r[at("first_day")] ?? "") <= day && day <= String(r[at("last_day")] ?? ""));
+  return run ? String(run[at("method")]) : null;
+}
+
 /** The four methods the page sets side by side everywhere (the chain's list), then any other the score file names and
  *  scores for the series (a method with no row at all for a series has no column there: the flexible model of price
  *  is not a column of demand's tables). */
@@ -326,6 +352,22 @@ export function issuedDays(s: PlaceSeries): { issued: number; days: number; back
   const rows = historyOf(s).filter((h) => h.day !== null && h.day >= first && h.day <= last && h.erw !== null && h.kind !== null);
   if (!rows.length) return null;
   return { issued: new Set(rows.filter((h) => h.kind === "live").map((h) => h.day)).size, days: Math.round((b - a) / 86_400_000) + 1, backtest: rows.some((h) => h.kind === "backtest") };
+}
+/** Chain 1010 (FOR-16): how the sentence above the charts names the span its two figures are scored on. The file calls
+ *  it the last 30 days, but where a place's demand stops or has gaps it holds far fewer hours than 30 days have (the
+ *  Carolinas: 120 hours over five days on the files of 25 December 2026). Under SHORT_SPAN_HOURS scored hours the
+ *  sentence gives the file's own count and its first and last day instead. `backtest`: a row of the span was made by
+ *  the backtest (FOR-04), which the lead says either way. */
+export const SHORT_SPAN_HOURS = 600;
+const SPAN_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const spanDay = (day: string): string => (/^\d{4}-\d{2}-\d{2}$/.test(day) ? `${Number(day.slice(8, 10))} ${SPAN_MONTHS[Number(day.slice(5, 7)) - 1]} ${day.slice(0, 4)}` : day);
+export function spanLead(part: SummaryPart | null | undefined, backtest: boolean): string {
+  const hours = part?.hours;
+  if (typeof hours === "number" && hours < SHORT_SPAN_HOURS && part?.first_day && part?.last_day) {
+    const span = `over the ${hours.toLocaleString("en-US")} hours scored from ${spanDay(part.first_day)} to ${spanDay(part.last_day)}`;
+    return backtest ? `In a backtest, ${span},` : `O${span.slice(1)}`;
+  }
+  return backtest ? "In a backtest of the last 30 days" : "Over the last 30 days";
 }
 /** The sentence that says it: "ERW issued a forecast on 10 of those 30 days." */
 export const issuedWords = (x: { issued: number; days: number }): string =>

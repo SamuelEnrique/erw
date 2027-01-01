@@ -1,0 +1,81 @@
+{
+ "file": "demand_growth_charging",
+ "what": "The power California's batteries draw to charge, MW, as the mean over the hours held of each whole Pacific calendar year: CAISO's supply by fuel, the batteries' hours below zero with the sign turned, zero in every other hour held.",
+ "built": "2026-12-29T09:54:58Z",
+ "by": "warehouse/derived/demand_growth_charging.py",
+ "entity": "caiso:ISO",
+ "variable": "batteries_mw",
+ "tz": "America/Los_Angeles",
+ "near_year": 0.95,
+ "tables": [
+  {
+   "table": "caiso_fuel_supply_history",
+   "hours": 60216,
+   "first": "2018-06-01T07:00:00Z",
+   "last": "2025-06-01T06:00:00Z",
+   "said": [
+    "Retrieved: 20261006T091710Z (UTC) by warehouse/connectors/caiso_fuel_supply_history.py",
+    "Source: caiso:todays_outlook_fuelsource_history California ISO, Today's Outlook, supply by fuel source history files (https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv)"
+   ]
+  },
+  {
+   "table": "caiso_fuel_supply",
+   "hours": 13655,
+   "first": "2025-06-01T07:00:00Z",
+   "last": "2026-12-27T07:00:00Z",
+   "said": [
+    "Retrieved: 20261228T152044Z (UTC) by warehouse/connectors/caiso_fuel_supply.py",
+    "Source: caiso:todays_outlook_fuelsource California ISO, Today's Outlook, supply by fuel source history files (https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv)"
+   ]
+  }
+ ],
+ "years": {
+  "2019": {
+   "charging_mw": 8.6,
+   "hours": 8520,
+   "hours_in_year": 8760
+  },
+  "2020": {
+   "charging_mw": 9.2,
+   "hours": 8664,
+   "hours_in_year": 8784
+  },
+  "2021": {
+   "charging_mw": 103.5,
+   "hours": 8520,
+   "hours_in_year": 8760
+  },
+  "2022": {
+   "charging_mw": 196.4,
+   "hours": 8520,
+   "hours_in_year": 8760
+  },
+  "2023": {
+   "charging_mw": 507.8,
+   "hours": 8712,
+   "hours_in_year": 8760
+  },
+  "2024": {
+   "charging_mw": 1075.7,
+   "hours": 8616,
+   "hours_in_year": 8784
+  },
+  "2025": {
+   "charging_mw": 1621.3,
+   "hours": 8712,
+   "hours_in_year": 8760
+  },
+  "2026": {
+   "charging_mw": 2167.4,
+   "hours": 8543,
+   "hours_in_year": 8760
+  }
+ },
+ "not_whole": {
+  "2018": {
+   "charging_mw": 8.0,
+   "hours": 5064,
+   "hours_in_year": 8760
+  }
+ }
+}

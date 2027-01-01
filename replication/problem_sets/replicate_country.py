@@ -286,8 +286,10 @@ def card(sh):
     S, F = "a-forecasts-report-card", "predict/scores.json"
     d = load(F)
     cols = d["rows_columns"]
-    rows = [dict(zip(cols, r)) for r in d["rows"] if r[cols.index("place")] in ("region-tex", "region-cal") and r[cols.index("series")] == "demand"]
-    TX, CA = "region-tex", "region-cal"
+    # chain 1010 (FOR-18): the second place is the Carolinas, the next region in the file's order after the first, whose
+    # operator's forecast and EIA's demand do not measure the same demand
+    rows = [dict(zip(cols, r)) for r in d["rows"] if r[cols.index("place")] in ("region-tex", "region-car") and r[cols.index("series")] == "demand"]
+    TX, CAR = "region-tex", "region-car"
 
     def row(place, method, cut, key=""):
         hits = [r for r in rows if r["place"] == place and r["method"] == method and r["cut"] == cut and str("" if r["key"] is None else r["key"]) == key]
@@ -311,7 +313,7 @@ def card(sh):
     at("f3", "largest", TX, "erw", "hour", key=str(hi)); at("f3", "smallest", TX, "erw", "hour", key=str(lo)); sh.calc(S, "f3", "ratio", "ratio", "largest", "smallest")
     at("f4", "erw", TX, "erw", "top10"); at("f4", "operator", TX, "operator", "top10"); sh.calc(S, "f4", "diff", "diff", "erw", "operator")
     at("f4", "erw_all", TX, "erw", "all")
-    at("f5", "erw_ca", CA, "erw", "all"); at("f5", "operator_ca", CA, "operator", "all"); sh.calc(S, "f5", "diff_ca", "diff", "erw_ca", "operator_ca")
+    at("f5", "erw_car", CAR, "erw", "all"); at("f5", "operator_car", CAR, "operator", "all"); sh.calc(S, "f5", "diff_car", "diff", "erw_car", "operator_car")
     at("f5", "erw_tx", TX, "erw", "all"); at("f5", "operator_tx", TX, "operator", "all"); sh.calc(S, "f5", "diff_tx", "diff", "erw_tx", "operator_tx")
     at("f6", "all", TX, "erw", "all", "hours"); at("f6", "two_years", TX, "erw", "last_2_years", "hours"); sh.calc(S, "f6", "pct", "pct", "two_years", "all")
 
