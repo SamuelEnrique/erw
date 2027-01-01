@@ -1,4 +1,4 @@
-ready for the desk: route `/design/home` (and the pages its cards open, `/design/home/[id]`), branch `wip/c1017-home`, commit `44f7badf3b` (pass 4). Passes go on until 18:30 UTC and this line is moved to each newer commit that passes the same checks: land the commit this line names when you read it, at 18:45 UTC for the last one.
+ready for the desk: route `/design/home` (and the pages its cards open, `/design/home/[id]`), branch `wip/c1017-home`, commit `d9ae4e7a26` (pass 5). Passes go on until 18:30 UTC and this line is moved to each newer commit that passes the same checks: land the commit this line names when you read it, at 18:45 UTC for the last one.
 
 # Chain 1017: the new home page as a preview at /design/home
 
@@ -6,14 +6,14 @@ Energy Research Warehouse (ERW). lab-desktop, window 3, 1 January 2027, sessions
 note on origin/main names one). Worktree `C:/Users/Shared/Documents/erw-c1017`, branch `wip/c1017-home` from origin/main at
 `6efb17e842`. It lands nothing; window 1 (chain 1015) lands it. Model spend USD 0. Ends 21:45 UTC.
 
-**If this window stops here:** pass 4 is committed and pushed (`44f7badf3b`), its stills, film and counts are in
-`docs/state/c1017/pass-04/`, and three fresh readers were reading it when this was written (their answers are under "Passes" once they
-are in; if pass 4 has none there, they were lost). To go on: in the worktree's `site/`,
+**If this window stops here:** pass 5 is committed and pushed (`d9ae4e7a26`), its stills, film and counts are in
+`docs/state/c1017/pass-05/`, and three fresh readers were reading it when this was written (their answers are under "Passes" once they
+are in; if pass 5 has none there, they were lost). To go on: in the worktree's `site/`,
 `npm run dev -- -p 4317`, then `bash docs/state/c1017/tools/capture.sh 03` (a card's own page: add `--page <card id>`; a look that is
 not a pass: add `--no-film --out <a folder outside the repository>`). After a dev server start,
 `git checkout -- site/AGENTS.md site/data/policy/paused.json` (the dev server rewrites both).
 
-**What the desk should know.** Checked at `44f7badf3b`: `npx tsc --noEmit` exit 0; `tests/test_session49600_home_preview.py` (24
+**What the desk should know.** Checked at `d9ae4e7a26`: `npx tsc --noEmit` exit 0; `tests/test_session49600_home_preview.py` (24
 tests) exit 0; the site-wide tests a new page must pass (408, 469, 177, 5153, 5161, 5171, 30064, 49200, 49201, 147) exit 0. Not run
 here, because two other windows share this machine's memory: the whole suite and a production build (the page has only been drawn by
 the dev server). Files outside the page's own folder that the branch changes: `site/lib/release.ts` (one line, `/design/home` as
@@ -99,6 +99,24 @@ and the Pacific date at the left, six tabs, Ask at the right, About and Data in 
     figure's left, as the day's chart ends on its value. Batteries closes the line with no run (decision 19).
 30. **The week is a curve along the foot of the map** (pass 4), about a seventh of the first screen's height, with the hour written
     at the line that travels along it. The player's separate strip is gone.
+31. **The fact is there at first paint** (pass 5, replacing decision 16). Six readers over three passes judged the first frame and
+    found no headline in it. Its lines no longer rise; the number still counts up once, now from the first frame.
+32. **The region is lit from where its ties land** (pass 5, replacing the light around it): each tie throws amber into the region from
+    its landing place, by as much as it is carrying, under a thin amber coast. Two of pass 4's readers called the glow around the
+    coast the stock "highlighted region"; light that enters where the power enters means something.
+33. **The five figures have no small lines** (pass 5, replacing decision 29). Readers of passes 2, 3 and 4 each called them
+    unreadable, and Batteries can have none (decision 19). The figures are larger, on five equal measures, with no rules between.
+34. **The sheet has four weights** (pass 5, replacing decision 23's rows): the day's chart across the whole page and off its left
+    edge; three briefs on one line, each under its own rule; the band of ink; and the two-sided picture wide, to close on. Rule 1's
+    three sizes are the page-wide pictures, the band and the briefs.
+35. **A sentence stands in its picture's empty quarter where the figures leave one** (pass 5). `roomOf` in `page.tsx` reads it from
+    the picture's own values: a line that keeps to the lower half over its left part, or a two-sided picture whose upper left is
+    clear. Where it is not clear the sentence goes under or beside the picture, as before. No word moves within a sentence.
+36. **Ranked bars are thin rules with the figure at the tip** (pass 5), not slabs with figures in a far column.
+37. **The band's figure climbs with its line** (pass 5): as the band comes up the screen the other states' lines draw, then
+    Florida's, and the figure counts from that line's first value (23) to its last (73). Tied to the scroll, once. The real figure
+    holds its place for a screen reader and where less motion is asked for.
+38. **Nothing is filled under a line measured from zero** (pass 5): three readers took the tint for a default.
 
 ## The design, in short (made with frontend-design, choreograph and animate from the first pass)
 
@@ -217,8 +235,44 @@ different forms (7). Mended on the way: the week's label read "20 to 26 December
 
 Words between head and foot: 217 at 1440 (first screen 38 of 40), 203 at 390 (first screen 24 of 25). No sideways scroll.
 
-Readers: three fresh ones (a visual-journalism desk's art director, an infrastructure fund's head of research, a typographer who
-judges web awards) were reading when this was written.
+Three fresh readers (a visual-journalism desk's art director, an infrastructure fund's head of research, a typographer who
+judges web awards). Made by a machine: "partly", all three, and for the first time all three put the first screen on the other
+side ("the hero does not; everything below the first screen does"; "about 70% composed"). Would an energy investor stay: "maybe",
+all three ("yes for the first screen, doubtful after the first scroll"). What they shared, in the order they weighed it:
+
+1. Under the fold one chart grammar six times, in zebra bands of two columns; the first paper row "a different, cheaper site";
+   the page ending on its weakest row.
+2. The five figures still the stock row: lines too small to read, none on Batteries, marks loose (all three).
+3. The first frame of the film: no headline, and the whole curve lit before it reset (all three).
+4. The light around the region's coast a stock glow spilling into the sea (two); the Great Lakes as smudges under the headline
+   (two); the power "from nowhere" (two).
+5. The player's button in the hairline's path, the hour's label on it.
+6. On the phone: Maine dissolving under the headline, a white strip under the first screen, the figures' strip cut mid-word.
+7. Fat bars with their figures far away; the grey fill under CO2.
+
+What they said worked and is kept: the headline and its amber 18%; the region's brightness tied to the hour's figure; points of
+light on the two ties "at a rate set by data; nobody generates that"; the week's curve with its hairline, played and unplayed; the
+73% against its ten lines; the asterisk; no cards, shadows, icons or gridlines.
+
+Said once, outside what this page can change, and kept here for Samuel: a page dated 1 January that opens its second screen on
+Brent for the week of 14 to 20 December reads as stale (the day's chart is whichever the daily scan chose); the five figures show
+no time until their mark is opened; a grid reader expects a third tie, from New Brunswick (EIA's Form 930 gives New England two
+neighbours, New York and Canada as one; the page draws what the warehouse holds).
+
+### Pass 5 (commit `d9ae4e7a26`), `docs/state/c1017/pass-05/`
+
+What changed, each answering a number above: the sheet in four weights, with the sentences of the first and last pictures standing
+in their empty quarters, the bars as thin rules, nothing filled under CO2 (1, 7); the five figures larger on five equal measures,
+no small lines, each mark tight at its figure's shoulder (2); the fact there at first paint, the number counting from the first
+frame, the curve unlit until the hour reaches it (3); the region lit from its ties' landing places under a thin amber coast, no
+light outside it, the ground behind the headline put out to clean ink (4); the player's button under the headline, clear of the
+curve (5); on the phone the map begins under the headline, the first screen fills the screen, and the hour's figure stays beside
+the region (6). In the band the figure climbs from 23 to 73 as its line draws.
+
+Words between head and foot: 217 at 1440 (first screen 38 of 40), 204 at 390 (first screen 25 of 25). No sideways scroll.
+
+Readers: three fresh ones (a newspaper's graphics editor, a managing director at a private equity firm, a studio's design lead)
+were reading when this was written.
 
 ## For Samuel's ruling
 
