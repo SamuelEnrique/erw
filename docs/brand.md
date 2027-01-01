@@ -93,7 +93,8 @@ The owner's instruction of 14 October 2026: a chart of more than five series tak
 - Steps: 4, 8, 12, 16, 24, 32, 48 px. Inside a panel 16; between a title and its content 12; between sections 48; between a control and its note 8.
 - Corners are square. The one radius is the mark's.
 - No shadow, no gradient, no texture. A panel is fog with a rule-colored edge.
-- No motion. A change the reader makes is shown at once.
+- No motion, except the kit's five pieces (`site/components/kit/`, chain 1016, on Samuel's review of 30 December 2026 that the pages have none): a number that counts up once, a chart that draws itself once, a card that lifts under the pointer, a card that opens into its page, an entrance on scroll. CSS alone, once each, and with reduced motion the finished picture at once. A change the reader makes is still shown at once.
+- A source stands behind a citation mark (`site/components/kit/Cited.tsx`), not in a block on the page. A held grid's "license needed" stays on the page.
 - A target a finger presses is at least 24 px in both directions with its label (the battery page's radios were 13 px); 44 px tall on a phone.
 
 ## 4. Rules, and what a rule means

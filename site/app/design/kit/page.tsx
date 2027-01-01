@@ -42,12 +42,12 @@ export default function Kit() {
       <Piece title="Citation card">
         <p className="text-lg">Brent was {dollars(brent.last.v)} a barrel<Cited c={oil} /></p>
         <table className="mt-4 text-sm">
-          <caption className="mb-1 text-left">Day-ahead power, $ a MWh<Cited c={power} /></caption>
+          <caption className="mb-1 text-left">Day-ahead power, a MWh<Cited c={power} /></caption>
           <tbody>
             {hubs.map((r) => (
               <tr key={r.id} className="border-b border-rule">
                 <th scope="row" className="py-1 pr-8 text-left font-normal">{r.name.replace("Power, ", "")}</th>
-                <td className="py-1 text-right tabular-nums">{r.last.v.toFixed(2)}</td>
+                <td className="py-1 text-right tabular-nums">{dollars(r.last.v)}</td>
               </tr>
             ))}
           </tbody>

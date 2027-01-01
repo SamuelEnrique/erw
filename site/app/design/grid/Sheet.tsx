@@ -22,7 +22,7 @@ export function Sheet({ at, title, line, children, notes, tables }: { at: string
   return (
     <div className={`front sheet ${serif.variable} ${sans.variable} ${mono.variable}`} data-design={at.slice(1)}>
       <a href="#lead" className="f-skip">Skip to the first story</a>
-      <div className="f-wrap f-edition">
+      <div className="f-wrap f-edition" data-words="head">
         <Edition day={t} home="/design/front" />
         <p><span>{count.listed.toLocaleString("en-US")} tables<em>, {Math.round(count.rows / 1e6).toLocaleString("en-US")} million rows</em></span></p>
         <p>Every number has a source</p>
@@ -40,7 +40,7 @@ export function Sheet({ at, title, line, children, notes, tables }: { at: string
             <details className="f-tables"><summary>Tables and fine print</summary>{tables}</details>
           </section>
         </div></div>
-        <div className="f-card"><div className="f-wrap"><p><Mark color="#FFFFFF" size={26} /><span>The Energy Research Warehouse is the live, citable record of the US energy system.<small>Built at Stanford by Samuel Enrique Camacho, with Ben Domingue and Khalid Osman.</small></span></p><nav aria-label="Foot"><a href="/data">Data and methods</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a></nav></div></div>
+        <div className="f-card" data-words="foot"><div className="f-wrap"><p><Mark color="#FFFFFF" size={26} /><span>The Energy Research Warehouse is the live, citable record of the US energy system.<small>Built at Stanford by Samuel Enrique Camacho, with Ben Domingue and Khalid Osman.</small></span></p><nav aria-label="Foot"><a href="/data">Data and methods</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a></nav></div></div>
       </footer>
     </div>
   );
