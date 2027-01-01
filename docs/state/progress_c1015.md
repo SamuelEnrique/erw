@@ -2,7 +2,7 @@
 
 lab-desktop, window 1, the only window that lands. Sessions 49400 to 49499 (no report, prompt, branch or commit names one: checked 1 January 2027, 12:30 UTC). Branch `wip/c1015-nightly`, worktree `erw-c1015`. Model spend USD 0. Ends at 21:45 UTC on 1 January 2027. No landing between 14:00 and 16:15 UTC; no warehouse write during the 17:00 UTC run.
 
-**If this window stops here (written 1 January 2027, 12:55 UTC):** nothing has landed yet. Part 1's causes are found (below) and the mend is being written on `wip/c1015-nightly`. **Main is red since 00:00 UTC on 1 January whatever the branch:** seven tests read the clock's year and fail on a clean copy of `origin/main` (`6efb17e842`), so no landing gate passes and GitHub's own daily push guard will refuse today's commit until they are mended. The next step is to finish the mend of the ten tests named below, run the whole suite in a clean copy, gate it with `scripts/land_check.py` from the main checkout and push it to a `task/` branch after 16:15 UTC with rule 8's snapshot pair. The data machine's nightly task has not been started by this chain; the schedule starts it at 17:00 UTC.
+**If this window stops here (written 1 January 2027, 12:45 UTC):** nothing has landed yet. **The data machine's nightly task was started by hand at 12:41 UTC** (`Start-ScheduledTask "ERW data machine daily"`; log `runs/data_machine_daily.out`, from the line "the data machine's daily run, 2027-01-01 (UTC), 12:41"). It holds the data lock; leave it. The two runs of 31 December took 7 h 19 min and 7 h to their commit and about 27 minutes more for the guard's suite, so its commit is due near 20:00 UTC and the guard's verdict near 20:30 UTC. The run pulls main before its guard tests the commit, so a mend on main before about 19:45 UTC counts. To see how it ended, read the log's last lines: "page files 2027-01-01 pushed to main" in the `dm_commit` row means it landed; "push to main refused" names the failing tests, and the commit is then on `origin/wip/red-dm-2027-01-01`. **Because the run holds the lock past 15:04 UTC, GitHub's daily run of 14:00 UTC waits its 60 minutes and gives up: there is no "Daily prices 2027-01-01" from GitHub today** (a choice, written under "Choices made without a person"). The task's setting is IgnoreNew, so the schedule's 17:00 UTC start does nothing while this run is going. **Main is red since 00:00 UTC on 1 January whatever the branch:** seven tests read the clock's year and fail on a clean copy of `origin/main` (`6efb17e842`). Nine of the ten tests named below are mended on `wip/c1015-nightly` (`3e42945f0f`); gate 1 on that commit started at 12:39 UTC (`runs/c1015/gate1.log`; when it ends "done sha=... gate=0 cv_diff=0 hand=0", land it with `bash runs/c1015/snap.sh before`, then `bash runs/c1015/land_go.sh 1 task/c1015-land-92 before`, never between 14:00 and 16:15 UTC counted at the merge, then `bash runs/c1015/land_after.sh task/c1015-land-92 before after 60`). The tenth (`test_session144_page`, CAISO's months without a share) is with session 49401, an agent; its report will be `runs/c1015/shares/report.md` on lab-desktop.
 
 ## Part 1. The nightly run
 
@@ -16,7 +16,7 @@ lab-desktop, window 1, the only window that lands. Sessions 49400 to 49499 (no r
 | 31 December, the scheduled run (18:12 to 01:39 UTC; its guard ran after 00:00 UTC on 1 January) | `56c8baea2d`, head of `wip/red-dm-2026-12-31` | 10 tests | three wrong about fresh data, seven wrong about the year 2027 (next table) |
 | 1 January | none yet | | the schedule starts it at 17:00 UTC |
 
-- 12:45 UTC: the ten, run on a clean copy of `origin/main` and on the refused commit (`runs/c1015/ten.sh`, `ten_main.out`, `ten_red.out`):
+- 12:32 UTC: the ten, run on a clean copy of `origin/main` and on the refused commit (`runs/c1015/ten.sh`, `ten_main.out`, `ten_red.out`):
 
 | Test | Fails on clean main today | Fails on the refused commit | Kind |
 |---|---|---|---|
@@ -31,6 +31,18 @@ lab-desktop, window 1, the only window that lands. Sessions 49400 to 49499 (no r
 | `test_session23025_research_capacity_states.ThePick.test_the_neighbours_keep_their_own_answers_or_none` | yes | yes | the year |
 | `test_session23028_research_interconnection_time_states.ThePick.test_a_held_grid_pjm_and_a_forecast_are_refused_before_any_table` | yes | yes | the year |
 
+- 12:38 UTC: nine of the ten mended in their tests (`3e42945f0f`), each failing before and passing after (`runs/c1015/ten_main.out` and `ten_red.out` before; `nine_main_after.out` and `nine_red_after.out` after: 216 tests OK on a clean copy of main and on the refused commit's files):
+  - Seven named a year where the code reads the clock's. `engine.pick` refuses "a year to come" (a year above the clock's); tests 15806, 23013, 23025 and 23028 asked about 2027 as that year, and now ask about the clock's year plus one. The nuclear card's span is the clock's year (`q_nuclear_outages.YEARS`); test 15210 asked about 2026 and now asks about the clock's year. `series.pull` does not draw a yearly figure for the clock's year; tests 22000 and 22108 built rows to 2026 and now build them to the clock's year.
+  - `test_audit_congestion_3`: the congestion file's newest year ends on the newest day held, and on the operator's 31 December that is all 365 days; the test said fewer than 365 always. It now allows the year's own count of days.
+  - `test_session15008`: `docs/methods/battery_carbon.md` says "the ratio is 1.45 (... December 2025 to November 2026)", a dated figure with its span; the test held tonight's file to 1.45. The file's twelve months moved on the first night the hourly carbon table was level (chain 1013's new step), to 1.482 over January to December 2026. The test now holds the file to the break-even the note argues from (the ratio above one over the energy ratio) and the note to its dated sentence.
+- 12:39 UTC: gate 1 started on `3e42945f0f` (`runs/c1015/gate1.log`).
+- 12:41 UTC: the nightly task started by hand.
+
+### Found and not mended (for Samuel)
+
+- **The congestion page says "the year is not whole" of a whole year, one day a year.** `site/app/congestion/page.tsx` line 220 prints ", to <day>, the newest day held; the year is not whole" for the newest year whatever its days, and `Decisions.tsx` says "The newest year is not whole". On the file of 31 December 2026 the newest year held all 365 days. The page is in review. A condition on the days held would mend it; fourteen tests read that page's source, and the words are yours.
+- **The nuclear outage card answers for the table's last year, and is asked by the clock's year.** `q_nuclear_outages.py` takes a question naming the clock's year (`YEARS`), and computes "this year" from the last day the table holds. In the first days of January the two differ: a question about 2027 is taken and answered with 2026's days, and a question about 2026 is refused. Research is in review.
+
 ## Part 2. Chain 1010's fixes
 
 Not started.
@@ -41,4 +53,6 @@ Not started.
 
 ## Choices made without a person
 
-- None yet.
+- **The nightly task was started at 12:41 UTC, before the mend had landed, and at the price of GitHub's daily run of the day.** A run takes about 7 h 45 min to the guard's verdict and the chain ends at 21:45 UTC, so a run started after about 13:45 UTC could not be watched to its verdict at all; the prompt puts Part 1 first and says to run the task by hand and watch it. The run pulls main before its guard, so the mends can land while it runs. The price: it holds the data lock past 15:04 UTC, when GitHub's 14:00 UTC run stops waiting, so the runner's day-ahead prices and its other daily tables are not pulled today, and tomorrow's 14:00 UTC run is the next. Waiting for GitHub's run to release the lock (17:46 UTC on 31 December) would have put the verdict near 01:30 UTC, after this chain's end and unwatched, as on each of the seven refused nights.
+- The refused commit of 31 December (`56c8baea2d`) was not put on main in the run's place: it would enter forecasts for 1 January in the ledgers during their own target day, and chain 1013 left that question (the forecasts of the refused nights) for Samuel.
+- The congestion page's words and the nuclear card's year were listed, not changed: the prompt's mend is the tests that were wrong about fresh data, and both are words or answers on pages in review.
