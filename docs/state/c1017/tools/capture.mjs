@@ -2,7 +2,7 @@
 //
 //   bash docs/state/c1017/tools/capture.sh NN [port]          (port 4317; the page is http://localhost:<port>/design/home)
 //   node docs/state/c1017/tools/capture.mjs NN [port] [--again] [--url <address>] [--out <folder>] [--scroll-to <selector>]
-//        [--hover <selector>] [--settle <ms>] [--reduce] [--no-cursor] [--no-film] [--no-mp4] [--keep]
+//        [--hover <selector>] [--settle <ms>] [--reduce] [--no-cursor] [--no-film] [--no-mp4] [--keep] [--html <folder outside the repository>]
 //
 // Writes docs/state/c1017/pass-NN/: first-1440.png and page-1440.png (1440 x 900, scale 1), first-390.png and page-390.png
 // (390 x 844 as a phone: scale 2, touch on), film.gif (ten seconds at 1440 x 900, drawn 720 px wide), film.mp4 when the
@@ -48,7 +48,7 @@ const { browserPath, env, sleep, unlockPost } = await import(pathToFileURL(path.
 class Stop extends Error { constructor(message, code = 1) { super(message); this.code = code; } }
 
 // ---- the call
-const TAKES = new Set(["--url", "--page", "--out", "--scroll-to", "--hover", "--settle"]);
+const TAKES = new Set(["--url", "--page", "--out", "--scroll-to", "--hover", "--settle", "--html"]);
 const flags = {}, plain = [];
 for (let a = process.argv.slice(2), i = 0; i < a.length; i += 1) {
   if (TAKES.has(a[i])) { flags[a[i]] = a[i + 1]; i += 1; } else if (a[i].startsWith("--")) flags[a[i]] = true; else plain.push(a[i]);
@@ -306,6 +306,7 @@ async function proven(h, url, real) {
 const tally = (list) => { const m = new Map(); for (const t of list) m.set(t, (m.get(t) ?? 0) + 1); return [...m].slice(0, 20).map(([text, count]) => ({ text, count })); };
 
 // ---- the stills and the counts of one width
+function markupInPage() { return document.documentElement.outerHTML; }
 async function still(h, v, url, real, stage, settleMs) {
   h.errors.length = 0;
   await h.send("Emulation.setDeviceMetricsOverride", { width: v.w, height: v.h, deviceScaleFactor: v.dsf, mobile: v.phone });
@@ -319,6 +320,8 @@ async function still(h, v, url, real, stage, settleMs) {
   const tall = await h.call(walkDownInPage);
   const after = await h.call(measureInPage, v.w, v.h);
   await proven(h, url, real);
+  // --html <folder>: the page's markup as the browser holds it, for an accessibility audit; never inside the repository
+  if (flags["--html"]) { const to = path.resolve(flags["--html"]); if (insideRepo(to)) throw new Stop(`--html ${to} lies inside the repository`, 2); fs.mkdirSync(to, { recursive: true }); fs.writeFileSync(path.join(to, `page-${v.w}.html`), `<!doctype html>\n${await h.call(markupInPage)}`); }
   // one tall picture: drawn at half size when its height in device pixels is past what the browser draws well, then cut
   const scale = tall * v.dsf > TALLEST ? 0.5 : 1, height = Math.min(tall, Math.floor(TALLEST / (v.dsf * scale)));
   // the tall picture shows the whole page at once, which no reader ever sees: a piece the scroll draws (animation-timeline: view())
