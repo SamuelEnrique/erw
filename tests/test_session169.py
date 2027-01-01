@@ -10,6 +10,7 @@ and "gas" are never searched. Keep short domain words: oil, gas, ev, ai, lng, sm
 No network, no model call, no database. The tables a test reads are written by the test into a folder of its own
 (every row there is made up for the test and says so); a machine without the warehouse's tables runs every test.
 """
+import datetime as dt
 import importlib.util
 import json
 import os
@@ -17,6 +18,12 @@ import re
 import sys
 import tempfile
 import unittest
+
+# Session 49400 (chain 1015): the Capital table keeps a round dated by a year alone only when that year is today's or
+# the one before (run.py, "a year alone may fall in the span", on the machine's own date). The made-up grant was dated
+# 2025, so from 1 January 2027 on the machine's clock it fell out of the table, its sentence was dropped and
+# test_the_literal_number_check_runs_on_the_written_text failed on a clean copy of main. The made-up year is last year's.
+LAST_YEAR = str(dt.date.today().year - 1)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 _LEDGER_BEFORE = []
@@ -268,12 +275,12 @@ M1 = {"scope": {"definition": "Test niche: sensors that map heat underground, wr
                 "sub_segments": [{"name": "Test segment", "what": "A sub-segment written for the test.", "sources": ["S1"]}],
                 "definitions": [{"term": "Test term", "meaning": "A meaning written for the test.", "sources": ["S1"]}, {"term": "Unsourced", "meaning": "dropped", "sources": []}]},
       "trends": [{"title": f"Test trend {w}", "claim": f"The claim of trend {w}, written for the test.", "sources": ["S1"], "measure": "a test statistic"} for w in ("one", "two", "three", "four", "five")],
-      "timing": {"stage": "being installed", "evidence": [{"text": "A pilot written for the test in 2025.", "sources": ["S1"]}]},
+      "timing": {"stage": "being installed", "evidence": [{"text": f"A pilot written for the test in {LAST_YEAR}.", "sources": ["S1"]}]},
       "policy_fact": "No policy, written for the test."}
 # chain 805: a series is drawn only beside a trend whose title names its subject (series.shares_subject); trend one is
 # about the test series' subject, geothermal generation
 M1["trends"][0]["title"] = "Test trend one: geothermal generation"
-M2 = {"capital": {"fact": "", "fact_sources": [], "rounds": [{"date": "2025", "company": "Test Grantee", "kind": "grant", "amount": "12", "currency": "USD million",
+M2 = {"capital": {"fact": "", "fact_sources": [], "rounds": [{"date": LAST_YEAR, "company": "Test Grantee", "kind": "grant", "amount": "12", "currency": "USD million",
                                                              "investors": "", "sources": ["S1"], "investors_spans": [], "date_span": ""}]},
       "incumbents": {"fact": "", "fact_sources": [], "players": [{"name": "Test Incumbent", "kind": "public company", "ticker": "", "metric": "Role in the niche", "value": "makes test sensors", "as_of": "", "sources": ["S1"]}]},
       "risks": {"risks": [{"risk": "A test risk", "how_it_breaks_the_thesis": "written for the test", "not_known": "", "sources": ["S1"]}]}}
@@ -301,7 +308,7 @@ class FakeR(R.Careful):
         # session 14500: two research passes; research_args stays the market pass (the first), research_calls holds both
         self.research_calls = getattr(self, "research_calls", []) + [{"model": model, "erw_tools": erw_tools, "max_searches": max_searches, "prompt": prompt}]
         self.research_args = self.research_calls[0]
-        self.source("https://test.invalid/a", "A page written for the test", cited="2 kinds; 2025; 12 million; written for the test")
+        self.source("https://test.invalid/a", "A page written for the test", cited=f"2 kinds; {LAST_YEAR}; 12 million; written for the test")
         return "notes written for the test [S1]"
 
     def structure(self, what, system, notes, schema, model=None):
@@ -327,7 +334,7 @@ class MarketRun(unittest.TestCase):
             "picks": lambda k: {"picks": [{"trend": 1, "series_id": "eia:generation:GEO", "why": "written for the test"}, {"trend": 2, "series_id": "not:in:catalog", "why": "x"},
                                           {"trend": 3, "series_id": "eia:generation:GEO", "why": "used twice"}]},
             "timing": lambda k: {"trends": [{"n": 1, "fact": "US geothermal generation was 16,500 thousand MWh in 2023, up from 15,976 in 2021."},
-                                            {"n": 2, "fact": "The second trend grew by 99 percent."}], "timing": "The market is being installed: a pilot in 2025.",
+                                            {"n": 2, "fact": "The second trend grew by 99 percent."}], "timing": f"The market is being installed: a pilot in {LAST_YEAR}.",
                                  "capital": "A grant of 12 million.", "incumbents": "Test Incumbent makes test sensors."},
         })
 
