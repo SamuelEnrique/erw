@@ -38,7 +38,6 @@ LIVE = ["know-your-grid", "prices-and-your-bill", "when-the-grid-broke", "storag
 # waits with BAT-14. Each comes back into the list with its item
 DRAWN = {
     "networks-and-money": [
-        "Its exports are about the output of the Palo Verde nuclear plant, which stands in its area and belongs mostly to other utilities.",   # TEA-24
         "the average of the same dates in 2019 and 2020",                                                               # TEA-12
     ],
     "prices-and-your-bill": ["hubs outside California: ERCOT hub average, ERCOT Houston load zone, ERCOT North load zone, SPP North hub."],   # TEA-08
@@ -55,6 +54,16 @@ DRAWN = {
     "your-own-balancing-authority": ["Demand growth since 2019 is where new load shows first."],                        # TEA-19
     "index": ["For Networks and money, and for four other questions, the data file still holds the answer: hand out the questions without the file."],   # TEA-17
 }
+
+# chain 1015 (session 49400), TEA-24: the page has two sentences about Palo Verde and a rule for which it draws
+# (site/lib/problems.ts, srpWords): none unless the hour's biggest net exporter is Salt River Project; "Its exports are
+# about the output of ..." while that net export is within a quarter of the plant's megawatts; the plain sentence
+# otherwise. This list held the first sentence alone, which was true of the network's hour when chain 1010 wrote it and
+# false of the hour main holds since (5,309 MW against the plant's 4,209.6 MW), so the test failed on every copy with
+# the site's packages. The test now works the rule out from the answer the page draws and the plant's megawatts in the
+# area's page file, and holds the page to the sentence the rule gives and to no other.
+PALO_ABOUT = "Its exports are about the output of the Palo Verde nuclear plant, which stands in its area and belongs mostly to other utilities."
+PALO_PLAIN = "The Palo Verde nuclear plant stands in its area and belongs mostly to other utilities."
 
 
 def src(*p):
@@ -137,6 +146,39 @@ class TheRecord(unittest.TestCase):
         for ours, theirs in zip((one, two, lw - sm, four, five), asserted):
             self.assertLessEqual(abs(ours - theirs), 0.005, (ours, theirs))
 
+    def palo_verde(self, text):
+        """TEA-24: the sentence the page's own rule gives for the hour it draws, and no other."""
+        m = re.search(r"which balancing authority exported the most power, net, to its neighbors\?.*?Answer\. .*? \((\w+)\), a net export of ([\d,]+) MW", text)
+        self.assertIsNotNone(m, "the page no longer draws the biggest net exporter's answer in these words")
+        code, mw = m.group(1), float(m.group(2).replace(",", ""))
+        plant = next(p for p in json.loads(src("site", "data", "regions", "authority", "srp.json"))["owns"]["largest_plants"] if p["plant_id"] == "6008")
+        if code != "SRP":
+            want = None
+        elif abs(mw / plant["mw"] - 1) <= 0.25:
+            want = PALO_ABOUT
+        else:
+            want = PALO_PLAIN
+        for s in (PALO_ABOUT, PALO_PLAIN):
+            if s == want:
+                self.assertIn(s, text, (code, mw, plant["mw"]))
+            else:
+                self.assertNotIn(s, text, (code, mw, plant["mw"]))
+
+    def test_the_rule_of_the_palo_verde_sentence(self):
+        """The helper above holds a page to the rule: each of the three cases, on made-up pages."""
+        head = "In the same hour, which balancing authority exported the most power, net, to its neighbors? Show answer Answer. "
+        mw = next(p for p in json.loads(src("site", "data", "regions", "authority", "srp.json"))["owns"]["largest_plants"] if p["plant_id"] == "6008")["mw"]
+        near, far = f"{round(mw):,}", f"{round(mw * 1.3):,}"
+        self.palo_verde(head + f"Salt River Project (SRP), a net export of {near} MW . Why it matters: x. {PALO_ABOUT}")
+        self.palo_verde(head + f"Salt River Project (SRP), a net export of {far} MW . Why it matters: x. {PALO_PLAIN}")
+        self.palo_verde(head + f"Another Authority (ABC), a net export of {near} MW . Why it matters: x.")
+        for page in (head + f"Salt River Project (SRP), a net export of {far} MW . Why it matters: x. {PALO_ABOUT}",
+                     head + f"Salt River Project (SRP), a net export of {near} MW . Why it matters: x. {PALO_PLAIN}",
+                     head + f"Salt River Project (SRP), a net export of {near} MW . Why it matters: x.",
+                     head + f"Another Authority (ABC), a net export of {near} MW . Why it matters: x. {PALO_PLAIN}"):
+            with self.assertRaises(AssertionError):
+                self.palo_verde(page)
+
     @unittest.skipUnless(NODE and REACT, "node or the site's packages are not installed")
     def test_the_sentences_are_drawn_from_the_kept_reads(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -148,6 +190,8 @@ class TheRecord(unittest.TestCase):
                     text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", f.read())))
                 for s in sentences:
                     self.assertIn(s, text, name)
+                if name == "networks-and-money":
+                    self.palo_verde(text)
             with open(os.path.join(tmp, "your-own-balancing-authority.html"), encoding="utf-8") as f:
                 b7 = f.read()
             self.assertNotIn("large loads in its queue", b7)       # TEA-19: the two counts are no longer asked
