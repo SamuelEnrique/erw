@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-12-31T18:16Z",
+ "written": "2027-01-01T22:15Z",
  "green_days": 0,
- "counted_to": "2026-12-30",
+ "counted_to": "2026-12-31",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -8522,6 +8522,157 @@
    "stale": [
     {
      "at": "2026-12-30T15:55",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    }
+   ]
+  },
+  "2026-12-31": {
+   "rows": 940,
+   "failed": 14,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "daily prices": {
+     "ok": 19,
+     "skipped": 11,
+     "retried": 1,
+     "failed": 1,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 13,
+     "skipped": 8,
+     "retried": 1,
+     "failed": 5,
+     "runs": 27
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 285,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 8,
+     "runs": 297
+    },
+    "local:lab-desktop": {
+     "ok": 24,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 24
+    },
+    "local:portable-laptop": {
+     "ok": 2,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 2
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-31T00:53",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_seller_hybrid",
+     "reason": "Traceback (most recent call last):"
+    },
+    {
+     "at": "2026-12-31T00:53",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_test_hybrid",
+     "reason": "dm_seller_hybrid did not finish; the group was put back as committed"
+    },
+    {
+     "at": "2026-12-31T01:27",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "push to main refused: 1 failing tests: test_session707.Carbon.test_the_electrolyzer_gets_the_hourly_rate_where_held"
+    },
+    {
+     "at": "2026-12-31T03:13",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "network_hourly FAILED: RuntimeError: EIA electricity/rto/region-data offset 0: ReadTimeout"
+    },
+    {
+     "at": "2026-12-31T08:16",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "network_hourly FAILED: RuntimeError: EIA electricity/rto/region-data offset 0: HTTP 504 (an HTML error page followed; it is in the step's log)"
+    },
+    {
+     "at": "2026-12-31T08:31",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_nuclear_outages_gen",
+     "reason": "eia_nuclear_outages_generator FAILED, no output file written: RuntimeError: HTTP 504 twice for https://api.eia.gov/v2/nuclear-outages/generator-nuclear-outages/data/?api_key=REDACTED&frequency=daily&d"
+    },
+    {
+     "at": "2026-12-31T09:14",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "An error occurred while processing your request. (an HTML error page followed; it is in the step's log)"
+    },
+    {
+     "at": "2026-12-31T09:35",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_subba",
+     "reason": "eia930_subba FAILED, no output file written: RuntimeError: HTTP 504 twice for https://api.eia.gov/v2/electricity/rto/region-sub-ba-data/data/?api_key=REDACTED&frequency=hourly&data%5B%5D=value&start=2"
+    },
+    {
+     "at": "2026-12-31T10:13",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "network_hourly FAILED: RuntimeError: EIA electricity/rto/region-data offset 0: ReadTimeout"
+    },
+    {
+     "at": "2026-12-31T12:15",
+     "workflow": "hourly network",
+     "step": "network snapshot",
+     "reason": "network_hourly FAILED: RuntimeError: EIA electricity/rto/region-data offset 0: HTTP 504 (an HTML error page followed; it is in the step's log)"
+    },
+    {
+     "at": "2026-12-31T13:32",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_seller_hybrid",
+     "reason": "Traceback (most recent call last):"
+    },
+    {
+     "at": "2026-12-31T13:32",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_test_hybrid",
+     "reason": "dm_seller_hybrid did not finish; the group was put back as committed"
+    },
+    {
+     "at": "2026-12-31T14:05",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "push to main refused: 1 failing tests: test_audit_congestion_3.TheWindowAndItsDays.test_the_newest_year_is_not_whole"
+    },
+    {
+     "at": "2026-12-31T17:45",
+     "workflow": "daily prices",
+     "step": "redivis_upload",
+     "reason": "FAIL price_board_peak_offpeak: RuntimeError: refused: 5,745 rows would shrink the rolling-window table below the 5,751 rows last uploaded (2026-12-24T16:57:42Z); if that is intended, --allow-shrink pr"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-31T15:50",
      "workflow": "daily prices",
      "step": "ercot_as_prices",
      "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
