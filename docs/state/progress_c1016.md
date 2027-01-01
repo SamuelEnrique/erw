@@ -2,16 +2,16 @@
 
 lab-desktop, window 2. It lands nothing. Sessions 49500 on (the range was free on 1 January 2027: no report, prompt, queue file or commit names one). Branch `wip/c1016-kit`, worktree `C:/Users/Shared/Documents/erw-c1016`, cut from origin/main at `6efb17e842`. Model spend USD 0. Ends 21:45 UTC on 1 January 2027.
 
-**If this window stops here (written 13:28 UTC):** the kit, its page, the front page and the word test are written, pushed and read in a browser on a first build; a second build (after the looks were mended) waits behind window 1 for the lock, and the whole suite is running on a clean copy. Left: that build (`bash runs/c1016/build.sh`), `node site/scripts/check-kit.mjs <address>` and `site/scripts/check-words.mjs --new` on it, and held_public.
+**If this window stops here (written 14:21 UTC):** everything is written and pushed. The whole suite ran on a clean copy of `9c92bbfd00`: 15,758 tests, 8 failures, all 8 on origin/main too and mended on window 1's `wip/c1015-nightly` (merged with it in a scratch copy, they pass). held_public: nothing new. Left: one build after the mark's look was mended (`bash runs/c1016/build2.sh`, waiting for window 1's lock), then `node site/scripts/check-kit.mjs <address>` and `check-words.mjs --new` on it.
 
 | Step | What | State |
 |---|---|---|
 | 1 | The citation card: `site/lib/citation.ts`, `site/components/kit/Cited.tsx` | done; opens by mouse, finger and keyboard at 1440 and 390 |
-| 2 | The word-budget test: `site/scripts/word-budget.mjs`, `check-words.mjs` | done; 74 pages and 7 examples read in about a minute |
+| 2 | The word-budget test: `site/scripts/word-budget.mjs`, `check-words.mjs` | done; 81 pages read in about a minute; the table is `docs/state/word_budget_2027-01-01.md` |
 | 3 | The motion pieces: `site/components/kit/Motion.tsx`, `kit.css` | done; each plays once when reached, and stands still under reduced motion |
 | 4 | `/design/kit` | read on the first build |
 | 5 | `/design/front` without its "Sources and methods" block; its words in `docs/methods/front_page.md` | read on the first build |
-| 6 | Type check, whole suite, one build, held_public | type check passes, first build passes; suite running, second build waiting |
+| 6 | Type check, whole suite, one build, held_public | type check passes, first build passes; suite: only main's own 8 failures; held_public: nothing new; second build waiting |
 
 ## Decided without asking
 
