@@ -37,10 +37,24 @@ lab-desktop, window 1, the only window that lands. Sessions 49400 to 49499 (no r
   - `test_session15008`: `docs/methods/battery_carbon.md` says "the ratio is 1.45 (... December 2025 to November 2026)", a dated figure with its span; the test held tonight's file to 1.45. The file's twelve months moved on the first night the hourly carbon table was level (chain 1013's new step), to 1.482 over January to December 2026. The test now holds the file to the break-even the note argues from (the ratio above one over the energy ratio) and the note to its dated sentence.
 - 12:39 UTC: gate 1 started on `3e42945f0f` (`runs/c1015/gate1.log`).
 - 12:41 UTC: the nightly task started by hand.
+- 12:45 UTC: the tenth, `test_session144_page` (`14cf5d959c`), by session 49401 (an agent; its report is `runs/c1015/shares/report.md` on lab-desktop). The file `site/data/curtailment/shares.json` said two CAISO months had no share, each with its reason, and the test allowed one ("the month still being published"). What the tables show (curtailment from `caiso_curtailment_daily`, output from `caiso_fuel_supply`, both written by GitHub's daily run and restored here):
+
+| Pacific day | Curtailment | Output | Why |
+|---|---|---|---|
+| 1 November 2026 (25 hours) | held | 0 of 25 hours | the day the clocks go back: CAISO's Today's Outlook file prints 288 of its 300 five-minute rows (as on that day of 2023 and 2024), and the connector does not write such a day |
+| 16 November 2026 | held | 0 of 24 hours | ours: the daily runs of 17 to 19 November stopped before they kept anything, and the run of the 20th pulled its three days, 17 to 19 |
+| 30 December 2026 | no row | held | timing: the Daily Renewable Report arrives two days behind |
+| 31 December 2026 | no row | 0 of 24 hours | timing: the file was built at 16:04 Pacific on the 31st |
+
+  November stands at 28 of 30 days (93.2 percent, under the 95 the builder asks) for good unless 16 November is pulled once; December closes by itself when its two days arrive. The test's rule was false of a finished month that stays short, and would have failed again each night. Its rule now: every month from May 2014 to the file's last is in the file once, with a share or with the builder's own reason; the reason's days and hours must be the month's own and under 95 percent; at least 149 months have a share. It fails before on the refused commit's file (1 of 20) and passes after on it and on main's. What the mend gives up: a finished month left short by a missed run no longer stops the commit; the file and the page say which month and why.
+- 12:46 UTC: all ten on a clean copy of main and on the refused commit's files, mended: 236 tests OK on each (`runs/c1015/ten_main_after.out`, `ten_red_after.out`).
 
 ### Found and not mended (for Samuel)
 
 - **The congestion page says "the year is not whole" of a whole year, one day a year.** `site/app/congestion/page.tsx` line 220 prints ", to <day>, the newest day held; the year is not whole" for the newest year whatever its days, and `Decisions.tsx` says "The newest year is not whole". On the file of 31 December 2026 the newest year held all 365 days. The page is in review. A condition on the days held would mend it; fourteen tests read that page's source, and the words are yours.
+- **CAISO's November 2026 has no curtailment share because one day's output was never pulled.** CAISO published 16 November (the battery table holds that day's file). One pull would give November 29 of 30 days and its share: `python warehouse/connectors/caiso_fuel_supply.py --start 2026-11-16 --end 2026-11-16` on the data machine under the data lock, then the archive and the load, as was done on 17 November for 5 to 8 November. Not run by this chain: it is a request to a publisher and a warehouse write, and the lock is the nightly run's until about 20:30 UTC. So that it does not recur, the three-day window of `warehouse/run_daily.sh` line 227 would be widened as session 9002 widened EIA-930's to seven; `tests/test_session82.py` line 91 holds the three days, which were your approval.
+- **A clock-change day in the fall is never held in `caiso_fuel_supply`**, so every November starts a day short and one more short day leaves it without a share. Whether 24 printed hours of 25 may count is a method question.
+- **The shares builder takes "the month in progress" from the UTC clock**: at 00:04 UTC on the 1st it treats a month still running in California as finished. SPP's December is listed as missing too; no test reads it.
 - **The nuclear outage card answers for the table's last year, and is asked by the clock's year.** `q_nuclear_outages.py` takes a question naming the clock's year (`YEARS`), and computes "this year" from the last day the table holds. In the first days of January the two differ: a question about 2027 is taken and answered with 2026's days, and a question about 2026 is refused. Research is in review.
 
 ## Part 2. Chain 1010's fixes
