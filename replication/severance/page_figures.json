@@ -2724,8 +2724,8 @@
   },
   {
    "key": "lease|sample|base",
-   "replication": 115418.67587063649,
-   "page": 115418.6758706365,
+   "replication": 115426.2808706365,
+   "page": 115426.28087063649,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2955,15 +2955,15 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-2|2026-07|condensate|base",
-   "replication": 204.074,
-   "page": 204.074,
+   "replication": 207.974,
+   "page": 207.974,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-2|2026-07|condensate|best",
-   "replication": 204.074,
-   "page": 204.074,
+   "replication": 207.974,
+   "page": 207.974,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -2983,8 +2983,8 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-2|2026-07|condensate|with",
-   "replication": 204.074,
-   "page": 204.074,
+   "replication": 207.974,
+   "page": 207.974,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -3025,15 +3025,15 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-2|2026-08|condensate|base",
-   "replication": 203.52800000000002,
-   "page": 203.52800000000002,
+   "replication": 207.23300000000003,
+   "page": 207.23300000000003,
    "tolerance": 0.005,
    "state": "inside"
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-2|2026-08|condensate|best",
-   "replication": 203.52800000000002,
-   "page": 203.52800000000002,
+   "replication": 207.23300000000003,
+   "page": 207.23300000000003,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -3053,8 +3053,8 @@
   },
   {
    "key": "lease|sample|line|FICTIONAL-LA-2|2026-08|condensate|with",
-   "replication": 203.52800000000002,
-   "page": 203.52800000000002,
+   "replication": 207.23300000000003,
+   "page": 207.23300000000003,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -3935,8 +3935,8 @@
   },
   {
    "key": "lease|sample|may|FICTIONAL-LA-2|la_cond_deep|savings",
-   "replication": 407.60200000000003,
-   "page": 407.60200000000003,
+   "replication": 415.207,
+   "page": 415.207,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -4033,8 +4033,8 @@
   },
   {
    "key": "lease|sample|potential",
-   "replication": 19002.483675,
-   "page": 19002.483675,
+   "replication": 19010.088675,
+   "page": 19010.088675,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -4075,8 +4075,8 @@
   },
   {
    "key": "lease|sample|well|FICTIONAL-LA-2|base",
-   "replication": 2194.1220000000003,
-   "page": 2194.1220000000003,
+   "replication": 2201.7270000000003,
+   "page": 2201.7270000000003,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -4089,8 +4089,8 @@
   },
   {
    "key": "lease|sample|well|FICTIONAL-LA-2|potential",
-   "replication": 2194.1220000000003,
-   "page": 2194.1220000000003,
+   "replication": 2201.7270000000003,
+   "page": 2201.7270000000003,
    "tolerance": 0.005,
    "state": "inside"
   },
@@ -4243,8 +4243,8 @@
   },
   {
    "key": "lease|sample|with",
-   "replication": 115418.67587063649,
-   "page": 115418.6758706365,
+   "replication": 115426.2808706365,
+   "page": 115426.28087063649,
    "tolerance": 0.005,
    "state": "inside"
   },
