@@ -21,7 +21,7 @@ export function Head({ home }: { home?: string }) {
 export function Foot() {
   return (
     <footer className="hp-foot" data-home-foot="1">
-      <Wordmark height={18} />
+      <p className="hp-name"><Wordmark height={18} /><span>Energy Research Warehouse</span></p>
       <nav aria-label="About the warehouse"><a href="/about">About</a><a href="/data">Data</a></nav>
     </footer>
   );

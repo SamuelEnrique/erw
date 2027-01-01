@@ -6,7 +6,7 @@ import "server-only";
 import { heldBy } from "@/components/Num";
 import { approvedFindings } from "@/lib/daily";
 import { DOCS, digestChartDays } from "@/lib/markdown";
-import { day, hours, lead, links, map, regions, span, the, week } from "../front/facts";
+import { day, hours, lead, links, map, nameOf, regions, span, the, week } from "../front/facts";
 import { DRAWN, type Pic, type SourceInfo } from "./pic";
 
 const Cap = (s: string) => s[0].toUpperCase() + s.slice(1);
@@ -31,14 +31,14 @@ export const factSource: SourceInfo = {
   name: "U.S. Energy Information Administration, Form EIA-930, hourly and daily reports of the grid operators",
   tables: lead.past ? ["eia930_daily_interchange", "eia930_daily_demand", "eia930_all_interchange"] : ["eia930_all_interchange", "eia930_ba_demand_hourly"],
   read: `${weekWords} ${week.to.slice(0, 4)}`,
-  note: `${Cap(whom)}'s net imports over the seven days, what came in less what went out, as a share of what was used there. On the map the inked part of the region is that share, hour by hour.`,
+  note: `${Cap(whom)}'s net imports over the seven days, what came in less what went out, as a share of what was used there. On the map the region's hatching is as heavy as that share, hour by hour: the tone says how much came in, not where it was used.`,
 };
 
 // ---- the map: the week's hourly exchanges between EIA's regions
 export const mapData = {
   outline: map.outline, states: map.states,
   regions: regions.map((r) => ({ id: r.id, name: r.name, x: r.x, y: r.y, ground: r.ground })),
-  links: links.map((l) => ({ a: l.a, b: l.b, abroad: l.abroad, from: l.from, to: l.to, mw: l.mw })),
+  links: links.map((l) => ({ a: l.a, b: l.b, aName: nameOf(l.a), bName: nameOf(l.b), abroad: l.abroad, from: l.from, to: l.to, mw: l.mw })),
   hours, home: lead.taker.id, homeName: lead.taker.name,
   // what the fact's region used, hour by hour: the map inks the part of the region that is the part of this that came in
   demand: regions.find((r) => r.id === lead.taker.id)?.demand ?? [],
@@ -90,13 +90,18 @@ function dayChart(): Card | null {
 
 /** The longest sentence a card may carry: the page's whole budget is 300 words. */
 export const SENTENCE_MAX = 26;
-export const CARDS_MAX = 6;
-/** The cards, the day's chart first, then approved findings newest first. Only approved findings are ever read (lib/daily.ts). */
+export const CARDS_MAX = 7;
+/** The page's thread is electricity, the fact's own subject: a finding about it (its title, topic or sentence says so) comes before
+ *  one about oil, coal or gas as fuels. An editor's rule, not a ranking of worth; the day's chart is the day's, whatever it is of. */
+const THREAD = /electric|grid region|generat|MWh|datacenter/i;
+/** The cards, the day's chart first, then approved findings: those on the page's thread newest first, then the others newest first.
+ *  Only approved findings are ever read (lib/daily.ts). */
 export const cards: Card[] = (() => {
   const first = dayChart(), out: Card[] = first ? [first] : [];
-  for (const f of approvedFindings()) {
+  const fit = approvedFindings().filter((f) => !(f.approved !== true || !DRAWN.has(f.chart.type) || barred(f.table, `${f.title} ${f.sentence}`) || f.sentence.trim().split(/\s+/).length > SENTENCE_MAX));
+  const on = (f: (typeof fit)[number]) => THREAD.test(`${f.title} ${f.topic} ${f.sentence}`);
+  for (const f of [...fit.filter(on), ...fit.filter((f) => !on(f))]) {
     if (out.length >= CARDS_MAX) break;
-    if (f.approved !== true || !DRAWN.has(f.chart.type) || barred(f.table, `${f.title} ${f.sentence}`) || f.sentence.trim().split(/\s+/).length > SENTENCE_MAX) continue;
     out.push({ id: f.id, kind: "finding", date: f.date, sentence: f.sentence, pic: f.chart, href: `/design/home/${f.id}`, source: { name: f.publisher, tables: f.table, read: day(f.read), note: f.source.replace(/^Source:\s*/, "") } });
   }
   return out;

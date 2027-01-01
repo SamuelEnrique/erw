@@ -39,17 +39,17 @@ type Tile = { id: string; label: string; href: string; unit: string; figure: Rea
 type Run = { ok: true; data: SeriesRow[] } | { ok: false; reason: string };
 
 const DAY_MS = 86_400_000;
-/** Which way a figure moved against an earlier reading of its own: for a daily price the reading before it, otherwise the reading a
- *  day earlier (the same hour or interval, within forty minutes). Null when that read failed or holds no such reading: then no mark
- *  is drawn. Where the two read the same as written, up is null and a short bar is drawn. An ornament to the figure (attempt), never the figure; the earlier reading is named in
- *  the figure's source card. */
-function dirOf(r: Run, last: { ts_utc: string; value: number } | null | undefined, daily: boolean, say: (v: number) => string): Dir | null {
+/** Which way a figure moved against an earlier reading of its own: a daily price against the day before it held, a price by the
+ *  interval against the interval before, an hourly figure against the same hour a day earlier (within forty minutes). Null when
+ *  that read failed or holds no such reading: then no mark is drawn. Where the two read the same as written, up is null and a small
+ *  dot is drawn. An ornament to the figure (attempt), never the figure; the earlier reading is named in the figure's source card. */
+function dirOf(r: Run, last: { ts_utc: string; value: number } | null | undefined, against: "day" | "interval" | "hour", say: (v: number) => string): Dir | null {
   if (!r.ok || !last) return null;
   const t = Date.parse(last.ts_utc), want = t - DAY_MS, off = (x: SeriesRow) => Math.abs(Date.parse(x.ts_utc) - want);
   const rows = r.data.filter((x) => typeof x.value === "number" && Number.isFinite(x.value) && Date.parse(x.ts_utc) < t).sort((a, b) => a.ts_utc.localeCompare(b.ts_utc));
-  const before = daily ? rows[rows.length - 1] : [...rows].sort((a, b) => off(a) - off(b))[0];
-  if (!before || (!daily && off(before) > 2_400_000)) return null;
-  const then = daily ? `on ${day(before.ts_utc)}` : "a day earlier";
+  const before = against === "hour" ? [...rows].sort((a, b) => off(a) - off(b))[0] : rows[rows.length - 1];
+  if (!before || (against === "hour" && off(before) > 2_400_000) || (against === "interval" && t - Date.parse(before.ts_utc) > 3_600_000)) return null;
+  const then = against === "day" ? `on ${day(before.ts_utc)}` : against === "interval" ? `in the interval from ${utc(before.ts_utc)}` : "a day earlier";
   if (say(before.value) === say(last.value)) return { up: null, said: `the same as ${then}, ${say(before.value)}` };
   const up = last.value > before.value;
   return { up, said: `${up ? "up" : "down"} from ${say(before.value)} ${then}` };
@@ -71,8 +71,8 @@ async function tiles(): Promise<Tile[]> {
     attempt(() => series(f.table, { entity: "eia:wti_cushing", variable: f.variable, since: daysAgo(14, now) })),
     attempt(() => series("eia930_all_demand", { entity: "eia930:US48", variable: "demand_mw", since: daysAgo(3, now) })),
   ]);
-  const moved = { power: dirOf(powerRun, p0(latest, TEXAS), false, usd), gas: dirOf(gasRun, gas.ok ? gas.data : null, true, usd), oil: dirOf(oilRun, oil.ok ? oil.data : null, true, usd),
-    demand: dirOf(demandRun, demand.ok ? demand.data : null, false, (v) => `${gw(v, 0)} GW`) };
+  const moved = { power: dirOf(powerRun, p0(latest, TEXAS), "interval", usd), gas: dirOf(gasRun, gas.ok ? gas.data : null, "day", usd), oil: dirOf(oilRun, oil.ok ? oil.data : null, "day", usd),
+    demand: dirOf(demandRun, demand.ok ? demand.data : null, "hour", (v) => `${gw(v, 0)} GW`) };
   const then = (when: string, d: Dir | null) => (d ? `${when}; ${d.said}` : when);
   const p = latest.ok ? latest.data.find((r) => r.entity === TEXAS) : undefined;
   const op = fleet.ok ? fleet.data.filter((u) => u.status === "operating") : [], opMw = Math.round(op.reduce((a, u) => a + (u.capacity_mw ?? 0), 0) * 10) / 10, vintage = op.map((u) => u.vintage ?? "").sort().pop() ?? "";
@@ -84,13 +84,13 @@ async function tiles(): Promise<Tile[]> {
     { id: "gas", label: "Natural gas", href: "/board", unit: "/MMBtu", what: "Natural gas at Henry Hub, daily spot price",
       figure: gas.ok && gas.data ? <Num check={`series|${f.table}|eia:henry_hub|${f.variable}|newest`} raw={gas.data.value}><Tick text={usd(gas.data.value)} /></Num> : null,
       when: then(gas.ok && gas.data ? day(gas.data.ts_utc) : "not held", moved.gas), dir: moved.gas, source: { name: EIA, tables: [f.table], read: "" } },
-    { id: "oil", label: "US oil", href: "/supply", unit: "/bbl", what: "Crude oil, WTI at Cushing, daily spot price",
+    { id: "oil", label: "WTI", href: "/supply", unit: "/bbl", what: "Crude oil, WTI at Cushing, daily spot price",
       figure: oil.ok && oil.data ? <Num check={`series|${f.table}|eia:wti_cushing|${f.variable}|newest`} raw={oil.data.value}><Tick text={usd(oil.data.value)} /></Num> : null,
       when: then(oil.ok && oil.data ? day(oil.data.ts_utc) : "not held", moved.oil), dir: moved.oil, source: { name: EIA, tables: [f.table], read: "" } },
     { id: "demand", label: "US demand", href: "/grid", unit: "GW", what: "Power in use across the Lower 48, the newest hour held",
       figure: demand.ok && demand.data ? <Num check="series|eia930_all_demand|eia930:US48|demand_mw|newest" raw={demand.data.value}><Tick text={gw(demand.data.value, 0)} /></Num> : null,
       when: then(demand.ok && demand.data ? `the hour from ${utc(demand.data.ts_utc)}` : "not held", moved.demand), dir: moved.demand, source: { name: `${EIA}, Form EIA-930`, tables: ["eia930_all_demand"], read: "" } },
-    { id: "batteries", label: "Batteries", href: "/storage", unit: "GW", what: "Batteries operating in the US, nameplate power, a few standby and out-of-service units among them",
+    { id: "batteries", label: "Battery fleet", href: "/storage", unit: "GW", what: "Batteries operating in the US, nameplate power, a few standby and out-of-service units among them",
       figure: fleet.ok && op.length ? <Num check="storage|mw|operating" raw={opMw}><Tick text={gw(opMw, 1)} /></Num> : null,
       when: vintage ? `EIA's list of ${monthOf(vintage)}` : "EIA's newest monthly list", source: { name: `${EIA}, monthly generator inventory (Form EIA-860M)`, tables: ["storage_capacity"], read: "" } },
   ];
@@ -145,12 +145,14 @@ function CardOf({ c, form, extra }: { c: Card; form: Form; extra?: string }) {
 export default async function Home() {
   const five = await tiles(), when = factWhen(todayPacific());
   const said = `${fact.who} ${fact.verb} ${fact.n}% ${fact.after}${when ? ` ${when}` : ""}`;
-  // the sheet under the first screen, in four weights: the day's chart across the page; then the briefs, small, on one line; then
-  // the card led by one figure, on a band of ink; and the two-sided picture (or the last card) to close on, wide
+  // the sheet under the first screen: the day's chart across the page; a pair of briefs, one wide and one narrow; the card led by
+  // one figure, on a band of ink; a second pair, set the other way round; and the two-sided picture (or the last card) to close on
   const feature = cards.find((c) => c.kind !== "chart" && formOf(c.pic, false) === "n"), rest = cards.filter((c) => c !== feature);
   const lead = rest[0], after = rest.slice(1), closer = after.find((c) => c.pic.type === "diverging") ?? (after.length > 2 ? after[after.length - 1] : undefined);
   const briefs = after.filter((c) => c !== closer);
-  // of three briefs, the first drawn over time is set wide and the other two small beside it, one above the other
+  // four briefs or more are two sets, before the band and after it, the second set turned round so its wide card stands at the left;
+  // of three, the first drawn over time is set wide and the other two small beside it
+  const paired = briefs.length >= 4, early = paired ? briefs.slice(0, Math.ceil(briefs.length / 2)) : briefs, late = paired ? briefs.slice(early.length).reverse() : [];
   const mid = briefs.length === 3 ? briefs.find((c) => ["line", "area", "ribbon", "stack", "columns", "stairs"].includes(c.pic.type)) : undefined;
   const formed = (c: Card, extra?: string) => <CardOf key={c.id} c={c} form={formOf(c.pic, c.kind === "chart")} extra={extra} />;
   return (
@@ -182,8 +184,9 @@ export default async function Home() {
       </section>
 
       {lead && <section className="hp-sheet hp-top" data-home-cards="1" aria-label="From the warehouse">{formed(lead, `hc-first hc-room-${roomOf(lead)}`)}</section>}
-      {briefs.length > 0 && <section className={`hp-sheet hp-briefs${mid ? " hp-cut" : ""}`} aria-label="In brief">{briefs.map((c) => formed(c, mid ? (c === mid ? "hc-mid" : "hc-side") : undefined))}</section>}
+      {early.length > 0 && <section className={`hp-sheet hp-briefs${mid ? " hp-cut" : ""}${paired ? " hp-pair hp-pair-a" : ""}`} aria-label="In brief">{early.map((c) => formed(c, mid ? (c === mid ? "hc-mid" : "hc-side") : undefined))}</section>}
       {feature && <section className="hp-band" aria-label="One figure"><div className="hp-band-in">{formed(feature)}</div></section>}
+      {late.length > 0 && <section className="hp-sheet hp-briefs hp-pair hp-pair-b" aria-label="More in brief">{late.map((c) => formed(c))}</section>}
       {closer && <section className="hp-sheet hp-close" aria-label="To close">{formed(closer, `hc-room-${roomOf(closer)}`)}</section>}
 
       <Foot />

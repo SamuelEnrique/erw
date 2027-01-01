@@ -182,7 +182,10 @@ class TheCards(unittest.TestCase):
 
     def picked(self):
         ok = [f for f in self.findings if f.get("approved") is True and f["chart"]["type"] in self.drawn and len(f["sentence"].split()) <= self.sentence_max]
-        return sorted(ok, key=lambda f: f["date"], reverse=True)[: self.cards_max - 1]
+        thread = re.compile(re.search(r"const THREAD = /(.+?)/i;", self.facts).group(1), re.I)
+        newest = sorted(ok, key=lambda f: f["date"], reverse=True)
+        on = [f for f in newest if thread.search("%s %s %s" % (f.get("title", ""), f.get("topic", ""), f["sentence"]))]
+        return (on + [f for f in newest if f not in on])[: self.cards_max - 1]
 
     def test_each_card_is_one_sentence(self):
         for f in self.picked():

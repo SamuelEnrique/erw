@@ -7,7 +7,6 @@ import { say, type Pic } from "./pic";
 
 const W = 100, H = 60, TOP = 6, BOT = 57;
 const f2 = (v: number) => v.toFixed(2);
-const MINUS = String.fromCharCode(0x2212);
 
 function Ends({ a, b }: { a: [string, string]; b: [string, string] }) {
   return <p className="hp-ends"><span>{a[0]} <b>{a[1]}</b></span><span>{b[0]} <b>{b[1]}</b></span></p>;
@@ -89,8 +88,11 @@ function Diverging({ c }: { c: Extract<Chart, { type: "diverging" }> }) {
   return (
     <>
       <div className="hp-plot"><Svg><line x1={W / 2} x2={W / 2} y1={TOP - 2} y2={BOT + 1} className="p-base" />{rows.map((r, i) => { const w = (Math.abs(r.value) / far) * (W / 2); const hot = r === top || r === low, h = band * (hot ? 0.68 : 0.2); return <rect key={r.label} x={f2(r.value >= 0 ? W / 2 : W / 2 - w)} width={f2(w)} y={f2(TOP + i * band + (band - h) / 2)} height={f2(h)} className={hot ? "p-hot" : "p-fill"} />; })}</Svg>
-        <span className="p-side p-side-l" style={{ top: `${((TOP + band * 0.5) / H) * 100}%` }}>{top.label} <b>+{say(top.value, c.fmt)}</b></span>
-        <span className="p-side p-side-r" style={{ top: `${((TOP + (rows.length - 0.5) * band) / H) * 100}%` }}>{low.label} <b>{say(low.value, c.fmt).replace("-", MINUS)}</b></span></div>
+        {/* every bar is named at the axis, on the side its bar does not run to; the two that matter carry their figures, written as the
+            sentence writes them (which way a bar runs is the sign) */}
+        {rows.map((r, i) => (r === top || r === low ? null : <span key={r.label} className={`p-row p-row-${r.value >= 0 ? "l" : "r"}`} style={{ top: `${((TOP + (i + 0.5) * band) / H) * 100}%` }}>{r.label}</span>))}
+        <span className="p-side p-side-l" style={{ top: `${((TOP + band * 0.5) / H) * 100}%` }}>{top.label} <b>{say(Math.abs(top.value), c.fmt)}</b></span>
+        <span className="p-side p-side-r" style={{ top: `${((TOP + (rows.length - 0.5) * band) / H) * 100}%` }}>{low.label} <b>{say(Math.abs(low.value), c.fmt)}</b></span></div>
       <p className="hp-axis" aria-hidden="true" />
     </>
   );

@@ -55,26 +55,26 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 /* the map's foot goes down into the ink the week's curve lies on */
 .hm-plane::after { content: ""; position: absolute; inset: auto 0 0 0; height: calc(var(--week) + 170px); background: linear-gradient(rgba(46, 45, 41, 0), var(--ink) 58%); pointer-events: none; }
 .hm-ground { fill: #383732; stroke: var(--ink); stroke-width: 0.6; }
-/* the fact's region, a gauge: a dim ground under an amber coast, and fine hatching that enters from the side the power comes in by
-   and stops at one straight front. The inked part of the region's area is the part of its demand that came in in that hour */
-.hm-home { fill: var(--amber); fill-opacity: 0.1; stroke: none; }
+/* the fact's region: a dim ground under an amber coast, and fine hatching over the whole of it whose lines are as heavy as the part
+   of the region's demand that came in in that hour (the script sets the width: the inked part of the ground is the share) */
+.hm-home { fill: var(--amber); fill-opacity: 0.07; stroke: none; }
 .hm-coast { fill: none; stroke: var(--amber); stroke-width: 0.5; stroke-linejoin: round; }
-.hm-ink { stroke: var(--amber); stroke-width: 0.3; }
-.hm-inked { transition: transform 330ms linear; }
-.hm-front { stroke: var(--amber); stroke-width: 0.34; transition: transform 330ms linear; }
+.hm-ink { stroke: var(--amber); transition: stroke-width 330ms linear; }
 /* where a tie sets out from, when that place is on the map */
 .hm-from { fill: var(--ink); stroke: var(--amber); stroke-width: 0.45; stroke-opacity: 0.85; }
 .hm-states { fill: none; stroke: #46453F; stroke-width: 0.25; }
 .hm-outline { fill: none; stroke: #6B695F; stroke-width: 0.4; }
 /* the region's ties: a track as wide as the power crossing, and points of light running along it, a slow sparse run in a quiet hour
    giving way to a quick close one in a full hour (the two are crossed by opacity, so neither ever changes speed in the middle) */
-.hm-line { fill: none; stroke: var(--amber); stroke-opacity: 0.16; stroke-linecap: round; transition: stroke-width 110ms linear, opacity 110ms linear; }
+.hm-line { fill: none; stroke: var(--amber); stroke-opacity: 0.36; stroke-linecap: round; transition: stroke-width 110ms linear, opacity 110ms linear; }
 .hm-dots { fill: none; stroke: var(--amber); stroke-linecap: round; transition: stroke-width 110ms linear, opacity 110ms linear; }
 .hm-slow { stroke-dasharray: 0.01 13; animation: hm-flow 2400ms linear infinite; }
 .hm-fast { stroke-dasharray: 0.01 6.5; animation: hm-flow-fast 900ms linear infinite; }
 .hm[data-playing="false"] .hm-dots, .hm[data-seen="false"] .hm-dots { animation-play-state: paused; }
 @keyframes hm-flow { to { stroke-dashoffset: -13.01; } }
 @keyframes hm-flow-fast { to { stroke-dashoffset: -6.51; } }
+/* each tie's neighbour, named where the tie sets out */
+.hm-tie { font: 400 3.9px/1 var(--sans); fill: var(--fog); fill-opacity: 0.8; }
 /* where each tie lands: a point on the region, larger the nearer the tie is to its own fullest hour */
 .hm-node { fill: var(--fog); transition: r 330ms linear; }
 /* the fact reads on clean ink: the ground to the map's west is put out behind it, and the neighbours come up out of the dark */
@@ -85,11 +85,12 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 .hp-l { display: block; overflow: hidden; padding: 0.12em 0 0.09em; margin: -0.12em 0 -0.09em; }
 .hp-l > span { display: block; }
 /* the fact's number is the region's colour: the two are one thing. It counts up once, in CSS, within its own number of digits (from 10 to
-   18, so the line never shifts): the real figure holds its place and is what a screen reader hears; the counter is drawn over it */
-.hp-figure { color: var(--amber); }
+   18, so the line never shifts), dim until it lands, so that no figure but the true one is ever set in the fact's colour: the real figure holds its place and is what a screen reader hears; the counter is drawn over it */
+.hp-figure { color: var(--amber); animation: hp-ink 700ms var(--ease-out) both; }
+@keyframes hp-ink { from { color: var(--dusk); } 70% { color: var(--dusk); } }
 .hp-count { position: relative; display: inline-block; font-variant-numeric: tabular-nums lining-nums; }
 .hp-count > span { color: transparent; }
-.hp-count::after { counter-reset: n var(--hp-n); content: counter(n); content: counter(n) / ""; position: absolute; right: 0; top: 0; color: var(--amber); animation: hp-count 700ms var(--ease-out) both; }
+.hp-count::after { counter-reset: n var(--hp-n); content: counter(n); content: counter(n) / ""; position: absolute; right: 0; top: 0; color: inherit; animation: hp-count 700ms var(--ease-out) both; }
 @keyframes hp-count { from { --hp-n: var(--from, 0); } to { --hp-n: var(--to); } }
 @keyframes hp-fade { from { opacity: 0; } }
 
@@ -105,12 +106,12 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 .hm-done .hm-curve { stroke: var(--amber); stroke-opacity: 1; stroke-width: 1.75; }
 .hm-done .hm-under { fill: var(--amber); fill-opacity: 0.17; }
 /* the week's most and least, written over their own places on the curve, clear of it, on a halo of the ground: its scale */
-.hm-ext { position: absolute; transform: translate(-50%, calc(-100% - 9px)); font: 400 12px/1 var(--sans); font-variant-numeric: tabular-nums; color: rgba(247, 243, 234, 0.62); text-shadow: 0 0 3px var(--ink), 0 0 3px var(--ink), 0 0 2px var(--ink); white-space: nowrap; pointer-events: none; }
-.hm-ext-lo { transform: translate(9px, calc(-100% - 5px)); }
+.hm-day { position: absolute; bottom: 0; width: 1px; height: 8px; background: rgba(247, 243, 234, 0.34); pointer-events: none; }
+.hm-ext { position: absolute; transform: translate(-50%, calc(-100% - 9px)); font: 400 12.5px/1 var(--sans); font-variant-numeric: tabular-nums; color: rgba(247, 243, 234, 0.74); text-shadow: 0 0 3px var(--ink), 0 0 3px var(--ink), 0 0 2px var(--ink); white-space: nowrap; pointer-events: none; }
 .hm-head { position: absolute; left: 0; top: -60px; bottom: 0; width: 0; pointer-events: none; transition: transform 110ms linear; }
 .hm-head::before { content: ""; position: absolute; left: 0; top: 48px; bottom: 0; width: 1px; background: var(--fog); opacity: 0.75; }
 /* the flag: the megawatts, and under them the hour. Near the week's start it keeps clear of the player's mark at the margin */
-.hm-clock { position: absolute; left: max(9px, calc(34px - var(--along, 0) * 1cqw)); top: 0; display: grid; row-gap: 3px; color: var(--fog); white-space: nowrap; }
+.hm-clock { position: absolute; left: max(9px, calc(48px - var(--along, 0) * 1cqw)); top: 0; display: grid; row-gap: 3px; color: var(--fog); white-space: nowrap; }
 .hm-mw { font: 480 25px/1 var(--serif); letter-spacing: -0.014em; font-variant-numeric: tabular-nums lining-nums; }
 .hm-mw > b { font-weight: inherit; }
 .hm-mw > span { font: 400 12px/1 var(--sans); letter-spacing: 0; color: var(--dusk); margin-left: 2px; }
@@ -120,10 +121,11 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 /* the grip: the travelling line can be dragged along the week */
 .hm-head::after { content: ""; position: absolute; left: -4px; top: 45px; width: 9px; height: 9px; border-radius: 50%; background: var(--fog); }
 .hm-head[data-at="week"]::before, .hm-head[data-at="week"]::after { content: none; }
-.hm-head[data-at="week"] .hm-clock { left: 34px; }
+.hm-head[data-at="week"] .hm-clock { left: 48px; }
+.hm-head[data-at="week"] abbr { display: none; }   /* a week has no clock time to tell in Eastern time */
 .hm-track input { position: absolute; left: 0; top: -60px; width: 100%; height: calc(100% + 60px); margin: 0; opacity: 0; cursor: ew-resize; }
 .hm-track:has(input:focus-visible) { outline: 2px solid var(--amber); outline-offset: -4px; }
-.hm-play { position: absolute; left: calc(var(--pad) - 8px); top: -63px; z-index: 2; display: inline-grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--fog); cursor: pointer; transition: background-color 160ms ease, color 160ms ease, transform 120ms var(--ease-out); }
+.hm-play { position: absolute; left: var(--pad); top: -64px; z-index: 2; display: inline-grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 1px solid rgba(247, 243, 234, 0.5); border-radius: 50%; background: none; color: var(--fog); cursor: pointer; transition: border-color 160ms ease, color 160ms ease, transform 120ms var(--ease-out); }
 .hm-play svg { fill: currentColor; }
 .hm-play:active { transform: scale(0.95); }
 
@@ -229,6 +231,18 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   .hp-cut .hc-mid .hc-say { max-width: 31em; }
 }
 .hp-briefs .p-tag-r { font-size: 21px; }
+/* four briefs are two pairs, one before the band of ink and one after it: a wide card and a narrow one, the second pair turned
+   round. In a pair the two pictures are one height, so their heads and their feet are level and the sentences start level */
+.hp-pair-b { background: none; padding-top: clamp(48px, 5.6vw, 84px); }
+@media (min-width: 1021px) {
+  .hp-briefs.hp-pair { display: grid; column-gap: calc(var(--g) * 2.4); align-items: start; }
+  .hp-pair-a { grid-template-columns: 5fr 7fr; }
+  .hp-pair-b { grid-template-columns: 7fr 5fr; }
+  .hp-pair .hc { min-width: 0; --gut-l: 3.5em; --gut-r: 5.6em; --tag: 13.5px; }
+  .hp-pair .hc-open { display: block; height: auto; }
+  .hp-pair .hp-plot:not(.hp-hundred) { aspect-ratio: auto; height: clamp(210px, 18vw, 264px); }
+  .hp-pair .hc-say { margin-top: 18px; max-width: 29em; font-size: 19px; line-height: 1.34; }
+}
 
 /* the band of ink across the page/* the band of ink across the page: the card that is led by one figure. The figure stands as tall as a headline can, in the ink's
    own accent, its sentence under it, and the picture it is the end of beside them */
@@ -248,8 +262,16 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 .hp-band .hc-n .hp-plot:not(.hp-hundred) { aspect-ratio: auto; height: clamp(270px, 26vw, 384px); }
 .hp-band .hp-plot svg.p-leads { display: block; position: absolute; left: 100%; top: 0; width: 14px; height: 100%; margin-left: 9px; }
 .hp-band .p-leads line { stroke: var(--pd); stroke-width: 1; vector-effect: non-scaling-stroke; }
-.hp-band .p-name { display: block; position: absolute; left: 100%; margin-left: 27px; transform: translateY(-50%); font: 400 12.5px/1 var(--sans); color: var(--pq); white-space: nowrap; }
+.hp-band .p-name { display: block; position: absolute; left: 100%; margin-left: 27px; transform: translateY(-50%); font: 400 13px/1 var(--sans); color: var(--pq); white-space: nowrap; }
 .hp-band .p-name-hot { margin-left: 15px; font-weight: 600; color: var(--ph); }
+/* at a desk the band's figure stands at the end of its own line, as the day's chart's does (one device, used twice), and the
+   sentence alone holds the left */
+@media (min-width: 701px) {
+  .hp-band .hc-n { --gut-r: 178px; }
+  .hp-band .hc-num { grid-column: 2; grid-row: 1 / span 2; align-self: start; justify-self: end; width: 152px; margin: 6px 0 0; font-size: clamp(50px, 4.5vw, 64px); line-height: 1; letter-spacing: -0.03em; position: relative; z-index: 1; pointer-events: none; }
+  .hp-band .p-name-hot { margin-left: 26px; transform: translateY(calc(-50% - 42px)); }
+  .hp-band .hc-say { grid-row: 1 / span 2; align-self: end; margin: 0; max-width: 15em; font-size: clamp(25px, 2.45vw, 35px); line-height: 1.17; letter-spacing: -0.014em; }
+}
 .hp-band .p-line { stroke-width: 2.25; }
 .hp-band .p-hotline { stroke-width: 3.25; }
 .hp-band .p-dot { width: 13px; height: 13px; margin: -6.5px 0 0 -6.5px; }
@@ -269,11 +291,12 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   .hp-close .hc-room-top .hp-plot:not(.hp-hundred) { height: clamp(330px, 33vw, 476px); }
   /* or its lower right, when most of its bars run left: the page's first picture carries its sentence at the upper left, its last at the lower right */
   .hp-close .hc-room-foot { display: block; }
-  .hp-close .hc-room-foot .hc-say { position: absolute; left: 58%; right: 0; bottom: 14%; max-width: 19em; margin: 0; font-size: clamp(21px, 1.9vw, 28px); }
+  .hp-close .hc-room-foot .hc-say { position: absolute; left: 61%; right: 0; bottom: 12%; max-width: 19em; margin: 0; font-size: clamp(21px, 1.9vw, 28px); }
   .hp-close .hc-room-foot .hp-plot:not(.hp-hundred) { height: clamp(320px, 30vw, 432px); }
 }
-.hp-close .p-side { font-size: 14.5px; }
-.hp-close .p-side b { font: 500 26px/1.1 var(--serif); letter-spacing: -0.012em; }
+.hp-close .p-side { display: flex; align-items: baseline; gap: 9px; font-size: 14.5px; line-height: 1; }
+.hp-close .p-side b { font: 500 23px/1 var(--serif); letter-spacing: -0.012em; }
+.hp-close .p-row { font-size: 13px; }
 
 /* ---- a card's picture: its figures stand beside the plot at the height of their marks */
 .hp-plot { position: relative; aspect-ratio: var(--shape, 16 / 9); }
@@ -303,6 +326,10 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 .p-side b { font-weight: 600; color: var(--ph); font-variant-numeric: tabular-nums; }
 .p-side-l { right: 50%; margin-right: 9px; text-align: right; }
 .p-side-r { left: 50%; margin-left: 9px; }
+/* every other bar's name, at the axis, on the side its bar does not run to */
+.p-row { position: absolute; transform: translateY(-50%); font-size: 12.5px; line-height: 1; color: var(--pq); white-space: nowrap; }
+.p-row-l { right: 50%; margin-right: 9px; }
+.p-row-r { left: 50%; margin-left: 9px; }
 .hp-ends { display: flex; justify-content: space-between; gap: 12px; margin-top: 10px; font-size: 13px; line-height: 1.2; color: var(--pq); font-variant-numeric: tabular-nums; }
 .hp-ends b { font-weight: 600; color: var(--pm); }
 /* ranked bars: each a thin rule as long as its figure, the figure at its tip */
@@ -362,6 +389,8 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 /* ---- the foot */
 .hp-foot { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 24px var(--pad) 30px; border-top: 1px solid var(--rule); font-size: 15px; }
 .hp-foot nav { display: flex; gap: 28px; }
+.hp-name { display: flex; align-items: center; gap: 14px; }
+.hp-name span { font-size: 14px; color: #6B695F; }
 .hp-foot a { font-weight: 500; }
 
 /* ---- what answers a pointer, only where there is one */
@@ -369,7 +398,7 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   .hp-head nav a:hover, .hp-foot a:hover { background-size: 100% 2px; }
   .hp-foot a { background: linear-gradient(var(--cardinal), var(--cardinal)) 0 100% / 0 2px no-repeat; padding: 6px 0; transition: background-size 180ms var(--ease-out); }
   .hp-ask:hover { background-color: var(--cardinal); }
-  .hm-play:hover { color: var(--amber); }
+  .hm-play:hover { color: var(--amber); border-color: var(--amber); }
   .hp-door:hover .t-fig { box-shadow: 0 1px 0 var(--amber); }
   .hp-door:hover { background-size: 100% 1px; }
   .hp-mark:hover { color: var(--cardinal); }
@@ -427,7 +456,9 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   .t-fig { font-size: 22px; padding-bottom: 3px; }
   .t-fig small { font-size: 11.5px; }
   .hm-ext { display: none; }
-  .hm-play { top: -60px; }
+  .hm-play { top: -62px; }
+  .hm-head[data-at="week"] .hm-when { display: none; }
+  .hm-tie { font-size: 5.9px; }
   .hm-mw { font-size: 23px; }
   /* the sheet, one card under another, each still in its own form */
   .hp-sheet { padding-block: 34px 38px; }
@@ -453,7 +484,12 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   .hp-close .hc-say { margin: 22px 0 0; font-size: 22px; }
   .hp-close .hc-open { order: -1; }
   .hp-close .hp-plot:not(.hp-hundred) { height: 270px; }
-  .hp-close .p-side b { font-size: 21px; }
+  .hp-close .p-side { font-size: 13px; gap: 7px; }
+  .hp-close .p-side b { font-size: 19px; }
+  .hp-close .p-row { font-size: 12px; }
+  .hp-briefs .hc-s { --gut-l: 4.5em; --gut-r: 6.2em; }
+  .hp-name { flex-direction: column; align-items: flex-start; gap: 7px; }
+  .hp-name span { white-space: nowrap; font-size: 13px; }
 }
 
 /* ---- the reduced-motion twins: nothing travels; what appeared by moving appears by a short fade, all together; the map stands at the
@@ -465,7 +501,8 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   .hp-count::after { content: none; animation: none; }
   .hm-dots { animation: none; stroke-dasharray: 0.01 9; }
   .hm-slow, .hm-fast { animation: none; }
-  .hm-line, .hm-dots, .hm-head, .hm-inked, .hm-front, .hm-node, .hm-done, .t-fig { transition: none; }
+  .hm-line, .hm-dots, .hm-head, .hm-ink, .hm-node, .hm-done, .t-fig { transition: none; }
+  .hp-figure { animation: none; }
   .hp-tick > [data-new] { animation: hp-fade 200ms ease-out both; }
   .hc-plate, .hm-play, .hp-door, .hp-head nav a, .hp-foot a, .hp-ask, .hp-mark, .hc-say { transition: none; }
   .hc-open:hover .hc-plate, .hc-open:focus-visible .hc-plate, .hc-open:active .hc-plate { transform: none; }
