@@ -31,14 +31,14 @@ REACT = os.path.isdir(os.path.join(SITE, "node_modules", "react"))
 LIVE = ["know-your-grid", "prices-and-your-bill", "when-the-grid-broke", "storage-and-taxes", "networks-and-money"]
 
 # page file -> the sentences of chain 1010 it must draw (the item in brackets)
+# chain 1015 (session 49402): three sentences are not in this list on this branch, because their items are not landed:
+# TEA-13 and TEA-14 (when-the-grid-broke: "The two baseline days are 24 December 2021 and 25 December 2020, when offices
+# and factories were shut." and "Each reached the cap of its day: 9,000 dollars in 2021, and 5,000 since 1 January
+# 2022."), which wait with BAT-04, and TEA-11 (networks-and-money: "with perfect foresight of energy prices?"), which
+# waits with BAT-14. Each comes back into the list with its item
 DRAWN = {
-    "when-the-grid-broke": [
-        "The two baseline days are 24 December 2021 and 25 December 2020, when offices and factories were shut.",      # TEA-13
-        "Each reached the cap of its day: 9,000 dollars in 2021, and 5,000 since 1 January 2022.",                      # TEA-14
-    ],
     "networks-and-money": [
         "Its exports are about the output of the Palo Verde nuclear plant, which stands in its area and belongs mostly to other utilities.",   # TEA-24
-        "with perfect foresight of energy prices?",                                                                     # TEA-11
         "the average of the same dates in 2019 and 2020",                                                               # TEA-12
     ],
     "prices-and-your-bill": ["hubs outside California: ERCOT hub average, ERCOT Houston load zone, ERCOT North load zone, SPP North hub."],   # TEA-08

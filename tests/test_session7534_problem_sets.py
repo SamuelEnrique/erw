@@ -37,7 +37,9 @@ class TheReplication(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
         # chain 1010 (the export of 29 December 2026): the kept record was made again after the sets' fixes (TEA-01 to
         # TEA-24), so the count is that record's: 152 checks where the record of 16 November had 146
-        self.assertIn("152 checks (figures by check key, and answers in words): 152 pass, 0 named, 0 differ", r.stdout)
+        # chain 1015 (session 49402): 150 on this branch, which does not hold TEA-13 and TEA-14 (they wait with BAT-04,
+        # an owner's item); their two checks come back, and this line reads 152 again, when they land
+        self.assertIn("150 checks (figures by check key, and answers in words): 150 pass, 0 named, 0 differ", r.stdout)
         # session 8905 (chain 590, data request 561): every edition held is compared, so the counts grow with each new
         # edition: none may differ, and the only figures named are the network hour's three of set E in each edition
         m = re.search(r"the dated edition: (\d+) figures: (\d+) pass, (\d+) named, (\d+) differ", r.stdout)
