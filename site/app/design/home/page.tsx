@@ -9,9 +9,9 @@ import type { Metadata } from "next";
 import { IBM_Plex_Sans, Source_Serif_4 } from "next/font/google";
 import { Num } from "@/components/Num";
 import markets from "@/data/markets.json";
-import { latestPrices, newest, storageUnits } from "@/lib/data";
+import { daysAgo, latestPrices, newest, renderTime, series, storageUnits, type SeriesRow } from "@/lib/data";
 import { utc } from "@/lib/format";
-import { required } from "@/lib/supabase";
+import { attempt, required } from "@/lib/supabase";
 import { todayPacific } from "@/lib/dailyrules";
 import { cards, day, fact, factSource, factWhen, mapData, weekWords, type Card } from "./facts";
 import { Foot, Head } from "./Head";
@@ -34,35 +34,60 @@ const usd = (v: number) => `${v < 0 ? MINUS : ""}$${Math.abs(v).toFixed(2)}`;
 const gw = (mw: number, places: number) => (mw / 1000).toLocaleString("en-US", { minimumFractionDigits: places, maximumFractionDigits: places });
 const monthOf = (ym: string) => `${["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][Number(ym.slice(5, 7)) - 1]} ${ym.slice(0, 4)}`;
 
-type Tile = { id: string; label: string; href: string; unit: string; figure: ReactNode | null; what: string; when: string; source: SourceInfo };
+type Dir = { up: boolean; said: string };
+type Tile = { id: string; label: string; href: string; unit: string; figure: ReactNode | null; what: string; when: string; source: SourceInfo; dir?: Dir | null };
+type Run = { ok: true; data: SeriesRow[] } | { ok: false; reason: string };
+
+const DAY_MS = 86_400_000;
+/** Which way a figure moved against an earlier reading of its own: for a daily price the reading before it, otherwise the reading a
+ *  day earlier (the same hour or interval, within forty minutes). Null when that read failed, holds no such reading, or the two read
+ *  the same as written: then no mark is drawn. An ornament to the figure (attempt), never the figure; the earlier reading is named in
+ *  the figure's source card. */
+function dirOf(r: Run, last: { ts_utc: string; value: number } | null | undefined, daily: boolean, say: (v: number) => string): Dir | null {
+  if (!r.ok || !last) return null;
+  const t = Date.parse(last.ts_utc), want = t - DAY_MS, off = (x: SeriesRow) => Math.abs(Date.parse(x.ts_utc) - want);
+  const rows = r.data.filter((x) => typeof x.value === "number" && Number.isFinite(x.value) && Date.parse(x.ts_utc) < t).sort((a, b) => a.ts_utc.localeCompare(b.ts_utc));
+  const before = daily ? rows[rows.length - 1] : [...rows].sort((a, b) => off(a) - off(b))[0];
+  if (!before || (!daily && off(before) > 2_400_000) || say(before.value) === say(last.value)) return null;
+  const up = last.value > before.value;
+  return { up, said: `${up ? "up" : "down"} from ${say(before.value)} ${daily ? `on ${day(before.ts_utc)}` : "a day earlier"}` };
+}
 
 /** The five figures, each read from the live set on this render and checked by scripts/check-values.mjs under its key. A figure the
  *  live set does not hold reads "no data"; none is ever filled in. Power is Texas's: the grids whose prices are held show none here. */
+const p0 = (latest: { ok: true; data: { entity: string; variable: string; ts_utc: string; value: number }[] } | { ok: false; reason: string }, entity: string) => (latest.ok ? latest.data.find((r) => r.entity === entity) : undefined);
 async function tiles(): Promise<Tile[]> {
-  const f = markets.fuels, TEXAS = "ercot:HB_HUBAVG";
-  const [latest, gas, oil, demand, fleet] = await Promise.all([
+  const f = markets.fuels, TEXAS = "ercot:HB_HUBAVG", rt = markets.isos.find((m) => m.main === TEXAS)?.rt, now = renderTime();
+  const [latest, gas, oil, demand, fleet, powerRun, gasRun, oilRun, demandRun] = await Promise.all([
     required(latestPrices),
     required(() => newest(f.table, "eia:henry_hub", f.variable)),
     required(() => newest(f.table, "eia:wti_cushing", f.variable)),
     required(() => newest("eia930_all_demand", "eia930:US48", "demand_mw")),
     required(storageUnits),
+    attempt(() => (rt ? series(rt.table, { entity: TEXAS, variable: rt.variable, market: rt.market, since: daysAgo(2, now) }) : Promise.resolve([] as SeriesRow[]))),
+    attempt(() => series(f.table, { entity: "eia:henry_hub", variable: f.variable, since: daysAgo(14, now) })),
+    attempt(() => series(f.table, { entity: "eia:wti_cushing", variable: f.variable, since: daysAgo(14, now) })),
+    attempt(() => series("eia930_all_demand", { entity: "eia930:US48", variable: "demand_mw", since: daysAgo(3, now) })),
   ]);
+  const moved = { power: dirOf(powerRun, p0(latest, TEXAS), false, usd), gas: dirOf(gasRun, gas.ok ? gas.data : null, true, usd), oil: dirOf(oilRun, oil.ok ? oil.data : null, true, usd),
+    demand: dirOf(demandRun, demand.ok ? demand.data : null, false, (v) => `${gw(v, 0)} GW`) };
+  const then = (when: string, d: Dir | null) => (d ? `${when}; ${d.said}` : when);
   const p = latest.ok ? latest.data.find((r) => r.entity === TEXAS) : undefined;
   const op = fleet.ok ? fleet.data.filter((u) => u.status === "operating") : [], opMw = Math.round(op.reduce((a, u) => a + (u.capacity_mw ?? 0), 0) * 10) / 10, vintage = op.map((u) => u.vintage ?? "").sort().pop() ?? "";
   const EIA = "U.S. Energy Information Administration";
   return [
     { id: "power", label: "Texas power", href: "/prices?tab=ercot", unit: "/MWh", what: "Texas wholesale power, ERCOT's hub average, real time",
       figure: p ? <Num check={`latest_prices|${p.entity}|${p.variable}|${p.ts_utc}`} raw={p.value}><Tick text={usd(p.value)} /></Num> : null,
-      when: p ? `the interval from ${utc(p.ts_utc)}` : "not held", source: { name: "Electric Reliability Council of Texas (ERCOT)", tables: ["latest_prices"], read: "" } },
+      when: then(p ? `the interval from ${utc(p.ts_utc)}` : "not held", moved.power), dir: moved.power, source: { name: "Electric Reliability Council of Texas (ERCOT)", tables: ["latest_prices"], read: "" } },
     { id: "gas", label: "Natural gas", href: "/board", unit: "/MMBtu", what: "Natural gas at Henry Hub, daily spot price",
       figure: gas.ok && gas.data ? <Num check={`series|${f.table}|eia:henry_hub|${f.variable}|newest`} raw={gas.data.value}><Tick text={usd(gas.data.value)} /></Num> : null,
-      when: gas.ok && gas.data ? day(gas.data.ts_utc) : "not held", source: { name: EIA, tables: [f.table], read: "" } },
+      when: then(gas.ok && gas.data ? day(gas.data.ts_utc) : "not held", moved.gas), dir: moved.gas, source: { name: EIA, tables: [f.table], read: "" } },
     { id: "oil", label: "US oil", href: "/supply", unit: "/bbl", what: "Crude oil, WTI at Cushing, daily spot price",
       figure: oil.ok && oil.data ? <Num check={`series|${f.table}|eia:wti_cushing|${f.variable}|newest`} raw={oil.data.value}><Tick text={usd(oil.data.value)} /></Num> : null,
-      when: oil.ok && oil.data ? day(oil.data.ts_utc) : "not held", source: { name: EIA, tables: [f.table], read: "" } },
+      when: then(oil.ok && oil.data ? day(oil.data.ts_utc) : "not held", moved.oil), dir: moved.oil, source: { name: EIA, tables: [f.table], read: "" } },
     { id: "demand", label: "US demand", href: "/grid", unit: "GW", what: "Power in use across the Lower 48, the newest hour held",
       figure: demand.ok && demand.data ? <Num check="series|eia930_all_demand|eia930:US48|demand_mw|newest" raw={demand.data.value}><Tick text={gw(demand.data.value, 0)} /></Num> : null,
-      when: demand.ok && demand.data ? `the hour from ${utc(demand.data.ts_utc)}` : "not held", source: { name: `${EIA}, Form EIA-930`, tables: ["eia930_all_demand"], read: "" } },
+      when: then(demand.ok && demand.data ? `the hour from ${utc(demand.data.ts_utc)}` : "not held", moved.demand), dir: moved.demand, source: { name: `${EIA}, Form EIA-930`, tables: ["eia930_all_demand"], read: "" } },
     { id: "batteries", label: "Batteries", href: "/storage", unit: "GW", what: "Batteries operating in the US, nameplate power, a few standby and out-of-service units among them",
       figure: fleet.ok && op.length ? <Num check="storage|mw|operating" raw={opMw}><Tick text={gw(opMw, 1)} /></Num> : null,
       when: vintage ? `EIA's list of ${monthOf(vintage)}` : "EIA's newest monthly list", source: { name: `${EIA}, monthly generator inventory (Form EIA-860M)`, tables: ["storage_capacity"], read: "" } },
@@ -123,6 +148,8 @@ export default async function Home() {
   const feature = cards.find((c) => c.kind !== "chart" && formOf(c.pic, false) === "n"), rest = cards.filter((c) => c !== feature);
   const lead = rest[0], after = rest.slice(1), closer = after.find((c) => c.pic.type === "diverging") ?? (after.length > 2 ? after[after.length - 1] : undefined);
   const briefs = after.filter((c) => c !== closer);
+  // of three briefs, the first drawn over time is set wide and the other two small beside it, one above the other
+  const mid = briefs.length === 3 ? briefs.find((c) => ["line", "area", "ribbon", "stack", "columns", "stairs"].includes(c.pic.type)) : undefined;
   const formed = (c: Card, extra?: string) => <CardOf key={c.id} c={c} form={formOf(c.pic, c.kind === "chart")} extra={extra} />;
   return (
     <div className={`hp ${serif.variable} ${sans.variable}`} data-design="home">
@@ -144,17 +171,16 @@ export default async function Home() {
           <li key={t.id} className="hp-tile">
             <a href={t.href} className="hp-door" title={t.what}>
               <span className="t-label">{t.label}</span>
-              <span className="t-fig">{t.figure ?? <span className="t-none">no data</span>}{t.figure !== null && <small>{t.unit}</small>}</span>
+              <span className="t-fig">{t.figure !== null && t.dir && <i className={`t-dir t-${t.dir.up ? "up" : "down"}`} role="img" aria-label={t.dir.said} />}{t.figure ?? <span className="t-none">no data</span>}{t.figure !== null && <small>{t.unit}</small>}</span>
             </a>
             <Source id={`tile-${t.id}`} what={t.what} info={t.source} when={t.when} />
           </li>
         ))}
         </ul>
-        <i className="hp-more" aria-hidden="true" />
       </section>
 
       {lead && <section className="hp-sheet hp-top" data-home-cards="1" aria-label="From the warehouse">{formed(lead, `hc-first hc-room-${roomOf(lead)}`)}</section>}
-      {briefs.length > 0 && <section className="hp-sheet hp-briefs" aria-label="In brief">{briefs.map((c) => formed(c))}</section>}
+      {briefs.length > 0 && <section className={`hp-sheet hp-briefs${mid ? " hp-cut" : ""}`} aria-label="In brief">{briefs.map((c) => formed(c, mid ? (c === mid ? "hc-mid" : "hc-side") : undefined))}</section>}
       {feature && <section className="hp-band" aria-label="One figure"><div className="hp-band-in">{formed(feature)}</div></section>}
       {closer && <section className="hp-sheet hp-close" aria-label="To close">{formed(closer, `hc-room-${roomOf(closer)}`)}</section>}
 
