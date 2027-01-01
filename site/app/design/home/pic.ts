@@ -37,3 +37,7 @@ export function figureOf(pic: Pic): { said: string; digits: string } | null {
 
 /** What a source card says: who published it, the warehouse tables it was computed from, and the day it was read. */
 export type SourceInfo = { name: string; tables: string[]; read: string; note?: string };
+
+const NBSP = String.fromCharCode(0xa0);
+/** Pairs a line may not break inside: "USD 6.29", "14 to 20 December", "362 kg". The same words, joined by spaces that do not break. */
+export const tied = (s: string) => s.replace(/\b(USD) (?=\d)/g, `$1${NBSP}`).replace(/(\d) to (\d+) (?=[A-Z])/g, `$1${NBSP}to${NBSP}$2${NBSP}`).replace(/(\d) (?=[A-Z][a-z]+\b[,.]?( |$))/g, `$1${NBSP}`).replace(/(\d) (?=(kg|MW|percent)\b)/g, `$1${NBSP}`);

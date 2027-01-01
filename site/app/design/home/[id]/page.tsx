@@ -7,6 +7,7 @@ import { notFound } from "next/navigation";
 import { IBM_Plex_Sans, Source_Serif_4 } from "next/font/google";
 import { cards, day } from "../facts";
 import { Foot, Head } from "../Head";
+import { tied } from "../pic";
 import { Picture } from "../Picture";
 import "../home.css";
 
@@ -33,7 +34,7 @@ export default async function CardPage({ params }: { params: Promise<{ id: strin
         </div>
         <article className="ha-text">
           <p className="ha-date"><time dateTime={c.date}>{day(c.date)} {c.date.slice(0, 4)}</time></p>
-          <h1 className="ha-say" style={vars({ viewTransitionName: `hp-say-${c.id}` })}>{c.sentence}</h1>
+          <h1 className="ha-say" style={vars({ viewTransitionName: `hp-say-${c.id}` })}>{tied(c.sentence)}</h1>
           {c.source.note && <p className="ha-note">{c.source.note}</p>}
           <dl className="ha-facts">
             <dt>Publisher</dt><dd>{c.source.name}</dd>

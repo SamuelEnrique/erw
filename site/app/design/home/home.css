@@ -1,8 +1,8 @@
 /* Chain 1017 (session 49600): the home page preview's looks and motion, all scoped to .hp.
-   The first screen is one poster in ink: the map seen from close by the region the fact is about, that region lit from the places
-   where its ties land by as much as each is carrying, the fact set on clean ink to its west with its number in the region's own
+   The first screen is one poster in ink: the map seen from close by the region the fact is about, that region inked by hatching from the
+   places where its ties land, as far as each one's power reaches, the fact set on clean ink to its west with its number in the region's own
    amber, the week's curve lying along the foot of the map with the hour travelling along it, and under that the five live figures
-   set as one line. Then the sheet, in four weights: the day's chart across the whole page; three briefs on one line, each under
+   set as one line of type. Then the sheet, in four weights: the day's chart across the whole page; three briefs on one line, each under
    its own rule; one band of ink for the card that is led by a single figure; and one wide picture to close on.
    One accent to a ground, and one job for it: amber on ink, cardinal on paper, each only on the thing a picture is about (and that
    same figure in the sentence) or, on the first screen, on what is live.
@@ -23,8 +23,8 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   --ink: #2E2D29; --fog: #F7F3EA; --paper: #FFFFFF; --cardinal: #8C1515; --amber: #F2A33A; --rule: #D9D3C5; --quiet: #5F5B53; --dusk: #B5AE9E; --mark: #8F897B;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
   --serif: var(--f-serif), Georgia, serif; --sans: var(--f-sans), system-ui, sans-serif;
-  --head: 68px; --tiles: 94px; --week: 116px; --pad: clamp(20px, 4vw, 56px); --g: clamp(20px, 2.4vw, 36px);
-  --band: clamp(640px, calc(100svh - var(--head)), 880px);
+  --head: 68px; --tiles: 62px; --week: 116px; --pad: clamp(20px, 4vw, 56px); --g: clamp(20px, 2.4vw, 36px);
+  --band: clamp(600px, calc(100svh - var(--head)), 880px);
   /* a picture's colours on paper: its marks, the one that matters, the quiet ones, a wash, the baseline, its small words */
   --plate: var(--paper); --pm: var(--ink); --ph: var(--cardinal); --pd: #CFC8B8; --pw: #F3EFE4; --pb: #BDB5A2; --pq: var(--quiet);
   background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.5; font-optical-sizing: auto; font-feature-settings: "kern" 1;
@@ -52,17 +52,21 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 .hm-plane { position: absolute; inset: 0; }
 .hm-plane svg { display: block; width: 100%; height: 100%; }
 /* the map's foot goes down into the ink the week's curve lies on */
-.hm-plane::after { content: ""; position: absolute; inset: auto 0 0 0; height: calc(var(--week) + 110px); background: linear-gradient(rgba(46, 45, 41, 0), var(--ink) 74%); pointer-events: none; }
+.hm-plane::after { content: ""; position: absolute; inset: auto 0 0 0; height: calc(var(--week) + 170px); background: linear-gradient(rgba(46, 45, 41, 0), var(--ink) 58%); pointer-events: none; }
 .hm-ground { fill: #383732; stroke: var(--ink); stroke-width: 0.6; }
-/* the fact's region: a thin amber coast and a dim ground, and over the ground the light each tie throws in from where it lands */
-.hm-home { fill: var(--amber); stroke: var(--amber); stroke-width: 0.45; transition: fill-opacity 420ms linear, stroke-opacity 420ms linear; }
-.hm-light { pointer-events: none; transition: opacity 420ms linear; }
+/* the fact's region: a thin amber coast and a dim ground, and over the ground fine hatching as far as each tie's power reaches from
+   where it lands (one tie's lines lean one way, the other's the other, so they cross where both reach) */
+.hm-home { fill: var(--amber); stroke: var(--amber); stroke-width: 0.45; transition: fill-opacity 270ms linear, stroke-opacity 270ms linear; }
+.hm-ink { stroke: var(--amber); stroke-width: 0.46; }
+.hm-reach { transition: r 270ms linear; }
+/* where a tie sets out from, when that place is on the map */
+.hm-from { fill: var(--ink); stroke: var(--amber); stroke-width: 0.45; stroke-opacity: 0.85; }
 .hm-states { fill: none; stroke: #46453F; stroke-width: 0.25; }
 .hm-outline { fill: none; stroke: #6B695F; stroke-width: 0.4; }
 /* the region's ties: a track as wide as the power crossing, and points of light running along it, a slow sparse run in a quiet hour
    giving way to a quick close one in a full hour (the two are crossed by opacity, so neither ever changes speed in the middle) */
-.hm-line { fill: none; stroke: var(--amber); stroke-opacity: 0.2; stroke-linecap: round; transition: stroke-width 140ms linear, opacity 140ms linear; }
-.hm-dots { fill: none; stroke: var(--amber); stroke-linecap: round; transition: stroke-width 140ms linear, opacity 140ms linear; }
+.hm-line { fill: none; stroke: var(--amber); stroke-opacity: 0.2; stroke-linecap: round; transition: stroke-width 90ms linear, opacity 90ms linear; }
+.hm-dots { fill: none; stroke: var(--amber); stroke-linecap: round; transition: stroke-width 90ms linear, opacity 90ms linear; }
 .hm-slow { stroke-dasharray: 0.01 13; animation: hm-flow 2400ms linear infinite; }
 .hm-fast { stroke-dasharray: 0.01 6.5; animation: hm-flow-fast 900ms linear infinite; }
 .hm[data-playing="false"] :is(.hm-dots, .hm-ring), .hm[data-seen="false"] :is(.hm-dots, .hm-ring) { animation-play-state: paused; }
@@ -80,50 +84,55 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 /* the fact reads on clean ink: the ground to the map's west is put out behind it, and the neighbours come up out of the dark */
 .hp-first::after { content: ""; position: absolute; inset: 0 auto var(--tiles) 0; width: 64%; background: linear-gradient(90deg, var(--ink) 0, var(--ink) 50%, rgba(46, 45, 41, 0) 100%); pointer-events: none; z-index: 1; }
 
-.hp-lead { position: absolute; left: var(--pad); bottom: calc(var(--tiles) + var(--week) + 96px + clamp(12px, 2.6vh, 30px)); z-index: 2; }
+.hp-lead { position: absolute; left: var(--pad); bottom: calc(var(--tiles) + var(--week) + 34px + clamp(24px, 4.6vh, 50px)); z-index: 2; }
 .hp-fact { font-family: var(--serif); font-weight: 480; font-size: clamp(40px, 4.9vw, 76px); line-height: 1.03; letter-spacing: -0.022em; }
 .hp-l { display: block; overflow: hidden; padding: 0.12em 0 0.09em; margin: -0.12em 0 -0.09em; }
 .hp-l > span { display: block; }
-/* the fact's number is the region's colour: the two are one thing. It counts up once, in CSS: the real figure holds its place and is
-   what a screen reader hears; the counter is drawn over it */
+/* the fact's number is the region's colour: the two are one thing. It counts up once, in CSS, within its own number of digits (from 10 to
+   18, so the line never shifts): the real figure holds its place and is what a screen reader hears; the counter is drawn over it */
 .hp-figure { color: var(--amber); }
 .hp-count { position: relative; display: inline-block; font-variant-numeric: tabular-nums lining-nums; }
 .hp-count > span { color: transparent; }
-.hp-count::after { counter-reset: n var(--hp-n); content: counter(n); content: counter(n) / ""; position: absolute; right: 0; top: 0; color: var(--amber); animation: hp-count 900ms var(--ease-out) both; }
-@keyframes hp-count { from { --hp-n: 0; } to { --hp-n: var(--to); } }
+.hp-count::after { counter-reset: n var(--hp-n); content: counter(n); content: counter(n) / ""; position: absolute; right: 0; top: 0; color: var(--amber); animation: hp-count 700ms var(--ease-out) both; }
+@keyframes hp-count { from { --hp-n: var(--from, 0); } to { --hp-n: var(--to); } }
 @keyframes hp-fade { from { opacity: 0; } }
 
 /* the week: what was coming into the region, hour by hour, as a curve along the foot of the map, amber as far as the hour showing;
-   a hairline travels along it with the hour written at its top, and the whole of it can be dragged */
+   a hairline travels along it with the hour written at its top, and can be dragged; the player's button stands where the week begins */
 .hm-week { position: absolute; left: 0; right: 0; bottom: 0; height: var(--week); z-index: 3; }
-.hm-track { position: absolute; inset: 0; container-type: inline-size; }
+.hm-track { position: absolute; inset: 0 0 0 calc(var(--pad) + 58px); container-type: inline-size; }
 .hm-track svg { display: block; width: 100%; height: 100%; }
 .hm-curve { fill: none; stroke: var(--fog); stroke-opacity: 0.34; stroke-width: 1.25; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-.hm-under { fill: var(--fog); fill-opacity: 0.045; stroke: none; }
-.hm-done { position: absolute; inset: 0; transition: clip-path 140ms linear; }
+.hm-under { fill: none; stroke: none; }
+.hm-done { position: absolute; inset: 0; transition: clip-path 90ms linear; }
 .hm-done .hm-curve { stroke: var(--amber); stroke-opacity: 1; stroke-width: 1.75; }
 .hm-done .hm-under { fill: var(--amber); fill-opacity: 0.17; }
-.hm-head { position: absolute; left: 0; top: -34px; bottom: 0; width: 0; pointer-events: none; transition: transform 140ms linear; }
+.hm-head { position: absolute; left: 0; top: -34px; bottom: 0; width: 0; pointer-events: none; transition: transform 90ms linear; }
 .hm-head::before { content: ""; position: absolute; left: 0; top: 22px; bottom: 0; width: 1px; background: var(--fog); opacity: 0.75; }
 .hm-clock { position: absolute; left: 8px; top: 0; font-size: 13.5px; line-height: 18px; font-variant-numeric: tabular-nums; color: var(--fog); white-space: nowrap; }
 .hm-clock abbr { text-decoration: none; color: var(--dusk); }
 .hm-head[data-at="late"] .hm-clock { left: auto; right: 8px; }
-.hm-head[data-at="week"]::before { content: none; }
-.hm-head[data-at="week"] .hm-clock { left: var(--pad); }
+/* the grip: the travelling line can be dragged along the week */
+.hm-head::after { content: ""; position: absolute; left: -4px; top: 19px; width: 9px; height: 9px; border-radius: 50%; background: var(--fog); }
+.hm-head[data-at="week"]::before, .hm-head[data-at="week"]::after { content: none; }
+.hm-head[data-at="week"] .hm-clock { left: 0; }
 .hm-track input { position: absolute; left: 0; top: -34px; width: 100%; height: calc(100% + 34px); margin: 0; opacity: 0; cursor: ew-resize; }
 .hm-track:has(input:focus-visible) { outline: 2px solid var(--amber); outline-offset: -4px; }
-.hm-play { position: absolute; left: var(--pad); top: -94px; z-index: 2; display: inline-grid; place-items: center; width: 38px; height: 38px; padding: 0; border: 1px solid rgba(247, 243, 234, 0.55); border-radius: 50%; background: var(--ink); color: var(--fog); cursor: pointer; transition: background-color 160ms ease, color 160ms ease, transform 120ms var(--ease-out); }
+.hm-play { position: absolute; left: var(--pad); top: 46px; z-index: 2; display: inline-grid; place-items: center; width: 38px; height: 38px; padding: 0; border: 1px solid rgba(247, 243, 234, 0.55); border-radius: 50%; background: var(--ink); color: var(--fog); cursor: pointer; transition: background-color 160ms ease, color 160ms ease, transform 120ms var(--ease-out); }
 .hm-play svg { fill: currentColor; }
 .hm-play:active { transform: scale(0.95); }
 
-/* ---- the five figures: one set line along the foot of the poster, five equal measures, each a door into a tool */
-.hp-tiles { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; display: grid; grid-template-columns: repeat(5, 1fr); column-gap: 20px; align-items: center; height: var(--tiles); padding: 0 var(--pad); border-top: 1px solid rgba(247, 243, 234, 0.2); background: var(--ink); overflow-x: auto; scrollbar-width: none; }
-.hp-tile { display: flex; align-items: flex-end; min-width: 0; }
-.hp-door { display: grid; grid-template-columns: max-content; row-gap: 7px; padding: 2px 0 6px; white-space: nowrap; background: linear-gradient(var(--fog), var(--fog)) 0 100% / 0 1px no-repeat; transition: background-size 220ms var(--ease-out); }
-.t-label { font-size: 13.5px; line-height: 1.2; color: var(--dusk); }
-.t-fig { font-family: var(--serif); font-size: 33px; line-height: 1; letter-spacing: -0.018em; font-variant-numeric: tabular-nums lining-nums; color: var(--fog); }
-.t-fig small { font-family: var(--sans); font-size: 12.5px; letter-spacing: 0; color: var(--dusk); margin-left: 5px; }
+/* ---- the five figures: one line of type along the foot of the poster, as a paper sets its markets line: name and figure on one
+   baseline, each at its own width, thin rules between; each a door into a tool */
+.hp-tiles { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; display: flex; align-items: center; height: var(--tiles); padding: 0 var(--pad); border-top: 1px solid rgba(247, 243, 234, 0.2); background: var(--ink); overflow-x: auto; scrollbar-width: none; }
+.hp-tile { display: flex; align-items: baseline; flex: none; padding-right: clamp(14px, 2vw, 30px); }
+.hp-tile + .hp-tile { padding-left: clamp(14px, 2vw, 30px); border-left: 1px solid rgba(247, 243, 234, 0.24); }
+.hp-door { display: flex; align-items: baseline; gap: 10px; padding: 3px 0 4px; white-space: nowrap; background: linear-gradient(var(--fog), var(--fog)) 0 100% / 0 1px no-repeat; transition: background-size 220ms var(--ease-out); }
+.t-label { font-size: 14px; line-height: 1.2; color: var(--dusk); }
+.t-fig { font-family: var(--serif); font-size: 25px; line-height: 1; letter-spacing: -0.014em; font-variant-numeric: tabular-nums lining-nums; color: var(--fog); }
+.t-fig small { font-family: var(--sans); font-size: 12px; letter-spacing: 0; color: var(--dusk); margin-left: 4px; }
 .t-none { font-family: var(--sans); font-size: 15px; color: var(--dusk); }
+.hp-more { display: none; }
 .hp-tick > span { display: inline-block; }
 .hp-tick > [data-new] { animation: hp-roll 260ms var(--ease-out) both; }
 @keyframes hp-roll { from { transform: translateY(45%); opacity: 0; } }
@@ -135,7 +144,7 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 .hp-mark path { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; }
 .hp-mark:has(+ .hp-source:popover-open), .hp-mark:focus-visible { color: var(--cardinal); }
 :is(.hp-first, .hp-band) .hp-mark:has(+ .hp-source:popover-open), :is(.hp-first, .hp-band) .hp-mark:focus-visible { color: var(--amber); }
-.hp-tile .hp-mark { top: auto; align-self: flex-end; margin: 0 0 30px 3px; }
+.hp-tile .hp-mark { top: -0.8em; margin: 0 0 0 2px; }
 .hp-fact .hp-mark { top: -0.58em; font-size: inherit; width: 0.2em; height: 0.16em; margin: 0 0 0 0.05em; }
 .hp-fact .hp-mark svg { width: 0.15em; height: 0.15em; }
 .hp-first:has(.hp-lead .hp-source:popover-open) .hp-fact .hp-mark { color: var(--amber); }
@@ -168,7 +177,7 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
    end. Where the line leaves the plot's upper left empty (page.tsx reads that from its points) the sentence stands there; where it
    does not, the sentence goes under the picture. */
 .hc-first .hc-say { max-width: 25em; margin-top: 22px; font-size: clamp(23px, 2.15vw, 31px); line-height: 1.17; letter-spacing: -0.014em; text-wrap: balance; }
-.hc-lead .hp-axis { font-size: 14px; margin-top: 10px; }
+.hc-lead .hp-axis { font-size: 14px; margin-top: 0; }
 @media (min-width: 701px) {
   .hp-top { max-width: none; padding-inline: 0; padding-bottom: clamp(30px, 3.6vw, 52px); }
   .hc-first { --shape: 16 / 4.7; --gut-l: 0px; --gut-r: calc(var(--pad) + clamp(6.4em, 13vw, 11.6em)); --tag: 15px; }
@@ -181,14 +190,16 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   .hc-first.hc-room-top .hc-say { position: absolute; left: var(--pad); top: 0; width: min(38%, 20.5em); margin: 0; }
 }
 
-/* the briefs: small, on one line, each under its own ink rule; a table stands under its sentence, a picture over it */
-.hp-briefs { display: flex; align-items: flex-start; column-gap: var(--g); padding-top: 0; padding-bottom: clamp(48px, 5.6vw, 84px); }
-.hp-briefs .hc { flex: 1; padding-top: 20px; border-top: 1px solid var(--ink); }
-.hp-briefs .hc-b { flex: 1.22; display: flex; flex-direction: column; }
-.hp-briefs .hc-say { font-size: 17.5px; }
-.hc-b .hc-say { order: -1; margin: -0.12em 0 20px; }
-.hc-s { --gut: 3.3em; --tag: 12.5px; }
-.hp-briefs .hp-plot:not(.hp-hundred) { aspect-ratio: auto; height: clamp(104px, 9vw, 132px); }
+/* the briefs: small, on one line under one rule, in three unequal measures; each a picture or a table standing on one line, its
+   sentence under it, the sentences starting level */
+.hp-briefs { display: flex; align-items: flex-start; column-gap: calc(var(--g) * 1.35); padding-top: 28px; padding-bottom: clamp(48px, 5.6vw, 84px); background: linear-gradient(var(--ink), var(--ink)) var(--pad) 0 / calc(100% - 2 * var(--pad)) 1px no-repeat; }
+.hp-briefs .hc { flex: 4; }
+.hp-briefs .hc-b { flex: 5; }
+.hp-briefs .hc:last-child:not(:first-child) { flex: 3.4; }
+.hp-briefs .hc-open { display: flex; flex-direction: column; justify-content: flex-end; height: clamp(150px, 12.6vw, 182px); }
+.hp-briefs .hc-say { margin-top: 16px; font-size: 17.5px; }
+.hp-briefs .hp-plot:not(.hp-hundred) { aspect-ratio: auto; height: clamp(108px, 9.4vw, 138px); }
+.hc-s { --gut-l: 3.3em; --gut-r: 4.6em; --tag: 12.5px; }
 
 /* the band of ink across the page: the card that is led by one figure. The figure stands as tall as a headline can, in the ink's
    own accent, its sentence under it, and the picture it is the end of beside them */
@@ -219,6 +230,10 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   .hp-close .hc-room-top { display: block; }
   .hp-close .hc-room-top .hc-say { position: absolute; left: 0; top: 0; width: min(36%, 19em); margin: 0; }
   .hp-close .hc-room-top .hp-plot:not(.hp-hundred) { height: clamp(330px, 33vw, 476px); }
+  /* or its lower right, when most of its bars run left: the page's first picture carries its sentence at the upper left, its last at the lower right */
+  .hp-close .hc-room-foot { display: block; }
+  .hp-close .hc-room-foot .hc-say { position: absolute; left: 58%; right: 0; bottom: 14%; max-width: 19em; margin: 0; font-size: clamp(21px, 1.9vw, 28px); }
+  .hp-close .hc-room-foot .hp-plot:not(.hp-hundred) { height: clamp(320px, 30vw, 432px); }
 }
 .hp-close .p-side { font-size: 14.5px; }
 .hp-close .p-side b { font: 500 26px/1.1 var(--serif); letter-spacing: -0.012em; }
@@ -285,6 +300,7 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 @keyframes hp-wipe { from { clip-path: inset(-8% 100% -8% 0); } to { clip-path: inset(-8% -2% -8% 0); } }
 @keyframes hp-wipe-line { from { clip-path: inset(-30px 100% -30px -30px); } to { clip-path: inset(-30px); } }
 @keyframes hp-part { from { clip-path: inset(0 50% 0 50%); } to { clip-path: inset(0 0 0 0); } }
+@keyframes hp-more { to { transform: translateX(150%); } }
 @keyframes hc-climb { from { --hc-n: var(--from); } to { --hc-n: var(--to); } }
 
 /* ---- a card's own page: the picture grown to the page's head, the sentence as the headline */
@@ -327,10 +343,12 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 
 /* ---- narrower sheets */
 @media (max-width: 1180px) {
-  .t-fig { font-size: 27px; }
+  .t-label { font-size: 13px; }
+  .t-fig { font-size: 22px; }
+  .hp-door { gap: 8px; }
 }
 @media (max-width: 1020px) {
-  .t-fig { font-size: 23px; }
+  .t-fig { font-size: 20px; }
   .t-fig small { font-size: 11px; margin-left: 3px; }
   .hp-briefs { flex-wrap: wrap; row-gap: var(--g); }
   .hp-briefs .hc { flex: 1 1 40%; }
@@ -345,35 +363,44 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   .hp-head nav a { font-size: 15px; padding: 10px 0; }
   .hp-head [data-edition] { gap: 10px; font-size: 12.5px; }
   .hp-ask { padding: 6px 16px; }
-  /* on a phone the fact stands above the map, which begins under it; the hour's figure keeps its place beside the region */
+  /* on a phone the fact stands above the map, which begins under it, whole; the hour's figure keeps its place beside the region */
   .hp-lead { left: var(--pad); right: var(--pad); top: 20px; bottom: auto; }
   .hp-fact { font-size: clamp(28px, 8.5vw, 42px); }
-  .hm-plane { inset: 172px 0 0 0; mask-image: linear-gradient(transparent 0, #000 26px); }
+  .hm-plane { inset: 212px 0 0 0; }
+  .hm-plane svg { overflow: visible; }
   .hm-name { display: none; }
   .hm-unit { font-size: 4.8px; }
   .hp-first::after { display: none; }
-  .hm-play { left: auto; right: var(--pad); top: -52px; width: 36px; height: 36px; }
+  .hm-play { top: 22px; width: 34px; height: 34px; }
+  .hm-track { left: calc(var(--pad) + 46px); }
   .hm-head { top: -28px; }
   .hm-head::before { top: 20px; }
   .hm-clock { font-size: 13px; }
   .hm-date, .hm-clock abbr { display: none; }
   .hm-track input { top: -28px; height: calc(100% + 28px); }
-  /* the five figures: a strip that slides, two and a part of a third in view, each with its name above it, its far edge fading */
-  .hp-tiles { display: flex; justify-content: flex-start; column-gap: 0; padding: 0; scroll-snap-type: x mandatory; mask-image: linear-gradient(90deg, #000 84%, transparent); }
-  .hp-tile { flex: 0 0 44%; padding-left: var(--pad); scroll-snap-align: start; }
-  .hp-tile .hp-mark { margin-bottom: 22px; }
-  .hp-door { padding: 0; background: none; }
+  /* the five figures: a strip that slides two at a time, each with its name above it, none cut; the thin bar under it shows how
+     far along the five the strip stands (its thumb is tied to the strip's own scroll) */
+  .hp-first { timeline-scope: --hp-strip; }
+  .hp-tiles { padding: 0; scroll-snap-type: x mandatory; scroll-timeline: --hp-strip x; }
+  .hp-tile { flex: 0 0 50%; align-items: flex-end; padding: 0 0 8px var(--pad); scroll-snap-align: start; }
+  .hp-tile + .hp-tile { padding-left: var(--pad); border-left: 0; }
+  .hp-tile .hp-mark { top: auto; margin: 0 0 20px 3px; }
+  .hp-door { display: grid; grid-template-columns: max-content; gap: 5px; padding: 0; background: none; }
+  .t-label { font-size: 13.5px; }
   .t-fig { font-size: 25px; }
   .t-fig small { font-size: 11.5px; }
+  .hp-more { display: block; position: absolute; left: var(--pad); right: var(--pad); bottom: 8px; z-index: 4; height: 2px; background: rgba(247, 243, 234, 0.16); pointer-events: none; }
+  .hp-more::after { content: ""; position: absolute; inset: 0 60% 0 0; background: var(--dusk); animation: hp-more linear both; animation-timeline: --hp-strip; }
   /* the sheet, one card under another, each still in its own form */
   .hp-sheet { padding-block: 34px 38px; }
   .hc-first { --shape: 16 / 8.5; --gut-l: 3.1em; --gut-r: 5.4em; --tag: 13px; }
   .hc-first .hc-say { margin-top: 18px; font-size: 24px; }
   .hc-first .p-tag-r { font: 480 27px/1 var(--serif); letter-spacing: -0.02em; margin-left: 10px; }
-  .hp-briefs { display: block; padding-top: 0; }
-  .hp-briefs .hc + .hc { margin-top: 32px; }
+  .hp-briefs { display: block; padding-top: 28px; }
+  .hp-briefs .hc + .hc { margin-top: 34px; }
+  .hp-briefs .hc-open { display: block; height: auto; }
   .hp-briefs .hc-say { font-size: 18.5px; }
-  .hp-briefs .hp-plot:not(.hp-hundred) { height: 150px; }
+  .hp-briefs .hp-plot:not(.hp-hundred) { height: 124px; }
   .hp-band-in { padding-block: 44px 40px; }
   .hp-band .hc { display: block; }
   .hp-band .hc-num { font-size: 132px; }
@@ -397,7 +424,8 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   .hm-dots { animation: none; stroke-dasharray: 0.01 9; }
   .hm-slow, .hm-fast { animation: none; }
   .hm-ring { animation: none; opacity: 0; }
-  .hm-line, .hm-dots, .hm-head, .hm-home, .hm-light, .hm-done { transition: none; }
+  .hm-line, .hm-dots, .hm-head, .hm-home, .hm-reach, .hm-done { transition: none; }
+  .hp-more::after { animation: none; }
   .hp-tick > [data-new] { animation: hp-fade 200ms ease-out both; }
   .hc-plate, .hm-play, .hp-door, .hp-head nav a, .hp-foot a, .hp-ask, .hp-mark, .hc-say { transition: none; }
   .hc-open:hover .hc-plate, .hc-open:focus-visible .hc-plate, .hc-open:active .hc-plate { transform: none; }

@@ -2,19 +2,21 @@
 // Chain 1017 (session 49600): the first screen's picture. The week's exchanges of power between EIA's regions, playing by themselves,
 // seen from close by the region the fact is about. Only that region's own ties are drawn: each a track as wide as the power crossing
 // in that hour, points of light running along it the way the power runs (sparse and slow in a quiet hour, quick in a full one), each
-// landing on the region at its own place. The region is lit from those places: each tie throws light into it from where it lands, as
-// much as it is carrying, so a quiet hour leaves the region nearly dark and a full one fills it. The figure beside it says how much. Along the foot of the picture lies the same figure through the whole week, as a curve the hour
+// landing on the region at its own place. The region is inked from those places, as a printer would: fine hatching spreads from
+// where each tie lands as far as the power it is carrying reaches (12 map units and 30 more for every thousand megawatts), one tie's
+// lines leaning one way and the other's the other, so where both reach the ink is crossed and dense. A quiet hour leaves the region
+// nearly bare and a full one covers it. The figure beside it says how much. Along the foot of the picture lies the same figure through the whole week, as a curve the hour
 // travels along, amber as far as the hour showing, with the hour written at the travelling line.
 // The motion is CSS (dashed strokes whose offset a keyframe moves; widths, light and the travelling line ease from one hour to the
-// next); the script only tells the picture which hour it is, 140 ms an hour, and stops when the picture is off the screen. With
+// next); the script only tells the picture which hour it is, 90 ms an hour (the week in fifteen seconds), and stops when the picture is off the screen. With
 // reduced motion asked for, the week's average stands still until the reader presses Play.
-import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type CSSProperties } from "react";
 
 export type WireLink = { a: string; b: string; abroad: boolean; from: number[]; to: number[]; mw: (number | null)[] };
 export type WireRegion = { id: string; name: string; x: number; y: number; ground: string };
 export type WireData = { outline: string; states: string; regions: WireRegion[]; links: WireLink[]; hours: string[]; home: string; homeName: string };
 
-const W = 975, HOUR_MS = 140;
+const W = 975, HOUR_MS = 90;
 /** The camera: a window of the map 440 units wide (the whole is 975), set so that the fact's region stands four fifths of the way across
  *  and two fifths of the way down, its northern edge and the tie from the north running off the top. The browser keeps the window's top
  *  right corner in place and cuts what a narrower screen cannot show. */
@@ -33,7 +35,7 @@ type P = [number, number];
 const mix = (a: P, b: P, t: number): P => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
 /** A pair's arc: a quadratic curve bowed to one side, and further out where it would pass close by a third region (as ../front/Lead.tsx
  *  bows it), then cut short of the fact's region, whichever end that is, so the tie lands at a place of its own. */
-function arcOf(l: WireLink, others: P[], home: string): { d: string; land: P } {
+function arcOf(l: WireLink, others: P[], home: string): { d: string; land: P; from: P } {
   const [x0, y0] = l.from, [x1, y1] = l.to, dx = x1 - x0, dy = y1 - y0, side = dx >= 0 ? 1 : -1;
   const near = (b: number) => Math.min(...others.filter(([x, y]) => Math.hypot(x - x0, y - y0) > 1 && Math.hypot(x - x1, y - y1) > 1).flatMap(([x, y]) => [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8].map((s) => { const u = 1 - s; return Math.hypot(u * u * x0 + 2 * u * s * ((x0 + x1) / 2 + side * dy * b) + s * s * x1 - x, u * u * y0 + 2 * u * s * ((y0 + y1) / 2 - side * dx * b) + s * s * y1 - y); })));
   const tries = [0.2, 0.34, -0.2, -0.34, 0.48], bow = l.abroad ? 0.06 : tries.find((b) => near(b) > 34) ?? tries.reduce((m, b) => (near(b) > near(m) ? b : m));
@@ -41,7 +43,7 @@ function arcOf(l: WireLink, others: P[], home: string): { d: string; land: P } {
   if (l.b === home) { const t = 1 - LAND, q = mix(p0, c, t); p1 = mix(q, mix(c, p1, t), t); c = q; }
   else if (l.a === home) { const t = LAND, q = mix(c, p1, t); p0 = mix(mix(p0, c, t), q, t); c = q; }
   const f = (p: P) => `${p[0].toFixed(1)},${p[1].toFixed(1)}`;
-  return { d: `M${f(p0)}Q${f(c)} ${f(p1)}`, land: l.b === home ? p1 : p0 };
+  return { d: `M${f(p0)}Q${f(c)} ${f(p1)}`, land: l.b === home ? p1 : p0, from: l.b === home ? p0 : p1 };
 }
 /** A tie's track, in the map's units, from the megawatts crossing: 100 MW is a thread and 3,000 MW a band nine times as wide. */
 const trackW = (mw: number) => 0.45 + (Math.abs(mw) / 1000) * 1.25;
@@ -66,13 +68,13 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
   const lo = Math.min(...net), hi = Math.max(...net);
   /** Where an hour's figure stands between the week's least (0) and most (1). */
   const level = useCallback((v: number) => Math.max(0, Math.min(1, (v - lo) / (hi - lo || 1))), [lo, hi]);
-  /** How strongly a tie lights the region from its landing place: nothing when it carries nothing into it, all when it carries its most. */
-  const lightOf = useCallback((v: number, i: number) => { const into = ties[i].b === home ? v : -v; return into <= 0 ? "0" : (0.12 + 0.88 * Math.min(1, into / top[i])).toFixed(3); }, [ties, top, home]);
+  /** How far a tie's ink reaches into the region from its landing place, in the map's units: nothing when it carries nothing in. */
+  const reachOf = useCallback((v: number, i: number) => { const into = ties[i].b === home ? v : -v; return `${(into <= 0 ? 0 : 12 + (into / 1000) * 30).toFixed(1)}px`; }, [ties, home]);
   const reduced = useSyncExternalStore(watch, () => matchMedia(REDUCE).matches, () => false);
   const [choice, setChoice] = useState<boolean | null>(null), playing = choice ?? !reduced;   // until the reader chooses, it plays unless less motion is asked for
   const hour = useRef(-1), root = useRef<HTMLElement>(null), lineEls = useRef<(SVGPathElement | null)[]>([]), slowEls = useRef<(SVGPathElement | null)[]>([]), fastEls = useRef<(SVGPathElement | null)[]>([]);
   const clockEl = useRef<HTMLSpanElement>(null), headEl = useRef<HTMLDivElement>(null), rangeEl = useRef<HTMLInputElement>(null), mwEl = useRef<SVGTextElement>(null), wayEl = useRef<SVGTextElement>(null);
-  const homeEl = useRef<SVGPathElement>(null), lightEls = useRef<(SVGPathElement | null)[]>([]), doneEl = useRef<HTMLDivElement>(null);
+  const homeEl = useRef<SVGPathElement>(null), lightEls = useRef<(SVGCircleElement | null)[]>([]), doneEl = useRef<HTMLDivElement>(null);
 
   /** Draw hour k of the week, or its average (-1). */
   const show = useCallback((k: number) => {
@@ -84,7 +86,7 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
       if (s) { s.style.strokeWidth = pointW(v).toFixed(2); s.style.opacity = none ? "0" : (1 - full * 0.85).toFixed(2); s.style.animationDirection = way; }
       if (f) { f.style.strokeWidth = pointW(v).toFixed(2); f.style.opacity = none ? "0" : (full * full).toFixed(2); f.style.animationDirection = way; }
       const light = lightEls.current[i];
-      if (light) light.style.opacity = lightOf(v, i);
+      if (light) light.style.setProperty("r", reachOf(v, i));
     });
     const mean3: [string, string, string] = [weekWords.replace(/\s\S+$/, ""), /\S+$/.exec(weekWords)?.[0] ?? "", ""];
     const parts = k < 0 ? mean3 : clock(hours[k]), words = parts.filter(Boolean).join(" ");
@@ -96,7 +98,7 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
     if (doneEl.current) doneEl.current.style.clipPath = `inset(0 ${(k < 0 ? 100 : 100 - along).toFixed(2)}% 0 0)`;
     if (headEl.current) { headEl.current.style.transform = `translateX(${along}cqw)`; headEl.current.dataset.at = k < 0 ? "week" : along > 80 ? "late" : "early"; }
     if (rangeEl.current) { rangeEl.current.value = String(Math.max(0, k)); rangeEl.current.setAttribute("aria-valuetext", `${words}, ${whole(Math.abs(coming))} megawatts ${coming >= 0 ? "coming in" : "going out"}`); }
-  }, [ties, mean, top, net, netMean, hours, n, weekWords, level, lightOf]);
+  }, [ties, mean, top, net, netMean, hours, n, weekWords, level, reachOf]);
 
   useEffect(() => {
     const el = root.current; if (!playing || !el) return;
@@ -119,10 +121,13 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
     <figure ref={root} className="hm" data-playing={playing} data-asked={choice === true ? "1" : undefined}>
       <div className="hm-plane">
         <svg viewBox={`${x0} ${y0} ${BOX_W} ${BOX_H}`} preserveAspectRatio="xMaxYMin slice" role="img" aria-label={`Map of the power crossing into ${homeName} from its neighbours, ${weekWords}.`}>
-          <defs>{arcs.map((a, i) => <radialGradient key={i} id={`hm-light-${i}`} gradientUnits="userSpaceOnUse" cx={a.land[0].toFixed(1)} cy={a.land[1].toFixed(1)} r="78"><stop offset="0" stopColor="#F2A33A" stopOpacity="0.95" /><stop offset="0.4" stopColor="#F2A33A" stopOpacity="0.5" /><stop offset="1" stopColor="#F2A33A" stopOpacity="0" /></radialGradient>)}</defs>
+          <defs>
+            {[45, -45].map((turn, i) => <pattern key={i} id={`hm-hatch-${i}`} patternUnits="userSpaceOnUse" width="1.150" height="1.150" patternTransform={`rotate(${turn})`}><line x1="0" y1="0" x2="0" y2="1.150" className="hm-ink" /></pattern>)}
+            {at && <clipPath id="hm-home-clip"><path d={at.ground} clipRule="evenodd" /></clipPath>}
+          </defs>
           {regions.map((r) => (r.id === home ? null : <path key={r.id} d={r.ground} fillRule="evenodd" className="hm-ground" />))}
           {at && <path ref={homeEl} d={at.ground} fillRule="evenodd" className="hm-ground hm-home" style={{ fillOpacity: (0.1 + 0.2 * lit0).toFixed(3), strokeOpacity: (0.3 + 0.7 * lit0).toFixed(3) }} />}
-          {at && arcs.map((_, i) => <path key={`l${i}`} ref={(el) => { lightEls.current[i] = el; }} d={at.ground} fillRule="evenodd" className="hm-light" fill={`url(#hm-light-${i})`} style={{ opacity: lightOf(mean[i], i) }} />)}
+          {at && <g clipPath="url(#hm-home-clip)">{arcs.map((a, i) => <circle key={`l${i}`} ref={(el) => { lightEls.current[i] = el; }} cx={a.land[0].toFixed(1)} cy={a.land[1].toFixed(1)} className="hm-reach" fill={`url(#hm-hatch-${i % 2})`} style={{ r: reachOf(mean[i], i) } as CSSProperties} />)}</g>}
           <path d={data.states} className="hm-states" /><path d={data.outline} className="hm-outline" />
           {ties.map((l, i) => <path key={`a${l.a}${l.b}`} ref={(el) => { lineEls.current[i] = el; }} d={arcs[i].d} className="hm-line" style={{ strokeWidth: trackW(mean[i]).toFixed(2), opacity: Math.abs(mean[i]) < 40 ? 0 : undefined }} />)}
           {ties.map((l, i) => { const full = Math.min(1, Math.abs(mean[i]) / top[i]), none = Math.abs(mean[i]) < 40, way = mean[i] >= 0 ? "normal" : "reverse"; return (
@@ -131,6 +136,7 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
               <path ref={(el) => { fastEls.current[i] = el; }} d={arcs[i].d} className="hm-dots hm-fast" style={{ strokeWidth: pointW(mean[i]).toFixed(2), opacity: none ? 0 : Number((full * full).toFixed(2)), animationDirection: way }} />
             </g>
           ); })}
+          {arcs.map((a, i) => <circle key={`f${i}`} className="hm-from" cx={a.from[0].toFixed(1)} cy={a.from[1].toFixed(1)} r="1.300" />)}
           {arcs.map((a, i) => <g key={`n${i}`}><circle className="hm-ring" cx={a.land[0].toFixed(1)} cy={a.land[1].toFixed(1)} r="2.400" style={{ animationDelay: `${i * -700}ms` }} /><circle className="hm-node" cx={a.land[0].toFixed(1)} cy={a.land[1].toFixed(1)} r="1.200" /></g>)}
           {at && (
             <g className="hm-tag" transform={`translate(${at.x + (east ? 30 : -92)} ${at.y + 6})`}>

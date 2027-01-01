@@ -78,7 +78,7 @@ function Diverging({ c }: { c: Extract<Chart, { type: "diverging" }> }) {
   const top = rows[0], low = rows[rows.length - 1];
   return (
     <>
-      <div className="hp-plot"><Svg><line x1={W / 2} x2={W / 2} y1={TOP - 2} y2={BOT + 1} className="p-base" />{rows.map((r, i) => { const w = (Math.abs(r.value) / far) * (W / 2); return <rect key={r.label} x={f2(r.value >= 0 ? W / 2 : W / 2 - w)} width={f2(w)} y={f2(TOP + i * band + band * 0.16)} height={f2(band * 0.68)} className={r === top || r === low ? "p-hot" : "p-fill"} />; })}</Svg>
+      <div className="hp-plot"><Svg><line x1={W / 2} x2={W / 2} y1={TOP - 2} y2={BOT + 1} className="p-base" />{rows.map((r, i) => { const w = (Math.abs(r.value) / far) * (W / 2); const hot = r === top || r === low, h = band * (hot ? 0.68 : 0.2); return <rect key={r.label} x={f2(r.value >= 0 ? W / 2 : W / 2 - w)} width={f2(w)} y={f2(TOP + i * band + (band - h) / 2)} height={f2(h)} className={hot ? "p-hot" : "p-fill"} />; })}</Svg>
         <span className="p-side p-side-l" style={{ top: `${((TOP + band * 0.5) / H) * 100}%` }}>{top.label} <b>+{say(top.value, c.fmt)}</b></span>
         <span className="p-side p-side-r" style={{ top: `${((TOP + (rows.length - 0.5) * band) / H) * 100}%` }}>{low.label} <b>{say(low.value, c.fmt).replace("-", MINUS)}</b></span></div>
       <p className="hp-axis" aria-hidden="true" />

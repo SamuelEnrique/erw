@@ -15,7 +15,7 @@ import { required } from "@/lib/supabase";
 import { todayPacific } from "@/lib/dailyrules";
 import { cards, day, fact, factSource, factWhen, mapData, weekWords, type Card } from "./facts";
 import { Foot, Head } from "./Head";
-import { figureOf, formOf, type Form, type SourceInfo } from "./pic";
+import { figureOf, formOf, tied, type Form, type SourceInfo } from "./pic";
 import { Picture } from "./Picture";
 import { Source, SourceCard, SourceMark } from "./Source";
 import { Refresh, Tick } from "./Tick";
@@ -72,8 +72,6 @@ async function tiles(): Promise<Tile[]> {
 const vars = (o: Record<string, string | number>) => o as CSSProperties;
 
 const NBSP = String.fromCharCode(0xa0);
-/** Pairs a line may not break inside: "USD 6.29", "14 to 20 December", "362 kg". The same words, joined by spaces that do not break. */
-const tied = (s: string) => s.replace(/\b(USD) (?=\d)/g, `$1${NBSP}`).replace(/(\d) to (\d+) (?=[A-Z])/g, `$1${NBSP}to${NBSP}$2${NBSP}`).replace(/(\d) (?=[A-Z][a-z]+\b[,.]?( |$))/g, `$1${NBSP}`).replace(/(\d) (?=(kg|MW|percent)\b)/g, `$1${NBSP}`);
 /** A card's sentence as approved, with the one figure its picture is about set in the picture's own strong colour: the whole word
  *  that holds the figure is marked (its closing comma or full stop left outside), so no word is added, cut or split. */
 function Said({ text, figure }: { text: string; figure?: string }) {
@@ -87,14 +85,10 @@ function Said({ text, figure }: { text: string; figure?: string }) {
 /** Where the day's chart leaves room for its sentence: "top" when its line keeps to the lower half over the plot's left part, so the
  *  sentence can stand in the empty quarter above it; otherwise the sentence goes under the picture. Read from the chart's own points,
  *  with the floor Picture.tsx draws a line from. */
-function roomOf(c: Card): "top" | "under" {
-  // a two-sided picture is sorted, its bars running right at the top and left at the foot: its upper left is empty when enough
-  // of its rows run right and the first that run left are short
-  if (c.pic.type === "diverging") {
-    const rows = [...c.pic.rows].sort((a, b) => b.value - a.value), far = Math.max(...rows.map((r) => Math.abs(r.value))), up = rows.filter((r) => r.value >= 0).length;
-    const next = rows.slice(up, up + 2).every((r) => Math.abs(r.value) / far < 0.25);
-    return up / rows.length >= 0.36 && next ? "top" : "under";
-  }
+function roomOf(c: Card): "top" | "foot" | "under" {
+  // a two-sided picture is sorted, its bars running right at the top and left at the foot: its lower right is empty, and the
+  // sentence can stand there, when half of its rows or more run left
+  if (c.pic.type === "diverging") return c.pic.rows.filter((r) => r.value < 0).length / c.pic.rows.length >= 0.5 ? "foot" : "under";
   if (c.pic.type !== "line" && c.pic.type !== "area") return "under";
   const v = c.pic.points.map((p) => p.value), lo = Math.min(...v), hi = Math.max(...v), floor = c.pic.type === "line" && !c.pic.zero ? lo - (hi - lo) * 0.12 : Math.min(0, lo);
   const left = v.slice(0, Math.ceil(v.length * 0.46));
@@ -140,7 +134,7 @@ export default async function Home() {
         <div className="hp-lead">
           <h1 id="hp-fact" className="hp-fact" aria-label={`${said}.`}>
             <span className="hp-l"><span>{fact.who} {fact.verb}</span></span>{" "}
-            <span className="hp-l"><span><span className="hp-figure"><span className="hp-count" style={vars({ "--to": fact.n })}><span>{fact.n}</span></span>%</span> {fact.after}{!when && <SourceMark id="fact" what={said} />}</span></span>
+            <span className="hp-l"><span><span className="hp-figure"><span className="hp-count" style={vars({ "--from": 10 ** (String(fact.n).length - 1), "--to": fact.n })}><span>{fact.n}</span></span>%</span> {fact.after}{!when && <SourceMark id="fact" what={said} />}</span></span>
             {when && <>{" "}<span className="hp-l"><span>{when}<SourceMark id="fact" what={said} /></span></span></>}
           </h1>
           <SourceCard id="fact" what={`${said} (${weekWords})`} info={factSource} />
@@ -156,6 +150,7 @@ export default async function Home() {
           </li>
         ))}
         </ul>
+        <i className="hp-more" aria-hidden="true" />
       </section>
 
       {lead && <section className="hp-sheet hp-top" data-home-cards="1" aria-label="From the warehouse">{formed(lead, `hc-first hc-room-${roomOf(lead)}`)}</section>}
