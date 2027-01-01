@@ -1,0 +1,168 @@
+{
+  "pass": "04",
+  "url": "http://localhost:4317/design/home",
+  "taken_utc": "2027-01-01T13:55:31Z",
+  "opened_by": "the kept cookies",
+  "motion": "no-preference",
+  "rule": "Words a reader can see: text nodes under the root, split at white space, a word holding a letter or a digit; each word's own box; left out: display none, visibility hidden, opacity 0, closed folds, .sr-only, clip, a box cut away by an ancestor's overflow, a box off the page. Not counted: picture alt text, form values, text drawn by CSS content, and whether another part covers the word. first_screen: the middle of the word's box is in the viewport before any scroll, after the page's finite animations end. page: the same count after the page was scrolled to its foot and back. between = root less head and foot when they lie in the root.",
+  "widths": {
+    "390": {
+      "viewport": [
+        390,
+        844
+      ],
+      "device_scale": 2,
+      "touch": true,
+      "root": "[data-design=\"home\"]",
+      "head_found": true,
+      "foot_found": true,
+      "words": {
+        "page": {
+          "root": 216,
+          "head": 11,
+          "foot": 2,
+          "between": 203
+        },
+        "first_screen": {
+          "root": 35,
+          "head": 11,
+          "foot": 0,
+          "between": 24
+        },
+        "page_before_any_scroll": 216,
+        "not_counted": {
+          "off the page": 4,
+          "display": 550,
+          "cut away": 9,
+          "opacity": 1
+        }
+      },
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "sideways_scroll": false,
+      "wider_than_the_page": [],
+      "scrollHeight": 3270,
+      "screens": 3.87,
+      "settled": {
+        "waited": 8007,
+        "still": false
+      },
+      "page_picture": {
+        "height_css": 3270,
+        "scale": 2,
+        "cut": false
+      },
+      "console_errors": [
+        {
+          "text": "eval() is not supported in this environment. If this page was served with a `Content-Security-Policy` header, make sure that `unsafe-eval` is included. React requires eval() in development mode for various debugging features like reconstructing callstacks from a different environment. React will nev",
+          "count": 1
+        }
+      ]
+    },
+    "1440": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "device_scale": 1,
+      "touch": false,
+      "root": "[data-design=\"home\"]",
+      "head_found": true,
+      "foot_found": true,
+      "words": {
+        "page": {
+          "root": 230,
+          "head": 11,
+          "foot": 2,
+          "between": 217
+        },
+        "first_screen": {
+          "root": 49,
+          "head": 11,
+          "foot": 0,
+          "between": 38
+        },
+        "page_before_any_scroll": 230,
+        "not_counted": {
+          "off the page": 4,
+          "display": 545,
+          "opacity": 1
+        }
+      },
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "sideways_scroll": false,
+      "wider_than_the_page": [],
+      "scrollHeight": 2772,
+      "screens": 3.08,
+      "settled": {
+        "waited": 8042,
+        "still": false
+      },
+      "page_picture": {
+        "height_css": 2772,
+        "scale": 1,
+        "cut": false
+      },
+      "console_errors": [
+        {
+          "text": "eval() is not supported in this environment. If this page was served with a `Content-Security-Policy` header, make sure that `unsafe-eval` is included. React requires eval() in development mode for various debugging features like reconstructing callstacks from a different environment. React will nev",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "film": {
+    "scroll": {
+      "to": 900,
+      "by": "[data-home-cards]",
+      "page_scrolls": true
+    },
+    "hover": {
+      "at": [
+        1107,
+        273
+      ],
+      "by": "[data-home-card]",
+      "candidates": 2,
+      "what": "article: China5,453India1,371United States411Indonesia327India consum"
+    },
+    "loaded_s_after_first_picture": 0,
+    "seconds": 10,
+    "pictures_from_the_browser": 241,
+    "different_pictures_used": 196,
+    "last_picture_bytes": 96822,
+    "console_errors": [
+      {
+        "text": "eval() is not supported in this environment. If this page was served with a `Content-Security-Policy` header, make sure that `unsafe-eval` is included. React requires eval() in development mode for various debugging features like reconstructing callstacks from a different environment. React will nev",
+        "count": 1
+      }
+    ],
+    "mp4": {
+      "width": 1440,
+      "height": 900,
+      "fps": 24,
+      "frames": 240,
+      "bytes": 2535061,
+      "by": "the browser's own H.264 coder (WebCodecs)"
+    },
+    "gif": {
+      "width": 720,
+      "height": 450,
+      "colours": 128,
+      "fps": 12,
+      "frames": 120,
+      "bytes": 2296095,
+      "over": false,
+      "tries": [
+        [
+          720,
+          128,
+          12,
+          2296095
+        ]
+      ],
+      "by": "Pillow"
+    }
+  }
+}

@@ -82,7 +82,7 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
       if (s) { s.style.strokeWidth = pointW(v).toFixed(2); s.style.opacity = none ? "0" : (1 - full * 0.85).toFixed(2); s.style.animationDirection = way; }
       if (f) { f.style.strokeWidth = pointW(v).toFixed(2); f.style.opacity = none ? "0" : (full * full).toFixed(2); f.style.animationDirection = way; }
     });
-    const mean3: [string, string, string] = [weekWords.replace(/ \S+$/, ""), /\S+$/.exec(weekWords)?.[0] ?? "", ""];
+    const mean3: [string, string, string] = [weekWords.replace(/\s\S+$/, ""), /\S+$/.exec(weekWords)?.[0] ?? "", ""];
     const parts = k < 0 ? mean3 : clock(hours[k]), words = parts.filter(Boolean).join(" ");
     const kids = clockEl.current?.children, coming = k < 0 ? netMean : net[k], along = k < 0 ? 0 : (k / (n - 1)) * 100, lit = level(coming);
     if (kids) parts.forEach((p, i) => { kids[i].textContent = p; });
@@ -110,7 +110,7 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
   const Curve = <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d={`${line}V100H0Z`} className="hm-under" /><path d={line} className="hm-curve" /></svg>;
   const at = regions.find((r) => r.id === home), hx = at?.x ?? W / 2, hy = at?.y ?? 300, east = hx > W / 2;
   const x0 = Math.round(hx - AT_X * BOX_W), y0 = Math.round(hy - AT_Y * BOX_H);
-  const lit0 = level(netMean), week3: [string, string] = [weekWords.replace(/ \S+$/, ""), /\S+$/.exec(weekWords)?.[0] ?? ""];
+  const lit0 = level(netMean), week3: [string, string] = [weekWords.replace(/\s\S+$/, ""), /\S+$/.exec(weekWords)?.[0] ?? ""];
 
   return (
     <figure ref={root} className="hm" data-playing={playing} data-asked={choice === true ? "1" : undefined}>
