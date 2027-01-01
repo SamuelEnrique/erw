@@ -26,13 +26,13 @@ const done = await withBrowser(async (b) => {
   const shot = async (name, full) => { if (!shots) return; fs.mkdirSync(shots, { recursive: true }); const r = await send("Page.captureScreenshot", { format: "png", captureBeyondViewport: !!full }); fs.writeFileSync(path.join(shots, `${name}.png`), Buffer.from(r.data, "base64")); };
   /** the n-th mark brought to the middle of the window, and its center */
   const at = (n) => evaluate(`(() => { const m = [...document.querySelectorAll(".k-mark")].filter((e) => e.checkVisibility())[${n}]; m.scrollIntoView({ block: "center", behavior: "instant" }); const r = m.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; })()`);
-  const card = () => evaluate(`(() => { const k = document.querySelector(".k-card:popover-open"); if (!k) return null; const r = k.getBoundingClientRect(); return { inside: r.left >= 0 && r.top >= 0 && r.right <= innerWidth + 0.5 && r.bottom <= innerHeight + 0.5, box: [r.left, r.top, r.width, r.height].map(Math.round), focus: k === document.activeElement || k.contains(document.activeElement), text: k.innerText.replace(/\\s+/g, " "), links: [...k.querySelectorAll("a")].map((a) => a.getAttribute("href")) }; })()`);
+  const card = () => evaluate(`(() => { const k = document.querySelector(".k-card:popover-open"); if (!k) return null; const r = k.getBoundingClientRect(); return { inside: r.left >= 0 && r.top >= 0 && r.right <= innerWidth + 0.5 && r.bottom <= innerHeight + 0.5, box: [r.left, r.top, r.width, r.height].map(Math.round), focus: k === document.activeElement || k.contains(document.activeElement), text: k.innerText.replace(/\\s+/g, " "), out: ((e) => { const q = e.getBoundingClientRect(); return q.bottom <= r.bottom + 0.5 && q.top >= r.top; })(k.querySelector(".k-ways")), links: [...k.querySelectorAll("a")].map((a) => a.getAttribute("href")) }; })()`);
 
   for (const page of ["/design/kit", "/design/front"]) for (const w of [1440, 390]) {
     const say = `${page} at ${w}`;
     await size(w); await motion(false); await go(base + page); await sleep(500);
-    const marks = await evaluate(`(() => { const all = [...document.querySelectorAll(".k-mark")].filter((e) => e.checkVisibility()); return { n: all.length, named: all.filter((e) => /^Source: ./.test(e.getAttribute("aria-label") || "")).length, small: all.filter((e) => { const r = e.getBoundingClientRect(), p = getComputedStyle(e, "::before"); return r.width - parseFloat(p.left) - parseFloat(p.right) < 24 || r.height - parseFloat(p.top) - parseFloat(p.bottom) < 24; }).length, wide: document.documentElement.scrollWidth - innerWidth, open: document.querySelectorAll(".k-card:popover-open").length }; })()`);
-    ok(`${say}, every mark has a name and 24 px to press, no card stands open, nothing wider than the window`, marks.n > 0 && marks.named === marks.n && marks.small === 0 && marks.open === 0 && marks.wide <= 0, marks);
+    const marks = await evaluate(`(() => { const all = [...document.querySelectorAll(".k-mark")].filter((e) => e.checkVisibility()); return { n: all.length, named: all.filter((e) => /^Source: ./.test(e.getAttribute("aria-label") || "")).length, looks: new Set(all.map((e) => { const s = getComputedStyle(e); return [s.width, s.height, s.borderTopWidth, s.backgroundColor].join(" "); })).size, small: all.filter((e) => { const r = e.getBoundingClientRect(), p = getComputedStyle(e, "::before"); return r.width - parseFloat(p.left) - parseFloat(p.right) < 24 || r.height - parseFloat(p.top) - parseFloat(p.bottom) < 24; }).length, wide: document.documentElement.scrollWidth - innerWidth, open: document.querySelectorAll(".k-card:popover-open").length }; })()`);
+    ok(`${say}, every mark has a name, one look and 24 px to press, no card stands open, nothing wider than the window`, marks.n > 0 && marks.named === marks.n && marks.small === 0 && marks.looks === 1 && marks.open === 0 && marks.wide <= 0, marks);
     const fails = [];
     for (let n = 0; n < marks.n; n += 1) {
       const p = await at(n);
@@ -40,7 +40,7 @@ const done = await withBrowser(async (b) => {
       else for (const type of ["mousePressed", "mouseReleased"]) await send("Input.dispatchMouseEvent", { type, ...p, button: "left", clickCount: 1 });
       await sleep(90);
       const c = await card();
-      if (!c || !c.inside || !c.focus || !/Read/.test(c.text) || !c.links.some((h) => h.startsWith("/data/methods/front_page"))) fails.push({ n, c });
+      if (!c || !c.inside || !c.focus || !/Read/.test(c.text) || !c.out || !c.links.some((h) => h.startsWith("/data/methods/front_page"))) fails.push({ n, c });
       if (n === 1) await shot(`${page.slice(8)}-${w}-card`);
       await key("Escape", 27); await sleep(40);
       if (await card()) fails.push({ n, still: "open" });

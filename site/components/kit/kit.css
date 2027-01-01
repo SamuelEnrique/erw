@@ -6,7 +6,8 @@
 
 /* ---- the citation card */
 .k-cite { white-space: nowrap; font-style: normal; }
-.k-mark { position: relative; display: inline-block; vertical-align: baseline; width: 14px; height: 14px; margin: 0 0 0 4px; padding: 0; border: 0; background: none; color: var(--k-hot); line-height: 0; cursor: pointer; }
+/* the mark looks the same on every page: a page's own rule for its buttons (the brand's ink edge, a panel's 44 px box) does not reach it */
+.k-mark { position: relative; display: inline-block !important; vertical-align: -1px; width: 14px; min-width: 0 !important; height: 14px !important; min-height: 0 !important; margin: 0 0 0 4px !important; padding: 0 !important; border: 0 !important; background: none !important; color: var(--k-hot) !important; line-height: 0; cursor: pointer; }
 .k-mark svg { display: block; width: 12px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.3; }
 .k-mark::before { content: ""; position: absolute; inset: -5px; }   /* 24 px to press */
 .k-mark:hover svg, .k-cite:has(.k-card:popover-open) .k-mark svg { fill: currentColor; stroke: var(--k-paper); stroke-width: 1; }
@@ -21,14 +22,15 @@
 .k-card > span, .k-table > span { display: block; }
 .k-what { font-weight: 600; font-size: 14px; }
 .k-what::first-letter { text-transform: uppercase; }
-.k-table { padding: 8px 0; border-bottom: 1px solid var(--k-rule); }
+.k-table { padding: 8px 0; } .k-table + .k-table { border-top: 1px solid var(--k-rule); }
 .k-from { margin-bottom: 4px; }
 .k-card .k-row { display: grid; grid-template-columns: 58px minmax(0, 1fr); column-gap: 8px; }
 .k-row b { font-weight: 400; color: var(--k-quiet); }
 .k-name { font-family: var(--f-mono, var(--font-mono, Consolas)), monospace; font-size: 12px; overflow-wrap: anywhere; }
 .k-read { padding-top: 8px; }
 .k-note { padding-top: 6px; }
-.k-card .k-ways { display: flex; justify-content: space-between; align-items: baseline; margin-top: 8px; }
+/* the ways out stay in view while a long card scrolls */
+.k-card .k-ways { position: sticky; bottom: -12px; display: flex; justify-content: space-between; align-items: baseline; margin: 8px 0 -12px; padding: 6px 0 10px; background: var(--k-paper); border-top: 1px solid var(--k-rule); }
 .k-card.k-card a { color: var(--k-hot); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
 .k-ways button { border: 0; background: none; padding: 4px 0; font: inherit; color: var(--k-quiet); cursor: pointer; }
 .k-card :is(a, button):focus-visible { outline: 2px solid var(--k-hot); outline-offset: 2px; }

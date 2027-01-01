@@ -26,7 +26,7 @@ export function Cited({ c }: { c: Citation }) {
     if (!matchMedia("(max-width: 640px)").matches) {
       const b = m.getBoundingClientRect(), w = k.offsetWidth, h = k.offsetHeight, wide = document.documentElement.clientWidth, up = b.bottom + 8 + h > innerHeight && b.top - 8 - h > 0;
       k.style.left = `${Math.max(12, Math.min(wide - w - 12, b.left - 16)) + scrollX}px`;
-      k.style.top = `${(up ? b.top - 8 - h : b.bottom + 8) + scrollY}px`;
+      k.style.top = `${(up ? b.top - 8 - h : Math.max(12, Math.min(b.bottom + 8, innerHeight - h - 12))) + scrollY}px`;   // no room either way: as low as the window lets it
     } else { k.style.left = ""; k.style.top = ""; }
     k.focus({ preventScroll: true });
   };

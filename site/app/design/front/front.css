@@ -307,4 +307,4 @@ body:has(.front) > #content { max-width: none; padding: 0; }
 @media (max-width: 1100px) { .f-sec-b > .b-when { flex: 0 0 100%; order: 5; margin-top: 4px; } }
 
 /* session 49503 (chain 1016): the sources block is gone from the foot; the citation marks on the two ink panels are in paper */
-.f-lead-top h2 { display: inline; } .f-lead-fig .k-mark { color: #F7F3EA; --k-paper: #2E2D29; } .f-lead-top > .k-cite { align-self: center; margin-right: auto; }
+.f-lead-top h2 { display: inline; } .f-lead-fig .k-mark { --k-hot: #F7F3EA; --k-paper: #2E2D29; } .f-lead-top > .k-cite { align-self: center; margin-right: auto; }
