@@ -96,7 +96,7 @@ export const mover = moves[0];   // if every one is late, the largest of the lat
 const CALL: Record<string, string> = { "Oil, world": "Brent", "Oil, US": "US oil" };
 const edge = (pick: (...v: number[]) => number, what: string) => ({ what, on: moves.filter((r) => /bbl|gal/.test(r.unit) && r.last.t === mover.last.t && r.last.v === pick(...r.v) && Math.round((Date.parse(r.last.t) - Date.parse(r.days[0])) / 864e5 / 30.4) === 3).sort((a, b) => Number(b.id === mover.id) - Number(a.id === mover.id) || Number(b.unit === "USD/bbl") - Number(a.unit === "USD/bbl") || a.name.localeCompare(b.name)).map((r) => CALL[r.name] ?? r.name.toLowerCase()) });
 export const edges = [edge(Math.min, "lows"), edge(Math.max, "highs")].find((e) => e.on.length >= 3) ?? null;
-export const boardBuilt = board.built;
+export const boardBuilt = board.built, filesBuilt = extra.built;
 /** The oldest prices on the board, for the page to own up to: a daily row whose last value is more than two weeks older than the board. */
 export const stale = board.rows.filter((r) => r.freq === "D" && Date.parse(board.built) - Date.parse(r.last.t) > 14 * 864e5).map((r) => ({ name: r.name.startsWith("Power, ") ? `${r.name.slice(7).replace("The ", "")} power` : r.name.replace(/^(?!California)./, (c) => c.toLowerCase()), t: r.last.t }));
 
@@ -147,6 +147,6 @@ export const pictures = {
   peak: (() => { const k = usDemand.indexOf(Math.max(...usDemand)); return regions.some((r) => r.demand[k] === null) ? [] : regions.map((r) => ({ name: r.name, gw: r.demand[k]! / 1000 })).sort((a, b) => b.gw - a.gw); })(),
   batteries: (extra.batteries as [number, number][]).filter(([y]) => y >= 2015), peakHour: extra.peak_hour as { from: number; to: number; then: number[]; now: number[]; median_then: number; median_now: number },
 };
-export const counts = { tables: tables.listed, rows: tables.rows };
+export const counts = { tables: tables.listed, rows: tables.rows }, countsDay = tables.day;
 export const index = extra.index as Record<string, { figure: string; what: string; when: string; file: string; operator?: string; question?: string; than?: string; range?: { id: string; by: string }[] }>;
 export const faults = extra.index["/data/faults"] as { figure: string; when: string; fixed: number; held: number; open: number; one: { title: string; when: string; hours: number } | null };

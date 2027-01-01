@@ -4,6 +4,8 @@
 // an hour; the dots alone are a canvas, drawn every frame. With reduced motion asked for nothing moves until the reader moves it.
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent } from "react";
 import { useAlong } from "./Features";
+import { Cited } from "@/components/kit/Cited";
+import type { Citation } from "@/lib/citation";
 import type { Link, Region } from "./facts";
 
 const W = 975, TOP = -14, H = 632, HOUR_MS = 420, GAP = 15, SPEED = 30;   // the map's own units; 0.42 s an hour; dots 15 units apart, 30 units a second
@@ -52,7 +54,7 @@ const disc = (mw: number) => Math.max(3, Math.sqrt(Math.abs(mw) / 1000) * 5.8);
 /** A figure that stands clear of its line has a short rule to it: from x, y to x, y. */
 const RULE: Record<string, [number, number, number, number]> = { "CAR-SE": [788, 414, 752, 399], "CAR-MIDA": [867, 311, 808, 311] };
 const BESIDE: Record<string, [number, number]> = { "MIDW-TEN": [638, 254], "MIDA-NY": [826, 218], "MIDA-MIDW": [676, 192], "CAR-SE": [792, 420], "CAR-MIDA": [872, 316], "CAN-MIDW": [588, 130] };
-export function Lead({ outline, states, regions, links, hours, demand, start, first, home, title, story, other, listed, apart }: { apart: string | null; other: string | null; listed: string[]; story: string | null; outline: string; states: string; regions: Region[]; links: Link[]; hours: string[]; demand: number[]; start: number; first: [string, string]; home: string; title: string }) {
+export function Lead({ cite, twice, outline, states, regions, links, hours, demand, start, first, home, title, story, other, listed, apart }: { cite: Citation; twice: Citation; apart: string | null; other: string | null; listed: string[]; story: string | null; outline: string; states: string; regions: Region[]; links: Link[]; hours: string[]; demand: number[]; start: number; first: [string, string]; home: string; title: string }) {
   const n = hours.length;
   const [h, setH] = useState(start), [playing, setPlaying] = useState(false), [on, setOnState] = useState<On>(null);
   const swipe = useAlong(), lit = useRef<On>(null), finger = useRef(false), wired = useRef(0), rest = useRef(false), [resting, setResting] = useState(false); const redraw = useRef<() => void>(() => {}), rouse = useRef<() => void>(() => {});
@@ -185,7 +187,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
   return (
     <figure className="f-lead-fig" aria-labelledby="lead-title" onKeyDown={keys} onPointerDownCapture={(e) => { finger.current = e.pointerType === "touch"; }}>
       <figcaption className="f-lead-top">
-        <h2 id="lead-title">{title}<sup><a href="#note-2" aria-label="Note 2">2</a></sup></h2>
+        <h2 id="lead-title">{title}</h2><Cited c={cite} />
         <div><p className="f-now" aria-live="off">{avg ? "The week\u2019s average" : <><span>{c.day},</span> <span>{c.hour} Eastern</span></>}</p>
         {!avg && <button type="button" className="f-avg" onClick={(e) => { (e.currentTarget.nextElementSibling as HTMLElement | null)?.focus({ preventScroll: true }); back(); }}><span>Average</span></button>}
         <button type="button" className="f-play" onClick={() => (playing ? stop() : go())} aria-label={playing ? "Pause the week" : "Play the week"}>
@@ -216,7 +218,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
           {regions.map((r) => { const v = net(r), rad = disc(v); return <circle key={r.id} cx={r.x} cy={r.y} r={v <= -50 ? rad - 1.2 : rad} className={Math.abs(v) < 50 ? "m-even" : v >= 0 ? "m-gives" : "m-takes"} />; })}
         </svg>
         {regions.map((r) => { const rad = disc(net(r)); return <a key={r.id} href={r.href} onClick={open(r.id)} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) setOn({ r: r.id }); }} onBlur={() => { const o = lit.current; if (!finger.current && o && "r" in o && o.r === r.id) setOn(null); }} aria-label={`${r.name}: ${tell({ r: r.id })!.lines.join(", ")}. Open its grid page`} className="f-hit" style={{ left: `${(100 * r.x) / W}%`, top: `${(100 * (r.y - TOP)) / H}%` }}><span data-r={r.id} className={`f-name f-${SIDE[r.id]}`} style={{ ["--r" as string]: `${(100 * rad) / W}cqw` }}>{SHORT[r.id] ? <><em>{r.name}</em><i>{SHORT[r.id]}</i></> : r.name}</span></a>; })}
-        {!note && <p className="f-hint"><b>{idle.head}</b>{[...idle.lines, ...trade(first.includes(home) ? home : first[0])].map((t) => <span key={t}>{t}{apart && / GW net/.test(t) && <sup><a href="#note-1" aria-label="Note 1">1</a></sup>}</span>)}<em>Tap any region</em><a className="t-tap" href={regions.find((r) => r.id === (first.includes(home) ? home : first[0]))!.href}>Open its page</a></p>}
+        {!note && <p className="f-hint"><b>{idle.head}</b>{[...idle.lines, ...trade(first.includes(home) ? home : first[0])].map((t) => <span key={t}>{t}{apart && / GW net/.test(t) && <Cited c={twice} />}</span>)}<em>Tap any region</em><a className="t-tap" href={regions.find((r) => r.id === (first.includes(home) ? home : first[0]))!.href}>Open its page</a></p>}
         {note && <p className="f-tip" ref={tip} style={{ ["--x" as string]: `${(100 * note.x) / W}%`, ["--y" as string]: `${(100 * (note.y - TOP)) / H}%` }}><b aria-hidden="true">{note.head}</b>{note.lines.filter((t) => !/^Average use leaves out/.test(t)).map((t) => <span key={t} aria-hidden="true">{t}</span>)}{on && "r" in on && trade(on.r).map((t) => <span key={t} className="t-more" aria-hidden="true">{t}</span>)}{note.lines.filter((t) => /^Average use leaves out/.test(t)).map((t) => <span key={t} aria-hidden="true">{t}</span>)}{on && "r" in on && <em><span className="t-click" aria-hidden="true">Click for its page</span><a className="t-tap" tabIndex={-1} aria-label={`Open the page of ${note.head}`} href={regions.find((r) => r.id === on.r)!.href}>Open its page</a></em>}</p>}
       </div>
       <p className="sr-only" role="status">{note ? (playing ? note.head : `${note.head}: ${note.lines.join(", ")}`) : ""}</p>

@@ -134,6 +134,8 @@ export const RELEASE: Record<string, Status> = {
   "/design/front": "review",
   "/design/grid": "review",
   "/design/board": "review",
+  // session 49504 (chain 1016, 1 January 2027): the shared kit, the citation card and the motion pieces with figures of the warehouse
+  "/design/kit": "review",
   // session 11808 (the owner's instruction of 30 November 2026): these four, and no other page, are open to visitors
   "/demos": "live",
   "/demos/battery": "live",
