@@ -136,6 +136,10 @@ CLIENT_DATA = {"data/license_status.json": "the license status of each table: pu
                "data/siting/large_load_rules.json": "the large-load rules, laws and changes the All grids tab and the monitor draw: public rows",
                # chain 795 (30 November 2026): the Comptroller's and EIA's published totals the hover on /severance gives, public
                "data/severance_collections.json": "Texas's oil tax collections beside the base rate: published totals",
+               # chain 1010 (29 December 2026, its commit 2a5ea514e9; brought by chain 1015, session 49402, with the items that landed),
+               # the file read whole before it was listed: no held grid's id, no address
+               # the /severance sentences (TAX-02 and after): the calculator turns a gas price into USD per Mcf with EIA's heat content
+               "data/forecast/gas.json": "the gas plant's fuel figures and EIA's heat content of gas: published figures with their links",
                # chain 1011 (session 49200, 30 December 2026): the design pages that came with wip/c1001-front, all in review. Each file read
                # (runs/c1011/peek.py: its keys, and no name of a held grid in it) and passed by warehouse/held_public.py:
                # (chain 1013, session 49301, 31 December 2026: three more files were listed here for chain 985's design drafts, bill_rules.json,
