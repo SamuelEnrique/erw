@@ -18,6 +18,7 @@ read: "532,547 MMcf in 1 September 2026", "50 in 1 January 2025", "2.734 pct". T
     (106 of the data machine's 734 tables opened with it on 14 December 2026).
 """
 
+import datetime as dt
 import importlib.util
 import os
 import re
@@ -130,8 +131,12 @@ class SentencesWrittenInCode(unittest.TestCase):
     def test_the_yearly_rows_of_a_snapshot_table_are_read_as_years(self):
         d = tempfile.mkdtemp()
         try:
+            # session 49400 (chain 1015): the year not ended is the clock's year (series.pull reads the clock). The rows
+            # stopped at 2026 and the test failed on a clean copy of main from 00:00 UTC on 1 January 2027, when 2026 ended.
+            this_year = dt.datetime.now(dt.timezone.utc).year
+            last, before = this_year - 1, this_year - 2
             rows = ["entity,variable,ts_utc,value,unit,freq"]
-            for y in range(2010, 2027):
+            for y in range(2010, this_year + 1):
                 rows.append(f"iso_queue:caiso,withdrawn_count,{y}-01-01T00:00:00Z,{y - 2000},count,P1Y")
             for i in range(9):
                 rows.append(f"iso_queue:caiso:gas,active_mw,2026-10-{10 + i}T00:00:00Z,{i},MW,")
@@ -141,7 +146,8 @@ class SentencesWrittenInCode(unittest.TestCase):
             self.assertEqual(e["freq"], "P1Y")
             s = SR.pull(e, SR.Count(None), d)
             self.assertEqual(R.series_sentence(dict(s, title="requests withdrawn from CAISO's interconnection queue in the year")),
-                             "Requests withdrawn from CAISO's interconnection queue in the year: 25 in 2025, against 24 in 2024.")
+                             f"Requests withdrawn from CAISO's interconnection queue in the year: {last - 2000} in {last}, "
+                             f"against {before - 2000} in {before}.")
         finally:
             shutil.rmtree(d, ignore_errors=True)
 

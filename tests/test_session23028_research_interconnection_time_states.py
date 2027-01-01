@@ -20,10 +20,15 @@ Pinned: the pick for three wordings, the three questions it was written for and 
 numbers on the made-up table, the Python file reprinting every one of them, and the refusals by name.
 RESEARCH_GENERAL is set to off for each test and put back after.
 """
+import datetime as dt
 import os
 import sys
 import tempfile
 import unittest
+
+# Session 49400 (chain 1015): a year to come by the clock, as engine.pick counts it (the test named 2027 and failed on a
+# clean copy of main from 00:00 UTC on 1 January 2027).
+NEXT_YEAR = dt.datetime.now(dt.timezone.utc).year + 1
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "analysis", "research"))
@@ -130,7 +135,7 @@ class ThePick(General):
                         ("How long did projects in Minnesota take from interconnection request to commercial operation?", "none (held)"),
                         ("How long did projects in the state of Massachusetts take from interconnection request to operation?", "none (held)"),
                         ("In which PJM states did projects take longest from interconnection request to operation?", "none (none)"),
-                        ("In which states will projects take longest from interconnection request to operation in 2027?", "none (none)"),
+                        (f"In which states will projects take longest from interconnection request to operation in {NEXT_YEAR}?", "none (none)"),
                         ("In which states did projects take longest from interconnection request to operation in March 2024?", "none (period)")):
             self.assertEqual(self.name(q), kind, q)
         # session 23044 (the sixth thirty's ha05): "since 2015" was pinned here as refused at the pick (none (period)), which with the general

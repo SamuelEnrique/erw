@@ -87,9 +87,16 @@ class FW28TheStudy(unittest.TestCase):
         ratio = (d["t_discharged_per_mw"] / d["mwh_discharged_per_mw"]) / (d["t_charged_per_mw"] / d["mwh_charged_per_mw"])
         self.assertAlmostEqual(out_in, 0.856, delta=0.0006)
         self.assertAlmostEqual(1 / out_in, 1.169, delta=0.001)
-        self.assertAlmostEqual(ratio, 1.45, delta=0.005)
+        # Session 49400 (chain 1015): the note's 1.45 is a dated figure and says its span in the same sentence (December
+        # 2025 to November 2026). The file is written each night and its twelve months move: this line held the file to
+        # 1.45 and refused the data machine's commit of 31 December 2026 (1.482 over January to December 2026, the first
+        # night the hourly carbon table was brought level). What the note argues from the file is held instead: the rate
+        # at discharge over the rate at charge stays above the break-even of one over the energy ratio, so the sign of
+        # the average figure is the one the note explains. A file on the other side of it fails here.
+        self.assertGreater(ratio, 1 / out_in)
         self.assertIn("0.856", n)
-        self.assertIn("ratio is 1.45", n)
+        self.assertIn("In the ERW's case the ratio is 1.45 (148.4 kg per MWh at discharge, 102.4 at charge: EIA's consumed intensity of the "
+                      "CISO balancing authority, imports included, December 2025 to November 2026)", n)
 
 
 class FW30TheWaitsTable(unittest.TestCase):

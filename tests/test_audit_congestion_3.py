@@ -42,7 +42,12 @@ class TheWindowAndItsDays(unittest.TestCase):
             self.assertTrue(last.startswith(y))
             days = (dt.date.fromisoformat(last) - dt.date(int(y), 1, 1)).days + 1
             self.assertEqual(O["days_held"][y], days, op)
-            self.assertLess(days, 365)
+            # Session 49400 (chain 1015): the newest year ends on the newest day held, and on the operator's 31 December
+            # that is the whole year. This line read assertLess(days, 365) and refused the data machine's commit of
+            # 31 December 2026, whose file held all 365 days of 2026; from the first day held of the next year the newest
+            # year is short again. (On that one day the page's words "the year is not whole" are not true: for Samuel.)
+            in_year = (dt.date(int(y) + 1, 1, 1) - dt.date(int(y), 1, 1)).days
+            self.assertLessEqual(days, in_year, op)
 
     def test_caiso_places_start_inside_2023(self):
         for p in self.f["places"]["caiso"]:
