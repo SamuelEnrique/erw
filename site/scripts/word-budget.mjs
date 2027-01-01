@@ -28,6 +28,9 @@ export const typeOf = (address) => { const path = address.split(/[?#]/)[0]; retu
  *  cut to its budget, and stays. */
 export const NEW = ["/design/kit"];
 
+/** One page of each family whose addresses carry a name, which the release list does not write out. Each is an address that stays. */
+export const EXAMPLES = ["/events/uri-2021", "/thesis/us-lng-export-terminals", "/digest/2026-11-12", "/roundup/2026-W45", "/learn/problems/know-your-grid", "/research/2026-W49", "/reports/draft/ai-gigawatts"];
+
 /** What a page may hold: a report's whole depends on how many screens tall it is at 1440. */
 export function allowed(type, screens = 1) {
   const b = BUDGET[type];

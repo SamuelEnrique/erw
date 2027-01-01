@@ -39,9 +39,9 @@ export default function Kit() {
   return (
     <Brand>
       <h1 className="mb-8 font-serif text-3xl text-accent">The kit</h1>
-      <Piece title="Citation card">
-        <p className="text-lg">Brent was {dollars(brent.last.v)} a barrel<Cited c={oil} /></p>
-        <p id="kit-power" className="mt-4 mb-1 text-sm">Day-ahead power, a MWh<Cited c={power} /></p>
+      <Piece title="Citation">
+        <p className="text-lg">Brent, {dollars(brent.last.v)} a barrel<Cited c={oil} /></p>
+        <p id="kit-power" className="mt-4 mb-1 text-sm">Day-ahead, a MWh<Cited c={power} /></p>
         <table className="text-sm" aria-labelledby="kit-power">
           <tbody>
             {hubs.map((r) => (
@@ -54,7 +54,7 @@ export default function Kit() {
         </table>
       </Piece>
       <Piece title="Count">
-        <p className="mb-3 text-sm">Rows in the warehouse<Cited c={size} /></p>
+        <p className="mb-3 text-sm">Rows<Cited c={size} /></p>
         <Pair draw={(still) => <p className="font-serif text-4xl text-ink"><CountUp value={counts.rows} still={still} /></p>} />
       </Piece>
       <Piece title="Drawn line">
