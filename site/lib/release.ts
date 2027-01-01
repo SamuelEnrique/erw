@@ -134,6 +134,9 @@ export const RELEASE: Record<string, Status> = {
   "/design/front": "review",
   "/design/grid": "review",
   "/design/board": "review",
+  // chain 1017 (session 49600, 1 January 2027): the new home page as a preview (the roadmap of 31 December, version A's first screen
+  // with B's cards). In review, in no menu, not indexed; it replaces nothing: "/" is the page it was.
+  "/design/home": "review",
   // session 11808 (the owner's instruction of 30 November 2026): these four, and no other page, are open to visitors
   "/demos": "live",
   "/demos/battery": "live",

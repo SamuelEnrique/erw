@@ -234,6 +234,9 @@ const GRIDS = JSON.parse(fs.readFileSync(path.join(here, "..", "..", "docs", "gr
 // tracker and the battery fleet's awards. Neither draws its figures through Num yet, so each carries no checked number
 // and its floor is 0; it is read so its address answers and is not the in-review page.
 PAGES.push("/contracts", "/cost-of-power/battery/awards");
+// Chain 1017 (session 49600): the home page preview's five live figures (Texas power from latest_prices, Henry Hub and WTI, the Lower
+// 48's demand, the batteries operating), each a Num under a key the home page "/" already uses
+PAGES.push("/design/home");
 // Session 408: `node scripts/check-values.mjs --list` prints the addresses this script reads ({pages, internal}, JSON)
 // and stops, before any variable is read or any request made: tests/test_session408.py holds them against site/app/.
 if (process.argv[2] === "--list") {

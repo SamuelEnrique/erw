@@ -1,0 +1,266 @@
+/* Chain 1017 (session 49600): the home page preview's looks and motion, all scoped to .hp. The first screen is one instrument in ink:
+   the map of the week, the fact set into it, the player, five figures. The second is white paper with cards as plates in three tones.
+   Motion is CSS only and each piece has a reduced-motion twin at the end of this file. The timeline of the first screen, by role
+   (choreograph): the fact leads (three lines rise, 0, 90 and 160 ms), its number counts up as the lines land (250 ms, once), the map
+   only fades, the player and the five figures follow in one wave whose gaps shrink (300 to 520 ms). After that the only thing that
+   moves by itself is the data: the dots along the lines. The site's own header and footer step aside: the page has its own. */
+body:has(.hp) > header, body:has(.hp) > footer { display: none; }
+html:has(.hp), body:has(.hp) { background: #FFFFFF; }
+body:has(.hp) > #content { max-width: none; padding: 0; }
+
+@property --hp-n { syntax: "<integer>"; initial-value: 0; inherits: false; }
+@view-transition { navigation: auto; }
+
+.hp {
+  --ink: #2E2D29; --fog: #F7F3EA; --paper: #FFFFFF; --cardinal: #8C1515; --amber: #F2A33A; --sky: #7FB6CC; --rule: #D9D3C5; --quiet: #5F5B53; --dusk: #B5AE9E; --land: #3B3A35;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --serif: var(--f-serif), Georgia, serif; --sans: var(--f-sans), system-ui, sans-serif;
+  --head: 68px; --tiles: 140px; --bar: 56px; --pad: clamp(20px, 4vw, 56px);
+  --band: clamp(430px, calc(100svh - var(--head) - var(--tiles)), 720px);
+  background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.5; font-optical-sizing: auto; font-feature-settings: "kern" 1;
+}
+.hp :where(h1, h2, h3, p, ol, ul, li, figure, figcaption, dl, dd, dt) { margin: 0; padding: 0; }
+.hp :is(ol, ul) { list-style: none; }
+.hp a { color: inherit; text-decoration: none; }
+.hp :focus-visible { outline: 2px solid var(--cardinal); outline-offset: 3px; }
+.hp :is(.hp-first, .hp-tiles, .hc-ink) :focus-visible { outline-color: var(--amber); }
+.hp-skip { position: absolute; left: -9999px; }
+.hp-skip:focus { left: var(--pad); top: 6px; background: var(--paper); padding: 4px 8px; z-index: 9; }
+
+/* ---- the head: the mark in ink and today's date at the left, six tabs, Ask at the right */
+.hp-head { height: var(--head); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; padding: 0 var(--pad); }
+.hp-head [data-edition] { display: flex; align-items: center; gap: 14px; font-size: 13.5px; color: var(--quiet); white-space: nowrap; }
+.hp-head [data-mark] rect, .hp-foot [data-mark] rect { fill: var(--ink); }
+.hp-head nav ul { display: flex; gap: clamp(14px, 2.4vw, 38px); }
+.hp-head nav a { font-size: 15.5px; font-weight: 500; padding: 8px 0; background: linear-gradient(var(--cardinal), var(--cardinal)) 0 100% / 0 2px no-repeat; transition: background-size 180ms var(--ease-out); }
+.hp-ask { justify-self: end; background: var(--ink); padding: 8px 20px; font-size: 15px; font-weight: 500; transition: background-color 160ms ease; }
+.hp-ask span { color: var(--fog); }
+
+/* ---- the first screen */
+.hp-first { position: relative; height: var(--band); background: var(--ink); color: var(--fog); overflow: hidden; isolation: isolate; }
+.hm { position: absolute; inset: 0; }
+/* the map lies back like a chart on a table: the south is near, Canada far. Its width follows the band's height, so no coast is cut */
+.hm-plane { position: absolute; right: -3%; bottom: calc(var(--bar) + 6px); width: min(94%, calc((var(--band) - var(--bar)) * 2.26)); aspect-ratio: 975 / 632; transform-origin: 50% 100%; transform: perspective(1500px) rotateX(30deg); animation: hp-fade 700ms var(--ease-out) both; }
+.hm-plane svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.hm-ground { fill: var(--land); stroke: var(--ink); stroke-width: 1.2; }
+.hm-home { fill: #5B4A2C; }
+.hm-states { fill: none; stroke: #4A4943; stroke-width: 0.5; }
+.hm-outline { fill: none; stroke: #6A685F; stroke-width: 0.8; }
+.hm-line { fill: none; stroke: var(--fog); stroke-opacity: 0.16; stroke-linecap: round; transition: stroke-width 140ms linear, opacity 140ms linear; }
+.hm-dots { fill: none; stroke: var(--fog); stroke-linecap: round; stroke-dasharray: 0.01 15; animation: hm-flow 500ms linear infinite; transition: stroke-width 140ms linear, opacity 140ms linear; }
+.hm-story { stroke: var(--amber); }
+.hm-line.hm-story { stroke-opacity: 0.3; }
+.hm-abroad { stroke: var(--sky); }
+.hm-pin { fill: none; stroke: var(--amber); stroke-width: 1.6; }
+.hm-name { fill: var(--amber); font-family: var(--sans); font-size: 15px; font-weight: 500; }
+.hm[data-playing="false"] .hm-dots, .hm[data-seen="false"] .hm-dots { animation-play-state: paused; }
+@keyframes hm-flow { to { stroke-dashoffset: -15.01; } }
+/* the fact reads on the ink to the map's west, not on the flows */
+.hp-first::after { content: ""; position: absolute; inset: 0 auto var(--bar) 0; width: 46%; background: linear-gradient(90deg, var(--ink) 0, rgba(46, 45, 41, 0.86) 38%, rgba(46, 45, 41, 0) 100%); pointer-events: none; z-index: 1; }
+
+.hp-lead { position: absolute; left: var(--pad); bottom: calc(var(--bar) + clamp(24px, 5vh, 52px)); z-index: 2; display: flex; align-items: flex-end; gap: 6px; }
+.hp-fact { font-family: var(--serif); font-weight: 480; font-size: clamp(40px, 5vw, 78px); line-height: 1.02; letter-spacing: -0.022em; }
+.hp-l { display: block; overflow: hidden; padding-bottom: 0.09em; margin-bottom: -0.09em; }
+.hp-l > span { display: block; animation: hp-rise 700ms var(--ease-out) both; }
+.hp-l:nth-child(2) > span { animation-delay: 90ms; }
+.hp-l:nth-child(3) > span { animation-delay: 160ms; }
+/* the number counts up once, in CSS: the real figure holds its place and is what a screen reader hears; the counter is drawn over it */
+.hp-count { position: relative; display: inline-block; font-variant-numeric: tabular-nums lining-nums; }
+.hp-count > span { color: transparent; }
+.hp-count::after { counter-reset: n var(--hp-n); content: counter(n); content: counter(n) / ""; position: absolute; right: 0; top: 0; color: var(--fog); animation: hp-count 1000ms var(--ease-out) 250ms both; }
+@keyframes hp-count { from { --hp-n: 0; } to { --hp-n: var(--to); } }
+@keyframes hp-rise { from { transform: translateY(105%); } }
+@keyframes hp-fade { from { opacity: 0; } }
+@keyframes hp-in { from { opacity: 0; transform: translateY(8px); } }
+
+/* the player: Pause, the hour, and the Lower 48's demand through the week as the line the hour runs along */
+.hm-bar { position: absolute; left: 0; right: 0; bottom: 0; height: var(--bar); z-index: 3; display: flex; align-items: center; gap: 20px; padding: 0 var(--pad); border-top: 1px solid rgba(247, 243, 234, 0.16); background: var(--ink); animation: hp-fade 500ms var(--ease-out) 300ms both; }
+.hm-play { display: inline-flex; align-items: center; gap: 8px; min-width: 88px; height: 36px; padding: 0 14px 0 12px; border: 1px solid rgba(247, 243, 234, 0.5); background: none; color: var(--fog); font: 500 14px/1 var(--sans); cursor: pointer; transition: background-color 160ms ease, color 160ms ease, transform 120ms var(--ease-out); }
+.hm-play svg { fill: currentColor; }
+.hm-play:active { transform: scale(0.97); }
+.hm-clock { min-width: 12.5em; font-size: 14px; font-variant-numeric: tabular-nums; color: var(--fog); white-space: nowrap; }
+.hm-clock abbr { text-decoration: none; color: var(--dusk); }
+.hm-track { position: relative; flex: 1; height: 36px; }
+.hm-track svg { display: block; width: 100%; height: 100%; }
+.hm-track path { fill: none; stroke: var(--dusk); stroke-width: 1.25; vector-effect: non-scaling-stroke; }
+.hm-head { position: absolute; inset: 0; border-left: 2px solid var(--amber); opacity: 0; pointer-events: none; transition: transform 140ms linear; }
+.hm-track input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
+.hm-track:has(input:focus-visible) { outline: 2px solid var(--amber); outline-offset: 3px; }
+
+/* ---- the five figures: doors into tools */
+.hp-tiles { display: grid; grid-template-columns: repeat(5, 1fr); height: var(--tiles); background: var(--ink); color: var(--fog); border-top: 1px solid rgba(247, 243, 234, 0.16); }
+.hp-tile { position: relative; animation: hp-in 500ms var(--ease-out) both; animation-delay: calc(340ms + var(--i) * 62ms - var(--i) * var(--i) * 4.5ms); }
+.hp-tile + .hp-tile { border-left: 1px solid rgba(247, 243, 234, 0.16); }
+.hp-door { display: flex; flex-direction: column; justify-content: center; gap: 6px; height: 100%; padding: 0 clamp(16px, 2vw, 30px); background: linear-gradient(var(--amber), var(--amber)) 0 100% / 0 3px no-repeat; transition: background-size 220ms var(--ease-out), background-color 160ms ease; }
+.t-label { font-size: 14.5px; color: var(--dusk); }
+.t-fig { font-family: var(--serif); font-size: clamp(30px, 3.1vw, 46px); line-height: 1; letter-spacing: -0.015em; font-variant-numeric: tabular-nums lining-nums; white-space: nowrap; }
+.t-fig small { font-family: var(--sans); font-size: 14px; letter-spacing: 0; color: var(--dusk); margin-left: 5px; }
+.t-none { font-family: var(--sans); font-size: 16px; color: var(--dusk); }
+.hp-tick > span { display: inline-block; }
+.hp-tick > [data-new] { animation: hp-roll 260ms var(--ease-out) both; }
+@keyframes hp-roll { from { transform: translateY(45%); opacity: 0; } }
+.hp-tile .hp-mark { position: absolute; top: 10px; right: 10px; }
+
+/* ---- the mark beside a figure and its source card */
+.hp-mark { flex: none; display: inline-grid; place-items: center; width: 24px; height: 24px; padding: 0; border: 0; background: none; color: inherit; opacity: 0.6; cursor: pointer; transition: opacity 160ms ease; }
+.hp-mark circle { fill: none; stroke: currentColor; stroke-width: 1.5; }
+.hp-mark[aria-expanded="true"], .hp-mark:focus-visible { opacity: 1; }
+.hp-source { position: fixed; inset: auto; top: anchor(bottom); left: anchor(left); margin: 6px 0 0; position-try-fallbacks: flip-inline, flip-block, flip-block flip-inline; width: min(340px, calc(100vw - 32px)); padding: 16px 18px 14px; border: 1px solid var(--ink); background: var(--paper); color: var(--ink); font: 400 14px/1.45 var(--sans); text-align: left;
+  opacity: 0; transform: scale(0.96); transform-origin: top left; transition: opacity 150ms var(--ease-out), transform 150ms var(--ease-out), overlay 150ms allow-discrete, display 150ms allow-discrete; }
+.hp-source:popover-open { opacity: 1; transform: none; }
+@starting-style { .hp-source:popover-open { opacity: 0; transform: scale(0.96); } }
+@supports not (top: anchor(bottom)) { .hp-source { inset: auto 16px 16px auto; } }
+.hp-source .s-what { font-family: var(--serif); font-size: 16px; line-height: 1.3; margin-bottom: 8px; }
+.hp-source .s-name { font-weight: 500; }
+.hp-source .s-note { color: var(--quiet); margin-top: 4px; }
+.hp-source dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 10px 0; padding: 10px 0; border-block: 1px solid var(--rule); }
+.hp-source dt { color: var(--quiet); }
+.hp-source code { display: block; font-size: 13px; overflow-wrap: anywhere; }
+.hp-source .s-links { display: flex; gap: 18px; }
+.hp-source .s-links a { color: var(--cardinal); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---- the second screen: cards in three sizes, scattered on a twelve-column sheet */
+.hp-cards { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: clamp(18px, 2.2vw, 36px); row-gap: clamp(40px, 5vw, 76px); align-items: start; max-width: 1440px; margin: 0 auto; padding: clamp(48px, 7vw, 104px) var(--pad) clamp(56px, 8vw, 120px); }
+.hc { min-width: 0; }
+.hc:nth-child(1) { grid-column: 1 / span 7; }
+.hc:nth-child(2) { grid-column: 9 / span 4; margin-top: 84px; }
+.hc:nth-child(3) { grid-column: 1 / span 3; }
+.hc:nth-child(4) { grid-column: 4 / span 3; margin-top: 64px; }
+.hc:nth-child(5) { grid-column: 8 / span 5; margin-top: 12px; }
+.hc:nth-child(6) { grid-column: 2 / span 3; }
+.hc:nth-child(7) { grid-column: 6 / span 3; margin-top: 56px; }
+.hc:nth-child(8) { grid-column: 10 / span 3; margin-top: 16px; }
+.hc-open { display: block; }
+/* the plate sits on its own shadow: a solid edge the size of a printer's offset, shown as the plate lifts */
+.hc-frame { background: var(--edge); }
+.hc-plate { padding: var(--in); background: var(--plate); color: var(--pm); transition: transform 200ms var(--ease-out); }
+.hc-fog { --plate: var(--fog); --edge: var(--ink); --pm: var(--ink); --ph: var(--cardinal); --pd: #CDC5B2; --pw: #E8E0CD; --pb: #BDB5A2; }
+.hc-paper { --plate: var(--paper); --edge: var(--cardinal); --pm: var(--ink); --ph: var(--cardinal); --pd: #D3CDBF; --pw: #EFEADD; --pb: #BDB5A2; }
+.hc-paper .hc-plate { box-shadow: inset 0 0 0 1px var(--rule); }
+.hc-ink { --plate: var(--ink); --edge: var(--cardinal); --pm: var(--fog); --ph: var(--amber); --pd: rgba(247, 243, 234, 0.34); --pw: rgba(247, 243, 234, 0.1); --pb: rgba(247, 243, 234, 0.3); }
+.hc-cardinal { --plate: var(--cardinal); --edge: var(--ink); --pm: var(--fog); --ph: #FFFFFF; --pd: rgba(255, 255, 255, 0.36); --pw: rgba(255, 255, 255, 0.14); --pb: rgba(255, 255, 255, 0.4); }
+.hc-l { --in: clamp(20px, 2.6vw, 40px); --shape: 16 / 7; }
+.hc-m { --in: clamp(18px, 2vw, 30px); --shape: 16 / 9; }
+.hc-s { --in: clamp(14px, 1.5vw, 22px); --shape: 4 / 3; }
+.hc-say { font-family: var(--serif); margin-top: 16px; text-wrap: pretty; }
+.hc-l .hc-say { font-size: clamp(22px, 2.3vw, 32px); line-height: 1.18; letter-spacing: -0.012em; max-width: 30em; margin-top: 22px; }
+.hc-m .hc-say { font-size: clamp(19px, 1.6vw, 23px); line-height: 1.24; letter-spacing: -0.008em; }
+.hc-s .hc-say { font-size: 17.5px; line-height: 1.32; }
+.hc-meta { display: flex; align-items: center; gap: 4px; margin-top: 8px; font-size: 13.5px; color: var(--quiet); }
+
+/* ---- a card's picture */
+.hp-plot { position: relative; aspect-ratio: var(--shape); }
+.hp-plot svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.hp-plot :is(path, line, rect) { vector-effect: non-scaling-stroke; }
+.p-line { fill: none; stroke: var(--pm); stroke-width: 2.25; stroke-linejoin: round; stroke-linecap: round; }
+.p-hotline { stroke: var(--ph); stroke-width: 3; }
+.p-thin { fill: none; stroke: var(--pd); stroke-width: 1.25; }
+.p-base { stroke: var(--pb); stroke-width: 1; }
+.p-wash, .p-gap { fill: var(--pw); stroke: none; }
+.p-fill { fill: var(--pd); }
+.p-hot { fill: var(--ph); }
+.p-layer { fill: var(--pd); stroke: var(--plate); stroke-width: 1; }
+.p-l1 { fill-opacity: 0.72; } .p-l2 { fill-opacity: 0.5; } .p-l3 { fill-opacity: 0.86; }
+.p-dot { position: absolute; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; background: var(--ph); }
+.hp-ends { display: flex; justify-content: space-between; gap: 12px; margin-top: 10px; font-size: 13px; line-height: 1.2; color: var(--pm); font-variant-numeric: tabular-nums; }
+.hp-ends span { opacity: 0.86; } .hp-ends b { font-weight: 600; }
+.hc-l .hp-ends { font-size: 15px; margin-top: 14px; }
+.hp-bars { display: grid; gap: 9px; aspect-ratio: var(--shape); align-content: center; font-size: 13.5px; line-height: 1.15; }
+.hp-bars li { display: grid; grid-template-columns: minmax(5.2em, auto) 1fr auto; align-items: center; gap: 10px; }
+.hp-bars i { display: block; height: 14px; }
+.hp-bars i > i { background: var(--pd); }
+.hp-bars .b-hot i > i { background: var(--ph); }
+.hp-bars b { font-weight: 600; font-variant-numeric: tabular-nums; }
+.hp-hundred { display: grid; grid-template-columns: repeat(20, 1fr); gap: 3px; align-content: center; }
+.hp-hundred i { aspect-ratio: 1; background: var(--pw); }
+.hp-hundred .g-both { background: var(--pm); }
+.hp-hundred .g-now { background: var(--ph); }
+.hp-hundred .g-then { box-shadow: inset 0 0 0 1.5px var(--pm); }
+/* the lead card's line draws itself as the card comes up the screen, tied to the scroll and nothing else */
+@supports (animation-timeline: view()) {
+  .hc-l .hp-plot svg { animation: hp-wipe linear both; animation-timeline: view(); animation-range: entry 10% cover 42%; }
+  .hc-l .p-dot { animation: hp-fade linear both; animation-timeline: view(); animation-range: cover 38% cover 46%; }
+}
+@keyframes hp-wipe { from { clip-path: inset(-8% 100% -8% 0); } to { clip-path: inset(-8% -2% -8% 0); } }
+
+/* ---- the foot */
+.hp-foot { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 26px var(--pad) 34px; border-top: 1px solid var(--rule); font-size: 15px; }
+.hp-foot nav { display: flex; gap: 28px; }
+.hp-foot a { font-weight: 500; }
+
+/* ---- what answers a pointer, only where there is one */
+@media (hover: hover) and (pointer: fine) {
+  .hp-head nav a:hover, .hp-foot a:hover { background-size: 100% 2px; }
+  .hp-foot a { background: linear-gradient(var(--cardinal), var(--cardinal)) 0 100% / 0 2px no-repeat; padding: 6px 0; transition: background-size 180ms var(--ease-out); }
+  .hp-ask:hover { background-color: var(--cardinal); }
+  .hm-play:hover { background-color: var(--fog); color: var(--ink); }
+  .hp-door:hover { background-size: 100% 3px; background-color: rgba(247, 243, 234, 0.05); }
+  .hp-mark:hover { opacity: 1; }
+  .hc-open:hover .hc-plate { transform: translate(-6px, -6px); }
+}
+.hc-open:focus-visible .hc-plate { transform: translate(-6px, -6px); }
+.hc-open:active .hc-plate { transform: translate(-2px, -2px); transition-duration: 120ms; }
+
+/* ---- narrower sheets */
+@media (max-width: 1020px) {
+  .hp-cards { grid-template-columns: repeat(6, 1fr); }
+  .hc:nth-child(1) { grid-column: 1 / -1; }
+  .hc:nth-child(2) { grid-column: 1 / span 3; margin-top: 0; }
+  .hc:nth-child(3) { grid-column: 5 / span 2; margin-top: 40px; }
+  .hc:nth-child(4) { grid-column: 1 / span 2; margin-top: 0; }
+  .hc:nth-child(5) { grid-column: 3 / span 4; margin-top: 36px; }
+  .hc:nth-child(6) { grid-column: 1 / span 2; }
+  .hc:nth-child(7) { grid-column: 3 / span 2; margin-top: 44px; }
+  .hc:nth-child(8) { grid-column: 5 / span 2; margin-top: 8px; }
+}
+@media (max-width: 700px) {
+  .hp { --head: 92px; --tiles: 92px; --bar: 50px; }
+  .hp-head { grid-template-columns: 1fr auto; grid-template-rows: 48px 44px; gap: 0 12px; }
+  .hp-head nav { grid-column: 1 / -1; grid-row: 2; margin: 0 calc(var(--pad) * -1); padding: 0 var(--pad); overflow-x: auto; scrollbar-width: none; border-top: 1px solid var(--rule); }
+  .hp-head nav ul { gap: 22px; height: 44px; align-items: center; }
+  .hp-head nav a { font-size: 15px; padding: 11px 0; }
+  .hp-head [data-edition] { gap: 10px; font-size: 12.5px; }
+  .hp-ask { padding: 7px 16px; }
+  /* on a phone the fact stands above the map, which lies flatter */
+  .hp-lead { left: var(--pad); right: var(--pad); top: 22px; bottom: auto; }
+  .hp-fact { font-size: clamp(38px, 11.4vw, 50px); }
+  .hm-plane { right: -7%; width: 114%; transform: perspective(900px) rotateX(20deg); }
+  .hm-name { font-size: 26px; }
+  .hp-first::after { display: none; }
+  .hm-bar { gap: 12px; }
+  .hm-play { min-width: 0; width: 40px; padding: 0; justify-content: center; }
+  .hm-play span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .hm-clock { min-width: 10.6em; font-size: 13.5px; }
+  .hp-tiles { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .hp-tile { flex: 0 0 43%; scroll-snap-align: start; }
+  .hp-door { padding: 0 18px; gap: 4px; }
+  .t-label { font-size: 13.5px; }
+  .t-fig { font-size: 30px; }
+  .hp-tile .hp-mark { top: 4px; right: 4px; }
+  .hp-cards { display: block; padding-top: 44px; }
+  .hc { margin-top: 52px; }
+  .hc:nth-child(n) { margin-top: 52px; }
+  .hc:first-child { margin: 0 calc(var(--pad) * -1 + 0px) 0; }
+  .hc:first-child :is(.hc-say, .hc-meta) { padding: 0 var(--pad); }
+  .hc-s { width: 82%; }
+  .hc-s:nth-child(odd) { margin-left: auto; }
+  .hc-l { --shape: 16 / 10; } .hc-m { --shape: 16 / 10; }
+  .hp-hundred { gap: 2px; }
+}
+
+/* ---- the reduced-motion twins: nothing travels; what appeared by moving appears by a short fade, all together; the map stands at the
+   week's average until the reader presses Play (Wires.tsx), and then its lines change hour by hour with no dots running */
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  .hp-l > span, .hp-tile, .hm-bar, .hm-plane { animation: hp-fade 200ms ease-out both; animation-delay: 0ms; }
+  .hp-count > span { color: inherit; }
+  .hp-count::after { content: none; animation: none; }
+  .hm-dots { animation: none; stroke-dasharray: 0.01 15; }
+  .hm-line, .hm-dots, .hm-head { transition: none; }
+  .hp-tick > [data-new] { animation: hp-fade 200ms ease-out both; }
+  .hc-plate, .hm-play, .hp-door, .hp-head nav a, .hp-foot a, .hp-ask, .hp-mark { transition: none; }
+  .hc-open:hover .hc-plate, .hc-open:focus-visible .hc-plate, .hc-open:active .hc-plate { transform: none; outline: 2px solid var(--edge); outline-offset: 3px; }
+  .hp-source { transform: none; transition: opacity 120ms ease-out, overlay 120ms allow-discrete, display 120ms allow-discrete; }
+  @starting-style { .hp-source:popover-open { transform: none; } }
+  .hc-l .hp-plot svg, .hc-l .p-dot { animation: none; }
+}
