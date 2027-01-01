@@ -63,7 +63,8 @@ export function measure() {
   const shown = (e) => {
     if (!e || e === document.body) return true;
     if (seen.has(e)) return seen.get(e);
-    let ok = !e.matches(skip) && e.checkVisibility({ visibilityProperty: true });
+    // an element of display: contents has no box, so the browser calls it not visible; what it holds is drawn all the same
+    let ok = !e.matches(skip) && (getComputedStyle(e).display === "contents" || e.checkVisibility({ visibilityProperty: true }));
     if (ok && e instanceof HTMLElement) { const s = getComputedStyle(e); if (s.position === "absolute" && e.offsetWidth <= 1 && e.offsetHeight <= 1 && s.overflow !== "visible") ok = false; else if (s.position === "absolute" && e.getBoundingClientRect().right < 0) ok = false; }
     ok = ok && shown(e.parentElement);
     seen.set(e, ok);

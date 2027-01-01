@@ -22,7 +22,8 @@ PAGE = """<!doctype html><meta charset="utf-8"><title>t</title><style>
 <main><h1>Two words</h1><p>Seven<b>th</b> is <span>$</span><span>93</span></p><p class="sr">for a screen reader</p>
 <details><summary>Open me</summary><p>closed words are not seen</p></details>
 <span popover id="c">a closed card</span><p hidden>hidden words</p><div data-words="head">the page's own head</div>
-<div class="tall"></div><p>below the fold</p><svg><text>axis</text><title>name</title></svg></main><footer>the foot</footer></body>"""
+<div hidden><div style="display: contents">hidden too</div></div>
+<div class="tall"></div><div style="display: contents">boxless <p>below the fold</p></div><svg><text>axis</text><title>name</title></svg></main><footer>the foot</footer></body>"""
 
 
 def node(code, timeout=90):
@@ -77,8 +78,8 @@ class TheBudget(unittest.TestCase):
               console.log(JSON.stringify(r)); process.exitCode = 0;""" % json.dumps(p))
         if got is None:
             self.skipTest("no browser on this machine")
-        # seen: Two words / Seventh is $93 / Open me / below the fold / axis. The first screen: all but the last two
-        self.assertEqual([got["words"], got["first"]], [11, 7], got)
+        # seen: Two words / Seventh is $93 / Open me / boxless / below the fold / axis. The first screen: all but the last three
+        self.assertEqual([got["words"], got["first"]], [12, 7], got)
 
 
 if __name__ == "__main__":
