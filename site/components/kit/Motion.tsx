@@ -61,7 +61,7 @@ export function DrawnBars({ bars, hot, words, say, still: s }: { bars: { name: s
       <svg viewBox="0 0 100 60" preserveAspectRatio="none" width="100%" height="160" role="img" aria-label={words} style={{ display: "block" }}>
         {bars.map((b, i) => <rect key={b.name} className={b.name === hot ? "k-bar k-hot" : "k-bar"} x={i * w + w * 0.08} width={w * 0.84} y={60 - (60 * b.value) / top} height={(60 * b.value) / top} style={css({ "--k-i": i })}><title>{`${b.name}: ${say(b.value)}`}</title></rect>)}
       </svg>
-      <p aria-hidden="true" style={{ display: "grid", gridTemplateColumns: `repeat(${bars.length}, minmax(0, 1fr))`, margin: "4px 0 0", fontSize: 12, textAlign: "center" }}>{bars.map((b) => <span key={b.name}>{b.name}</span>)}</p>
+      <p aria-hidden="true" style={{ display: "grid", gridTemplateColumns: `repeat(${bars.length}, minmax(0, 1fr))`, margin: "4px 0 0", fontSize: 12, textAlign: "center" }}>{bars.map((b, i) => <span key={b.name} className={bars.length > 8 && (bars.length - 1 - i) % 2 ? "k-odd" : undefined}>{b.name}</span>)}</p>
     </Drawn>);
 }
 

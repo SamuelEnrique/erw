@@ -5,7 +5,7 @@
 }
 
 /* ---- the citation card */
-.k-cite { white-space: nowrap; font-style: normal; }
+.k-cite { white-space: normal; font-style: normal; }
 /* the mark looks the same on every page: a page's own rule for its buttons (the brand's ink edge, a panel's 44 px box) does not reach it */
 .k-mark { position: relative; display: inline-block !important; vertical-align: -1px; width: 14px; min-width: 0 !important; height: 14px !important; min-height: 0 !important; margin: 0 0 0 4px !important; padding: 0 !important; border: 0 !important; background: none !important; color: var(--k-hot) !important; line-height: 0; cursor: pointer; }
 .k-mark svg { display: block; width: 12px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.3; }
@@ -32,13 +32,13 @@
 /* the ways out stay in view while a long card scrolls */
 .k-card .k-ways { position: sticky; bottom: -12px; display: flex; justify-content: space-between; align-items: baseline; margin: 8px 0 -12px; padding: 6px 0 10px; background: var(--k-paper); border-top: 1px solid var(--k-rule); }
 .k-card.k-card a { color: var(--k-hot); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
-.k-ways button { border: 0; background: none; padding: 4px 0; font: inherit; color: var(--k-quiet); cursor: pointer; }
+.k-ways button { min-width: 0 !important; height: auto !important; min-height: 24px !important; border: 0 !important; background: none !important; padding: 4px 0 !important; font: inherit !important; color: var(--k-ink) !important; cursor: pointer; }   /* as the mark: no page's own button rule reaches it */
 .k-card :is(a, button):focus-visible { outline: 2px solid var(--k-hot); outline-offset: 2px; }
 /* a phone: the card stands at the foot of the screen, as wide as the screen, and its ways are a finger tall */
 @media (max-width: 640px) {
   .k-card { position: fixed; inset: auto 0 0 0; width: 100%; max-width: none; max-height: 72vh; padding: 18px 20px 12px; border-width: 2px 0 0; font-size: 15px; }
   .k-what { font-size: 17px; } .k-name { font-size: 14px; } .k-card .k-row { grid-template-columns: 68px minmax(0, 1fr); }
-  .k-card .k-row > * { padding: 5px 0; } .k-card .k-row > a { display: block; padding: 11px 0; margin: -6px 0; } .k-card .k-ways > * { display: inline-block; padding: 12px 0; }
+  .k-card .k-row > * { padding: 5px 0; } .k-card .k-row > a { display: block; padding: 11px 0; margin: -6px 0; } .k-card .k-ways > * { display: inline-block; padding: 12px 0 !important; }
 }
 
 /* ---- the motion pieces. The movement is CSS alone: no script runs and no library is loaded. Each piece is drawn finished, and moves to
@@ -63,6 +63,7 @@
 .k-line { fill: none; stroke: var(--k-hot); stroke-width: 2; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
 .k-bar { fill: var(--k-bar, #B8B2A7); }
 .k-bar.k-hot { fill: var(--k-hot); }
+@media (max-width: 640px) { .k-odd { visibility: hidden; } }   /* many bars on a phone: every second name, the last one kept */
 
 /* a card that lifts under the pointer, and opens into its page */
 .k-lift { position: relative; display: block; border: 1px solid var(--k-rule); background: var(--k-paper); color: var(--k-ink); padding: 16px; }
