@@ -1,4 +1,4 @@
-ready for the desk: route `/design/home` (and the pages its cards open, `/design/home/[id]`), branch `wip/c1017-home`, commit `d9ae4e7a26` (pass 5). Passes go on until 18:30 UTC and this line is moved to each newer commit that passes the same checks: land the commit this line names when you read it, at 18:45 UTC for the last one.
+ready for the desk: route `/design/home` (and the pages its cards open, `/design/home/[id]`), branch `wip/c1017-home`, commit `a79b827cf8` (pass 6). Passes go on until 18:30 UTC and this line is moved to each newer commit that passes the same checks: land the commit this line names when you read it, at 18:45 UTC for the last one.
 
 # Chain 1017: the new home page as a preview at /design/home
 
@@ -6,14 +6,14 @@ Energy Research Warehouse (ERW). lab-desktop, window 3, 1 January 2027, sessions
 note on origin/main names one). Worktree `C:/Users/Shared/Documents/erw-c1017`, branch `wip/c1017-home` from origin/main at
 `6efb17e842`. It lands nothing; window 1 (chain 1015) lands it. Model spend USD 0. Ends 21:45 UTC.
 
-**If this window stops here:** pass 5 is committed and pushed (`d9ae4e7a26`), its stills, film and counts are in
-`docs/state/c1017/pass-05/`, and three fresh readers were reading it when this was written (their answers are under "Passes" once they
-are in; if pass 5 has none there, they were lost). To go on: in the worktree's `site/`,
+**If this window stops here:** pass 6 is committed and pushed (`a79b827cf8`), its stills, film and counts are in
+`docs/state/c1017/pass-06/`, and three fresh readers were reading it when this was written (their answers are under "Passes" once they
+are in; if pass 6 has none there, they were lost). To go on: in the worktree's `site/`,
 `npm run dev -- -p 4317`, then `bash docs/state/c1017/tools/capture.sh 03` (a card's own page: add `--page <card id>`; a look that is
 not a pass: add `--no-film --out <a folder outside the repository>`). After a dev server start,
 `git checkout -- site/AGENTS.md site/data/policy/paused.json` (the dev server rewrites both).
 
-**What the desk should know.** Checked at `d9ae4e7a26`: `npx tsc --noEmit` exit 0; `tests/test_session49600_home_preview.py` (24
+**What the desk should know.** Checked at `a79b827cf8`: `npx tsc --noEmit` exit 0; `tests/test_session49600_home_preview.py` (24
 tests) exit 0; the site-wide tests a new page must pass (408, 469, 177, 5153, 5161, 5171, 30064, 49200, 49201, 147) exit 0. Not run
 here, because two other windows share this machine's memory: the whole suite and a production build (the page has only been drawn by
 the dev server). Files outside the page's own folder that the branch changes: `site/lib/release.ts` (one line, `/design/home` as
@@ -117,6 +117,23 @@ and the Pacific date at the left, six tabs, Ask at the right, About and Data in 
     Florida's, and the figure counts from that line's first value (23) to its last (73). Tied to the scroll, once. The real figure
     holds its place for a screen reader and where less motion is asked for.
 38. **Nothing is filled under a line measured from zero** (pass 5): three readers took the tint for a default.
+39. **The region is inked, not lit** (pass 6, replacing decision 32). All three of pass 5's readers took the soft light for an
+    effect, and two said 924 MW and 2,876 MW looked alike. Fine hatching now spreads from where each tie lands as far as its power
+    reaches (12 map units and 30 more for every thousand megawatts), one tie's lines leaning one way and the other's the other, so
+    where both reach the ink is crossed. A quiet hour leaves the region nearly bare.
+40. **The week plays in fifteen seconds** (pass 6): 90 ms an hour, where it was 140. Pass 5's film showed a day and a half of it.
+41. **The fact's number counts within its own digits** (pass 6): from 10 to 18, so the line never shifts and no frame says 0%.
+    Rule 3 asks for the count, so it stays; two readers asked for none. For Samuel's ruling below.
+42. **The player's button stands where the week begins** (pass 6, replacing decision 30's place): at the start of the curve it
+    plays, the curve beginning beside it. The travelling line carries a grip. The headline hangs nearer the curve.
+43. **The five figures are one line of type** (pass 6, replacing decision 33's five equal measures): name and figure on one
+    baseline, each at its own width, thin rules between, as a paper sets its markets line; a rule draws under one on hover. On a
+    phone the strip slides two at a time, none cut, with a thin bar under it that follows the strip.
+44. **The briefs keep one order** (pass 6): picture, then sentence, under one rule for the three; three unequal measures; the
+    pictures standing on one line, the sentences starting level; every label inside its own column.
+45. **The rows a two-sided picture is not about are thin** (pass 6), and its sentence stands at its foot on the right, where the
+    bars leave the sheet empty, when half its rows or more run left (`roomOf`). The page's first picture carries its sentence at
+    the upper left, its last at the lower right.
 
 ## The design, in short (made with frontend-design, choreograph and animate from the first pass)
 
@@ -271,14 +288,49 @@ the region (6). In the band the figure climbs from 23 to 73 as its line draws.
 
 Words between head and foot: 217 at 1440 (first screen 38 of 40), 204 at 390 (first screen 25 of 25). No sideways scroll.
 
-Readers: three fresh ones (a newspaper's graphics editor, a managing director at a private equity firm, a studio's design lead)
-were reading when this was written.
+Three fresh readers (a newspaper's graphics editor, a managing director at a private equity firm, a studio's design lead). Made
+by a machine: "partly", all three. Would an energy investor stay: "maybe", all three ("yes for the first screen, no by the bottom").
+What they shared, in the order they weighed it:
+
+1. The count from 0: for a second the headline says "imported 0%", and the narrower figure shifts the line (all three).
+2. The five figures still a row of equal cells; marks loose; on the phone the third cut mid-word (all three).
+3. The three briefs: words then picture in one, picture then words in two; "362 kg" past its column; three rules (all three).
+4. The light in the region an airbrushed effect, the same at 924 MW as at 2,876 (all three).
+5. The closing picture's eleven beige bars as heavy as the two it is about (all three).
+6. The player's button orphaned under the headline; nothing showing the hairline can be dragged (all three).
+7. The foot of the map running into the week's curve; the unplayed week a grey mass (one).
+8. The western tie "starting from nothing in the middle of New York" (one).
+
+What they said worked and is kept: the headline's type and its amber figure; the state outlines and the points of light; the Brent
+line off the sheet's edge with its 87.20; the 73% numeral with its lines ("the best thing below the first screen"); direct labels,
+no legends or gridlines; two accents only; the phone's first screen.
+
+### Pass 6 (commit `a79b827cf8`), `docs/state/c1017/pass-06/`
+
+What changed, each answering a number above: the number counts within its own digits, 10 to 18, in 700 ms (1); the five figures
+as one line of type, and on the phone two at a time with a bar that follows the strip (2); the briefs in one order under one rule,
+on one line, labels inside (3); the region inked by hatching as far as each tie's power reaches, and the week in fifteen seconds
+(4); thin rules for the rows the closing picture is not about, its sentence at its foot on the right (5); the button at the start
+of the curve, a grip on the travelling line (6); the map faded out above the curve, the unplayed week a hairline (7); a ring where
+each tie sets out (8). On a card's own page "USD 87.20" and "14 to 20 December" no longer break.
+
+Not done, with the reason: the count is kept (rule 3); the western tie starts at New York's own place on the map, the middle of
+the state, because the warehouse holds the flow between the two regions and not the lines it runs on.
+
+Words between head and foot: 217 at 1440 (first screen 38 of 40), 201 at 390 (first screen 22 of 25). No sideways scroll. The
+type check, this page's 24 tests and the site-wide set pass.
+
+Readers: three fresh ones were reading when this was written.
 
 ## For Samuel's ruling
 
 - **The ERW mark on a phone.** Two of pass 2's three readers took the mark's three bars, at the top left of a phone's screen, for a
   menu button. The mark is the brand's and rule 4 asks for it there in ink, so it is as asked. If it is to read as a mark on a phone
   it needs either more room around it or the word beside it larger; that is a ruling on the brand, not on this page.
+- **The lead number's count.** Rule 3 asks that the lead number count up once. All three of pass 5's readers named the count as a
+  mark of a template, because for a moment the headline states a figure that is not the fact. Since pass 6 it counts from 10 to 18
+  in 700 ms, inside its own two digits, so no frame says 0% and the line does not shift; the first frame still reads 10%. The
+  other choice is the figure whole from the first frame, with its amber as the only event. One line of `home.css` either way.
 
 ## Seen and not mended
 
