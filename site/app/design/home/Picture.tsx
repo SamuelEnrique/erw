@@ -34,7 +34,9 @@ function Series({ kind, points, fmt, zero }: { kind: "line" | "area" | "columns"
   return (
     <>
       <div className="hp-plot hp-gut"><Svg><line x1="0" x2={W} y1={BOT} y2={BOT} className="p-base" />{marks}</Svg>{kind !== "columns" && kind !== "stairs" && <i className="p-dot" style={{ left: "100%", top: `${(y(last.value) / H) * 100}%` }} />}
-        <Tag side="l" y={y(first.value)}>{say(first.value, fmt)}</Tag><Tag side="r" y={y(last.value)}>{say(last.value, fmt)}</Tag></div>
+        <Tag side="l" y={y(first.value)}>{say(first.value, fmt)}</Tag><Tag side="r" y={y(last.value)}>{say(last.value, fmt)}</Tag>
+        {/* a line measured from zero says so at its foot: the air under it is part of the figure, not an empty box */}
+        {zero && kind === "line" && floor === 0 && y(first.value) < BOT * 0.7 && <Tag side="l" y={BOT}>0</Tag>}</div>
       <Axis a={first.label} b={last.label} />
     </>
   );
