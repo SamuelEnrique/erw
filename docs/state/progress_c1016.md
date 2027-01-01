@@ -2,7 +2,7 @@
 
 lab-desktop, window 2. It lands nothing. Sessions 49500 on (the range was free on 1 January 2027: no report, prompt, queue file or commit names one). Branch `wip/c1016-kit`, worktree `C:/Users/Shared/Documents/erw-c1016`, cut from origin/main at `6efb17e842`. Model spend USD 0. Ends 21:45 UTC on 1 January 2027.
 
-**If this window stops here (written 14:21 UTC):** everything is written and pushed. The whole suite ran on a clean copy of `9c92bbfd00`: 15,758 tests, 8 failures, all 8 on origin/main too and mended on window 1's `wip/c1015-nightly` (merged with it in a scratch copy, they pass). held_public: nothing new. Left: one build after the mark's look was mended (`bash runs/c1016/build2.sh`, waiting for window 1's lock), then `node site/scripts/check-kit.mjs <address>` and `check-words.mjs --new` on it.
+**If this window stops here (written 14:49 UTC):** everything is written and pushed. The whole suite ran on a clean copy of `9c92bbfd00`: 15,758 tests, 8 failures, all 8 on origin/main too and mended on window 1's `wip/c1015-nightly` (merged with it in a scratch copy, they pass). held_public: nothing new. Left: one build after the mark's look was mended (`bash runs/c1016/build2.sh`, waiting for window 1's lock), then `node site/scripts/check-kit.mjs <address>` and `check-words.mjs --new` on it.
 
 | Step | What | State |
 |---|---|---|
