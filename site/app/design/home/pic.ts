@@ -11,12 +11,11 @@ export const DRAWN: ReadonlySet<Chart["type"]> = new Set(["line", "area", "colum
 /** A figure as its finding writes it: 49.7 with prefix "$" and suffix "B" is "$49.7B". */
 export const say = (v: number, f: Fmt) => `${f.prefix ?? ""}${v.toLocaleString("en-US", { minimumFractionDigits: f.decimals, maximumFractionDigits: f.decimals })}${f.suffix ?? ""}`;
 
-/** A card's form. The day's chart, first, is "lead": its sentence beside a wide picture. After it the form follows the picture:
- *  "n" leads with one large figure (a slope's end), "b" sets ranked bars beside the sentence, "s" is a picture over a sentence. */
+/** A card's form. The day's chart is "lead": a wide picture, its last value large, over its sentence. After it the form follows the
+ *  picture: a slope is "n", led by the one figure it ends on; ranked bars are "b", set under their sentence as a table under its
+ *  headline; anything else is "s", a picture over a sentence. */
 export type Form = "lead" | "n" | "b" | "s";
-export const formOf = (pic: Pic, i: number): Form => (i === 0 ? "lead" : pic.type === "slope" ? "n" : pic.type === "bars" ? "b" : "s");
-/** The columns of twelve the second and third cards take: bars want seven and a large figure five; two alike share evenly. */
-export const spanOf = (a: Form | undefined, b: Form | undefined): [number, number] => (a === "b" && b === "n" ? [7, 5] : a === "n" && b === "b" ? [5, 7] : [6, 6]);
+export const formOf = (pic: Pic, dayChart: boolean): Form => (dayChart ? "lead" : pic.type === "slope" ? "n" : pic.type === "bars" ? "b" : "s");
 
 /** The one figure a picture is about: the value its strong mark stands on, as the picture writes it ("73%") and as digits alone
  *  ("73"), which is how the card finds the same figure in its sentence. Nothing is computed that the picture does not already show. */

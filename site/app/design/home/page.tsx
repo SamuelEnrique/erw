@@ -13,9 +13,9 @@ import { daysAgo, latestPrices, newest, renderTime, series, storageUnits, type S
 import { utc } from "@/lib/format";
 import { attempt, required } from "@/lib/supabase";
 import { todayPacific } from "@/lib/dailyrules";
-import { cards, day, fact, factSource, factWhen, mapData, weekWords } from "./facts";
+import { cards, day, fact, factSource, factWhen, mapData, weekWords, type Card } from "./facts";
 import { Foot, Head } from "./Head";
-import { figureOf, formOf, spanOf, type SourceInfo } from "./pic";
+import { figureOf, formOf, type Form, type SourceInfo } from "./pic";
 import { Picture } from "./Picture";
 import { Source, SourceCard, SourceMark } from "./Source";
 import { Refresh, Tick } from "./Tick";
@@ -96,21 +96,43 @@ async function tiles(): Promise<Tile[]> {
 
 const vars = (o: Record<string, string | number>) => o as CSSProperties;
 
+const NBSP = String.fromCharCode(0xa0);
+/** Pairs a line may not break inside: "USD 6.29", "14 to 20 December", "362 kg". The same words, joined by spaces that do not break. */
+const tied = (s: string) => s.replace(/\b(USD) (?=\d)/g, `$1${NBSP}`).replace(/(\d) to (\d+) (?=[A-Z])/g, `$1${NBSP}to${NBSP}$2${NBSP}`).replace(/(\d) (?=[A-Z][a-z]+\b[,.]?( |$))/g, `$1${NBSP}`).replace(/(\d) (?=(kg|MW|percent)\b)/g, `$1${NBSP}`);
 /** A card's sentence as approved, with the one figure its picture is about set in the picture's own strong colour: the whole word
  *  that holds the figure is marked (its closing comma or full stop left outside), so no word is added, cut or split. */
 function Said({ text, figure }: { text: string; figure?: string }) {
-  if (!figure) return <>{text}</>;
-  const words = text.split(" "), is = new RegExp(`^\\D*${figure.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\D*$`);
-  const parts = words.map((w) => /^([(]*)(.*?)([.,;:)]*)$/.exec(w) ?? ["", "", w, ""]), at = parts.findIndex((p) => is.test(p[2]));
-  if (at < 0) return <>{text}</>;
-  const before = words.slice(0, at).join(" "), after = words.slice(at + 1).join(" ");
-  return <>{before && `${before} `}{parts[at][1]}<b className="hc-fig">{parts[at][2]}</b>{parts[at][3]}{after && ` ${after}`}</>;
+  const words = text.split(" "), is = figure ? new RegExp(`^\\D*${figure.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\D*$`) : null;
+  const parts = words.map((w) => /^([(]*)(.*?)([.,;:)]*)$/.exec(w) ?? ["", "", w, ""]), at = is ? parts.findIndex((p) => is.test(p[2])) : -1;
+  if (at < 0) return <>{tied(text)}</>;
+  const before = words.slice(0, at).join(" "), after = words.slice(at + 1).join(" "), next = /^(kg|MW|percent)\b/.test(after) ? NBSP : " ";
+  return <>{before && `${tied(before)}${/USD$/.test(before) ? NBSP : " "}`}{parts[at][1]}<b className="hc-fig">{parts[at][2]}</b>{parts[at][3]}{after && `${next}${tied(after)}`}</>;
+}
+
+/** One card: its picture (a link to the card's own page, stretched over the whole card), its sentence, its source mark. The card
+ *  led by one figure has that figure before its picture, large. */
+function CardOf({ c, form }: { c: Card; form: Form }) {
+  const fig = figureOf(c.pic);
+  return (
+    <article data-home-card={c.id} className={`hc hc-${form}`}>
+      {form === "n" && fig && <b className="hc-num" aria-hidden="true">{fig.said}</b>}
+      <a href={c.href} className="hc-open" aria-labelledby={`say-${c.id}`}>
+        <div className="hc-frame"><div className="hc-plate" style={vars({ viewTransitionName: `hp-${c.id}` })}><Picture pic={c.pic} /></div></div>
+      </a>
+      <p className="hc-say" style={vars({ viewTransitionName: `hp-say-${c.id}` })}><span id={`say-${c.id}`}><Said text={c.sentence} figure={fig?.digits} /></span><SourceMark id={`card-${c.id}`} what={c.sentence} /></p>
+      <SourceCard id={`card-${c.id}`} what={`${day(c.date)} ${c.date.slice(0, 4)}`} info={c.source} />
+    </article>
+  );
 }
 
 export default async function Home() {
   const five = await tiles(), when = factWhen(todayPacific());
   const said = `${fact.who} ${fact.verb} ${fact.n}% ${fact.after}${when ? ` ${when}` : ""}`;
-  const forms = cards.map((c, i) => formOf(c.pic, i)), spans = spanOf(forms[1], forms[2]);
+  // the sheet under the first screen: the card led by one figure takes the ink band; the day's chart and the next card stand over
+  // it; of the rest, the two-sided picture (or the first) stands tall beside the others
+  const feature = cards.find((c) => c.kind !== "chart" && formOf(c.pic, false) === "n"), rest = cards.filter((c) => c !== feature);
+  const over = rest.slice(0, 2), under = rest.slice(2), tall = under.find((c) => c.pic.type === "diverging") ?? under[0];
+  const formed = (c: Card) => <CardOf key={c.id} c={c} form={formOf(c.pic, c.kind === "chart")} />;
   return (
     <div className={`hp ${serif.variable} ${sans.variable}`} data-design="home">
       <a href="#hp-fact" className="hp-skip">Skip to the lead</a>
@@ -131,8 +153,8 @@ export default async function Home() {
           <li key={t.id} className="hp-tile">
             <a href={t.href} className="hp-door" title={t.what}>
               <span className="t-label">{t.label}</span>
-              <span className="t-fig">{t.figure ?? <span className="t-none">no data</span>}{t.figure !== null && <small>{t.unit}</small>}</span>
               {t.figure !== null && t.trail && <Spark values={t.trail.values} />}
+              <span className="t-fig">{t.figure ?? <span className="t-none">no data</span>}{t.figure !== null && <small>{t.unit}</small>}</span>
             </a>
             <Source id={`tile-${t.id}`} what={t.what} info={t.source} when={t.trail ? `${t.when}; ${t.trail.span}` : t.when} />
           </li>
@@ -140,21 +162,9 @@ export default async function Home() {
         </ul>
       </section>
 
-      <section className="hp-cards" data-home-cards="1" aria-label="From the warehouse">
-        {cards.map((c, i) => {
-          const form = forms[i], fig = figureOf(c.pic);
-          return (
-            <article key={c.id} data-home-card={c.id} className={`hc hc-${form}${i === 1 || i === 2 ? ` hc-w${spans[i - 1]}` : ""}`}>
-              <a href={c.href} className="hc-open" aria-labelledby={`say-${c.id}`}>
-                {form === "n" && fig && <b className="hc-num" aria-hidden="true">{fig.said}</b>}
-                <div className="hc-frame"><div className="hc-plate" style={vars({ viewTransitionName: `hp-${c.id}` })}><Picture pic={c.pic} /></div></div>
-              </a>
-              <p className="hc-say" style={vars({ viewTransitionName: `hp-say-${c.id}` })}><span id={`say-${c.id}`}><Said text={c.sentence} figure={fig?.digits} /></span><SourceMark id={`card-${c.id}`} what={c.sentence} /></p>
-              <SourceCard id={`card-${c.id}`} what={`${day(c.date)} ${c.date.slice(0, 4)}`} info={c.source} />
-            </article>
-          );
-        })}
-      </section>
+      <section className="hp-cards hp-over" data-home-cards="1" aria-label="From the warehouse">{over.map(formed)}</section>
+      {feature && <section className="hp-band" aria-label="One figure"><div className="hp-band-in">{formed(feature)}</div></section>}
+      {under.length > 0 && <section className="hp-cards hp-under" aria-label="More from the warehouse">{[tall, ...under.filter((c) => c !== tall)].map(formed)}</section>}
 
       <Foot />
       <Refresh />
