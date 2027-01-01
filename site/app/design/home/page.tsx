@@ -9,9 +9,9 @@ import type { Metadata } from "next";
 import { IBM_Plex_Sans, Source_Serif_4 } from "next/font/google";
 import { Num } from "@/components/Num";
 import markets from "@/data/markets.json";
-import { daysAgo, latestPrices, newest, renderTime, series, storageUnits, type SeriesRow } from "@/lib/data";
+import { latestPrices, newest, storageUnits } from "@/lib/data";
 import { utc } from "@/lib/format";
-import { attempt, required } from "@/lib/supabase";
+import { required } from "@/lib/supabase";
 import { todayPacific } from "@/lib/dailyrules";
 import { cards, day, fact, factSource, factWhen, mapData, weekWords, type Card } from "./facts";
 import { Foot, Head } from "./Head";
@@ -34,43 +34,18 @@ const usd = (v: number) => `${v < 0 ? MINUS : ""}$${Math.abs(v).toFixed(2)}`;
 const gw = (mw: number, places: number) => (mw / 1000).toLocaleString("en-US", { minimumFractionDigits: places, maximumFractionDigits: places });
 const monthOf = (ym: string) => `${["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][Number(ym.slice(5, 7)) - 1]} ${ym.slice(0, 4)}`;
 
-type Trail = { values: number[]; span: string };
-type Tile = { id: string; label: string; href: string; unit: string; figure: ReactNode | null; what: string; when: string; source: SourceInfo; trail: Trail | null };
-
-/** A figure's recent run as a small line with no number on it: which way it has been going. Drawn only from rows the live set holds. */
-function Spark({ values }: { values: number[] }) {
-  const lo = Math.min(...values), hi = Math.max(...values), n = values.length;
-  const pt = (v: number, i: number) => `${((i / (n - 1)) * 80 + 2).toFixed(1)},${(17 - ((v - lo) / (hi - lo || 1)) * 14).toFixed(1)}`;
-  const [ex, ey] = pt(values[n - 1], n - 1).split(",");
-  return <svg className="t-spark" viewBox="0 0 84 20" width="84" height="20" aria-hidden="true" focusable="false"><polyline points={values.map(pt).join(" ")} /><circle cx={ex} cy={ey} r="2" /></svg>;
-}
-/** The values of a run in time order, thinned to sixty at most; null when the read failed or holds fewer than eight. A trail is an
- *  ornament to a figure: its read may fail without failing the page (attempt), where the figure's own may not (required). */
-function trailOf(r: { ok: true; data: SeriesRow[] } | { ok: false; reason: string }, last?: { ts_utc: string; value: number }): Trail | null {
-  if (!r.ok) return null;
-  const rows = [...r.data].sort((a, b) => a.ts_utc.localeCompare(b.ts_utc)).filter((x) => typeof x.value === "number" && Number.isFinite(x.value));
-  if (rows.length < 8) return null;
-  // the figure itself ends its line when it is newer than the run's last row (a table loaded daily under a price read every 15 minutes)
-  const later = last && Date.parse(last.ts_utc) > Date.parse(rows[rows.length - 1].ts_utc) ? last : null;
-  const step = Math.ceil(rows.length / 60), v = rows.filter((_, i) => i % step === (rows.length - 1) % step).map((x) => x.value);
-  const from = day(rows[0].ts_utc), to = day((later ?? rows[rows.length - 1]).ts_utc);
-  return { values: later ? [...v, later.value] : v, span: from === to ? `the line: ${from}` : `the line: ${from} to ${to}` };
-}
+type Tile = { id: string; label: string; href: string; unit: string; figure: ReactNode | null; what: string; when: string; source: SourceInfo };
 
 /** The five figures, each read from the live set on this render and checked by scripts/check-values.mjs under its key. A figure the
  *  live set does not hold reads "no data"; none is ever filled in. Power is Texas's: the grids whose prices are held show none here. */
 async function tiles(): Promise<Tile[]> {
-  const f = markets.fuels, TEXAS = "ercot:HB_HUBAVG", rt = markets.isos.find((m) => m.main === TEXAS)?.rt, now = renderTime();
-  const [latest, gas, oil, demand, fleet, powerRun, gasRun, oilRun, demandRun] = await Promise.all([
+  const f = markets.fuels, TEXAS = "ercot:HB_HUBAVG";
+  const [latest, gas, oil, demand, fleet] = await Promise.all([
     required(latestPrices),
     required(() => newest(f.table, "eia:henry_hub", f.variable)),
     required(() => newest(f.table, "eia:wti_cushing", f.variable)),
     required(() => newest("eia930_all_demand", "eia930:US48", "demand_mw")),
     required(storageUnits),
-    attempt(() => (rt ? series(rt.table, { entity: TEXAS, variable: rt.variable, market: rt.market, since: daysAgo(3, now) }) : Promise.resolve([]))),
-    attempt(() => series(f.table, { entity: "eia:henry_hub", variable: f.variable, since: daysAgo(60, now) })),
-    attempt(() => series(f.table, { entity: "eia:wti_cushing", variable: f.variable, since: daysAgo(60, now) })),
-    attempt(() => series("eia930_all_demand", { entity: "eia930:US48", variable: "demand_mw", since: daysAgo(7, now) })),
   ]);
   const p = latest.ok ? latest.data.find((r) => r.entity === TEXAS) : undefined;
   const op = fleet.ok ? fleet.data.filter((u) => u.status === "operating") : [], opMw = Math.round(op.reduce((a, u) => a + (u.capacity_mw ?? 0), 0) * 10) / 10, vintage = op.map((u) => u.vintage ?? "").sort().pop() ?? "";
@@ -78,19 +53,19 @@ async function tiles(): Promise<Tile[]> {
   return [
     { id: "power", label: "Texas power", href: "/prices?tab=ercot", unit: "/MWh", what: "Texas wholesale power, ERCOT's hub average, real time",
       figure: p ? <Num check={`latest_prices|${p.entity}|${p.variable}|${p.ts_utc}`} raw={p.value}><Tick text={usd(p.value)} /></Num> : null,
-      when: p ? `the interval from ${utc(p.ts_utc)}` : "not held", source: { name: "Electric Reliability Council of Texas (ERCOT)", tables: ["latest_prices"], read: "" }, trail: trailOf(powerRun, p ? { ts_utc: p.ts_utc, value: p.value } : undefined) },
+      when: p ? `the interval from ${utc(p.ts_utc)}` : "not held", source: { name: "Electric Reliability Council of Texas (ERCOT)", tables: ["latest_prices"], read: "" } },
     { id: "gas", label: "Natural gas", href: "/board", unit: "/MMBtu", what: "Natural gas at Henry Hub, daily spot price",
       figure: gas.ok && gas.data ? <Num check={`series|${f.table}|eia:henry_hub|${f.variable}|newest`} raw={gas.data.value}><Tick text={usd(gas.data.value)} /></Num> : null,
-      when: gas.ok && gas.data ? day(gas.data.ts_utc) : "not held", source: { name: EIA, tables: [f.table], read: "" }, trail: trailOf(gasRun) },
+      when: gas.ok && gas.data ? day(gas.data.ts_utc) : "not held", source: { name: EIA, tables: [f.table], read: "" } },
     { id: "oil", label: "US oil", href: "/supply", unit: "/bbl", what: "Crude oil, WTI at Cushing, daily spot price",
       figure: oil.ok && oil.data ? <Num check={`series|${f.table}|eia:wti_cushing|${f.variable}|newest`} raw={oil.data.value}><Tick text={usd(oil.data.value)} /></Num> : null,
-      when: oil.ok && oil.data ? day(oil.data.ts_utc) : "not held", source: { name: EIA, tables: [f.table], read: "" }, trail: trailOf(oilRun) },
+      when: oil.ok && oil.data ? day(oil.data.ts_utc) : "not held", source: { name: EIA, tables: [f.table], read: "" } },
     { id: "demand", label: "US demand", href: "/grid", unit: "GW", what: "Power in use across the Lower 48, the newest hour held",
       figure: demand.ok && demand.data ? <Num check="series|eia930_all_demand|eia930:US48|demand_mw|newest" raw={demand.data.value}><Tick text={gw(demand.data.value, 0)} /></Num> : null,
-      when: demand.ok && demand.data ? `the hour from ${utc(demand.data.ts_utc)}` : "not held", source: { name: `${EIA}, Form EIA-930`, tables: ["eia930_all_demand"], read: "" }, trail: trailOf(demandRun) },
+      when: demand.ok && demand.data ? `the hour from ${utc(demand.data.ts_utc)}` : "not held", source: { name: `${EIA}, Form EIA-930`, tables: ["eia930_all_demand"], read: "" } },
     { id: "batteries", label: "Batteries", href: "/storage", unit: "GW", what: "Batteries operating in the US, nameplate power, a few standby and out-of-service units among them",
       figure: fleet.ok && op.length ? <Num check="storage|mw|operating" raw={opMw}><Tick text={gw(opMw, 1)} /></Num> : null,
-      when: vintage ? `EIA's list of ${monthOf(vintage)}` : "EIA's newest monthly list", source: { name: `${EIA}, monthly generator inventory (Form EIA-860M)`, tables: ["storage_capacity"], read: "" }, trail: null },
+      when: vintage ? `EIA's list of ${monthOf(vintage)}` : "EIA's newest monthly list", source: { name: `${EIA}, monthly generator inventory (Form EIA-860M)`, tables: ["storage_capacity"], read: "" } },
   ];
 }
 
@@ -109,13 +84,34 @@ function Said({ text, figure }: { text: string; figure?: string }) {
   return <>{before && `${tied(before)}${/USD$/.test(before) ? NBSP : " "}`}{parts[at][1]}<b className="hc-fig">{parts[at][2]}</b>{parts[at][3]}{after && `${next}${tied(after)}`}</>;
 }
 
+/** Where the day's chart leaves room for its sentence: "top" when its line keeps to the lower half over the plot's left part, so the
+ *  sentence can stand in the empty quarter above it; otherwise the sentence goes under the picture. Read from the chart's own points,
+ *  with the floor Picture.tsx draws a line from. */
+function roomOf(c: Card): "top" | "under" {
+  // a two-sided picture is sorted, its bars running right at the top and left at the foot: its upper left is empty when enough
+  // of its rows run right and the first that run left are short
+  if (c.pic.type === "diverging") {
+    const rows = [...c.pic.rows].sort((a, b) => b.value - a.value), far = Math.max(...rows.map((r) => Math.abs(r.value))), up = rows.filter((r) => r.value >= 0).length;
+    const next = rows.slice(up, up + 2).every((r) => Math.abs(r.value) / far < 0.25);
+    return up / rows.length >= 0.36 && next ? "top" : "under";
+  }
+  if (c.pic.type !== "line" && c.pic.type !== "area") return "under";
+  const v = c.pic.points.map((p) => p.value), lo = Math.min(...v), hi = Math.max(...v), floor = c.pic.type === "line" && !c.pic.zero ? lo - (hi - lo) * 0.12 : Math.min(0, lo);
+  const left = v.slice(0, Math.ceil(v.length * 0.46));
+  return Math.max(...left.map((q) => (q - floor) / (hi - floor || 1))) < 0.5 ? "top" : "under";
+}
+
 /** One card: its picture (a link to the card's own page, stretched over the whole card), its sentence, its source mark. The card
- *  led by one figure has that figure before its picture, large. */
-function CardOf({ c, form }: { c: Card; form: Form }) {
-  const fig = figureOf(c.pic);
+ *  led by one figure has that figure before its picture, large; where the figure is a whole number it climbs from the line's first
+ *  value as the line is drawn (home.css), the real figure holding its place under the counter. */
+function CardOf({ c, form, extra }: { c: Card; form: Form; extra?: string }) {
+  const fig = figureOf(c.pic), hot = c.pic.type === "slope" ? c.pic.rows.find((r) => r.label === (c.pic as { mark?: string }).mark) ?? c.pic.rows[0] : null;
+  const whole = fig && hot ? /^(\d+)(\D*)$/.exec(fig.said) : null, climbs = whole && Number(whole[1]) === Math.round(hot!.b);
   return (
-    <article data-home-card={c.id} className={`hc hc-${form}`}>
-      {form === "n" && fig && <b className="hc-num" aria-hidden="true">{fig.said}</b>}
+    <article data-home-card={c.id} className={`hc hc-${form}${extra ? ` ${extra}` : ""}`}>
+      {form === "n" && fig && (climbs
+        ? <b className="hc-num" aria-hidden="true"><span className="hc-cnt" style={vars({ "--from": Math.round(hot!.a), "--to": Math.round(hot!.b) })}><span>{whole![1]}</span></span>{whole![2]}</b>
+        : <b className="hc-num" aria-hidden="true">{fig.said}</b>)}
       <a href={c.href} className="hc-open" aria-labelledby={`say-${c.id}`}>
         <div className="hc-frame"><div className="hc-plate" style={vars({ viewTransitionName: `hp-${c.id}` })}><Picture pic={c.pic} /></div></div>
       </a>
@@ -128,11 +124,12 @@ function CardOf({ c, form }: { c: Card; form: Form }) {
 export default async function Home() {
   const five = await tiles(), when = factWhen(todayPacific());
   const said = `${fact.who} ${fact.verb} ${fact.n}% ${fact.after}${when ? ` ${when}` : ""}`;
-  // the sheet under the first screen: the card led by one figure takes the ink band; the day's chart and the next card stand over
-  // it; of the rest, the two-sided picture (or the first) stands tall beside the others
+  // the sheet under the first screen, in four weights: the day's chart across the page; then the briefs, small, on one line; then
+  // the card led by one figure, on a band of ink; and the two-sided picture (or the last card) to close on, wide
   const feature = cards.find((c) => c.kind !== "chart" && formOf(c.pic, false) === "n"), rest = cards.filter((c) => c !== feature);
-  const over = rest.slice(0, 2), under = rest.slice(2), tall = under.find((c) => c.pic.type === "diverging") ?? under[0];
-  const formed = (c: Card) => <CardOf key={c.id} c={c} form={formOf(c.pic, c.kind === "chart")} />;
+  const lead = rest[0], after = rest.slice(1), closer = after.find((c) => c.pic.type === "diverging") ?? (after.length > 2 ? after[after.length - 1] : undefined);
+  const briefs = after.filter((c) => c !== closer);
+  const formed = (c: Card, extra?: string) => <CardOf key={c.id} c={c} form={formOf(c.pic, c.kind === "chart")} extra={extra} />;
   return (
     <div className={`hp ${serif.variable} ${sans.variable}`} data-design="home">
       <a href="#hp-fact" className="hp-skip">Skip to the lead</a>
@@ -153,18 +150,18 @@ export default async function Home() {
           <li key={t.id} className="hp-tile">
             <a href={t.href} className="hp-door" title={t.what}>
               <span className="t-label">{t.label}</span>
-              {t.figure !== null && t.trail && <Spark values={t.trail.values} />}
               <span className="t-fig">{t.figure ?? <span className="t-none">no data</span>}{t.figure !== null && <small>{t.unit}</small>}</span>
             </a>
-            <Source id={`tile-${t.id}`} what={t.what} info={t.source} when={t.trail ? `${t.when}; ${t.trail.span}` : t.when} />
+            <Source id={`tile-${t.id}`} what={t.what} info={t.source} when={t.when} />
           </li>
         ))}
         </ul>
       </section>
 
-      <section className="hp-cards hp-over" data-home-cards="1" aria-label="From the warehouse">{over.map(formed)}</section>
+      {lead && <section className="hp-sheet hp-top" data-home-cards="1" aria-label="From the warehouse">{formed(lead, `hc-first hc-room-${roomOf(lead)}`)}</section>}
+      {briefs.length > 0 && <section className="hp-sheet hp-briefs" aria-label="In brief">{briefs.map((c) => formed(c))}</section>}
       {feature && <section className="hp-band" aria-label="One figure"><div className="hp-band-in">{formed(feature)}</div></section>}
-      {under.length > 0 && <section className="hp-cards hp-under" aria-label="More from the warehouse">{[tall, ...under.filter((c) => c !== tall)].map(formed)}</section>}
+      {closer && <section className="hp-sheet hp-close" aria-label="To close">{formed(closer, `hc-room-${roomOf(closer)}`)}</section>}
 
       <Foot />
       <Refresh />

@@ -323,7 +323,7 @@ async function still(h, v, url, real, stage, settleMs) {
   const scale = tall * v.dsf > TALLEST ? 0.5 : 1, height = Math.min(tall, Math.floor(TALLEST / (v.dsf * scale)));
   // the tall picture shows the whole page at once, which no reader ever sees: a piece the scroll draws (animation-timeline: view())
   // would stand undrawn in it, so for this one picture each such piece is shown as it stands once it has come into view
-  await h.evaluate(`{ const s = document.createElement("style"); s.textContent = "[data-design] * { animation-timeline: auto !important; }"; document.head.append(s); }`);
+  await h.evaluate(`{ const s = document.createElement("style"); s.textContent = "[data-design] *, [data-design] *::before, [data-design] *::after { animation-timeline: auto !important; }"; document.head.append(s); }`);
   await h.call(settleInPage, 300, 1500);
   await shot(`page-${v.w}.png`, { x: 0, y: 0, width: v.w, height, scale }, true);
   return { viewport: [v.w, v.h], device_scale: v.dsf, touch: v.phone, root: after.root, head_found: after.head_found, foot_found: after.foot_found,

@@ -2,8 +2,8 @@
 // Chain 1017 (session 49600): the first screen's picture. The week's exchanges of power between EIA's regions, playing by themselves,
 // seen from close by the region the fact is about. Only that region's own ties are drawn: each a track as wide as the power crossing
 // in that hour, points of light running along it the way the power runs (sparse and slow in a quiet hour, quick in a full one), each
-// landing on the region at its own place. The region is lit by what is coming in, dim at the week's least and bright at its most, and
-// the figure beside it says how much. Along the foot of the picture lies the same figure through the whole week, as a curve the hour
+// landing on the region at its own place. The region is lit from those places: each tie throws light into it from where it lands, as
+// much as it is carrying, so a quiet hour leaves the region nearly dark and a full one fills it. The figure beside it says how much. Along the foot of the picture lies the same figure through the whole week, as a curve the hour
 // travels along, amber as far as the hour showing, with the hour written at the travelling line.
 // The motion is CSS (dashed strokes whose offset a keyframe moves; widths, light and the travelling line ease from one hour to the
 // next); the script only tells the picture which hour it is, 140 ms an hour, and stops when the picture is off the screen. With
@@ -66,11 +66,13 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
   const lo = Math.min(...net), hi = Math.max(...net);
   /** Where an hour's figure stands between the week's least (0) and most (1). */
   const level = useCallback((v: number) => Math.max(0, Math.min(1, (v - lo) / (hi - lo || 1))), [lo, hi]);
+  /** How strongly a tie lights the region from its landing place: nothing when it carries nothing into it, all when it carries its most. */
+  const lightOf = useCallback((v: number, i: number) => { const into = ties[i].b === home ? v : -v; return into <= 0 ? "0" : (0.12 + 0.88 * Math.min(1, into / top[i])).toFixed(3); }, [ties, top, home]);
   const reduced = useSyncExternalStore(watch, () => matchMedia(REDUCE).matches, () => false);
   const [choice, setChoice] = useState<boolean | null>(null), playing = choice ?? !reduced;   // until the reader chooses, it plays unless less motion is asked for
   const hour = useRef(-1), root = useRef<HTMLElement>(null), lineEls = useRef<(SVGPathElement | null)[]>([]), slowEls = useRef<(SVGPathElement | null)[]>([]), fastEls = useRef<(SVGPathElement | null)[]>([]);
   const clockEl = useRef<HTMLSpanElement>(null), headEl = useRef<HTMLDivElement>(null), rangeEl = useRef<HTMLInputElement>(null), mwEl = useRef<SVGTextElement>(null), wayEl = useRef<SVGTextElement>(null);
-  const homeEl = useRef<SVGPathElement>(null), glowEl = useRef<SVGPathElement>(null), doneEl = useRef<HTMLDivElement>(null);
+  const homeEl = useRef<SVGPathElement>(null), lightEls = useRef<(SVGPathElement | null)[]>([]), doneEl = useRef<HTMLDivElement>(null);
 
   /** Draw hour k of the week, or its average (-1). */
   const show = useCallback((k: number) => {
@@ -81,6 +83,8 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
       if (a) { a.style.strokeWidth = trackW(v).toFixed(2); a.style.opacity = none ? "0" : ""; }
       if (s) { s.style.strokeWidth = pointW(v).toFixed(2); s.style.opacity = none ? "0" : (1 - full * 0.85).toFixed(2); s.style.animationDirection = way; }
       if (f) { f.style.strokeWidth = pointW(v).toFixed(2); f.style.opacity = none ? "0" : (full * full).toFixed(2); f.style.animationDirection = way; }
+      const light = lightEls.current[i];
+      if (light) light.style.opacity = lightOf(v, i);
     });
     const mean3: [string, string, string] = [weekWords.replace(/\s\S+$/, ""), /\S+$/.exec(weekWords)?.[0] ?? "", ""];
     const parts = k < 0 ? mean3 : clock(hours[k]), words = parts.filter(Boolean).join(" ");
@@ -88,12 +92,11 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
     if (kids) parts.forEach((p, i) => { kids[i].textContent = p; });
     if (mwEl.current) mwEl.current.textContent = whole(Math.abs(coming));
     if (wayEl.current) wayEl.current.textContent = coming >= 0 ? "MW in" : "MW out";
-    if (homeEl.current) homeEl.current.style.fillOpacity = (0.16 + 0.5 * lit).toFixed(3);
-    if (glowEl.current) glowEl.current.style.opacity = (0.04 + 0.6 * lit * lit).toFixed(3);
-    if (doneEl.current) doneEl.current.style.clipPath = `inset(0 ${(k < 0 ? 0 : 100 - along).toFixed(2)}% 0 0)`;
+    if (homeEl.current) { homeEl.current.style.fillOpacity = (0.1 + 0.2 * lit).toFixed(3); homeEl.current.style.strokeOpacity = (0.3 + 0.7 * lit).toFixed(3); }
+    if (doneEl.current) doneEl.current.style.clipPath = `inset(0 ${(k < 0 ? 100 : 100 - along).toFixed(2)}% 0 0)`;
     if (headEl.current) { headEl.current.style.transform = `translateX(${along}cqw)`; headEl.current.dataset.at = k < 0 ? "week" : along > 80 ? "late" : "early"; }
     if (rangeEl.current) { rangeEl.current.value = String(Math.max(0, k)); rangeEl.current.setAttribute("aria-valuetext", `${words}, ${whole(Math.abs(coming))} megawatts ${coming >= 0 ? "coming in" : "going out"}`); }
-  }, [ties, mean, top, net, netMean, hours, n, weekWords, level]);
+  }, [ties, mean, top, net, netMean, hours, n, weekWords, level, lightOf]);
 
   useEffect(() => {
     const el = root.current; if (!playing || !el) return;
@@ -116,8 +119,10 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
     <figure ref={root} className="hm" data-playing={playing} data-asked={choice === true ? "1" : undefined}>
       <div className="hm-plane">
         <svg viewBox={`${x0} ${y0} ${BOX_W} ${BOX_H}`} preserveAspectRatio="xMaxYMin slice" role="img" aria-label={`Map of the power crossing into ${homeName} from its neighbours, ${weekWords}.`}>
-          {at && <path ref={glowEl} d={at.ground} fillRule="evenodd" className="hm-glow" style={{ opacity: (0.04 + 0.6 * lit0 * lit0).toFixed(3) }} />}
-          {regions.map((r) => (r.id === home ? <path key={r.id} ref={homeEl} d={r.ground} fillRule="evenodd" className="hm-ground hm-home" style={{ fillOpacity: (0.16 + 0.5 * lit0).toFixed(3) }} /> : <path key={r.id} d={r.ground} fillRule="evenodd" className="hm-ground" />))}
+          <defs>{arcs.map((a, i) => <radialGradient key={i} id={`hm-light-${i}`} gradientUnits="userSpaceOnUse" cx={a.land[0].toFixed(1)} cy={a.land[1].toFixed(1)} r="78"><stop offset="0" stopColor="#F2A33A" stopOpacity="0.95" /><stop offset="0.4" stopColor="#F2A33A" stopOpacity="0.5" /><stop offset="1" stopColor="#F2A33A" stopOpacity="0" /></radialGradient>)}</defs>
+          {regions.map((r) => (r.id === home ? null : <path key={r.id} d={r.ground} fillRule="evenodd" className="hm-ground" />))}
+          {at && <path ref={homeEl} d={at.ground} fillRule="evenodd" className="hm-ground hm-home" style={{ fillOpacity: (0.1 + 0.2 * lit0).toFixed(3), strokeOpacity: (0.3 + 0.7 * lit0).toFixed(3) }} />}
+          {at && arcs.map((_, i) => <path key={`l${i}`} ref={(el) => { lightEls.current[i] = el; }} d={at.ground} fillRule="evenodd" className="hm-light" fill={`url(#hm-light-${i})`} style={{ opacity: lightOf(mean[i], i) }} />)}
           <path d={data.states} className="hm-states" /><path d={data.outline} className="hm-outline" />
           {ties.map((l, i) => <path key={`a${l.a}${l.b}`} ref={(el) => { lineEls.current[i] = el; }} d={arcs[i].d} className="hm-line" style={{ strokeWidth: trackW(mean[i]).toFixed(2), opacity: Math.abs(mean[i]) < 40 ? 0 : undefined }} />)}
           {ties.map((l, i) => { const full = Math.min(1, Math.abs(mean[i]) / top[i]), none = Math.abs(mean[i]) < 40, way = mean[i] >= 0 ? "normal" : "reverse"; return (
@@ -139,7 +144,7 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
       <figcaption className="hm-week">
         <div className="hm-track">
           {Curve}
-          <div ref={doneEl} className="hm-done" aria-hidden="true">{Curve}</div>
+          <div ref={doneEl} className="hm-done" aria-hidden="true" style={{ clipPath: "inset(0 100% 0 0)" }}>{Curve}</div>
           <div ref={headEl} className="hm-head" data-at="week">
             <p className="hm-clock"><span ref={clockEl} suppressHydrationWarning><span>{week3[0]}</span> <span className="hm-date">{week3[1]}</span> <span /></span> <abbr title="Eastern time, the clock EIA's hours are told on">ET</abbr></p>
           </div>

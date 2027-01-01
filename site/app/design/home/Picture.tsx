@@ -40,10 +40,11 @@ function Series({ kind, points, fmt, zero }: { kind: "line" | "area" | "columns"
   );
 }
 
-/** Ranked bars: the first four rows, each with its name and figure, the marked one in the plate's strong colour. */
+/** Ranked bars: the first four rows, each a rule as long as its figure with the figure at its tip, the marked one in the plate's
+ *  strong colour. */
 function Bars({ c }: { c: Extract<Chart, { type: "bars" }> }) {
   const rows = c.rows.slice(0, 4), top = Math.max(...rows.map((r) => r.value));
-  return <ol className="hp-bars">{rows.map((r) => <li key={r.label} className={r.label === c.mark ? "b-hot" : undefined}><span>{r.label}</span><i><i style={{ width: `${(100 * r.value) / top}%` }} /></i><b>{say(r.value, c.fmt)}</b></li>)}</ol>;
+  return <ol className="hp-bars">{rows.map((r) => <li key={r.label} className={r.label === c.mark ? "b-hot" : undefined}><span>{r.label}</span><i style={{ "--w": (r.value / top).toFixed(4) } as React.CSSProperties}><i /><b>{say(r.value, c.fmt)}</b></i></li>)}</ol>;
 }
 
 function Slope({ c }: { c: Extract<Chart, { type: "slope" }> }) {
