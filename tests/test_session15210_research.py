@@ -4,11 +4,17 @@ What is pinned without the warehouse's tables: the pick of a module by a questio
 naming a held grid or one no module knows, the license guard on a mixed table, the stored answers on the internal page
 (their numbers reprinted by their Python files, each with its tables' publishers and read days), and the page's place:
 internal only, the frozen components imported and not changed."""
+import datetime as dt
 import json
 import os
 import re
 import sys
 import unittest
+
+# Session 49400 (chain 1015): the nuclear card's span is the clock's year (q_nuclear_outages.YEARS), so its question is
+# asked of that year. The test named 2026 and failed on a clean copy of main from 00:00 UTC on 1 January 2027, in every
+# gate and in the data machine's push guard.
+THIS_YEAR = dt.datetime.now(dt.timezone.utc).year
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "analysis", "research"))
@@ -65,7 +71,7 @@ class ThePick(unittest.TestCase):
     def test_the_part_d_questions_go_to_their_modules(self):
         for q, name in (("Is there more or less natural gas in storage than usual for this week?", "gas_storage_week"),
                         ("In which state did oil output grow the most over twelve months?", "crude_states_growth"),
-                        ("How much nuclear capacity was offline on average in 2026?", "nuclear_outage_year"),
+                        (f"How much nuclear capacity was offline on average in {THIS_YEAR}?", "nuclear_outage_year"),
                         ("How has the CARB auction price changed in a year?", "carb_allowance_price"),
                         ("How much is being spent building data centers in the US?", "datacenter_construction_growth")):
             mod, _ = engine.pick(q)
