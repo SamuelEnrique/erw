@@ -361,7 +361,7 @@ async function film(h, url, real, dir) {
   try {
     await h.send("Page.startScreencast", cast);
     await h.go(url);
-    if (t0 === null) { await h.send("Page.startScreencast", cast); for (let i = 0; i < 100 && t0 === null; i += 1) await sleep(50); }   // a stream that did not follow the page to its new process
+    if (t0 === null) { await h.send("Page.startScreencast", cast).catch(() => {}); for (let i = 0; i < 100 && t0 === null; i += 1) await sleep(50); }   // a stream that did not follow the page to its new process
     if (t0 === null) throw new Stop("the browser gave no picture of the page in 5 s after its load: no film", 3);
     note.loaded_s_after_first_picture = Math.round((Date.now() - t0Here) / 10) / 100;
     await h.evaluate(`for (const e of document.querySelectorAll("nextjs-portal")) e.style.setProperty("display", "none", "important")`);
