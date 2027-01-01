@@ -48,7 +48,7 @@ const { browserPath, env, sleep, unlockPost } = await import(pathToFileURL(path.
 class Stop extends Error { constructor(message, code = 1) { super(message); this.code = code; } }
 
 // ---- the call
-const TAKES = new Set(["--url", "--out", "--scroll-to", "--hover", "--settle"]);
+const TAKES = new Set(["--url", "--page", "--out", "--scroll-to", "--hover", "--settle"]);
 const flags = {}, plain = [];
 for (let a = process.argv.slice(2), i = 0; i < a.length; i += 1) {
   if (TAKES.has(a[i])) { flags[a[i]] = a[i + 1]; i += 1; } else if (a[i].startsWith("--")) flags[a[i]] = true; else plain.push(a[i]);
@@ -477,7 +477,9 @@ async function main() {
   if (!/^\d{1,3}$/.test(plain[0] ?? "")) throw new Stop("usage: bash docs/state/c1017/tools/capture.sh NN [port]   (NN is the pass number; port 4317 when none is given)", 2);
   const NN = plain[0].padStart(2, "0"), port = plain[1] ?? "4317";
   if (!/^\d{2,5}$/.test(port)) throw new Stop(`the port "${port}" is not a number`, 2);
-  const real = !flags["--url"], url = flags["--url"] ?? `http://localhost:${port}/design/home`;
+  // --page <id> reads the page a card opens into, /design/home/<id>, through the same view (chain 1017, pass 2)
+  if (flags["--page"] && !/^[a-z0-9_-]+$/i.test(flags["--page"])) throw new Stop(`--page takes a card id, not "${flags["--page"]}"`, 2);
+  const real = !flags["--url"], url = flags["--url"] ?? `http://localhost:${port}/design/home${flags["--page"] ? `/${flags["--page"]}` : ""}`;
   const out = path.resolve(flags["--out"] ?? path.join(ROOT, "docs", "state", "c1017", `pass-${NN}`));
   const state = path.resolve(process.env.C1017_STATE || path.join(os.tmpdir(), "c1017"));
   if (insideRepo(state)) throw new Stop(`the state folder ${state} lies inside the repository: set C1017_STATE to a folder outside it (it keeps the view's cookies)`, 2);
