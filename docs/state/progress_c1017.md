@@ -1,4 +1,4 @@
-ready for the desk: route `/design/home` (and the pages its cards open, `/design/home/[id]`), branch `wip/c1017-home`, commit `a79b827cf8` (pass 6). Passes go on until 18:30 UTC and this line is moved to each newer commit that passes the same checks: land the commit this line names when you read it, at 18:45 UTC for the last one.
+ready for the desk: route `/design/home` (and the pages its cards open, `/design/home/[id]`), branch `wip/c1017-home`, commit `3b6cd4f206` (pass 7). Passes go on until 18:30 UTC and this line is moved to each newer commit that passes the same checks: land the commit this line names when you read it, at 18:45 UTC for the last one.
 
 # Chain 1017: the new home page as a preview at /design/home
 
@@ -6,14 +6,14 @@ Energy Research Warehouse (ERW). lab-desktop, window 3, 1 January 2027, sessions
 note on origin/main names one). Worktree `C:/Users/Shared/Documents/erw-c1017`, branch `wip/c1017-home` from origin/main at
 `6efb17e842`. It lands nothing; window 1 (chain 1015) lands it. Model spend USD 0. Ends 21:45 UTC.
 
-**If this window stops here:** pass 6 is committed and pushed (`a79b827cf8`), its stills, film and counts are in
-`docs/state/c1017/pass-06/`, and three fresh readers were reading it when this was written (their answers are under "Passes" once they
-are in; if pass 6 has none there, they were lost). To go on: in the worktree's `site/`,
+**If this window stops here:** pass 7 is committed and pushed (`3b6cd4f206`), its stills, film and counts are in
+`docs/state/c1017/pass-07/`, and three fresh readers were reading it when this was written (their answers are under "Passes" once they
+are in; if pass 7 has none there, they were lost). To go on: in the worktree's `site/`,
 `npm run dev -- -p 4317`, then `bash docs/state/c1017/tools/capture.sh 03` (a card's own page: add `--page <card id>`; a look that is
 not a pass: add `--no-film --out <a folder outside the repository>`). After a dev server start,
 `git checkout -- site/AGENTS.md site/data/policy/paused.json` (the dev server rewrites both).
 
-**What the desk should know.** Checked at `a79b827cf8`: `npx tsc --noEmit` exit 0; `tests/test_session49600_home_preview.py` (24
+**What the desk should know.** Checked at `3b6cd4f206`: `npx tsc --noEmit` exit 0; `tests/test_session49600_home_preview.py` (24
 tests) exit 0; the site-wide tests a new page must pass (408, 469, 177, 5153, 5161, 5171, 30064, 49200, 49201, 147) exit 0. Not run
 here, because two other windows share this machine's memory: the whole suite and a production build (the page has only been drawn by
 the dev server). Files outside the page's own folder that the branch changes: `site/lib/release.ts` (one line, `/design/home` as
@@ -134,6 +134,30 @@ and the Pacific date at the left, six tabs, Ask at the right, About and Data in 
 45. **The rows a two-sided picture is not about are thin** (pass 6), and its sentence stands at its foot on the right, where the
     bars leave the sheet empty, when half its rows or more run left (`roomOf`). The page's first picture carries its sentence at
     the upper left, its last at the lower right.
+46. **The week plays at a pace its figure can be read at** (pass 7, replacing decision 40's pace): 110 ms an hour, the figure and
+    the hour written every third hour, a rest at the week's fullest hour and at its end, and the first start waiting for the
+    fact's number to land. All three of pass 6's readers called the figure a flicker at eleven changes a second.
+47. **No ring at the landings** (pass 7): one reader named it the ping every kit ships. The landing point grows with its tie.
+48. **Each tie's hatching runs the way the tie arrives, and its reach has a drawn edge** (pass 7, on decision 39). The reach is
+    smaller (10 map units and 22 more for every thousand megawatts), so the region is never wholly covered and the fullest hours
+    still differ. One reader asked for a soft edge and one for a drawn one; a drawn arc is what a compass leaves, and the page is
+    print, so drawn. One reader called the reach an invented quantity: it is a picture of megawatts, not of distance, and the
+    fact's source card says what is counted.
+49. **The hour's figure is paper, not amber, and the region's name is gone from beside it** (pass 7): the fact's number is the one
+    amber figure on the first screen, and the headline already names the region.
+50. **The week's most and least are written on its curve** (pass 7): its scale, at their own places. Not on a phone.
+51. **The five figures run across the whole measure, and four can show which way they moved** (pass 7, on decision 43): a small
+    triangle, told by shape, against the figure's own earlier reading (a daily price against the reading before it; an hourly
+    figure against the same hour a day earlier, within forty minutes), named in the figure's source card. No mark is drawn where
+    the two read the same as written (demand today: 531 GW both days) or the earlier reading is not held (Texas's real-time
+    table in the live set ends some hours before the newest price). The read is an ornament: if it fails the figure still stands.
+    On a phone the figures stand two to a row, the first row at the foot of the first screen and the others under it on the
+    ink: the first screen may hold 25 words, so it cannot hold all five.
+52. **Three briefs are one wide and two small** (pass 7, replacing decision 44's row): the one drawn over time is set wide, the
+    other two beside it, one above the other, each with its sentence beside its picture. Rule 1's three sizes are now plain.
+53. **The other states are named in the band, and a sentence beside a giant figure says it in ink** (pass 7): two readers took
+    the nine grey lines for texture and two the figure coloured twice for a stock block. A line measured from zero says so at
+    its foot (the CO2 brief).
 
 ## The design, in short (made with frontend-design, choreograph and animate from the first pass)
 
@@ -320,6 +344,37 @@ the state, because the warehouse holds the flow between the two regions and not 
 Words between head and foot: 217 at 1440 (first screen 38 of 40), 201 at 390 (first screen 22 of 25). No sideways scroll. The
 type check, this page's 24 tests and the site-wide set pass.
 
+Three fresh readers (a monthly magazine's digital design director, a utilities equity analyst, a motion designer who has judged
+information design). Made by a machine: "partly", all three. Would an energy investor stay: "maybe", all three. What they said
+does not give it away grew: the hatching ("an engraver's choice", "no generator does this"), the Brent line, the closing bars with
+their sentence in the empty corner, the headline, the hour told in Eastern time. What they shared, in the order they weighed it:
+
+1. The hour's figure changes eleven times a second: "a slot machine" (all three). One tempo, no rest at the peak (two).
+2. The five figures stop three quarters of the way across, show no direction, do not look like links; their marks float; on the
+   phone two of five over a bar (all three).
+3. The three briefs a template row on three baselines, and their facts an almanac's (all three on the row, two on the facts).
+4. The coloured figure repeated beside its own giant numeral; the band's nine unnamed grey lines (two).
+5. The ring at the landing "the radar ping every kit ships" (one); the reach's circle without an edge (one), a GIS buffer (one),
+   an invented quantity that covers the whole region in the fullest hours (one).
+6. The hour's figure adrift in the sea in the fact's own amber (one).
+7. The week's curve without a scale; whether 18% is much or little (one).
+
+### Pass 7 (commit `3b6cd4f206`), `docs/state/c1017/pass-07/`
+
+What changed, each answering a number above: the week at 110 ms an hour, its figure and hour written every third hour, a rest at
+the fullest hour and at the end (1); the five figures across the whole measure, a triangle for which way each moved, the marks
+tight and faint, and on the phone two to a row with no bar (2); one brief wide and two small with their sentences beside them (3);
+the sentence beside a giant figure in ink, the ten states named at the ends of their lines (4); no ring, the landing point growing
+with its tie, each tie's hatching the way it arrives, a drawn edge, a smaller reach (5); the hour's figure in paper, the region's
+name gone from beside it (6); the week's most and least written on its curve (7).
+
+Not done, with the reason: the briefs' facts are the approved findings, newest first, and this page does not choose among them
+(for Samuel below); a year-earlier week under the curve would answer "much or little" and needs a table this page does not read.
+
+Words between head and foot: 218 at 1440 by the counter, which leaves out words not yet drawn (the ten states' names appear as
+the band comes up the screen): 230 with them (first screen 38 of 40); 213 at 390 (first screen 22 of 25). No sideways scroll.
+The type check, this page's 24 tests and the site-wide set pass.
+
 Readers: three fresh ones were reading when this was written.
 
 ## For Samuel's ruling
@@ -331,6 +386,9 @@ Readers: three fresh ones were reading when this was written.
   mark of a template, because for a moment the headline states a figure that is not the fact. Since pass 6 it counts from 10 to 18
   in 700 ms, inside its own two digits, so no frame says 0% and the line does not shift; the first frame still reads 10%. The
   other choice is the figure whole from the first frame, with its amber as the only event. One line of `home.css` either way.
+- **Which findings the page shows.** The cards are the day's chart and the approved findings, newest first. Readers of passes 6
+  and 7 took India's coal in 2024, a gasoline spread since 1987 and CO2 to 2022 for an almanac on a page dated today. The page
+  could prefer approved findings about power, gas and prices, or the newest period; that is a choice among his approvals.
 
 ## Seen and not mended
 
