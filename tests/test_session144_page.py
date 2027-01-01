@@ -219,15 +219,37 @@ class TheSiteFiles(unittest.TestCase):
         # the only month allowed without one is the month after the newest share, the month still being published (on
         # 5 November 2026 October held 27 of its 31 days, and the fixed count of 149 with nothing missing failed the
         # daily run's merge tests). A month missing inside the span still fails.
-        ms = sorted(ca["months"])
+        # Chain 1015 (session 49401, the nightly commit the push guard refused on 31 December 2026): that rule was false
+        # of a finished month that stays under 95 percent. November 2026 holds 28 of its 30 days for good as things
+        # stand (1 November, the day the clocks go back: CAISO's Today's Outlook files print 288 of its 300 five-minute
+        # rows, as on that day of 2023 and of 2024, so the day is not held whole; 16 November: the daily runs of 17 to
+        # 19 November kept nothing and the three-day window of 20 November began at the 17th), so December, published
+        # two days behind, was a second month without a share and the nightly commit was refused. The rule now: every
+        # month from May 2014 to the file's last is in the file once, with a share or with the reason it has none (a
+        # month dropped from the file still fails); a month without a share must say the builder's own reason, and its
+        # figures must be the month's own days and Pacific hours and fall under the 95 percent the builder writes a
+        # share at (a month with no reason, or with a reason that does not hold, still fails); and the months with a
+        # share never fall under 149.
+        ms, none = sorted(ca["months"]), sorted(ca["missing"])
+        self.assertEqual(set(ms) & set(none), set(), "a month has both a share and a reason for none")
+        every = sorted(ms + none)
         span, (y, m) = [], (2014, 5)
-        while f"{y:04d}-{m:02d}" <= ms[-1]:
+        while f"{y:04d}-{m:02d}" <= every[-1]:
             span.append(f"{y:04d}-{m:02d}")
             y, m = (y + 1, 1) if m == 12 else (y, m + 1)
-        self.assertEqual(ms, span)
+        self.assertEqual(every, span, "a month inside the span is in the file neither with a share nor with a reason")
         self.assertGreaterEqual(len(ms), 149)
         self.assertEqual(ca["months_with_share"], len(ms))
-        self.assertLessEqual(set(ca["missing"]), {f"{y:04d}-{m:02d}"}, "a month inside the span has no share")
+        for month in none:
+            why = re.fullmatch(r"curtailment and output are both held for (\d+) of (\d+) days \((\d+) of (\d+) hours\), under 95% of the month", ca["missing"][month])
+            self.assertIsNotNone(why, f"{month} has no share and does not say why in the builder's words: {ca['missing'][month]!r}")
+            days, in_month, held, due = map(int, why.groups())
+            first = pd.Timestamp(f"{month}-01")
+            hours = int(round(((first + pd.offsets.MonthBegin(1)).tz_localize("America/Los_Angeles") - first.tz_localize("America/Los_Angeles")) / pd.Timedelta(hours=1)))
+            self.assertEqual((in_month, due), (first.days_in_month, hours), f"{month}: the reason's days and hours are not the month's")
+            self.assertLess(held, s["near_hours"] * due, f"{month}: the hours held reach 95 percent, so the month should have a share")
+            self.assertTrue(0 <= days < in_month and 23 * days <= held <= 25 * days, f"{month}: the days and hours held do not agree")
+        self.assertEqual(s["near_hours"], 0.95)
         self.assertEqual(min(spp["months"]), "2018-09")
         for g in (ca, spp):
             self.assertTrue(all(0 <= r["share_pct"] <= 100 for r in g["months"].values()))
