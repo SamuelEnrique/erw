@@ -179,11 +179,8 @@ export const REF_HUB_WORDS: Record<string, string> = {
 export const refHubWords = (ref: string | null | undefined): string | null => (ref ? REF_HUB_WORDS[ref] ?? ref : null);
 /** What a column's hover adds to its name, period and source, where the figure would be misread without it (finding 3
  *  of the audit of 28 November 2026): where a price is read, the clock of its hours and the dollars it is in; that the
- *  queue is of generators, not of loads. Chain 1010, SIT-12: the withdrawn share says which requests it counts, so it is
- *  not read as the share of everything that entered a queue. */
-export const WITHDRAWN_NOTE = "Of the MW of requests entered 2000 to 2020 whose request has ended, withdrawn or operating: the share withdrawn. Requests still waiting are left out, so this is not the share of everything that entered the queue.";
+ *  queue is of generators, not of loads. */
 export function columnNote(col: Pick<Column, "key" | "section" | "unit">): string {
-  if (col.key === "queue.withdrawn_share_pct") return `${WITHDRAWN_NOTE} Berkeley Lab's queue holds generators and storage asking to connect to the grid, not loads: a large load's own wait is not in it.`;
   if (col.section === "price") return "Each place's figure is at its reference hub (ERCOT Hub Average, CAISO SP15 trading hub, SPP North Hub; a region takes its market's): a trading hub, not the price where a load settles. Hours in UTC; each hour's own dollars, not adjusted for inflation.";
   if (col.section === "congestion") return "At each place's reference hub (ERCOT Hub Average, CAISO SP15 trading hub, SPP North Hub).";
   if (col.section === "queue") return "Berkeley Lab's queue holds generators and storage asking to connect to the grid, not loads: a large load's own wait is not in it.";

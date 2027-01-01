@@ -206,7 +206,7 @@
     },
     {
      "key": "withdrawn_share_pct",
-     "label": "Withdrawn, of the MW whose request ended",
+     "label": "Share withdrawn, historically",
      "unit": "pct"
     },
     {

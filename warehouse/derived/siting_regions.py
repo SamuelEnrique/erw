@@ -54,7 +54,7 @@ SECTIONS = [
         ("reserve_margin_pct", "Planning reserve margin", "pct"), ("reserve_target_pct", "Reserve margin target", "pct")]),
     ("queue", "What is waiting to connect", [
         ("active_mw", "Active requests", "MW"), ("active_projects", "Active requests", "count"),
-        ("withdrawn_share_pct", "Withdrawn, of the MW whose request ended", "pct"),
+        ("withdrawn_share_pct", "Share withdrawn, historically", "pct"),
         ("median_years_to_operation", "Median years from request to operation", "years")]),
     ("large_load", "Large loads", [
         ("rules_n", "Large-load rules held", "count"), ("smallest_threshold_mw", "Smallest load a rule applies to", "MW")]),
@@ -88,7 +88,7 @@ TABLE_COLUMNS = [
     ("tightness.out_mw_at_peak", "tightness", "Out of service at the peak hour", "MW"),
     ("tightness.reserve_margin_pct", "tightness", "Planning reserve margin", "pct"),
     ("queue.active_mw", "queue", "Active requests", "MW"),
-    ("queue.withdrawn_share_pct", "queue", "Withdrawn, of the MW whose request ended", "pct"),
+    ("queue.withdrawn_share_pct", "queue", "Share withdrawn, historically", "pct"),
     ("queue.median_years_to_operation", "queue", "Median years from request to operation", "years"),
     ("large_load.rules_n", "large_load", "Large-load rules held", "count"),
     ("large_load.smallest_threshold_mw", "large_load", "Smallest load a rule applies to", "MW"),
