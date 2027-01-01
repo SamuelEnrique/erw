@@ -31,7 +31,7 @@ export const factSource: SourceInfo = {
   name: "U.S. Energy Information Administration, Form EIA-930, hourly and daily reports of the grid operators",
   tables: lead.past ? ["eia930_daily_interchange", "eia930_daily_demand", "eia930_all_interchange"] : ["eia930_all_interchange", "eia930_ba_demand_hourly"],
   read: `${weekWords} ${week.to.slice(0, 4)}`,
-  note: `${Cap(whom)}'s net imports over the seven days, what came in less what went out, as a share of what was used there.`,
+  note: `${Cap(whom)}'s net imports over the seven days, what came in less what went out, as a share of what was used there. On the map the inked part of the region is that share, hour by hour.`,
 };
 
 // ---- the map: the week's hourly exchanges between EIA's regions
@@ -40,6 +40,8 @@ export const mapData = {
   regions: regions.map((r) => ({ id: r.id, name: r.name, x: r.x, y: r.y, ground: r.ground })),
   links: links.map((l) => ({ a: l.a, b: l.b, abroad: l.abroad, from: l.from, to: l.to, mw: l.mw })),
   hours, home: lead.taker.id, homeName: lead.taker.name,
+  // what the fact's region used, hour by hour: the map inks the part of the region that is the part of this that came in
+  demand: regions.find((r) => r.id === lead.taker.id)?.demand ?? [],
 };
 
 // ---- the cards

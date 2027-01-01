@@ -35,6 +35,7 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 .hp :focus-visible { outline: 2px solid var(--cardinal); outline-offset: 3px; }
 .hp :is(.hp-first, .hp-band) :focus-visible { outline-color: var(--amber); }
 .hp-skip { position: absolute; left: -9999px; }
+.hp-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
 .hp-skip:focus { left: var(--pad); top: 6px; background: var(--paper); padding: 4px 8px; z-index: 9; }
 
 /* ---- the head: the mark in ink and today's date at the left, six tabs, Ask at the right */
@@ -54,11 +55,13 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 /* the map's foot goes down into the ink the week's curve lies on */
 .hm-plane::after { content: ""; position: absolute; inset: auto 0 0 0; height: calc(var(--week) + 170px); background: linear-gradient(rgba(46, 45, 41, 0), var(--ink) 58%); pointer-events: none; }
 .hm-ground { fill: #383732; stroke: var(--ink); stroke-width: 0.6; }
-/* the fact's region: a thin amber coast and a dim ground, and over the ground fine hatching as far as each tie's power reaches from
-   where it lands (each tie's lines run the way the tie arrives, so they cross where two reach; the reach has a drawn edge, as a compass leaves one) */
-.hm-home { fill: var(--amber); stroke: var(--amber); stroke-width: 0.45; transition: fill-opacity 330ms linear, stroke-opacity 330ms linear; }
-.hm-ink { stroke: var(--amber); stroke-width: 0.46; }
-.hm-reach { stroke: var(--amber); stroke-width: 0.3; stroke-opacity: 0.8; transition: r 330ms linear; }
+/* the fact's region, a gauge: a dim ground under an amber coast, and fine hatching that enters from the side the power comes in by
+   and stops at one straight front. The inked part of the region's area is the part of its demand that came in in that hour */
+.hm-home { fill: var(--amber); fill-opacity: 0.1; stroke: none; }
+.hm-coast { fill: none; stroke: var(--amber); stroke-width: 0.5; stroke-linejoin: round; }
+.hm-ink { stroke: var(--amber); stroke-width: 0.3; }
+.hm-inked { transition: transform 330ms linear; }
+.hm-front { stroke: var(--amber); stroke-width: 0.34; transition: transform 330ms linear; }
 /* where a tie sets out from, when that place is on the map */
 .hm-from { fill: var(--ink); stroke: var(--amber); stroke-width: 0.45; stroke-opacity: 0.85; }
 .hm-states { fill: none; stroke: #46453F; stroke-width: 0.25; }
@@ -74,15 +77,10 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 @keyframes hm-flow-fast { to { stroke-dashoffset: -6.51; } }
 /* where each tie lands: a point on the region, larger the nearer the tie is to its own fullest hour */
 .hm-node { fill: var(--fog); transition: r 330ms linear; }
-/* beside the region, what is coming in (written every third hour of the week as it plays): set in the map's own units, so it keeps
-   its place on it; the figure ends at one place and its unit starts at one place, so nothing shifts as the digits change. It is
-   paper, not amber: the fact's number is the one amber figure on the screen */
-.hm-now { fill: var(--fog); font: 480 13px var(--serif); font-variant-numeric: tabular-nums lining-nums; letter-spacing: -0.015em; }
-.hm-unit { fill: var(--dusk); font: 400 4px var(--sans); }
 /* the fact reads on clean ink: the ground to the map's west is put out behind it, and the neighbours come up out of the dark */
 .hp-first::after { content: ""; position: absolute; inset: 0 auto var(--tiles) 0; width: 64%; background: linear-gradient(90deg, var(--ink) 0, var(--ink) 50%, rgba(46, 45, 41, 0) 100%); pointer-events: none; z-index: 1; }
 
-.hp-lead { position: absolute; left: var(--pad); bottom: calc(var(--tiles) + var(--week) + 34px + clamp(24px, 4.6vh, 50px)); z-index: 2; }
+.hp-lead { position: absolute; left: var(--pad); bottom: calc(var(--tiles) + var(--week) + 62px + clamp(18px, 3.4vh, 38px)); z-index: 2; }
 .hp-fact { font-family: var(--serif); font-weight: 480; font-size: clamp(40px, 4.9vw, 76px); line-height: 1.03; letter-spacing: -0.022em; }
 .hp-l { display: block; overflow: hidden; padding: 0.12em 0 0.09em; margin: -0.12em 0 -0.09em; }
 .hp-l > span { display: block; }
@@ -96,49 +94,57 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 @keyframes hp-fade { from { opacity: 0; } }
 
 /* the week: what was coming into the region, hour by hour, as a curve along the foot of the map, amber as far as the hour showing;
-   a hairline travels along it with the hour written at its top, and can be dragged; the player's button stands where the week begins */
+   a hairline travels along it with the hour and that hour's megawatts written at its top (the two are one instrument), and can be
+   dragged; the player's mark stands at the margin beside them. The curve keeps the page's margins */
 .hm-week { position: absolute; left: 0; right: 0; bottom: 0; height: var(--week); z-index: 3; }
-.hm-track { position: absolute; inset: 0 0 0 calc(var(--pad) + 58px); container-type: inline-size; }
+.hm-track { position: absolute; inset: 0 var(--pad); container-type: inline-size; }
 .hm-track svg { display: block; width: 100%; height: 100%; }
 .hm-curve { fill: none; stroke: var(--fog); stroke-opacity: 0.34; stroke-width: 1.25; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 .hm-under { fill: none; stroke: none; }
 .hm-done { position: absolute; inset: 0; transition: clip-path 110ms linear; }
 .hm-done .hm-curve { stroke: var(--amber); stroke-opacity: 1; stroke-width: 1.75; }
 .hm-done .hm-under { fill: var(--amber); fill-opacity: 0.17; }
-/* the week's most and least, written at their own places on the curve (the most under its peak, the least over its trough): its scale */
-.hm-ext { position: absolute; font: 400 11.5px/1 var(--sans); font-variant-numeric: tabular-nums; color: var(--dusk); white-space: nowrap; pointer-events: none; }
-.hm-ext-hi { transform: translate(calc(-100% - 8px), 5px); }
-.hm-ext-lo { transform: translate(-50%, calc(-100% - 7px)); }
-.hm-head { position: absolute; left: 0; top: -34px; bottom: 0; width: 0; pointer-events: none; transition: transform 110ms linear; }
-.hm-head::before { content: ""; position: absolute; left: 0; top: 22px; bottom: 0; width: 1px; background: var(--fog); opacity: 0.75; }
-.hm-clock { position: absolute; left: 8px; top: 0; font-size: 13.5px; line-height: 18px; font-variant-numeric: tabular-nums; color: var(--fog); white-space: nowrap; }
+/* the week's most and least, written over their own places on the curve, clear of it, on a halo of the ground: its scale */
+.hm-ext { position: absolute; transform: translate(-50%, calc(-100% - 9px)); font: 400 12px/1 var(--sans); font-variant-numeric: tabular-nums; color: rgba(247, 243, 234, 0.62); text-shadow: 0 0 3px var(--ink), 0 0 3px var(--ink), 0 0 2px var(--ink); white-space: nowrap; pointer-events: none; }
+.hm-ext-lo { transform: translate(9px, calc(-100% - 5px)); }
+.hm-head { position: absolute; left: 0; top: -60px; bottom: 0; width: 0; pointer-events: none; transition: transform 110ms linear; }
+.hm-head::before { content: ""; position: absolute; left: 0; top: 48px; bottom: 0; width: 1px; background: var(--fog); opacity: 0.75; }
+/* the flag: the megawatts, and under them the hour. Near the week's start it keeps clear of the player's mark at the margin */
+.hm-clock { position: absolute; left: max(9px, calc(34px - var(--along, 0) * 1cqw)); top: 0; display: grid; row-gap: 3px; color: var(--fog); white-space: nowrap; }
+.hm-mw { font: 480 25px/1 var(--serif); letter-spacing: -0.014em; font-variant-numeric: tabular-nums lining-nums; }
+.hm-mw > b { font-weight: inherit; }
+.hm-mw > span { font: 400 12px/1 var(--sans); letter-spacing: 0; color: var(--dusk); margin-left: 2px; }
+.hm-when { font-size: 13px; line-height: 16px; font-variant-numeric: tabular-nums; }
 .hm-clock abbr { text-decoration: none; color: var(--dusk); }
-.hm-head[data-at="late"] .hm-clock { left: auto; right: 8px; }
+.hm-head[data-at="late"] .hm-clock { left: auto; right: 9px; justify-items: end; }
 /* the grip: the travelling line can be dragged along the week */
-.hm-head::after { content: ""; position: absolute; left: -4px; top: 19px; width: 9px; height: 9px; border-radius: 50%; background: var(--fog); }
+.hm-head::after { content: ""; position: absolute; left: -4px; top: 45px; width: 9px; height: 9px; border-radius: 50%; background: var(--fog); }
 .hm-head[data-at="week"]::before, .hm-head[data-at="week"]::after { content: none; }
-.hm-head[data-at="week"] .hm-clock { left: 0; }
-.hm-track input { position: absolute; left: 0; top: -34px; width: 100%; height: calc(100% + 34px); margin: 0; opacity: 0; cursor: ew-resize; }
+.hm-head[data-at="week"] .hm-clock { left: 34px; }
+.hm-track input { position: absolute; left: 0; top: -60px; width: 100%; height: calc(100% + 60px); margin: 0; opacity: 0; cursor: ew-resize; }
 .hm-track:has(input:focus-visible) { outline: 2px solid var(--amber); outline-offset: -4px; }
-.hm-play { position: absolute; left: var(--pad); top: 46px; z-index: 2; display: inline-grid; place-items: center; width: 38px; height: 38px; padding: 0; border: 1px solid rgba(247, 243, 234, 0.55); border-radius: 50%; background: var(--ink); color: var(--fog); cursor: pointer; transition: background-color 160ms ease, color 160ms ease, transform 120ms var(--ease-out); }
+.hm-play { position: absolute; left: calc(var(--pad) - 8px); top: -63px; z-index: 2; display: inline-grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--fog); cursor: pointer; transition: background-color 160ms ease, color 160ms ease, transform 120ms var(--ease-out); }
 .hm-play svg { fill: currentColor; }
 .hm-play:active { transform: scale(0.95); }
 
-/* ---- the five figures: one line of type along the foot of the poster, as a paper sets its markets line: name and figure on one
-   baseline, each at its own width, thin rules between, the line set across the whole measure; each a door into a tool */
-.hp-tiles { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; display: flex; align-items: center; height: var(--tiles); padding: 0 var(--pad); border-top: 1px solid rgba(247, 243, 234, 0.2); background: var(--ink); overflow-x: auto; scrollbar-width: none; }
-.hp-tile { display: flex; align-items: baseline; flex: 1 0 auto; padding-right: clamp(12px, 1.6vw, 24px); }
-.hp-tile:last-child { flex: none; padding-right: 0; }
-.hp-tile + .hp-tile { padding-left: clamp(12px, 1.8vw, 28px); border-left: 1px solid rgba(247, 243, 234, 0.24); }
-.hp-door { display: flex; align-items: baseline; gap: 10px; padding: 3px 0 4px; white-space: nowrap; background: linear-gradient(var(--fog), var(--fog)) 0 100% / 0 1px no-repeat; transition: background-size 220ms var(--ease-out); }
+/* ---- the five figures: a set table along the foot of the poster, five equal measures on the page's margins with a thin rule at the
+   left of each but the first; name and figure on one baseline; before each figure a slot for the mark of which way it moved; a
+   hairline under each figure says it is a door into a tool */
+.hp-tiles { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; display: grid; grid-template-columns: repeat(5, 1fr); align-items: center; height: var(--tiles); padding: 0 var(--pad); border-top: 1px solid rgba(247, 243, 234, 0.2); background: var(--ink); }
+.hp-tile { display: flex; align-items: baseline; min-width: 0; }
+.hp-tile + .hp-tile { padding-left: clamp(12px, 1.5vw, 22px); border-left: 1px solid rgba(247, 243, 234, 0.24); }
+.hp-door { display: flex; align-items: baseline; gap: 9px; padding: 3px 0 4px; white-space: nowrap; }
 .t-label { font-size: 14px; line-height: 1.2; color: var(--dusk); }
-.t-fig { font-family: var(--serif); font-size: 25px; line-height: 1; letter-spacing: -0.014em; font-variant-numeric: tabular-nums lining-nums; color: var(--fog); }
+.t-fig { padding-bottom: 4px; font-family: var(--serif); font-size: 25px; line-height: 1; letter-spacing: -0.014em; font-variant-numeric: tabular-nums lining-nums; color: var(--fog); box-shadow: 0 1px 0 rgba(247, 243, 234, 0.3); transition: box-shadow 160ms ease; }
 .t-fig small { font-family: var(--sans); font-size: 12px; letter-spacing: 0; color: var(--dusk); margin-left: 4px; }
 .t-none { font-family: var(--sans); font-size: 15px; color: var(--dusk); }
-/* which way a figure moved against its own earlier reading (named in its source card): a small triangle, told by its shape */
-.t-dir { display: inline-block; width: 8px; height: 7px; margin-right: 6px; background: var(--fog); opacity: 0.7; transform: translateY(-2.5px); }
-.t-up { clip-path: polygon(50% 0, 100% 100%, 0 100%); }
-.t-down { clip-path: polygon(0 0, 100% 0, 50% 100%); }
+/* which way a figure moved against its own earlier reading (named in its source card): a small triangle, told by its shape; a small
+   dot where the two read the same (a bar there read as a minus sign); an empty slot where the earlier reading is not held. The slot is always there, so the figures
+   start at one place */
+.t-dir { display: inline-block; width: 9px; height: 8px; margin-right: 6px; transform: translateY(-2.5px); }
+.t-up { background: var(--amber); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.t-down { background: var(--amber); clip-path: polygon(0 0, 100% 0, 50% 100%); }
+.t-flat { width: 5px; height: 5px; margin: 0 8px 0 2px; border-radius: 50%; background: var(--dusk); transform: translateY(-4.5px); }
 .hp-tick > span { display: inline-block; }
 .hp-tick > [data-new] { animation: hp-roll 260ms var(--ease-out) both; }
 @keyframes hp-roll { from { transform: translateY(45%); opacity: 0; } }
@@ -210,42 +216,40 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 .hp-briefs .hp-plot:not(.hp-hundred) { aspect-ratio: auto; height: clamp(108px, 9.4vw, 138px); }
 .hc-s { --gut-l: 3.3em; --gut-r: 4.6em; --tag: 12.5px; }
 
-/* three briefs: the one drawn over time is set wide, and the other two small beside it, one above the other, each with its sentence
-   beside its picture */
+/* three briefs: the one drawn over time is set wide and the other two narrow beside it; the three pictures stand on one ground line
+   and the three sentences start on one line under it, in one size; an end figure is one size in all three */
 @media (min-width: 1021px) {
-  .hp-briefs.hp-cut { display: grid; grid-template-columns: 7fr 5fr; column-gap: calc(var(--g) * 2.2); row-gap: 30px; align-items: start; }
-  .hp-cut .hc-mid { grid-column: 1; grid-row: 1 / span 2; --gut-l: 3.1em; --gut-r: 6.4em; --tag: 14px; }
-  .hp-cut .hc-mid .hc-open { display: block; height: auto; }
+  .hp-briefs.hp-cut { display: grid; grid-template-columns: 6fr 3fr 3fr; grid-template-rows: auto auto; column-gap: calc(var(--g) * 1.8); row-gap: 0; }
+  .hp-cut .hc { display: grid; grid-template-rows: subgrid; grid-row: 1 / span 2; min-width: 0; }
+  .hp-cut .hc-mid { grid-column: 1; --gut-l: 3.1em; --gut-r: 5.2em; --tag: 14px; }
+  .hp-cut .hc-open { display: block; height: auto; align-self: end; }
   .hp-cut .hc-mid .hp-plot:not(.hp-hundred) { height: clamp(220px, 19.5vw, 286px); }
-  .hp-cut .hc-mid .p-tag-r { font-size: clamp(30px, 2.8vw, 40px); letter-spacing: -0.02em; }
-  .hp-cut .hc-mid .hc-say { max-width: 29em; font-size: clamp(19px, 1.5vw, 21.5px); line-height: 1.3; }
-  .hp-cut .hc-side { grid-column: 2; display: grid; grid-template-columns: 11fr 9fr; column-gap: 24px; align-items: center; }
-  .hp-cut .hc-side ~ .hc-side { padding-top: 30px; border-top: 1px solid rgba(46, 45, 41, 0.16); }
-  .hp-cut .hc-side .hc-open { display: block; height: auto; }
-  .hp-cut .hc-side .hp-plot:not(.hp-hundred) { height: 104px; }
-  .hp-cut .hc-side .hc-say { margin-top: 0; font-size: 16.5px; line-height: 1.32; }
+  .hp-cut .hc-side .hp-plot:not(.hp-hundred) { height: 164px; }
+  .hp-cut .hc-say { align-self: start; margin-top: 18px; font-size: 17px; line-height: 1.38; }
+  .hp-cut .hc-mid .hc-say { max-width: 31em; }
 }
+.hp-briefs .p-tag-r { font-size: 21px; }
 
-/* the band of ink across the page: the card that is led by one figure. The figure stands as tall as a headline can, in the ink's
+/* the band of ink across the page/* the band of ink across the page: the card that is led by one figure. The figure stands as tall as a headline can, in the ink's
    own accent, its sentence under it, and the picture it is the end of beside them */
 .hp-band { background: var(--ink); color: var(--fog); --plate: var(--ink); --pm: var(--fog); --ph: var(--amber); --pd: #7C776C; --pb: #6B695F; --pq: var(--dusk); }
 .hp-band-in { max-width: 1440px; margin: 0 auto; padding: clamp(48px, 6vw, 92px) var(--pad) clamp(44px, 5.4vw, 80px); }
 .hp-band .hc { display: grid; grid-template-columns: 5fr 7fr; column-gap: calc(var(--g) * 2); align-items: end; }
 .hc-num { display: block; font: 480 clamp(84px, 9.2vw, 136px)/0.8 var(--serif); letter-spacing: -0.04em; color: var(--ph); font-variant-numeric: lining-nums; margin-bottom: 18px; }
 .hc-cnt { position: relative; display: inline-block; }
-.hp-band .hc-num { grid-column: 1; grid-row: 1; align-self: end; font-size: clamp(128px, 17.5vw, 252px); line-height: 0.74; letter-spacing: -0.05em; margin: 0 0 0 -0.04em; }
+.hp-band .hc-num { grid-column: 1; grid-row: 1; align-self: start; font-size: clamp(96px, 10.6vw, 152px); line-height: 0.74; letter-spacing: -0.045em; margin: 0 0 0 -0.04em; }
 .hp-band .hc-say { grid-column: 1; grid-row: 2; margin-top: clamp(22px, 2.6vw, 38px); max-width: 21em; font-size: clamp(20px, 1.75vw, 25px); line-height: 1.24; letter-spacing: -0.008em; text-wrap: balance; }
 .hp-band .hc-open { grid-column: 2; grid-row: 1 / span 2; }
 .hc-n { --shape: 16 / 8.2; --gut-l: 3.2em; --gut-r: 12px; --tag: 14px; }
 .hc-n .p-tag-r { display: none; }
-/* the other lines' names at their ends: drawn where the band is wide and its plot tall */
-.p-name { display: none; }
-@media (min-width: 1021px) {
-  .hp-band .hc-n { --gut-r: 8em; }
-  .hp-band .hc-n .hp-plot:not(.hp-hundred) { aspect-ratio: auto; height: clamp(300px, 26vw, 384px); }
-  .hp-band .p-name { display: block; position: absolute; left: 100%; margin-left: 15px; transform: translateY(-50%); font: 400 12.5px/1 var(--sans); color: var(--pq); white-space: nowrap; }
-  .hp-band .p-name-hot { font-weight: 600; color: var(--ph); }
-}
+/* in the band every line is named at its end, each name led to its own line by a hair where the ends crowd */
+.p-name, .hp-plot svg.p-leads { display: none; }
+.hp-band .hc-n { --gut-r: 8.2em; }
+.hp-band .hc-n .hp-plot:not(.hp-hundred) { aspect-ratio: auto; height: clamp(270px, 26vw, 384px); }
+.hp-band .hp-plot svg.p-leads { display: block; position: absolute; left: 100%; top: 0; width: 14px; height: 100%; margin-left: 9px; }
+.hp-band .p-leads line { stroke: var(--pd); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.hp-band .p-name { display: block; position: absolute; left: 100%; margin-left: 27px; transform: translateY(-50%); font: 400 12.5px/1 var(--sans); color: var(--pq); white-space: nowrap; }
+.hp-band .p-name-hot { margin-left: 15px; font-weight: 600; color: var(--ph); }
 .hp-band .p-line { stroke-width: 2.25; }
 .hp-band .p-hotline { stroke-width: 3.25; }
 .hp-band .p-dot { width: 13px; height: 13px; margin: -6.5px 0 0 -6.5px; }
@@ -327,7 +331,7 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   .hp-band .hp-gut .p-thin { animation: hp-wipe-line linear both; animation-timeline: --hp-plot; animation-range: entry 10% cover 27%; }
   .hp-band .hp-gut .p-hotline { animation: hp-wipe-line linear both; animation-timeline: --hp-plot; animation-range: cover 25% cover 44%; }
   .hp-band .hp-gut .p-dot + .p-dot { animation: hp-fade linear both; animation-timeline: --hp-plot; animation-range: cover 43% cover 47%; }
-  .hp-band .hp-gut .p-name { animation: hp-fade linear both; animation-timeline: --hp-plot; animation-range: cover 22% cover 30%; }
+  .hp-band .hp-gut :is(.p-name, .p-leads) { animation: hp-fade linear both; animation-timeline: --hp-plot; animation-range: cover 22% cover 30%; }
   .hp-band .hp-gut .p-name-hot { animation-range: cover 43% cover 47%; }
   .hp-band .hc-cnt > span { color: transparent; }
   .hp-band .hc-cnt::after { counter-reset: n var(--hc-n); content: counter(n); content: counter(n) / ""; position: absolute; right: 0; top: 0; animation: hc-climb linear both; animation-timeline: --hp-plot; animation-range: cover 25% cover 44%; }
@@ -365,7 +369,8 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   .hp-head nav a:hover, .hp-foot a:hover { background-size: 100% 2px; }
   .hp-foot a { background: linear-gradient(var(--cardinal), var(--cardinal)) 0 100% / 0 2px no-repeat; padding: 6px 0; transition: background-size 180ms var(--ease-out); }
   .hp-ask:hover { background-color: var(--cardinal); }
-  .hm-play:hover { background-color: var(--fog); color: var(--ink); }
+  .hm-play:hover { color: var(--amber); }
+  .hp-door:hover .t-fig { box-shadow: 0 1px 0 var(--amber); }
   .hp-door:hover { background-size: 100% 1px; }
   .hp-mark:hover { color: var(--cardinal); }
   :is(.hp-first, .hp-band) .hp-mark:hover { color: var(--amber); }
@@ -378,8 +383,9 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
 /* ---- narrower sheets */
 @media (max-width: 1180px) {
   .t-label { font-size: 13px; }
-  .t-fig { font-size: 22px; }
-  .hp-door { gap: 8px; }
+  .t-fig { font-size: 21px; padding-bottom: 3px; }
+  .t-fig small { font-size: 11px; margin-left: 3px; }
+  .hp-door { display: grid; gap: 4px; padding: 0; }
 }
 @media (max-width: 1020px) {
   .t-fig { font-size: 20px; }
@@ -402,31 +408,27 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   .hp-fact { font-size: clamp(28px, 8.5vw, 42px); }
   .hm-plane { inset: 192px 0 0 0; }
   .hm-plane svg { overflow: visible; }
-  .hm-unit { font-size: 4.8px; }
   .hp-first::after { display: none; }
-  .hm-play { top: 22px; width: 34px; height: 34px; }
-  .hm-track { left: calc(var(--pad) + 46px); }
   .hm-head { top: -28px; }
   .hm-head::before { top: 20px; }
   .hm-clock { font-size: 13px; }
   .hm-date, .hm-clock abbr { display: none; }
   .hm-track input { top: -28px; height: calc(100% + 28px); }
-  /* the five figures: two to a row, each with its name above it; the first row stands at the foot of the first screen and the
-     others under it, still on the ink. None is cut and nothing slides */
-  .hp-first { --tiles: 186px; height: calc(var(--band) + 124px); }
-  .hp-tiles { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 62px; align-items: stretch; overflow: visible; }
-  .hp-tile { align-items: flex-end; padding: 0 0 9px; }
-  .hp-tile:last-child { padding: 0 0 9px; }
-  .hp-tile + .hp-tile { padding-left: 0; border-left: 0; }
-  .hp-tile:nth-child(n + 3) { border-top: 1px solid rgba(247, 243, 234, 0.14); }
-  .hp-tile .hp-mark { top: auto; margin: 0 0 20px 2px; }
-  .hp-door { display: grid; grid-template-columns: max-content; gap: 5px; padding: 0; background: none; }
-  .t-label { font-size: 13.5px; }
-  .t-fig { font-size: 25px; }
+  /* the five figures: five rows of one table, the name at the left and the figure at the right; the first two rows stand at the
+     foot of the first screen and the others under it, still on the ink. None is cut and nothing slides */
+  .hp-first { --tiles: 230px; height: calc(var(--band) + 138px); }
+  .hp-tiles { display: block; }
+  .hp-tile { align-items: center; height: 46px; }
+  .hp-tile + .hp-tile { padding-left: 0; border-left: 0; border-top: 1px solid rgba(247, 243, 234, 0.14); }
+  .hp-tile:first-child { height: 45px; }
+  .hp-door { display: flex; flex: 1; justify-content: space-between; align-items: baseline; gap: 12px; padding: 0; }
+  .hp-tile .hp-mark { top: -0.5em; }
+  .t-label { font-size: 15px; }
+  .t-fig { font-size: 22px; padding-bottom: 3px; }
   .t-fig small { font-size: 11.5px; }
-  .t-fig { display: inline-flex; align-items: baseline; }
-  .t-dir { order: 3; margin: 0 0 0 7px; transform: translateY(-1px); }
   .hm-ext { display: none; }
+  .hm-play { top: -60px; }
+  .hm-mw { font-size: 23px; }
   /* the sheet, one card under another, each still in its own form */
   .hp-sheet { padding-block: 34px 38px; }
   .hc-first { --shape: 16 / 8.5; --gut-l: 3.1em; --gut-r: 5.4em; --tag: 13px; }
@@ -439,10 +441,14 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   .hp-briefs .hp-plot:not(.hp-hundred) { height: 124px; }
   .hp-band-in { padding-block: 44px 40px; }
   .hp-band .hc { display: block; }
-  .hp-band .hc-num { font-size: 132px; }
+  .hp-band .hc-num { font-size: 96px; }
   .hp-band .hc-say { margin-top: 20px; font-size: 21px; }
   .hp-band .hc-open { display: block; margin-top: 30px; }
   .hc-n { --shape: 16 / 10; --gut-l: 2.9em; --gut-r: 9px; --tag: 13px; }
+  .hp-band .hc-n { --gut-r: 7em; }
+  .hp-band .hc-n .hp-plot:not(.hp-hundred) { height: 330px; }
+  .hp-band .p-name { font-size: 11.5px; margin-left: 25px; }
+  .hp-band .p-name-hot { margin-left: 13px; }
   .hp-close .hc { display: flex; flex-direction: column; }
   .hp-close .hc-say { margin: 22px 0 0; font-size: 22px; }
   .hp-close .hc-open { order: -1; }
@@ -459,13 +465,13 @@ body:has(.hp) > #content { max-width: none; padding: 0; }
   .hp-count::after { content: none; animation: none; }
   .hm-dots { animation: none; stroke-dasharray: 0.01 9; }
   .hm-slow, .hm-fast { animation: none; }
-  .hm-line, .hm-dots, .hm-head, .hm-home, .hm-reach, .hm-node, .hm-done { transition: none; }
+  .hm-line, .hm-dots, .hm-head, .hm-inked, .hm-front, .hm-node, .hm-done, .t-fig { transition: none; }
   .hp-tick > [data-new] { animation: hp-fade 200ms ease-out both; }
   .hc-plate, .hm-play, .hp-door, .hp-head nav a, .hp-foot a, .hp-ask, .hp-mark, .hc-say { transition: none; }
   .hc-open:hover .hc-plate, .hc-open:focus-visible .hc-plate, .hc-open:active .hc-plate { transform: none; }
   .hp-source { transform: none; transition: opacity 120ms ease-out, overlay 120ms allow-discrete, display 120ms allow-discrete; }
   @starting-style { .hp-source:popover-open { transform: none; } }
-  .hc-first .hp-gut svg, .hc-first .hp-gut :is(.p-dot, .p-tag-r), .hp-close .hc .hp-plot:not(.hp-hundred) svg, .hp-band .hp-gut .p-thin, .hp-band .hp-gut .p-hotline, .hp-band .hp-gut .p-dot + .p-dot, .hp-band .hp-gut .p-name { animation: none; }
+  .hc-first .hp-gut svg, .hc-first .hp-gut :is(.p-dot, .p-tag-r), .hp-close .hc .hp-plot:not(.hp-hundred) svg, .hp-band .hp-gut .p-thin, .hp-band .hp-gut .p-hotline, .hp-band .hp-gut .p-dot + .p-dot, .hp-band .hp-gut :is(.p-name, .p-leads) { animation: none; }
   .hp-band .hc-cnt > span { color: inherit; }
   .hp-band .hc-cnt::after { content: none; animation: none; }
 }

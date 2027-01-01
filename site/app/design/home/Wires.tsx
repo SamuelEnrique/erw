@@ -2,23 +2,23 @@
 // Chain 1017 (session 49600): the first screen's picture. The week's exchanges of power between EIA's regions, playing by themselves,
 // seen from close by the region the fact is about. Only that region's own ties are drawn: each a track as wide as the power crossing
 // in that hour, points of light running along it the way the power runs (sparse and slow in a quiet hour, quick in a full one), each
-// landing on the region at its own place. The region is inked from those places, as a printer would: fine hatching spreads from
-// where each tie lands as far as the power it is carrying reaches (10 map units and 22 more for every thousand megawatts), its edge drawn as a compass
-// would draw it, each tie's lines running the way that tie arrives, so where two reach the ink is crossed and dense. A quiet hour leaves the region
-// nearly bare and a full one covers it. The figure beside it says how much. Along the foot of the picture lies the same figure through the whole week, as a curve the hour
-// travels along, amber as far as the hour showing, with the hour written at the travelling line.
+// landing on the region at its own place. The region is a gauge, inked as a printer would ink it: fine hatching enters from the side
+// the power comes in by and stops at one straight front, and the inked part of the region's area is the part of its demand that came
+// in over its ties in that hour (over the whole week, the fact's own share). A quiet hour leaves the region nearly bare; no hour
+// covers it. Along the foot of the picture lies what was coming in through the whole week, as a curve the hour
+// travels along, amber as far as the hour showing, with the hour and its megawatts written at the travelling line.
 // The motion is CSS (dashed strokes whose offset a keyframe moves; widths, light and the travelling line ease from one hour to the
-// next); the script only tells the picture which hour it is, 110 ms an hour, resting at the week's fullest hour and at its end (the week in about twenty seconds; the figure and the hour are written every third hour, so that they can be read), and stops when the picture is off the screen. With
+// next); the script only tells the picture which hour it is, 110 ms an hour, resting at the week's fullest and emptiest hours and at its end (the week in about twenty seconds; the figure and the hour are written every third hour, so that they can be read), and stops when the picture is off the screen. With
 // reduced motion asked for, the week's average stands still until the reader presses Play.
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type CSSProperties } from "react";
 
 export type WireLink = { a: string; b: string; abroad: boolean; from: number[]; to: number[]; mw: (number | null)[] };
 export type WireRegion = { id: string; name: string; x: number; y: number; ground: string };
-export type WireData = { outline: string; states: string; regions: WireRegion[]; links: WireLink[]; hours: string[]; home: string; homeName: string };
+export type WireData = { outline: string; states: string; regions: WireRegion[]; links: WireLink[]; hours: string[]; home: string; homeName: string; demand: (number | null)[] };
 
 const W = 975, HOUR_MS = 110;
 /** The figure and the hour are written every third hour; the player rests this many hours' time before it starts, at the week's fullest
- *  hour and at its end. */
+ *  and emptiest hours and at its end. */
 const WRITE_EVERY = 3, REST_START = 7, REST_PEAK = 7, REST_END = 10;
 /** The camera: a window of the map 440 units wide (the whole is 975), set so that the fact's region stands four fifths of the way across
  *  and two fifths of the way down, its northern edge and the tie from the north running off the top. The browser keeps the window's top
@@ -57,11 +57,21 @@ const pointW = (mw: number) => 0.7 + (Math.abs(mw) / 1000) * 0.55;
 const MINUS = String.fromCharCode(0x2212);
 const whole = (v: number) => `${v < 0 ? MINUS : ""}${Math.abs(Math.round(v)).toLocaleString("en-US")}`;
 
+/** A region's outline as rings of points (its path holds only M, L and Z). */
+const ringsOf = (d: string): P[][] => d.split("M").filter(Boolean).map((s) => [...s.matchAll(/(-?[\d.]+),(-?[\d.]+)/g)].map((m): P => [Number(m[1]), Number(m[2])])).filter((r) => r.length > 2);
+const areaOf = (r: P[]) => Math.abs(r.reduce((a, p, i) => { const q = r[(i + 1) % r.length]; return a + p[0] * q[1] - q[0] * p[1]; }, 0)) / 2;
+/** The part of a ring behind a straight front: the points no further than t along the heading u. */
+function behind(r: P[], u: P, t: number): P[] {
+  const out: P[] = [];
+  r.forEach((p, i) => { const q = r[(i + 1) % r.length], a = p[0] * u[0] + p[1] * u[1] - t, b = q[0] * u[0] + q[1] * u[1] - t; if (a <= 0) out.push(p); if ((a < 0 && b > 0) || (a > 0 && b < 0)) out.push(mix(p, q, a / (a - b))); });
+  return out;
+}
+
 const REDUCE = "(prefers-reduced-motion: reduce)";
 const watch = (changed: () => void) => { const q = matchMedia(REDUCE); q.addEventListener("change", changed); return () => q.removeEventListener("change", changed); };
 
 export function Wires({ data, weekWords }: { data: WireData; weekWords: string }) {
-  const { regions, links, hours, home, homeName } = data, n = hours.length;
+  const { regions, links, hours, home, homeName, demand } = data, n = hours.length, at = regions.find((r) => r.id === home);
   /** The fact's region's own ties, which are all the picture draws. */
   const ties = useMemo(() => links.filter((l) => l.a === home || l.b === home), [links, home]);
   const arcs = useMemo(() => ties.map((l) => arcOf(l, regions.map((r): P => [r.x, r.y]), home)), [ties, regions, home]);
@@ -73,15 +83,30 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
   const lo = Math.min(...net), hi = Math.max(...net);
   /** Where an hour's figure stands between the week's least (0) and most (1). */
   const level = useCallback((v: number) => Math.max(0, Math.min(1, (v - lo) / (hi - lo || 1))), [lo, hi]);
-  /** How far a tie's ink reaches into the region from its landing place, in the map's units: nothing when it carries nothing in. */
-  const reachOf = useCallback((v: number, i: number) => { const into = ties[i].b === home ? v : -v; return `${(into <= 0 ? 0 : 10 + (into / 1000) * 22).toFixed(1)}px`; }, [ties, home]);
+  /** The part of the region's demand that came in over its ties: hour by hour, and over the whole week (the fact's own share). */
+  const share = useMemo(() => net.map((v, k) => (demand[k] ? v / (demand[k] as number) : 0)), [net, demand]);
+  const shareMean = useMemo(() => net.reduce((a, v) => a + v, 0) / (demand.reduce<number>((a, v) => a + (v ?? 0), 0) || 1), [net, demand]);
+  /** The gauge. The heading is the way the power travels into the region: its ties' headings where they land, each weighed by what it
+   *  brought in over the week. frontOf says how far along that heading the front stands for a share of the region's area, from a table
+   *  of the area behind the front at 240 places (the region's outline cut by a straight line, its area by the surveyor's formula). */
+  const gauge = useMemo(() => {
+    if (!at) return null;
+    const rings = ringsOf(at.ground), all = rings.reduce((a, r) => a + areaOf(r), 0);
+    const sum = arcs.reduce<P>((s, a, i) => { const into = Math.max(0, ties[i].b === home ? mean[i] : -mean[i]), rad = (a.turn * Math.PI) / 180; return [s[0] + Math.cos(rad) * into, s[1] + Math.sin(rad) * into]; }, [0, 0]);
+    const len = Math.hypot(sum[0], sum[1]), u: P = len > 1 ? [sum[0] / len, sum[1] / len] : [0, 1];
+    const along = rings.flat().map((p) => p[0] * u[0] + p[1] * u[1]), t0 = Math.min(...along), t1 = Math.max(...along), STEPS = 240;
+    const table = Array.from({ length: STEPS + 1 }, (_, j) => rings.reduce((a, r) => a + areaOf(behind(r, u, t0 + ((t1 - t0) * j) / STEPS)), 0) / (all || 1));
+    const frontOf = (part: number) => { const s = Math.max(0, Math.min(1, part)), j = table.findIndex((v) => v >= s); if (j <= 0) return t0; const a = table[j - 1], b = table[j]; return t0 + ((t1 - t0) * (j - 1 + (s - a) / (b - a || 1))) / STEPS; };
+    return { turn: (Math.atan2(u[1], u[0]) * 180) / Math.PI, frontOf };
+  }, [at, arcs, ties, mean, home]);
+  const frontAt = useCallback((k: number) => `translateX(${(gauge ? gauge.frontOf(k < 0 ? shareMean : share[k]) : 0).toFixed(2)}px)`, [gauge, share, shareMean]);
   /** The point where a tie lands, larger the nearer the tie is to its own fullest hour. */
   const nodeOf = useCallback((v: number, i: number) => `${(1 + 0.7 * Math.min(1, Math.abs(v) / top[i])).toFixed(2)}px`, [top]);
   const reduced = useSyncExternalStore(watch, () => matchMedia(REDUCE).matches, () => false);
   const [choice, setChoice] = useState<boolean | null>(null), playing = choice ?? !reduced;   // until the reader chooses, it plays unless less motion is asked for
   const hour = useRef(-1), root = useRef<HTMLElement>(null), lineEls = useRef<(SVGPathElement | null)[]>([]), slowEls = useRef<(SVGPathElement | null)[]>([]), fastEls = useRef<(SVGPathElement | null)[]>([]);
-  const clockEl = useRef<HTMLSpanElement>(null), headEl = useRef<HTMLDivElement>(null), rangeEl = useRef<HTMLInputElement>(null), mwEl = useRef<SVGTextElement>(null), wayEl = useRef<SVGTextElement>(null);
-  const homeEl = useRef<SVGPathElement>(null), lightEls = useRef<(SVGCircleElement | null)[]>([]), nodeEls = useRef<(SVGCircleElement | null)[]>([]), doneEl = useRef<HTMLDivElement>(null);
+  const clockEl = useRef<HTMLSpanElement>(null), headEl = useRef<HTMLDivElement>(null), rangeEl = useRef<HTMLInputElement>(null), mwEl = useRef<HTMLElement>(null), wayEl = useRef<HTMLSpanElement>(null);
+  const inkEl = useRef<SVGRectElement>(null), frontEl = useRef<SVGLineElement>(null), nodeEls = useRef<(SVGCircleElement | null)[]>([]), doneEl = useRef<HTMLDivElement>(null);
 
   /** Draw hour k of the week, or its average (-1); the figure and the hour are written only when asked (the player asks every third hour). */
   const show = useCallback((k: number, write = true) => {
@@ -92,38 +117,38 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
       if (a) { a.style.strokeWidth = trackW(v).toFixed(2); a.style.opacity = none ? "0" : ""; }
       if (s) { s.style.strokeWidth = pointW(v).toFixed(2); s.style.opacity = none ? "0" : (1 - full * 0.85).toFixed(2); s.style.animationDirection = way; }
       if (f) { f.style.strokeWidth = pointW(v).toFixed(2); f.style.opacity = none ? "0" : (full * full).toFixed(2); f.style.animationDirection = way; }
-      const light = lightEls.current[i];
-      if (light) light.style.setProperty("r", reachOf(v, i));
       const node = nodeEls.current[i];
       if (node) node.style.setProperty("r", nodeOf(v, i));
     });
     const mean3: [string, string, string] = [weekWords.replace(/\s\S+$/, ""), /\S+$/.exec(weekWords)?.[0] ?? "", ""];
     const parts = k < 0 ? mean3 : clock(hours[k]), words = parts.filter(Boolean).join(" ");
-    const kids = clockEl.current?.children, coming = k < 0 ? netMean : net[k], along = k < 0 ? 0 : (k / (n - 1)) * 100, lit = level(coming);
+    const kids = clockEl.current?.children, coming = k < 0 ? netMean : net[k], along = k < 0 ? 0 : (k / (n - 1)) * 100;
     if (write) {
       if (kids) parts.forEach((p, i) => { kids[i].textContent = p; });
       if (mwEl.current) mwEl.current.textContent = whole(Math.abs(coming));
       if (wayEl.current) wayEl.current.textContent = coming >= 0 ? "MW in" : "MW out";
+      rangeEl.current?.setAttribute("aria-valuetext", `${words}, ${whole(Math.abs(coming))} megawatts ${coming >= 0 ? "coming in" : "going out"}`);
     }
-    if (homeEl.current) { homeEl.current.style.fillOpacity = (0.1 + 0.2 * lit).toFixed(3); homeEl.current.style.strokeOpacity = (0.3 + 0.7 * lit).toFixed(3); }
+    if (inkEl.current) inkEl.current.style.transform = frontAt(k);
+    if (frontEl.current) frontEl.current.style.transform = frontAt(k);
     if (doneEl.current) doneEl.current.style.clipPath = `inset(0 ${(k < 0 ? 100 : 100 - along).toFixed(2)}% 0 0)`;
-    if (headEl.current) { headEl.current.style.transform = `translateX(${along}cqw)`; headEl.current.dataset.at = k < 0 ? "week" : along > 80 ? "late" : "early"; }
-    if (rangeEl.current) { rangeEl.current.value = String(Math.max(0, k)); rangeEl.current.setAttribute("aria-valuetext", `${words}, ${whole(Math.abs(coming))} megawatts ${coming >= 0 ? "coming in" : "going out"}`); }
-  }, [ties, mean, top, net, netMean, hours, n, weekWords, level, reachOf, nodeOf]);
+    if (headEl.current) { headEl.current.style.transform = `translateX(${along}cqw)`; headEl.current.style.setProperty("--along", String(along)); headEl.current.dataset.at = k < 0 ? "week" : along > 80 ? "late" : "early"; }
+    if (rangeEl.current) rangeEl.current.value = String(Math.max(0, k));
+  }, [ties, mean, top, net, netMean, hours, n, weekWords, nodeOf, frontAt]);
 
   useEffect(() => {
     const el = root.current; if (!playing || !el) return;
     let seen = true;
     const io = new IntersectionObserver((e) => { seen = e[0].isIntersecting; el.dataset.seen = String(seen); });
     io.observe(el);
-    const peak = net.indexOf(Math.max(...net));
+    const peak = net.indexOf(Math.max(...net)), trough = net.indexOf(Math.min(...net));
     let rest = hour.current < 0 ? REST_START : 0;   // the first start waits for the fact's number to land
     const id = setInterval(() => {
       if (!seen || document.hidden) return;
       if (rest > 0) { rest--; return; }
-      const k = (hour.current + 1) % n, stop = k === peak || k === n - 1;
+      const k = (hour.current + 1) % n, stop = k === peak || k === trough || k === n - 1;
       show(k, stop || k % WRITE_EVERY === 0);
-      if (stop) rest = k === peak ? REST_PEAK : REST_END;
+      if (stop) rest = k === n - 1 ? REST_END : REST_PEAK;
     }, HOUR_MS);
     return () => { clearInterval(id); io.disconnect(); };
   }, [playing, n, show, net]);
@@ -132,22 +157,29 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
   const yOf = (v: number) => 94 - level(v) * 66;
   const line = useMemo(() => net.map((v, i) => `${i ? "L" : "M"}${((i / (n - 1)) * 1000).toFixed(1)},${yOf(v).toFixed(1)}`).join(""), [net, n, lo, hi]);   // eslint-disable-line react-hooks/exhaustive-deps
   const Curve = <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d={`${line}V100H0Z`} className="hm-under" /><path d={line} className="hm-curve" /></svg>;
-  const at = regions.find((r) => r.id === home), hx = at?.x ?? W / 2, hy = at?.y ?? 300, east = hx > W / 2;
+  const hx = at?.x ?? W / 2, hy = at?.y ?? 300;
   const x0 = Math.round(hx - AT_X * BOX_W), y0 = Math.round(hy - AT_Y * BOX_H);
-  const lit0 = level(netMean), week3: [string, string] = [weekWords.replace(/\s\S+$/, ""), /\S+$/.exec(weekWords)?.[0] ?? ""];
+  const week3: [string, string] = [weekWords.replace(/\s\S+$/, ""), /\S+$/.exec(weekWords)?.[0] ?? ""];
 
   return (
     <figure ref={root} className="hm" data-playing={playing} data-asked={choice === true ? "1" : undefined}>
       <div className="hm-plane">
         <svg viewBox={`${x0} ${y0} ${BOX_W} ${BOX_H}`} preserveAspectRatio="xMaxYMin slice" role="img" aria-label={`Map of the power crossing into ${homeName} from its neighbours, ${weekWords}.`}>
           <defs>
-            {arcs.map((a, i) => { const turn = a.turn - 90 + (i > 0 && Math.abs(((((a.turn - arcs[0].turn) % 180) + 180) % 180) - 90) > 65 ? 60 : 0); return <pattern key={i} id={`hm-hatch-${i}`} patternUnits="userSpaceOnUse" width="1.150" height="1.150" patternTransform={`rotate(${turn.toFixed(1)})`}><line x1="0" y1="0" x2="0" y2="1.150" className="hm-ink" /></pattern>; })}
+            {/* the hatching: lines that run the way the power travels, so the front can move along them without their seeming to */}
+            <pattern id="hm-hatch" patternUnits="userSpaceOnUse" width="2.200" height="2.200"><line x1="0" y1="1.100" x2="2.200" y2="1.100" className="hm-ink" /></pattern>
             {at && <clipPath id="hm-home-clip"><path d={at.ground} clipRule="evenodd" /></clipPath>}
           </defs>
           {regions.map((r) => (r.id === home ? null : <path key={r.id} d={r.ground} fillRule="evenodd" className="hm-ground" />))}
-          {at && <path ref={homeEl} d={at.ground} fillRule="evenodd" className="hm-ground hm-home" style={{ fillOpacity: (0.1 + 0.2 * lit0).toFixed(3), strokeOpacity: (0.3 + 0.7 * lit0).toFixed(3) }} />}
-          {at && <g clipPath="url(#hm-home-clip)">{arcs.map((a, i) => <circle key={`l${i}`} ref={(el) => { lightEls.current[i] = el; }} cx={a.land[0].toFixed(1)} cy={a.land[1].toFixed(1)} className="hm-reach" fill={`url(#hm-hatch-${i})`} style={{ r: reachOf(mean[i], i) } as CSSProperties} />)}</g>}
+          {at && <path d={at.ground} fillRule="evenodd" className="hm-ground hm-home" />}
+          {at && gauge && (
+            <g clipPath="url(#hm-home-clip)"><g transform={`rotate(${gauge.turn.toFixed(2)})`}>
+              <rect ref={inkEl} className="hm-inked" x="-3000" y="-3000" width="3000" height="6000" fill="url(#hm-hatch)" style={{ transform: frontAt(-1) }} />
+              <line ref={frontEl} className="hm-front" x1="0" x2="0" y1="-3000" y2="3000" style={{ transform: frontAt(-1) }} />
+            </g></g>
+          )}
           <path d={data.states} className="hm-states" /><path d={data.outline} className="hm-outline" />
+          {at && <path d={at.ground} className="hm-coast" />}
           {ties.map((l, i) => <path key={`a${l.a}${l.b}`} ref={(el) => { lineEls.current[i] = el; }} d={arcs[i].d} className="hm-line" style={{ strokeWidth: trackW(mean[i]).toFixed(2), opacity: Math.abs(mean[i]) < 40 ? 0 : undefined }} />)}
           {ties.map((l, i) => { const full = Math.min(1, Math.abs(mean[i]) / top[i]), none = Math.abs(mean[i]) < 40, way = mean[i] >= 0 ? "normal" : "reverse"; return (
             <g key={`d${l.a}${l.b}`}>
@@ -157,12 +189,6 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
           ); })}
           {arcs.map((a, i) => <circle key={`f${i}`} className="hm-from" cx={a.from[0].toFixed(1)} cy={a.from[1].toFixed(1)} r="1.300" />)}
           {arcs.map((a, i) => <circle key={`n${i}`} ref={(el) => { nodeEls.current[i] = el; }} className="hm-node" cx={a.land[0].toFixed(1)} cy={a.land[1].toFixed(1)} style={{ r: nodeOf(mean[i], i) } as CSSProperties} />)}
-          {at && (
-            <g className="hm-tag" transform={`translate(${at.x + (east ? 30 : -92)} ${at.y + 6})`}>
-              <text ref={mwEl} className="hm-now" x="30" y="13.500" textAnchor="end" suppressHydrationWarning>{whole(Math.abs(netMean))}</text>
-              <text ref={wayEl} className="hm-unit" x="32" y="13.500" suppressHydrationWarning>{netMean >= 0 ? "MW in" : "MW out"}</text>
-            </g>
-          )}
         </svg>
       </div>
       <figcaption className="hm-week">
@@ -170,9 +196,12 @@ export function Wires({ data, weekWords }: { data: WireData; weekWords: string }
           {Curve}
           <div ref={doneEl} className="hm-done" aria-hidden="true" style={{ clipPath: "inset(0 100% 0 0)" }}>{Curve}</div>
           {/* the week's most and least, written at their own places on the curve: its scale */}
-          {[net.indexOf(hi), net.indexOf(lo)].map((k, j) => <b key={j} className={`hm-ext hm-ext-${j ? "lo" : "hi"}`} style={{ left: `${((k / (n - 1)) * 100).toFixed(2)}%`, top: `${yOf(net[k]).toFixed(1)}%` }}>{whole(net[k])}</b>)}
-          <div ref={headEl} className="hm-head" data-at="week">
-            <p className="hm-clock"><span ref={clockEl} suppressHydrationWarning><span>{week3[0]}</span> <span className="hm-date">{week3[1]}</span> <span /></span> <abbr title="Eastern time, the clock EIA's hours are told on">ET</abbr></p>
+          {[net.indexOf(hi), net.indexOf(lo)].map((k, j) => <b key={j} className={`hm-ext hm-ext-${j ? "lo" : "hi"}`} style={{ left: `${((k / (n - 1)) * 100).toFixed(2)}%`, top: `${yOf(net[k]).toFixed(1)}%` }}><span className="hp-sr">{j ? "The week's least: " : "The week's most: "}</span>{whole(net[k])}<span className="hp-sr"> megawatts</span></b>)}
+          <div ref={headEl} className="hm-head" data-at="week" style={{ "--along": 0 } as CSSProperties}>
+            <p className="hm-clock">
+              <span className="hm-mw"><b ref={mwEl} suppressHydrationWarning>{whole(Math.abs(netMean))}</b> <span ref={wayEl} suppressHydrationWarning>{netMean >= 0 ? "MW in" : "MW out"}</span></span>
+              <span className="hm-when"><span ref={clockEl} suppressHydrationWarning><span>{week3[0]}</span> <span className="hm-date">{week3[1]}</span> <span /></span> <abbr title="Eastern time, the clock EIA's hours are told on">ET</abbr></span>
+            </p>
           </div>
           <input ref={rangeEl} type="range" min={0} max={n - 1} step={1} defaultValue={0} aria-label="Hour of the week" onInput={(e) => { setChoice(false); show(Number(e.currentTarget.value)); }} />
         </div>

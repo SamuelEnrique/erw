@@ -23,7 +23,7 @@ export function SourceCard({ id, what, info, when }: { id: string; what: string;
       <p className="s-name">{info.name}</p>
       {info.note && <p className="s-note">{info.note}</p>}
       <dl>
-        <dt>{info.tables.length > 1 ? "Tables" : "Table"}</dt><dd>{info.tables.map((t) => <code key={t}>{t}</code>)}</dd>
+        <dt>{info.tables.length > 1 ? "Tables" : "Table"}</dt><dd>{info.tables.flatMap((t, i) => [i > 0 ? ", " : null, <code key={t}>{t}</code>])}</dd>
         <dt>{when ? "As of" : "Read"}</dt><dd>{when ?? info.read}</dd>
       </dl>
       <p className="s-links"><a href="/data">Data and methods</a><a href="/data/licenses">Licenses</a></p>

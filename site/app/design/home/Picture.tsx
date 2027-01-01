@@ -57,11 +57,12 @@ function Slope({ c }: { c: Extract<Chart, { type: "slope" }> }) {
   // pushed down from the top and pushed up from the foot, then the two halved: each name as near its own line's end as its neighbours allow
   const down = ends.reduce<number[]>((out, r) => [...out, Math.max(y(r.b), out.length ? out[out.length - 1] + GAP : -Infinity)], []);
   const up = ends.reduceRight<number[]>((out, r) => [Math.min(y(r.b), out.length ? out[0] - GAP : Infinity), ...out], []);
-  const names = ends.map((r, i) => ({ label: r.label, at: (down[i] + up[i]) / 2 }));
+  const names = ends.map((r, i) => ({ label: r.label, end: y(r.b), at: (down[i] + up[i]) / 2 }));
   return (
     <>
       <div className="hp-plot hp-gut"><Svg>{c.rows.filter((r) => r !== hot).map((r) => <line key={r.label} x1="0" x2={W} y1={f2(y(r.a))} y2={f2(y(r.b))} className="p-thin" />)}<line x1="0" x2={W} y1={f2(y(hot.a))} y2={f2(y(hot.b))} className="p-line p-hotline" /></Svg><i className="p-dot" style={{ left: "0%", top: `${(y(hot.a) / H) * 100}%` }} /><i className="p-dot" style={{ left: "100%", top: `${(y(hot.b) / H) * 100}%` }} />
         <Tag side="l" y={y(hot.a)}>{say(hot.a, c.fmt)}</Tag><Tag side="r" y={y(hot.b)}>{say(hot.b, c.fmt)}</Tag>
+        <svg className="p-leads" viewBox={`0 0 10 ${H}`} preserveAspectRatio="none" aria-hidden="true" focusable="false">{names.filter((m) => m.label !== hot.label).map((m) => <line key={m.label} x1="0" x2="10" y1={f2(m.end)} y2={f2(m.at)} />)}</svg>
         {names.map((m) => <b key={m.label} className={`p-name${m.label === hot.label ? " p-name-hot" : ""}`} style={{ top: `${(m.at / H) * 100}%` }}>{m.label}</b>)}</div>
       <Axis a={c.left} b={c.right} />
     </>

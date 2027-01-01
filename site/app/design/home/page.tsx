@@ -34,23 +34,25 @@ const usd = (v: number) => `${v < 0 ? MINUS : ""}$${Math.abs(v).toFixed(2)}`;
 const gw = (mw: number, places: number) => (mw / 1000).toLocaleString("en-US", { minimumFractionDigits: places, maximumFractionDigits: places });
 const monthOf = (ym: string) => `${["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][Number(ym.slice(5, 7)) - 1]} ${ym.slice(0, 4)}`;
 
-type Dir = { up: boolean; said: string };
+type Dir = { up: boolean | null; said: string };
 type Tile = { id: string; label: string; href: string; unit: string; figure: ReactNode | null; what: string; when: string; source: SourceInfo; dir?: Dir | null };
 type Run = { ok: true; data: SeriesRow[] } | { ok: false; reason: string };
 
 const DAY_MS = 86_400_000;
 /** Which way a figure moved against an earlier reading of its own: for a daily price the reading before it, otherwise the reading a
- *  day earlier (the same hour or interval, within forty minutes). Null when that read failed, holds no such reading, or the two read
- *  the same as written: then no mark is drawn. An ornament to the figure (attempt), never the figure; the earlier reading is named in
+ *  day earlier (the same hour or interval, within forty minutes). Null when that read failed or holds no such reading: then no mark
+ *  is drawn. Where the two read the same as written, up is null and a short bar is drawn. An ornament to the figure (attempt), never the figure; the earlier reading is named in
  *  the figure's source card. */
 function dirOf(r: Run, last: { ts_utc: string; value: number } | null | undefined, daily: boolean, say: (v: number) => string): Dir | null {
   if (!r.ok || !last) return null;
   const t = Date.parse(last.ts_utc), want = t - DAY_MS, off = (x: SeriesRow) => Math.abs(Date.parse(x.ts_utc) - want);
   const rows = r.data.filter((x) => typeof x.value === "number" && Number.isFinite(x.value) && Date.parse(x.ts_utc) < t).sort((a, b) => a.ts_utc.localeCompare(b.ts_utc));
   const before = daily ? rows[rows.length - 1] : [...rows].sort((a, b) => off(a) - off(b))[0];
-  if (!before || (!daily && off(before) > 2_400_000) || say(before.value) === say(last.value)) return null;
+  if (!before || (!daily && off(before) > 2_400_000)) return null;
+  const then = daily ? `on ${day(before.ts_utc)}` : "a day earlier";
+  if (say(before.value) === say(last.value)) return { up: null, said: `the same as ${then}, ${say(before.value)}` };
   const up = last.value > before.value;
-  return { up, said: `${up ? "up" : "down"} from ${say(before.value)} ${daily ? `on ${day(before.ts_utc)}` : "a day earlier"}` };
+  return { up, said: `${up ? "up" : "down"} from ${say(before.value)} ${then}` };
 }
 
 /** The five figures, each read from the live set on this render and checked by scripts/check-values.mjs under its key. A figure the
@@ -127,7 +129,7 @@ function CardOf({ c, form, extra }: { c: Card; form: Form; extra?: string }) {
   const fig = figureOf(c.pic), hot = c.pic.type === "slope" ? c.pic.rows.find((r) => r.label === (c.pic as { mark?: string }).mark) ?? c.pic.rows[0] : null;
   const whole = fig && hot ? /^(\d+)(\D*)$/.exec(fig.said) : null, climbs = whole && Number(whole[1]) === Math.round(hot!.b);
   return (
-    <article data-home-card={c.id} className={`hc hc-${form}${extra ? ` ${extra}` : ""}`}>
+    <article data-home-card={c.id} aria-labelledby={`say-${c.id}`} className={`hc hc-${form}${extra ? ` ${extra}` : ""}`}>
       {form === "n" && fig && (climbs
         ? <b className="hc-num" aria-hidden="true"><span className="hc-cnt" style={vars({ "--from": Math.round(hot!.a), "--to": Math.round(hot!.b) })}><span>{whole![1]}</span></span>{whole![2]}</b>
         : <b className="hc-num" aria-hidden="true">{fig.said}</b>)}
@@ -171,7 +173,7 @@ export default async function Home() {
           <li key={t.id} className="hp-tile">
             <a href={t.href} className="hp-door" title={t.what}>
               <span className="t-label">{t.label}</span>
-              <span className="t-fig">{t.figure !== null && t.dir && <i className={`t-dir t-${t.dir.up ? "up" : "down"}`} role="img" aria-label={t.dir.said} />}{t.figure ?? <span className="t-none">no data</span>}{t.figure !== null && <small>{t.unit}</small>}</span>
+              <span className="t-fig">{t.figure !== null && (t.dir ? <i className={`t-dir t-${t.dir.up === null ? "flat" : t.dir.up ? "up" : "down"}`} role="img" aria-label={t.dir.said} /> : <i className="t-dir" aria-hidden="true" />)}{t.figure ?? <span className="t-none">no data</span>}{t.figure !== null && <small>{t.unit}</small>}</span>
             </a>
             <Source id={`tile-${t.id}`} what={t.what} info={t.source} when={t.when} />
           </li>
